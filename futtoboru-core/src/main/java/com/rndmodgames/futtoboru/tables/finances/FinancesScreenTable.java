@@ -134,9 +134,11 @@ public class FinancesScreenTable extends VisTable {
             VisLabel budget = new WrapLabel(LanguageModLoader.format("finances_wage_budget_line",
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.budget()), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.bill()),
                     LanguageModLoader.getValue(wages.over() ? "finances_wage_budget_over"
-                            : "finances_wage_budget_within")));
+                            : "finances_wage_budget_within"))
+                    // FIX-REV3-MONEY (REV3-01): what it is reckoned on, as the chairman's letter says
+                    + (wages.basisKey() != null ? " " + LanguageModLoader.getValue(wages.basisKey()) : ""));
             budget.setName(WAGE_BUDGET_NAME);
-            page.add(budget).left().growX().padLeft(gap).padRight(gap).row();
+            page.add(budget).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
             java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
                     com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
             if (transfers != null) {
@@ -941,6 +943,12 @@ public class FinancesScreenTable extends VisTable {
         Cards.section(card, LanguageModLoader.getValue("finances_forecast_heading"), 2);
         FinanceForecast.Forecast f = FinanceForecast.of(club.getFinancialHistory(), club.getClubBalance(),
                 club.getBudget() != null ? club.getBudget().getFacilityLimit() : null);
+        if (currentGame != null && currentGame.getGameDate() != null && club.getId() != null) {
+            // FIX-REV3-MONEY (REV3-08): the run-out line agrees with the season forecast card below it
+            com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Forecast season = com.rndmodgames.futtoboru.engine.finances.SeasonForecast
+                    .of(currentGame, club, currentGame.getGameDate().toLocalDate(), this::books);
+            f = FinanceForecast.agree(f, season.endBalance(), season.weeksLeft());
+        }
         String line;
         switch (f.kind()) {
             case FACILITY:
@@ -961,11 +969,18 @@ public class FinancesScreenTable extends VisTable {
             case IN_DEBT:
                 line = LanguageModLoader.getValue("finances_forecast_in_debt");
                 break;
+            case SEASON_CARRIES:
+                line = LanguageModLoader.getValue("finances_forecast_season_carries");
+                break;
+            case SEASON_SHORT:
+                line = LanguageModLoader.getValue("finances_forecast_season_short");
+                break;
             default:
                 line = LanguageModLoader.getValue("finances_forecast_unknown");
         }
         card.add(Cards.prose(line, f.kind() == FinanceForecast.Kind.SPENT || f.kind() == FinanceForecast.Kind.IN_DEBT
-                ? "state.negative" : f.kind() == FinanceForecast.Kind.MENDING ? "state.warning"
+                ? "state.negative" : f.kind() == FinanceForecast.Kind.MENDING || f.kind() == FinanceForecast.Kind.SEASON_SHORT
+                || f.kind() == FinanceForecast.Kind.SEASON_CARRIES ? "state.warning"
                 : f.kind() == FinanceForecast.Kind.HOLDS ? "state.positive" : "text.primary")).colspan(2).left()
                 .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         if (GameOptions.showFigures() && f.kind() != FinanceForecast.Kind.UNKNOWN) {
@@ -1625,15 +1640,10 @@ public class FinancesScreenTable extends VisTable {
      */
     private LocalDateTime getCurrentSeasonStart() {
         SaveGame save = game.getSession().getGame();
-        LocalDateTime gameStart = save.getGameStartDate();
         ContractManager contracts = game.getGameEngine() != null ? game.getGameEngine().getContractManager() : null;
-        if (contracts != null && gameStart != null) {
-            int running = contracts.runningSeason(save);
-            if (running > SeasonCalendar.forDate(gameStart).getStartYear()) {
-                return ContractCalendar.nextSeasonStart(running - 1);
-            }
-        }
-        return gameStart != null ? gameStart : save.getGameDate();
+        // FIX-REV3-MONEY (REV3-07): the one window Home's wage cue reads too
+        return FinanceWords.seasonStart(save, contracts != null && save.getGameStartDate() != null
+                ? Integer.valueOf(contracts.runningSeason(save)) : null);
     }
 
 
