@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-ARG67 (D85 review: a 1967 interior career (Talleres/Belgrano) through the regional league and the Nacional route, from screen dumps; bugs and QoL as cards), FIX-REV88-A (REV88-02/03/06: club history and trip precedents gated by the game date, pre-season hub strength line), TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG67`, `ws/FIX-REV88-A`, `ws/TAC66-27b`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
+| REV-ARG67 (D85 review: a 1967 interior career (Talleres/Belgrano) through the regional league and the Nacional route, from screen dumps; bugs and QoL as cards), FIX-REV88-A (REV88-02/03/06: club history and trip precedents gated by the game date, pre-season hub strength line), TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), MATCHREV-06 (neutral 1965 linesmen lose the club flag lean in ECS),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG67`, `ws/FIX-REV88-A`, `ws/TAC66-27b`, `ws/FIX-REV3-MONEY`, `ws/MATCHREV-06` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,7 +168,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | REV88-01/04/05 | 1888 finances: board/director/chairman words on Finances (GP-09a/b keys) for a committee club; friendly guarantee above the gross gate (Chatham v Everton £1 10s 2d gross, £3 paid); live "Your take £0" v result letter £8 11s | S/M, after FIX-REV3-MONEY |
-| MATCHREV-06 | ECS: a neutral 1965 linesman still has a club flag lean (flagLeanDecided sways his calls); neutral crews must not lean (ECS bump, re-pin) | S, Opus, after FIX-FOULS65 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
