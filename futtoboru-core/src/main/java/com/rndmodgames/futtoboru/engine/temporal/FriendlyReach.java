@@ -75,6 +75,32 @@ public final class FriendlyReach {
         return d == null ? null : d.body();
     }
 
+    /** SCO65-04 (placeholder, D30): the share of foreign-but-in-reach pairings an AI club's friendly search accepts, per day */
+    public static final double VISIT_SHARE = 0.1;
+
+    /**
+     * SCO65-04: whether two clubs of different countries in one reach group may be paired by a search on {@code day}: a
+     * club of the same country always (or unknown countries), a visit from the neighbour country only occasionally
+     * (a fixed share, decided by the pair and the day so a seeded game repeats). The manager's own invitations are not
+     * limited by this ({@link #withinReach}).
+     */
+    public static boolean pairingAllowed(Club a, Club b, java.time.LocalDate day) {
+        if (!withinReach(a, b)) {
+            return false;
+        }
+        if (sameCountry(a, b) || countryOf(a) == null || countryOf(b) == null) {
+            return true;
+        }
+        long lo = Math.min(String.valueOf(a.getId()).hashCode(), String.valueOf(b.getId()).hashCode());
+        long hi = Math.max(String.valueOf(a.getId()).hashCode(), String.valueOf(b.getId()).hashCode());
+        long x = (lo * 31 + hi) * 0x9E3779B97F4A7C15L + day.toEpochDay() * 0xBF58476D1CE4E5B9L;
+        x ^= x >>> 31;
+        x *= 0x94D049BB133111EBL;
+        x ^= x >>> 29;
+        int h = (int) Math.floorMod(x, 1000L);
+        return h < VISIT_SHARE * 1000;
+    }
+
     /** @return true when the two clubs play in the same country (both known) */
     public static boolean sameCountry(Club a, Club b) {
         String ca = countryOf(a);
