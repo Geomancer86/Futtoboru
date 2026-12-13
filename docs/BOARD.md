@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-REV88-B (REV88-01/04/05: committee words on 1888 Finances, friendly guarantee v gross gate, live take v result letter), FIX-ECS65-RED (D31: AiShape1965EcsTest + NewRolesEcsTest red on develop after FIX-FOULS65), FIX-ARG67R-A (ARG67R-03/05/06/09/10/12: Liga dates, English era events, Authorities order/AFA name, start labels, Metropolitano end, Laws letter), FIX-ARG67R-B (ARG67R-02/04/07/11/13: wage budget check, @argentina@manager words, trainer news flood + names, m$n symbol, NPEs with no club),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REV88-B`, `ws/FIX-ECS65-RED`, `ws/FIX-ARG67R-A`, `ws/FIX-ARG67R-B`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-ARG67R-C (ARG67R-08 New Game card words + Regional entrant line; date-gated history in the builder-built 1965/1967 packs), FIX-REV88-B (REV88-01/04/05: committee words on 1888 Finances, friendly guarantee v gross gate, live take v result letter), FIX-ECS65-RED (D31: AiShape1965EcsTest + NewRolesEcsTest red on develop after FIX-FOULS65), FIX-ARG67R-A (ARG67R-03/05/06/09/10/12: Liga dates, English era events, Authorities order/AFA name, start labels, Metropolitano end, Laws letter), FIX-ARG67R-B (ARG67R-02/04/07/11/13: wage budget check, @argentina@manager words, trainer news flood + names, m$n symbol, NPEs with no club),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG67R-C`, `ws/FIX-REV88-B`, `ws/FIX-ECS65-RED`, `ws/FIX-ARG67R-A`, `ws/FIX-ARG67R-B`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,7 +168,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
-| ARG67R-08 | New Game card: every Primera club "Leading, great ground, Wealthy"; say whether an interior club is itself a Regional entrant | S |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
