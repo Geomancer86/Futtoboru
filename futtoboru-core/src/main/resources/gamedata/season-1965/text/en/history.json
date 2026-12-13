@@ -8,7 +8,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys"
-      ]
+      ],
+      "historyFrom": [
+        "1963-12-31",
+        "2014-06-30"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "argentino-de-quilmes": {
       "hook": "Schoolboys who founded a club of their own because the British one at Quilmes would not take natives.",
@@ -19,7 +24,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Argentino_de_Quilmes",
         "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1902-12-31",
+        "1918-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "argentinos-juniors": {
       "hook": "A Paternal club that climbed from the Liga Central to the Primera in 1921.",
@@ -29,7 +39,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Atl%C3%A9tica_Argentinos_Juniors"
-      ]
+      ],
+      "historyFrom": [
+        "1904-12-31",
+        "1925-12-31"
+      ],
+      "hookFrom": "1921-12-31"
     },
     "arsenal-de-sarandi": {
       "hook": "The Viaducto of Sarandí, in the top flight since 2002.",
@@ -39,7 +54,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Arsenal_de_Sarand%C3%AD"
-      ]
+      ],
+      "historyFrom": [
+        "1964-12-31",
+        "2002-12-31"
+      ],
+      "hookFrom": "2002-12-31"
     },
     "banfield-athletic-club": {
       "hook": "A railway-village club founded for cricket that came to football through the Second Division.",
@@ -51,7 +71,12 @@
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
         "https://www.rsssf.org/tablesa/arg1897.html",
         "https://www.rsssf.org/tablesa/arg1898.html"
-      ]
+      ],
+      "historyFrom": [
+        "1896-12-31",
+        "1900-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "barracas-central": {
       "hook": "The red-and-white club of Barracas, Buenos Aires, founded in 1904 and in the top flight since 2021.",
@@ -61,7 +86,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Barracas_Central"
-      ]
+      ],
+      "historyFrom": [
+        "1916-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "boca-juniors": {
       "hook": "Sons of Genoese immigrants founded it in La Boca in April 1905 and it reached the Primera in 1913.",
@@ -72,7 +102,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Boca_Juniors",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors"
-      ]
+      ],
+      "historyFrom": [
+        "1912-12-31",
+        "1915-12-31"
+      ],
+      "hookFrom": "1913-12-31"
     },
     "central-cordoba-rosario": {
       "hook": "A railway workers' club of Rosario whose ground is named after its star, Gabino Sosa.",
@@ -82,7 +117,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Rosario)"
-      ]
+      ],
+      "historyFrom": [
+        "1914-12-31",
+        "1969-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "chacarita-juniors": {
       "hook": "The Buenos Aires club born in a socialist party office.",
@@ -93,7 +133,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
-      ]
+      ],
+      "historyFrom": [
+        "1906-12-31",
+        "1931-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "chaco-for-ever": {
       "hook": "The black-and-white club of Resistencia, founded in 1913, two seasons in the top flight (1989-91).",
@@ -103,7 +148,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Chaco_For_Ever"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "1991-06-30"
     },
     "club-almagro": {
       "hook": "The tricolour club that rose in 1937 and fell in 1938.",
@@ -113,7 +163,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Almagro"
-      ]
+      ],
+      "historyFrom": [
+        "1916-12-31",
+        "1938-12-31"
+      ],
+      "hookFrom": "1938-12-31"
     },
     "club-almirante-brown": {
       "hook": "The Mirasol of La Matanza, founded in 1912, once in the Argentine top flight (1970).",
@@ -123,7 +178,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
-      ]
+      ],
+      "historyFrom": [
+        "1967-12-31",
+        "2020-12-31"
+      ],
+      "hookFrom": "1970-12-31"
     },
     "club-atletico-acassuso": {
       "hook": "The Quemeros of Villa Acassuso, a San Isidro club that played the old top flight of the 1920s and 30s.",
@@ -133,7 +193,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Acassuso"
-      ]
+      ],
+      "historyFrom": [
+        "1983-12-31",
+        "2007-06-30"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "club-atletico-atlanta": {
       "hook": "Villa Crespo club founded in 1904 that reached the Primera in 1912.",
@@ -143,7 +208,11 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta",
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
-      ]
+      ],
+      "historyFrom": [
+        "1912-12-31"
+      ],
+      "hookFrom": "1912-12-31"
     },
     "club-atletico-belgrano": {
       "hook": "The sky-blue club of Alberdi in Córdoba, founded by children in 1905.",
@@ -153,7 +222,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
-      ]
+      ],
+      "historyFrom": [
+        "1929-12-31",
+        "1991-12-31"
+      ],
+      "hookFrom": "1905-12-31"
     },
     "club-atletico-central-cordoba-santiago-del-estero": {
       "hook": "The Ferroviario of Santiago del Estero, Copa Argentina winner in 2024.",
@@ -163,7 +237,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
-      ]
+      ],
+      "historyFrom": [
+        "2021-12-31",
+        "2025-12-31"
+      ],
+      "hookFrom": "2024-12-31"
     },
     "club-atletico-central-norte-salta": {
       "hook": "El Cuervo of Salta, in black since 1921 and a regular of the Liga Salteña.",
@@ -173,7 +252,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
-      ]
+      ],
+      "historyFrom": [
+        "1955-12-31",
+        "2010-06-30"
+      ],
+      "hookFrom": "1921-12-31"
     },
     "club-atletico-colegiales-argentina": {
       "hook": "A Buenos Aires club founded by anarchists in 1908 that played the 1920s as Sportivo del Norte.",
@@ -184,7 +268,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)",
         "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1920-12-31",
+        "1928-12-31"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "club-atletico-defensores-de-belgrano": {
       "hook": "El Dragón of Núñez, red and black since 1906, with a ground at Estadio Juan Pasquale.",
@@ -194,7 +283,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_de_Belgrano"
-      ]
+      ],
+      "historyFrom": [
+        "1910-12-31",
+        "2001-06-30"
+      ],
+      "hookFrom": "1906-12-31"
     },
     "club-atletico-defensores-unidos": {
       "hook": "The celeste Villero of Zárate, founded in 1914 by dissidents of Club Paraná.",
@@ -204,7 +298,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
-      ]
+      ],
+      "historyFrom": [
+        "1942-12-31",
+        "2022-12-31"
+      ],
+      "hookFrom": "1914-12-31"
     },
     "club-atletico-ferrocarril-midland": {
       "hook": "The railway workers' club of Libertad, Merlo, champion of the Primera B Metropolitana in 2025.",
@@ -214,7 +313,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Ferrocarril_Midland"
-      ]
+      ],
+      "historyFrom": [
+        "1933-12-31",
+        "2026-12-31"
+      ],
+      "hookFrom": "2025-12-31"
     },
     "club-atletico-huracan": {
       "hook": "Founded in Nueva Pompeya in 1903 and reorganised in 1908; nicknamed El Globo.",
@@ -224,7 +328,11 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n",
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n"
-      ]
+      ],
+      "historyFrom": [
+        "1922-12-31"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "club-atletico-independiente": {
       "hook": "Shop employees from Monserrat started it in 1904; it reached the Primera in 1912.",
@@ -235,7 +343,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente"
-      ]
+      ],
+      "historyFrom": [
+        "1905-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1912-12-31"
     },
     "club-atletico-lanus": {
       "hook": "The granate club born of a merger in Lanús.",
@@ -245,7 +358,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
-      ]
+      ],
+      "historyFrom": [
+        "1929-12-31",
+        "1940-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "club-atletico-los-andes": {
       "hook": "The red-and-white Mil Rayitas of Lomas de Zamora, founded on 1 January 1917, with top-flight spells in 1960-71 and 2000-01.",
@@ -255,7 +373,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
-      ]
+      ],
+      "historyFrom": [
+        "1940-12-31",
+        "2014-12-31"
+      ],
+      "hookFrom": "2001-06-30"
     },
     "club-atletico-mitre-santiago-del-estero": {
       "hook": "The yellow-and-black Decano of Santiago del Estero, founded in 1907 and in the Primera Nacional from 2017.",
@@ -265,7 +388,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
-      ]
+      ],
+      "historyFrom": [
+        "1919-12-31",
+        "2018-06-30"
+      ],
+      "hookFrom": "2017-12-31"
     },
     "club-atletico-olimpo": {
       "hook": "The Aurinegro of Bahía Blanca, founded in 1910.",
@@ -275,7 +403,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
-      ]
+      ],
+      "historyFrom": [
+        "1942-12-31",
+        "2003-12-31"
+      ],
+      "hookFrom": "1910-12-31"
     },
     "club-atletico-patronato": {
       "hook": "The red-and-black club of Paraná, founded by a priest in 1914.",
@@ -285,7 +418,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
-      ]
+      ],
+      "historyFrom": [
+        "1956-12-31",
+        "2023-12-31"
+      ],
+      "hookFrom": "1914-12-31"
     },
     "club-atletico-san-martin-san-juan": {
       "hook": "The green-and-black club of San Juan, founded in a barber's shop in 1907.",
@@ -295,7 +433,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
-      ]
+      ],
+      "historyFrom": [
+        "1951-12-31",
+        "2024-12-31"
+      ],
+      "hookFrom": "1907-12-31"
     },
     "club-atletico-san-martin-tucuman": {
       "hook": "El Santo of Tucumán, founded in 1909 by 14 young men of the south of the city, in red and white.",
@@ -305,7 +448,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
-      ]
+      ],
+      "historyFrom": [
+        "1932-12-31",
+        "2019-06-30"
+      ],
+      "hookFrom": "1909-12-31"
     },
     "club-atletico-san-telmo": {
       "hook": "The blue-and-sky-blue Candombero, founded in the barrio of San Telmo in 1904, one top-flight season (1976).",
@@ -315,7 +463,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
-      ]
+      ],
+      "historyFrom": [
+        "1923-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "1976-12-31"
     },
     "club-atletico-sarmiento-junin": {
       "hook": "El Verde of Junín, founded in 1911 and a Primera División side since 2021.",
@@ -325,7 +478,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Jun%C3%ADn)"
-      ]
+      ],
+      "historyFrom": [
+        "1952-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "club-atletico-temperley": {
       "hook": "El Gasolero of Turdera, a celeste club of 1912 that was top-flight runner-up in 1924.",
@@ -335,7 +493,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley"
-      ]
+      ],
+      "historyFrom": [
+        "1924-12-31",
+        "2014-12-31"
+      ],
+      "hookFrom": "1924-12-31"
     },
     "club-atletico-tigre": {
       "hook": "A river-town club from north of Buenos Aires that reached the first division in 1913 and sent men to the Argentina side of 1916-17.",
@@ -345,7 +508,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "1917-12-31"
+      ],
+      "hookFrom": "1917-06-30"
     },
     "club-atletico-tucuman": {
       "hook": "The Decano of the north, founded by English and local families in Tucumán in 1902.",
@@ -355,7 +523,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
-      ]
+      ],
+      "historyFrom": [
+        "1922-12-31",
+        "2017-12-31"
+      ],
+      "hookFrom": "1902-12-31"
     },
     "club-atletico-union-santa-fe": {
       "hook": "The Tatengue of Santa Fe, founded in 1907 by former members of Santa Fe Foot-ball Club.",
@@ -365,7 +538,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Uni%C3%B3n_de_Santa_Fe"
-      ]
+      ],
+      "historyFrom": [
+        "1918-12-31",
+        "1979-12-31"
+      ],
+      "hookFrom": "1907-12-31"
     },
     "club-deportivo-moron": {
       "hook": "The white-and-red Gallo of Morón, founded in 1947, one season in the top flight (1969).",
@@ -375,7 +553,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1947-12-31",
+        "2017-06-30"
+      ],
+      "hookFrom": "1969-12-31"
     },
     "club-el-porvenir": {
       "hook": "A Gerli club founded in 1915 that played in the amateur-era Primera from 1920 and still plays in the Argentine lower leagues.",
@@ -386,7 +569,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Club_El_Porvenir",
         "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1934-12-31",
+        "2024-12-31"
+      ],
+      "hookFrom": "1920-12-31"
     },
     "club-sportivo-independiente-rivadavia": {
       "hook": "La Lepra of Mendoza, a blue club founded in 1913 and Copa Argentina winner in 2025.",
@@ -396,7 +584,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-      ]
+      ],
+      "historyFrom": [
+        "1925-12-31",
+        "2025-12-31"
+      ],
+      "hookFrom": "2025-12-31"
     },
     "club-tristan-suarez": {
       "hook": "El Lechero of Tristán Suárez, Ezeiza, blue and white, in the Primera Nacional since 2021.",
@@ -406,7 +599,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
-      ]
+      ],
+      "historyFrom": [
+        "2014-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "colon-santa-fe": {
       "hook": "The red-and-black club of Santa Fe founded by boys, who won eight league titles before 1926.",
@@ -416,7 +614,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1905-12-31",
+        "1925-12-31"
+      ],
+      "hookFrom": "1926-12-31"
     },
     "deportivo-mandiyu": {
       "hook": "The cotton club of Corrientes that reached the Argentine first division in 1988.",
@@ -427,7 +630,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
         "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1952-12-31",
+        "1998-12-31"
+      ],
+      "hookFrom": "1988-12-31"
     },
     "deportivo-riestra": {
       "hook": "The black-and-white club of Nueva Pompeya, founded in 1931 and in the top flight from 2024.",
@@ -437,7 +645,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Riestra"
-      ]
+      ],
+      "historyFrom": [
+        "1993-12-31",
+        "2023-12-31"
+      ],
+      "hookFrom": "2024-12-31"
     },
     "estudiantes-buenos-aires": {
       "hook": "Schoolboys of the Colegio Nacional who built one of Palermo's best grounds and the black-and-white stripes of a Montevideo gift.",
@@ -449,7 +662,12 @@
         "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
         "https://www.rsssf.org/tablesa/arg1905.html",
         "https://www.rsssf.org/tablesa/arg1907.html"
-      ]
+      ],
+      "historyFrom": [
+        "1899-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "estudiantes-de-rio-cuarto": {
       "hook": "The celeste club of Río Cuarto, born from a student society in 1912 and promoted to the top flight in 2025.",
@@ -459,7 +677,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
-      ]
+      ],
+      "historyFrom": [
+        "1938-12-31",
+        "2025-12-31"
+      ],
+      "hookFrom": "2025-12-31"
     },
     "estudiantes-la-plata": {
       "hook": "Footballers who left Gimnasia founded it in La Plata in 1905; it won the dissident 1913 title.",
@@ -470,7 +693,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
         "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata"
-      ]
+      ],
+      "historyFrom": [
+        "1905-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1913-12-31"
     },
     "ferro-carril-oeste": {
       "hook": "The railway employees' club of Caballito.",
@@ -481,7 +709,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
-      ]
+      ],
+      "historyFrom": [
+        "1904-12-31",
+        "1931-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "gimnasia-y-esgrima-de-jujuy": {
       "hook": "The Jujuy club of 1931 that reached the Argentine top flight in 1994.",
@@ -491,7 +724,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-      ]
+      ],
+      "historyFrom": [
+        "1945-12-31",
+        "2009-06-30"
+      ],
+      "hookFrom": "1994-12-31"
     },
     "gimnasia-y-esgrima-de-mendoza": {
       "hook": "The white-and-black club of Mendoza, founded in 1908, 20 times champion of the Liga Mendocina.",
@@ -501,7 +739,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
-      ]
+      ],
+      "historyFrom": [
+        "1908-12-31",
+        "2014-06-30"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "gimnasia-y-esgrima-la-plata": {
       "hook": "The navy and white club of La Plata, founded in 1887, which reached the Argentine first division in 1916.",
@@ -512,7 +755,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
         "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1910-12-31",
+        "1919-12-31"
+      ],
+      "hookFrom": "1916-12-31"
     },
     "godoy-cruz-antonio-tomba": {
       "hook": "The Tomba of Mendoza, promoted to the top flight in 2006.",
@@ -522,7 +770,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
-      ]
+      ],
+      "historyFrom": [
+        "1959-12-31",
+        "2006-12-31"
+      ],
+      "hookFrom": "2006-12-31"
     },
     "instituto-atletico-central-cordoba": {
       "hook": "La Gloria of Córdoba, a railway club of 1918.",
@@ -532,7 +785,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
-      ]
+      ],
+      "historyFrom": [
+        "1924-12-31",
+        "2006-12-31"
+      ],
+      "hookFrom": "1918-12-31"
     },
     "newells-old-boys": {
       "hook": "Old boys of an English school in Rosario won the first Liga Rosarina of 1905.",
@@ -543,7 +801,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Newell%27s_Old_Boys",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Newell%27s_Old_Boys"
-      ]
+      ],
+      "historyFrom": [
+        "1903-12-31",
+        "1913-12-31"
+      ],
+      "hookFrom": "1905-12-31"
     },
     "nueva-chicago": {
       "hook": "The green-and-black club of Mataderos that took the 1925 title race to a disputed playoff.",
@@ -553,7 +816,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Nueva_Chicago"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "1925-12-31"
+      ],
+      "hookFrom": "1925-12-31"
     },
     "quilmes-cricket-club": {
       "hook": "The cricket club that became Quilmes Athletic and today's Quilmes.",
@@ -563,7 +831,11 @@
       "sources": [
         "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf",
         "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
-      ]
+      ],
+      "historyFrom": [
+        "1901-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "racing-club-avellaneda": {
       "hook": "A club of Criollos from Barracas al Sud that won the first two Primera titles of the 1913 enlarged league.",
@@ -574,7 +846,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
         "https://es.wikipedia.org/wiki/Racing_Club_de_Avellaneda"
-      ]
+      ],
+      "historyFrom": [
+        "1906-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1913-12-31"
     },
     "river-plate-buenos-aires": {
       "hook": "Two La Boca teams, Santa Rosa and La Rosales, joined in 1901 and climbed to the Primera in December 1908.",
@@ -585,7 +862,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
         "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1901-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "rosario-central": {
       "hook": "Railway workers founded it in Rosario on Christmas Eve 1889.",
@@ -596,7 +878,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Rosario_Central",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central"
-      ]
+      ],
+      "historyFrom": [
+        "1890-12-31",
+        "1913-12-31"
+      ],
+      "hookFrom": "1889-12-31"
     },
     "san-lorenzo-de-almagro": {
       "hook": "A boys' club of Almagro, helped by a Salesian priest, that reached the first division in 1915 and sided with the dissident league in 1919.",
@@ -607,7 +894,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro",
         "https://en.wikipedia.org/wiki/1915_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1915-12-31",
+        "1979-12-31"
+      ],
+      "hookFrom": "1919-12-31"
     },
     "sportivo-dock-sud": {
       "hook": "The Dock Sud club of Avellaneda, nicknamed the Flooded, that finished third in the Argentine Primera in 1924.",
@@ -618,7 +910,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
         "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1922-12-31",
+        "1933-12-31"
+      ],
+      "hookFrom": "1924-12-31"
     },
     "talleres-cordoba": {
       "hook": "A railway workshops club of Córdoba that took Blackburn Rovers' stripes.",
@@ -628,7 +925,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "1931-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "talleres-remedios-de-escalada": {
       "hook": "A railway-workshop club of Lanús that reached the amateur first division in 1925 and the top five in 1930.",
@@ -639,7 +941,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Argentina)"
-      ]
+      ],
+      "historyFrom": [
+        "1919-12-31",
+        "1930-12-31"
+      ],
+      "hookFrom": "1930-12-31"
     },
     "velez-sarsfield": {
       "hook": "A club from the Floresta railway district that rose from a neighbourhood side in 1910 to the dissident league runner-up of 1919.",
@@ -650,7 +957,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
         "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1915-12-31",
+        "1920-12-31"
+      ],
+      "hookFrom": "1919-12-31"
     }
   }
 }

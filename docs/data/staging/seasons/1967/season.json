@@ -4,7 +4,7 @@
   "description": "Staged pack for the 1967 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
   "start": "1967-01-01T04:00:00",
   "sources": [
-    "https://www.rsssf.org/tablesc/chile67.html"
+    "https://www.rsssf.org/tablesa/arg67.html"
   ],
   "countries": [
     "chile",
