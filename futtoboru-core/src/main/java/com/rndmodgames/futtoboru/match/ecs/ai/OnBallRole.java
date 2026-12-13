@@ -91,7 +91,9 @@ final class OnBallRole {
      * TAC66-11 (placeholder D30): the new roles' weights, each per unit of the role's knob: a pass to the playmaker
      * (outletWeight), a lofted pass to the target man (targetWeight) and a cross with him in the goalmouth, his
      * shielding (holding it up), the shot of the wide man who cuts inside (wShot), and his carry inside: the share of
-     * his dribble's aim turned toward goal and the dribble's weight (cutInside).
+     * his dribble's aim turned toward goal and the dribble's weight (cutInside). FIX-ECS65-RED: OUTLET_GAIN 0.6 -> 1.0 and
+     * SHOT_GAIN 0.5 -> 1.5 (over 12 seeds the playmaker drew +20 % of the passes, a knife-edge on the test's +15 %, and the
+     * wide man who cuts inside shot no more than a plain winger).
      */
     static final double OUTLET_GAIN = 1.0, TARGET_LOFT_GAIN = 0.9, TARGET_CROSS_GAIN = 0.4, TARGET_HOLD_GAIN = 0.5,
             SHOT_GAIN = 1.5, CUT_TURN = 1.0, CUT_DRIBBLE_GAIN = 0.3;
