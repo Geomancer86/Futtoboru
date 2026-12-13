@@ -352,7 +352,7 @@ public class LanguageModLoader {
 	 * English "trainer" of any text reads as the country's own word while a career of that country is on (Argentine
 	 * text says "entrenador"; the head coach of 1965 is the "director t\u00e9cnico", keyed by hand). No key: the text as is.
 	 */
-	static String countryWords(String value) {
+	public static String countryWords(String value) {
 	    if (value == null || value.indexOf("rainer") < 0) {
 	        return value;
 	    }
@@ -361,8 +361,15 @@ public class LanguageModLoader {
 	    if (scope == null) {
 	        return value;
 	    }
-	    String one = lookup("word_trainer@" + scope);
-	    String many = lookup("word_trainers@" + scope);
+	    // the words switch on with the rung, as the "<key>@<country>@manager" keys do: a British-run club of 1891 (the
+	    // secretary rung) keeps its English trainer
+	    java.util.function.Supplier<String> rungs = rungSource;
+	    String rung = rungs != null ? rungs.get() : null;
+	    if (rung == null) {
+	        return value;
+	    }
+	    String one = lookup("word_trainer@" + scope + "@" + rung);
+	    String many = lookup("word_trainers@" + scope + "@" + rung);
 	    if (one == null) {
 	        return value;
 	    }

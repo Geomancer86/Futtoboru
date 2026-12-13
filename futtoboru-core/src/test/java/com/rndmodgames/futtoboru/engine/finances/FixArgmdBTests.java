@@ -57,6 +57,22 @@ class FixArgmdBTests extends BaseTest {
     }
 
     @Test
+    void anArgentineSecretaryRungKeepsTrainerAndTheSwapIsWholeWord() {
+        try {
+            LanguageModLoader.useCountry("argentina");
+            LanguageModLoader.useRungSource(() -> null); // 1891/1893: a British-run club, the secretary rung
+            assertEquals("Give the trainer notice", LanguageModLoader.getValue("motion_kind_sack_trainer"));
+            LanguageModLoader.useRungSource(() -> "manager");
+            assertEquals("The entrenador, an entrenador, Entrenadores, trainership, entrenadores', Entrenador's",
+                    LanguageModLoader.countryWords("The trainer, a trainer, Trainers, trainership, trainers', Trainer's"));
+            assertEquals("a man, a train", LanguageModLoader.countryWords("a man, a train"));
+        } finally {
+            LanguageModLoader.useRungSource(null);
+            LanguageModLoader.useCountry(null);
+        }
+    }
+
+    @Test
     void rivalTrainerLettersStayInTheCapThroughAWeekOfDailyFolds() {
         application.setSeed(1888L);
         SaveGame game = NewGameFixture.newGame(application);
