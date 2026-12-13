@@ -236,8 +236,9 @@ public final class NationalMatchDay {
         Message m = letter(MSG_PREVIEW, game);
         m.setTitle(LanguageModLoader.format("nat19_preview_title", paper.name(), CallUps.countryName(own),
                 CallUps.countryName(other)));
-        LetterTokens.set(m, LanguageModLoader.format("nat19_preview_text", paper.name(), CallUps.linked(own),
-                CallUps.linked(other), f.venue() == null ? "" : f.venue(), GameFormat.mediumDate(f.date())));
+        LetterTokens.set(m, LanguageModLoader.format(f.venue() == null || f.venue().isBlank() ? "nat19_preview_text_noground" : "nat19_preview_text",
+                paper.name(), CallUps.linked(own), CallUps.linked(other), f.venue() == null ? "" : f.venue(),
+                GameFormat.mediumDate(f.date())));
         return m;
     }
 

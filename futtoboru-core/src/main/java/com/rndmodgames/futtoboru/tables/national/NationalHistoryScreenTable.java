@@ -215,7 +215,7 @@ public class NationalHistoryScreenTable extends VisTable {
     private static String competition(String c) {
         return c == null || c.isBlank() ? LanguageModLoader.getValue("nat_desk_friendly")
                 : AiWindows.KIND_FRIENDLY.equals(c) ? LanguageModLoader.getValue("nat_desk_friendly")
-                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : c;
+                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : NationalUx.competitionName(c);
     }
 
     private static VisTable card(String name, String heading) {
