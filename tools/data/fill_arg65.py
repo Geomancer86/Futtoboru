@@ -149,12 +149,13 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             rows[club] = row
         kept = len(row["players"])
         need = max(0, to - kept)
-        if not need:
-            out[club] = (kept, 0)
-            continue
         p = pct.get(club)
         if p is None and season != SEASON:  # ARG67-08: a club new since 1965 (no 1965 strength row) is banded as the weakest
             p = min(pct.values())
+        gen_fill.reband(row, season, p)  # FILL-R: the men already made take the current band rule
+        if not need:
+            out[club] = (kept, 0)
+            continue
         if p is None:
             raise SystemExit(f"{club} has no percentile in {strength.name}")
         positions = row.setdefault("positions", {})
@@ -197,12 +198,28 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     return out
 
 
+def reband_only(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, season: str = SEASON, write: bool = True) -> int:
+    """FILL-R: only re-band the banded fillers of a season's squads (no man added, dropped or renamed). Returns the count."""
+    pct = gen_fill.load_strength(strength)
+    low = min(pct.values())
+    sq_path = staging / "seasons" / season / "squads.json"
+    squads = _read(sq_path)
+    n = sum(gen_fill.reband(r, season, pct.get(r["club"], low if season != SEASON else None)) for r in squads)
+    if write:
+        st.write(sq_path, squads)
+    return n
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--to", type=int, default=TO)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--season", default=SEASON, help="ARG67-08: the start year (1965 or 1967)")
+    ap.add_argument("--reband", action="store_true", help="FILL-R: re-band the existing fillers only, add nothing")
     a = ap.parse_args(argv)
+    if a.reband:
+        print(f"{reband_only(season=a.season, write=not a.dry_run)} fillers re-banded")
+        return 0
     res = fill(to=a.to, write=not a.dry_run, season=a.season)
     import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: a re-fill keeps the same-man links
     dd = dedupe_same_man.apply(dedupe_same_man.STAGING, write=not a.dry_run)

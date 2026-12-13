@@ -119,6 +119,10 @@ class ScottishStrength1965Test extends BaseTest {
         System.out.println(mean);
         double topFour = (placeSum[0] + placeSum[1] + placeSum[2] + placeSum[3]) / (4.0 * SEEDS.length);
         System.out.println("top four of 1964-65, mean place " + topFour);
+        // FILL-R: banded R is stored for fillers, so Celtic and Rangers (flat tier 4 before: places 10.8 and 9.8) sit above the middle
+        double oldFirm = (placeSum[CLUBS.indexOf("celtic")] + placeSum[CLUBS.indexOf("rangers")]) / (2.0 * SEEDS.length);
+        System.out.println("Celtic and Rangers, mean place " + oldFirm);
+        assertTrue(oldFirm < (CLUBS.size() + 1) / 2.0 - 0.5, "Celtic and Rangers are above the flat middle, got " + oldFirm);
         assertTrue(topFour <= CLUBS.size() / 2.0, "the 1964-65 top four average a top-half place, got " + topFour);
     }
 

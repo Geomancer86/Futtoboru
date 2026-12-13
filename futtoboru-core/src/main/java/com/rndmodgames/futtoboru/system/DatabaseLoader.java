@@ -1616,10 +1616,11 @@ public class DatabaseLoader {
 
     /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
     public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
-        if (!rating.continuous()) {
+        GameData.Evidence ev = rating.evidence();
+        // FILL-R: a generated man's banded R has no confidence and no counted facts: no evidence line (as his tier had)
+        if (!rating.continuous() || ev == null && rating.confidence() == null) {
             return com.rndmodgames.futtoboru.data.RatingBasis.hand();
         }
-        GameData.Evidence ev = rating.evidence();
         return new com.rndmodgames.futtoboru.data.RatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.Kind.EVIDENCE,
                 rating.r(), rating.confidence(), ev == null ? null : ev.leagueApps(),
                 ev == null ? null : ev.leagueGoals(), ev == null ? null : ev.cupApps(), ev == null ? null : ev.caps(),
