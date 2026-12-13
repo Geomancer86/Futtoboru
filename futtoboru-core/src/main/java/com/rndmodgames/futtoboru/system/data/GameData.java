@@ -874,7 +874,7 @@ public class GameData {
         spec("consequence", "id", "str!", "kind", "str!", "channel", "str", "landed", "int!", "withinYears", "num!",
                 "chance", "num!", "months", "int", "mandateLoss", "int", "cooldownYears", "num", "country",
                 "ref:country", "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "seizeShare", "num", "creditEndsAtStep", "int", "strikeCap", "int", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",

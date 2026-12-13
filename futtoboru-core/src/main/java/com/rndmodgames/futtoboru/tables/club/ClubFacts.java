@@ -71,6 +71,7 @@ final class ClubFacts {
     /** RIVAL-MONEY: the Balance row(s): exact for the viewer's own club, else a word and a band, and the last published report's figure */
     static final String BALANCE_NAME = "club_balance_fact";
     static final String REPORT_NAME = "club_report_fact";
+    static final String ADMIN_NAME = "club_admin_fact";
 
     static void balanceFacts(Table table, com.rndmodgames.futtoboru.game.Futtoboru game,
             com.rndmodgames.futtoboru.system.SaveGame save, Club club) {
@@ -83,6 +84,10 @@ final class ClubFacts {
                 com.rndmodgames.futtoboru.game.Futtoboru.randomOf(game), viewer, club);
         Cards.fact(table, LanguageModLoader.getValue("club_balance"), text,
                 own && club.getClubBalance().signum() < 0 ? "state.negative" : null).setName(BALANCE_NAME);
+        String admin = com.rndmodgames.futtoboru.engine.era.Consequences.administrationLine(save, club); // ASM-23b
+        if (admin != null) {
+            Cards.fact(table, "", admin, "state.negative").setName(ADMIN_NAME);
+        }
         String report = own ? null : com.rndmodgames.futtoboru.engine.finances.PerceivedMoney.lastReport(save, club);
         if (report != null) {
             Cards.fact(table, "", report, null).setName(REPORT_NAME);

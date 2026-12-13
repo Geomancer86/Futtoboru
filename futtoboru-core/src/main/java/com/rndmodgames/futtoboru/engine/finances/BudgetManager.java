@@ -276,7 +276,9 @@ public class BudgetManager {
         SaveGame g = game != null ? game.get() : null;
         String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
                 season) : null;
-        b.setFacilityLimit(Overdraft.limit(club, standing, rules.get(), level(g, from)));
+        b.setFacilityLimit(com.rndmodgames.futtoboru.engine.era.Consequences.creditEnded(g, club)
+                ? BigDecimal.ZERO // ASM-23b: a club in administration has lost its bank's facility
+                : Overdraft.limit(club, standing, rules.get(), level(g, from)));
         if (last != null) {
             b.setNearWarned(last.isNearWarned());
             b.setWarnedLevel(last.getWarnedLevel());
