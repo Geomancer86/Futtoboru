@@ -949,7 +949,9 @@ public class GameData {
         // NAT-02 (2.3): the dated slots in which a body may play friendlies or tour
         spec("national_window", "id", "str!", "body", "str", "confederation", "str", "from", "date!", "until", "date",
                 "kind", "enum:window_kind!", "months", "nums", "dates", "strs", "assembleDays", "int!",
-                "releaseDays", "int!", "maxMatches", "int", "confidence", "enum:data_confidence!",
+                "releaseDays", "int!", "maxMatches", "int",
+                // FIX-NATREV-B (NATREV-01): travel rule, days (0/absent = the placeholder default of AiWindows)
+                "gapNearDays", "int", "gapFarDays", "int", "freezeDays", "int", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // NAT-02 (2.5): the national job of a body from a day
         spec("national_posts", "id", "str!", "body", "str!", "from", "date!", "until", "date",

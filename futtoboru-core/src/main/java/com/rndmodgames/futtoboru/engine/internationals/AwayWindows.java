@@ -269,6 +269,27 @@ public final class AwayWindows {
         return w != null && (AiWindows.KIND_FRIENDLY.equals(w.kind()) || AiWindows.KIND_TOUR.equals(w.kind())) ? w : null;
     }
 
+    /**
+     * FIX-NATREV-B (NATREV-01): whether {@code country} plays a sourced match that is no friendly or tour (a
+     * championship, qualifier or finals match, from {@code international_match} or {@code tournament_fixture}) on a
+     * day of {@code from} to {@code to}, both included.
+     */
+    public boolean playsTournamentWithin(String country, LocalDate from, LocalDate to) {
+        for (Match m : matches) {
+            if ((country.equals(m.home()) || country.equals(m.away())) && !m.date().isBefore(from) && !m.date().isAfter(to)
+                    && !AiWindows.KIND_FRIENDLY.equals(m.kind()) && !AiWindows.KIND_TOUR.equals(m.kind())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** FIX-NATREV-B: the confederation of {@code country}'s side on {@code day} (its region), null when none is known. */
+    public String region(String country, LocalDate day) {
+        NationalData.Side side = national == null || country == null ? null : national.side(country);
+        return side == null || !side.existsOn(day) ? null : side.confederationOn(day);
+    }
+
     /** Every country that can have a window: those of a body and those with a national side. */
     public Set<String> windowCountries() {
         Set<String> out = new TreeSet<>(bodyCountry.values());
