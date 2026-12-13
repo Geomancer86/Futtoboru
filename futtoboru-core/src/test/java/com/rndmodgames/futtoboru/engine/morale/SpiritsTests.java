@@ -115,6 +115,8 @@ class SpiritsTests extends BaseTest {
 
     @Test
     void aWinLiftsTheEleven() {
+        // the start's wage cut (FIX-REV88-09c) leaves wages short of the ask, which is its own mover: isolate the win
+        preston.getPlayerContracts().forEach(c -> c.setIsActive(false));
         played(MONDAY.minusDays(2), 3, 0);
         Spirits.weekly(game, MONDAY);
         Player p = eleven.get(0);
