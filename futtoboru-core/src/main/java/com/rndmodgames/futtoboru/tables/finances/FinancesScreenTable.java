@@ -139,6 +139,10 @@ public class FinancesScreenTable extends VisTable {
                     + (wages.basisKey() != null ? " " + LanguageModLoader.getValue(wages.basisKey()) : ""));
             budget.setName(WAGE_BUDGET_NAME);
             page.add(budget).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
+            VisLabel keeping = WrapLabel.wrapped(wages.keepingLine(club)); // FIX-REV88-09b: words and stars
+            keeping.setName(WAGE_KEEPING_NAME);
+            keeping.setColor(UiTheme.color(wages.over() ? "state.negative" : "state.positive"));
+            page.add(keeping).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
             java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
                     com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
             if (transfers != null) {
@@ -886,6 +890,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** GP-11 card name; its lines are {@code finance-season-<id>}, the warning {@link #SEASON_WARNING} */
+    public static final String WAGE_KEEPING_NAME = "finance-wage-keeping";
     public static final String SEASON_CARD = "finance-season-forecast";
     public static final String SEASON_WARNING = "finance-season-warning";
     private static final java.util.Map<String, String[]> SEASON_KEYS = java.util.Map.of(
