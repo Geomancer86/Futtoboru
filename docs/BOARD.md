@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
+| FIX-RED-1213 (BenchEra/EraCodedFlag/SeasonWindowGuard red + Jenkins fast-tier limit), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC66-30 (tactics sheet era picker + identity presets), TAC66-26 (fluid interchange, from b3/TAC66-26), SPD-02 (data pytest under 20 min) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-RED-1213`, `ws/FIX-DATA-1213`, `ws/TAC66-30`, `ws/TAC66-26`, `ws/SPD-02` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
