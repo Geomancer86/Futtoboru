@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-SCO65-A (rework: stage the 1965 pack edits so a rebuild keeps them), FIX-SHEET-AUTO (an untouched team sheet is picked by the club's selector each match, player club = AI parity), FIX-REV88-09c (1888 committee wage budget basis: Preston £7 9s v bill £19 12s on day one; League clubs start near their means), REV-ENG65-L4 (review: a 1965-66 Fourth Division career (re-election, gates, staff, cups): bugs as cards), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-SCO65-A`, `ws/FIX-SHEET-AUTO`, `ws/FIX-REV88-09c`, `ws/REV-ENG65-L4`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-ARGMD-07 (1965 voice sets for penalty, big save, own goal, sending-off, toss, weather lines), FIX-SCO65-A (rework: stage the 1965 pack edits so a rebuild keeps them), FIX-SHEET-AUTO (an untouched team sheet is picked by the club's selector each match, player club = AI parity), FIX-REV88-09c (1888 committee wage budget basis: Preston £7 9s v bill £19 12s on day one; League clubs start near their means), REV-ENG65-L4 (review: a 1965-66 Fourth Division career (re-election, gates, staff, cups): bugs as cards), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARGMD-07`, `ws/FIX-SCO65-A`, `ws/FIX-SHEET-AUTO`, `ws/FIX-REV88-09c`, `ws/REV-ENG65-L4`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -171,7 +171,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-06 | 1967 Campeonato Sudamericano real fixtures/table/venues (Montevideo) as data; windows 18 Jan-2 Feb | research B3 |
 | NATARG-10 | capped.json links for 1965-66 Argentina point to "-1966" ids that do not exist (pack records are birth-year ids like luis-artime-1938): re-link each capped row to its pack record by sourced identity (source per link, never name+year guessing); restores the sourced-cap selection bonus | research+data B3 |
 | CAL-DRIFT | ECS goals: 1888-89 one seed 4.97 gpg v real 4.45 (high), Argentina 1965 Boca dump ECS 1.65 v instant 2.40 and band 2.0-2.6 (low) (CAL-25 had 4.41 over 4 seeds); FIX-FOULS65 warned 1896 stub 3.5 -> 5.8. Read the Long nightly (CAL-66 + E-20 bands) first; then a multi-seed check 1888/1896/1965 and tune only what is outside its band | M, Opus, after the nightly |
-| ARGMD-07 | 1965 voice sets still missing for penalty, save_big, goal_own, sent_off, toss, weather-flavour lines (FIX-ARGMD-A covered the rest) | S |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
