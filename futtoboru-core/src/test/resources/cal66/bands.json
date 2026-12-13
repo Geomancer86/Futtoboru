@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "notes": "TAC66-31 (CAL-66, D86): dated advisory bands per country, test data only (never read by game code, D17). A band is a season span (fromSeason..toSeason, start years) with goals per game (goalsLo..goalsHi) and home/draw shares in percent. confidence 'sourced' rows were computed from the real results csv named in source (docs/data) as mean +/- tolerance (0.30 goals, 5 points); 'placeholder' rows are unsourced targets (D30), listed for review, to be replaced by research. shapeExpect: the direction a shape played by both sides is expected to move goals per game against the era default (lower, higher, neutral); all placeholder until TACTICS research says otherwise.",
+  "bands": [
+    {"id": "england-1965", "country": "england", "fromSeason": 1965, "toSeason": 1965, "goalsLo": 2.85, "goalsHi": 3.45, "homeLo": 48, "homeHi": 58, "drawLo": 17, "drawHi": 27, "confidence": "sourced", "source": "docs/data/results_1965-66_first.csv: 462 games, 3.15 g/game, H/D/A 53.0/22.3/24.7"},
+    {"id": "england-1966-70", "country": "england", "fromSeason": 1966, "toSeason": 1970, "goalsLo": 2.6, "goalsHi": 3.1, "homeLo": 47, "homeHi": 57, "drawLo": 22, "drawHi": 30, "confidence": "placeholder", "source": "placeholder: drift from the 1965-66 figure toward the 1970s, unsourced"},
+    {"id": "england-1971-75", "country": "england", "fromSeason": 1971, "toSeason": 1975, "goalsLo": 2.35, "goalsHi": 2.85, "homeLo": 46, "homeHi": 56, "drawLo": 24, "drawHi": 32, "confidence": "placeholder", "source": "placeholder: the 1970s lower-scoring league, unsourced"},
+    {"id": "argentina-1965", "country": "argentina", "fromSeason": 1965, "toSeason": 1966, "goalsLo": 2.0, "goalsHi": 2.6, "homeLo": 35, "homeHi": 48, "drawLo": 28, "drawHi": 38, "confidence": "sourced", "source": "docs/data/results_1965_argentina.csv (305 games, 2.28, H/D/A 38.0/33.4/28.5) and results_1966_argentina.csv (380 games, 2.34, 42.9/34.2/22.9)"},
+    {"id": "argentina-1967-75", "country": "argentina", "fromSeason": 1967, "toSeason": 1975, "goalsLo": 2.0, "goalsHi": 2.6, "homeLo": 38, "homeHi": 52, "drawLo": 28, "drawHi": 38, "confidence": "placeholder", "source": "placeholder: held at the 1965-66 level, unsourced"}
+  ],
+  "shapeExpect": [
+    {"country": "england", "shape": "fourTwoFour", "fromSeason": 1965, "goals": "higher", "confidence": "placeholder"},
+    {"country": "england", "shape": "fourFourTwo", "fromSeason": 1965, "goals": "neutral", "confidence": "placeholder"},
+    {"country": "england", "shape": "fourThreeThree", "fromSeason": 1965, "goals": "neutral", "confidence": "placeholder"},
+    {"country": "england", "shape": "catenaccio", "fromSeason": 1965, "goals": "lower", "confidence": "placeholder"},
+    {"country": "argentina", "shape": "fourThreeThree", "fromSeason": 1965, "goals": "neutral", "confidence": "placeholder"},
+    {"country": "argentina", "shape": "catenaccio", "fromSeason": 1965, "goals": "lower", "confidence": "placeholder"},
+    {"country": "argentina", "shape": "liberoLine", "fromSeason": 1965, "goals": "lower", "confidence": "placeholder"}
+  ]
+}
