@@ -2400,21 +2400,57 @@ public final class MatchWatchView {
 
     /** MD-02g: the rows of the strip at the feed level, newest first, as {@link #rebuildLines} draws them. */
     static java.util.List<TickerRow> rows(Iterable<Printed> printed, MatchTickerText text) {
-        java.util.List<TickerRow> out = new java.util.ArrayList<>();
+        // FIX-FOULS65: oldest first, so each side's fouls are counted as they came; the rows are turned back at the end
+        java.util.List<Printed> order = new java.util.ArrayList<>();
         for (Printed p : printed) {
+            order.add(0, p);
+        }
+        int[] fouls = new int[Team.values().length];
+        java.util.List<TickerRow> out = new java.util.ArrayList<>();
+        for (int k = 0; k < order.size(); k++) {
+            Printed p = order.get(k);
+            if (p.event() != null && MatchTickerText.foulGiven(p.event()) && p.event().side() != null) {
+                MatchEvent e = p.event();
+                int n = ++fouls[e.side().ordinal()];
+                if (text.foldsFouls() && MatchTickerText.routineFoul(e, sentOffNext(order, k))) {
+                    if (n % MatchTickerText.FOUL_TALLY_EVERY == 0 && text.shows(e)) {
+                        out.add(0, new TickerRow(e.minute() + "'", null, text.foulTally(e.side(), n), "ticker.ink",
+                                false, -1L));
+                    }
+                    continue;
+                }
+            }
             if (p.voice() != null) {
                 if (showsVoice(text.level(), p.voice())) {
-                    out.add(new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
+                    out.add(0, new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
                             "ticker.ink", false, -1L));
                 }
             } else if (text.shows(p.event())) {
                 MatchEvent e = p.event();
-                out.add(new TickerRow(e.minute() + "'", null, text.line(e),
+                out.add(0, new TickerRow(e.minute() + "'", null, text.line(e),
                         e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink", MatchTickerText.emphasised(e),
                         e.type() == MatchEventType.GOAL ? e.tick() : -1L));
             }
         }
         return out;
+    }
+
+    /** FIX-FOULS65: the foul at {@code k} sent its offender off (a sending-off of him on the same tick follows it). */
+    private static boolean sentOffNext(java.util.List<Printed> order, int k) {
+        MatchEvent foul = order.get(k).event();
+        for (int j = k + 1; j < order.size(); j++) {
+            MatchEvent e = order.get(j).event();
+            if (e == null) {
+                continue;
+            }
+            if (e.tick() != foul.tick()) {
+                return false;
+            }
+            if (e.type() == MatchEventType.SENDING_OFF && e.actor() == foul.actor()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     // ---- F-12: stats at half-time and full time; MD-02e: at any moment ----------------------------------------------
