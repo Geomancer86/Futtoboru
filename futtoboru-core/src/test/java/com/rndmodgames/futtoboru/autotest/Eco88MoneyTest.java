@@ -30,7 +30,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * only seven of eleven home gates, no Cup tie yet) costs no League club more than {@link #APR_DEC_LOW} and the twelve
  * no more than {@link #APR_DEC_MEAN} on the average (the season to 30 April 1889 then ends in credit for all twelve).
  */
-@Tag("slow")
+@Tag("long")
 class Eco88MoneyTest extends BaseTest {
 
     /**
