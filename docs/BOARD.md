@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NAC67-E (Liga Cordobesa table row v played matches mismatch 13 Jun 1967; 1967 Reclasificatorio/Promocional as sourced instead of plain table moves), FIX-NAC67-D (NAC67-05/06/07/09/10/12: Argentine 1967 wording, papers, generated names, digest labels, new-game role line, Racing money), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-E`, `ws/FIX-NAC67-D`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| SHEET-ECS (player club worse than its AI self on ECS (Kilmarnock 1965, Racing 1967 20th with the 2nd-best XI); FILLER-FLAG), FIX-NAC67-E (Liga Cordobesa table row v played matches mismatch 13 Jun 1967; 1967 Reclasificatorio/Promocional as sourced instead of plain table moves), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/SHEET-ECS`, `ws/FIX-NAC67-E`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -171,7 +171,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-06 | 1967 Campeonato Sudamericano real fixtures/table/venues (Montevideo) as data; windows 18 Jan-2 Feb | research B3 |
 | NATARG-10 | capped.json links for 1965-66 Argentina point to "-1966" ids that do not exist (pack records are birth-year ids like luis-artime-1938): re-link each capped row to its pack record by sourced identity (source per link, never name+year guessing); restores the sourced-cap selection bonus | research+data B3 |
 | CAL-DRIFT | ECS goals (also: many ECS cup ties level after extra time -> 4-6 replays, FIX-L4-CUPS): 1888-89 one seed 4.97 gpg v real 4.45 (high), Argentina 1965 Boca dump ECS 1.65 v instant 2.40 and band 2.0-2.6 (low) (CAL-25 had 4.41 over 4 seeds); FIX-FOULS65 warned 1896 stub 3.5 -> 5.8. Read the Long nightly (CAL-66 + E-20 bands) first; then a multi-seed check 1888/1896/1965 and tune only what is outside its band | M, Opus, after the nightly |
-| SHEET-ECS | player club does worse than its AI self on ECS (Kilmarnock 1965 18th v 4.6th); plus FILLER-FLAG (generated clubs by note text -> data flag) | M Opus, WS (paused 13 Dec: CPU) |
 | REV-ASM | review authority politics in play: Argentina 1967 club board -> AFA executive -> presidency | M, WS (paused 13 Dec: CPU) |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
