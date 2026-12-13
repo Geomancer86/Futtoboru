@@ -25,7 +25,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 class FixArgmdATickerTests {
 
     private static final String[] OLD = { "custodian", "leather", "bundled", "ends are changed", "set the ball rolling",
-            "umpire" };
+            "umpire", "twelve-yard", "twelve yard", "own posts", "own goal", "leave the ground", "sent off the field",
+            "dismissed", "new law", "flung himself", "frozen turf", "mere bog", "wet leather", "sets the sun" };
     private static final String[] SURNAMES = { "Ross", "Mills-Roberts", "Goodall", "Dewhurst" };
 
     private static Club club(long id, String name) {
@@ -77,6 +78,16 @@ class FixArgmdATickerTests {
                     out.add(l);
                 }
             }
+            // FIX-ARGMD-07: the big save, the own goal, the sending-off, the toss and the three penalty endings
+            for (int[] x : new int[][] { { 0, 1 << 8 }, { 1, 1 } }) {
+                String l = c.line(ev(minute, x[0] == 0 ? MatchEventType.SAVE : MatchEventType.GOAL, Team.HOME, 1, 2, x[1]));
+                if (l != null) {
+                    out.add(l);
+                }
+            }
+            out.add(c.line(ev(minute, MatchEventType.SENDING_OFF, Team.HOME, 2, -1, 0)));
+            out.add(c.line(ev(minute, MatchEventType.TOSS, Team.HOME, -1, -1, minute % 2)));
+            out.add(c.line(ev(minute, MatchEventType.PENALTY, Team.HOME, 1, 2, minute % 3)));
             out.add(c.line(ev(minute, MatchEventType.KICK_OFF, Team.HOME, -1, -1, 1)));
             out.add(c.line(ev(minute + 45, MatchEventType.KICK_OFF, Team.AWAY, -1, -1, 1)));
         }
@@ -103,6 +114,39 @@ class FixArgmdATickerTests {
             }
             long old = lines(commentary(false, named)).stream().filter(FixArgmdATickerTests::oldWord).count();
             assertTrue(old > 0, "1888 keeps its period prose");
+        }
+    }
+
+    @Test
+    void theWeatherFlavourOfA1965MatchReadsInSixtiesEnglish() {
+        for (int surface : new int[] { 2, 3, 0 }) {
+            for (double wet : new double[] { 0.0, 0.9 }) {
+                Commentary c = commentary(true, false);
+                c.ground(surface, wet);
+                List<String> out = lines(c);
+                assertTrue(out.stream().anyMatch(l -> l.contains("pitch") || l.contains("wind") || l.contains("rain")
+                        || l.contains("mud") || l.contains("frost")), "a flavour line");
+                out.forEach(l -> assertFalse(oldWord(l) || l.startsWith("watch_cm_"), l));
+            }
+        }
+    }
+
+    @Test
+    void theFix07SetsKeepTheCountsOfTheSetsTheyStandFor() {
+        String[] tickers = { "save_big", "goal_own", "sent_off", "penalty_scored", "penalty_saved", "penalty_missed",
+                "toss_west", "toss_east" };
+        for (String t : tickers) {
+            assertEquals(count("watch_cm_" + t + "_"), count("watch_cm_" + t + "_md_"), t);
+        }
+        assertEquals(count("watch_cm_sent_off_named_"), count("watch_cm_sent_off_md_named_"));
+        for (String k : new String[] { "mud", "frost", "rain", "wind" }) {
+            assertEquals(count("watch_cm_flavour_" + k + "_"), count("watch_cm_flavour_md_" + k + "_"), k);
+        }
+        String[] reports = { "sent_off", "penalty_scored", "penalty_saved", "penalty_missed", "toss_wind_first",
+                "toss_wind_later", "toss_sun", "toss_slope", "weather_fine", "weather_rain", "weather_grey",
+                "weather_drizzle", "weather_wet", "weather_muddy", "weather_frozen" };
+        for (String r : reports) {
+            assertEquals(count("report_" + r + "_"), count("report_" + r + "_md_"), r);
         }
     }
 

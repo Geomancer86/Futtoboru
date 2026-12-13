@@ -267,6 +267,9 @@ public final class Commentary {
             return null;
         }
         String base = "watch_cm_flavour_" + kind + "_";
+        if (linesmen && neutral && variants("watch_cm_flavour_md_" + kind + "_") > 0) { // FIX-ARGMD-07
+            base = "watch_cm_flavour_md_" + kind + "_";
+        }
         int n = variants(base);
         if (n == 0) {
             return null;

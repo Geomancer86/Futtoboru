@@ -108,6 +108,22 @@ public final class MatchReport {
         MODERN.put("report_injury_off", 3);
         MODERN.put("report_injury_passenger", 2);
         MODERN.put("report_heavy_ball", 2);
+        // FIX-ARGMD-07
+        MODERN.put("report_sent_off", 2);
+        MODERN.put("report_penalty_scored", 2);
+        MODERN.put("report_penalty_saved", 2);
+        MODERN.put("report_penalty_missed", 2);
+        MODERN.put("report_toss_wind_first", 2);
+        MODERN.put("report_toss_wind_later", 2);
+        MODERN.put("report_toss_sun", 2);
+        MODERN.put("report_toss_slope", 2);
+        MODERN.put("report_weather_fine", 3);
+        MODERN.put("report_weather_rain", 3);
+        MODERN.put("report_weather_grey", 2);
+        MODERN.put("report_weather_drizzle", 2);
+        MODERN.put("report_weather_wet", 3);
+        MODERN.put("report_weather_muddy", 2);
+        MODERN.put("report_weather_frozen", 2);
         MODERN.put("report_half_goalless", 4);
         MODERN.put("report_half_level", 3);
         MODERN.put("report_half_lead", 4);
@@ -584,11 +600,14 @@ public final class MatchReport {
             String other = p.home() ? f.away() : f.home();
             String taker = p.taker() != null ? p.taker() : format("report_a_man_of", side);
             String group = "report_penalty_" + p.result().name().toLowerCase(java.util.Locale.ROOT);
-            return format(group + "_" + (1 + penaltyRandom.nextInt(VARIANTS.get(group))), side, taker, other);
+            int n = VARIANTS.get(group);
+            return format((modern && MODERN.containsKey(group) ? group + "_md" : group) + "_" + (1 + penaltyRandom.nextInt(n)),
+                    side, taker, other);
         }
 
         private String tossVariant(String group) {
-            return group + "_" + (1 + tossRandom.nextInt(VARIANTS.get(group)));
+            int n = VARIANTS.get(group);
+            return (modern && MODERN.containsKey(group) ? group + "_md" : group) + "_" + (1 + tossRandom.nextInt(n));
         }
 
         private String occasion() {
