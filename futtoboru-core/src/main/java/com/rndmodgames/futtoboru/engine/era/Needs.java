@@ -132,7 +132,7 @@ public final class Needs {
         List<Club> clubs = new ArrayList<>();
         Blocs.seatLeagues(game, country);
         for (Club c : game.getAllClubs()) {
-            if (c != null && c.getId() != null && c.getCurrentLeague() != null && c.getCurrentLeague().getLevel() != null
+            if (c != null && c.getId() != null && c.getCurrentLeague() != null
                     && c.getCountry() != null && country.equals(c.getCountry().getDataId())) {
                 clubs.add(c);
             }
@@ -146,7 +146,7 @@ public final class Needs {
         for (Club c : clubs) {
             double mood = c.getSupporters() == null ? 0.5 : c.getSupporters().getMood() / 100.0;
             boolean debt = c.getClubBalance() != null && c.getClubBalance().signum() < 0;
-            out.put(c.getId(), ofClub(new Situation(c.getCurrentLeague().getLevel(), table.getOrDefault(c.getId(), 0.5),
+            out.put(c.getId(), ofClub(new Situation(com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, c.getCurrentLeague()), table.getOrDefault(c.getId(), 0.5),
                     poor.get(c.getId()), debt, small.get(c.getId()), clamp(mood), regions.contains(c.getId()))));
         }
         return out;

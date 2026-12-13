@@ -94,6 +94,11 @@ public final class Mandate {
         return new Table(start, step, spread, ds);
     }
 
+    /** a mandate as words + stars ("Firm (4 stars)", D46) */
+    public static String words(int stars) {
+        return PerceptionStars.withText(LanguageModLoader.getValue(levelKey(stars)), PerceptionStars.whole(stars));
+    }
+
     /** the language key of a mandate's words for 1-5 stars */
     public static String levelKey(int stars) {
         return "mandate_level_" + stars;
@@ -233,7 +238,7 @@ public final class Mandate {
         } else if (j.stars() >= 4) {
             text.append("\n").append(LanguageModLoader.getValue("mandate_board_content"));
         }
-        text.append("\n").append(LanguageModLoader.format("mandate_now", LanguageModLoader.getValue(j.levelKey())));
+        text.append("\n").append(LanguageModLoader.format("mandate_now", words(j.stars())));
         Message m = Presidency.letter(Presidency.MSG_MANDATE, body.id(),
                 LanguageModLoader.format(j.serves() ? "mandate_title_serves" : "mandate_title_strays", body.name()),
                 text.toString(), j.decision(), today);
