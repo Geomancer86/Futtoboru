@@ -25,7 +25,10 @@ public final class BtLeaves {
     public static final List<String> ACTIONS = List.of("take", "goToBall", "kick", "cornerTo", "crossTo",
             "holdPosition", "keeperStand", "penaltyStand", "release", "releaseNow", "bounce", "holdShape",
             // TAC66-12: a ground pass to a named position (the short corner), a throw-in to one (the long throw)
-            "passTo", "throwTo");
+            "passTo", "throwTo",
+            // TAC66-27: the planned run from a start spot to the man's named position as the corner is struck, and a
+            // defender taking an attacker in the goalmouth goal-side (the man-for-man corner set-up)
+            "attackRun", "markMan");
 
     public static final int C_RESTART_READY = 0, C_PENALTIES = 1, C_HANDS_OWN_HALF = 2, C_CHARGE_PROTECTED = 3,
             C_DIRECT_FREE_KICK = 4, C_MATE_FREE = 5, C_ZONE = 6, C_GOAL_DIRECT = 7, C_IS_KEEPER = 8,
@@ -34,13 +37,13 @@ public final class BtLeaves {
     public static final int A_TAKE = A0, A_GO_TO_BALL = A0 + 1, A_KICK = A0 + 2, A_CORNER_TO = A0 + 3,
             A_CROSS_TO = A0 + 4, A_HOLD_POSITION = A0 + 5, A_KEEPER_STAND = A0 + 6, A_PENALTY_STAND = A0 + 7,
             A_RELEASE = A0 + 8, A_RELEASE_NOW = A0 + 9, A_BOUNCE = A0 + 10, A_HOLD_SHAPE = A0 + 11,
-            A_PASS_TO = A0 + 12, A_THROW_TO = A0 + 13;
+            A_PASS_TO = A0 + 12, A_THROW_TO = A0 + 13, A_ATTACK_RUN = A0 + 14, A_MARK_MAN = A0 + 15;
 
     /** Argument kind of each leaf id. */
     private static final int[] ARG = {ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_POSITION, ARG_ZONE,
             ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_COUNT,
             ARG_ROUTINE, ARG_NONE, ARG_AIM, ARG_POSITION, ARG_POSITION, ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE,
-            ARG_NONE, ARG_NONE, ARG_NONE, ARG_POSITION, ARG_POSITION};
+            ARG_NONE, ARG_NONE, ARG_NONE, ARG_POSITION, ARG_POSITION, ARG_NONE, ARG_NONE};
 
     /** {@code zone:} where a free kick is, in the kicking side's frame. */
     public static final List<String> ZONES = List.of("near", "mid", "own");
@@ -56,11 +59,28 @@ public final class BtLeaves {
      * TAC66-12: the set-piece routines a tree's {@code when.routine} may name, per restart (the catalogue's step ids of
      * {@code corners}, {@code freeKicks}, {@code throwIns}); a tactic's routine knob is the index + 1 (0: base tree).
      */
-    public static final List<String> CORNER_ROUTINES = List.of("nearPost", "farPost", "short");
+    public static final List<String> CORNER_ROUTINES = List.of("nearPost", "farPost", "short", "edge");
     public static final List<String> FREE_KICK_ROUTINES = List.of("shoot", "cross", "workIt");
     public static final List<String> THROW_ROUTINES = List.of("long");
-    /** The most routines any restart has. */
-    public static final int MAX_ROUTINES = 3;
+    /**
+     * TAC66-27: the set-ups a defending side's corner tree may name ({@code when.routine} on the {@code against}
+     * side; the catalogue's step ids of {@code cornerDefence}); a tactic's cornerDefence knob is the index + 1.
+     */
+    public static final List<String> CORNER_DEFENCES = List.of("zonal", "man");
+    /** The most routines any restart has (TAC66-27: the edge-of-the-box corner is the fourth). */
+    public static final int MAX_ROUTINES = 4;
+
+    /**
+     * TAC66-27: the routines a tree of restart {@code restart} on {@code side} ({@link BtTree#SIDE_FOR} or
+     * {@code SIDE_AGAINST}) may name; empty for none.
+     */
+    public static List<String> routines(int restart, int side) {
+        if (side == BtTree.SIDE_FOR) {
+            return routines(restart);
+        }
+        return restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK.ordinal()
+                ? CORNER_DEFENCES : List.of();
+    }
 
     /** TAC66-12: the routines of a restart ({@code RestartType} ordinal); empty for one without routines. */
     public static List<String> routines(int restart) {

@@ -56,8 +56,8 @@ public final class BtCompiler {
             throw err("a tree needs an `id`");
         }
         for (JsonValue k = root.child; k != null; k = k.next) {
-            if (!List.of("id", "when", "taker", "positions", "assign", "taker_tree", "others_tree", "confidence",
-                    "sources", "notes").contains(k.name)) {
+            if (!List.of("id", "when", "taker", "positions", "assign", "runs", "taker_tree", "others_tree",
+                    "confidence", "sources", "notes").contains(k.name)) {
                 throw err("unknown field `" + k.name + "`");
             }
         }
@@ -92,9 +92,9 @@ public final class BtCompiler {
             }
             String rt = when.getString("routine", null);
             if (rt != null) {
-                List<String> allowed = BtLeaves.routines(restart);
-                if (side != BtTree.SIDE_FOR || !allowed.contains(rt)) {
-                    throw err("`when.routine` `" + rt + "` must be one of " + allowed + " on the restart side");
+                List<String> allowed = BtLeaves.routines(restart, side); // TAC66-27: the defending side's set-ups too
+                if (!allowed.contains(rt)) {
+                    throw err("`when.routine` `" + rt + "` must be one of " + allowed + " on this side");
                 }
                 routine = allowed.indexOf(rt) + 1;
             }
@@ -152,6 +152,23 @@ public final class BtCompiler {
                 throw err("assign names unknown position `" + a.name + "`");
             }
         }
+        // TAC66-27: a named position's planned run starts here ([out, across], as the positions)
+        double[] runOut = new double[out.length];
+        double[] runAcross = new double[out.length];
+        java.util.Arrays.fill(runOut, Double.NaN);
+        java.util.Arrays.fill(runAcross, Double.NaN);
+        JsonValue rs = root.get("runs");
+        for (JsonValue p = rs == null ? null : rs.child; p != null; p = p.next) {
+            int q = names.indexOf(p.name);
+            if (q < 0) {
+                throw err("runs names unknown position `" + p.name + "`");
+            }
+            if (!p.isArray() || p.size != 2) {
+                throw err("run `" + p.name + "` must be [out, across]");
+            }
+            runOut[q] = number(p.get(0), 0, 60, "runs." + p.name + "[0]");
+            runAcross[q] = number(p.get(1), -45, 45, "runs." + p.name + "[1]");
+        }
         JsonValue tt = root.get("taker_tree");
         JsonValue ot = root.get("others_tree");
         if (tt == null && ot == null) {
@@ -174,7 +191,7 @@ public final class BtCompiler {
         }
         return new BtTree(id, restart, side, takerRating, pool, nearM, names, out, across, assign, k, ints(parent),
                 first, count, ints(nth), ints(leaf), ints(arg), doubles(num), doubles(num2), ints(flat), takerRoot,
-                othersRoot, routine);
+                othersRoot, routine, runOut, runAcross);
     }
 
     private int node(JsonValue v, int par, int index) {

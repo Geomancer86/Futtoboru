@@ -64,7 +64,8 @@
     "cornerRoutine",
     "freeKickRoutine",
     "throwRoutine",
-    "trapStep"
+    "trapStep",
+    "cornerDefence"
   ],
   "groups": [
     {
@@ -1841,6 +1842,103 @@
           "ecs": {
             "knobs": {
               "cornerRoutine": 3
+            }
+          }
+        },
+        {
+          "id": "edge",
+          "labelKey": "tac_step_corners_edge",
+          "doesKey": "tac_does_corners_edge",
+          "counterKey": "tac_counter_corners_edge",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_corners_edge",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/corner_for_edge); effect: PlannedSetPiecesTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerRoutine": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cornerDefence",
+      "group": "goalmouth",
+      "labelKey": "tac_set_cornerdefence",
+      "default": "asUsual",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asUsual",
+          "labelKey": "tac_step_cornerdefence_asusual",
+          "doesKey": "tac_does_cornerdefence_asusual",
+          "counterKey": "tac_counter_cornerdefence_asusual",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-27: the neutral first step: today's play, no knob (a man on each post, the rest at their places).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "zonal",
+          "labelKey": "tac_step_cornerdefence_zonal",
+          "doesKey": "tac_does_cornerdefence_zonal",
+          "counterKey": "tac_counter_cornerdefence_zonal",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_cornerdefence_zonal",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_zonal); effect: PlannedSetPiecesTest.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.01,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerDefence": 1
+            }
+          }
+        },
+        {
+          "id": "man",
+          "labelKey": "tac_step_cornerdefence_man",
+          "doesKey": "tac_does_cornerdefence_man",
+          "counterKey": "tac_counter_cornerdefence_man",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_cornerdefence_man",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_man); effect: PlannedSetPiecesTest.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.01,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerDefence": 2
             }
           }
         }

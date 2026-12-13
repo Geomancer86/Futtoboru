@@ -6099,7 +6099,8 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, f"unknown group `{s.get('group')}`")
         text_key(s.get("labelKey"), w, "labelKey")
         st = s.get("steps")
-        most = 10 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations (TAC66-22: ten)
+        # TAC-03: the shapes are a list of formations (TAC66-22: ten); TAC66-27: the corner routines are a list too
+        most = 10 if sid == "shape" else 5 if sid == "corners" else 4
         if not isinstance(st, list) or not 2 <= len(st) <= most:
             rep.error(w, f"`steps` must list 2 to {most} steps")
             st = st if isinstance(st, list) else []
@@ -6947,10 +6948,13 @@ TREE_ACTIONS = {"take": ["kickOff", "throwIn"], "goToBall": None,
                 "kick": ["goalKick", "shot", "clear", "cross", "pass", "penalty"], "cornerTo": "position",
                 "crossTo": "position", "holdPosition": None, "keeperStand": None, "penaltyStand": None,
                 "release": None, "releaseNow": None, "bounce": None, "holdShape": None,
-                "passTo": "position", "throwTo": "position"}  # TAC66-12
+                "passTo": "position", "throwTo": "position",  # TAC66-12
+                "attackRun": None, "markMan": None}  # TAC66-27
 # TAC66-12: the set-piece routines a restart side's tree may play (`when.routine`; BtLeaves.java *_ROUTINES)
-TREE_ROUTINES = {"CORNER_KICK": ["nearPost", "farPost", "short"], "FREE_KICK": ["shoot", "cross", "workIt"],
+TREE_ROUTINES = {"CORNER_KICK": ["nearPost", "farPost", "short", "edge"], "FREE_KICK": ["shoot", "cross", "workIt"],
                  "THROW_IN": ["long"]}
+# TAC66-27: the set-ups a defending side's tree may play (`when.routine` on `against`; BtLeaves.CORNER_DEFENCES)
+TREE_DEFENCES = {"CORNER_KICK": ["zonal", "man"]}
 TREE_RATINGS = {"kicking", "technique", "heading", "handling", "dribbling", "tackling", "concentration", "jumping",
                 "courage", "determination", "leadership", "perception", "positioning", "teamwork", "longShots",
                 "trickShots", "oneTwos", "freeKicks", "cornerKicks", "penaltyKicks", "throwIns", "marking",
@@ -6967,7 +6971,7 @@ def check_engine_tree(data, where: str, rep: Report, file_id: str, slots: dict):
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("id", "when", "taker", "positions", "assign", "taker_tree", "others_tree", "confidence",
+        if k not in ("id", "when", "taker", "positions", "assign", "runs", "taker_tree", "others_tree", "confidence",
                      "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     if data.get("id") != file_id:
@@ -6995,9 +6999,9 @@ def check_engine_tree(data, where: str, rep: Report, file_id: str, slots: dict):
         moment = (when.get("restart"), side)
         routine = when.get("routine")
         if routine is not None:
-            allowed = TREE_ROUTINES.get(when.get("restart"), [])
-            if side != "for" or routine not in allowed:
-                rep.error(where, f"`when.routine` `{routine}` must be one of {allowed} on the restart side")
+            allowed = (TREE_ROUTINES if side == "for" else TREE_DEFENCES).get(when.get("restart"), [])
+            if routine not in allowed:
+                rep.error(where, f"`when.routine` `{routine}` must be one of {allowed} on this side")
             moment = (when.get("restart"), side, routine)
     for k in when:
         if k not in ("keeper", "restart", "side", "routine"):
@@ -7046,6 +7050,18 @@ def check_engine_tree(data, where: str, rep: Report, file_id: str, slots: dict):
     for name in assign:
         if name not in positions:
             rep.error(where, f"assign names unknown position `{name}`")
+    runs = data.get("runs", {})  # TAC66-27: where a named position's planned run starts
+    if not isinstance(runs, dict):
+        rep.error(where, "`runs` must map position names to [out, across]")
+        runs = {}
+    for name, xy in runs.items():
+        if name not in positions:
+            rep.error(where, f"runs names unknown position `{name}`")
+        if not isinstance(xy, list) or len(xy) != 2:
+            rep.error(where, f"run `{name}` must be [out, across]")
+            continue
+        num(xy[0], 0, 60, f"runs.{name}[0]")
+        num(xy[1], -45, 45, f"runs.{name}[1]")
 
     def leaf(text, cond: bool, w: str):
         if not isinstance(text, str):

@@ -208,6 +208,38 @@ class AiModernTests {
         return AiTactics.choose(null, club, opponent, day, TeamSheets.available(club), null, null);
     }
 
+    /**
+     * TAC66-27 (AI parity): AI clubs plan their corners on the modern sheet: most pick a routine and a set-up, a side
+     * with a great header goes to the near post, the same club and season always pick the same, and an 1890 sheet
+     * never gets either.
+     */
+    @Test
+    void anAiClubPlansItsCornersFromItsMenOnlyOnTheModernSheet() {
+        int routines = 0, setUps = 0;
+        for (int i = 0; i < 40; i++) {
+            Tactic t = played(club(900 + i, "corners-" + i, "england", null), null, D1966);
+            routines += t.getStep("corners") != null ? 1 : 0;
+            setUps += t.getStep("cornerDefence") != null ? 1 : 0;
+        }
+        assertTrue(routines > 20 && routines < 40, "most plan a corner routine, some leave it to the taker: " + routines);
+        assertTrue(setUps > 20 && setUps < 40, "most pick a corner set-up: " + setUps);
+
+        String step = null;
+        for (int i = 0; i < 10 && step == null; i++) { // a club the plain draw leaves alone has no routine at all
+            Club c = club(991 + i, "corners-header-" + i, "england", null);
+            Player p = man(c, Position.STRIKER, 12f);
+            p.setHeading(22f);
+            step = played(c, null, D1966).getStep("corners");
+        }
+        assertEquals("nearPost", step, "a great header: the near-post flick");
+        assertEquals(played(club(950, "same-corners", "england", null), null, D1966).getStep("corners"),
+                played(club(951, "same-corners", "england", null), null, D1966).getStep("corners"));
+
+        Tactic old = played(club(960, "corners-1890", "england", null), null, D1890);
+        assertNull(old.getStep("corners"));
+        assertNull(old.getStep("cornerDefence"));
+    }
+
     private static Player man(Club club, Position position) {
         return man(club, position, 12f);
     }

@@ -170,6 +170,8 @@ public final class AiModern {
             case "marking" -> p.getMarking();
             case "speed" -> p.getSpeed();
             case "dribbling" -> p.getDribbling();
+            case "jumping" -> p.getJumping(); // TAC66-27
+            case "longShots" -> p.getLongShots(); // TAC66-27
             default -> null;
         };
     }
@@ -285,6 +287,81 @@ public final class AiModern {
             }
         }
         return top != null && second >= 0 && topValue - second >= AiLeanings.loadDefault().clearMargin() ? top : null;
+    }
+
+    /** TAC66-27 (placeholder D30): the chance an AI club leaves a set-piece setting to the taker or as usual. */
+    static final double SET_PIECE_PLAIN = 0.25;
+    /**
+     * TAC66-27: the corner routines an AI club weighs and the men's skills each wants of its best man (the catalogue's
+     * step ids of {@code corners}): the near-post flick wants a header, the far post a header who jumps, the edge of
+     * the box a shot, the short corner a passer who dribbles.
+     */
+    private static final String[][] CORNER_WANTS = { {"nearPost", "heading"}, {"farPost", "heading", "jumping"},
+            {"edge", "longShots"}, {"short", "passing", "dribbling"} };
+
+    /**
+     * TAC66-27 (AI parity): the planned set pieces of an AI club on the modern sheet, for the settings the identity and
+     * the trait left alone: the corner routine whose man it has (the routine whose wanted skills the best man of the
+     * sheet has highest), and the corner set-up (man for man when its outfielders mark better than they head, else
+     * zonal); each left plain on a seeded draw (club, season, setting). Steps the season or country has not opened are
+     * left out. @return the routine picked, or null
+     */
+    static String setPieces(Club club, Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season,
+            String country) {
+        if (!TacticEra.modernSheet(season, country)) {
+            return null;
+        }
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        List<Player> men = new ArrayList<>();
+        for (int slot = 1; slot < TeamShape.SLOTS; slot++) {
+            Long id = sheet.getPlayerId(slot);
+            Player p = id != null ? squad.get(id) : null;
+            if (p != null) {
+                men.add(p);
+            }
+        }
+        if (men.isEmpty()) {
+            return null;
+        }
+        String picked = null;
+        if (open(catalogue, played, "corners") && draw(club, season, "corners") >= SET_PIECE_PLAIN) {
+            double best = -1;
+            for (String[] want : CORNER_WANTS) {
+                List<String> skills = List.of(want).subList(1, want.length);
+                double top = -1;
+                for (Player p : men) {
+                    top = Math.max(top, skill(p, skills));
+                }
+                if (top > best + 1e-9 && catalogue.setting("corners").step(want[0]) != null
+                        && catalogue.setting("corners").step(want[0]).allowedIn(season, country)) {
+                    best = top;
+                    picked = want[0];
+                }
+            }
+            if (picked != null) {
+                played.setStep("corners", picked);
+            }
+        }
+        if (open(catalogue, played, "cornerDefence")
+                && draw(club, season, "cornerDefence") >= SET_PIECE_PLAIN) {
+            double marking = 0;
+            double heading = 0;
+            for (Player p : men) {
+                marking += skill(p, List.of("marking"));
+                heading += skill(p, List.of("heading"));
+            }
+            String setUp = marking >= heading ? "man" : "zonal";
+            TacticCatalogue.Step step = catalogue.setting("cornerDefence").step(setUp);
+            if (step != null && step.allowedIn(season, country)) {
+                played.setStep("cornerDefence", setUp);
+            }
+        }
+        return picked;
+    }
+
+    /** TAC66-27: the setting exists and nobody has set it yet (each step's own gate is read when it is picked). */
+    private static boolean open(TacticCatalogue catalogue, Tactic played, String id) {
+        return catalogue.setting(id) != null && played.getStep(id) == null;
     }
 
     private static double draw(Club club, int season, String what) {
