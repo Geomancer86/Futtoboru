@@ -696,10 +696,10 @@ public class MatchSimulator {
         if (ground == null || ground.getCapacity() == null) {
             return 0;
         }
-        return gateFor(ground.getCapacity(), 0.5,
+        return com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, match, gateFor(ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
                 com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)
-                * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match); // ARGMD-06
+                * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match)); // ARGMD-06, L4-07
     }
 
     /**
@@ -711,10 +711,11 @@ public class MatchSimulator {
         RandomSource gate = root.fork("gate:" + p.matchKey);
         Stadium ground = groundOf(p.match, p.homeClub, p.neutral);
         if (ground != null && ground.getCapacity() != null) {
-            return gateFor(ground.getCapacity(), gate.nextDouble(),
+            return com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, p.match,
+                    gateFor(ground.getCapacity(), gate.nextDouble(),
                     com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, p.match), // ALL-01e
                     com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match) // WEATHER-01
-                    * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, p.match), p.match); // ARGMD-06
+                    * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, p.match), p.match)); // ARGMD-06, L4-07
         }
         return 1000 + gate.nextInt(4000); // default attendance if no stadium data
     }

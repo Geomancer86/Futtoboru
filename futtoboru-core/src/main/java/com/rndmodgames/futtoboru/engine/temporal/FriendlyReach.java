@@ -45,6 +45,9 @@ public final class FriendlyReach {
         if (a == null || b == null || a == b) {
             return true;
         }
+        if (isFiller(a) || isFiller(b)) {
+            return false; // FIX-L4-MISC: a generated cup-qualifier name is no club to write to
+        }
         if (!countriesWithinReach(countryOf(a), countryOf(b))) {
             return false;
         }
@@ -73,6 +76,25 @@ public final class FriendlyReach {
         com.rndmodgames.futtoboru.engine.season.RegionalLeagues.Division d = com.rndmodgames.futtoboru.engine.season.RegionalLeagues
                 .divisionOf(data, league.getDataId());
         return d == null ? null : d.body();
+    }
+
+    /** the note a start pack's generated cup-qualifying entrant carries (build_start_pack.py, FA-QUAL65) */
+    static final String FILLER_NOTE = "a generated";
+
+    /**
+     * FIX-L4-MISC (L4-08): true for a generated filler club (a cup-qualifying entrant the sources do not name): friendlies
+     * come from real clubs in the data, never from these. False when the club or its record is unknown.
+     */
+    public static boolean isFiller(Club c) {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .loadedOrNull();
+        if (c == null || c.getDataId() == null || db == null || db.getGameData() == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.system.data.DataRecord r = db.getGameData()
+                .get(com.rndmodgames.futtoboru.system.data.GameData.CLUB, c.getDataId());
+        String notes = r == null ? null : r.str("notes");
+        return notes != null && notes.startsWith("FA-QUAL65: " + FILLER_NOTE);
     }
 
     /** SCO65-04 (placeholder, D30): the share of foreign-but-in-reach pairings an AI club's friendly search accepts, per day */
