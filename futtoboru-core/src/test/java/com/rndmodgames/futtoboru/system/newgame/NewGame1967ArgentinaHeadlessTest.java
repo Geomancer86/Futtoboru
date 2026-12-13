@@ -33,7 +33,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * day, every match day played, to the club's first competitive match (no bot season), once on the instant result and
  * once (same seed) on the ECS engine. Each plays a match with a valid score and the table counts it.
  */
-@Tag("slow")
+@Tag("long")
 class NewGame1967ArgentinaHeadlessTest extends BaseTest {
 
     private static final long SEED = 1967L;
