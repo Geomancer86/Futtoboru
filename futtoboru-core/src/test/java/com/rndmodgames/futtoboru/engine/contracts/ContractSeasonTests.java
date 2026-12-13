@@ -164,7 +164,9 @@ class ContractSeasonTests extends BaseTest {
         BigDecimal means = StartingTerms.meansOf(game, stoke, 1889);
         assertNotNull(means, "Stoke is a League club with a ground");
         BigDecimal bill = ContractTerms.wageBill(stoke, false);
-        assertTrue(bill.compareTo(means.add(new BigDecimal("2"))) <= 0, "Stoke 1889-90 bill " + bill + ", means " + means);
+        // ECO88-01 re-pin (+2 -> +2.5): the means now reckon the crowd the sale brings (59% of the 5,000 ground, not
+        // 75%), 8.79 a week; the renewals at the least wage keep Stoke's minimum squad at 10.90
+        assertTrue(bill.compareTo(means.add(new BigDecimal("2.5"))) <= 0, "Stoke 1889-90 bill " + bill + ", means " + means);
     }
 
     private static void roundTrip(SaveGame game) {

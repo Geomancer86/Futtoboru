@@ -316,8 +316,13 @@ public class MatchScheduler {
                 
                 // Sell tickets: if range is valid, use random; otherwise sell what's available
                 if (minPerDay < maxPerDay) {
-                    randomTickets = Futtoboru.randomOf(game).fork("tickets:" + scheduled.getId() + ":" + currentDate.toLocalDate())
-                            .nextInt(minPerDay, maxPerDay + 1); // +1 because nextInt is exclusive
+                    // ECO88-01 (D31): the day's draw is a share of the day's range, so a crowd factor a shade higher
+                    // sells a shade more. Before it nextInt(min, max + 1) mapped the same draw to an unrelated count
+                    // when the range moved by one ticket: a friendly's result on another engine moved the supporters'
+                    // mood by 0.2% and Preston's 8 Sep 1888 gate from 101 to 117 pounds
+                    double share = Futtoboru.randomOf(game).fork("tickets:" + scheduled.getId() + ":" + currentDate.toLocalDate())
+                            .nextDouble();
+                    randomTickets = Math.min(maxPerDay, minPerDay + (int) (share * (maxPerDay - minPerDay + 1)));
                 } else {
                     // min equals max, sell that amount
                     randomTickets = maxPerDay;
