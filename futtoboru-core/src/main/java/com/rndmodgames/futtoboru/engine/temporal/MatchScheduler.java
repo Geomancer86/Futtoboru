@@ -233,6 +233,11 @@ public class MatchScheduler {
                 if (most > 0) {
                     maxTickets = Math.min(maxTickets, most - currentAttendance);
                 }
+                int leagueAverage = com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.cap(game.getCurrentGame(),
+                        scheduled); // FIX-L4-MISC (L4-07): never above the host's League average
+                if (leagueAverage > 0) {
+                    maxTickets = Math.min(maxTickets, leagueAverage - currentAttendance);
+                }
             }
 
             // CRITICAL FIX: Add null checks to prevent NullPointerException

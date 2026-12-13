@@ -41,6 +41,37 @@ public final class FriendlyDraw {
         return opponent(game, home, away) * season(home, match);
     }
 
+    /**
+     * FIX-L4-MISC (L4-07): the most a friendly of {@code match} may draw: the host's average attendance at its own League
+     * matches played so far (a friendly never out-draws the League); 0 when the host has none on the books (no cap).
+     */
+    public static int cap(SaveGame game, Match match) {
+        if (game == null || match == null || !FriendlyArranger.isFriendly(match) || match.getHomeClubId() == null) {
+            return 0;
+        }
+        Club home = game.getClubById(match.getHomeClubId());
+        if (home == null) {
+            return 0;
+        }
+        long sum = 0;
+        int n = 0;
+        for (Match m : home.getPlayedMatches()) {
+            if (m != null && m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
+                    && home.getId() != null && home.getId().equals(m.getHomeClubId()) && m.getAttendance() != null
+                    && m.getAttendance() > 0) {
+                sum += m.getAttendance();
+                n++;
+            }
+        }
+        return n == 0 ? 0 : (int) (sum / n);
+    }
+
+    /** {@code gate} held to {@link #cap}: unchanged when there is no cap */
+    public static int capped(SaveGame game, Match match, int gate) {
+        int cap = cap(game, match);
+        return cap > 0 ? Math.min(gate, cap) : gate;
+    }
+
     /** the share of the crowd the visitor's division takes: 1.0 at the host's level or above */
     static double opponent(SaveGame game, Club home, Club away) {
         League mine = Leagues.of(game, home);

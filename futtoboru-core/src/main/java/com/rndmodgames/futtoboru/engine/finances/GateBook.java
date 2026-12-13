@@ -106,6 +106,10 @@ public final class GateBook {
         if (friendly && economy.getFriendlyCrowdMax() > 0) {
             ceiling = Math.min(ceiling, economy.getFriendlyCrowdMax());
         }
+        int leagueAverage = friendly ? FriendlyDraw.cap(game, match) : 0; // FIX-L4-MISC: never above the League's average
+        if (leagueAverage > 0) {
+            ceiling = Math.min(ceiling, leagueAverage);
+        }
         maxPerDay = Math.max(1, Math.min(maxPerDay, ceiling));
         minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
         long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));

@@ -517,7 +517,7 @@ public class FriendlyArranger {
         RandomSource random = Futtoboru.randomOf(app).fork("ai-friendlies:" + day);
         List<Club> seekers = new ArrayList<>();
         for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(g)) {
-            if (club.getId() == null
+            if (club.getId() == null || FriendlyReach.isFiller(club) // FIX-L4-MISC: real clubs only
                     || com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCloseSeason(club, day) // REV3-03: its own country's
                     || (player != null && club.getId().equals(player.getId()) && !playerDelegates)
                     || club.getStadium() == null || club.getStadium().getCapacity() == null
