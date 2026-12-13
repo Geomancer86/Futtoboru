@@ -101,7 +101,7 @@ public final class NationalUx {
             return id;
         }
         java.time.LocalDate on = day != null ? day : c.from() > 0 && c.from() == c.until()
-                ? java.time.LocalDate.of(c.from(), 6, 30) : null;
+                ? java.time.LocalDate.of(c.from(), 6, 30) : null; // SEASON-WINDOW-OK: mid-year of a one-year edition
         return c.nameOn(on);
     }
 }

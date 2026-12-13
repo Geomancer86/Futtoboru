@@ -38,9 +38,12 @@ class ConfederationWindowTests extends BaseTest {
     private static final String SIDES = "[" + side("side-england", "england", "testconf") + ","
             + side("side-sweden", "sweden", "testconf") + "," + side("side-belgium", "belgium", "testconf") + "]";
 
-    /** England's own row: May only. The confederation's default: October only. */
+    /**
+     * England's own row: May only, six matches (NATARG-08: fewer than {@link AwayWindows#MIN_OWN_MATCHES} a year is a
+     * sparse year the confederation fills). The confederation's default: October only.
+     */
     private static final String WINDOWS = "[{\"id\": \"win-fa-may\", \"body\": \"football-association\","
-            + " \"from\": \"1888-09-01\", \"kind\": \"friendly\", \"months\": [5], \"maxMatches\": 2, \"assembleDays\": 0,"
+            + " \"from\": \"1888-09-01\", \"kind\": \"friendly\", \"months\": [5], \"maxMatches\": 6, \"assembleDays\": 0,"
             + " \"releaseDays\": 0, " + SRC + "},"
             + " {\"id\": \"win-conf-test\", \"confederation\": \"testconf\", \"from\": \"1900-01-01\","
             + " \"kind\": \"friendly\", \"months\": [10], \"maxMatches\": 2, \"assembleDays\": 2, \"releaseDays\": 1, "
