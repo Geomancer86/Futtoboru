@@ -89,6 +89,10 @@ public final class PressLetters {
         return PressRelations.BLAME_REFEREE.equals(s) ? PressRelations.LETTER_EDITOR : s;
     }
 
+    /** NAC67-05: the weekday words, Monday first (the letter names the day of the match the club lost) */
+    private static final String[] WEEKDAYS = { "report_weekday_1", "report_weekday_2", "report_weekday_3",
+            "report_weekday_4", "report_weekday_5", "report_weekday_6", "report_weekday_7" };
+
     static Message write(Club club, Press.Paper paper, LocalDateTime now, PressRules rules, MessageManager messages) {
         PressBook book = club.getCommittee().press();
         Message m = new Message();
@@ -98,7 +102,7 @@ public final class PressLetters {
         m.setTitle(LanguageModLoader.format("press_reporter_title", paper.name(),
                 com.rndmodgames.localization.GameFormat.mediumDate(now.toLocalDate()), paper.inText()));
         m.setPlainTextMessage(LanguageModLoader.format("press_reporter_body", paper.name(), club.getName(),
-                paper.inText()) + "\n"
+                paper.inText(), LanguageModLoader.getValue(WEEKDAYS[now.minusDays(1).getDayOfWeek().getValue() - 1])) + "\n"
                 + LanguageModLoader.getValue(PressRelations.stanceKey(PressRelations.stance(club, paper.id(), rules))));
         m.setMessageTime(now);
         m.setIsRead(false);

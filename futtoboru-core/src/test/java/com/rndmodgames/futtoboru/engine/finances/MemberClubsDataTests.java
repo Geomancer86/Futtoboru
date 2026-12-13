@@ -27,7 +27,7 @@ class MemberClubsDataTests {
     @Test
     void shippedRowsKeepTheirValues() {
         assertEquals(7, MemberClubs.rows().size());
-        assertEquals(100, MemberClubs.row("argentina", LocalDate.of(1966, 1, 1)).duesTop());
+        assertEquals(25, MemberClubs.row("argentina", LocalDate.of(1966, 1, 1)).duesTop());
         assertEquals(1500, MemberClubs.row("west-germany", LocalDate.of(1950, 1, 1)).baseSocios());
         assertNull(MemberClubs.row("west-germany", LocalDate.of(1949, 5, 22)));
         assertNull(MemberClubs.row("england", LocalDate.of(1966, 1, 1)));

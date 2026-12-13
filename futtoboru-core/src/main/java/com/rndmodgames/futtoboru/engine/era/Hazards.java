@@ -651,6 +651,13 @@ public final class Hazards {
         }
     }
 
+    /** NAC67-05: the ground's own name ({9} of the hazard texts); "the <club> ground" only when the data names none */
+    static String groundOf(Club club) {
+        com.rndmodgames.futtoboru.data.Stadium s = club.getStadium();
+        return s != null && s.getName() != null && !s.getName().isEmpty() ? s.getName()
+                : LanguageModLoader.format("msg_postponed_ground_of", club.getName());
+    }
+
     private static Message message(String type, Kind k, Club club, LocalDate when, Map<String, String> f,
             boolean followUp) {
         String what = followUp ? "followup" : "news";
@@ -662,7 +669,7 @@ public final class Hazards {
         Object[] args = { club.getName(), f.getOrDefault("dead", "0"), f.getOrDefault("injured", "0"),
                 GameFormat.mediumDate(when), f.getOrDefault("who", ""), f.getOrDefault("points", "0"),
                 f.getOrDefault("official", ""), other == null ? "" : GameFormat.mediumDate(LocalDate.parse(other)),
-                f.getOrDefault("lost", "") };
+                f.getOrDefault("lost", ""), groundOf(club) };
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);

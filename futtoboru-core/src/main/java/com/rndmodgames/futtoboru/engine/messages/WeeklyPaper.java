@@ -1769,7 +1769,17 @@ public final class WeeklyPaper {
 
     /** The key in this paper's tone: sober keeps it, the others read {@code key_<tone>}. */
     private String toned(String key) {
-        return TONED.contains(key) && TONES.contains(paper.tone()) ? key + "_" + paper.tone() : key;
+        if (TONED.contains(key)) {
+            // NAC67-06: a paper with a voice of its own ("<key>_p_<paper id>") prints it, whatever its tone
+            String own = key + "_p_" + paper.id().replace('-', '_');
+            if (LanguageModLoader.hasValue(own)) {
+                return own;
+            }
+            if (TONES.contains(paper.tone())) {
+                return key + "_" + paper.tone();
+            }
+        }
+        return key;
     }
 
     private String t(String key) {
