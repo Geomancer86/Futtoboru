@@ -709,7 +709,7 @@ public class GameData {
         spec("economy", "standing", "enum:club_standing!", "startingBalance", "num!", "leagueAdmissionPence", "num!",
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
-                "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
+                "idleFriendlyChance", "num", "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
@@ -3511,7 +3511,7 @@ public class GameData {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");
             }
         }
-        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare" }) {
+        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "idleFriendlyChance", "friendlyGateShare", "domesticGuaranteeShare" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && (v.asDouble() < 0 || v.asDouble() > 1)) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is outside 0-1");

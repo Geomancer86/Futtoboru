@@ -92,8 +92,8 @@ class WorldBodiesTests {
         assertEquals("Asociacion Argentina de Football", data.nameOn("aafl", LocalDate.of(1920, 1, 1)));
         assertEquals("Asociacion Amateur Argentina de Football", data.nameOn("aafl", LocalDate.of(1928, 1, 1)));
         assertEquals("Asociacion de Football Amateur y Profesionales", data.nameOn("aafl", LocalDate.of(1934, 11, 2)));
-        assertEquals("Asociacion del Futbol Argentino", data.nameOn("aafl", LocalDate.of(1934, 11, 3)));
-        assertEquals("Asociacion del Futbol Argentino", data.nameOn("aafl", LocalDate.of(1965, 4, 1)));
+        assertEquals("Asociación del Fútbol Argentino", data.nameOn("aafl", LocalDate.of(1934, 11, 3)));
+        assertEquals("Asociación del Fútbol Argentino", data.nameOn("aafl", LocalDate.of(1965, 4, 1)));
         assertEquals("Federazione Italiana del Football", data.nameOn("figc", LocalDate.of(1900, 1, 1)));
         assertEquals("The Football Association", data.nameOn("fa", LocalDate.of(1965, 1, 1)), "no history: its name");
         assertNull(data.nameOn("atlantis", LocalDate.of(1965, 1, 1)));
