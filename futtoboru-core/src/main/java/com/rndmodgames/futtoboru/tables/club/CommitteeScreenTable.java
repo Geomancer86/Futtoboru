@@ -749,7 +749,7 @@ public class CommitteeScreenTable extends VisTable {
         List<String> lines = new ArrayList<>();
         String mood = LanguageModLoader.getValue(
                 CommitteeBodies.confidenceKey(CommitteeBodies.kindOf(game, club), c.getConfidence()));
-        List<String> causes = new ArrayList<>();
+        java.util.Set<String> causes = new java.util.LinkedHashSet<>(); // REV88-11: one line per cause
         for (CommitteeMover m : CommitteeReadout.lately(c)) {
             if (m.isRetainedList()) {
                 continue; // named on its own line below
