@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-MATCH65 (review of a 1965 match day: watch screen, viewer, ticker, half-time steps, result/report screens; bugs + QoL as cards), REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-REV3-CAREER (REV3-10/11/13 tenure count, last honour + champions aim, repeated generated names / Boca trainer), TAC66-29 (instant-result multipliers for the new shapes, roles, identities, interchange and set pieces; CAL-WATCH direction check) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-MATCH65`, `ws/REV-NAT66`, `ws/FIX-REV3-MONEY`, `ws/FIX-REV3-CAREER`, `ws/TAC66-29` | 2026-12-13 |
+| REV-MATCH65 (review of a 1965 match day: watch screen, viewer, ticker, half-time steps, result/report screens; bugs + QoL as cards), REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-REV3-CAREER (REV3-10/11/13 tenure count, last honour + champions aim, repeated generated names / Boca trainer), TAC66-31 (CAL-66 advisory: dated shape bands per country, nightly report only) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-MATCH65`, `ws/REV-NAT66`, `ws/FIX-REV3-MONEY`, `ws/FIX-REV3-CAREER`, `ws/TAC66-31` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,7 +168,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | TAC66-27b | defending corner set-ups (zonal / man for man) gated off: tuning moved shots only within noise; zone defenders need a real ball-winning mechanism, then reopen the option and AI picks | M, Opus |
-| TAC66-31 | CAL-66 advisory: dated shape bands per country, nightly report only | after TAC66-29 |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
