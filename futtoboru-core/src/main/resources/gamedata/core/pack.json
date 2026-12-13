@@ -22,6 +22,7 @@
     "politics/advisors.json",
     "politics/temptations.json",
     "politics/consequences.json",
+    "politics/clean_tools.json",
     "club/stature.json",
     "club/board_traits.json",
     "clubs.json",

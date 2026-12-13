@@ -86,6 +86,8 @@ public final class SaveMigrations {
         STEPS.put(21, UnaryOperator.identity());
         // ASM-23 (D89): v22 -> v23 adds the optional consequences ledger to game.politics; an older save holds none
         STEPS.put(22, UnaryOperator.identity());
+        // ASM-24 (D89): v23 -> v24 adds the optional clean-tools ledger to game.politics; an older save holds none
+        STEPS.put(23, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

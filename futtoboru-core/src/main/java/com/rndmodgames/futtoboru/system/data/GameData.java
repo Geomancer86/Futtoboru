@@ -875,6 +875,11 @@ public class GameData {
                 "chance", "num!", "months", "int", "mandateLoss", "int", "cooldownYears", "num", "country",
                 "ref:country", "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "seizeShare", "num", "creditEndsAtStep", "int", "strikeCap", "int", "notes", "str");
+        // ASM-24 (D89): a clean tool of a president (a dated kind, never a person)
+        spec("clean_tool", "id", "str!", "kind", "str!", "channel", "str!", "costMandate", "int!", "exposureCut", "num",
+                "cover", "num!", "paybackMonths", "int!", "paybackMandate", "int!", "paybackTrust", "num", "country",
+                "ref:country", "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -1141,6 +1146,7 @@ public class GameData {
         PACK_FILES.put("politics/advisors.json", new String[] { "advisor_rule", null });
         PACK_FILES.put("politics/temptations.json", new String[] { "temptation", null });
         PACK_FILES.put("politics/consequences.json", new String[] { "consequence", null });
+        PACK_FILES.put("politics/clean_tools.json", new String[] { "clean_tool", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -3595,6 +3601,14 @@ public class GameData {
             return;
         case "advisor_rule": // ASM-15
             checkSourced(v, where);
+            return;
+        case "clean_tool": // ASM-24: a clean tool; the spec has no person field
+            checkSourced(v, where);
+            for (String f : new String[] { "person", "name", "holder", "personId", "official", "who" }) {
+                if (v.has(f)) {
+                    report.error(where, "a clean tool names no person (`" + f + "`)");
+                }
+            }
             return;
         case "consequence": // ASM-23: a kind of consequence; the spec has no person field
             checkSourced(v, where);

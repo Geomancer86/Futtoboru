@@ -162,6 +162,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.era.Exposure.owns(m)) {
             return com.rndmodgames.futtoboru.engine.era.Exposure.answered(game, m); // ASM-22: accepted / declined / lapsed
         }
+        if (com.rndmodgames.futtoboru.engine.era.CleanTools.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.CleanTools.answered(game, m); // ASM-24: adopted / declined / lapsed
+        }
         if (com.rndmodgames.futtoboru.engine.era.Presidency.owns(m)) {
             return com.rndmodgames.futtoboru.engine.era.Presidency.answered(game, m); // ASM-10: stood / agenda / cast
         }
