@@ -165,6 +165,12 @@ public class Club implements Serializable {
     private BigDecimal clubBalance;
 
     /**
+     * ECO-COVER: true when the start data gave the club no balance of its own and the loader fell back to its standing's
+     * starting balance (the only balance the start may still raise to its close-season cover); never saved.
+     */
+    private transient boolean balanceFromFallback;
+
+    /**
      * ECO-05 (D73, ECONOMY_1965 §2.5): the id of the money the club keeps its books in ({@code currencies.json}),
      * from its country's dated money ({@code BookMoney}). The save holds the books in this money; the engine still
      * reckons in pounds until ECO-06 (the save codec converts at its boundary).
@@ -707,6 +713,14 @@ public class Club implements Serializable {
 
     public BigDecimal getClubBalance() {
         return clubBalance;
+    }
+
+    public boolean isBalanceFromFallback() {
+        return balanceFromFallback;
+    }
+
+    public void setBalanceFromFallback(boolean balanceFromFallback) {
+        this.balanceFromFallback = balanceFromFallback;
     }
 
     public void setClubBalance(BigDecimal clubBalance) {

@@ -459,6 +459,22 @@ def start_balance(contracts: list, economies: list, club: str, league: bool, men
     return int(max(floor, -(-need // 10) * 10))
 
 
+CLOSE_SEASON_RUNNING = 0.5  # ECO-COVER (placeholder, D30): running costs beside the pay to the opening day, as a share of it
+
+
+def cover_balance(balance, wage_bill, start: datetime.date, opening: datetime.date, unit: int = 100):
+    """ECO-COVER (L4-01): a generated opening balance covers the close season: the club's weekly pay (its yearly wage
+    bill / 52, the playing wage all the way: dearer than the summer pay of an English club, so the cover holds) for each
+    week from the start to the League's opening day, plus CLOSE_SEASON_RUNNING of it (placeholder, D30; the same
+    formula as the Java fallback StartingTerms.closeSeasonNeed). A balance above it stands; a sourced balance never
+    comes here. Rounded up to `unit`."""
+    if not wage_bill or opening is None or opening <= start:
+        return balance
+    weeks = -(-(opening - start).days // 7)
+    need = wage_bill / 52.0 * weeks * (1.0 + CLOSE_SEASON_RUNNING)
+    return max(balance, int(-(-need // unit) * unit))
+
+
 def opening_day(season_rec: dict, start: datetime.date) -> datetime.date:
     """The first League Saturday's earliest day: the calendar's `league.opens.onOrAfter` (MM-DD) in the start year
     (PACK-AR93: a calendar-year season's first `countryCalendars` entry when it has no `calendar`)."""
@@ -1507,6 +1523,13 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for f in SETUP_FIELDS + ("manager", "president"):
                 if row.get(f) is not None:
                     sq[f] = row[f]
+            bsrc = row.get("balanceSource")
+            if row.get("balance") is not None and not (isinstance(bsrc, dict) and bsrc.get("kind") == "sourced"):
+                # ECO-COVER: a generated balance opens with the close season in hand; the Java no longer raises it
+                covered = cover_balance(row["balance"], row.get("wageBill"), start, opening_day(season_rec, start))
+                if covered != row["balance"]:
+                    sq["balance"] = covered
+                    row = {**row, "balance": covered}
             if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
                 sq.pop("manager", None)
                 sq["managerPost"] = "secretary"
