@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-L4-CUPS (L4-02 League Cup gives a Fourth Division club no tie, L4-03 FA Cup 1st round tie skipped when a qualifying winner is undetermined, L4-04 3.8M SKIPPING debug lines, L4-06 Charity Shield offered to a Fourth Division side), REV-NAC67 (D85 review: a Buenos Aires club 1967 through the Metropolitano into the Nacional, qualification exactly as sourced; bugs as cards), ECO88-01 (1888 club economy: friendly + Cup income in the means/budget, Preston loses its whole balance Apr-Dec 1888, ECS v instant gate gap), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-L4-CUPS`, `ws/REV-NAC67`, `ws/ECO88-01`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-L4-CUPS (L4-02 League Cup gives a Fourth Division club no tie, L4-03 FA Cup 1st round tie skipped when a qualifying winner is undetermined, L4-04 3.8M SKIPPING debug lines, L4-06 Charity Shield offered to a Fourth Division side), ECO88-01 (1888 club economy: friendly + Cup income in the means/budget, Preston loses its whole balance Apr-Dec 1888, ECS v instant gate gap), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-L4-CUPS`, `ws/ECO88-01`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -173,6 +173,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | CAL-DRIFT | ECS goals: 1888-89 one seed 4.97 gpg v real 4.45 (high), Argentina 1965 Boca dump ECS 1.65 v instant 2.40 and band 2.0-2.6 (low) (CAL-25 had 4.41 over 4 seeds); FIX-FOULS65 warned 1896 stub 3.5 -> 5.8. Read the Long nightly (CAL-66 + E-20 bands) first; then a multi-seed check 1888/1896/1965 and tune only what is outside its band | M, Opus, after the nightly |
 | SHEET-ECS | player club does worse than its AI self on ECS (Kilmarnock 1965 18th v 4.6th); plus FILLER-FLAG (generated clubs by note text -> data flag) | M Opus, WS (paused 13 Dec: CPU) |
 | REV-ASM | review authority politics in play: Argentina 1967 club board -> AFA executive -> presidency | M, WS (paused 13 Dec: CPU) |
+| REV-NAC67 | review a Buenos Aires club through the 1967 Metropolitano into the Nacional (paused mid-run, worktree agent-a6565f15f549abb57 kept) | M, WS (paused 13 Dec: 2 lanes) |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 

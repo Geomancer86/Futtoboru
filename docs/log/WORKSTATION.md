@@ -2064,3 +2064,4 @@
 - 2026-12-13 WS PM · Tactics Lab #1 failed on TOSHIBA (invalid target release 17: scripted tool step without JAVA_HOME); Jenkinsfile.tacticslab sets JAVA_HOME/PATH from the tool; re-queued.
 - 2026-12-13 WS PM · MERGE · ws/FILL-R logged above. CLAIM · REV-ASM (ASM-01..25 all merged, never reviewed in play).
 - 2026-12-13 WS PM · producer: machine lagging -> WS cut to 3 lanes (FIX-L4-CUPS, ECO88-01, REV-NAC67); REV-ASM + SHEET-ECS stopped before any push, back to the queue.
+- 2026-12-13 WS PM · producer: WS runs 2 lanes only. Running FIX-L4-CUPS + ECO88-01; REV-NAC67 paused (worktree kept), queued with REV-ASM and SHEET-ECS.
