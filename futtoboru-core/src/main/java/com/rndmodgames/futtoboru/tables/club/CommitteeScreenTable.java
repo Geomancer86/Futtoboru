@@ -639,7 +639,8 @@ public class CommitteeScreenTable extends VisTable {
         if (game == null || club == null || now == null) {
             return null;
         }
-        int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(now.toLocalDate());
+        // FIX-REV3-MONEY (REV3-01): the season the chairman's letter and Finances read (the one being prepared)
+        int season = com.rndmodgames.futtoboru.engine.finances.WageBudget.budgetSeason(club, now.toLocalDate());
         java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, club,
                 season, now.toLocalDate());
         if (means == null) {

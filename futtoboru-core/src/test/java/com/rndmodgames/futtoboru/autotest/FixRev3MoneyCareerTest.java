@@ -44,7 +44,8 @@ class FixRev3MoneyCareerTest {
             LocalDate day = run.today();
             WageBudget first = WageBudget.of(run.game, boca);
             assertNotNull(first);
-            BigDecimal committee = StartingTerms.engagingMeans(run.game, boca, ContractCalendar.seasonOf(day), day);
+            BigDecimal committee = StartingTerms.engagingMeans(run.game, boca, WageBudget.budgetSeason(boca, day), day);
+            assertEquals(ContractCalendar.seasonOf(day), WageBudget.budgetSeason(boca, day), "the playing season, 1965");
             assertEquals(0, first.budget().compareTo(committee), "Finances and the committee read one budget");
             Message letter = run.game.getAllMessages().stream()
                     .filter(m -> ChairmanLetter.MESSAGE_TYPE.equals(m.getMessageType())).findFirst().orElse(null);
@@ -92,6 +93,9 @@ class FixRev3MoneyCareerTest {
                     + season.endBalance());
             assertFalse(wages.over(), "the wage bill within the budget: " + wages.bill() + " v " + wages.budget());
             assertTrue(season.endBalance().signum() >= 0, "the season ends solvent: " + season.endBalance());
+            BigDecimal dues = season.lines().stream().filter(l -> SeasonForecast.DUES.equals(l.id()))
+                    .map(SeasonForecast.Line::amount).findFirst().orElse(BigDecimal.ZERO);
+            assertTrue(dues.signum() > 0, "the forecast counts the socios' dues, as the balance books them: " + dues);
         } finally {
             Career1965.finish();
         }
