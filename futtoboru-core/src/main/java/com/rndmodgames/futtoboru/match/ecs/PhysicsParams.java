@@ -237,6 +237,9 @@ public final class PhysicsParams {
         p.laws.penaltyAwardShare = era.getDouble("rules.penaltyAwardShare"); // CAL-E: intentional fouls only (1891)
         // TAC66-08: the referee takes a time-waster's name where the era does (dated data; a pack without it: never)
         p.laws.timeWastingCaution = era.has("rules.timeWastingCaution") && era.getBoolean("rules.timeWastingCaution");
+        // MATCHREV-06: neutral linesmen (REV65-06) lean to no club; a pack without the param keeps club men
+        p.laws.officialsNeutral = era.has("rules.officialsAppointment")
+                && "NEUTRAL".equals(era.getString("rules.officialsAppointment"));
         return p.validate();
     }
 
