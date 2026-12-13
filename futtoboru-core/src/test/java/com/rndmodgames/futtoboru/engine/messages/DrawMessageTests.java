@@ -3,6 +3,8 @@ package com.rndmodgames.futtoboru.engine.messages;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
@@ -74,5 +76,28 @@ class DrawMessageTests extends BaseTest {
         messages.deliverMessage(w1);
         messages.deliverMessage(w2);
         assertFalse(world.game.getAllMessages().contains(w2));
+    }
+
+    /** REV-SCO65: the league draw letter wrapped the league twice, leaving "L:1002988" in the text. */
+    @Test
+    void leagueDrawLetterNamesTheLeagueCleanly() {
+        EngineTestWorld world = new EngineTestWorld(application, 2);
+        world.league.setName("Scottish League");
+        Message m = world.engine.getMessageManager().createLeagueDrawMessage(world.league);
+        assertFalse(LetterTokens.strip(m.getPlainTextMessage()).contains("L:"), m.getPlainTextMessage());
+    }
+
+    /** REV-SCO65: a round's letter per tie shared one title, so a stranger's tie hid the manager's own. */
+    @Test
+    void cupDrawResultLetterIsOnlyForTheManagersOwnTie() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        EngineTestWorld.Cup cup = world.cup(world.clubs);
+        com.rndmodgames.futtoboru.data.Person owner = new com.rndmodgames.futtoboru.data.Person();
+        owner.setName("Test");
+        owner.setCurrentClubId(world.clubs.get(0).getId());
+        world.game.setOwner(owner);
+        MessageManager messages = world.engine.getMessageManager();
+        assertNull(messages.createCupDrawResultMessage(cup.competition, world.clubs.get(2), world.clubs.get(3), null, "First Round"));
+        assertNotNull(messages.createCupDrawResultMessage(cup.competition, world.clubs.get(2), world.clubs.get(0), null, "First Round"));
     }
 }

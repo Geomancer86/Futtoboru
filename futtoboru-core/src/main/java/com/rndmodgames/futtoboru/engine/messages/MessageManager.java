@@ -447,7 +447,7 @@ public class MessageManager {
         message.setIsMandatory(true);  // CRITICAL: Blocks time advancement
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_draw_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName()))));
+        content.append(LanguageModLoader.format("msg_league_draw_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName())));
         
         com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
@@ -626,6 +626,18 @@ public class MessageManager {
     public Message createCupDrawResultMessage(com.rndmodgames.futtoboru.data.Competition cup, Club club, Club opponent, LocalDateTime matchDate, String roundName) {
         if (cup == null || club == null || opponent == null || clubless()) {
             return null; // NATREV-06: "Your club ..." goes only to a manager with a club
+        }
+        // REV-SCO65: "Your club ..." is the manager's own tie; a letter per tie of the round shared one title, so the
+        // first tie of the draw (a stranger's) was kept and the manager's own dropped as a duplicate
+        Club mine = getCurrentGame() != null ? getCurrentGame().getCurrentClub() : null;
+        boolean mineHome = mine != null && (mine == club || mine.getId() != null && mine.getId().equals(club.getId()));
+        boolean mineAway = mine != null && (mine == opponent || mine.getId() != null && mine.getId().equals(opponent.getId()));
+        if (mine != null && !mineHome && !mineAway) {
+            return null;
+        }
+        if (mineAway && !mineHome) {
+            opponent = club;
+            club = mine;
         }
         
         Message message = new Message();
