@@ -25089,7 +25089,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "john-wright-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25124,7 +25124,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "joe-gilroy-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25139,7 +25139,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "ian-duncan-stewart-u": {
-        "tier": 3,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25154,7 +25154,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "sammy-reid-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25579,7 +25579,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "james-rowan-u": {
-        "tier": 3,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25761,17 +25761,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "andrew-bowman-u": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jim-small-u": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "robert-mccann-u": {
+      "jim-small-u": {
         "tier": 2,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "robert-mccann-u": {
+        "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25816,7 +25816,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "robert-alexander-u": {
-        "tier": 2,
+        "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -25967,22 +25967,22 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "jim-kennedy-u": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "morris-stevenson-u": {
         "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "john-madsen-u": {
+      "morris-stevenson-u": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
+      "john-madsen-u": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
       "hugh-mair-strachan-u": {
-        "tier": 3,
+        "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -25997,7 +25997,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "tommy-halliday-u": {
-        "tier": 3,
+        "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -26032,7 +26032,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "flemming-nielsen-u": {
-        "tier": 2,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -26396,7 +26396,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "david-closs-u": {
-        "tier": 3,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -26436,7 +26436,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "dave-mcparland-u": {
-        "tier": 3,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -26456,17 +26456,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "donnie-mckinnon-u": {
-        "tier": 3,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "dan-mclindon-u": {
-        "tier": 3,
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "billy-hainey-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -27134,7 +27134,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "robert-murray-u": {
-        "tier": 2,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -27144,12 +27144,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "david-mitchell-u": {
-        "tier": 2,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "jim-kiernan-u": {
-        "tier": 2,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -27169,7 +27169,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "gerry-queen-u": {
-        "tier": 3,
+        "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -27194,7 +27194,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "billy-faulds-u": {
-        "tier": 3,
+        "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -27336,7 +27336,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "william-donnachie-taylor-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -27351,7 +27351,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "willie-reid-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -27381,7 +27381,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "les-grant-thomson-u": {
-        "tier": 4,
+        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
