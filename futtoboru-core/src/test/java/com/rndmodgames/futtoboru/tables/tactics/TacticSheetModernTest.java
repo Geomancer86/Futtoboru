@@ -268,6 +268,67 @@ class TacticSheetModernTest extends BaseTest {
         }
     }
 
+    /** TAC66-30: a side open on the date is listed with its why line and stars, and Apply puts its shape on the tactic */
+    @Test
+    @SuppressWarnings({ "unchecked", "rawtypes" })
+    void aFamousSideIsListedAndApplyPutsItsShapeOnTheTactic(@TempDir Path dir) {
+        SaveGame game = game(java.time.LocalDate.of(1967, 9, 2));
+        Club club = game.getCurrentClub();
+        for (float[] size : new float[][] { { 1280, 720, 1 }, { 1920, 1080, 1.5f } }) {
+            Stage stage = stage(size);
+            try {
+                String where = (int) size[0] + "x" + (int) size[1];
+                TacticSheetScreenTable sheet = new TacticSheetScreenTable(null);
+                sheet.setFilesDir(dir.toFile());
+                sheet.show(game, club, null);
+                float available = stage.getWidth() - UiTheme.size("game.nav.w") - 3 * UiTheme.size("game.gap");
+                Table frame = new Table();
+                frame.setFillParent(true);
+                frame.top().left();
+                frame.add(sheet).top().left().width(available)
+                        .padLeft(UiTheme.size("game.nav.w") + 2 * UiTheme.size("game.gap"));
+                stage.addActor(frame);
+                validate(frame);
+                validate(frame);
+                VisSelectBox pick = find(sheet, PlayLikePanel.PICK);
+                Object everton = null;
+                for (Object item : pick.getItems()) {
+                    if (item.toString().startsWith("Everton")) {
+                        everton = item;
+                    }
+                }
+                assertNotNull(everton, where + ": Everton 1962-1970 is open in 1967: " + pick.getItems());
+                pick.setSelected(everton); // the panel is rebuilt
+                validate(frame);
+                validate(frame);
+                PlayLikePanel panel = find(sheet, PlayLikePanel.NAME);
+                assertFalse(((com.badlogic.gdx.scenes.scene2d.ui.Label) find(panel, PlayLikePanel.WHY)).getText()
+                        .toString().isBlank(), where);
+                find(panel, PlayLikePanel.SUIT); // the word and stars
+                List<String> overlaps = new ArrayList<>();
+                noOverlaps(panel, where, overlaps);
+                assertTrue(overlaps.isEmpty(), String.join("\n", overlaps));
+                float right = sheet.localToStageCoordinates(new Vector2(available, 0)).x;
+                List<Actor> all = new ArrayList<>();
+                collect(panel, all);
+                for (Actor a : all) {
+                    if (a.isVisible() && a.getWidth() > 0 && (a instanceof com.badlogic.gdx.scenes.scene2d.ui.Label
+                            || a instanceof Button)) {
+                        assertTrue(a.localToStageCoordinates(new Vector2(a.getWidth(), 0)).x <= right + 1,
+                                where + ": clipped " + a.getName());
+                    }
+                }
+                TeamShape before = sheet.editing().getShape();
+                assertTrue(before != TeamShape.FOUR_FOUR_TWO, "the default shape is not the side's");
+                ((VisTextButton) find(sheet, PlayLikePanel.APPLY)).toggle();
+                assertEquals(TeamShape.FOUR_FOUR_TWO, sheet.editing().getShape(), where + ": the side's shape");
+                find(sheet, TacticSheetScreenTable.STATUS);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void the1890SheetIsStillTheNotchedOne(@TempDir Path dir) {
         SaveGame game = game(java.time.LocalDate.of(1890, 9, 6));
