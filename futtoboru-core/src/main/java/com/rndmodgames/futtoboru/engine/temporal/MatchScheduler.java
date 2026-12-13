@@ -267,7 +267,8 @@ public class MatchScheduler {
                 
                 if (scheduled.getMatchType() != null && scheduled.getMatchType() == Match.FRIENDLY_MATCH) {
                     // Friendly matches: a share of a league match's sale, by the club's standing (G-12a, economy.json)
-                    attendanceMultiplier = economyOf(club, scheduled).getFriendlyCrowd();
+                    attendanceMultiplier = economyOf(club, scheduled).getFriendlyCrowd()
+                            * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(game.getCurrentGame(), scheduled); // ARGMD-06
                     baseMinPerDay = 5; // Lower minimum for friendlies
                 }
                 // League and Cup matches use full multiplier (1.0); ALL-01e: an Alliance match its league's share

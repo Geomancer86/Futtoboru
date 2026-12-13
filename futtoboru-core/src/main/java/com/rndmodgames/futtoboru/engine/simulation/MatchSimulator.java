@@ -698,7 +698,8 @@ public class MatchSimulator {
         }
         return gateFor(ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
-                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match), match);
+                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)
+                * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match); // ARGMD-06
     }
 
     /**
@@ -712,7 +713,8 @@ public class MatchSimulator {
         if (ground != null && ground.getCapacity() != null) {
             return gateFor(ground.getCapacity(), gate.nextDouble(),
                     com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, p.match), // ALL-01e
-                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match), p.match); // WEATHER-01
+                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match) // WEATHER-01
+                    * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, p.match), p.match); // ARGMD-06
         }
         return 1000 + gate.nextInt(4000); // default attendance if no stadium data
     }
