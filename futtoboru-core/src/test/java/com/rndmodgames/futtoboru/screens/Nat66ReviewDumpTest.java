@@ -50,7 +50,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * result) to target/nat66-review/*.txt for a human review, and asserts the small things a reviewer would mock: no raw
  * keys on the national screens, nobody called up who is injured or retired, no impossible dates.
  */
-@Tag("slow")
+@Tag("long")
 class Nat66ReviewDumpTest {
 
     private static final long SEED = 1965L;
