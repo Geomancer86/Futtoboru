@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-L4-CUPS (L4-02 League Cup gives a Fourth Division club no tie, L4-03 FA Cup 1st round tie skipped when a qualifying winner is undetermined, L4-04 3.8M SKIPPING debug lines, L4-06 Charity Shield offered to a Fourth Division side), ECO88-01 (1888 club economy: friendly + Cup income in the means/budget, Preston loses its whole balance Apr-Dec 1888, ECS v instant gate gap), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-L4-CUPS`, `ws/ECO88-01`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| ECO-COVER (close-season cover moves from StartingTerms.coverCloseSeason to the data pipeline for generated balances; sourced balances untouched), FIX-L4-CUPS (L4-02 League Cup gives a Fourth Division club no tie, L4-03 FA Cup 1st round tie skipped when a qualifying winner is undetermined, L4-04 3.8M SKIPPING debug lines, L4-06 Charity Shield offered to a Fourth Division side), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ECO-COVER`, `ws/FIX-L4-CUPS`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
