@@ -575,6 +575,8 @@ public class GameData {
                 "rivals", "refs:club", "rivalryNames", "list:rivalry_name", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
                 "place", "ref:place",
+                // FIX-ASMR-03 (D89): the province (a slug of mods/states/<country>.txt), read by the bloc "regions"
+                "province", "str",
                 // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
                 "aiOnly", "bool", "stars", "refs:person",
                 // W65-15 (WORLD_1965 Q2): the states the club played for by date, when its successors are ambiguous

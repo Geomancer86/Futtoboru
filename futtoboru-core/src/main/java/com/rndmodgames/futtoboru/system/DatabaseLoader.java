@@ -2045,6 +2045,7 @@ public class DatabaseLoader {
         club.setCountry(countriesByDataId.get(record.ref("country")));
         club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(record)); // W65-15
         club.setPlace(placesByDataId.get(record.ref("place")));
+        com.rndmodgames.futtoboru.system.data.Provinces.apply(club, record.str("province", null)); // FIX-ASMR-03
         club.setClubBalance(startingBalance(season, club.getDataId(), true));
         DataRecord ground = groundOf(data, record.id(), season);
         if (ground != null) {
@@ -2109,6 +2110,7 @@ public class DatabaseLoader {
         club.setCountry(countriesByDataId.get(record.ref("country")));
         club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(record)); // W65-15
         club.setPlace(placesByDataId.get(record.ref("place")));
+        com.rndmodgames.futtoboru.system.data.Provinces.apply(club, record.str("province", null)); // FIX-ASMR-03
         club.setClubBalance(startingBalance(year, club.getDataId(), false));
         DataRecord ground = null;
         DataRecord squad = squadOf(data, record.id(), squadSeason);
@@ -2331,6 +2333,7 @@ public class DatabaseLoader {
             club.setCountry(countriesByDataId.get(clubRecord.ref("country")));
             club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(clubRecord)); // W65-15
             club.setPlace(placesByDataId.get(clubRecord.ref("place")));
+            com.rndmodgames.futtoboru.system.data.Provinces.apply(club, clubRecord.str("province", null)); // FIX-ASMR-03
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));

@@ -26,7 +26,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * years and optionally one {@code country}): a club is in a bloc when every row of that bloc that holds on the day is true
  * of it. The criteria read the world: {@code division} (the level of the club's league), {@code stature-rank} (1 = the
  * greatest name of its country), {@code balance-rank} (1 = the richest) and {@code capital-region} (1 = the club sits in
- * the region that holds most clubs of the country's top flight). A club may be in several blocs or none. The result is
+ * the regions that hold most of the country's top flight; a club's province is its region). A club may be in several blocs or none. The result is
  * kept in the save on each season start ({@link #refresh}), read by the elections (voter kind {@code bloc}) and the
  * Authorities page. Non-voting stakeholders (union, fans, media, sponsors, government) are rows of the same file with a
  * placeholder disposition (D30); they never vote.
@@ -160,7 +160,7 @@ public final class Blocs {
                 c -> c.getStadium() == null || c.getStadium().getCapacity() == null ? 0 : -c.getStadium().getCapacity());
         Map<Long, Integer> balanceRank = rank(sorted,
                 c -> c.getClubBalance() == null ? 0 : -c.getClubBalance().doubleValue());
-        Long capital = capitalRegion(sorted, level);
+        java.util.Set<Long> capital = capitalRegions(sorted, level);
         Map<String, List<Long>> out = new LinkedHashMap<>();
         for (String bloc : table.kinds(country, year)) {
             List<Row> rules = table.rulesOf(bloc, country, year);
@@ -180,8 +180,8 @@ public final class Blocs {
                         v = balanceRank.get(c.getId());
                         break;
                     case "capital-region":
-                        v = c.getState() == null || c.getState().getId() == null || capital == null
-                                || capital.equals(c.getState().getId()) ? 1 : 0;
+                        v = c.getState() == null || c.getState().getId() == null || capital.isEmpty()
+                                || capital.contains(c.getState().getId()) ? 1 : 0;
                         break;
                     default:
                         v = Double.NaN;
@@ -232,21 +232,30 @@ public final class Blocs {
         return out;
     }
 
-    /** The region (state id) with most clubs of the top flight (level 1); the lowest id on a tie; null if none has one. */
-    private static Long capitalRegion(List<Club> clubs, java.util.function.ToIntFunction<Club> level) {
+    /**
+     * The capital regions (state ids): the region that holds most clubs of the top flight (the lowest id on a tie) and any
+     * region holding at least three quarters of its count (FIX-ASMR-03, placeholder share, D30: a capital city and the
+     * province around it, Argentina's Buenos Aires, split the top flight almost evenly and are both "the capital"; the
+     * interior is not). Empty when no club of the top flight has a region (every club then counts as capital).
+     */
+    private static java.util.Set<Long> capitalRegions(List<Club> clubs, java.util.function.ToIntFunction<Club> level) {
         Map<Long, Integer> n = new HashMap<>();
         for (Club c : clubs) {
             if (level.applyAsInt(c) <= 1 && c.getState() != null && c.getState().getId() != null) {
                 n.merge(c.getState().getId(), 1, Integer::sum);
             }
         }
-        Long best = null;
+        int most = 0;
+        for (int v : n.values()) {
+            most = Math.max(most, v);
+        }
+        java.util.Set<Long> out = new LinkedHashSet<>();
         for (Map.Entry<Long, Integer> e : n.entrySet()) {
-            if (best == null || e.getValue() > n.get(best) || (e.getValue().equals(n.get(best)) && e.getKey() < best)) {
-                best = e.getKey();
+            if (e.getValue() * 4 >= most * 3) {
+                out.add(e.getKey());
             }
         }
-        return best;
+        return out;
     }
 
     // ------------------------------------------------------------------------------------------ the save
@@ -285,7 +294,7 @@ public final class Blocs {
     static Map<String, List<Long>> refresh(SaveGame game, Table table, String country, LocalDate day) {
         seatLeagues(game, country);
         Map<String, List<Long>> blocs = compute(table, country, clubsOf(game, country), day,
-                c -> com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, c.getCurrentLeague()));
+                c -> com.rndmodgames.futtoboru.engine.season.Leagues.effectiveLevelOf(game, c.getCurrentLeague()));
         Map<String, String> saved = game.getBlocs();
         saved.keySet().removeIf(k -> k.startsWith(country + "/"));
         for (Map.Entry<String, List<Long>> e : blocs.entrySet()) {
