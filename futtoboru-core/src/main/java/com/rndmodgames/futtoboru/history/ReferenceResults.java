@@ -86,11 +86,11 @@ public final class ReferenceResults {
         List<String> order = new ArrayList<>(totals.keySet());
         order.sort(Comparator.<String>comparingInt(c -> -totals.get(c)[6])
                 .thenComparing(c -> -goalAverage(totals.get(c)))
-                .thenComparing(c -> clubName(data, c)));
+                .thenComparing(c -> clubName(data, c, startYear)));
         List<HistoryEntry.TableRow> table = new ArrayList<>();
         for (String c : order) {
             int[] t = totals.get(c);
-            table.add(new HistoryEntry.TableRow(table.size() + 1, clubName(data, c), t[0], t[1], t[2], t[3], t[4], t[5],
+            table.add(new HistoryEntry.TableRow(table.size() + 1, clubName(data, c, startYear), t[0], t[1], t[2], t[3], t[4], t[5],
                     t[6]));
         }
         String winner = table.isEmpty() ? null : table.get(0).club;
@@ -105,9 +105,9 @@ public final class ReferenceResults {
         HistoryEntry.Tie lastFinal = null;
         for (DataRecord m : matches) {
             String walkover = m.ref("walkover");
-            HistoryEntry.Tie tie = new HistoryEntry.Tie(m.str("round", ""), m.str("date"), clubName(data, m.ref("home")),
-                    clubName(data, m.ref("away")), m.integer("homeGoals"), m.integer("awayGoals"),
-                    walkover != null ? clubName(data, walkover) : null, m.str("venue"), m.integer("attendance"));
+            HistoryEntry.Tie tie = new HistoryEntry.Tie(m.str("round", ""), m.str("date"), clubName(data, m.ref("home"), startYear),
+                    clubName(data, m.ref("away"), startYear), m.integer("homeGoals"), m.integer("awayGoals"),
+                    walkover != null ? clubName(data, walkover, startYear) : null, m.str("venue"), m.integer("attendance"));
             ties.add(tie);
             if (tie.round.startsWith("F") && tie.homeGoals != null && tie.awayGoals != null) {
                 lastFinal = tie;
@@ -133,6 +133,13 @@ public final class ReferenceResults {
 
     private static double goalAverage(int[] t) {
         return t[5] == 0 ? Double.MAX_VALUE : (double) t[4] / t[5];
+    }
+
+    /** FIX-REV3-ARG (REV3-05): the club's name in the table's own season (Royal Arsenal then, Arsenal in 1925) */
+    public static String clubName(GameData data, String clubId, int startYear) {
+        DataRecord club = clubId != null ? data.get(GameData.CLUB, clubId) : null;
+        return club != null ? com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, club, startYear)
+                : String.valueOf(clubId);
     }
 
     static String clubName(GameData data, String clubId) {

@@ -189,6 +189,9 @@ public class CompetitionsScreenTable extends VisTable {
                         participantCount = latestEdition.getParticipantClubs();
                     }
                 }
+                if (CompetitionListing.hasNoEntrants(participantCount)) {
+                    continue; // FIX-REV3-ARG (REV3-06): the Copa Argentina of 1965 has no teams (first played 1969)
+                }
                 Competition record = cup.getAuthorityId() != null || cup.getCountryId() != null ? cup
                     : dataCompetition(cup.getDataId());
                 CompetitionListing.Row cupRow = new CompetitionListing.Row(
@@ -409,6 +412,9 @@ public class CompetitionsScreenTable extends VisTable {
         List<com.rndmodgames.futtoboru.engine.cup.EuropeHistory.Row> rows =
             com.rndmodgames.futtoboru.engine.cup.EuropeHistory.rows(db.getGameData().continental(),
                 currentGame.getGameDate().toLocalDate());
+        if (!EuropeHistoryCard.offeredTo(currentGame.getCurrentClub())) {
+            return null; // FIX-REV3-ARG (REV3-06): the European cups' finals only where the player's continent has them
+        }
         return EuropeHistoryCard.build(currentGame.getCurrentClub(), rows);
     }
 
@@ -523,7 +529,8 @@ public class CompetitionsScreenTable extends VisTable {
             }
             lastKey = key;
             String league = foreignRows.get(row);
-            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager, details.get(row));
+            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager, details.get(row),
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         }
         com.rndmodgames.futtoboru.ui.UiFit.fit(rows); // W65-14: the fixed columns give way in a 960x540 window
     }
@@ -590,7 +597,7 @@ public class CompetitionsScreenTable extends VisTable {
 
     /** a competition row: the name as a link to its detail screen, the count right, the country, the governing body */
     private static void addRow(VisTable rows, CompetitionListing.Row row, String linkName,
-            com.rndmodgames.futtoboru.menu.MainMenuManager menu, String detail) {
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu, String detail, java.time.LocalDate day) {
         com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(row.name());
         link.setName(linkName);
         link.setListener(url -> row.open().run());
@@ -600,7 +607,7 @@ public class CompetitionsScreenTable extends VisTable {
         rows.add(new WrapLabel(countryText(row.country()))).left().padLeft(UiTheme.space("lg")).padTop(gap);
         // UXP-17: the governing body is a link to its page
         rows.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toAuthority(menu, row.authority(),
-                row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
+                com.rndmodgames.futtoboru.tables.authority.AuthorityNames.on(row.authority(), day)))
             .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
         if (detail != null && !detail.isBlank()) { // UXP-23: your club's place or round, the next date, or why it is not in
             WrapLabel line = new WrapLabel(detail, UiTheme.style("label.small"));

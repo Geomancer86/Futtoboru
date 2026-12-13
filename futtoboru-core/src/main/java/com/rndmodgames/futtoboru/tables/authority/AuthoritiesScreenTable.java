@@ -99,14 +99,15 @@ public class AuthoritiesScreenTable extends VisTable {
                         ((Futtoboru) game).getGameEngine() != null
                                 ? ((Futtoboru) game).getGameEngine().getMessageManager() : null)));
         }
+        java.time.LocalDate day = save == null || save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
         java.util.function.BiFunction<Competition, String, VisLabel> link = (competition, text) -> competitionLink(
                 menuManager, save, competition, text);
         if (selected != null || db.getAuthorities() == null || db.getAuthorities().isEmpty()) {
-            flow.with(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager, link));
+            flow.with(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager, link, day));
             return;
         }
         // UXP-27b: the bodies as cards, one per country (the world's own bodies first), side by side in the flow
-        for (VisTable card : cards(db.getAuthorities(), db.getCompetitions(), menuManager, link)) {
+        for (VisTable card : cards(db.getAuthorities(), db.getCompetitions(), menuManager, link, day)) {
             flow.with(card);
         }
     }
@@ -114,8 +115,15 @@ public class AuthoritiesScreenTable extends VisTable {
     /** UXP-27b: one card per country of the hierarchy: the country as a link, its bodies with their competitions */
     public static List<VisTable> cards(List<Authority> authorities, List<Competition> competitions,
             MainMenuManager menu, BiFunction<Competition, String, VisLabel> competitionLink) {
+        return cards(authorities, competitions, menu, competitionLink, null);
+    }
+
+    /** {@link #cards} with the names of {@code day} (REV3-04) */
+    public static List<VisTable> cards(List<Authority> authorities, List<Competition> competitions,
+            MainMenuManager menu, BiFunction<Competition, String, VisLabel> competitionLink,
+            java.time.LocalDate day) {
         java.util.Map<String, List<AuthorityDirectory.Entry>> byCountry = new java.util.LinkedHashMap<>();
-        for (AuthorityDirectory.Entry entry : AuthorityDirectory.hierarchy(authorities, competitions)) {
+        for (AuthorityDirectory.Entry entry : AuthorityDirectory.hierarchy(authorities, competitions, day)) {
             byCountry.computeIfAbsent(AuthorityDirectory.countryName(entry.authority().getCountry()),
                     k -> new java.util.ArrayList<>()).add(entry);
         }
@@ -135,7 +143,7 @@ public class AuthoritiesScreenTable extends VisTable {
                 Authority a = entry.authority();
                 float indent = Math.max(0, entry.depth() - base) * UiTheme.size("col.mid") / 2f;
                 row.add().width(indent);
-                VisLabel name = EntityLink.toAuthority(menu, a, a.getName());
+                VisLabel name = EntityLink.toAuthority(menu, a, AuthorityNames.on(a, day));
                 name.setName(ROW_NAME + index++);
                 name.setWrap(true);
                 row.add(name).minWidth(UiTheme.size("col.label")).prefWidth(UiTheme.size("col.xwide")).growX().left().top();
@@ -360,6 +368,13 @@ public class AuthoritiesScreenTable extends VisTable {
     /** the page for the given data: the tree, or the body {@code selected}; no game, no screen state */
     public static VisTable page(List<Authority> authorities, List<Competition> competitions, Authority selected,
             MainMenuManager menu, BiFunction<Competition, String, VisLabel> competitionLink) {
+        return page(authorities, competitions, selected, menu, competitionLink, null);
+    }
+
+    /** {@link #page} with the names of {@code day} (REV3-04) */
+    public static VisTable page(List<Authority> authorities, List<Competition> competitions, Authority selected,
+            MainMenuManager menu, BiFunction<Competition, String, VisLabel> competitionLink,
+            java.time.LocalDate day) {
         VisTable page = new VisTable();
         page.top().left();
         page.defaults().left();
@@ -370,17 +385,17 @@ public class AuthoritiesScreenTable extends VisTable {
             return page;
         }
         if (selected != null) {
-            page.add(detail(authorities, competitions, selected, menu, competitionLink)).padLeft(pad).left().row();
+            page.add(detail(authorities, competitions, selected, menu, competitionLink, day)).padLeft(pad).left().row();
             return page;
         }
         page.add(CompetitionUi.dim(LanguageModLoader.getValue("authorities_intro"))).padLeft(pad).padBottom(pad).row();
         int index = 0;
-        for (AuthorityDirectory.Entry entry : AuthorityDirectory.hierarchy(authorities, competitions)) {
+        for (AuthorityDirectory.Entry entry : AuthorityDirectory.hierarchy(authorities, competitions, day)) {
             VisTable row = new VisTable();
             row.defaults().left();
             Authority a = entry.authority();
             row.add().width(entry.depth() * UiTheme.size("col.mid") / 2f);
-            VisLabel name = EntityLink.toAuthority(menu, a, a.getName());
+            VisLabel name = EntityLink.toAuthority(menu, a, AuthorityNames.on(a, day));
             name.setName(ROW_NAME + index++);
             // FIX-UXWALK: a long body name ("Confederation of North, Central America and Caribbean...") wraps in its
             // column instead of running under the country
@@ -430,7 +445,8 @@ public class AuthoritiesScreenTable extends VisTable {
     }
 
     private static VisTable detail(List<Authority> all, List<Competition> competitions, Authority a,
-            MainMenuManager menu, BiFunction<Competition, String, VisLabel> competitionLink) {
+            MainMenuManager menu, BiFunction<Competition, String, VisLabel> competitionLink,
+            java.time.LocalDate day) {
         VisTable t = new VisTable();
         t.defaults().left();
         float gap = UiTheme.space("xs");
@@ -443,7 +459,7 @@ public class AuthoritiesScreenTable extends VisTable {
             }
         });
         t.add(back).left().padBottom(UiTheme.space("sm")).row();
-        t.add(CompetitionUi.heading(a.getName() == null ? "" : a.getName())).growX().row();
+        t.add(CompetitionUi.heading(AuthorityNames.on(a, day))).growX().row();
         fact(t, "authorities_short", new WrapLabel(a.getShortName() == null ? "-" : a.getShortName()), gap);
         fact(t, "authorities_founded", new WrapLabel(founded(a)), gap);
         fact(t, "authorities_country",
@@ -479,8 +495,12 @@ public class AuthoritiesScreenTable extends VisTable {
         t.add(value).left().padTop(gap).row();
     }
 
-    private static String founded(Authority a) {
-        return a.getFoundingDate() == null ? "-"
-            : GameFormat.mediumDate(a.getFoundingDate().toLocalDate());
+    /** REV3-12: a stored 1 January is a year-only date (the data keeps the first day): print the year alone */
+    static String founded(Authority a) {
+        if (a.getFoundingDate() == null) {
+            return "-";
+        }
+        java.time.LocalDate d = a.getFoundingDate().toLocalDate();
+        return d.getMonthValue() == 1 && d.getDayOfMonth() == 1 ? String.valueOf(d.getYear()) : GameFormat.mediumDate(d);
     }
 }
