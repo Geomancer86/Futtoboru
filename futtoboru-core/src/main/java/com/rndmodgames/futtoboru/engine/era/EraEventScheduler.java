@@ -48,6 +48,9 @@ public final class EraEventScheduler {
                 continue; // ER66-08: a club op tells its own news ({@link ClubDissolution})
             }
             game.getAnnouncedEraEvents().add(e.id());
+            if (!reaches(game, e)) {
+                continue; // ARG67R-05 (D80): an event of another country's competitions is not this career's news
+            }
             if (start != null && e.announced().isBefore(start)) {
                 continue; // history before the game began: folded into the baseline, not sent
             }
@@ -63,6 +66,31 @@ public final class EraEventScheduler {
             }
         }
         return out;
+    }
+
+    /**
+     * ARG67R-05: an era event reaches the career when its scope names the player's country (or none), and, scoped to
+     * competitions, when one of them belongs to that country (a continental or unplaced competition reaches everyone).
+     */
+    public static boolean reaches(SaveGame game, EraProfile.Event e) {
+        com.rndmodgames.futtoboru.data.Club mine = game.getCurrentClub();
+        String country = mine == null || mine.getCountry() == null ? null : mine.getCountry().getDataId();
+        if (country == null) {
+            return true;
+        }
+        if (!e.countries().isEmpty() && !e.countries().contains(country)) {
+            return false;
+        }
+        if (e.competitions().isEmpty()) {
+            return true;
+        }
+        for (String c : e.competitions()) {
+            String of = EraRules.competitionScope(c)[0];
+            if (of == null || of.equals(country)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** GP-13: the hint's key suffix and the answer's, both optional language keys of an event ({@code <key>.hint.title}) */

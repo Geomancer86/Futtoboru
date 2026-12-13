@@ -423,7 +423,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         // 1. Standings Summary
         Message completionMessage = createLeagueCompletionMessage(league, standings, seasonName);
-        if (completionMessage != null) {
+        if (completionMessage != null && com.rndmodgames.futtoboru.engine.season.Leagues.isNewsFor(currentGame, league)) {
             if (!playersLeague) {
                 completionMessage.setPriority(MessagePriority.NORMAL);
             }

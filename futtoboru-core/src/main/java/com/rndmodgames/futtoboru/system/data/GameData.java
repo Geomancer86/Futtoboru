@@ -662,7 +662,7 @@ public class GameData {
                 "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday",
                 // ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' own calendar
                 "body", "str");
-        spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
+        spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday", "matchDay", "enum:weekday",
                 "noMatchOn", "monthdays", "extraDays", "monthdays", "breakFrom", "monthday", "breakTo", "monthday", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
                 "laterDraws", "enum:later_draws!", "drawDaysAfterRound", "int", "final", "obj:day_rule!",

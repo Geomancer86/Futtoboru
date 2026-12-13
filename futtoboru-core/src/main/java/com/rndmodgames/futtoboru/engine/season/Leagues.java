@@ -629,6 +629,28 @@ public final class Leagues {
         return ownLeague != null ? ownLeague == league : isTopOf(game, league, legacyPyramid());
     }
 
+    /**
+     * ARG67R-10: whether a league's season is news for the player: his own league, any league when his club plays in
+     * none, and a league of the same governing body as his own (the Second Division's table for a First Division club).
+     * A club of another body's league (Talleres of the Liga Cordobesa, the AFA's Primera) gets no letter of it.
+     */
+    public static boolean isNewsFor(SaveGame game, League league) {
+        if (isPlayersLeague(game, league)) {
+            return true;
+        }
+        Club own = game != null ? game.getCurrentClub() : null;
+        League ownLeague = of(game, own);
+        if (ownLeague == null) {
+            return true;
+        }
+        GameData data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+        DataRecord mine = data == null ? null : data.get(GameData.COMPETITION, dataIdOf(game, ownLeague));
+        DataRecord theirs = data == null ? null : data.get(GameData.COMPETITION, dataIdOf(game, league));
+        String ownBody = mine == null ? null : mine.str("authority", null);
+        String theirBody = theirs == null ? null : theirs.str("authority", null);
+        return ownBody == null || theirBody == null || ownBody.equals(theirBody); // no body recorded: keep the letter
+    }
+
     // ------------------------------------------------------------------------------------------ prizes
 
     /**

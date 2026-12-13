@@ -31,6 +31,14 @@ public final class BodyTree {
 
     /** The visible bodies as of {@code date}, parents first, children after their parent in file order. */
     public static List<Node> build(LivingHistoryData data, LocalDate date, boolean showHidden) {
+        return build(data, date, showHidden, null);
+    }
+
+    /**
+     * ARG67R-06: as {@link #build(LivingHistoryData, LocalDate, boolean)}, the career's country first: a body whose
+     * subtree holds a body of {@code homeCountry} comes before its siblings that do not (file order otherwise).
+     */
+    public static List<Node> build(LivingHistoryData data, LocalDate date, boolean showHidden, String homeCountry) {
         List<Body> shown = new ArrayList<>();
         Set<String> ids = new HashSet<>();
         for (Body b : data.bodies()) {
@@ -38,6 +46,12 @@ public final class BodyTree {
                 shown.add(b);
                 ids.add(b.id());
             }
+        }
+        if (homeCountry != null) {
+            final List<Body> all = shown;
+            List<Body> ranked = new ArrayList<>(shown);
+            ranked.sort(java.util.Comparator.comparingInt(b -> holdsHome(b, all, date, homeCountry, 0) ? 0 : 1));
+            shown = ranked;
         }
         List<Node> out = new ArrayList<>();
         Set<String> done = new HashSet<>();
@@ -53,6 +67,21 @@ public final class BodyTree {
             }
         }
         return out;
+    }
+
+    private static boolean holdsHome(Body b, List<Body> shown, LocalDate date, String home, int depth) {
+        if (home.equals(b.country())) {
+            return true;
+        }
+        if (depth > 8) {
+            return false;
+        }
+        for (Body c : shown) {
+            if (b.id().equals(c.parentOn(date)) && !c.id().equals(b.id()) && holdsHome(c, shown, date, home, depth + 1)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static void add(Body b, int depth, List<Body> shown, LocalDate date, List<Node> out, Set<String> done) {

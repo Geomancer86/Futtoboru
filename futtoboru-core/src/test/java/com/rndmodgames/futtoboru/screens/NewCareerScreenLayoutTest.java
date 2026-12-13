@@ -583,7 +583,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                             where + ": the dial ends past the step column");
                     com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("start-why");
                     assertNotNull(why, where + ": start why line");
-                    assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(s.whyKey()),
+                    assertEquals(screen.startWhyLine(s),
                             why.getText().toString(), where);
                     assertFalse(why.getText().toString().isBlank(), where);
                     assertEquals(s, screen.choices().startDate(), where);
@@ -624,7 +624,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 Actor scroll = screen.stage().getRoot().findActor("step-scroll");
                 assertTrue(left(dial) + dial.getWidth() <= left(scroll) + scroll.getWidth() + EPS, where + ": dial too wide");
                 com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("start-why");
-                assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue("newcareer_start_opening_why"),
+                assertEquals(screen.startWhyLine(com.rndmodgames.futtoboru.system.newgame.StartDate.OPENING),
                         why.getText().toString(), where);
             }
             screen.pickStart(screen.startOptions().indexOf(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL));

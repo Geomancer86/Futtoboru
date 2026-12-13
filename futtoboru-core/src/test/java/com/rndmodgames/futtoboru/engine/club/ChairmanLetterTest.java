@@ -37,8 +37,8 @@ class ChairmanLetterTest extends BaseTest {
         assertEquals(ChairmanLetter.MESSAGE_TYPE, m.getMessageType());
         String body = m.getPlainTextMessage();
         assertTrue(body.contains(club.getName()), body);
-        assertTrue(body.contains(LanguageModLoader.getValue("chairman_letter_wage_free")),
-                "1965: no maximum wage since 1961\n" + body);
+        assertTrue(body.contains(LanguageModLoader.format("chairman_letter_wage_free_since", "1961")),
+                "1965: no maximum wage since 1961 (the dated era row)\n" + body);
         assertFalse(body.contains("{"), "every slot filled: " + body);
         assertFalse(body.contains("chairman_letter"), "no raw key: " + body);
     }

@@ -171,6 +171,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                               "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). Weekday is the calendar day of that date, not a printed rule."}
     cal["league"]["closes"] = {"onOrBefore": "12-17", "weekday": "sunday", "confidence": "unverified", "source": RSSSF,
                                "notes": "The Nacional's last day, 17 December 1967 (RSSSF arg67). Weekday is the calendar day of that date, not a printed rule."}
+    cal["league"]["matchDay"] = "sunday"  # ARG67R-03: the rounds after the sourced Friday opening (placeholder, D30)
     cal["league"]["sources"] = [RSSSF]
     cal["league"]["notes"] = ("Metropolitano 3 Mar to 6 Aug 1967, Nacional 8 Sep to 17 Dec 1967 (RP-ARG67); matches mostly on Sundays. "
                               "The split year's own days are in the competitions' format blocks.")

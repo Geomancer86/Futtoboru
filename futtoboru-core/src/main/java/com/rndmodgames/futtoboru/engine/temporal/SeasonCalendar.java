@@ -501,7 +501,8 @@ public final class SeasonCalendar {
      * window are added; when even those run out, Saturdays after the closing.
      */
     public List<LocalDateTime> leagueMatchDays(int count, LocalDate notBefore) {
-        DayOfWeek matchDay = rules.leagueOpens.weekday;
+        DayOfWeek matchDay = rules.leagueOpens.matchWeekday != null ? rules.leagueOpens.matchWeekday
+                : rules.leagueOpens.weekday;
         LocalDate from = leagueOpening();
         if (notBefore != null && notBefore.isAfter(from)) {
             from = notBefore.with(TemporalAdjusters.nextOrSame(matchDay));
@@ -510,6 +511,13 @@ public final class SeasonCalendar {
         Set<LocalDate> blocked = leagueBlockedDates();
 
         List<LocalDate> candidates = new ArrayList<>();
+        if (matchDay != rules.leagueOpens.weekday && !from.getDayOfWeek().equals(matchDay)) {
+            // ARG67R-03: the opening day is as sourced (a Friday); the rounds after it fall on the league's match day
+            if (!blocked.contains(from)) {
+                candidates.add(from);
+            }
+            from = from.with(TemporalAdjusters.next(matchDay));
+        }
         for (LocalDate d = from; !d.isAfter(to); d = d.plusWeeks(1)) {
             if (!blocked.contains(d)) {
                 candidates.add(d);
