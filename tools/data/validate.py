@@ -1023,7 +1023,7 @@ SPECS = {
     # ASM-24 (D89): a clean tool of a president; no person either
     "clean_tool": {"id": ("str", True), "kind": ("str", True), "channel": ("str", True), "costMandate": ("int", True),
                    "exposureCut": ("num", False), "cover": ("num", True), "paybackMonths": ("int", True),
-                   "paybackMandate": ("int", True), "paybackTrust": ("num", False), "country": ("ref:country", False),
+                   "paybackMandate": ("int", True), "paybackTrust": ("num", False), "costPence": ("int", False), "country": ("ref:country", False),
                    "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                    "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),

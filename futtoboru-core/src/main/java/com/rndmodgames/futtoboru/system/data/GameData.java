@@ -877,7 +877,7 @@ public class GameData {
                 "seizeShare", "num", "creditEndsAtStep", "int", "strikeCap", "int", "notes", "str");
         // ASM-24 (D89): a clean tool of a president (a dated kind, never a person)
         spec("clean_tool", "id", "str!", "kind", "str!", "channel", "str!", "costMandate", "int!", "exposureCut", "num",
-                "cover", "num!", "paybackMonths", "int!", "paybackMandate", "int!", "paybackTrust", "num", "country",
+                "cover", "num!", "paybackMonths", "int!", "paybackMandate", "int!", "paybackTrust", "num", "costPence", "int", "country",
                 "ref:country", "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         // CAREER-07: a secretary's background (starting differences)

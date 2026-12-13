@@ -129,6 +129,11 @@ public final class CommitteeLetterActions {
         }
         java.time.LocalDate day = game.getGameDate() == null ? e.offered() : game.getGameDate().toLocalDate();
         String country = Exposure.countryOf(Meetings.data(), e.bodyId(), e.offered());
+        String refusal = com.rndmodgames.futtoboru.engine.era.CleanTools.refusal(game, e.key());
+        if (refusal != null) {
+            done(t, refusal);
+            t.row();
+        }
         for (boolean yes : new boolean[] { true, false }) {
             button(t, CLEAN_NAME + (yes ? "adopt" : "decline"), yes ? "asm24_accept" : "asm24_decline", null, () -> {
                 boolean ok = yes

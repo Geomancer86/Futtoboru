@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.era;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
@@ -74,6 +75,30 @@ class CleanToolsTests {
     }
 
     @Test
+    void aToolCostsTheClubMoneyAndIsRefusedWithAWhyWhenItCannotPay() {
+        Object[] o = offered();
+        SaveGame g = (SaveGame) o[0];
+        Message letter = (Message) o[1];
+        LocalDate day = (LocalDate) o[2];
+        CleanTools.Entry e = CleanTools.offer(g, letter);
+        CleanTools.Tool t = CleanTools.byId(e.toolId());
+        assertTrue(t.costPence() > 0, "a tool costs money");
+        assertTrue(letter.getPlainTextMessage().contains(com.rndmodgames.futtoboru.engine.finances.Money.format(
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence()))), "the cost line names it");
+        java.math.BigDecimal before = g.getCurrentClub().getClubBalance();
+        assertNull(CleanTools.refusal(g, e.key()));
+        g.getCurrentClub().setClubBalance(java.math.BigDecimal.ONE);
+        assertNotNull(CleanTools.refusal(g, e.key()), "a poor club is told why");
+        int mandate = Mandate.points(g, BODY, P);
+        assertFalse(CleanTools.adopt(g, e.key(), COUNTRY, day), "refused");
+        assertEquals(mandate, Mandate.points(g, BODY, P));
+        assertEquals(CleanTools.OPEN, CleanTools.offer(g, letter).status());
+        g.getCurrentClub().setClubBalance(before);
+        assertTrue(CleanTools.adopt(g, e.key(), COUNTRY, day));
+        assertTrue(g.getCurrentClub().getClubBalance().compareTo(before) < 0, "the money left the books");
+    }
+
+    @Test
     void declinedAndLapsedOffersChangeNothing() {
         Object[] o = offered();
         SaveGame g = (SaveGame) o[0];
@@ -116,6 +141,10 @@ class CleanToolsTests {
             SaveGame c = PresidencyTests.elected(PresidencyTests.winningSeed());
             SaveGame k = PresidencyTests.elected(PresidencyTests.winningSeed());
             SaveGame b = PresidencyTests.elected(PresidencyTests.winningSeed()); // no tools, no exposure
+            for (SaveGame g : new SaveGame[] { c, k, b }) { // a realistic electorate: half trusts the chair at the start
+                BlocVote.setTrust(g, BODY, "big", 0.5);
+                BlocVote.setTrust(g, BODY, "lower", 0.5);
+            }
             for (CleanTools.Tool t : CleanTools.available(COUNTRY, LocalDate.of(1969, 3, 1))) { // all four, a year before
                 String key = BODY + "/player/" + t.id();
                 PoliticsState.of(c).cleanTools().put(key, new CleanTools.Entry(key, BODY, "player", t.id(), CleanTools.OPEN,
@@ -132,7 +161,8 @@ class CleanToolsTests {
             }
             Consequences.after(k, PresidencyTests.DATA, PresidencyTests.BODY, PresidencyTests.PRES, COUNTRY, P,
                     LocalDate.of(1970, 8, 1), RandomSource.seeded(seed), null);
-            if (seed == 1) { // the mandate that feeds the vote: tools lift it, exposure lowers it
+            if (seed == 1) {
+                assertTrue(BlocVote.trust(c, BODY, "big") > BlocVote.trust(b, BODY, "big"), "the tools won the groups' trust"); // the mandate that feeds the vote: tools lift it, exposure lowers it
                 double fc = Mandate.factor(c, BODY, P);
                 assertTrue(fc > Mandate.factor(b, BODY, P) && Mandate.factor(b, BODY, P) > Mandate.factor(k, BODY, P),
                         "clean " + fc + " > untouched > corrupt " + Mandate.factor(k, BODY, P));
@@ -146,7 +176,7 @@ class CleanToolsTests {
             corrupt += Presidency.holds(k, BODY, "president") ? 1 : 0;
         }
         assertTrue(clean > corrupt, "clean " + clean + " vs corrupt " + corrupt + " of " + runs);
-        assertTrue(clean >= plain, "the tools do not hurt: clean " + clean + " vs untouched " + plain + " of " + runs);
+        assertTrue(clean >= plain + 6, "the tools pay by at least 6 of 60: clean " + clean + " vs untouched " + plain + " of " + runs);
         assertTrue(corrupt <= plain, "exposure costs: corrupt " + corrupt + " vs untouched " + plain);
     }
 }

@@ -45,7 +45,8 @@ public final class CleanTools {
 
     /** one tool row: what it costs now, what it covers, what it pays back after {@code paybackMonths} */
     public record Tool(String id, String kind, String channel, int costMandate, double exposureCut, double cover,
-            int paybackMonths, int paybackMandate, double paybackTrust, String country, int from, int to) {
+            int paybackMonths, int paybackMandate, double paybackTrust, int costPence, String country, int from,
+            int to) {
 
         boolean holds(String forCountry, int year) {
             return year >= from && year <= to && (country == null || country.equals(forCountry));
@@ -95,7 +96,7 @@ public final class CleanTools {
                         shipped.add(new Tool(r.getString("id"), r.getString("kind"), r.getString("channel"),
                                 r.getInt("costMandate", 0), r.getDouble("exposureCut", 0), r.getDouble("cover", 0),
                                 r.getInt("paybackMonths", 12), r.getInt("paybackMandate", 0),
-                                r.getDouble("paybackTrust", 0), r.getString("country", null),
+                                r.getDouble("paybackTrust", 0), r.getInt("costPence", 0), r.getString("country", null),
                                 r.getInt("from", Integer.MIN_VALUE), r.getInt("to", Integer.MAX_VALUE)));
                     }
                 }
@@ -219,6 +220,8 @@ public final class CleanTools {
     private static String offerText(String bodyName, Tool t) {
         return LanguageModLoader.format("asm24_offer_text", bodyName, OfficeHolders.word("asm24_kind_", t.kind())) + "\n\n"
                 + LanguageModLoader.getValue(COST_KEY + level(t.costMandate())) + "\n"
+                + (t.costPence() > 0 ? LanguageModLoader.format("asm24_cost_money", com.rndmodgames.futtoboru.engine.finances.Money
+                        .format(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence()))) + "\n" : "")
                 + LanguageModLoader.format("asm24_payback", t.paybackMonths(),
                         OfficeHolders.word("asm22_channel_", t.channel()));
     }
@@ -319,14 +322,34 @@ public final class CleanTools {
         }
     }
 
-    /** Adopts an open tool: the cost now (mandate), the risk on its channel cut at once. False when not open. */
+    /**
+     * Why the player's club cannot pay for an open tool now (words), or null when it can (or the president is an AI man,
+     * whose body pays in standing only, or the tool is free).
+     */
+    public static String refusal(SaveGame game, String key) {
+        Entry e = entry(game, key);
+        Tool t = e == null ? null : byId(e.toolId());
+        if (t == null || t.costPence() <= 0 || !Presidency.CAST_PLAYER.equals(whoOf(e.who()))) {
+            return null;
+        }
+        return com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.canAfford(game.getCurrentClub(), t.costPence())
+                ? null
+                : LanguageModLoader.format("asm24_cannot_pay", com.rndmodgames.futtoboru.engine.finances.Money
+                        .format(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence())));
+    }
+
+    /** Adopts an open tool: the cost now (mandate, and the club's money for the player), the risk on its channel cut at once. False when not open or he cannot pay. */
     public static boolean adopt(SaveGame game, String key, String country, LocalDate day) {
         Entry e = entry(game, key);
         Tool t = e == null ? null : byId(e.toolId());
-        if (e == null || t == null || !OPEN.equals(e.status())) {
+        if (e == null || t == null || !OPEN.equals(e.status()) || refusal(game, key) != null) {
             return false;
         }
         String who = whoOf(e.who());
+        if (t.costPence() > 0 && Presidency.CAST_PLAYER.equals(who)) {
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.book(game.getCurrentClub(), t.costPence(),
+                    day.atStartOfDay());
+        }
         PoliticsState.of(game).cleanTools().put(key, e.with(ADOPTED, day, null).encode());
         Mandate.nudge(game, e.bodyId(), who, -t.costMandate());
         if (t.exposureCut() > 0) {
