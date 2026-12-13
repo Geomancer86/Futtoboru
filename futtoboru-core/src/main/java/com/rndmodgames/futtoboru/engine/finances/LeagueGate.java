@@ -66,8 +66,17 @@ public final class LeagueGate {
         if (crowd <= 0) {
             return 0;
         }
-        double perShare = GateBook.SELLING_DAYS / 2.0 * (SALE_MIN_PER_DAY + home.getStadium().getCapacity() / 7.0);
-        return crowd / perShare;
+        return crowd / expectedSale(home.getStadium().getCapacity());
+    }
+
+    /**
+     * ECO88-01: the crowd a League match's sale brings at a full share on a ground of {@code capacity}: {@link
+     * GateBook#SELLING_DAYS} days drawn evenly between the day's least ({@link #SALE_MIN_PER_DAY}) and most (a seventh of
+     * the ground), as {@code MatchScheduler} sells; never above the ground. The committee's means reckon the League gate
+     * on it ({@code StartingTerms}), so they plan on the crowd the books take (about 58% of a 10,000 ground).
+     */
+    public static double expectedSale(int capacity) {
+        return Math.min(capacity, GateBook.SELLING_DAYS / 2.0 * (SALE_MIN_PER_DAY + capacity / 7.0));
     }
 
     /** the least a League match sells a day at a full share ({@code MatchScheduler}, {@link GateBook#forecast}) */

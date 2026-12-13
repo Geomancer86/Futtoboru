@@ -51,7 +51,7 @@ def test_generated_men_marked_positioned_and_banded():
             assert row["positions"][m]["position"] in fill_squad.ORDER
             r = row["ratings"][m]
             assert r["source"] == gen_fill.BAND_SOURCE
-            assert r["tier"] == gen_fill.rating_for(m, "1965", pct[c])["tier"]
+            assert r["R"] == gen_fill.rating_for(m, "1965", pct[c])["R"] and "tier" not in r  # FILL-R
     assert n >= 1000
 
 
@@ -59,12 +59,12 @@ def test_band_follows_club_strength():
     clubs, squads, people, pct = _state()
 
     def mean_tier(cs):
-        t = [squads[c]["ratings"][m]["tier"] for c in cs for m in squads[c]["players"]
+        t = [squads[c]["ratings"][m]["R"] for c in cs for m in squads[c]["players"]
              if m in squads[c].get("ratings", {}) and gen_fill.is_generated(people[m])]
         return sum(t) / len(t)
 
     ranked = sorted((c for c in clubs if squads[c].get("ratings")), key=lambda c: -pct[c])
-    assert mean_tier(ranked[:15]) > mean_tier(ranked[-15:]) + 1
+    assert mean_tier(ranked[:15]) > mean_tier(ranked[-15:]) + 0.2  # FILL-R: R, not tier
 
 
 def test_sourced_1965_men_kept_no_1966_only_men_and_second_run_adds_nothing():

@@ -77,6 +77,12 @@ public class TeamSheet implements Serializable {
      * era without named substitutes). Never holds a man of the eleven.
      */
     private List<Long> bench;
+    /**
+     * FIX-SHEET-AUTO: the eleven as the club's own selector (committee or trainer) last picked it: shape, places and
+     * captain ({@link #pickKey()}); null = picked by hand (an old save too). While the sheet still matches it, nobody
+     * has touched it and the selector picks again for every match; any change by hand makes it the player's pick.
+     */
+    private String autoPickKey;
 
     public TeamSheet() {
     }
@@ -115,6 +121,7 @@ public class TeamSheet implements Serializable {
         c.tactic = tactic != null ? tactic.copy() : null;
         c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
         c.bench = bench != null ? new ArrayList<>(bench) : null;
+        c.autoPickKey = autoPickKey;
         return c;
     }
 
@@ -514,6 +521,29 @@ public class TeamSheet implements Serializable {
 
     public void setSelectionMode(SelectionMode selectionMode) {
         this.selectionMode = selectionMode;
+    }
+
+    /** FIX-SHEET-AUTO: the selector (committee or trainer) picked this eleven as it stands now. */
+    public void markSelectorPick() {
+        this.autoPickKey = pickKey();
+    }
+
+    /** FIX-SHEET-AUTO: the player keeps this eleven as his own (a lock): the selector no longer picks again. */
+    public void markPickedByHand() {
+        this.autoPickKey = null;
+    }
+
+    /**
+     * FIX-SHEET-AUTO: true while the eleven is still the selector's last pick (nobody changed its shape, places or
+     * captain since): the club's selector picks again for the next match. False once the player changed it or kept it.
+     */
+    public boolean isSelectorPick() {
+        return autoPickKey != null && autoPickKey.equals(pickKey());
+    }
+
+    /** FIX-SHEET-AUTO: the shape, the man in each place and the captain, as one string. */
+    private String pickKey() {
+        return getShape().name() + slotsList() + captainId;
     }
 
     /** MD-01c: records the orders given for {@code matchId}: the sheet's shape, style and captain as they are now. */

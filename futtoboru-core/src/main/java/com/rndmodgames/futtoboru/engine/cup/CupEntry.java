@@ -44,7 +44,11 @@ public final class CupEntry {
     public static final int MAX_QUALIFYING_ROUNDS = 4;
 
     /** Why the player's club is (not) in, for its letter */
-    public enum Reason { EXEMPT, QUALIFYING, DIRECT, NO_SIDE, CUT, NOT_MEMBER }
+    public enum Reason { EXEMPT, QUALIFYING, DIRECT, NO_SIDE, CUT, NOT_MEMBER,
+        /** FIX-SCO65-A: a continental cup the club did not qualify for (its places go by last season's results) */
+        NOT_QUALIFIED,
+        /** FIX-SCO65-A: an invitation cup (a charity cup) that did not ask the club */
+        NOT_INVITED }
 
     /**
      * SCO-CUP: why a club is (not) in a cup's edition, for the "why" line of the cup's page: not a member of the
@@ -59,6 +63,12 @@ public final class CupEntry {
             return Reason.NOT_MEMBER;
         }
         if (edition == null || !edition.getParticipantClubsIds().contains(club.getId())) {
+            if (cup != null && cup.isContinental()) {
+                return Reason.NOT_QUALIFIED; // FIX-SCO65-A: entry by qualification, never a full entry
+            }
+            if (CharityCups.isCharity(cup)) {
+                return Reason.NOT_INVITED;
+            }
             return eligible(club) ? Reason.CUT : Reason.NO_SIDE;
         }
         if (edition.getExemptClubsIds().contains(club.getId())) {

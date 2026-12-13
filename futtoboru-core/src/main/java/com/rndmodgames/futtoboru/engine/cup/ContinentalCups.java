@@ -973,7 +973,7 @@ public final class ContinentalCups {
                 return splitTournamentTable(competition, seasonKey);
             }
             if (league.getEditions() == null) {
-                return out;
+                return beforeStart(competition, seasonKey, false);
             }
             for (int i = league.getEditions().size() - 1; i >= 0; i--) {
                 CompetitionEdition e = league.getEditions().get(i);
@@ -988,7 +988,24 @@ public final class ContinentalCups {
                     return out;
                 }
             }
-            return out;
+            return beforeStart(competition, seasonKey, false);
+        }
+
+        /**
+         * FIX-SCO65-A (SCO65-03): a season the save never played because it is before the start (1964-65 for a
+         * 1965-66 career): its sourced table or finalists (history before the start season, D17), so the champions
+         * and cup winners of the feeding season enter. Empty for any season the save itself plays.
+         */
+        private List<String> beforeStart(String competition, String seasonKey, boolean cup) {
+            if (gameData == null || game.getGameStartDate() == null || competition == null) {
+                return new ArrayList<>();
+            }
+            int year = ContinentalSeasonKeys.startYear(seasonKey);
+            if (year >= SeasonCalendar.defaultStartYearOf(game.getGameStartDate().toLocalDate())) {
+                return new ArrayList<>();
+            }
+            return new ArrayList<>(cup ? com.rndmodgames.futtoboru.history.SeasonHonours.finalists(gameData, competition, year)
+                    : com.rndmodgames.futtoboru.history.SeasonHonours.table(gameData, competition, year));
         }
 
         @Override
@@ -1014,7 +1031,7 @@ public final class ContinentalCups {
                 out.add(byName(row.fin().winner()));
                 out.add(byName(row.fin().runnerUp()));
             }
-            return out;
+            return out.isEmpty() && c == null ? beforeStart(competition, seasonKey, true) : out;
         }
 
         /**

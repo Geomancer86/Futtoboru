@@ -297,7 +297,13 @@ public class TacticBoardPanel extends VisTable {
         inspectorPane.setFadeScrollBars(false);
         inspectorPane.setScrollingDisabled(true, false);
         add(inspectorPane).top().left().fillX().prefWidth(UiTheme.size("tactics.side.w"))
-                .minWidth(UiTheme.size("tactics.side.min.w")).height(UiTheme.size("tactics.board.h"))
+                .minWidth(new com.badlogic.gdx.scenes.scene2d.ui.Value() {
+                    @Override
+                    public float get(Actor context) { // FIX-RED-1213: never under what the card's own padding and rows need
+                        return Math.max(UiTheme.size("tactics.side.min.w"),
+                                inspector.getMinWidth() + inspectorPane.getScrollBarWidth());
+                    }
+                }).height(UiTheme.size("tactics.board.h"))
                 .padLeft(UiTheme.space("g1"));
         row();
 
@@ -919,7 +925,7 @@ public class TacticBoardPanel extends VisTable {
                 Candidate c = in.best().get(i);
                 VisTable row = new VisTable();
                 row.setName(BEST + i);
-                row.pad(UiTheme.space("g1"));
+                row.pad(UiTheme.space("g1"), UiTheme.space("xxs"), UiTheme.space("g1"), UiTheme.space("xxs")); // FIX-RED-1213: 960x540
                 VisLabel name = BoardStyle.label(c.name(), "board.body", "board.ink");
                 name.setEllipsis(true);
                 row.add(name).left().growX().minWidth(WrapLabel.narrowest()).row();
@@ -1021,7 +1027,13 @@ public class TacticBoardPanel extends VisTable {
             }
         });
         inspector.add(head).left().growX().padTop(UiTheme.space("g2")).padBottom(UiTheme.space("g1")).row();
-        inspector.add(fold).left().growX().minWidth(WrapLabel.narrowest()).row();
+        // FIX-RED-1213: the fold asks for what its body needs (a man's name over his stars), not the bare floor
+        inspector.add(fold).left().growX().minWidth(new com.badlogic.gdx.scenes.scene2d.ui.Value() {
+            @Override
+            public float get(Actor context) {
+                return Math.max(WrapLabel.narrowest(), fold.getMinWidth());
+            }
+        }).row();
     }
 
     /** Undo always; Reset (his disc back on its spot) while he is off it; Save when the screen gave a way to */

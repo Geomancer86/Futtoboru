@@ -108,6 +108,12 @@ public class CupDetailScreenTable extends VisTable {
      * only; else no eleven or ground; else cut from a full entry. Null when the club is in (or there is no edition).
      */
     public static String whyNotEntered(Competition cup, CompetitionEdition edition, Club club) {
+        return whyNotEntered(null, cup, edition, club);
+    }
+
+    /** FIX-SCO65-A: as above; {@code save} (may be null) names the other continental cup a club plays instead */
+    public static String whyNotEntered(com.rndmodgames.futtoboru.system.SaveGame save, Competition cup,
+            CompetitionEdition edition, Club club) {
         if (cup == null || club == null) {
             return null;
         }
@@ -123,6 +129,15 @@ public class CupDetailScreenTable extends VisTable {
         if (edition == null) {
             return null;
         }
+        if (reason == com.rndmodgames.futtoboru.engine.cup.CupEntry.Reason.NOT_QUALIFIED) {
+            // FIX-SCO65-A: a club in another continental cup this season plays that one only (EC > CWC > Fairs)
+            String elsewhere = continentalCupOf(save, club, edition, cup);
+            return elsewhere != null ? LanguageModLoader.format("cup_why_elsewhere", club.getName(), elsewhere)
+                    : LanguageModLoader.format("cup_why_not_qualified", club.getName(), cup.getName());
+        }
+        if (reason == com.rndmodgames.futtoboru.engine.cup.CupEntry.Reason.NOT_INVITED) {
+            return LanguageModLoader.format("cup_why_not_invited", club.getName(), cup.getName());
+        }
         switch (reason) {
         case NO_SIDE:
             return LanguageModLoader.format("cup_why_no_side", club.getName());
@@ -131,6 +146,26 @@ public class CupDetailScreenTable extends VisTable {
         default:
             return null;
         }
+    }
+
+    /** FIX-SCO65-A: the name of another continental cup whose edition of the same season holds the club, or null */
+    private static String continentalCupOf(com.rndmodgames.futtoboru.system.SaveGame save, Club club,
+            CompetitionEdition edition, Competition cup) {
+        if (save == null || save.getAllCups() == null || edition.getStartDate() == null) {
+            return null;
+        }
+        for (Competition other : save.getAllCups()) {
+            if (other == null || other == cup || !other.isContinental() || other.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : other.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == edition.getStartDate().getYear()
+                        && e.getParticipantClubsIds().contains(club.getId())) {
+                    return other.getName();
+                }
+            }
+        }
+        return null;
     }
 
     public void updateDynamicComponents() {
@@ -167,7 +202,8 @@ public class CupDetailScreenTable extends VisTable {
             }
         }
         // SCO-CUP: why the player's club is not in this cup (not a member of its association, no side, cut)
-        String why = whyNotEntered(selectedCup, currentEdition, currentGame != null ? currentGame.getCurrentClub() : null);
+        String why = whyNotEntered(currentGame, selectedCup, currentEdition,
+            currentGame != null ? currentGame.getCurrentClub() : null);
         if (why != null) {
             VisLabel whyLine = CompetitionUi.dim(why);
             whyLine.setName("cupWhyLine");

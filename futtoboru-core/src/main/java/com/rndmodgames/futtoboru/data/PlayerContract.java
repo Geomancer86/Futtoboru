@@ -124,6 +124,10 @@ public class PlayerContract implements Serializable {
     private Integer season;
     /** Weekly pay in the close season (May-August); zero = no summer pay */
     private BigDecimal summerWage = BigDecimal.ZERO;
+    /** ECO88-01: the wage he signed for at the career's start (his ask while that engagement runs), or null */
+    private BigDecimal signedAsk;
+    /** ECO88-01: the last season of the engagement {@link #signedAsk} was signed for */
+    private Integer signedAskSeason;
     /** An amateur's weekly expenses in the playing season (fares, loss of time); amateurs take no wage */
     private BigDecimal weeklyExpenses = BigDecimal.ZERO;
     /** R-07: the job found for him (an occupation id of {@code Signings.JOBS}), or null */
@@ -656,6 +660,24 @@ public class PlayerContract implements Serializable {
 
     public void setCleanSheets(Integer cleanSheets) {
         this.cleanSheets = cleanSheets;
+    }
+
+    /**
+     * ECO88-01: the ask he signed his start terms on, while that engagement runs (its last season not past and not
+     * renewed: a new engagement moves {@link #getLastSeason()}); null otherwise, and in saves made before it.
+     */
+    public BigDecimal signedAskOn(int season) {
+        if (signedAsk == null || signedAskSeason == null || season > signedAskSeason
+                || !signedAskSeason.equals(getLastSeason())) {
+            return null;
+        }
+        return signedAsk;
+    }
+
+    /** ECO88-01: records the wage he signed for at the start as his ask for this engagement */
+    public void signAsk(BigDecimal ask) {
+        this.signedAsk = ask;
+        this.signedAskSeason = getLastSeason();
     }
 
     /** @return the season the engagement is for (1888 = 1888-89), or null in a save made before G-04 */

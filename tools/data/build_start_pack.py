@@ -32,6 +32,7 @@ sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
 import fa_qualifying  # noqa: E402
 import fill_squad  # noqa: E402
+import fill_start65_squads  # noqa: E402  FIX-SCO65-A
 import gen_fill  # noqa: E402
 import name_pool  # noqa: E402
 name_pool_mod = name_pool  # reuse_generated has a parameter of the same name as the module
@@ -456,6 +457,22 @@ def start_balance(contracts: list, economies: list, club: str, league: bool, men
     share = mine / top if isinstance(mine, (int, float)) and isinstance(top, (int, float)) and top else 1
     need = men * LEAGUE_COST_PER_MAN * share
     return int(max(floor, -(-need // 10) * 10))
+
+
+CLOSE_SEASON_RUNNING = 0.5  # ECO-COVER (placeholder, D30): running costs beside the pay to the opening day, as a share of it
+
+
+def cover_balance(balance, wage_bill, start: datetime.date, opening: datetime.date, unit: int = 100):
+    """ECO-COVER (L4-01): a generated opening balance covers the close season: the club's weekly pay (its yearly wage
+    bill / 52, the playing wage all the way: dearer than the summer pay of an English club, so the cover holds) for each
+    week from the start to the League's opening day, plus CLOSE_SEASON_RUNNING of it (placeholder, D30; the same
+    formula as the Java fallback StartingTerms.closeSeasonNeed). A balance above it stands; a sourced balance never
+    comes here. Rounded up to `unit`."""
+    if not wage_bill or opening is None or opening <= start:
+        return balance
+    weeks = -(-(opening - start).days // 7)
+    need = wage_bill / 52.0 * weeks * (1.0 + CLOSE_SEASON_RUNNING)
+    return max(balance, int(-(-need // unit) * unit))
 
 
 def opening_day(season_rec: dict, start: datetime.date) -> datetime.date:
@@ -1506,6 +1523,13 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for f in SETUP_FIELDS + ("manager", "president"):
                 if row.get(f) is not None:
                     sq[f] = row[f]
+            bsrc = row.get("balanceSource")
+            if row.get("balance") is not None and not (isinstance(bsrc, dict) and bsrc.get("kind") == "sourced"):
+                # ECO-COVER: a generated balance opens with the close season in hand; the Java no longer raises it
+                covered = cover_balance(row["balance"], row.get("wageBill"), start, opening_day(season_rec, start))
+                if covered != row["balance"]:
+                    sq["balance"] = covered
+                    row = {**row, "balance": covered}
             if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
                 sq.pop("manager", None)
                 sq["managerPost"] = "secretary"
@@ -1540,6 +1564,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     h = apply_honours(squads, season, staging)  # START65-15: sourced caps and honours, so the famous start famous
     if h["wired"] or h["skipped"] or h["absent"]:
         print(f"honours: {h['wired']} wired; no rating row: {h['skipped']}; not in a squad: {h['absent']}")
+
+    if season == fill_start65_squads.SEASON:  # FIX-SCO65-A (SCO65-05): a sourced man with no rating takes his club's band
+        pct = gen_fill.load_strength(fill_start65_squads.STRENGTH)
+        banded = sum(fill_start65_squads.band_unrated(sq, pct.get(sq.get("club"))) for sq in squads)
+        print(f"banded: {banded} sourced men without a rating (FIX-SCO65-A)")
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so

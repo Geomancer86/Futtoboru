@@ -103,6 +103,10 @@ public final class NewGameFixture {
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(game, DatabaseLoader.getInstance().getGameData());
         // FIX-RED460: as NewCareerBuilder, every club's wages refitted to the means its stature gives
         com.rndmodgames.futtoboru.engine.contracts.StartingTerms.refitToMeans(game);
+        // ECO88-01 (FIX-RED-1213): as NewCareerBuilder, every man's ask is the wage he signed his start terms for, and
+        // every club opens with its close season in hand
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.anchorAsks(game);
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.coverCloseSeason(game);
         return game;
     }
 
