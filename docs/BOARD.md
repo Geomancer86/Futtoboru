@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NAC67-D (NAC67-05/06/07/09/10/12: Argentine 1967 wording, papers, generated names, digest labels, new-game role line, Racing money), FIX-NAC67-A (NAC67-01 English re-election replaces the Reclasificatorio/Promocional, Primera grows to 26; NAC67-02 champion/prize sent before the semis and final; NAC67-08 dates), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-D`, `ws/FIX-NAC67-A`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-NAC67-E (Liga Cordobesa table row v played matches mismatch 13 Jun 1967; 1967 Reclasificatorio/Promocional as sourced instead of plain table moves), FIX-NAC67-D (NAC67-05/06/07/09/10/12: Argentine 1967 wording, papers, generated names, digest labels, new-game role line, Racing money), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-E`, `ws/FIX-NAC67-D`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
