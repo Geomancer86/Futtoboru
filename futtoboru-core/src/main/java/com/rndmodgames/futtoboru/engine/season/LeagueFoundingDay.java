@@ -262,7 +262,7 @@ public final class LeagueFoundingDay {
         Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", league.getName() + " founded on " + now.toLocalDate()
                 + " with " + founders.size() + " clubs; " + first.getName() + " opens " + first.getStartDate().toLocalDate());
 
-        if (ctx.messages() != null) {
+        if (ctx.messages() != null && !founders.isEmpty()) { // REV-NAC67-B: a stage with no founders (the Reclasificatorio) sends no "0 clubs" letter
             List<String> names = new ArrayList<>();
             for (Club club : founders) {
                 names.add(club.getName());

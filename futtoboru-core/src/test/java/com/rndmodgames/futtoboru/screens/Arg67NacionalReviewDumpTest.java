@@ -185,6 +185,15 @@ class Arg67NacionalReviewDumpTest {
             log.append(String.format("STATS %s games=%d gpg=%.2f withLog=%d foulsGiven=%d own=%d avgAtt=%d%n", en.getKey(), a[0],
                     a[1] / (double) a[0], a[2], a[3], a[4], a[5] / a[0]));
         }
+        if (game.getCurrentClub() != null) {
+            for (com.rndmodgames.futtoboru.data.Match m : game.getCurrentClub().getPlayedMatches()) {
+                log.append("MINE ").append(m.getMatchDateTime()).append(' ').append(m.getCompetitionKind()).append('/')
+                        .append(m.getCompetitionId()).append(' ').append(m.getHomeClubId()).append(' ')
+                        .append(m.getHomeGoals()).append('-').append(m.getAwayGoals()).append(' ')
+                        .append(m.getAwayClubId()).append(" att=").append(m.getAttendance()).append('\n');
+            }
+            log.append("BALANCE ").append(game.getCurrentClub().getClubBalance()).append('\n');
+        }
         StringBuilder matches = new StringBuilder();
         com.rndmodgames.futtoboru.data.Club mine = game.getCurrentClub();
         if (mine != null) {

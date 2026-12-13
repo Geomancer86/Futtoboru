@@ -52,6 +52,16 @@ public final class CompetitionStand {
         return n == 1 ? LanguageModLoader.getValue("uxp23_point_one") : LanguageModLoader.format("uxp23_points", n);
     }
 
+    /** REV-NAC67-B: true when some club of the table has played: the season is under way, not "not begun" */
+    static boolean othersPlayed(List<LeagueTableData.Row> table) {
+        for (LeagueTableData.Row r : table) {
+            if (r.played() > 0) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** the stake of the league race: "third, 2 points off the top: the League" (the stake of a league not begun says so) */
     public static String leagueStake(SaveGame game, League league, Club own) {
         String name = Leagues.shownTitle(game, league);
@@ -63,6 +73,9 @@ public final class CompetitionStand {
             }
         }
         if (mine == null || mine.played() == 0) {
+            if (othersPlayed(table)) { // REV-NAC67-B: the stage is running and the club is not in it (missed the Nacional)
+                return LanguageModLoader.format("rev67b_stake_out", name);
+            }
             return LanguageModLoader.format("uxp23_stake_begin", name, table.size());
         }
         String place = MoveWhy.ordinal(mine.position());
