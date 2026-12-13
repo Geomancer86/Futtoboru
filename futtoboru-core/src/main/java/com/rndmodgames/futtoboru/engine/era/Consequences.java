@@ -36,6 +36,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class Consequences {
 
     public static final String MSG = "ASM_CONSEQUENCE";
+    public static final String MSG_ADMIN = "ASM_ADMINISTRATION";
     public static final String MSG_PRESS = "ASM_CONSEQUENCE_PRESS";
 
     public static final String NORMALISATION = "normalisation-committee";
@@ -47,11 +48,15 @@ public final class Consequences {
     /** the world key prefix of a club's bankruptcy step (1 = in administration, 2 = wound up, ...) */
     public static final String STEP_KEY = "club.bankruptcy.";
 
+    /** the world key prefix of the day a club took its latest step */
+    public static final String STEP_SINCE = "club.bankruptcy.since.";
+
     private static final String RESOURCE = "gamedata/core/politics/consequences.json";
 
     /** one consequence row: fires when {@code landed} exposures came out on {@code channel} (any when null) within {@code withinYears} */
     public record Rule(String id, String kind, String channel, int landed, double withinYears, double chance,
-            int months, int mandateLoss, double cooldownYears, String country, int from, int to) {
+            int months, int mandateLoss, double cooldownYears, String country, int from, int to, double seizeShare,
+            int creditEndsAtStep, int strikeCap) {
 
         boolean holds(String forCountry, int year) {
             return year >= from && year <= to && (country == null || country.equals(forCountry));
@@ -84,7 +89,8 @@ public final class Consequences {
                             r.getInt("landed", 1), r.getDouble("withinYears", 3), r.getDouble("chance", 0),
                             r.getInt("months", 0), r.getInt("mandateLoss", 0), r.getDouble("cooldownYears", 3),
                             r.getString("country", null), r.getInt("from", Integer.MIN_VALUE),
-                            r.getInt("to", Integer.MAX_VALUE)));
+                            r.getInt("to", Integer.MAX_VALUE), r.getDouble("seizeShare", 0),
+                            r.getInt("creditEndsAtStep", 0), r.getInt("strikeCap", 0)));
                 }
             }
         } catch (IOException e) {
@@ -150,6 +156,70 @@ public final class Consequences {
             }
         }
         return false;
+    }
+
+    /** ASM-23b: the countries whose league players are on strike on {@code day} (the strike's detail is its country) */
+    public static java.util.Set<String> strikeCountries(SaveGame game, LocalDate day) {
+        java.util.Set<String> out = new java.util.TreeSet<>();
+        for (Map.Entry<String, String> e : PoliticsState.read(game).consequences().entrySet()) {
+            String[] k = e.getKey().split("/");
+            String[] v = e.getValue().split("\\|", -1);
+            if (k.length == 4 && STRIKE.equals(v[0]) && !v[1].isEmpty() && !v[2].isEmpty()
+                    && !day.isBefore(LocalDate.parse(k[2])) && day.isBefore(LocalDate.parse(v[1]))) {
+                out.add(v[2]);
+            }
+        }
+        return out;
+    }
+
+    /** ASM-23b: the most times a strike may put one match off before it is played (the country's row; 0 = none) */
+    public static int strikeCap(String country, LocalDate day) {
+        for (Rule r : available(country, day)) {
+            if (STRIKE.equals(r.kind())) {
+                return r.strikeCap();
+            }
+        }
+        return 0;
+    }
+
+    /** ASM-23b: the row of a club's country that sets what its bankruptcy steps do (null when none) */
+    private static Rule bankruptcyRule(Club club, LocalDate day) {
+        String country = club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+        for (Rule r : available(country, day)) {
+            if (BANKRUPTCY.equals(r.kind())) {
+                return r;
+            }
+        }
+        return null;
+    }
+
+    /** ASM-23b: true when the club's step has reached the row's credit end: the bank's facility is withdrawn (player and AI alike) */
+    public static boolean creditEnded(SaveGame game, Club club) {
+        return game != null && game.getGameDate() != null && creditEnded(game, club, game.getGameDate().toLocalDate());
+    }
+
+    public static boolean creditEnded(SaveGame game, Club club, LocalDate day) {
+        if (game == null || club == null || club.getDataId() == null || day == null) {
+            return false;
+        }
+        int step = step(game, club.getDataId());
+        Rule r = step <= 0 ? null : bankruptcyRule(club, day);
+        return r != null && r.creditEndsAtStep() > 0 && step >= r.creditEndsAtStep();
+    }
+
+    /** ASM-23b: the club page's line for a club in trouble, with its why; null for a sound club */
+    public static String administrationLine(SaveGame game, Club club) {
+        if (game == null || club == null || club.getDataId() == null) {
+            return null;
+        }
+        int step = step(game, club.getDataId());
+        if (step <= 0) {
+            return null;
+        }
+        String since = game.getWorld().get(STEP_SINCE + club.getDataId());
+        String why = LanguageModLoader.format("asm23b_admin_why", step,
+                since == null ? "" : GameFormat.mediumDate(LocalDate.parse(since)));
+        return LanguageModLoader.format(creditEnded(game, club) ? "asm23b_admin_credit" : "asm23b_admin", why);
     }
 
     /** a club's bankruptcy step (0 = sound) */
@@ -219,10 +289,11 @@ public final class Consequences {
             if (club == null) {
                 return false;
             }
-            int step = step(game, club.getDataId()) + 1;
-            game.getWorld().put(STEP_KEY + club.getDataId(), String.valueOf(step));
+            int step = bankrupt(game, club, r, today, sent, messages);
             detail = club.getDataId() + ":" + step;
             clubName = club.getName();
+        } else if (STRIKE.equals(r.kind())) {
+            detail = country == null ? "" : country;
         }
         PoliticsState.of(game).consequences().put(prefix(body.id(), who) + today + "/" + r.id(),
                 r.kind() + "|" + (until == null ? "" : until) + "|" + detail);
@@ -257,6 +328,36 @@ public final class Consequences {
             out.forEach(messages::deliverMessage);
         }
         return removes;
+    }
+
+    /**
+     * ASM-23b: a step of administration changes the books: the creditors seize a share of a positive balance, and from
+     * the row's step the bank withdraws the facility (the budget's overdraft limit, so no club can spend into debt).
+     * The player's club gets a letter with the why; an AI club's books change the same way (D31).
+     */
+    public static int bankrupt(SaveGame game, Club club, Rule r, LocalDate today, List<Message> sent,
+            MessageManager messages) {
+        int step = step(game, club.getDataId()) + 1;
+        game.getWorld().put(STEP_KEY + club.getDataId(), String.valueOf(step));
+        game.getWorld().put(STEP_SINCE + club.getDataId(), today.toString());
+        if (club.getClubBalance() != null && club.getClubBalance().signum() > 0 && r.seizeShare() > 0) {
+            club.setClubBalance(club.getClubBalance().subtract(
+                    club.getClubBalance().multiply(java.math.BigDecimal.valueOf(r.seizeShare()))
+                            .setScale(0, java.math.RoundingMode.HALF_UP)));
+        }
+        if (creditEnded(game, club, today) && club.getBudget() != null) {
+            club.getBudget().setFacilityLimit(java.math.BigDecimal.ZERO);
+        }
+        Club mine = game.getCurrentClub();
+        if (mine != null && mine.getId() != null && mine.getId().equals(club.getId())) {
+            Message m = Presidency.letter(MSG_ADMIN, club.getName(), LanguageModLoader.format("asm23b_admin_title", club.getName()),
+                    administrationLine(game, club), club.getDataId(), today);
+            sent.add(m);
+            if (messages != null) {
+                messages.deliverMessage(m);
+            }
+        }
+        return step;
     }
 
     /** a seeded club of the country that is not yet wound up (step below 2), or null */

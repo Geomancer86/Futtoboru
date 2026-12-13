@@ -1018,6 +1018,7 @@ SPECS = {
                     "withinYears": ("num", True), "chance": ("num", True), "months": ("int", False),
                     "mandateLoss": ("int", False), "cooldownYears": ("num", False), "country": ("ref:country", False),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                    "seizeShare": ("num", False), "creditEndsAtStep": ("int", False), "strikeCap": ("int", False),
                     "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},

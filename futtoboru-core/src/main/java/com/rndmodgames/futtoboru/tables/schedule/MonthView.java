@@ -492,6 +492,7 @@ final class MonthView {
             // ENG-DARKSTOP: a meeting stopped for bad light is replayed
             String why = text(flood ? "schedule_why_flood"
                     : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement"
+                    : Postponements.STRIKE_WHY.equals(match.getPostponedWhy()) ? "schedule_why_strike"
                     : com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(match.getPostponedWhy())
                             ? "schedule_why_darkness"
                     // ENG-FOGSTOP: or for fog
