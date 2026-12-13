@@ -84,6 +84,8 @@ public final class SaveMigrations {
         // SIGN-FOLLOW: v21 -> v22 adds the optional game.signingSteps (the Signing views' steps and drafts, once static
         // memory); an older save holds none and its views open at the Target step
         STEPS.put(21, UnaryOperator.identity());
+        // ASM-23 (D89): v22 -> v23 adds the optional consequences ledger to game.politics; an older save holds none
+        STEPS.put(22, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

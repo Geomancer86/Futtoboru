@@ -122,6 +122,9 @@ public final class Presidency {
 
     /** null when he may stand for the chair, else the why: he must sit on the body's executive and hold no barred post */
     public static String mayStand(SaveGame game, LivingHistoryData data, Body body, Office office) {
+        if (Consequences.barred(game, body.id(), CAST_PLAYER)) { // ASM-23: a court case ended his career in office
+            return LanguageModLoader.format("asm23_barred", body.name());
+        }
         Office exec = ExecSeat.officeOf(body);
         if (exec == null || !ExecSeat.seated(game, body, exec)) {
             return LanguageModLoader.format("pres_need_exec", body.name());
@@ -316,7 +319,7 @@ public final class Presidency {
         }
         Seat seat = ExecSeat.seat(body, exec);
         boolean member = seat.seated(game);
-        boolean chair = holds(game, body);
+        boolean chair = holds(game, body) && !Consequences.suspended(game, body.id(), CAST_PLAYER, today); // ASM-23
         if (!member && !chair) {
             return sent;
         }

@@ -428,7 +428,7 @@ public final class Exposure {
             }
             who = h.name();
         }
-        if (today.getDayOfMonth() == 1) {
+        if (today.getDayOfMonth() == 1 && !Consequences.suspended(game, body.id(), who, today)) {
             Country c = OfficeHolders.countryOf(data, body, today);
             Message m = monthly(game, body.id(), body.name(), c == null ? null : c.getDataId(), who, today, rng,
                     messages);
@@ -438,6 +438,11 @@ public final class Exposure {
         }
         if (game.getPolitics() != null) {
             sent.addAll(settle(game, body.id(), body.name(), who, today, rng, messages));
+            if (!sent.isEmpty()) { // ASM-23: what came out today may bring something down
+                Country c = OfficeHolders.countryOf(data, body, today);
+                sent.addAll(Consequences.after(game, data, body, pres, c == null ? null : c.getDataId(), who, today,
+                        rng, messages));
+            }
         }
         return sent;
     }

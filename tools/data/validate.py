@@ -1012,6 +1012,12 @@ SPECS = {
                    "exposure": ("num", True), "delayYears": ("num", False), "country": ("ref:country", False),
                    "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                    "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-23 (D89): a consequence of exposure; it never carries a person either
+    "consequence": {"id": ("str", True), "kind": ("str", True), "channel": ("str", False), "landed": ("int", True),
+                    "withinYears": ("num", True), "chance": ("num", True), "months": ("int", False),
+                    "mandateLoss": ("int", False), "cooldownYears": ("num", False), "country": ("ref:country", False),
+                    "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1581,6 +1587,7 @@ PACK_FILES = {
     "politics/blocs.json": ("bloc_rule", None),
     "politics/advisors.json": ("advisor_rule", None),
     "politics/temptations.json": ("temptation", None),
+    "politics/consequences.json": ("consequence", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -1655,10 +1662,10 @@ def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
     if not isinstance(rec, dict):
         rep.error(where, f"expected an object, got {type(rec).__name__}")
         return
-    if spec_name == "temptation":  # ASM-21: no person field, named in the message
+    if spec_name in ("temptation", "consequence"):  # ASM-21/23: no person field, named in the message
         for k in rec:
             if k.lower() in TEMPTATION_PERSON_FIELDS:
-                rep.error(where, f"a temptation names no person (`{k}`)")
+                rep.error(where, f"a {spec_name} names no person (`{k}`)")
     for k in rec:
         if k not in spec:
             rep.error(where, f"unknown field `{k}` (allowed: {', '.join(spec)})")
