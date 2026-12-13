@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-1888 (regression review of the 1888-89 career after today's shared-system changes: screens, letters, match day; bugs as cards), TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-NATREV-A (NATREV-03/06/07/08/09/10: venues, no club letters for a club-less manager, balanced XIs for all sides, start on the era identity, dated Northern Ireland name, job-seeker wording), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-1888`, `ws/TAC66-27b`, `ws/FIX-NATREV-A`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
+| REV-1888 (regression review of the 1888-89 career after today's shared-system changes: screens, letters, match day; bugs as cards), TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-1888`, `ws/TAC66-27b`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -167,6 +167,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
 |---|---|---|
+| NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
