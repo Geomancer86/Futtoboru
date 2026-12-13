@@ -1148,7 +1148,7 @@ public final class Training {
             if (told++ < 2) { // two changes at most: he does not nag
                 String id = advice.get(kind);
                 out.append(' ').append(LanguageModLoader.format("trainer_note_would",
-                        LanguageModLoader.getValue(METHOD_KIND + kind),
+                        LanguageModLoader.getValue(METHOD_KIND + kind).toLowerCase(java.util.Locale.ROOT),
                         LanguageModLoader.getValue(METHOD_NAME + id.replace('-', '_')),
                         LanguageModLoader.getValue(METHOD_WHY + id.replace('-', '_'))));
             }

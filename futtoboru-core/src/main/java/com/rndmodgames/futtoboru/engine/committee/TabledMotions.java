@@ -389,8 +389,9 @@ public final class TabledMotions {
         String what = LanguageModLoader.getValue(kindKey(m.getKind()));
         String text = LanguageModLoader.format("tabled_body", what) + "\n"
                 + LanguageModLoader.getValue(whyKey(m.getKind())) + "\n"
-                + LanguageModLoader.format("tabled_cost", m.getCostPence() > 0
-                        ? GameFormat.money(Shortlists.pounds(m.getCostPence())) : "-")
+                + (m.getCostPence() > 0
+                        ? LanguageModLoader.format("tabled_cost", GameFormat.money(Shortlists.pounds(m.getCostPence())))
+                        : LanguageModLoader.getValue("tabled_cost_none"))
                 + "\n" + LanguageModLoader.getValue(forecast(club, m.getKind())) + "\n"
                 + LanguageModLoader.getValue("tabled_ask");
         Message letter = base(MSG_TABLED, LanguageModLoader.format("tabled_title", what, GameFormat.mediumDate(now.toLocalDate())), text, now);
