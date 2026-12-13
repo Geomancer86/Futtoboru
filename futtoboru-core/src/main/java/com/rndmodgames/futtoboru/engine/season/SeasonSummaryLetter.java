@@ -47,11 +47,16 @@ public final class SeasonSummaryLetter {
         if (position < 0) {
             return null;
         }
+        java.util.List<Long> order = new java.util.ArrayList<>();
+        for (Club c : standings) {
+            order.add(c == null ? null : c.getId());
+        }
+        int[] zonePlace = com.rndmodgames.futtoboru.engine.season.LeagueSections.placeInSection(season, order, club.getId());
         String seasonName = season != null && season.getName() != null ? season.getName() : league.getName();
         LocalDateTime from = season != null ? season.getStartDate() : null;
 
         StringBuilder text = new StringBuilder();
-        text.append(LanguageModLoader.format("msg_season_summary_position", club.getName(), position, standings.size(),
+        text.append(LanguageModLoader.format("msg_season_summary_position", club.getName(), zonePlace[0], zonePlace[1],
                 league.getName(), club.getPoints())).append("\n\n");
 
         // top League scorer of the club this season

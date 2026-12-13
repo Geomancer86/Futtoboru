@@ -538,7 +538,13 @@ public class MessageManager {
         content.append(LanguageModLoader.format("msg_league_welcome_accepted", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName())));
         content.append("\n\n");
 
-        if (league.getLeagueClubs() != null) {
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, seasonStart);
+        if (zone != null) { // REV-NAC67: a division in zones says its zone, not "22 clubs, each twice"
+            content.append(LanguageModLoader.format("msg_league_welcome_zone",
+                    zone.name(), zone.view().getLeagueClubs().size() - 1));
+            content.append("\n\n");
+        } else if (league.getLeagueClubs() != null) {
             content.append(LanguageModLoader.format("msg_league_welcome_clubs", league.getLeagueClubs().size()));
             content.append("\n\n");
         }

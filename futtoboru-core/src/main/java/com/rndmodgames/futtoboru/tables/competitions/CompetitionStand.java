@@ -32,12 +32,19 @@ public final class CompetitionStand {
         if (league == null || own == null || league.getLeagueClubs() == null || !league.getLeagueClubs().contains(own)) {
             return null;
         }
-        for (LeagueTableData.Row r : LeagueTableData.rows(league, own, Leagues.competitionIdOf(game, league))) {
+        for (LeagueTableData.Row r : LeagueTableData.rows(zoneView(game, league, own), own, Leagues.competitionIdOf(game, league))) {
             if (r.own()) {
                 return r;
             }
         }
         return null;
+    }
+
+    /** REV-NAC67: a division in sections counts the club's place in its own section (the Metropolitano's zone of 11, not 22) */
+    static League zoneView(SaveGame game, League league, Club own) {
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, own, game.getGameDate());
+        return zone == null ? league : zone.view();
     }
 
     /** "1 point", "2 points" */
@@ -48,7 +55,7 @@ public final class CompetitionStand {
     /** the stake of the league race: "third, 2 points off the top: the League" (the stake of a league not begun says so) */
     public static String leagueStake(SaveGame game, League league, Club own) {
         String name = Leagues.shownTitle(game, league);
-        List<LeagueTableData.Row> table = LeagueTableData.rows(league, own, Leagues.competitionIdOf(game, league));
+        List<LeagueTableData.Row> table = LeagueTableData.rows(zoneView(game, league, own), own, Leagues.competitionIdOf(game, league));
         LeagueTableData.Row mine = null;
         for (LeagueTableData.Row r : table) {
             if (r.own()) {
@@ -80,7 +87,12 @@ public final class CompetitionStand {
 
     /** the club's next unplayed league match of {@code league} on or after {@code today} (null: none) */
     public static Match nextLeagueMatch(SaveGame game, League league, Club own, LocalDateTime today) {
-        Long id = Leagues.competitionIdOf(game, league);
+        Match byId = nextLeagueMatch(game, league, own, today, Leagues.competitionIdOf(game, league));
+        // REV-NAC67: a division whose year has two competition ids (Metropolitano, Nacional) carries the sibling's id
+        return byId != null ? byId : nextLeagueMatch(game, league, own, today, null);
+    }
+
+    private static Match nextLeagueMatch(SaveGame game, League league, Club own, LocalDateTime today, Long id) {
         Match next = null;
         for (Match m : own.getScheduledMatches() == null ? List.<Match>of() : own.getScheduledMatches()) {
             if (m == null || m.getMatchDateTime() == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchType() == null || m.getMatchType() != Match.LEAGUE_MATCH
@@ -99,7 +111,7 @@ public final class CompetitionStand {
     public static String leagueLine(SaveGame game, League league, Club own, DateTimeFormatter fmt, Country leagueCountry) {
         LeagueTableData.Row mine = rowOf(game, league, own);
         if (mine != null) {
-            int clubs = league.getLeagueClubs().size();
+            int clubs = zoneView(game, league, own).getLeagueClubs().size();
             String place = LanguageModLoader.format("uxp23_place", MoveWhy.ordinal(mine.position()), clubs, mine.points());
             Match next = nextLeagueMatch(game, league, own, game.getGameDate());
             return next == null ? place + " " + LanguageModLoader.getValue("uxp23_season_done")

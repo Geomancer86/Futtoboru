@@ -1062,11 +1062,22 @@ public final class CommitteeManager {
 
         if (c.getTargetPosition() != null) {
             Integer place = lastPosition(leagueOf(game, club), club, year);
+            int zoneSize = c.getLeagueSize() != null ? c.getLeagueSize() : (place == null ? 0 : place);
             if (place != null) {
+                CompetitionEdition done = edition(leagueOf(game, club), year);
+                java.util.List<Long> order = new java.util.ArrayList<>();
+                for (LeagueStandingRow row : done.getFinalStandings()) { // REV-NAC67: the place in the club's own zone
+                    order.add(row.getClubId());
+                }
+                int[] inZone = com.rndmodgames.futtoboru.engine.season.LeagueSections.placeInSection(done, order, club.getId());
+                if (done.getSections() != null && done.getSections().size() >= 2) {
+                    place = inZone[0];
+                    zoneSize = inZone[1];
+                }
                 boolean met = place <= c.getTargetPosition();
                 delta += met ? 8 : -Math.min(16, 6 + 2 * (place - c.getTargetPosition()));
                 lines.append(LanguageModLoader.format(met ? "committee_review_league_met" : "committee_review_league_missed",
-                        place, c.getLeagueSize() != null ? c.getLeagueSize() : place, c.getTargetPosition()))
+                        place, zoneSize, c.getTargetPosition()))
                         .append('\n');
             }
         }
