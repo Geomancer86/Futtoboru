@@ -209,8 +209,9 @@ class AiModernTests {
     }
 
     /**
-     * TAC66-27 (AI parity): AI clubs plan their corners on the modern sheet: most pick a routine and a set-up, a side
-     * with a great header goes to the near post, the same club and season always pick the same, and an 1890 sheet
+     * TAC66-27 (AI parity): AI clubs plan their corners on the modern sheet: most pick a routine (the set-up stays as
+     * usual until tuned), a side with a great header goes to the near post, the same club and season always pick the
+     * same, and an 1890 sheet
      * never gets either.
      */
     @Test
@@ -222,7 +223,7 @@ class AiModernTests {
             setUps += t.getStep("cornerDefence") != null ? 1 : 0;
         }
         assertTrue(routines > 20 && routines < 40, "most plan a corner routine, some leave it to the taker: " + routines);
-        assertTrue(setUps > 20 && setUps < 40, "most pick a corner set-up: " + setUps);
+        assertEquals(0, setUps, "no corner set-up until zonal and man for man are tuned");
 
         String step = null;
         for (int i = 0; i < 10 && step == null; i++) { // a club the plain draw leaves alone has no routine at all

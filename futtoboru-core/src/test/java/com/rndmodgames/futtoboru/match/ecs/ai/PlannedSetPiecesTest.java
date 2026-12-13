@@ -185,6 +185,7 @@ class PlannedSetPiecesTest {
 
     @Test
     void theDefendingSetUpChangesWhereItsMenStand() {
+        // the engine plays both set-ups; the sheet gates them off until they let in fewer shots than as usual
         double[] plain = goalmouthMen(0);
         double[] zonal = goalmouthMen(1);
         double[] man = goalmouthMen(2);
