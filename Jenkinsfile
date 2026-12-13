@@ -20,7 +20,7 @@ pipeline {
 
     agent {
         // auto (and null on a job's very first run): the job "Futtoboru Windows" builds on TOSHIBA, every other job on EXECUTOR_BACKUP
-        label "${(params.BUILD_NODE && params.BUILD_NODE != 'auto') ? params.BUILD_NODE : ((env.JOB_NAME == 'Futtoboru Windows' || params.TEST_TIER == 'long') ? 'TOSHIBA' : 'EXECUTOR_BACKUP')}"
+        label "${(params.BUILD_NODE && params.BUILD_NODE != 'auto') ? params.BUILD_NODE : ((env.JOB_NAME == 'Futtoboru Windows' || env.JOB_NAME == 'Futtoboru Long' || params.TEST_TIER == 'long') ? 'TOSHIBA' : 'EXECUTOR_BACKUP')}"
     }
 
     parameters {
@@ -92,7 +92,8 @@ pipeline {
         // develop is checked by the nightly cron below (lanes still run their own tests + the nine guards before push)
         pollSCM('')
         // GATE-01 / INF-03: the daily verdict on develop, early morning (TimerTrigger cause -> tier daily)
-        cron(env.BRANCH_NAME ? '' : 'H 3 * * *')
+        // SPD-01 (producer 11 Dec): TOSHIBA runs the @Tag(long) tier nightly in "Futtoboru Long"; its Windows full tier is weekly
+        cron(env.BRANCH_NAME ? '' : (env.JOB_NAME == 'Futtoboru Long' ? 'H 1 * * *' : (env.JOB_NAME == 'Futtoboru Windows' ? 'H 3 * * 0' : 'H 3 * * *')))
     }
 
     options {
@@ -138,7 +139,9 @@ pipeline {
                     env.NIGHTLY = currentBuild.getBuildCauses('hudson.triggers.TimerTrigger$TimerTriggerCause') ? 'true' : 'false'
                     def tier = params.TEST_TIER ?: 'auto'
                     if (tier == 'auto') {
-                        if (env.NIGHTLY == 'true') {
+                        if (env.JOB_NAME == 'Futtoboru Long') {
+                            tier = 'long'
+                        } else if (env.NIGHTLY == 'true') {
                             tier = 'daily'
                         } else if (env.BRANCH == 'main') {
                             tier = 'smoke'
