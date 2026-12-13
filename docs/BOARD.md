@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-NAC67 (resumed: 1967 Metropolitano -> Nacional review), FIX-L4-CUPS (L4-02 League Cup gives a Fourth Division club no tie, L4-03 FA Cup 1st round tie skipped when a qualifying winner is undetermined, L4-04 3.8M SKIPPING debug lines, L4-06 Charity Shield offered to a Fourth Division side), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAC67`, `ws/FIX-L4-CUPS`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-NAC67-A (NAC67-01 English re-election replaces the Reclasificatorio/Promocional, Primera grows to 26; NAC67-02 champion/prize sent before the semis and final; NAC67-08 dates), FIX-L4-CUPS (L4-02 League Cup gives a Fourth Division club no tie, L4-03 FA Cup 1st round tie skipped when a qualifying winner is undetermined, L4-04 3.8M SKIPPING debug lines, L4-06 Charity Shield offered to a Fourth Division side), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-A`, `ws/FIX-L4-CUPS`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -173,6 +173,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | CAL-DRIFT | ECS goals: 1888-89 one seed 4.97 gpg v real 4.45 (high), Argentina 1965 Boca dump ECS 1.65 v instant 2.40 and band 2.0-2.6 (low) (CAL-25 had 4.41 over 4 seeds); FIX-FOULS65 warned 1896 stub 3.5 -> 5.8. Read the Long nightly (CAL-66 + E-20 bands) first; then a multi-seed check 1888/1896/1965 and tune only what is outside its band | M, Opus, after the nightly |
 | SHEET-ECS | player club does worse than its AI self on ECS (Kilmarnock 1965 18th v 4.6th); plus FILLER-FLAG (generated clubs by note text -> data flag) | M Opus, WS (paused 13 Dec: CPU) |
 | REV-ASM | review authority politics in play: Argentina 1967 club board -> AFA executive -> presidency | M, WS (paused 13 Dec: CPU) |
+| NAC67-03/04/11 | Argentina 1967: Racing (1966 champion) plays no Libertadores; Nacional not on the Competitions screen by 7 Aug; Racing 20th of 22 in the sim (reached the real final): squad strength | M, WS |
+| NAC67-05/06/07/09/10/12 | Argentina 1967 text: English/1888 words in letters (re-election, public house, temperance, pedestrian, Saturday press on Sunday matches, men of your station, "Racing Club ground" for the Cilindro); 5 papers print identical bodies; generated names clash with real people (Zubeldía, Antonio Rossi twice); ambiguous digest labels (Racing de Córdoba); new-game card says Secretary for a DT career; Racing balance 12.4M -> 29.9M m$n in 3 months | S each, WS |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
