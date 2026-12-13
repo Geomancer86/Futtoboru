@@ -372,7 +372,8 @@ public final class MatchEventDetector {
 
     private void goal(LawRecord r, long now, boolean disputed) {
         PossessionComponent poss = possession();
-        int index = poss != null ? poss.lastTouchIndex : -1;
+        int index = com.rndmodgames.futtoboru.match.ecs.action.GoalCredit.creditedIndex(poss, r.scoringTeam, now,
+                world.tickSeconds()); // FIX-REV88-D: a keeper's touch or a deflection on a shot is the shooter's
         int team = team(index);
         boolean own = team >= 0 && team != r.scoringTeam;
         log.add(now, MatchEventType.GOAL, r.scoringTeam, ref(index), -1, r.x, r.y,
