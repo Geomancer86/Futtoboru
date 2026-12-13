@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NATREV-A (NATREV-03/06/07/08/09/10: venues, no club letters for a club-less manager, balanced XIs for all sides, start on the era identity, dated Northern Ireland name, job-seeker wording), FIX-NATREV-B (NATREV-01/04/05: tour geography + pre-tournament rule, AI international scorers, unplayable fixtures), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NATREV-A`, `ws/FIX-NATREV-B`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
+| TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-NATREV-A (NATREV-03/06/07/08/09/10: venues, no club letters for a club-less manager, balanced XIs for all sides, start on the era identity, dated Northern Ireland name, job-seeker wording), FIX-NATREV-B (NATREV-01/04/05: tour geography + pre-tournament rule, AI international scorers, unplayable fixtures), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/TAC66-27b`, `ws/FIX-NATREV-A`, `ws/FIX-NATREV-B`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,7 +168,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
-| TAC66-27b | defending corner set-ups (zonal / man for man) gated off: tuning moved shots only within noise; zone defenders need a real ball-winning mechanism, then reopen the option and AI picks | M, Opus |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
