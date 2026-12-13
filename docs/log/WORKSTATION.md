@@ -2015,3 +2015,4 @@
 - 2026-12-13 WS PM · CLAIM · FIX-ARG67R-C.
 - 2026-12-13 WS PM · MERGE · ws/FIX-REV88-B (REV88-01 Finances in committee words for a members' committee club (*_committee keys); 04 books already right (FriendlyGuarantee.book pays from home funds as a loss), letter now says so; 05 live take = expected (FriendlyGuarantee.expected), booked after. CLAIM · FIX-REV88-C (bid form/warnings gp01b/gp09b).
 - 2026-12-13 WS PM · MERGE · ws/FIX-REV88-C (CommitteeBodies.wording: committee clubs read President/committee on the bid-form purse lines, over-budget stop + letter, ground-works letters, week 'awaits your answer'; board/comisión clubs unchanged). REV88 cards all merged.
+- 2026-12-13 WS PM · CLAIM · TAC-LAB-01a (D86: tactics round 2 + CAL-66 merged, lab unblocked; harness first, Jenkins job by the PM after).
