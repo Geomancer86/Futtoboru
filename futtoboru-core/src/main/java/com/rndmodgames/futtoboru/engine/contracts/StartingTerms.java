@@ -326,12 +326,11 @@ public final class StartingTerms {
     }
 
     /**
-     * ECO88-01 (L4-01, D31): on a new game every club opens with at least its close season in hand
-     * ({@link #closeSeasonNeed}): a committee did not start the summer unable to pay its retained men to the opening
-     * day (the guarantors, the directors' loan or the bank carried it, the data names none). A generated balance short
-     * of it is raised to it; one above it stands. Before it a 1965 Fourth Division club (Lincoln: a generated GBP 5,000
-     * against GBP 245 a week of summer pay and running costs) was in debt before its first League match on 21 August.
-     * Draw-free; the player's club and the AI's alike.
+     * ECO-COVER (L4-01, D31): a new game's balances come from data: the builders open every generated balance with its
+     * close season in hand (tools/data CLOSE_SEASON_WEEKS x the wage bill, +50% running, placeholder D30) and a sourced
+     * balance is never raised (Preston 1888's GBP 300 stands). Only a club the start data gave no balance at all (it
+     * fell back to its standing's starting balance, {@link Club#isBalanceFromFallback}) is raised to
+     * {@link #closeSeasonNeed}. Draw-free; the player's club and the AI's alike.
      */
     public static void coverCloseSeason(SaveGame g) {
         if (g == null || g.getAllClubs() == null || g.getGameDate() == null) {
@@ -339,7 +338,7 @@ public final class StartingTerms {
         }
         LocalDate day = g.getGameDate().toLocalDate();
         for (Club club : g.getAllClubs()) {
-            if (club == null || club.getClubBalance() == null) {
+            if (club == null || club.getClubBalance() == null || !club.isBalanceFromFallback()) {
                 continue;
             }
             BigDecimal need = closeSeasonNeed(club, day);

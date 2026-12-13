@@ -54,3 +54,16 @@ def test_a_rebuild_of_the_1965_packs_changes_no_shipped_file(tmp_path):
             if not q.is_file() or q.read_bytes() != p.read_bytes():
                 changed.append(p.relative_to(ROOT).as_posix())
     assert not changed, "a rebuild would change built files (edit the staged input, then rebuild): " + ", ".join(changed[:20])
+
+
+def test_generated_balance_covers_the_close_season_and_a_sourced_one_is_not_here():
+    """ECO-COVER (L4-01): the generated balance opens with weeks x the weekly pay x 1.5 in hand; one above it stands."""
+    import datetime
+    start, opening = datetime.date(1965, 4, 1), datetime.date(1965, 8, 21)
+    covered = bsp.cover_balance(5000, 26000, start, opening)
+    assert covered == 15800  # 21 weeks of 500 pounds, +50% running = 15,750, up to the hundred
+    assert bsp.cover_balance(40000, 26000, start, opening) == 40000
+    assert bsp.cover_balance(5000, None, start, opening) == 5000
+    row = next(r for r in json.loads((ROOT / "season-1965-66" / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))
+               if r["club"] == "lincoln-city")
+    assert row["balance"] == 15800

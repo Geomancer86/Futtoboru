@@ -2334,6 +2334,9 @@ public class DatabaseLoader {
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
+            // ECO-COVER: only a club with no balance in data at all (no squad balance, no economy row of its standing)
+            club.setBalanceFromFallback(!sq.has("balance") && !hasEconomyRow(startYear, club.getDataId(),
+                    leagueClubs.contains(club.getDataId())));
 
             if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
                 club.setSubscriptions(sq.decimal("subscriptions"));
@@ -2700,6 +2703,18 @@ public class DatabaseLoader {
                 leagueClub).getStanding();
         return com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear), standing)
                 .getStartingBalance();
+    }
+
+    /** ECO-COVER: true when the data's economy rows hold a row for the club's standing (its starting balance is data) */
+    private boolean hasEconomyRow(int startYear, String clubDataId, boolean leagueClub) {
+        String standing = com.rndmodgames.futtoboru.data.ContractBand.forClub(getContractBands(startYear), clubDataId,
+                leagueClub).getStanding();
+        for (com.rndmodgames.futtoboru.data.ClubEconomy e : getEconomies(startYear)) {
+            if (e != null && e.getStanding() != null && e.getStanding().equals(standing)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** G-12a: the club economies of the latest data season starting on or before {@code startYear} (may be empty) */
