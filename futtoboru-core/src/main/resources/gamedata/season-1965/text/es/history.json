@@ -8,7 +8,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys"
-      ]
+      ],
+      "historyFrom": [
+        "1963-12-31",
+        "2014-06-30"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "argentino-de-quilmes": {
       "hook": "Estudiantes que fundaron su propio club porque el británico de Quilmes no aceptaba criollos.",
@@ -19,7 +24,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Argentino_de_Quilmes",
         "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1902-12-31",
+        "1918-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "argentinos-juniors": {
       "hook": "Un club de La Paternal que subió de la Liga Central a Primera en 1921.",
@@ -29,7 +39,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Atl%C3%A9tica_Argentinos_Juniors"
-      ]
+      ],
+      "historyFrom": [
+        "1904-12-31",
+        "1925-12-31"
+      ],
+      "hookFrom": "1921-12-31"
     },
     "arsenal-de-sarandi": {
       "hook": "El Viaducto de Sarandí, en primera desde 2002.",
@@ -39,7 +54,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Arsenal_de_Sarand%C3%AD"
-      ]
+      ],
+      "historyFrom": [
+        "1964-12-31",
+        "2002-12-31"
+      ],
+      "hookFrom": "2002-12-31"
     },
     "banfield-athletic-club": {
       "hook": "Un club de pueblo ferroviario nacido para el cricket que llegó al fútbol por la Segunda División.",
@@ -51,7 +71,12 @@
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
         "https://www.rsssf.org/tablesa/arg1897.html",
         "https://www.rsssf.org/tablesa/arg1898.html"
-      ]
+      ],
+      "historyFrom": [
+        "1896-12-31",
+        "1900-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "barracas-central": {
       "hook": "El club rojiblanco de Barracas, Buenos Aires, fundado en 1904 y en Primera División desde 2021.",
@@ -61,7 +86,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Barracas_Central"
-      ]
+      ],
+      "historyFrom": [
+        "1916-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "boca-juniors": {
       "hook": "Hijos de genoveses lo fundaron en La Boca en abril de 1905 y llego a Primera en 1913.",
@@ -72,7 +102,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Boca_Juniors",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors"
-      ]
+      ],
+      "historyFrom": [
+        "1912-12-31",
+        "1915-12-31"
+      ],
+      "hookFrom": "1913-12-31"
     },
     "central-cordoba-rosario": {
       "hook": "Un club de ferroviarios de Rosario cuya cancha lleva el nombre de su figura, Gabino Sosa.",
@@ -82,7 +117,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Rosario)"
-      ]
+      ],
+      "historyFrom": [
+        "1914-12-31",
+        "1969-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "chacarita-juniors": {
       "hook": "El club porteño nacido en un local del Partido Socialista.",
@@ -93,7 +133,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
-      ]
+      ],
+      "historyFrom": [
+        "1906-12-31",
+        "1931-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "chaco-for-ever": {
       "hook": "El club albinegro de Resistencia, fundado en 1913, dos temporadas en Primera División (1989-91).",
@@ -103,7 +148,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Chaco_For_Ever"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "1991-06-30"
     },
     "club-almagro": {
       "hook": "El club tricolor que subió en 1937 y bajó en 1938.",
@@ -113,7 +163,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Almagro"
-      ]
+      ],
+      "historyFrom": [
+        "1916-12-31",
+        "1938-12-31"
+      ],
+      "hookFrom": "1938-12-31"
     },
     "club-almirante-brown": {
       "hook": "El Mirasol de La Matanza, fundado en 1912, con una temporada en Primera División (1970).",
@@ -123,7 +178,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
-      ]
+      ],
+      "historyFrom": [
+        "1967-12-31",
+        "2020-12-31"
+      ],
+      "hookFrom": "1970-12-31"
     },
     "club-atletico-acassuso": {
       "hook": "Los Quemeros de Villa Acassuso, un club de San Isidro que jugó en la primera de los años veinte y treinta.",
@@ -133,7 +193,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Acassuso"
-      ]
+      ],
+      "historyFrom": [
+        "1983-12-31",
+        "2007-06-30"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "club-atletico-atlanta": {
       "hook": "Club de Villa Crespo fundado en 1904 que llego a Primera en 1912.",
@@ -143,7 +208,11 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta",
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
-      ]
+      ],
+      "historyFrom": [
+        "1912-12-31"
+      ],
+      "hookFrom": "1912-12-31"
     },
     "club-atletico-belgrano": {
       "hook": "El club celeste de Alberdi, en Córdoba, fundado por niños en 1905.",
@@ -153,7 +222,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
-      ]
+      ],
+      "historyFrom": [
+        "1929-12-31",
+        "1991-12-31"
+      ],
+      "hookFrom": "1905-12-31"
     },
     "club-atletico-central-cordoba-santiago-del-estero": {
       "hook": "El Ferroviario de Santiago del Estero, campeón de la Copa Argentina en 2024.",
@@ -163,7 +237,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
-      ]
+      ],
+      "historyFrom": [
+        "2021-12-31",
+        "2025-12-31"
+      ],
+      "hookFrom": "2024-12-31"
     },
     "club-atletico-central-norte-salta": {
       "hook": "El Cuervo de Salta, de negro desde 1921 y habitual campeón de la Liga Salteña.",
@@ -173,7 +252,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
-      ]
+      ],
+      "historyFrom": [
+        "1955-12-31",
+        "2010-06-30"
+      ],
+      "hookFrom": "1921-12-31"
     },
     "club-atletico-colegiales-argentina": {
       "hook": "Un club de Buenos Aires fundado por anarquistas en 1908 que jugó en los años veinte como Sportivo del Norte.",
@@ -184,7 +268,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Argentina)",
         "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1920-12-31",
+        "1928-12-31"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "club-atletico-defensores-de-belgrano": {
       "hook": "El Dragón de Núñez, rojinegro desde 1906, con cancha en el Estadio Juan Pasquale.",
@@ -194,7 +283,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_de_Belgrano"
-      ]
+      ],
+      "historyFrom": [
+        "1910-12-31",
+        "2001-06-30"
+      ],
+      "hookFrom": "1906-12-31"
     },
     "club-atletico-defensores-unidos": {
       "hook": "El Villero celeste de Zárate, fundado en 1914 por disidentes del Club Paraná.",
@@ -204,7 +298,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
-      ]
+      ],
+      "historyFrom": [
+        "1942-12-31",
+        "2022-12-31"
+      ],
+      "hookFrom": "1914-12-31"
     },
     "club-atletico-ferrocarril-midland": {
       "hook": "El club de los ferroviarios de Libertad, Merlo, campeón de la Primera B Metropolitana en 2025.",
@@ -214,7 +313,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Ferrocarril_Midland"
-      ]
+      ],
+      "historyFrom": [
+        "1933-12-31",
+        "2026-12-31"
+      ],
+      "hookFrom": "2025-12-31"
     },
     "club-atletico-huracan": {
       "hook": "Fundado en Nueva Pompeya en 1903 y reorganizado en 1908; apodado El Globo.",
@@ -224,7 +328,11 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n",
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n"
-      ]
+      ],
+      "historyFrom": [
+        "1922-12-31"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "club-atletico-independiente": {
       "hook": "Empleados de una tienda de Monserrat lo fundaron en 1904; llego a Primera en 1912.",
@@ -235,7 +343,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente"
-      ]
+      ],
+      "historyFrom": [
+        "1905-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1912-12-31"
     },
     "club-atletico-lanus": {
       "hook": "El club granate nacido de una fusión en Lanús.",
@@ -245,7 +358,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
-      ]
+      ],
+      "historyFrom": [
+        "1929-12-31",
+        "1940-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "club-atletico-los-andes": {
       "hook": "Las Mil Rayitas rojiblancas de Lomas de Zamora, fundadas el 1 de enero de 1917, con pasos por Primera en 1960-71 y 2000-01.",
@@ -255,7 +373,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
-      ]
+      ],
+      "historyFrom": [
+        "1940-12-31",
+        "2014-12-31"
+      ],
+      "hookFrom": "2001-06-30"
     },
     "club-atletico-mitre-santiago-del-estero": {
       "hook": "El Decano aurinegro de Santiago del Estero, fundado en 1907 y en la Primera Nacional desde 2017.",
@@ -265,7 +388,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
-      ]
+      ],
+      "historyFrom": [
+        "1919-12-31",
+        "2018-06-30"
+      ],
+      "hookFrom": "2017-12-31"
     },
     "club-atletico-olimpo": {
       "hook": "El Aurinegro de Bahía Blanca, fundado en 1910.",
@@ -275,7 +403,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
-      ]
+      ],
+      "historyFrom": [
+        "1942-12-31",
+        "2003-12-31"
+      ],
+      "hookFrom": "1910-12-31"
     },
     "club-atletico-patronato": {
       "hook": "El club rojinegro de Paraná, fundado por un sacerdote en 1914.",
@@ -285,7 +418,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
-      ]
+      ],
+      "historyFrom": [
+        "1956-12-31",
+        "2023-12-31"
+      ],
+      "hookFrom": "1914-12-31"
     },
     "club-atletico-san-martin-san-juan": {
       "hook": "El club verdinegro de San Juan, fundado en una peluquería en 1907.",
@@ -295,7 +433,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
-      ]
+      ],
+      "historyFrom": [
+        "1951-12-31",
+        "2024-12-31"
+      ],
+      "hookFrom": "1907-12-31"
     },
     "club-atletico-san-martin-tucuman": {
       "hook": "El Santo de Tucumán, fundado en 1909 por 14 jóvenes del sur de la ciudad, de rojo y blanco.",
@@ -305,7 +448,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
-      ]
+      ],
+      "historyFrom": [
+        "1932-12-31",
+        "2019-06-30"
+      ],
+      "hookFrom": "1909-12-31"
     },
     "club-atletico-san-telmo": {
       "hook": "El Candombero azul y celeste, fundado en 1904 en el barrio de San Telmo, con una temporada en Primera (1976).",
@@ -315,7 +463,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
-      ]
+      ],
+      "historyFrom": [
+        "1923-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "1976-12-31"
     },
     "club-atletico-sarmiento-junin": {
       "hook": "El Verde de Junín, fundado en 1911 y en Primera División desde 2021.",
@@ -325,7 +478,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Jun%C3%ADn)"
-      ]
+      ],
+      "historyFrom": [
+        "1952-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "club-atletico-temperley": {
       "hook": "El Gasolero de Turdera, un club celeste de 1912 que fue subcampeón de Primera en 1924.",
@@ -335,7 +493,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Temperley"
-      ]
+      ],
+      "historyFrom": [
+        "1924-12-31",
+        "2014-12-31"
+      ],
+      "hookFrom": "1924-12-31"
     },
     "club-atletico-tigre": {
       "hook": "Un club ribereño del norte de Buenos Aires que llegó a Primera en 1913 y aportó jugadores a la selección de 1916-17.",
@@ -345,7 +508,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "1917-12-31"
+      ],
+      "hookFrom": "1917-06-30"
     },
     "club-atletico-tucuman": {
       "hook": "El Decano del norte, fundado en Tucumán en 1902 por familias inglesas y locales.",
@@ -355,7 +523,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
-      ]
+      ],
+      "historyFrom": [
+        "1922-12-31",
+        "2017-12-31"
+      ],
+      "hookFrom": "1902-12-31"
     },
     "club-atletico-union-santa-fe": {
       "hook": "El Tatengue de Santa Fe, fundado en 1907 por antiguos miembros del Santa Fe Foot-ball Club.",
@@ -365,7 +538,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Uni%C3%B3n_de_Santa_Fe"
-      ]
+      ],
+      "historyFrom": [
+        "1918-12-31",
+        "1979-12-31"
+      ],
+      "hookFrom": "1907-12-31"
     },
     "club-deportivo-moron": {
       "hook": "El Gallo blanco y rojo de Morón, fundado en 1947, con una temporada en Primera División (1969).",
@@ -375,7 +553,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1947-12-31",
+        "2017-06-30"
+      ],
+      "hookFrom": "1969-12-31"
     },
     "club-el-porvenir": {
       "hook": "Un club de Gerli fundado en 1915 que jugó en Primera desde 1920 y sigue en las categorías bajas argentinas.",
@@ -386,7 +569,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Club_El_Porvenir",
         "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1934-12-31",
+        "2024-12-31"
+      ],
+      "hookFrom": "1920-12-31"
     },
     "club-sportivo-independiente-rivadavia": {
       "hook": "La Lepra de Mendoza, club azul fundado en 1913 y campeón de la Copa Argentina en 2025.",
@@ -396,7 +584,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-      ]
+      ],
+      "historyFrom": [
+        "1925-12-31",
+        "2025-12-31"
+      ],
+      "hookFrom": "2025-12-31"
     },
     "club-tristan-suarez": {
       "hook": "El Lechero de Tristán Suárez, Ezeiza, azul y blanco, en la Primera Nacional desde 2021.",
@@ -406,7 +599,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Tristán_Suárez"
-      ]
+      ],
+      "historyFrom": [
+        "2014-12-31",
+        "2021-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "colon-santa-fe": {
       "hook": "El club rojinegro de Santa Fe fundado por chicos, que ganó ocho campeonatos de liga antes de 1926.",
@@ -416,7 +614,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1905-12-31",
+        "1925-12-31"
+      ],
+      "hookFrom": "1926-12-31"
     },
     "deportivo-mandiyu": {
       "hook": "El club algodonero de Corrientes que llegó a primera división en 1988.",
@@ -427,7 +630,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
         "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1952-12-31",
+        "1998-12-31"
+      ],
+      "hookFrom": "1988-12-31"
     },
     "deportivo-riestra": {
       "hook": "El club blanquinegro de Nueva Pompeya, fundado en 1931 y en Primera División desde 2024.",
@@ -437,7 +645,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Riestra"
-      ]
+      ],
+      "historyFrom": [
+        "1993-12-31",
+        "2023-12-31"
+      ],
+      "hookFrom": "2024-12-31"
     },
     "estudiantes-buenos-aires": {
       "hook": "Estudiantes del Colegio Nacional que levantaron una de las mejores canchas de Palermo.",
@@ -449,7 +662,12 @@
         "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
         "https://www.rsssf.org/tablesa/arg1905.html",
         "https://www.rsssf.org/tablesa/arg1907.html"
-      ]
+      ],
+      "historyFrom": [
+        "1899-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "estudiantes-de-rio-cuarto": {
       "hook": "El club celeste de Río Cuarto, nacido de una sociedad estudiantil en 1912 y ascendido a Primera División en 2025.",
@@ -459,7 +677,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
-      ]
+      ],
+      "historyFrom": [
+        "1938-12-31",
+        "2025-12-31"
+      ],
+      "hookFrom": "2025-12-31"
     },
     "estudiantes-la-plata": {
       "hook": "Futbolistas que dejaron Gimnasia lo fundaron en La Plata en 1905; ganó el título disidente de 1913.",
@@ -470,7 +693,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
         "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata"
-      ]
+      ],
+      "historyFrom": [
+        "1905-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1913-12-31"
     },
     "ferro-carril-oeste": {
       "hook": "El club de los empleados ferroviarios de Caballito.",
@@ -481,7 +709,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
-      ]
+      ],
+      "historyFrom": [
+        "1904-12-31",
+        "1931-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "gimnasia-y-esgrima-de-jujuy": {
       "hook": "El club de Jujuy de 1931 que llegó a la primera argentina en 1994.",
@@ -491,7 +724,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-      ]
+      ],
+      "historyFrom": [
+        "1945-12-31",
+        "2009-06-30"
+      ],
+      "hookFrom": "1994-12-31"
     },
     "gimnasia-y-esgrima-de-mendoza": {
       "hook": "El club blanquinegro de Mendoza, fundado en 1908 y 20 veces campeón de la Liga Mendocina.",
@@ -501,7 +739,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
-      ]
+      ],
+      "historyFrom": [
+        "1908-12-31",
+        "2014-06-30"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "gimnasia-y-esgrima-la-plata": {
       "hook": "El club azul y blanco de La Plata, fundado en 1887, que llegó a Primera División en 1916.",
@@ -512,7 +755,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
         "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1910-12-31",
+        "1919-12-31"
+      ],
+      "hookFrom": "1916-12-31"
     },
     "godoy-cruz-antonio-tomba": {
       "hook": "El Tomba de Mendoza, ascendido a primera en 2006.",
@@ -522,7 +770,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
-      ]
+      ],
+      "historyFrom": [
+        "1959-12-31",
+        "2006-12-31"
+      ],
+      "hookFrom": "2006-12-31"
     },
     "instituto-atletico-central-cordoba": {
       "hook": "La Gloria de Córdoba, un club ferroviario de 1918.",
@@ -532,7 +785,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
-      ]
+      ],
+      "historyFrom": [
+        "1924-12-31",
+        "2006-12-31"
+      ],
+      "hookFrom": "1918-12-31"
     },
     "newells-old-boys": {
       "hook": "Exalumnos de un colegio ingles de Rosario ganaron la primera Liga Rosarina en 1905.",
@@ -543,7 +801,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Newell%27s_Old_Boys",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Newell%27s_Old_Boys"
-      ]
+      ],
+      "historyFrom": [
+        "1903-12-31",
+        "1913-12-31"
+      ],
+      "hookFrom": "1905-12-31"
     },
     "nueva-chicago": {
       "hook": "El club verdinegro de Mataderos que llevó la carrera por el título de 1925 a un desempate polémico.",
@@ -553,7 +816,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Nueva_Chicago"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "1925-12-31"
+      ],
+      "hookFrom": "1925-12-31"
     },
     "quilmes-cricket-club": {
       "hook": "El club de cricket que fue Quilmes Athletic y hoy es el Quilmes.",
@@ -563,7 +831,11 @@
       "sources": [
         "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf",
         "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
-      ]
+      ],
+      "historyFrom": [
+        "1901-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "racing-club-avellaneda": {
       "hook": "Un club de criollos de Barracas al Sud que ganó los títulos de 1913 y 1914.",
@@ -574,7 +846,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
         "https://es.wikipedia.org/wiki/Racing_Club_de_Avellaneda"
-      ]
+      ],
+      "historyFrom": [
+        "1906-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1914-12-31"
     },
     "river-plate-buenos-aires": {
       "hook": "Dos equipos de La Boca, Santa Rosa y La Rosales, se fusionaron en 1901 y subieron a Primera en diciembre de 1908.",
@@ -585,7 +862,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
         "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1901-12-31",
+        "1914-12-31"
+      ],
+      "hookFrom": "1908-12-31"
     },
     "rosario-central": {
       "hook": "Ferroviarios fundaron el club en Rosario en la Nochebuena de 1889.",
@@ -596,7 +878,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Rosario_Central",
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central"
-      ]
+      ],
+      "historyFrom": [
+        "1890-12-31",
+        "1913-12-31"
+      ],
+      "hookFrom": "1889-12-31"
     },
     "san-lorenzo-de-almagro": {
       "hook": "Un club de chicos de Almagro, con la ayuda de un sacerdote salesiano, que llegó a Primera en 1915 y se pasó a la liga disidente en 1919.",
@@ -607,7 +894,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro",
         "https://en.wikipedia.org/wiki/1915_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1915-12-31",
+        "1979-12-31"
+      ],
+      "hookFrom": "1919-12-31"
     },
     "sportivo-dock-sud": {
       "hook": "El club de Dock Sud, en Avellaneda, apodado Los Inundados, que fue tercero en la Primera argentina de 1924.",
@@ -618,7 +910,12 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
         "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1922-12-31",
+        "1933-12-31"
+      ],
+      "hookFrom": "1924-12-31"
     },
     "talleres-cordoba": {
       "hook": "Un club de los talleres ferroviarios de Córdoba que tomó las rayas del Blackburn Rovers.",
@@ -628,7 +925,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
-      ]
+      ],
+      "historyFrom": [
+        "1913-12-31",
+        "1931-12-31"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "talleres-remedios-de-escalada": {
       "hook": "Un club de los talleres ferroviarios de Lanús que llegó a la primera amateur en 1925 y a los cinco primeros en 1930.",
@@ -639,7 +941,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Argentina)"
-      ]
+      ],
+      "historyFrom": [
+        "1919-12-31",
+        "1930-12-31"
+      ],
+      "hookFrom": "1930-12-31"
     },
     "velez-sarsfield": {
       "hook": "Un club del barrio ferroviario de Floresta que pasó de equipo de barrio en 1910 a subcampeón de la liga disidente de 1919.",
@@ -650,7 +957,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
         "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n"
-      ]
+      ],
+      "historyFrom": [
+        "1915-12-31",
+        "1920-12-31"
+      ],
+      "hookFrom": "1919-12-31"
     }
   }
 }

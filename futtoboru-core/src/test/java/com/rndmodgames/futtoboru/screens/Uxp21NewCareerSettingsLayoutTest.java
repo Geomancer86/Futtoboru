@@ -211,6 +211,57 @@ class Uxp21NewCareerSettingsLayoutTest extends BaseTest {
         }
     }
 
+    /** FIX-ARG67R-C (ARG67R-08): the 1967 Argentine cards differ by ground and money, and say who is a Regional entrant */
+    @Test
+    void argentine1967CardsDifferAndSayWhoIsARegionalEntrant() {
+        application.prepareNewGame();
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            screen.pickSeasonAt(indexOf(screen, "1967"));
+            List<com.rndmodgames.futtoboru.data.Club> clubs = new ArrayList<>(
+                    new com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder(application).clubsFor(screen.choices()));
+            java.util.Set<String> grounds = new java.util.HashSet<>();
+            java.util.Set<String> money = new java.util.HashSet<>();
+            java.util.Set<String> standings = new java.util.HashSet<>();
+            for (com.rndmodgames.futtoboru.data.Club c : clubs) {
+                StartClubWords.Card card = StartClubWords.of(c, clubs);
+                grounds.add("" + card.ground());
+                money.add("" + card.money());
+                standings.add("" + card.standing());
+            }
+            assertTrue(grounds.size() >= 4, "grounds read differently: " + grounds);
+            assertTrue(money.size() >= 3, "money reads differently: " + money);
+            assertTrue(standings.size() >= 3, "standing reads differently: " + standings);
+            var builder = new com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder(application);
+            String racing = null;
+            String talleres = null;
+            for (com.rndmodgames.futtoboru.data.Club c : clubs) {
+                if ("racing-cordoba-1965".equals(c.getDataId())) {
+                    racing = builder.entrantLine(c, 1967);
+                } else if ("talleres-cordoba".equals(c.getDataId())) {
+                    talleres = builder.entrantLine(c, 1967);
+                } else if ("club-atletico-tigre".equals(c.getDataId())) {
+                    assertEquals(null, builder.entrantLine(c, 1967), "a metropolitan club has another road");
+                }
+            }
+            assertNotNull(racing);
+            assertTrue(racing.contains("entrant"), racing);
+            assertNotNull(talleres);
+            assertTrue(talleres.contains("Racing") && talleres.contains("Instituto") && talleres.contains("is not among"),
+                    talleres);
+            screen.choices().startingCountry(clubs.get(0).getCountry());
+            screen.buildStepNow(NewCareerScreen.START, false);
+            Actor card = screen.stage().getRoot().findActor("club:talleres-cordoba");
+            assertNotNull(card, "Talleres' card");
+            Label entrant = ((Group) card).findActor("club-entrant");
+            assertNotNull(entrant, "the card says whether the club is an entrant");
+            assertTrue(entrant.getText().toString().contains("is not among"), entrant.getText().toString());
+            fits(screen.stage(), "1967 start step with entrant lines");
+        } finally {
+            screen.dispose();
+        }
+    }
+
     @Test
     void settingsGroupsTellTheScaleWhy() {
         for (int[] size : SIZES) {

@@ -8,7 +8,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1882-12-31",
+        "1919-12-31"
+      ],
+      "hookFrom": "1903-12-31"
     },
     "cambridge-united": {
       "hook": "The U's, who began in 1912 as Abbey United and joined the League in 1970.",
@@ -18,7 +23,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1951-12-31",
+        "2014-12-31"
+      ],
+      "hookFrom": "1970-12-31"
     },
     "cowdenbeath": {
       "hook": "A Fife mining-town club that waited until 1905 for a League place.",
@@ -28,7 +38,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1917-12-31",
+        "1915-06-30"
+      ],
+      "hookFrom": "1905-12-31"
     },
     "dunfermline-athletic": {
       "hook": "A Fife club born of a quarrel inside the town cricket club, and the Pars.",
@@ -38,7 +53,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1885-12-31",
+        "1913-06-30"
+      ],
+      "hookFrom": "1888-01-01"
     },
     "elgin-city-fc": {
       "hook": "A Moray club formed in 1893 that reached the Scottish Cup quarter-finals in 1968 from the Highland League.",
@@ -48,7 +68,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Elgin_City_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1921-12-31",
+        "2016-12-31"
+      ],
+      "hookFrom": "1968-12-31"
     },
     "hereford-united": {
       "hook": "The Bulls of Edgar Street, a League club from 1972 to 2012, wound up in 2014.",
@@ -58,7 +83,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1976-06-30",
+        "2014-12-31"
+      ],
+      "hookFrom": "2014-12-31"
     },
     "inverness-caledonian": {
       "hook": "The Highland League giants of Telford Street, one half of today's Caledonian Thistle.",
@@ -68,7 +98,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1896-06-30",
+        "1994-12-31"
+      ],
+      "hookFrom": "1994-12-31"
     },
     "ipswich-town": {
       "hook": "An amateur club that has played at Portman Road since 1884.",
@@ -78,7 +113,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1888-12-31",
+        "1936-12-31"
+      ],
+      "hookFrom": "1884-12-31"
     },
     "peterborough-united": {
       "hook": "The Posh, formed in 1934 to replace the bankrupt Peterborough & Fletton United.",
@@ -88,7 +128,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1965-12-31",
+        "2025-06-30"
+      ],
+      "hookFrom": "1934-12-31"
     },
     "st-johnstone": {
       "hook": "Perth's Saints, who played on the South Inch and joined the League in 1911.",
@@ -98,7 +143,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1924-12-31",
+        "1914-06-30"
+      ],
+      "hookFrom": "1911-12-31"
     },
     "stirling-albion-fc": {
       "hook": "A Stirling club formed in 1945 that won the Scottish second tier four times.",
@@ -108,7 +158,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1993-12-31",
+        "2014-12-31"
+      ],
+      "hookFrom": "1945-12-31"
     },
     "stranraer-fc": {
       "hook": "The Blues of Stair Park, Challenge Cup winners in 1996.",
@@ -118,7 +173,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Stranraer_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "1907-12-31",
+        "2026-06-30"
+      ],
+      "hookFrom": "1996-12-31"
     },
     "york-city": {
       "hook": "The Minstermen of York, a League club from 1929 to 2004 and again 2012 to 2016.",
@@ -128,7 +188,12 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/York_City_F.C."
-      ]
+      ],
+      "historyFrom": [
+        "2021-12-31",
+        "2026-06-30"
+      ],
+      "hookFrom": "2016-12-31"
     }
   }
 }

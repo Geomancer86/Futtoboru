@@ -2119,6 +2119,15 @@ public class NewCareerScreen implements Screen {
         judged.setName("club-words");
         judged.setWrap(true);
         card.add(judged).colspan(2).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs"));
+        // FIX-ARG67R-C: whether the club itself is an entrant of the year's printed qualifier, and its region's places
+        String entrant = startDay != null ? builder.entrantLine(club, startDay.getYear()) : null;
+        if (entrant != null) {
+            card.row();
+            Label entry = new WrapLabel(entrant, skin.smallDimStyle);
+            entry.setName("club-entrant");
+            entry.setWrap(true);
+            card.add(entry).colspan(2).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs"));
+        }
         if (CombinationClubs.isCombinationClub(club.getDataId(), startDay, rule)) {
             // ALL-01f2: a club the Alliance will ask in 1889: tag and why line
             card.row();
