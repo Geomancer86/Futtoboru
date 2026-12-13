@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * REV-NAC67 (D85): dumps the text of every main screen and the inbox of an Argentine career (Boca 1965, Talleres 1967) a few
  * months in, to target/arg-review/*.txt, for a human review of words, era and money. Not an assertion test.
  */
-@Tag("slow")
+@Tag("long")
 class Arg67NacionalReviewDumpTest {
 
     private static final long SEED = 1967L;
