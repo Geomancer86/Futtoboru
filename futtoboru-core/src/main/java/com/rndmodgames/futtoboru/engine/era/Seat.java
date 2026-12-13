@@ -401,8 +401,8 @@ public final class Seat {
                 && Delegate.standing(game).points() >= bar(game) && Delegate.seatClub(game, body, ahead) != null
                 && !game.getDelegateBook().containsKey(prefix + " invite " + year)) {
             game.getDelegateBook().put(prefix + " invite " + year, "sent");
-            Message m = letter(msgInvite(), LanguageModLoader.format(prefix + "_invite_title", body.name()),
-                    LanguageModLoader.format(prefix + "_invite_text", body.name(), GameFormat.mediumDate(ahead),
+            Message m = letter(msgInvite(), LanguageModLoader.format(prefix + "_invite_title", Bodies.nameOf(data, body, today)),
+                    LanguageModLoader.format(prefix + "_invite_text", Bodies.nameOf(data, body, today), GameFormat.mediumDate(ahead),
                             bar(game)),
                     String.valueOf(year), today);
             ReplyMarks.mark(m, ahead.minusDays(1));
@@ -411,8 +411,8 @@ public final class Seat {
         if (today.equals(body.meeting(today.getYear())) && !today.isBefore(body.from())) {
             String result = elect(game, data, today.getYear());
             if (result != null) {
-                deliver(messages, letter(msgResult(), LanguageModLoader.format(prefix + "_result_title", body.name()),
-                        LanguageModLoader.format(prefix + "_result_" + result.replace('-', '_'), body.name()),
+                deliver(messages, letter(msgResult(), LanguageModLoader.format(prefix + "_result_title", Bodies.nameOf(data, body, today)),
+                        LanguageModLoader.format(prefix + "_result_" + result.replace('-', '_'), Bodies.nameOf(data, body, today)),
                         String.valueOf(today.getYear()), today), sent);
             }
         }

@@ -170,6 +170,16 @@ public final class CommitteeLetterActions {
             String why = Presidency.mayStand(game, data, body, office);
             if (why != null) {
                 done(t, why);
+                String post = ExecSeat.resignableClubPost(game, data, body, office);
+                if (post != null) { // ASMR-02: the statute forbids both; he may leave the club office to stand
+                    t.row();
+                    done(t, ExecSeat.resignWhy(post, body, game.getGameDate() == null ? null : game.getGameDate().toLocalDate()));
+                    t.row();
+                    button(t, INVITE_NAME + "resign", "pres_resign_club", ExecSeat.resignWhy(post, body,
+                            game.getGameDate() == null ? null : game.getGameDate().toLocalDate()), () -> {
+                        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.resign(game);
+                    }, refresh);
+                }
                 return t;
             }
             for (boolean yes : new boolean[] { true, false }) {

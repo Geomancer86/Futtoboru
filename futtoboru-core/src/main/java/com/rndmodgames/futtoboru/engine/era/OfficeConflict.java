@@ -131,8 +131,8 @@ public final class OfficeConflict {
         m.setSender(h.bodyId());
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("occ_title", side));
-        m.setPlainTextMessage(LanguageModLoader.format("occ_text", side, body.name(), office) + "\n\n"
-                + LanguageModLoader.format("occ_why", body.name(), office));
+        m.setPlainTextMessage(LanguageModLoader.format("occ_text", side, Bodies.nameOf(body, day), office) + "\n\n"
+                + LanguageModLoader.format("occ_why", Bodies.nameOf(body, day), office));
         m.setMessageTime(day.atStartOfDay());
         m.setActionData(country + "|" + h.bodyId() + "|" + h.officeId() + "|" + h.kind());
         m.setIsRead(false);

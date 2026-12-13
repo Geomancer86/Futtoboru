@@ -187,12 +187,12 @@ public final class HistBlock {
                 (carried ? CARRIED : BLOCKED) + "|" + meeting + "|" + FormatProposal.fmtShare(yes) + "|"
                         + FormatProposal.fmtShare(no) + "|" + kept + "|" + after);
         StringBuilder text = new StringBuilder(
-                LanguageModLoader.format(carried ? "hist_carried" : "hist_blocked", body.name(), after, kept));
+                LanguageModLoader.format(carried ? "hist_carried" : "hist_blocked", Bodies.nameOf(body, meeting), after, kept));
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(meeting, r, options));
         for (BlocVote.SavedGroup g : saved.groups()) {
             text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
         }
-        Message m = FormatProposal.letter(body.id(), LanguageModLoader.format("hist_title", body.name()), text.toString(),
+        Message m = FormatProposal.letter(body.id(), LanguageModLoader.format("hist_title", Bodies.nameOf(body, meeting)), text.toString(),
                 key(body.id(), comp, year), meeting.minusDays(1));
         m.setMessageType(MSG);
         return m;

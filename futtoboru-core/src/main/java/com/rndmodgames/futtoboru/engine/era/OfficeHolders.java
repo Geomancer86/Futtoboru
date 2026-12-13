@@ -458,9 +458,9 @@ public final class OfficeHolders {
         m.setMessageType(MSG_ELECTION);
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("asm_election_title", body.name(), post));
-        m.setPlainTextMessage(kept ? LanguageModLoader.format("asm_election_kept", winner, post, body.name(), years, old)
-                : LanguageModLoader.format("asm_election_new", winner, post, body.name(), years, old));
+        m.setTitle(LanguageModLoader.format("asm_election_title", Bodies.nameOf(body, day), post));
+        m.setPlainTextMessage(kept ? LanguageModLoader.format("asm_election_kept", winner, post, Bodies.nameOf(body, day), years, old)
+                : LanguageModLoader.format("asm_election_new", winner, post, Bodies.nameOf(body, day), years, old));
         m.setMessageTime(day.atStartOfDay());
         m.setActionData(body.id() + "|" + day);
         m.setIsRead(false);

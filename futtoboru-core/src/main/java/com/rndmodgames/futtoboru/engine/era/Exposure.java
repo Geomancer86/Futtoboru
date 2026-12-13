@@ -60,6 +60,8 @@ public final class Exposure {
     /** the answered letter's line: this + the offer's status */
     public static final String DONE_KEY = "asm22_done_";
     private static final DateTimeFormatter MONTH = DateTimeFormatter.ofPattern("yyyy-MM");
+    /** ASMR-06 placeholder (D30): months after a refused temptation before the same president is tempted again */
+    static final int REFUSED_COOLDOWN_MONTHS = 6;
 
     /** an offer as saved */
     public record Offer(String key, String bodyId, String who, String kindId, String portfolio, LocalDate day,
@@ -226,7 +228,7 @@ public final class Exposure {
         String side = sideOf(who);
         Map.Entry<String, Advisors.Advisor> man = tempter(game, side, bodyId);
         String key = base(bodyId, who) + "/" + today.format(MONTH);
-        if (man == null || PoliticsState.read(game).temptations().containsKey(key)) {
+        if (man == null || PoliticsState.read(game).temptations().containsKey(key) || coolingDown(game, bodyId, who, today)) {
             return null;
         }
         List<Temptations.Kind> table = Temptations.available(country, today);
@@ -254,6 +256,22 @@ public final class Exposure {
             messages.deliverMessage(m);
         }
         return m;
+    }
+
+    /** ASMR-06: true when this president refused (declined or let lapse) a temptation within the cool-down */
+    static boolean coolingDown(SaveGame game, String bodyId, String who, LocalDate today) {
+        String prefix = base(bodyId, who) + "/";
+        for (Map.Entry<String, String> e : PoliticsState.read(game).temptations().entrySet()) {
+            if (!e.getKey().startsWith(prefix)) {
+                continue;
+            }
+            Offer o = Offer.decode(e.getKey(), e.getValue());
+            if (o != null && DECLINED.equals(o.status()) && o.statusDay() != null
+                    && today.isBefore(o.statusDay().plusMonths(REFUSED_COOLDOWN_MONTHS))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     static String kindWord(String kind) {
@@ -431,17 +449,17 @@ public final class Exposure {
         }
         if (today.getDayOfMonth() == 1 && !Consequences.suspended(game, body.id(), who, today)) {
             Country c = OfficeHolders.countryOf(data, body, today);
-            Message m = monthly(game, body.id(), body.name(), c == null ? null : c.getDataId(), who, today, rng,
+            Message m = monthly(game, body.id(), Bodies.nameOf(data, body, today), c == null ? null : c.getDataId(), who, today, rng,
                     messages);
             if (m != null) {
                 sent.add(m);
             }
         }
         Country cc = OfficeHolders.countryOf(data, body, today);
-        sent.addAll(CleanTools.daily(game, body.id(), body.name(), cc == null ? null : cc.getDataId(), who, today, rng,
+        sent.addAll(CleanTools.daily(game, body.id(), Bodies.nameOf(data, body, today), cc == null ? null : cc.getDataId(), who, today, rng,
                 messages)); // ASM-24
         if (game.getPolitics() != null) {
-            sent.addAll(settle(game, body.id(), body.name(), who, today, rng, messages));
+            sent.addAll(settle(game, body.id(), Bodies.nameOf(data, body, today), who, today, rng, messages));
             if (!sent.isEmpty()) { // ASM-23: what came out today may bring something down
                 Country c = OfficeHolders.countryOf(data, body, today);
                 sent.addAll(Consequences.after(game, data, body, pres, c == null ? null : c.getDataId(), who, today,
