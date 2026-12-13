@@ -37,7 +37,8 @@ pipeline {
             steps {
                 script {
                     node(params.BUILD_NODE == 'any' ? '' : params.BUILD_NODE) {
-                        tool name: 'OpenJDK 17', type: 'jdk'
+                        // the scripted tool step only returns the path: JAVA_HOME must be set or the agent's old system Java compiles ("invalid target release: 17", lab #1)
+                        def jdkHome = tool name: 'OpenJDK 17', type: 'jdk'
                         checkout([
                             $class: 'GitSCM',
                             branches: [[name: "*/${params.BUILD_BRANCH}"]],
@@ -48,7 +49,7 @@ pipeline {
                             ]]
                         ])
                         // -Dtest runs the slow-tagged class by name (pom profile single-test); lab.out unset = skipped. Surefire hands the -D properties to the test JVM.
-                        withEnv(["LAB_OUT=${params.OUT}"]) {
+                        withEnv(["LAB_OUT=${params.OUT}", "JAVA_HOME=${jdkHome}", "PATH+JDK=${jdkHome}\\bin"]) {
                             bat '''
                                 mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest=TacticsLabJob -Dsurefire.failIfNoSpecifiedTests=false "-Dlab.out=%LAB_OUT%" "-Dlab.season=%SEASON%" "-Dlab.club=%CLUB%" "-Dlab.candidates=%CANDIDATES%" "-Dlab.rounds=%SEEDS%" "-Dlab.field=%FIELD%" "-Dlab.clubs=%CLUBS%" "-Dlab.engine=%ENGINE%" "-Dlab.seed=%SEED%" "-DargLine=-Xmx4g"
                             '''

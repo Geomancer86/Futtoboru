@@ -2061,3 +2061,4 @@
 - 2026-12-13 WS PM · MERGE · ws/FIX-L4-MISC (L4-07 FriendlyDraw.cap: a friendly never draws above the host's average played home League gate; L4-08 generated FA-qual filler clubs excluded from friendly invitations and AI friendlies (by note text -> card FILLER-FLAG); L4-05 already covered by FixArgmdBTests). L4-01 (1965 summer wages v £5,000 generated balances) handed to ECO88-01.
 - 2026-12-13 WS PM · CLAIM · SHEET-ECS (+FILLER-FLAG).
 - 2026-12-13 WS PM · MERGE · ws/FILL-R (generated/band-filled men store a banded R (0.6-0.79, placeholder) not a flat tier; 1965-66 Eng+Sco, Argentina 1965 + 1967 squads rebuilt by builders; Celtic 10.8 -> 7.8, Rangers 9.8 -> 9.2 mean place; DatabaseLoader.basisOf R-only = HAND). Seeded Argentine/1965 pins may move: watch jenkins/fast.
+- 2026-12-13 WS PM · Tactics Lab #1 failed on TOSHIBA (invalid target release 17: scripted tool step without JAVA_HOME); Jenkinsfile.tacticslab sets JAVA_HOME/PATH from the tool; re-queued.
