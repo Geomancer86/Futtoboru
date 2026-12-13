@@ -1489,9 +1489,9 @@ public class MatchResultScreenTable extends VisTable {
         java.util.Map<String, Integer> season = MatchOfficials.exposureInSeasonOf(save, save.getCurrentClub(), match);
         OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen,
                 season);
-        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew.linesmen()), crew.homeUmpire(),
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew, 1), crew.homeUmpire(),
                 save.getCurrentClub(), seen, season);
-        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew.linesmen()), crew.awayUmpire(),
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew, 2), crew.awayUmpire(),
                 save.getCurrentClub(), seen, season);
     }
 

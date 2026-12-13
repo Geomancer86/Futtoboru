@@ -25,7 +25,7 @@ public final class OfficialsText {
         List<String> keys = new ArrayList<>(List.of("official_name", "official_name_town", "official_verdict",
                 "official_referee", "official_umpire_of", "official_eye_tail", "official_heading",
                 "official_umpire_own", "report_officials", "report_referee_stood", "report_referee_denied",
-                "official_linesman_of", "report_officials_lm", "report_referee_stood_lm", "report_referee_denied_lm"));
+                "official_linesman_of", "official_linesman_neutral_1", "official_linesman_neutral_2", "report_officials_ln", "report_officials_lm", "report_referee_stood_lm", "report_referee_denied_lm"));
         for (int i = 1; i <= 5; i++) {
             keys.add("official_manner_" + i);
             keys.add("official_eye_" + i);
@@ -63,7 +63,7 @@ public final class OfficialsText {
         }
         MatchVoices.Picker picker = new MatchVoices.Picker(facts.matchKey(), text);
         out.add(new MatchVoices.Line(0, MatchVoices.Voice.REFEREE, MatchVoices.Side.NONE,
-                picker.pick(crew.linesmen() ? "referee_kickoff_lm" : "referee_kickoff", 0, crew.referee().surname(),
+                picker.pick(kickoffToken(crew), 0, crew.referee().surname(),
                         crew.referee().town() != null ? crew.referee().town() : text.apply("referee_town_none"), // REV65-R3: never "of null"
                         crew.homeUmpire().surname(), facts.home(), crew.awayUmpire().surname(), facts.away())));
         if (facts.play() != null) {
@@ -84,6 +84,16 @@ public final class OfficialsText {
         return out;
     }
 
+    /** FIX-MATCHREV: "" umpires, "_lm" club linesmen, "_ln" neutral linesmen (1965) */
+    public static String suffix(MatchOfficials.Crew crew) {
+        return crew.neutral() ? "_ln" : crew.linesmen() ? "_lm" : "";
+    }
+
+    /** the kick-off line's token for a crew */
+    public static String kickoffToken(MatchOfficials.Crew crew) {
+        return "referee_kickoff" + suffix(crew);
+    }
+
     private static MatchVoices.Line appeal(MatchVoices.Picker picker, MatchOfficials.Crew crew, MatchFacts facts,
             int minute, boolean attackersHome, boolean stood) {
         Official appealing = crew.umpireOf(!attackersHome);
@@ -91,7 +101,7 @@ public final class OfficialsText {
         String attackers = attackersHome ? facts.home() : facts.away();
         return new MatchVoices.Line(minute, MatchVoices.Voice.REFEREE,
                 attackersHome ? MatchVoices.Side.HOME : MatchVoices.Side.AWAY,
-                picker.pick((stood ? "referee_appeal_stood" : "referee_appeal_denied") + (crew.linesmen() ? "_lm" : ""),
+                picker.pick((stood ? "referee_appeal_stood" : "referee_appeal_denied") + suffix(crew),
                         minute, appealing.surname(),
                         defenders, crew.referee().surname(), attackers),
                 true);
@@ -124,8 +134,11 @@ public final class OfficialsText {
             Function<String, String> text) {
         // ERA-1891-VIEW: from 1891-92 the referee has charge on the field and the club men run the lines
         String lm = crew.linesmen() ? "_lm" : "";
-        String s = fill(text.apply("report_officials" + lm), name(crew.referee(), text),
-                name(crew.homeUmpire(), text), home, name(crew.awayUmpire(), text), away);
+        String s = crew.neutral()
+                ? fill(text.apply("report_officials_ln"), name(crew.referee(), text), name(crew.homeUmpire(), text),
+                        name(crew.awayUmpire(), text))
+                : fill(text.apply("report_officials" + lm), name(crew.referee(), text),
+                        name(crew.homeUmpire(), text), home, name(crew.awayUmpire(), text), away);
         if (disputed != null) {
             s += " " + fill(text.apply((disputed ? "report_referee_stood" : "report_referee_denied") + lm),
                     crew.referee().surname());

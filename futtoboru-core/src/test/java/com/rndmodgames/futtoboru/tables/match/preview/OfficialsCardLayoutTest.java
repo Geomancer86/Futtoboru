@@ -172,6 +172,40 @@ class OfficialsCardLayoutTest extends BaseTest {
         }
     }
 
+    /** MATCHREV-05: in 1965 the linesmen are neutral, so the preview card and the result's facts name no club for them. */
+    @Test
+    void the1965CardReadsNeutral() {
+        GameOptions.reset();
+        EngineTestWorld world = new EngineTestWorld(application, 2);
+        Club home = world.club(0);
+        Club away = world.club(1);
+        home.setName("Manchester United");
+        away.setName("Liverpool");
+        Person owner = new Person();
+        owner.setId(world.game.getIdAllocator().nextId());
+        owner.setCurrentClubId(home.getId());
+        world.game.setOwner(owner);
+        Match match = world.leagueMatch(home, away);
+        match.setMatchDateTime(LocalDateTime.of(1965, 8, 28, 15, 0));
+        MatchOfficials.Crew crew = MatchOfficials.of(world.game, match);
+        assertTrue(crew.neutral());
+        Stage stage = stage(SIZES[0]);
+        try {
+            VisTable card = OfficialsCard.card(world.game, match);
+            panel(stage).add(card).center().top();
+            settle(stage);
+            String all = text(card);
+            assertTrue(all.contains("First linesman") && all.contains("Second linesman"), all);
+            assertFalse(all.contains("Liverpool") || all.contains("Manchester United"), all);
+            assertFalse(all.contains("umpire"), all);
+            assertFalse(all.contains(LanguageModLoader.getValue("official_umpire_own")), "no club man: " + all);
+            // the result screen builds its facts rows with the same label function
+            assertEquals("Second linesman", OfficialsCard.umpireLabel(away, crew, 2));
+        } finally {
+            stage.dispose();
+        }
+    }
+
     private static Stage stage(float[] size) {
         Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
                 (proxy, method, args) -> defaultOf(method.getReturnType()));
