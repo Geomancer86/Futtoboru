@@ -94,6 +94,17 @@ class StartingTermsTests extends BaseTest {
         }
     }
 
+    /** FIX-REV88-09c: the shilling rounding never leaves the cut bill over the means it was cut to */
+    @Test
+    void theCutBillIsWithinTheMeans() {
+        Club c = club(16, 10000, 31); // 16 men at 31s: 24.80 a week
+        BigDecimal means = new BigDecimal("20.61");
+        StartingTerms.cutToMeans(c, means);
+        BigDecimal bill = ContractTerms.wageBill(c, false);
+        assertTrue(bill.compareTo(means) <= 0, "bill " + bill + " means " + means);
+        assertTrue(bill.compareTo(means.subtract(BigDecimal.ONE)) > 0, "within a pound of it: " + bill);
+    }
+
     @Test
     void aSmallGroundCutsItsWagesToItsMeans() {
         ContractBand league = ContractBand.defaults().get(0);

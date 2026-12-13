@@ -40,6 +40,8 @@ public final class Commentary {
     private boolean linesmen;
     /** FIX-LEFTOVERS-1213: the linesmen are neutral men of the pool (1965), so no club's flag is told */
     private boolean neutral;
+    /** ARGMD-05: the name of the rivalry the two clubs share ("Superclasico"), null when none; told at the kick-off */
+    private String rivalry;
 
     /**
      * ECS-REF-NAMES: the tokens that have {@code watch_cm_<token>_named_<n>} variants naming the officials: {7} the
@@ -84,6 +86,11 @@ public final class Commentary {
         this.neutral = neutral;
     }
 
+    /** ARGMD-05: the rivalry the two clubs are known by (null or blank: none); the first kick-off tells of it. */
+    public void rivalry(String rivalry) {
+        this.rivalry = rivalry == null || rivalry.isBlank() ? null : rivalry;
+    }
+
     /** ERA-1891-VIEW: true from 1891-92 (a referee on the field and two linesmen), false in the umpire era. */
     public void linesmen(boolean linesmen) {
         this.linesmen = linesmen;
@@ -121,6 +128,14 @@ public final class Commentary {
         } else if (appeal(e) && linesmen && e.flagLean()) {
             // ENG-LINESMEN: a club linesman's flag carried the referee on a close call
             text = text + " " + pick("voice_flag", e, 2);
+        }
+        if (rivalry != null && e.type() == MatchEventType.KICK_OFF && "kickoff".equals(token) && e.data() == 1) {
+            String base = "watch_cm_rivalry_"; // en fragment keys, picked like the other variants
+            int n = variants(base);
+            if (n > 0) {
+                text = text + " " + LanguageModLoader.format(base + (1 + Math.floorMod(hash(e, 3), n)), rivalry,
+                        homeName, awayName);
+            }
         }
         String flavour = flavour(e);
         return flavour == null ? text : text + " " + flavour;
@@ -205,6 +220,14 @@ public final class Commentary {
             if (neutral && variants(plain + "ln_") > 0) {
                 return plain + "ln_";
             }
+            if (neutral) { // ARGMD-04: 1965 commentary English, the same counts as the sets it stands for
+                if (named && variants(plain + "md_named_") > 0) {
+                    return plain + "md_named_";
+                }
+                if (variants(plain + "md_") > 0) {
+                    return plain + "md_";
+                }
+            }
             if (named && variants(plain + "lm_named_") > 0) {
                 return plain + "lm_named_";
             }
@@ -244,6 +267,9 @@ public final class Commentary {
             return null;
         }
         String base = "watch_cm_flavour_" + kind + "_";
+        if (linesmen && neutral && variants("watch_cm_flavour_md_" + kind + "_") > 0) { // FIX-ARGMD-07
+            base = "watch_cm_flavour_md_" + kind + "_";
+        }
         int n = variants(base);
         if (n == 0) {
             return null;

@@ -866,11 +866,19 @@ public final class TrainerHiring {
             return; // SCO65-04: a rival trainer of another country's league is no news to this career
         }
         Message m = message(game, MSG_RIVAL, MessagePriority.LOW, now);
-        m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
+        // ARGMD-03: a letter counts against the week's cap whether the weekly cap later folds it or not; a digest-only
+        // note is never a letter, so it carries its own title and is not counted
+        boolean digestOnly = !inPlayersLeague(game, rival)
+                || rivalLettersThisWeek(game, m, now.toLocalDate()) >= RIVAL_LETTERS_PER_WEEK;
+        if (digestOnly) {
+            m.setTitle(LanguageModLoader.getValue("trainer_rival_digest_title"));
+        } else {
+            m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
+        }
         LetterTokens.set(m, LanguageModLoader.format(key, args)); // LINK-ALL-03: callers mark the names
         m.setActionScreen(GameScreenId.TRAINING);
         game.getAllMessages().add(m);
-        if (!inPlayersLeague(game, rival) || rivalLettersThisWeek(game, m, now.toLocalDate()) >= RIVAL_LETTERS_PER_WEEK) {
+        if (digestOnly) {
             com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate());
         }
     }
@@ -886,12 +894,18 @@ public final class TrainerHiring {
         java.time.LocalDate from = com.rndmodgames.futtoboru.engine.messages.InboxBudget.weekStart(today);
         int n = 0;
         for (Message o : game.getAllMessages()) {
-            if (o != null && o != except && MSG_RIVAL.equals(o.getMessageType()) && o.getFoldedInto() == null
+            if (o != null && o != except && MSG_RIVAL.equals(o.getMessageType()) && !digestTitle(o)
                     && o.getMessageTime() != null && !o.getMessageTime().toLocalDate().isBefore(from)) {
                 n++;
             }
         }
         return n;
+    }
+
+    /** ARGMD-03: true for a rival note that went straight to the digest (never a letter, never counted) */
+    private static boolean digestTitle(Message o) {
+        return o.getFoldedInto() != null && o.getTitle() != null
+                && o.getTitle().equals(LanguageModLoader.getValue("trainer_rival_digest_title"));
     }
 
     /** @return true when the club plays in the same league as the player's club */

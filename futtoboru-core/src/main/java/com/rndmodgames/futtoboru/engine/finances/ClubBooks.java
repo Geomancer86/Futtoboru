@@ -30,6 +30,12 @@ public final class ClubBooks {
     public static final int YEAR_DAYS = 364;
     /** The weeks of books a committee needs before they count (a game's first months have none) */
     public static final int MIN_WEEKS = 40;
+    /**
+     * FIX-REV88-09c (D31): the books must open within this many days of the year's start: a part year never counts. Before
+     * it 40 weeks were enough, so on 31 Dec 1888 Preston's committee read April to December (the whole unpaid close
+     * season, half the gates) as a year and cut its wage budget from £18 6s to £5 4s against a bill of £19 12s.
+     */
+    public static final int YEAR_GRACE_DAYS = 14;
 
     private ClubBooks() {
     }
@@ -80,6 +86,7 @@ public final class ClubBooks {
         BigDecimal playingPay = BigDecimal.ZERO;
         int weeks = 0;
         int playing = 0;
+        LocalDate first = null;
         for (FinancialSnapshot s : history) {
             if (s == null || s.getSnapshotDate() == null || s.getBalance() == null) {
                 continue;
@@ -94,6 +101,7 @@ public final class ClubBooks {
             }
             if (opening == null) {
                 opening = openingOf(s);
+                first = d;
             }
             closing = s.getBalance();
             BigDecimal pay = s.getPlayerWages() != null ? s.getPlayerWages() : BigDecimal.ZERO;
@@ -106,6 +114,9 @@ public final class ClubBooks {
         }
         if (weeks < MIN_WEEKS || opening == null) {
             return null;
+        }
+        if (first != null && first.isAfter(from.plusDays(YEAR_GRACE_DAYS))) {
+            return null; // FIX-REV88-09c: the books start inside the year (a new game's first year): not a year yet
         }
         // one-off income (the guarantors, retaining fees repaid) is not there next season
         BigDecimal oneOff = BigDecimal.ZERO;

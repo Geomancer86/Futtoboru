@@ -716,6 +716,33 @@ public class MessageManager {
     // MATCH MESSAGE CREATION METHODS
     // ========================================
     
+    /** ARGMD-05: "Home: Ross 12', Goodall 40'; Away: Smith 77'" from the report's goals (null: a goalless game). */
+    static String scorersLine(com.rndmodgames.futtoboru.engine.report.MatchReport report, String home, String away) {
+        StringBuilder out = new StringBuilder();
+        for (boolean h : new boolean[] { true, false }) {
+            StringBuilder side = new StringBuilder();
+            for (com.rndmodgames.futtoboru.engine.report.MatchReport.GoalLine g : report.getGoals()) {
+                if (g.home() != h) {
+                    continue;
+                }
+                if (side.length() > 0) {
+                    side.append(", ");
+                }
+                side.append(g.scorer() != null ? g.scorer() : LanguageModLoader.getValue("match_scorer_unknown"));
+                if (report.isMinutesKnown() && g.minute() > 0) {
+                    side.append(' ').append(g.minute()).append('\'');
+                }
+            }
+            if (side.length() > 0) {
+                if (out.length() > 0) {
+                    out.append("; ");
+                }
+                out.append(h ? home : away).append(": ").append(side);
+            }
+        }
+        return out.length() == 0 ? null : out.toString();
+    }
+
     /**
      * Create a match result message
      */
@@ -734,8 +761,10 @@ public class MessageManager {
         StringBuilder content = new StringBuilder();
         // G-03: the report's headline over the score; the full report is one click away (actionData = match id)
         SaveGame reportGame = getCurrentGame();
+        com.rndmodgames.futtoboru.engine.report.MatchReport letterReport = null;
         if (reportGame != null) {
-            content.append(com.rndmodgames.futtoboru.engine.report.MatchReport.of(reportGame, match).getHeadline());
+            letterReport = com.rndmodgames.futtoboru.engine.report.MatchReport.of(reportGame, match);
+            content.append(letterReport.getHeadline());
             content.append("\n");
         }
         content.append(homeClub.getName());
@@ -784,6 +813,23 @@ public class MessageManager {
         // Match type
         content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
         content.append("\n\n");
+        // ARGMD-05: the rivalry, the scorers with their minutes and one line of the paper's verdict
+        String rivalry = reportGame != null
+                ? com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(reportGame, match) : null;
+        if (rivalry != null) {
+            content.append(LanguageModLoader.format("msg_match_derby", rivalry, homeClub.getName(), awayClub.getName()))
+                    .append("\n");
+        }
+        if (letterReport != null) {
+            String scorers = scorersLine(letterReport, homeClub.getName(), awayClub.getName());
+            if (scorers != null) {
+                content.append(LanguageModLoader.format("msg_match_scorers", scorers)).append("\n");
+            }
+            if (letterReport.getVerdict() != null && !letterReport.getVerdict().isBlank()) {
+                content.append(LanguageModLoader.format("msg_match_verdict", letterReport.getVerdict())).append("\n");
+            }
+            content.append("\n");
+        }
         // CONT-15: a continental tie names its round and leg; after the last match, the aggregate and who goes through
         String continental = reportGame != null
                 ? com.rndmodgames.futtoboru.engine.cup.ContinentalPress.reportLine(reportGame, match) : null;

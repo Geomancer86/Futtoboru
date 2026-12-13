@@ -112,6 +112,11 @@ public final class MatchTickerText {
         commentary.linesmen(linesmen);
     }
 
+    /** ARGMD-05: the name of the rivalry the two clubs share (null: none), told in the first kick-off's line. */
+    public void rivalry(String rivalry) {
+        commentary.rivalry(rivalry);
+    }
+
     /** FIX-LEFTOVERS-1213: neutral linesmen (1965) instead of club linesmen. */
     public void neutral(boolean neutral) {
         commentary.neutral(neutral);

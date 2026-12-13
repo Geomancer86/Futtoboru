@@ -178,7 +178,7 @@ public final class AdmissionDelegate {
         int capacity = home != null && home.getStadium() != null && home.getStadium().getCapacity() != null
                 ? home.getStadium().getCapacity() : 0;
         boolean friendly = FriendlyArranger.isFriendly(match);
-        double other = (friendly ? economy.getFriendlyCrowd() : 1.0) * LeagueGate.crowdFactor(game, match)
+        double other = (friendly ? economy.getFriendlyCrowd() * FriendlyDraw.factor(game, match) : 1.0) * LeagueGate.crowdFactor(game, match)
                 * ExhibitionGate.crowdFactorOf(game, match, false);
         return bestPence(economy.getAdmissionSteps(), economy, kind, pull, capacity, other, goal);
     }
