@@ -32,6 +32,7 @@ sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
 import fa_qualifying  # noqa: E402
 import fill_squad  # noqa: E402
+import fill_start65_squads  # noqa: E402  FIX-SCO65-A
 import gen_fill  # noqa: E402
 import name_pool  # noqa: E402
 name_pool_mod = name_pool  # reuse_generated has a parameter of the same name as the module
@@ -1540,6 +1541,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     h = apply_honours(squads, season, staging)  # START65-15: sourced caps and honours, so the famous start famous
     if h["wired"] or h["skipped"] or h["absent"]:
         print(f"honours: {h['wired']} wired; no rating row: {h['skipped']}; not in a squad: {h['absent']}")
+
+    if season == fill_start65_squads.SEASON:  # FIX-SCO65-A (SCO65-05): a sourced man with no rating takes his club's band
+        pct = gen_fill.load_strength(fill_start65_squads.STRENGTH)
+        banded = sum(fill_start65_squads.band_unrated(sq, pct.get(sq.get("club"))) for sq in squads)
+        print(f"banded: {banded} sourced men without a rating (FIX-SCO65-A)")
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so

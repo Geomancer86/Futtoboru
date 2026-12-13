@@ -97,6 +97,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
                 if rec is not None and gen_fill.is_generated(rec):
                     row.setdefault("ratings", {})[m] = gen_fill.rating_for(m, SEASON, pct[club])
                     rec["notes"] = PCT_NOTE.sub(f"strength percentile {pct[club] * 100:.1f}", rec.get("notes", ""))
+        band_unrated(row, pct.get(club))
         if not need:
             out[club] = (kept, 0)
             continue
@@ -149,11 +150,50 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     return out
 
 
+UNRATED_SOURCE = gen_fill.BAND_SOURCE + "; a sourced man with no rating of his own (FIX-SCO65-A)"
+GAME_SQUADS = HERE.parents[1] / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "season-1965-66" / \
+    "seasons" / SEASON / "squads.json"
+
+
+def band_unrated(row: dict, percentile) -> int:
+    """FIX-SCO65-A (SCO65-05): a sourced man with no rating entry (membership only, RP-07/SQ6566) took the game's
+    generic band (tier 2-3) whatever his club, so a club of mostly sourced men (Hearts, Hibernian) played weaker than its
+    own fillers. He gets the club's banded rating like a filler (placeholder, D30; re-banded every run, labelled
+    generated); a sourced rating is never touched. Returns the men rated."""
+    if percentile is None:
+        return 0
+    ratings = row.setdefault("ratings", {})
+    n = 0
+    for m in row.get("players") or []:
+        r = ratings.get(m)
+        if r is None or r.get("source") == UNRATED_SOURCE:
+            rated = gen_fill.rating_for(m, SEASON, percentile)
+            rated["source"] = UNRATED_SOURCE
+            ratings[m] = rated
+            n += 1
+    return n
+
+
+def band_game(path: Path = GAME_SQUADS, strength: Path = STRENGTH, write: bool = True) -> int:
+    """FIX-SCO65-A: {@link band_unrated} over the game pack's 1965-66 squads (every club with a strength percentile)."""
+    pct = gen_fill.load_strength(strength)
+    squads = _read(path)
+    n = sum(band_unrated(row, pct.get(row.get("club"))) for row in squads)
+    if write:
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(json.dumps(squads, ensure_ascii=False, indent=2) + "\n")
+    return n
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--to", type=int, default=TO)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--game", action="store_true", help="FIX-SCO65-A: band the game pack's unrated sourced men only")
     a = ap.parse_args(argv)
+    if a.game:
+        print(f"{band_game(write=not a.dry_run)} sourced men banded")
+        return 0
     res = fill(to=a.to, write=not a.dry_run)
     print(f"{len(res)} clubs, {sum(n for _k, n in res.values())} men generated, "
           f"{sum(k for k, _n in res.values())} sourced kept, {sum(1 for _k, n in res.values() if n)} clubs topped up")

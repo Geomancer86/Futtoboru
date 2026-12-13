@@ -78,4 +78,48 @@ public final class SeasonHonours {
         }
         return false;
     }
+
+    private static final Pattern SEASON = Pattern.compile("(\\d{4})-\\d{2}");
+
+    /**
+     * FIX-SCO65-A (SCO65-03): the final table of {@code competition} (a game competition id) in the season starting
+     * {@code startYear}, top first, from the sourced records that name their {@code competition}: a full table
+     * ({@code history-league-table-*}), else the honour's champion alone. History before a start season only (D17):
+     * the caller asks for a season the save never played (the continental entry of a start season).
+     *
+     * @return the clubs' data ids (empty when the data has none)
+     */
+    public static List<String> table(GameData data, String competition, int startYear) {
+        List<String> full = clubsOf(data, competition, startYear, "history-league-table-");
+        return !full.isEmpty() ? full : clubsOf(data, competition, startYear, "history-honour-");
+    }
+
+    /**
+     * FIX-SCO65-A: a cup's finalists of the season starting {@code startYear}, winner first, from the sourced final
+     * record ({@code history-*-final-*}), else the honour's winner alone. History before a start season only (D17).
+     */
+    public static List<String> finalists(GameData data, String competition, int startYear) {
+        List<String> fin = clubsOf(data, competition, startYear, null);
+        return !fin.isEmpty() ? fin : clubsOf(data, competition, startYear, "history-honour-");
+    }
+
+    /** the clubs of the first record of the competition and season whose id starts with {@code prefix} (null: a final) */
+    private static List<String> clubsOf(GameData data, String competition, int startYear, String prefix) {
+        if (data == null || competition == null) {
+            return List.of();
+        }
+        for (DataRecord r : data.records("season_history", null)) {
+            String id = r.str("id");
+            List<String> clubs = r.refs("clubs");
+            if (id == null || clubs == null || clubs.isEmpty() || !competition.equals(r.ref("competition"))) {
+                continue;
+            }
+            boolean kind = prefix != null ? id.startsWith(prefix) : id.contains("-final-");
+            Matcher m = SEASON.matcher(id);
+            if (kind && m.find() && Integer.parseInt(m.group(1)) == startYear) {
+                return new ArrayList<>(clubs);
+            }
+        }
+        return List.of();
+    }
 }

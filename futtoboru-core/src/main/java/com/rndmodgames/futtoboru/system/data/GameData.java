@@ -653,7 +653,7 @@ public class GameData {
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("season_history", "id", "str!", "kind", "enum:season_history_kind!", "date", "date", "clubs", "refs:club",
                 "summary", "str!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str",
-                "edition", "str", "points", "int");
+                "edition", "str", "points", "int", "competition", "ref:competition"); // FIX-SCO65-A
         spec("squad_move", "person", "ref:person!", "from", "ref:club!", "to", "ref:club!", "date", "date",
                 "source", "str!");
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
@@ -891,7 +891,7 @@ public class GameData {
         // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
         spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
                 "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "enum:data_confidence!", "sources", "strs!", "notes", "str", "organiser", "str"); // FIX-SCO65-A
         spec("charity_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to",
                 "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TR-1 (D30): one training tuning number for an era (season start years from..to); `text` for a name (a district)

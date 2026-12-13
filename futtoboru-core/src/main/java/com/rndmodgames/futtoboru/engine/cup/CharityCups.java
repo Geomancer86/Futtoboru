@@ -443,6 +443,7 @@ public final class CharityCups {
         String dataId = PREFIX + def.id();
         for (Competition c : game.getAllCups()) {
             if (c != null && dataId.equals(c.getDataId())) {
+                organise(game, c, def);
                 return c;
             }
         }
@@ -456,9 +457,28 @@ public final class CharityCups {
         if (game.getMainAuthority() != null) {
             cup.setAuthorityId(game.getMainAuthority().getId());
         }
+        organise(game, cup, def);
         cup.setCreationDate(game.getGameDate());
         game.getAllCups().add(cup);
         return cup;
+    }
+
+    /**
+     * FIX-SCO65-A (SCO65-03): the cup's governing body and country from its data {@code organiser} (the Glasgow
+     * Charity Cup is the Glasgow FA's, in Scotland), never the save's main authority's (IFAB, listed as International).
+     * A save made before keeps its cup and gets the body the next time the cup is read.
+     */
+    static void organise(SaveGame game, Competition cup, Def def) {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        com.rndmodgames.futtoboru.data.Authority body = def.organiser() != null && db != null
+                ? db.getAuthorityByDataId(def.organiser()) : null;
+        if (body == null) {
+            return;
+        }
+        cup.setAuthorityId(body.getId());
+        if (body.getCountry() != null) {
+            cup.setCountryId(body.getCountry().getId());
+        }
     }
 
     // ------------------------------------------------------------------------------------------------ the gate

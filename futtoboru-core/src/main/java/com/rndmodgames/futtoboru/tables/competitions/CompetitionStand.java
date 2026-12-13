@@ -151,7 +151,7 @@ public final class CompetitionStand {
             boolean through = own.getId() != null && own.getId().equals(winner);
             return LanguageModLoader.format(through ? "uxp23_cup_through" : "uxp23_cup_out", roundOf(edition, last));
         }
-        String why = CupDetailScreenTable.whyNotEntered(cup, edition, own);
+        String why = CupDetailScreenTable.whyNotEntered(game, cup, edition, own);
         if (why != null) {
             return why;
         }
