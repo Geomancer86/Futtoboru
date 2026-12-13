@@ -6,6 +6,7 @@ import java.io.InputStream;
 import java.net.URISyntaxException;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -588,7 +589,7 @@ public class GameData {
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
         spec("rivalry_name", "club", "ref:club!", "name", "str!"); // ARGD-05, same as validate.py
         spec("club_name", "name", "str!", "from", "int!", "to", "int", "rename", "bool", "sources", "strs!");
-        spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
+        spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "historyFrom", "strs", "hookFrom", "date", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
                 "description", "str", "landValue", "num", "ownedByClub", "bool", "annualRent", "num",
@@ -949,7 +950,9 @@ public class GameData {
         // NAT-02 (2.3): the dated slots in which a body may play friendlies or tour
         spec("national_window", "id", "str!", "body", "str", "confederation", "str", "from", "date!", "until", "date",
                 "kind", "enum:window_kind!", "months", "nums", "dates", "strs", "assembleDays", "int!",
-                "releaseDays", "int!", "maxMatches", "int", "confidence", "enum:data_confidence!",
+                "releaseDays", "int!", "maxMatches", "int",
+                // FIX-NATREV-B (NATREV-01): travel rule, days (0/absent = the placeholder default of AiWindows)
+                "gapNearDays", "int", "gapFarDays", "int", "freezeDays", "int", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // NAT-02 (2.5): the national job of a body from a day
         spec("national_posts", "id", "str!", "body", "str!", "from", "date!", "until", "date",
@@ -2643,6 +2646,22 @@ public class GameData {
         return out;
     }
 
+    private static LocalDate date(String iso) {
+        try {
+            return iso == null || iso.isEmpty() ? null : LocalDate.parse(iso);
+        } catch (java.time.format.DateTimeParseException e) {
+            return null;
+        }
+    }
+
+    private static List<LocalDate> dates(JsonValue list) {
+        List<LocalDate> out = new ArrayList<>();
+        for (JsonValue x = list == null ? null : list.child; x != null; x = x.next) {
+            out.add(date(x.asString()));
+        }
+        return out;
+    }
+
     /** Resolves the keys of the text entries after aliases; an unknown key is an error and the entry is dropped. */
     private void resolveTexts() {
         for (PendingText t : pendingTexts) {
@@ -2663,7 +2682,8 @@ public class GameData {
             }
             texts.computeIfAbsent(t.lang, k -> new HashMap<>()).computeIfAbsent(t.kind, k -> new HashMap<>()).put(
                     canonical, new HistoryText(t.entry.getString("hook", null), strings(t.entry.get("history")),
-                            seasons, t.entry.getString("bio", null), strings(t.entry.get("sources"))));
+                            seasons, t.entry.getString("bio", null), strings(t.entry.get("sources")),
+                            dates(t.entry.get("historyFrom")), date(t.entry.getString("hookFrom", null))));
         }
         Map<String, HistoryText> none = new HashMap<>();
         for (Map.Entry<String, Map<String, Map<String, HistoryText>>> lang : texts.entrySet()) {

@@ -32,4 +32,19 @@ class Rev6507RungWordsTests extends BaseTest {
             LanguageModLoader.useRungSource(null);
         }
     }
+
+    /** REV-ARG67: an Argentine technical director is not called a secretary, nor sent to a "Job Comisión directiva". */
+    @Test
+    void argentineManagerWordsBeatTheCountrysSecretaryWords() {
+        try {
+            LanguageModLoader.useCountry("argentina");
+            LanguageModLoader.useRungSource(() -> "manager");
+            String text = LanguageModLoader.getValue("msg_committee_dismissal_text");
+            assertEquals(true, text.contains("director t\u00e9cnico") && !text.contains("secretary")
+                    && !text.contains("Job Comisi"), text);
+        } finally {
+            LanguageModLoader.useCountry(null);
+            LanguageModLoader.useRungSource(null);
+        }
+    }
 }

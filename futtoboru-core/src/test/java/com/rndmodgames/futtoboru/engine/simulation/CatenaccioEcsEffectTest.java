@@ -33,11 +33,13 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * catenaccio home side concedes fewer through balls (the away side's passes into the path of a man running in behind,
  * {@code PossessionComponent.throughBalls}: the libero and the stoppers leave no room for them) and scores fewer goals
  * than a 4-2-4 home side; a catenaccio match is replay-exact. Small N, not a season, placeholder knobs (D30).
+ * FIX-FOULS65 (ecs-0.70): 16 to 32 seeds; the goals stood 16 v 17 at 16 seeds, one goal from noise, and fewer
+ * free kicks after 1895 tipped them (32 seeds: 26 v 32).
  */
 @Tag("slow")
 class CatenaccioEcsEffectTest {
 
-    private static final int SEEDS = 16;
+    private static final int SEEDS = 32;
     private static final int HALF = 30;
     private static final int SEASON = 1967;
 

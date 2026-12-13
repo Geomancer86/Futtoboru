@@ -61,7 +61,11 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
 @Tag("slow")
 class SweeperEcsEffectTest {
 
-    private static final int SEEDS = Integer.getInteger("tac66.seeds", 12);
+    /**
+     * FIX-FOULS65 (ecs-0.70): 12 to 24 (fewer free kicks after 1895 left 12 seeds at 30 v 18 behind; 24: 50 v 55).
+     * MATCHREV-06 (ecs-0.71, neutral linesmen lean to no club): 24 to 48 (24 stood 50 v 49 behind, 32 85 v 74).
+     */
+    private static final int SEEDS = Integer.getInteger("tac66.seeds", 48);
     private static final int HALF = 20;
     private static final int SEASON = 1967;
     private static final int LIBERO = 2;

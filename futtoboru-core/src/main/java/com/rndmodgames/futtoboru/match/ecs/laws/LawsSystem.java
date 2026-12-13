@@ -669,7 +669,8 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * upheld, a free kick where it happened (a penalty from 1891 in the zone), very rarely a sending-off.
      */
     private void foul(ContactRecord c, int victim, int offender, int kind, double evidence, double chance, long now) {
-        if (!takenUpFoul(chance, evidence, c.impulseNs >= lp.dangerousImpulseNs)) {
+        // FIX-FOULS65: a trip or push is taken up at its own claim rate even under full control (see takenUpFoul)
+        if (!takenUpFoul(chance, evidence, c.impulseNs >= lp.dangerousImpulseNs, chance)) {
             return;
         }
         int vs = slotOf(victim);
@@ -820,6 +821,20 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
      * a dangerous foul (1889). Sets {@link #ownCall} when nobody appealed. Before 1889-90 it is {@link #takenUp}.
      */
     private boolean takenUpFoul(double chance, double evidence, boolean dangerous) {
+        return takenUpFoul(chance, evidence, dangerous, 1);
+    }
+
+    /**
+     * As {@link #takenUpFoul(double, double, boolean)}, the full-control share held to {@code fullControlCap}.
+     * FIX-FOULS65 (MATCHREV-02): a trip or a push (B-16) is a lunge or a shove in the play for the ball, and most of
+     * them are fair challenges in the eyes of the day: their claim chances ({@link LawsParams#appealTrip},
+     * {@link LawsParams#appealPush}, CAL-MEN1) are the share of such contacts held to be fouls. A referee in full control
+     * (1895) whistles the same share himself, not {@link LawsParams#refereeOwnCallShare} of every lunge that meets a
+     * man: at 0.9 the fouls given went from ~15 a match (1894-95) to ~60 (1895-96) and ~110 in 1965 (the post-war cover
+     * man meets more men). Clear offences (a charge from behind, on the keeper, handball) keep the full share. The
+     * 1889 danger share and the 1891 discretion share are untouched, so 1888-1894 play draw for draw the same.
+     */
+    private boolean takenUpFoul(double chance, double evidence, boolean dangerous, double fullControlCap) {
         double u = appealRandom.nextDouble();
         ownCall = false;
         if (u < chance) {
@@ -828,7 +843,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (!(evidence > 0)) {
             return false;
         }
-        double share = rules.refereeFullControl() ? lp.refereeOwnCallShare : 0;
+        double share = rules.refereeFullControl() ? Math.min(lp.refereeOwnCallShare, fullControlCap) : 0;
         if (rules.refereeActsWithoutAppeal()) {
             share = Math.max(share, lp.refereeDiscretionShare);
         }

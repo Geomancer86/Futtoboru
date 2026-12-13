@@ -1366,6 +1366,8 @@ public final class NewCareerBuilder {
         if (app.getScriptsManager() != null) {
             app.getScriptsManager().checkGameScripts();
         }
+        // FIX-REV3-MONEY (REV3-08): a pack's wage bill scaled to a small league's few home games, before the bands
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitSmallLeagues(currentGame);
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // GP-09a: every club's chairman and AI manager get their trait (named draws)

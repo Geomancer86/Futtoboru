@@ -36,7 +36,11 @@ public final class FinanceForecast {
         /** QOL2-U3: the club is overdrawn, the balance rising */
         MENDING,
         /** QOL2-U3: the club is overdrawn, the balance not rising */
-        IN_DEBT
+        IN_DEBT,
+        /** FIX-REV3-MONEY: the last weeks ran at a loss, but the season forecast still ends with money in hand */
+        SEASON_CARRIES,
+        /** FIX-REV3-MONEY: the last weeks held, but the season forecast ends overdrawn */
+        SEASON_SHORT
     }
 
     /** The forecast: its kind, the weeks (BALANCE, FACILITY), the weekly rate and the last balances (oldest first). */
@@ -85,6 +89,29 @@ public final class FinanceForecast {
         }
         return new Forecast(limit.signum() > 0 ? Kind.FACILITY : Kind.BALANCE, Math.max(1, (int) Math.floor(weeks)),
                 rate, recent);
+    }
+
+    /**
+     * FIX-REV3-MONEY (REV3-08): the run-out line agrees with the season forecast (GP-11) on the same screen. "At this
+     * rate" reads the last weeks only (a close season of wages and no gates); the season forecast counts the gates and
+     * costs still to come. A run-out within the season's weeks left while the season ends with money in hand reads
+     * {@link Kind#SEASON_CARRIES}; money that "holds" while the season ends overdrawn reads {@link Kind#SEASON_SHORT}.
+     *
+     * @param seasonEnd the season forecast's balance at the season's end (null: no forecast, unchanged)
+     * @param weeksLeft the season forecast's weeks to the season's end
+     */
+    public static Forecast agree(Forecast f, BigDecimal seasonEnd, int weeksLeft) {
+        if (f == null || seasonEnd == null) {
+            return f;
+        }
+        boolean runsOut = f.kind() == Kind.FACILITY || f.kind() == Kind.BALANCE;
+        if (runsOut && f.weeks() <= weeksLeft && seasonEnd.signum() >= 0) {
+            return new Forecast(Kind.SEASON_CARRIES, 0, f.weeklyRate(), f.recent());
+        }
+        if (f.kind() == Kind.HOLDS && seasonEnd.signum() < 0) {
+            return new Forecast(Kind.SEASON_SHORT, 0, f.weeklyRate(), f.recent());
+        }
+        return f;
     }
 
     /** @return the average weekly change of the balance over the last {@link #WINDOW} weekly snapshots */

@@ -38,6 +38,8 @@ public final class Commentary {
      * is never told (linesmen did not decide) and a disputed goal is always the referee's ruling.
      */
     private boolean linesmen;
+    /** FIX-LEFTOVERS-1213: the linesmen are neutral men of the pool (1965), so no club's flag is told */
+    private boolean neutral;
 
     /**
      * ECS-REF-NAMES: the tokens that have {@code watch_cm_<token>_named_<n>} variants naming the officials: {7} the
@@ -75,6 +77,11 @@ public final class Commentary {
         this.referee = known ? referee : null;
         this.homeUmpire = known ? homeUmpire : null;
         this.awayUmpire = known ? awayUmpire : null;
+    }
+
+    /** FIX-LEFTOVERS-1213: neutral linesmen (no club tag) use the {@code _ln_} wording where the bundle holds it. */
+    public void neutral(boolean neutral) {
+        this.neutral = neutral;
     }
 
     /** ERA-1891-VIEW: true from 1891-92 (a referee on the field and two linesmen), false in the umpire era. */
@@ -195,6 +202,9 @@ public final class Commentary {
         String plain = "watch_cm_" + token + "_";
         boolean named = named(token, e);
         if (linesmen) {
+            if (neutral && variants(plain + "ln_") > 0) {
+                return plain + "ln_";
+            }
             if (named && variants(plain + "lm_named_") > 0) {
                 return plain + "lm_named_";
             }

@@ -10,13 +10,15 @@
       "drawPull": 0.0,
       "ecs": {
         "ai.coverBehindMinM": 2.8,
+        "ai.coverHoldsBehindMate": 1,
+        "ai.chargeBehindCos": 0.4,
         "action.diveReachMinM": 0.4,
         "action.diveReachMaxM": 0.62,
         "action.awayNoiseGain": 0.6
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45 Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest)."
+      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45; FIX-FOULS65: the cover man holds his tight point while the first defender is on the carrier (coverHoldsBehindMate), not a second man going in (fouls ~50 to ~25 a match) Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest)."
     },
     {
       "id": "postwar-scotland",

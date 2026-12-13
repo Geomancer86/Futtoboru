@@ -10,7 +10,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 /**
  * Spawns the three officials of 1888-89 (E-16): the referee, then the home club's umpire, then the away club's, after
  * the players and the ball ({@link SpawnRole#OFFICIAL}). That order is the viewer's official order (0 = referee, 1
- * and 2 umpires). Partisanship and perception come from {@link LawsParams}.
+ * and 2 umpires). Partisanship and perception come from {@link LawsParams}; neutral linesmen
+ * ({@link LawsParams#officialsNeutral}, MATCHREV-06) have none.
  */
 public final class Officials {
 
@@ -34,8 +35,9 @@ public final class Officials {
             double y = world.params().rules.refereeOnField() ? flank * (hw + p.offFieldOffsetM)
                     : flank * (hw - p.umpireInsetM);
             out[1 + k] = world.spawn(SpawnRole.OFFICIAL);
+            // MATCHREV-06: a neutral linesman (REV65-06) keeps his side of the ground but leans to no club
             out[1 + k].add(new OfficialComponent(OfficialComponent.UMPIRE, club, p.umpirePerception,
-                    p.umpirePartisanship, own * hl * 0.5, y));
+                    p.officialsNeutral ? 0 : p.umpirePartisanship, own * hl * 0.5, y));
         }
         return out;
     }

@@ -37,6 +37,10 @@ public final class NationalFriendlies {
     public static final String R_BUSY = "busy";
     public static final String R_LIMIT = "limit";
     public static final String R_DECLINED = "declined";
+    /** FIX-NATREV-B (NATREV-01): a tour stays in one region; a side may not travel to a match just before its tournament; legs need days between them */
+    public static final String R_REGION = "region";
+    public static final String R_TOURNAMENT = "tournament";
+    public static final String R_TRAVEL = "travel";
     /** NAT-17: the body's budget for the year has no room for the trip */
     public static final String R_BUDGET = "budget";
 
@@ -132,6 +136,25 @@ public final class NationalFriendlies {
                 return no(R_BUSY);
             }
         }
+        boolean tourKind = AiWindows.KIND_TOUR.equals(ours.kind());
+        boolean sameRegion = sameRegion(windows, mine, opponent, date);
+        if (tourKind && !sameRegion) {
+            return no(R_REGION);
+        }
+        String traveller = tourKind || !home ? mine : opponent;
+        NationalData.Window tw = traveller.equals(mine) ? ours : theirs;
+        if (AiWindows.frozen(windows, known, traveller, date, tw)) {
+            return no(R_TOURNAMENT);
+        }
+        int gap = sameRegion ? AiWindows.nearGap(tw) : AiWindows.farGap(tw);
+        for (String side : new String[] { mine, opponent }) {
+            int need = side.equals(traveller) ? gap : AiWindows.nearGap(side.equals(mine) ? ours : theirs);
+            for (CallUps.Fixture f : around(game, known, date, gap)) {
+                if (involves(f, side) && !f.date().equals(date) && Math.abs(f.date().toEpochDay() - date.toEpochDay()) < need) {
+                    return no(R_TRAVEL);
+                }
+            }
+        }
         if (arrangedIn(game, mine, ours) >= Math.max(1, ours.maxMatches())
                 || arrangedIn(game, opponent, theirs) >= Math.max(1, theirs.maxMatches())) {
             return no(R_LIMIT);
@@ -153,11 +176,24 @@ public final class NationalFriendlies {
         }
         String h = home ? mine : opponent;
         String a = home ? opponent : mine;
-        CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, "",
+        CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, CallUps.groundOf(h),
                 tour ? AiWindows.KIND_TOUR : AiWindows.KIND_FRIENDLY);
         game.getArrangedFriendlies().add(f);
         NationalBudget.charge(game, budget, mine, today, NationalBudget.TRAVEL, opponent, trip);
         return new Reply(true, R_ACCEPTED, f);
+    }
+
+    /** The known fixtures plus the AI's near {@code date}, so a leg keeps its days from both. */
+    private static List<CallUps.Fixture> around(SaveGame game, List<CallUps.Fixture> known, LocalDate date, int gap) {
+        List<CallUps.Fixture> all = new ArrayList<>(known);
+        all.addAll(AiWindows.upcoming(game, date.minusDays(gap), 2 * gap, known));
+        return all;
+    }
+
+    private static boolean sameRegion(AwayWindows windows, String a, String b, LocalDate day) {
+        String ra = windows.region(a, day);
+        String rb = windows.region(b, day);
+        return ra == null || rb == null || ra.equals(rb);
     }
 
     private static Reply no(String reason) {

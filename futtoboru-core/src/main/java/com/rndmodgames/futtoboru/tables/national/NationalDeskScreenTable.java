@@ -365,6 +365,12 @@ public class NationalDeskScreenTable extends VisTable {
             return "nat18_reason_limit";
         case NationalFriendlies.R_BUDGET:
             return "nat18_reason_budget";
+        case NationalFriendlies.R_REGION:
+            return "nat18_reason_region";
+        case NationalFriendlies.R_TOURNAMENT:
+            return "nat18_reason_tournament";
+        case NationalFriendlies.R_TRAVEL:
+            return "nat18_reason_travel";
         default:
             return "nat18_reason_declined";
         }

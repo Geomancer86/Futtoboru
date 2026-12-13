@@ -126,9 +126,28 @@ public final class CallUps {
         return out;
     }
 
+    /**
+     * NATREV-03: where a friendly or tour of {@code home} is played: the side's national ground from {@code sides.json},
+     * else (placeholder, D30) the host country's name; never empty.
+     */
+    public static String groundOf(String home) {
+        NationalData.Side side = national().side(home);
+        if (side != null && side.homeGrounds() != null && !side.homeGrounds().isEmpty()) {
+            return side.homeGrounds().get(0);
+        }
+        return countryName(home);
+    }
+
     /** A country's name from the loaded database (its id when unknown). */
     public static String countryName(String id) {
         Country c = DatabaseLoader.getInstance().getCountryByDataId(id);
+        com.rndmodgames.futtoboru.system.SaveGame game = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
+        if (c != null && game != null && game.getGameDate() != null) { // NATREV-09: the name the side bore that day
+            String dated = c.getNameOn(game.getGameDate().toLocalDate());
+            if (dated != null) {
+                return dated;
+            }
+        }
         return c != null && c.getCommonName() != null ? c.getCommonName() : id;
     }
 

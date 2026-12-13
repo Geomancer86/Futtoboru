@@ -1016,7 +1016,7 @@ public class TrainingScreenTable extends VisTable {
             Training.Quote q = Training.quote(club, w.id(), current.getGameDate(), rules);
             VisTable line = new VisTable(true);
             VisLabel name = new WrapLabel(LanguageModLoader.format("training_week_offer",
-                    text(WEEK_NAME + keyOf(w.id())), text(WEEK_EXAMPLE + keyOf(w.id())),
+                    text(WEEK_NAME + keyOf(w.id())), text(AwayVenues.exampleKey(w, current.getGameDate().getYear(), WEEK_EXAMPLE + keyOf(w.id()))),
                     q != null ? Money.format(Shortlists.pounds(q.totalPence())) : "-") + " "
                     + awayDetail(current, club, rules, w, q));
             name.setWrap(true);

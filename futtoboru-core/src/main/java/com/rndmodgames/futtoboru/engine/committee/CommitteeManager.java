@@ -498,6 +498,12 @@ public final class CommitteeManager {
                     + ContractBand.shillings(contract.getSeasonWageMax())) / 2;
             pence = Math.max(pence, mid * 12);
         }
+        // FIX-REV3-MONEY (REV3-02): never below the club's own going wage (a squad paid on its real wage bill)
+        java.math.BigDecimal going = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.goingWage(club);
+        if (going != null && going.signum() > 0) {
+            pence = (int) Math.max(pence, Math.min(Integer.MAX_VALUE, going.setScale(0, java.math.RoundingMode.CEILING)
+                    .multiply(java.math.BigDecimal.valueOf(240)).longValue())); // a whole unit of its money above
+        }
         return pence;
     }
 

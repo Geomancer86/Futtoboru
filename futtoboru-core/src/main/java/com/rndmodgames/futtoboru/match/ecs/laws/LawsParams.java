@@ -174,6 +174,13 @@ public final class LawsParams {
      * (dated data, {@code PhysicsParams#withEra}); false: he only adds the time back.
      */
     public boolean timeWastingCaution;
+    /**
+     * MATCHREV-06 (REV65-06): the linesmen are neutral men named by the league or association (the era's
+     * {@code rules.officialsAppointment} NEUTRAL, dated data, {@code PhysicsParams#withEra}): they lean to no club, so
+     * their flags carry no club lean. False: each club names its own man, who keeps his lean (1888-1891 umpires,
+     * club linesmen after).
+     */
+    public boolean officialsNeutral;
     /** TAC66-08 (placeholder D30): the chance one slowed dead ball draws a caution where the era takes names. */
     public double wasteCautionChance = 0.08;
     /** TAC66-08 (placeholder D30): the most cautions for time-wasting one side takes in a match (no more draws). */

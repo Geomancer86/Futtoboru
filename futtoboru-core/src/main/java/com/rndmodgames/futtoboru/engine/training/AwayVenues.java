@@ -97,6 +97,15 @@ public final class AwayVenues {
         return null;
     }
 
+    /**
+     * REV88-03: the bundle key of a week's example line: the line that cites a precedent ("as Liverpool did in 1899")
+     * only once that year is not after the game's year; before it, the plain line with {@code _plain}.
+     */
+    public static String exampleKey(TrainingRules.Week w, int gameYear, String keyBase) {
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("(\\d{4})s?$").matcher(w.example().trim());
+        return m.find() && Integer.parseInt(m.group(1)) > gameYear ? keyBase + "_plain" : keyBase;
+    }
+
     /** @return the week of that id: the data's, or the code default of the spa; null when unknown */
     public static TrainingRules.Week week(TrainingRules rules, String weekId) {
         TrainingRules.Week w = rules.week(weekId);

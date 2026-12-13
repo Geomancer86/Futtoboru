@@ -519,7 +519,7 @@ SPECS = {
     "club_name": {"name": ("str", True), "from": ("int", True), "to": ("int", False), "rename": ("bool", False), "sources": ("strs", True)},
     # text/<lang>/history.json: prose keyed by data id, per kind (the structured facts stay in the records)
     "history_club": {"hook": ("str", True), "history": ("strs", True), "seasons": ("seasontexts", False),
-                     "sources": ("strs", True)},
+                     "historyFrom": ("strs", False), "hookFrom": ("date", False), "sources": ("strs", True)},
     "history_person": {"bio": ("str", True), "sources": ("strs", True)},
     "ground": {"id": ("str", True), "name": ("str", True), "opened": ("int", False),
                "capacity": ("int", False), "value": ("num", False), "description": ("str", False),
@@ -1135,6 +1135,8 @@ SPECS = {
                         "confederation": ("str", False), "from": ("date", True), "until": ("date", False),
                         "kind": ("enum:window_kind", True), "months": ("nums", False), "dates": ("strs", False),
                         "assembleDays": ("int", True), "releaseDays": ("int", True), "maxMatches": ("int", False),
+                        # FIX-NATREV-B: travel rule days (0/absent = the placeholder default in AiWindows)
+                        "gapNearDays": ("int", False), "gapFarDays": ("int", False), "freezeDays": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # NAT-02 (NATIONAL_SIDES 2.5): the national job of a body from a day

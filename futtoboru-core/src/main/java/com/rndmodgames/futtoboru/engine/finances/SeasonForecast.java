@@ -173,6 +173,22 @@ public final class SeasonForecast {
         return new Forecast(lines, total, balance, balance.add(total), weeks);
     }
 
+    /**
+     * FIX-REV3-MONEY (REV3-08): a member club's socios' dues a week ({@code MemberClubs}: a month's dues x 12 / 52, at
+     * its socios today), zero for a club that is not a member club. Before it the forecast of an Argentine club left out
+     * its main income and ended "in debt" beside books that read Sound.
+     */
+    static BigDecimal sociosWeekly(SaveGame game, Club club, LocalDate today) {
+        MemberClubs.Row r = game != null && club != null && today != null ? MemberClubs.memberRow(game, club, today) : null;
+        if (r == null) {
+            return BigDecimal.ZERO;
+        }
+        int socios = club.getMembership() != null && club.getMembership().getSocios() > 0
+                ? club.getMembership().getSocios() : MemberClubs.target(club, r);
+        return MemberClubs.dues(game, club, r, socios, today).multiply(BigDecimal.valueOf(12))
+                .divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
+    }
+
     /** The forecast of {@code club} on {@code today} from its books, fixtures and engagements. */
     public static Forecast of(SaveGame game, Club club, LocalDate today, Function<BigDecimal, String> fmt) {
         int season = ContractCalendar.seasonOf(club, today);
@@ -288,6 +304,8 @@ public final class SeasonForecast {
             dues = dues.divide(BigDecimal.valueOf(n), 2, RoundingMode.HALF_UP);
             running = running.divide(BigDecimal.valueOf(n), 2, RoundingMode.HALF_UP);
         }
+        // FIX-REV3-MONEY (REV3-08): a member club's socios pay monthly, straight to the balance (not the weekly books)
+        dues = dues.add(sociosWeekly(game, club, today));
 
         BigDecimal feesOut = BigDecimal.ZERO;
         BigDecimal feesIn = BigDecimal.ZERO;

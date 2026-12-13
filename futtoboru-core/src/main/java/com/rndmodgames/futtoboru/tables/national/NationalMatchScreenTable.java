@@ -204,11 +204,28 @@ public class NationalMatchScreenTable extends VisTable {
         }
         boolean home = country.equals(f.home());
         NationalSideState state = NationalSideState.of(save, country);
+        com.rndmodgames.futtoboru.data.Tactic start = startTactic(state, country, f.date());
         com.rndmodgames.futtoboru.data.Club standIn = com.rndmodgames.futtoboru.engine.internationals.NationalStandIn.of(
                 country, null, CallUps.countryName(country), home ? sides.home() : sides.away(),
-                state.tactic() != null ? state.tactic().copy() : null, null, f.date().atTime(15, 0));
+                start, null, f.date().atTime(15, 0));
         com.rndmodgames.futtoboru.engine.tactics.TacticLibrary.ensure(standIn, save.getGameDate());
         menuManager.openNationalTactics(standIn);
+    }
+
+    /**
+     * NATREV-08: the tactic the sheet opens on: the side's own, else its dated identity (NAT-IDENT rows), else null
+     * (the era's default shape, as before).
+     */
+    public static com.rndmodgames.futtoboru.data.Tactic startTactic(NationalSideState state, String country, LocalDate day) {
+        if (state != null && state.tactic() != null) {
+            return state.tactic().copy();
+        }
+        com.rndmodgames.futtoboru.data.Tactic known = com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay
+                .identityTactic(country, day);
+        if (known != null) {
+            known.setName(LanguageModLoader.format("natrev_identity_name", CallUps.countryName(country)));
+        }
+        return known;
     }
 
     private void playNow() {

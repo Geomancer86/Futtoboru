@@ -201,8 +201,8 @@ class PlannedSetPiecesTest {
 
     /**
      * TAC66-27b: the run-to-run spread of the shots "as usual" lets in over {@link #SET_UP_TRIALS} corners: four seed
-     * blocks (1-300, 301-600, 601-900, 901-1200) gave 81, 84, 89 and 92 (zonal 49, 64, 61, 52; man for man 49, 51,
-     * 64, 54), a range of 11.
+     * blocks (1-300, 301-600, 601-900, 901-1200) gave 81, 84, 89 and 92 (zonal 49, 63, 61, 53; man for man 49, 51,
+     * 64, 54), a range of 11 (ecs-0.72).
      */
     static final int SPREAD = 11;
     /** TAC66-27b: the corners per set-up and routine. */
@@ -238,7 +238,7 @@ class PlannedSetPiecesTest {
     @Test
     void asUsualLetsInWhatItDidBefore() {
         int[] plain = tally(0, 0, 1, SET_UP_TRIALS);
-        assertEquals(81, plain[2], "as usual, seeds 1-300 (ecs-0.69: 81)");
+        assertEquals(81, plain[2], "as usual, seeds 1-300 (ecs-0.69 to ecs-0.72: 81)");
     }
 
     @Test

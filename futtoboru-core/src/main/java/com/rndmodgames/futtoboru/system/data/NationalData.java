@@ -54,7 +54,14 @@ public final class NationalData {
 
     /** NAT-02: a dated slot in which a body may play friendlies or tour; empty {@code months} = {@code dates} apply. */
     public record Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
-            List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation) {
+            List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation,
+            int gapNearDays, int gapFarDays, int freezeDays) {
+
+        /** The window without travel numbers (they take the placeholder defaults of {@code AiWindows}). */
+        public Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
+                List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation) {
+            this(id, body, from, until, kind, months, dates, assembleDays, releaseDays, maxMatches, confederation, 0, 0, 0);
+        }
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -225,7 +232,10 @@ public final class NationalData {
             Window row = new Window(r.str("id"),
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), r.str("kind"), months,
                     r.strs("dates"), r.integer("assembleDays"), r.integer("releaseDays"),
-                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches"), r.str("confederation"));
+                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches"), r.str("confederation"),
+                    r.integer("gapNearDays") == null ? 0 : r.integer("gapNearDays"),
+                    r.integer("gapFarDays") == null ? 0 : r.integer("gapFarDays"),
+                    r.integer("freezeDays") == null ? 0 : r.integer("freezeDays"));
             if (row.body() != null) {
                 out.windows.computeIfAbsent(row.body(), k -> new ArrayList<>()).add(row);
             }

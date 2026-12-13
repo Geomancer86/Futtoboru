@@ -590,6 +590,11 @@ public class MessageManager {
         return message;
     }
     
+    /** NATREV-06: true for a national manager with no club: club letters are not his. */
+    private boolean clubless() {
+        return com.rndmodgames.futtoboru.engine.internationals.NationalJob.deskOnly(getCurrentGame());
+    }
+
     /**
      * Create a cup draw date announcement message
      */
@@ -619,8 +624,8 @@ public class MessageManager {
      * Create a cup draw result message
      */
     public Message createCupDrawResultMessage(com.rndmodgames.futtoboru.data.Competition cup, Club club, Club opponent, LocalDateTime matchDate, String roundName) {
-        if (cup == null || club == null || opponent == null) {
-            return null;
+        if (cup == null || club == null || opponent == null || clubless()) {
+            return null; // NATREV-06: "Your club ..." goes only to a manager with a club
         }
         
         Message message = new Message();
@@ -666,8 +671,8 @@ public class MessageManager {
     public Message createCupDrawMessage(com.rndmodgames.futtoboru.data.Competition cup, 
                                        com.rndmodgames.futtoboru.data.CompetitionEdition edition, 
                                        int round, String roundName) {
-        if (cup == null || edition == null) {
-            return null;
+        if (cup == null || edition == null || clubless()) {
+            return null; // NATREV-06: no club in the draw, no mandatory draw view
         }
         
         Message message = new Message();
