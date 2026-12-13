@@ -220,9 +220,14 @@ public final class InboxBudget {
         }
         body.append(pushingLines(game, digest));
         if (!folded.isEmpty()) {
-            body.append("\n\n").append(LanguageModLoader.format("inbox_digest_footer", folded.size()));
+            body.append("\n\n").append(footer(folded.size()));
         }
         return body.toString();
+    }
+
+    /** REV88-08: "1 notice in all" for one folded letter, "3 notices in all" for more. */
+    static String footer(int folded) {
+        return LanguageModLoader.format(folded == 1 ? "inbox_digest_footer_one" : "inbox_digest_footer", folded);
     }
 
     /** GP-10: the trainer's "pushing for a place" lines of this digest (empty when it carries none). */
