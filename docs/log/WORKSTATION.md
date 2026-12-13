@@ -2063,3 +2063,4 @@
 - 2026-12-13 WS PM · MERGE · ws/FILL-R (generated/band-filled men store a banded R (0.6-0.79, placeholder) not a flat tier; 1965-66 Eng+Sco, Argentina 1965 + 1967 squads rebuilt by builders; Celtic 10.8 -> 7.8, Rangers 9.8 -> 9.2 mean place; DatabaseLoader.basisOf R-only = HAND). Seeded Argentine/1965 pins may move: watch jenkins/fast.
 - 2026-12-13 WS PM · Tactics Lab #1 failed on TOSHIBA (invalid target release 17: scripted tool step without JAVA_HOME); Jenkinsfile.tacticslab sets JAVA_HOME/PATH from the tool; re-queued.
 - 2026-12-13 WS PM · MERGE · ws/FILL-R logged above. CLAIM · REV-ASM (ASM-01..25 all merged, never reviewed in play).
+- 2026-12-13 WS PM · producer: machine lagging -> WS cut to 3 lanes (FIX-L4-CUPS, ECO88-01, REV-NAC67); REV-ASM + SHEET-ECS stopped before any push, back to the queue.
