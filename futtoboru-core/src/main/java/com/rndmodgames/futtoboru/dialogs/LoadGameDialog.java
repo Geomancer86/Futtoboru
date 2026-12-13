@@ -125,6 +125,9 @@ public class LoadGameDialog extends VisDialog {
             deletedAt = -1;
         } else {
             selected = SaveList.indexOf(saves, keep);
+            if (keep == null && newest() >= 0) {
+                selected = newest(); // UXP-21: the newest save that opens is the one the dialog offers first
+            }
         }
 
         build();
@@ -163,7 +166,23 @@ public class LoadGameDialog extends VisDialog {
         list.top();
         list.defaults().growX().padBottom(UiTheme.space("xxs"));
         if (saves.isEmpty()) {
-            list.add(new WrapLabel(t("load_empty"), skin.dimStyle)).pad(UiTheme.space("md"));
+            // UXP-21: an empty list says what to do: start a career
+            VisTable empty = new VisTable();
+            empty.setName("load-empty");
+            empty.defaults().left().growX();
+            empty.add(new WrapLabel(t("load_empty"), skin.headingTextStyle)).row();
+            Label hint = new WrapLabel(t("uxp21_load_empty_why"), skin.dimStyle);
+            hint.setWrap(true);
+            empty.add(hint).padTop(UiTheme.space("xs")).row();
+            TextButton fresh = skin.primary(new VisTextButton(t("uxp21_load_new_career")));
+            fresh.setName("load-new-career");
+            fresh.addListener(changed(() -> {
+                hide();
+
+                ((Futtoboru) game).changeScreen(Futtoboru.NEW_GAME_SCREEN);
+            }));
+            empty.add(fresh).left().padTop(UiTheme.space("md"));
+            list.add(empty).pad(UiTheme.space("md"));
         }
         for (int i = 0; i < saves.size(); i++) {
             list.add(row(i)).row();
@@ -239,7 +258,14 @@ public class LoadGameDialog extends VisDialog {
         String line = save.isLoadable() ? SaveSlotRow.compact(SaveSlotsData.of(save)) : reason(save.getStatus());
         Label sub = new WrapLabel(line, save.isLoadable() ? skin.smallDimStyle : skin.smallDangerStyle);
         sub.setEllipsis(true);
-        row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
+        row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs")).row();
+        String played = save.isLoadable() ? SaveSlotRow.savedLine(save) : null; // UXP-21: when it was last played
+        if (played != null) {
+            Label last = new WrapLabel(played, skin.smallDimStyle);
+            last.setName("saved-line");
+            last.setEllipsis(true);
+            row.add(last).left().growX().minWidth(UiTheme.space("none"));
+        }
 
         row.addListener(new ClickListener() {
             @Override
@@ -274,6 +300,7 @@ public class LoadGameDialog extends VisDialog {
         details.defaults().left();
         SaveSummary save = current();
         loadButton.setDisabled(save == null || !save.isLoadable());
+        loadButton.setText(continueText(save)); // UXP-21: the newest save is "Continue at X, Sat 14 Sep 1965"
         deleteButton.setDisabled(save == null);
         if (save == null) {
             return;
@@ -299,7 +326,7 @@ public class LoadGameDialog extends VisDialog {
                     skin.headingTextStyle);
             clubLabel.setWrap(true);
             who.add(clubLabel).growX().row();
-            String sub = join(save.getManager(), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
+            String sub = join(managerAndRole(save), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
             if (!sub.isEmpty()) {
                 who.add(new WrapLabel(sub, skin.dimStyle)).padTop(UiTheme.space("xxs")).row();
             }
@@ -308,6 +335,12 @@ public class LoadGameDialog extends VisDialog {
             }
             head.add(who).growX();
             details.add(head).growX().row();
+            if (selected == newest()) {
+                Label why = new WrapLabel(t("uxp21_load_newest_why"), skin.smallAccentStyle);
+                why.setName("load-primary-why");
+                why.setWrap(true);
+                details.add(why).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+            }
         } else {
             Label name = new WrapLabel(save.getName(), skin.headingTextStyle);
             name.setEllipsis(true);
@@ -362,6 +395,42 @@ public class LoadGameDialog extends VisDialog {
     }
 
     // ------------------------------------------------------------------ actions
+
+    /** UXP-21: the row of the newest save that can be loaded (the list is newest first), -1 when none */
+    private int newest() {
+        for (int i = 0; i < saves.size(); i++) {
+            if (saves.get(i).isLoadable()) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /** UXP-25: "A B, Secretary" when the save names the role, else the manager alone */
+    public static String managerAndRole(SaveSummary save) {
+        String manager = save.getManager();
+        String role = save.getRole();
+        if (role == null || manager == null || manager.isEmpty()) {
+            return manager != null ? manager : role;
+        }
+        return LanguageModLoader.format("uxp25_manager_role", manager, role);
+    }
+
+    /** UXP-21: "Continue at Liverpool, Sat 14 Sep 1965" on the newest save, else "Load" */
+    private String continueText(SaveSummary save) {
+        if (save == null || !save.isLoadable() || selected != newest()) {
+            return t("load");
+        }
+        return continueLine(save, t("menu_no_club"));
+    }
+
+    /** UXP-25: "Continue at Liverpool, Sat 14 Sep 1965" for a save (the main menu's primary says the same) */
+    public static String continueLine(SaveSummary save, String noClub) {
+        String club = save.getClub() != null && !save.getClub().isEmpty() ? save.getClub() : noClub;
+        return save.getGameDate() != null
+                ? LanguageModLoader.format("uxp21_continue_at", club, GameFormat.weekdayDate(save.getGameDate()))
+                : LanguageModLoader.format("uxp21_continue_club", club);
+    }
 
     private SaveSummary current() {
         return selected >= 0 && selected < saves.size() ? saves.get(selected) : null;
@@ -445,106 +514,95 @@ public class LoadGameDialog extends VisDialog {
         if (stage == null) {
             return startLoaded(game, null, SaveLoadSystem.loadGame(save.getFile()));
         }
-        // PT1-13b: the file read and JSON parse on the worker while the window repaints behind a curtain that takes
-        // every press; the database rebuild, the game and its screen on the render thread when the curtain polls
-        LoadingCurtain curtain = new LoadingCurtain();
-        stage.addActor(curtain);
-        return loadOffThread(LOADING, save.getFile(), com.badlogic.gdx.utils.TimeUtils.millis(), result -> {
-            curtain.remove();
-            startLoaded(game, stage, result);
-        }, error -> {
-            curtain.remove();
-            com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT,
-                    "LoadGameDialog", "Error loading " + save.getFile(), error);
-            if (game.getSession().getGame() != null) {
-                com.rndmodgames.futtoboru.system.save.SaveCodec.rebind(game.getSession().getGame()); // FIX-CLUBREF
-            }
-            UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(LoadResult.Status.UNREADABLE));
-        });
+        // LOAD-H1: the whole load (file read, parse, database rebuild, the game read and bound) on the worker; the
+        // window meanwhile draws the loading view instead of the screen, which may read the database being rebuilt.
+        // The game's screen is built on the render thread when the view polls the finished load.
+        LoadPhase phase = new LoadPhase();
+        game.holdScreen(new com.rndmodgames.futtoboru.screens.SaveLoadingView(phase, LOADING::poll));
+        boolean started = loadOffThread(LOADING, save.getFile(), com.badlogic.gdx.utils.TimeUtils.millis(), phase,
+                result -> {
+                    game.releaseScreen();
+                    startLoaded(game, stage, result);
+                }, error -> {
+                    game.releaseScreen();
+                    com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT,
+                            "LoadGameDialog", "Error loading " + save.getFile(), error);
+                    if (game.getSession().getGame() != null) {
+                        com.rndmodgames.futtoboru.system.save.SaveCodec.rebind(game.getSession().getGame()); // FIX-CLUBREF
+                    }
+                    UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(LoadResult.Status.UNREADABLE));
+                });
+        if (!started) {
+            game.releaseScreen();
+        }
+        return started;
     }
 
     /**
-     * PT1-13b: {@code file} read and parsed on {@code loading}'s worker; when {@code loading.poll()} sees it done, the
-     * database is rebuilt and the game built on the polling thread and handed to {@code loaded}. Nothing rebuilds
-     * the database off the polling thread, so a screen drawn meanwhile never sees it half built.
+     * LOAD-H1: {@code file} read, parsed and built into a game on {@code loading}'s worker (the database rebuilt
+     * there too, its steps reported through {@code phase}); {@code loaded} gets the result on the polling (render)
+     * thread. The caller keeps every screen that reads the database from drawing until then
+     * ({@link Futtoboru#holdScreen}). Before LOAD-H1 the rebuild ran whole on the render thread (PT1-13b) and froze
+     * the window for seconds.
      */
-    static boolean loadOffThread(SaveLoading<SaveLoadSystem.PendingLoad> loading, File file, long nowMs,
+    static boolean loadOffThread(SaveLoading<LoadResult> loading, File file, long nowMs, LoadPhase phase,
             java.util.function.Consumer<LoadResult> loaded, java.util.function.Consumer<Throwable> failed) {
-        return loading.start(nowMs, () -> SaveLoadSystem.readSave(file),
-                pending -> loaded.accept(SaveLoadSystem.finishLoad(pending)), failed);
+        return loading.start(nowMs, () -> {
+            SaveLoadSystem.PendingLoad pending = SaveLoadSystem.readSave(file);
+            phase.building = true;
+            return SaveLoadSystem.finishLoad(pending);
+        }, loaded, failed);
     }
 
     /** PT1-13b: one save loads at a time (render thread). */
-    private static final SaveLoading<SaveLoadSystem.PendingLoad> LOADING = new SaveLoading<>();
-
-    /** PT1-13b: true while a save is being read and decoded. */
-    public static boolean isLoading() {
-        return LOADING.loading();
-    }
+    private static final SaveLoading<LoadResult> LOADING = new SaveLoading<>();
 
     /**
-     * PT1-13b: over the whole stage while a save loads: takes every press (nothing behind it can be used) and, past
-     * 150 ms, shows "Loading..." with the busy bar; each frame it hands the finished load back to the render thread.
+     * LOAD-H1: how far a save load on the worker is, for the loading view: "Reading the save...", then the database
+     * build's own steps and counts ("People: 12,400 of 31,000"), then "Building the world from the save...".
      */
-    static final class LoadingCurtain extends VisTable implements com.rndmodgames.futtoboru.system.ProgressSource {
+    static final class LoadPhase implements com.rndmodgames.futtoboru.system.ProgressSource {
         static final String STEP_READ = "load_save_step_read";
         static final String STEP_BUILD = "load_save_step_build";
 
-        private ShellSkin skin = ShellSkin.acquire();
-        private final com.rndmodgames.futtoboru.ui.LoadingPanel panel;
-        /** FIX-SAVE-HANG-a: the read is done and "Building the world..." was drawn; the build runs next frame */
-        private boolean buildShown;
-
-        LoadingCurtain() {
-            setFillParent(true);
-            setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
-            // FIX-SAVE-HANG-a: the shared progress bar and step line ("Reading the save...", "Building the world...")
-            panel = new com.rndmodgames.futtoboru.ui.LoadingPanel(skin, "load_save_title", this,
-                    UiTheme.size("text.wrap.narrow"));
-            add(panel).minWidth(com.rndmodgames.futtoboru.ui.WrapLabel.narrowest());
-            panel.setVisible(false);
-        }
+        /** the file is read and parsed: the worker builds the game now */
+        volatile boolean building;
+        /** the database build was seen running (render thread only) */
+        private boolean sawBuild;
 
         @Override
         public float fraction() {
-            return buildShown ? 0.5f : 0f;
+            if (!building) {
+                return 0.05f;
+            }
+            com.rndmodgames.futtoboru.system.LoadProgress steps = com.rndmodgames.futtoboru.system.DatabaseLoader.buildProgress();
+            if (steps != null) {
+                sawBuild = true;
+                return 0.1f + 0.8f * steps.fraction();
+            }
+            return sawBuild ? 0.95f : 0.1f;
         }
 
         @Override
         public String currentKey() {
-            return buildShown ? STEP_BUILD : STEP_READ;
-        }
-
-        @Override
-        public void act(float delta) {
-            super.act(delta);
-            if (LOADING.ready() && !buildShown) {
-                // the build blocks the render thread: say so in the frame drawn before it
-                buildShown = true;
-                setBackground(skin.dialogPanel);
-                panel.setVisible(true);
-                panel.refresh();
-                return;
+            if (!building) {
+                return STEP_READ;
             }
-            panel.setVisible(buildShown || LOADING.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis()));
-            panel.refresh();
-            LOADING.poll();
+            com.rndmodgames.futtoboru.system.LoadProgress steps = com.rndmodgames.futtoboru.system.DatabaseLoader.buildProgress();
+            String key = steps == null ? null : steps.currentKey();
+            return key != null ? key : STEP_BUILD;
         }
 
         @Override
-        public boolean remove() {
-            boolean removed = super.remove();
-            if (skin != null && !hasParent()) {
-                ShellSkin.release(skin);
-                skin = null;
-            }
-            return removed;
+        public com.rndmodgames.futtoboru.system.LoadProgress.Count progressCount() {
+            com.rndmodgames.futtoboru.system.LoadProgress steps = com.rndmodgames.futtoboru.system.DatabaseLoader.buildProgress();
+            return building && steps != null ? steps.progressCount() : null;
         }
+    }
 
-        @Override
-        public Actor hit(float x, float y, boolean touchable) {
-            return this;
-        }
+    /** PT1-13b: true while a save is being read and decoded. */
+    public static boolean isLoading() {
+        return LOADING.loading();
     }
 
     private static boolean startLoaded(Futtoboru game, Stage stage, LoadResult result) {

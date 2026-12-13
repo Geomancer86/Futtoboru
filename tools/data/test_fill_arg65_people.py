@@ -293,8 +293,11 @@ def test_real_staging_squads_stay_20_and_hold_the_confirmed_men():
             ex = fp._overlaps(fp.PROPOSED).get((r["printed"], r["club"]))  # linked by an exact overlap id: in the squad already
             assert fp._url_key(r["article_url"]) in urls or ex in squads[r["club"]]["players"], r["printed"]
     assert "luis-artime-1938" in squads["river-plate-buenos-aires"]["players"]
-    righi = [p for p in people.values() if "righi" in p["id"] and not p.get("generated")]  # ARG65-LINEUP-DATA: a line-up man, never an identity-row man
-    assert all(fp.LU_TAG in p["notes"] and fp.SQ_TAG not in p["notes"] for p in righi)
+    # ARG65-LINEUP-DATA: a 1965 line-up man, never an identity-row man (FIX-DATA-1210: only the 1965 squads' Righi; the
+    # later seasons' line-up research adds its own per-season Righi records, which are neither)
+    in_1965 = {m for sq in squads.values() for m in sq.get("players", [])}
+    righi = [p for p in people.values() if "righi" in p["id"] and not p.get("generated") and p["id"] in in_1965]
+    assert righi and all(fp.LU_TAG in p["notes"] and fp.SQ_TAG not in p["notes"] for p in righi)
     grounds = {g["id"]: g["name"] for g in _read(STG / "grounds.json")}
     assert grounds["river-plate-buenos-aires-ground"] == "Monumental" and grounds["club-atletico-independiente-ground"] == "La Doble Visera"
 

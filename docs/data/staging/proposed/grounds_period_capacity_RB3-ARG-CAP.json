@@ -1,0 +1,296 @@
+{
+  "_comment": "RB3-ARG-CAP: period capacities of Argentine grounds 1965-72, keyed by pack ground id. status: sourced = capacity printed for the period; derived = largest dated crowd (lower bound); placeholder = nothing usable. Builds on GROUNDS-ARG-DATA1/2 and RES-ARG-GROUNDS-A. The AFA Cronicas 1965-72 PDFs print per-match gate receipts (RECAUDACION, pesos), no crowds and no ground names.",
+  "rows": [
+    {
+      "ground": "river-plate-buenos-aires-ground",
+      "packCapacity": 107500,
+      "periodCapacity": {
+        "value": 99739,
+        "years": "1965-1972",
+        "status": "derived",
+        "quote": "Asistencia: 99 739 espectadores (River Plate 3-2 Penarol, 18 May 1966, Libertadores final 2nd leg)",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+        ]
+      },
+      "confidence": "medium",
+      "notes": "Largest dated crowd in the window = lower bound, not a capacity. The es stadium page prints Asistencia 60.000 for the same match; conflict kept (Copa page 99,739 used, as in GROUNDS-ARG-DATA2). Pack 107,500 is a generated placeholder."
+    },
+    {
+      "ground": "boca-juniors-ground",
+      "packCapacity": 81500,
+      "periodCapacity": {
+        "value": null,
+        "years": "1965-1972",
+        "status": "conflict",
+        "quote": "Asistencia: 65 134 espectadores (Estudiantes 1-0 Manchester United, 25 Sep 1968, La Bombonera)",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Intercontinental_1968"
+        ],
+        "value_claimed": 65134
+      },
+      "confidence": "low",
+      "notes": "Lower bound. CONFLICT: the es Estadio Alberto J. Armando page prints Asistencia 35 000 for the same match, 45 000 for 22 Oct 1969 (agrees) and 60 000 for 25 Aug 1970 (Intercontinental page: 50 500). Stadium-page figures read once; Intercontinental figures read twice in GROUNDS-ARG-DATA2. Pack 81,500 unsupported. | WS research PM: 65,134 (Intercontinental page) vs 35,000 (stadium page) for the same 1968 match is a conflict, so neither is set. Highest crowd both pages agree on: 45,000 on 22 Oct 1969 (a lower bound)."
+    },
+    {
+      "ground": "club-atletico-independiente-ground",
+      "packCapacity": 90500,
+      "periodCapacity": {
+        "value": 60000,
+        "years": "1965-1972",
+        "status": "derived",
+        "quote": "Estadio La Doble Visera, Avellaneda - 60 000 espectadores (Independiente v Ajax, 6 Sep 1972)",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Intercontinental_1972"
+        ]
+      },
+      "confidence": "medium",
+      "notes": "Largest crowd inside 1965-72 (others 45,000 in 1965, 55,000 on 24 May 1972). 80,000 on 12 Aug 1964 (Libertadores final) is the largest dated crowd overall, one year before the window. Lower bound only."
+    },
+    {
+      "ground": "racing-club-avellaneda-ground",
+      "packCapacity": 105500,
+      "periodCapacity": {
+        "value": 99148,
+        "years": "1965-1972",
+        "status": "derived",
+        "quote": "Asistencia: 99 148 espectadores (Racing 0-0 Nacional, 15 Aug 1967)",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+        ]
+      },
+      "confidence": "medium",
+      "notes": "Lower bound. 120,000 v Celtic (1 Nov 1967) is called an estimate by the page (Revisionismo Futbol); undated 'Originalmente, el Cilindro podia albergar a mas de 120 000 espectadores' (es Estadio Presidente Peron). Neither used as the value."
+    },
+    {
+      "ground": "estudiantes-la-plata-ground",
+      "packCapacity": 61500,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Libertadores_1969",
+          "https://es.wikipedia.org/wiki/Copa_Libertadores_1968"
+        ]
+      },
+      "confidence": "low",
+      "notes": "Unresolved conflict kept from GROUNDS-ARG-DATA2: es Libertadores pages print 45,000 (1968), 55,000 (1969), 40,000 (1970) at 1 y 57, while en Estadio Jorge Luis Hirschi says up to 28,000 (mostly standing). No capacity chosen."
+    },
+    {
+      "ground": "newells-old-boys-ground",
+      "packCapacity": 48000,
+      "periodCapacity": {
+        "value": 32000,
+        "years": "1973-",
+        "status": "sourced",
+        "quote": "Con estas reformas, el estadio quedo con una capacidad de aproximadamente 32.000 personas.",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+        ]
+      },
+      "confidence": "medium",
+      "notes": "Printed for the 1971-73 reform, so it holds from 1973 (after 1965-72); nothing for 1965-72 itself. Pack 48,000 is above the printed post-reform value."
+    },
+    {
+      "ground": "velez-sarsfield-ground",
+      "packCapacity": 55000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "elevaron la capacidad del estadio a 49.540 personas",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
+        ]
+      },
+      "confidence": "low",
+      "notes": "Only figure is the 1977-78 World Cup works (49,540), after the window. No 1965-72 crowd printed (friendlies of 6 Dec 1969 v Santos and 27 Sep 1972 v Chile listed without attendance)."
+    },
+    {
+      "ground": "rosario-central-ground",
+      "packCapacity": 60500,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "llegando a la actual de 46.755",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+        ]
+      },
+      "confidence": "low",
+      "notes": "46,755 is the 1978 renovation figure (after the window); page attendances start 1975; read to char 100000 of 150663."
+    },
+    {
+      "ground": "colon-santa-fe-ground",
+      "packCapacity": 61000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "aumento su capacidad a 20.000 personas",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Brigadier_General_Estanislao_L%C3%B3pez"
+        ]
+      },
+      "confidence": "low",
+      "notes": "20,000 in 1952 (printed) and an undated infobox 33,716; nothing for 1965-72. Pack 61,000 is far above both. Read to char 100000 of 131546."
+    },
+    {
+      "ground": "san-lorenzo-de-almagro-ground",
+      "packCapacity": 59000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "es Gasometro: 75,000 undated (RES-ARG-GROUNDS-A); closed 2 Dec 1979. No dated capacity or crowd found."
+    },
+    {
+      "ground": "club-atletico-huracan-ground",
+      "packCapacity": 52000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "No capacity or crowd printed (Duco page)."
+    },
+    {
+      "ground": "gimnasia-y-esgrima-la-plata-ground",
+      "packCapacity": 35000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "No capacity for the window (Zerillo page)."
+    },
+    {
+      "ground": "talleres-cordoba-ground",
+      "packCapacity": 3000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Pack value is a generated placeholder; Talleres played 1967-72 Nacionales; no page read."
+    },
+    {
+      "ground": "instituto-atletico-central-cordoba-ground",
+      "packCapacity": 3000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Julio Cesar Villagra page: no 1960s-70s capacity or crowd; only about 10,000 at the 1929 opening."
+    },
+    {
+      "ground": "banfield-athletic-club-ground",
+      "packCapacity": 53000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Nothing for 1960s-70s (Sola page)."
+    },
+    {
+      "ground": "chacarita-juniors-ground",
+      "packCapacity": 28000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Nothing on the ground page; the Racing page prints 64,441 for Chacarita v River at El Cilindro (6 Jul 1969), a crowd at Racing's ground, not a Chacarita capacity."
+    },
+    {
+      "ground": "ferro-carril-oeste-ground",
+      "packCapacity": 57000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Nothing for 1965-72."
+    },
+    {
+      "ground": "club-atletico-lanus-ground",
+      "packCapacity": 29500,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Nothing for 1960s-70s."
+    },
+    {
+      "ground": "club-atletico-union-santa-fe-ground",
+      "packCapacity": 29000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Seats installed 1960s-70s, no figure."
+    },
+    {
+      "ground": "platense-ground",
+      "packCapacity": 49000,
+      "periodCapacity": {
+        "value": null,
+        "years": null,
+        "status": "placeholder",
+        "quote": "",
+        "sources": []
+      },
+      "confidence": "low",
+      "notes": "Left Pedraza y Cramer 1971; no capacity."
+    }
+  ],
+  "extraCrowds": [
+    {
+      "ground": "racing-club-avellaneda-ground",
+      "crowd": 64441,
+      "date": "1969-07-06",
+      "match": "Chacarita Juniors v River Plate, Metropolitano 1969, at El Cilindro",
+      "quote": "64 441",
+      "source": "https://es.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n",
+      "note": "one read; crowd at Racing's ground, not a capacity; below the 99,148 already staged"
+    }
+  ]
+}

@@ -100,13 +100,17 @@ class CompetitionsV2SchemaTests {
         // C2-03: England 1888-1939 (pyramid, FA Cup 1888 format, its exemption edges); nothing reads it yet
         GameData shipped = GameData.loadDefault();
         assertEquals("", shipped.getReport().errorsText());
-        assertEquals(3, shipped.all(GameData.PYRAMID).size(), "C2-17: england-fl, scotland-sl, argentina-afa");
+        // C2-17: the three national pyramids; more pyramids arrive as data (D80, D85 regional leagues), so no fixed count
+        assertTrue(shipped.all(GameData.PYRAMID).size() >= 3, "C2-17: at least england-fl, scotland-sl, argentina-afa");
+        for (String id : List.of("england-fl", "scotland-sl", "argentina-afa")) {
+            assertNotNull(shipped.get(GameData.PYRAMID, id), "C2-17: pyramid " + id);
+        }
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
         assertEquals(6, fl.raw("levels").size); // C2-18a: the national Third and the Fourth from 1958-59
         // C2-13: FA Cup 1888-1926 and from 1927-28; C2-18a: League Cup and Charity Shield from 1965-66;
         // C2-18b: the Scottish League Cup from 1965-66; CONT-05: European Cup and CWC 1965-66; CONT-06: Fairs, Mitropa;
         // ER66-03/ER66-04: Fairs Cup 1967-68 and UEFA Cup 1971-72 rows; CONT-16a: Libertadores 1966 (season-1965 pack)
-        assertEquals(18, shipped.records("qualification", null).size()); // ARG67-03: re-pinned (rows since ARG67-01b)
+        assertEquals(31, shipped.records("qualification", null).size()); // re-pinned 2026-12-11: D85 regional rows (was 18 at ARG67-03)
         assertEquals(2, shipped.get(GameData.PYRAMID, "scotland-sl").raw("levels").size); // C2-18b: Second Division
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");

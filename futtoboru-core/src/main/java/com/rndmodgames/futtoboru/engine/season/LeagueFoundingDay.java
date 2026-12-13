@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.season;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -271,7 +272,7 @@ public final class LeagueFoundingDay {
             m.setMessageType(MSG_FOUNDED);
             m.setPriority(MessagePriority.NORMAL);
             m.setTitle(LanguageModLoader.format("league_founded_title", league.getName(), now.getYear()));
-            m.setPlainTextMessage(LanguageModLoader.format("league_founded_text", league.getName(), founders.size(),
+            LetterTokens.set(m, LanguageModLoader.format("league_founded_text", LetterTokens.league(league, league.getName()), founders.size(),
                     String.join(", ", names), MessageManager.formatDay(first.getStartDate().getDayOfMonth(),
                             first.getStartDate().getMonthValue(), first.getStartDate().getYear())));
             m.setIsRead(false);
@@ -594,7 +595,7 @@ public final class LeagueFoundingDay {
             m.setMessageType(MSG_FOUNDED);
             m.setPriority(MessagePriority.NORMAL);
             m.setTitle(LanguageModLoader.format("league_renamed_title", was, league.getName()));
-            m.setPlainTextMessage(LanguageModLoader.format("league_renamed_text", was, league.getName(),
+            LetterTokens.set(m, LanguageModLoader.format("league_renamed_text", was, LetterTokens.league(league, league.getName()),
                     String.join(", ", names)));
             m.setIsRead(false);
             m.setIsDeleted(false);

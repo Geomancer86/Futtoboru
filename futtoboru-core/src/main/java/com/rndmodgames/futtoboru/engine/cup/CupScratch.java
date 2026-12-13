@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.cup;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -236,7 +237,8 @@ public final class CupScratch {
     static Message letter(Match match, Club home, Club away) {
         Message m = message(MSG_SCRATCHED);
         m.setTitle(LanguageModLoader.format("lindebt3_scratch_title", name(away), name(home)));
-        m.setPlainTextMessage(LanguageModLoader.format("lindebt3_scratch_body", name(away), name(home)));
+        LetterTokens.set(m, LanguageModLoader.format("lindebt3_scratch_body", LetterTokens.club(away),
+                LetterTokens.club(home)));
         return m;
     }
 
@@ -244,7 +246,7 @@ public final class CupScratch {
         Message m = message(MSG_FARE_WARNING);
         m.setPriority(MessagePriority.URGENT);
         m.setTitle(LanguageModLoader.format("lindebt3_fare_title", name(home)));
-        m.setPlainTextMessage(LanguageModLoader.format("lindebt3_fare_body", name(home),
+        LetterTokens.set(m, LanguageModLoader.format("lindebt3_fare_body", LetterTokens.club(home),
                 BookMoney.text(away, fare), BookMoney.text(away, room(away).max(BigDecimal.ZERO))));
         return m;
     }

@@ -60,7 +60,8 @@ class GameDataTests {
         // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad,
         // + SCO-1890's staged Scots and generated fillers (206)
         // + PACK-89: 24 staged Scots, 38 men moved in from the season packs, 148 generated fillers (964)
-        assertEquals(964, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
+        // + NAT-ARG67: 684 own records of the sourced Argentina capped men (people of the data only, no squad names one) (1648)
+        assertEquals(1648, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
         assertEquals(36, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL buenos-aires, rosario (season-1893) + FIX-ARG65-POOLS 5 (season-1965) + ENG65-POOLS 16 (season-1965-66)
         assertEquals(65, data.records("squad", "1888-89").size()); // PACK-89: + the 19 league-less Scottish squads
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());

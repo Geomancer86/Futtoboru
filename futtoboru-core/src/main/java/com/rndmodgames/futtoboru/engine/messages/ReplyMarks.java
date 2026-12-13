@@ -81,6 +81,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.MSG_OFFER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.answered(game, m); // TS-02a: hold / decline
         }
+        if (com.rndmodgames.futtoboru.engine.recruitment.BriefDesk.MSG_SHORTLIST.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.recruitment.BriefDesk.answered(game, m); // UXP-13: approve one / none
+        }
         if (Poaching.MSG_APPROACH.equals(type)) {
             for (Approach a : game.getApproaches()) {
                 if (m.getId() != null && m.getId().equals(a.getLetter())) {

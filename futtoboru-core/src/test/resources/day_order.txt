@@ -38,6 +38,7 @@ era.clubFolds
 era.levy
 era.offices
 era.presidency
+era.histBlock
 era.formats
 injuries.recover
 injuries.influenza

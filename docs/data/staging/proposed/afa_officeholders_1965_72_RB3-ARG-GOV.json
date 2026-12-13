@@ -1,0 +1,184 @@
+{
+  "batch": "RB3-ARG-GOV",
+  "body": "asociacion-del-football-argentino",
+  "note": "New sourced Person records for the AFA president office. develop has no named AFA office holder (the aafl rows in era/bodies.json are unnamed placeholders, generated holders from 1990), so every id is new. Confidence: sourced = two reads, differs = sources disagree (stated), unverified = one read.",
+  "people": [
+    {
+      "id": "raul-colombo-afa-1956",
+      "firstName": "Raúl H.",
+      "lastName": "Colombo",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1956-03-27",
+        "to": "1965-02-26",
+        "label": "president"
+      },
+      "confidence": "sourced",
+      "quote": "38.º | Raúl H. Colombo | 27 de marzo de 1956 - 26 de febrero de 1965",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)"
+      ],
+      "notes": "Context: out-going president at the start of 1965 (window start). en list prints '1957-1965 Raúl Colombo': start differs (1956 es, 1957 en). No birth printed."
+    },
+    {
+      "id": "francisco-perette-afa-1965",
+      "firstName": "Francisco A.",
+      "lastName": "Perette",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1965-02-26",
+        "to": "1966-07-10",
+        "label": "president"
+      },
+      "confidence": "sourced",
+      "quote": "39.º | Francisco A. Perette | 26 de febrero de 1965 - 10 de julio de 1966",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)",
+        "https://en.wikipedia.org/wiki/Carlos_Humberto_Perette"
+      ],
+      "notes": "en list prints only '1966 Francisco Perette' (start differs). en page of his brother Carlos Humberto Perette (Illia's vice president): 'His brother Francisco Perette would become President of the Argentine Football Association (AFA)'. No label interventor in either list; how he was chosen is not printed."
+    },
+    {
+      "id": "valentin-suarez-afa-1966",
+      "firstName": "Valentín",
+      "lastName": "Suárez",
+      "country": "argentina",
+      "born": "1916-01-06",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1966-07-10",
+        "to": "1968-07-11",
+        "label": "interventor"
+      },
+      "confidence": "differs",
+      "quote": "40.º | Valentín Suárez | 10 de julio de 1966 - 11 de julio de 1968; text: \"En 1966, y hasta 1967, lo convoca el presidente de facto general Juan Carlos Onganía para encargarle la intervención de la AFA.\"",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://es.wikipedia.org/wiki/Valent%C3%ADn_Su%C3%A1rez",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)"
+      ],
+      "notes": "End date differs: es AFA table and es infobox 11 Jul 1968; es Suárez text 'hasta 1967'; en list '1967-1968' labelled Interventor (start also differs: es table 10 Jul 1966). President earlier 1949-1953 (es Suárez page: elected Aug 1949), so 1966 is his second spell. Born 6 Jan 1916 Gerli, died 28 Oct 1993 Buenos Aires (es Suárez page, one read)."
+    },
+    {
+      "id": "armando-ramos-ruiz-afa-1968",
+      "firstName": "Armando",
+      "lastName": "Ramos Ruiz",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1968-07-11",
+        "to": "1969-07-04",
+        "label": "interventor"
+      },
+      "confidence": "sourced",
+      "quote": "41.º | Armando Ramos Ruiz | 11 de julio de 1968 - 4 de julio de 1969",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)",
+        "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+      ],
+      "notes": "442.perfil names him interventor shortly before Porri, without a date. en list '1968 ... Interventor'. A man of the same name presided Racing Club 1970-71 (presidents_1967_72_RP-PR67); identity not confirmed."
+    },
+    {
+      "id": "aldo-porri-afa-1969",
+      "firstName": "Aldo J.",
+      "lastName": "Porri",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1969-07-04",
+        "to": "1969-09-10",
+        "label": "interventor"
+      },
+      "confidence": "sourced",
+      "quote": "42.º | Aldo J. Porri | 4 de julio de 1969 - 10 de septiembre de 1969; 442: \"en 1969 asumió como interventor, su pupilo Aldo J. Porri, conocido dirigente de Chacarita Juniors\"",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)",
+        "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+      ],
+      "notes": "Called pupil of Suárez and a Chacarita Juniors official by 442.perfil (one read)."
+    },
+    {
+      "id": "oscar-ferrari-afa-1969",
+      "firstName": "Oscar L.",
+      "lastName": "Ferrari",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1969-09-10",
+        "to": "1969-11-16",
+        "label": "interventor"
+      },
+      "confidence": "sourced",
+      "quote": "43.º | Oscar L. Ferrari | 10 de septiembre de 1969 - 16 de noviembre de 1969; 442: Porri gave way 'for a brief interim' to 'el Dr. Oscar Leopoldo Ferrari'",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)",
+        "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+      ],
+      "notes": "Brief interim."
+    },
+    {
+      "id": "juan-oneto-gaona-afa-1969",
+      "firstName": "Juan Martín",
+      "lastName": "Oneto Gaona",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1969-11-17",
+        "to": "1971-06-07",
+        "label": "interventor"
+      },
+      "confidence": "differs",
+      "quote": "44.º | Juan Martín Oneto Gaona | 17 de noviembre de 1969 - 7 de junio de 1971; 442: \"en 1971, aterrizó directo desde la Unión Industrial Argentina (UIA), el hombre fuerte de Nobleza Picardo\"",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)",
+        "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+      ],
+      "notes": "Start differs: es table 17 Nov 1969; 442.perfil says he landed in 1971 (loose wording or a later date); the table is kept. en list '1969-1971 ... Interventor'. UIA / Nobleza Picardo background one read."
+    },
+    {
+      "id": "raul-donofrio-afa-1971",
+      "firstName": "Raúl",
+      "lastName": "D'Onofrio",
+      "country": "argentina",
+      "office": {
+        "body": "asociacion-del-football-argentino",
+        "office": "president",
+        "from": "1971-06-07",
+        "to": "1973-01-15",
+        "label": "interventor"
+      },
+      "confidence": "sourced",
+      "quote": "45.º | Raúl D'Onofrio | 7 de junio de 1971 - 15 de enero de 1973; en 1971 season page: 'the AFA interventor, Raúl D'Onofrio (the 4th interventor since the military dictatorship led by Juan Carlos Onganía removed Valentín Suárez from the Association)'",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+        "docs/data/staging/proposed/afa_governance_RES-ARG-GOV.json (RES-ARG-GOV, es table read twice)",
+        "https://en.wikipedia.org/wiki/1971_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "The en page's 'fourth' does not match the es table (Ramos Ruiz, Porri, Ferrari, Oneto Gaona precede him): count differs, kept as printed."
+    }
+  ]
+}

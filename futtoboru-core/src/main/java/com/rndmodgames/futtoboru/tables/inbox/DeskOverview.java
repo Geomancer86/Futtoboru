@@ -83,7 +83,7 @@ public final class DeskOverview extends VisTable {
 
         // the kind of letter, and this month's count
         VisTable head = new VisTable(true);
-        head.add(Cards.titleLabel(LanguageModLoader.getValue(row.categoryKey()))).left().growX()
+        head.add(Cards.titleLabelKey(row.categoryKey())).left().growX()
                 .minWidth(none());
         VisLabel counts = new WrapLabel(LanguageModLoader.format("desk_overview_counts", row.byHim(), row.byYou()));
         counts.setColor(UiTheme.color("text.secondary"));

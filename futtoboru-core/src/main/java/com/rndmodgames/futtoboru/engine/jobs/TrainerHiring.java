@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.jobs;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
@@ -215,7 +216,8 @@ public final class TrainerHiring {
         game.getTrainerSearches().add(s);
         Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " gives its " + post + " notice (" + reason + ")");
         if (club != game.getCurrentClub() && Profession.TRAINER.equals(post)) {
-            news(game, club, today, "trainer_rival_dismissed", club.getName(), fullName(trainer), reasonText(game, s));
+            news(game, club, today, "trainer_rival_dismissed", LetterTokens.club(club),
+                    LetterTokens.person(trainer, fullName(trainer)), reasonText(game, s));
         }
         return s;
     }
@@ -458,7 +460,8 @@ public final class TrainerHiring {
                 Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " engages " + man.getName() + " "
                         + man.getLastname() + " as " + post);
                 if (club != game.getCurrentClub() && trainer) {
-                    news(game, club, today, "trainer_rival_engaged", club.getName(), fullName(man),
+                    news(game, club, today, "trainer_rival_engaged", LetterTokens.club(club),
+                            LetterTokens.person(man, fullName(man)),
                             LanguageModLoader.getValue(skillKey(man)));
                 }
                 return;
@@ -614,7 +617,8 @@ public final class TrainerHiring {
             leftLetter(game, from, man, to, today, free);
         } else {
             advertise(game, from, today);
-            news(game, from, today, "trainer_rival_left", from.getName(), fullName(man), to.getName());
+            news(game, from, today, "trainer_rival_left", LetterTokens.club(from),
+                    LetterTokens.person(man, fullName(man)), LetterTokens.club(to));
         }
         return free;
     }
@@ -686,12 +690,18 @@ public final class TrainerHiring {
 
     /** "Name, 41 years: a capable trainer, who likes a fast man. Asks 30s 5d a week." */
     public static String describe(SaveGame game, Person man, int askPence) {
+        return LetterTokens.strip(describeMarked(game, man, askPence));
+    }
+
+    /** LINK-ALL-03: the applicant's line with his name marked for the letter */
+    public static String describeMarked(SaveGame game, Person man, int askPence) {
         StaffJudgement j = man.getJudgement();
         String bias = LanguageModLoader.getValue(biasKey(j != null ? j.getBias() : null));
         LocalDateTime now = game.getGameDate();
         long age = man.getBirthDate() != null && now != null ? ChronoUnit.YEARS.between(man.getBirthDate(), now) : 0;
-        return LanguageModLoader.format("trainer_applicant_line", ((man.getName() != null ? man.getName() : "") + " "
-                + (man.getLastname() != null ? man.getLastname() : "")).trim(), age,
+        return LanguageModLoader.format("trainer_applicant_line", LetterTokens.person(man,
+                ((man.getName() != null ? man.getName() : "") + " "
+                        + (man.getLastname() != null ? man.getLastname() : "")).trim()), age,
                 LanguageModLoader.getValue(skillKey(man)), bias, Money.format(wage(askPence)));
     }
 
@@ -801,7 +811,7 @@ public final class TrainerHiring {
         for (int i = 0; i < s.getApplicants().size(); i++) {
             Person p = personById(game, s.getApplicants().get(i));
             if (p != null) {
-                lines.append("\n").append(describe(game, p, s.getAsks().get(i)));
+                lines.append("\n").append(describeMarked(game, p, s.getAsks().get(i)));
                 String note = poachNote(game, s, p.getId());
                 if (note != null) {
                     lines.append(" ").append(note);
@@ -814,7 +824,7 @@ public final class TrainerHiring {
         m.setMessageType(MSG_APPLICANTS);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.getValue("trainer_letter_title"));
-        m.setPlainTextMessage(LanguageModLoader.format("trainer_letter_body", club.getName(), lines.toString()));
+        LetterTokens.set(m, LanguageModLoader.format("trainer_letter_body", LetterTokens.club(club), lines.toString()));
         m.setMessageTime(now);
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.TRAINING);
@@ -829,7 +839,8 @@ public final class TrainerHiring {
     private static void leftLetter(SaveGame game, Club club, Person man, Club to, LocalDateTime now, LocalDateTime free) {
         Message m = message(game, MSG_LEFT, MessagePriority.NORMAL, now);
         m.setTitle(LanguageModLoader.getValue("trainer_left_title"));
-        m.setPlainTextMessage(LanguageModLoader.format("trainer_left_body", club.getName(), fullName(man), to.getName(),
+        LetterTokens.set(m, LanguageModLoader.format("trainer_left_body", LetterTokens.club(club),
+                LetterTokens.person(man, fullName(man)), LetterTokens.club(to),
                 GameFormat.mediumDate(free.toLocalDate())));
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.TRAINING);
@@ -846,7 +857,7 @@ public final class TrainerHiring {
         }
         Message m = message(game, MSG_RIVAL, MessagePriority.LOW, now);
         m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
-        m.setPlainTextMessage(LanguageModLoader.format(key, args));
+        LetterTokens.set(m, LanguageModLoader.format(key, args)); // LINK-ALL-03: callers mark the names
         m.setActionScreen(GameScreenId.TRAINING);
         game.getAllMessages().add(m);
         if (!inPlayersLeague(game, rival)) {

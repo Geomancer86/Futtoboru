@@ -13,4 +13,9 @@ public interface ProgressSource {
 
     /** the language key of the step running now; null when finished */
     String currentKey();
+
+    /** LOAD-H1: how far the step now running is ("People: 12,400 of 31,000"); null when it counts nothing */
+    default LoadProgress.Count progressCount() {
+        return null;
+    }
 }

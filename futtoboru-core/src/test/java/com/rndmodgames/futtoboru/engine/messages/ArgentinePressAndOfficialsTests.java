@@ -139,7 +139,8 @@ class ArgentinePressAndOfficialsTests {
         for (Official o : ar.referees()) {
             assertFalse(english.contains(o.id()), o.id() + " is not an English League man");
             assertTrue(seen.add(o.id()), "unique " + o.id());
-            assertTrue(o.town() != null && !o.town().isBlank(), o.id() + " has a town");
+            // ARG67-REF: the real men of 1965+ are printed with no town
+            assertTrue(o.id().matches(".*-referee-\\d{4}(-\\d{2})?") || (o.town() != null && !o.town().isBlank()), o.id() + " has a town");
         }
         Set<String> arIds = new HashSet<>(seen);
         ar.umpires().forEach(o -> arIds.add(o.id()));

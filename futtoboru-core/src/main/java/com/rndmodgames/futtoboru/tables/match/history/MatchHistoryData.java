@@ -68,6 +68,48 @@ public final class MatchHistoryData {
         return out;
     }
 
+    /**
+     * UXP-22: the record of some rows: played, won, drawn, lost, goals for and against.
+     */
+    public record Tally(int played, int won, int drawn, int lost, int goalsFor, int goalsAgainst) {
+    }
+
+    /** UXP-22: the record of {@code rows}; {@code goalsFor} and {@code goalsAgainst} read the club's goals of a match. */
+    public static <T> Tally tally(List<Row<T>> rows, java.util.function.ToIntFunction<Row<T>> goalsFor,
+            java.util.function.ToIntFunction<Row<T>> goalsAgainst) {
+        int[] n = new int[3];
+        int forGoals = 0;
+        int againstGoals = 0;
+        for (Row<T> r : rows) {
+            n[r.result().ordinal()]++;
+            forGoals += goalsFor.applyAsInt(r);
+            againstGoals += goalsAgainst.applyAsInt(r);
+        }
+        return new Tally(rows.size(), n[0], n[1], n[2], forGoals, againstGoals);
+    }
+
+    /** UXP-22: the rows of one competition, in order. */
+    public static <T> List<Row<T>> ofCompetition(List<Row<T>> rows, String competition) {
+        List<Row<T>> out = new ArrayList<>();
+        for (Row<T> r : rows) {
+            if (competition.equals(r.competition())) {
+                out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /** UXP-22: the latest row by date (a row without a date counts as the oldest); null for none. */
+    public static <T> Row<T> latest(List<Row<T>> rows) {
+        Row<T> best = null;
+        for (Row<T> r : rows) {
+            if (best == null || (r.date() != null && (best.date() == null || r.date().isAfter(best.date())))) {
+                best = r;
+            }
+        }
+        return best;
+    }
+
     /** The competitions the rows name, in the order first met. */
     public static <T> List<String> competitions(List<Row<T>> rows) {
         List<String> out = new ArrayList<>();

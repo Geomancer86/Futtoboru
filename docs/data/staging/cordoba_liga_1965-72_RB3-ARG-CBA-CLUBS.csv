@@ -1,0 +1,20 @@
+year,club,club_id,position,points,source_url,quote,confidence
+1965,Club Atlético Racing,racing-cordoba-1965,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,"1965 | Club Atlético Racing | Instituto Atlético Central Córdoba (Primera A table; Racing titles 1962, 1965, 1967)",medium
+1965,Instituto Atlético Central Córdoba,instituto-atletico-central-cordoba,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row,medium
+1966,Instituto Atlético Central Córdoba,instituto-atletico-central-cordoba,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,1966 | Instituto | Club Sportivo Belgrano,sourced
+1966,Sportivo Belgrano,sportivo-belgrano-san-francisco,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row; identity of the club (San Francisco vs Córdoba) unverified,low
+1967,Club Atlético Racing,racing-cordoba-1965,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,1967 | Racing | General Paz Juniors,sourced
+1967,General Paz Juniors,club-atletico-general-paz-juniors,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row,medium
+1967,Instituto Atlético Central Córdoba,instituto-atletico-central-cordoba,member,,https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina),Regional 1967 group 3 quarterfinal: Racing beat Instituto 1-0 aggregate (Córdoba plaza),medium
+1968,Club Sportivo Belgrano,sportivo-belgrano-san-francisco,champion,,https://www.lavozdesanjusto.com.ar/reconocieron-a-los-campeones-del-68-74805,Torneo Selección y Oficial 1968; won 3rd final 3-2 v Belgrano,sourced
+1968,Club Atlético Belgrano,club-atletico-belgrano,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol | https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina),Oficial runner-up; won the Torneo Clasificación de la LCF and played Regional 1968 Group B -> Nacional 1968,medium
+1969,Club Atlético Talleres,talleres-cordoba,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,1969 | Talleres | Instituto; Regional 1969 group B via tie,sourced
+1969,Instituto Atlético Central Córdoba,instituto-atletico-central-cordoba,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row,medium
+1969,Sportivo Belgrano,sportivo-belgrano-san-francisco,member,,https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina),"Talleres 1-1, 1-0 Sportivo Belgrano (league of Sportivo not stated on the page)",low
+1970,Club Atlético Belgrano,club-atletico-belgrano,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,1970 | Belgrano | General Paz Juniors (es Talleres page says Talleres won the Oficial: conflict),medium
+1970,General Paz Juniors,club-atletico-general-paz-juniors,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row,medium
+1970,Club Atlético Talleres,talleres-cordoba,member,,https://es.wikipedia.org/wiki/Torneo_Regional_1970_(Argentina),"Zona Córdoba tie Talleres 2-0, 1-0 Belgrano (previous lane read)",medium
+1971,Club Atlético Belgrano,club-atletico-belgrano,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,1971 | Belgrano | Racing; Córdoba fixed place,medium
+1971,Club Atlético Racing,racing-cordoba-1965,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row,medium
+1972,Instituto Atlético Central Córdoba,instituto-atletico-central-cordoba,champion,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,1972 | Instituto | Belgrano (es Belgrano page claims Belgrano: conflict),medium
+1972,Club Atlético Belgrano,club-atletico-belgrano,runner-up,,https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol,same row,medium

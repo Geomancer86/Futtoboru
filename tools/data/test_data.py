@@ -36,7 +36,12 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
     # REF-02: a real man who only officiated (Marindin, Clegg, C. J. Hughes) is a match official, not a player
     officials = {o["person"] for o in json.loads((ROOT / "core" / "officials.json").read_text(encoding="utf-8"))
                  if o.get("person")}
-    assert set(ids) == in_squads | in_pools | officials
+    # NAT-ARG67 (D88): a man capped for a national side with no club squad in a modelled season is his own record in
+    # that side's call-up pool (internationals/capped.json `person`), a pool like pools.json, not a club-squad man
+    capped = {c["person"] for c in json.loads((ROOT / "core" / "internationals" / "capped.json").read_text(encoding="utf-8"))
+              if c.get("person")}
+    assert not in_squads & capped
+    assert set(ids) == in_squads | in_pools | officials | capped
 
 
 @pytest.fixture

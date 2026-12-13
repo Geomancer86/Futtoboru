@@ -66,7 +66,7 @@ class ScotchProfessorsTests extends BaseTest {
         return p;
     }
 
-    private static Club club(long id, String country, int men, float level) {
+    static Club club(long id, String country, int men, float level) {
         Club c = new Club("Club " + id);
         c.setId(id);
         c.setCountry(country(country));
@@ -84,7 +84,7 @@ class ScotchProfessorsTests extends BaseTest {
     }
 
     /** a game where the player runs {@code mine}, with the other clubs in the world */
-    private static SaveGame game(Club mine, Club... others) {
+    static SaveGame game(Club mine, Club... others) {
         SaveGame g = new SaveGame();
         Person owner = new Person();
         owner.setId(1L);

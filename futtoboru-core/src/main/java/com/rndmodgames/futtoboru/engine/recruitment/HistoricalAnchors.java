@@ -5,6 +5,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
@@ -155,7 +156,7 @@ public final class HistoricalAnchors {
     private static void letterToPlayer(SaveGame game, Anchor a, Club seller, Club mine, Player p, LocalDateTime now) {
         String name = CandidateSources.name(p.getPerson());
         Signings.postAbout(game, mine, now, MSG_MOVE, LanguageModLoader.format("anchor_title", name, seller.getName()),
-                LanguageModLoader.format("anchor_body", name, seller.getName())
+                LanguageModLoader.format("anchor_body", LetterTokens.player(p, name), LetterTokens.club(seller))
                         + (a.feeText() != null ? "\n\n" + LanguageModLoader.format("anchor_fee", a.feeText()) : ""),
                 p, seller);
         Log.info(Log.ENGINE_GAME, "HistoricalAnchors", "anchor " + a.id() + ": letter to the player, " + a.person() + " is to be had");

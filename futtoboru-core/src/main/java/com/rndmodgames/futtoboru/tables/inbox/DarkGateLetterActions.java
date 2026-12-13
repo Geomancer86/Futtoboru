@@ -76,6 +76,7 @@ public final class DarkGateLetterActions {
             VisLabel line = WrapLabel.wrapped(DarkGates.moneyLine(game, match, home, p) + " "
                     + LanguageModLoader.getValue(DarkGates.whyKey(p)));
             line.setColor(UiTheme.color("text.secondary"));
+            line.setName(LetterNotes.NOTE_PREFIX + b.getName()); // UXP-15b
             t.add(line).left().growX().colspan(5).padBottom(UiTheme.space("xs")).row();
         }
         DarkGates.Policy advice = DarkGates.advise(game, match, home);

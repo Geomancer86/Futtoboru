@@ -122,7 +122,7 @@ class CallUpsTests extends BaseTest {
         GameData data = GameData.loadDefault();
         assertTrue(data.getReport().getErrors().isEmpty(), data.getReport().getErrors().toString());
         List<CallUps.Fixture> fixtures = CallUps.from(data);
-        assertEquals(125, fixtures.size()); // NAT-D-ARG (63) + NAT-D-ROI (38) join the 24 Home Championship days
+        assertEquals(135, fixtures.size()); // NAT-D-ARG (63) + NAT-D-ROI (38) + NAT-D-BR-URU (10 Sudamericano 1967) join the 24 Home Championship days
         assertEquals(LocalDate.of(1889, 2, 23), fixtures.get(0).date(), "England v Wales at Stoke opens 1888-89");
         assertEquals(LocalDate.of(1892, 4, 2), fixtures.get(23).date());
         assertTrue(fixtures.stream().anyMatch(f -> f.date().equals(OVAL) && f.home().equals("england")
@@ -300,5 +300,28 @@ class CallUpsTests extends BaseTest {
             out.add(p.player().getId());
         }
         return out;
+    }
+    /** FIX-CALLUP: a letter shows names, never a data id: the 1889 and the 1965-and-later shipped days read as prose */
+    @Test
+    void everyShippedLetterReadsAsProseWithNoDataId() {
+        List<CallUps.Fixture> fixtures = CallUps.from(GameData.loadDefault());
+        int checked = 0;
+        for (CallUps.Fixture f : fixtures) {
+            int year = f.date().getYear();
+            if (year != 1889 && year != 1965 && year != 1967) {
+                continue;
+            }
+            for (String side : new String[] { f.home(), f.away() }) {
+                Player p = man(1, "Ross", side, Position.HALF_BACK, 15f);
+                CallUps.Pick pick = new CallUps.Pick(p, club(1), f, side);
+                String text = CallUps.letter(pick, NAMES).getPlainTextMessage();
+                assertFalse(text.matches("(?s).*\b[a-z]+(_[a-z0-9]+)+\b.*"), text);
+                assertFalse(text.contains("selection selection"), text);
+                assertFalse(text.contains("null") || text.contains("{"), text);
+                assertTrue(f.competition().isBlank() || text.contains(f.competition()) || !text.contains("for the ."), text);
+                checked++;
+            }
+        }
+        assertTrue(checked > 10, "the 1889 and 1965 days are checked: " + checked);
     }
 }

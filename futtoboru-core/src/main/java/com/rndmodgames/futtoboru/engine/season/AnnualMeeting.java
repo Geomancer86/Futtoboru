@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.season;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -417,12 +418,12 @@ public final class AnnualMeeting {
         m.setMessageType(MSG_MEETING);
         m.setPriority(MessagePriority.URGENT);
         m.setTitle(LanguageModLoader.format("agm_letter_title", Season.shown(r.getSeasonYear())));
-        String text = LanguageModLoader.format("agm_letter_text", club.getName(), GameFormat.mediumDate(now.toLocalDate()));
+        String text = LanguageModLoader.format("agm_letter_text", LetterTokens.club(club), GameFormat.mediumDate(now.toLocalDate()));
         String motion = companyMotionText(r, r.getHeld() != null ? r.getHeld() : now);
         if (motion != null) { // GRD-03c: the minutes record the motion
             text += " " + motion;
         }
-        m.setPlainTextMessage(text);
+        LetterTokens.set(m, text); // LINK-ALL-03
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.ANNUAL_MEETING);
         m.setIsRead(false);
@@ -543,8 +544,8 @@ public final class AnnualMeeting {
                 m.setMessageType(MSG_SILENCE);
                 m.setPriority(MessagePriority.NORMAL);
                 m.setTitle(LanguageModLoader.format("agm_silence_title", Season.shown(r.getSeasonYear())));
-                m.setPlainTextMessage(accept ? LanguageModLoader.format("agm_silence_consent", club != null ? club.getName() : "")
-                        : LanguageModLoader.format("agm_silence_resigned", club != null ? club.getName() : ""));
+                LetterTokens.set(m, accept ? LanguageModLoader.format("agm_silence_consent", LetterTokens.club(club))
+                        : LanguageModLoader.format("agm_silence_resigned", LetterTokens.club(club)));
                 m.setActionData(r.getClubId());
                 m.setIsRead(false);
                 m.setIsDeleted(false);

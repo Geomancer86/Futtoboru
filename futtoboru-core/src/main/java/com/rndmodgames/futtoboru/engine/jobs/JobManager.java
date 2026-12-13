@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.jobs;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDateTime;
@@ -798,7 +799,7 @@ public class JobManager {
         int standing = "job_refused_standing".equals(reasonKey)
                 ? com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club)
                 : applicant.getReputation();
-        message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
+        LetterTokens.set(message, LanguageModLoader.format(reasonKey, LetterTokens.club(club),
                 standing, asked) +(why.isEmpty() ? "" : "\n\n" + why));
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -1177,16 +1178,10 @@ public class JobManager {
         originalOffer.setNegotiationRound(round);
         originalOffer.setCounterOfferId(null);
 
-        BigDecimal advertised = jobOpening != null && jobOpening.getSalary() != null ? jobOpening.getSalary()
-                : originalOffer.getSalary();
-        Integer advertisedLength = jobOpening != null && jobOpening.getContractLengthMonths() != null
-                ? jobOpening.getContractLengthMonths() : originalOffer.getContractLengthMonths();
-        BigDecimal margin = advertised.multiply(BigDecimal.valueOf(JobConstants.AI_NEGOTIATION_TOLERANCE));
-        boolean salaryAcceptable = salary.compareTo(advertised.add(margin)) <= 0;
-        boolean lengthAcceptable = advertisedLength == null || Math.abs(newContractLength - advertisedLength) <= 3;
-        counterWhy = salaryAcceptable ? (lengthAcceptable ? null : "jobs_counter_why_length") : "jobs_counter_why_salary";
+        counterWhy = counterRefusal(advertisedSalary(jobOpening, originalOffer),
+                advertisedLength(jobOpening, originalOffer), salary, newContractLength);
 
-        if (salaryAcceptable && lengthAcceptable) {
+        if (counterWhy == null) {
             originalOffer.setSalary(salary);
             originalOffer.setContractLengthMonths(newContractLength);
             counterOffer.setStatus(OfferStatus.ACCEPTED);
@@ -1197,6 +1192,28 @@ public class JobManager {
         Log.info(Log.ENGINE_JOBS, "JobManager", "Counter-offer " + counterOffer.getStatus() + " (round " + round + "): "
                 + Money.format(salary) + ", " + newContractLength + " months");
         return counterOffer;
+    }
+
+    /** UXP-28: the salary the club advertised (the offer's own when the opening is gone). */
+    public static BigDecimal advertisedSalary(JobOpening opening, JobOffer offer) {
+        return opening != null && opening.getSalary() != null ? opening.getSalary() : offer.getSalary();
+    }
+
+    /** UXP-28: the contract length the club advertised, or null when none is known. */
+    public static Integer advertisedLength(JobOpening opening, JobOffer offer) {
+        return opening != null && opening.getContractLengthMonths() != null ? opening.getContractLengthMonths()
+                : offer.getContractLengthMonths();
+    }
+
+    /**
+     * UXP-28: the one rule of a counter-offer, read by {@link #submitCounterOffer} and by the button's consequence
+     * note: null when the club takes the terms, else the bundle key of what it refuses (the salary first).
+     */
+    public static String counterRefusal(BigDecimal advertised, Integer advertisedLength, BigDecimal salary, int months) {
+        BigDecimal margin = advertised.multiply(BigDecimal.valueOf(JobConstants.AI_NEGOTIATION_TOLERANCE));
+        boolean salaryAcceptable = salary.compareTo(advertised.add(margin)) <= 0;
+        boolean lengthAcceptable = advertisedLength == null || Math.abs(months - advertisedLength) <= 3;
+        return salaryAcceptable ? (lengthAcceptable ? null : "jobs_counter_why_length") : "jobs_counter_why_salary";
     }
 
     // ========== Utility Methods ==========
@@ -1264,13 +1281,13 @@ public class JobManager {
         if (offer.isApproach()) {
             // CAREER-03: a plain approach letter through the committee, with why they want him and the day to answer by
             message.setTitle(LanguageModLoader.format("approach_title", club.getName()));
-            message.setPlainTextMessage(LanguageModLoader.format("approach_letter", club.getName(),
+            LetterTokens.set(message, LanguageModLoader.format("approach_letter", LetterTokens.club(club),
                     Money.format(offer.getSalary()), offer.getContractLengthMonths(), approachWhy(offer),
                     com.rndmodgames.localization.GameFormat.mediumDate(offer.getExpirationDate().toLocalDate())));
         } else {
             message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
-            message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
-                    club.getName(), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
+            LetterTokens.set(message, LanguageModLoader.format("msg_job_offer_text",
+                    LetterTokens.club(club), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
         }
         message.setIsRead(false);
         message.setIsDeleted(false);

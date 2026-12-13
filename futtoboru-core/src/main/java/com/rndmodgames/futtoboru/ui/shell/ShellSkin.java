@@ -83,6 +83,10 @@ public final class ShellSkin implements Disposable {
     public final int scale;
     /** CRAM-ACC: the text size and contrast this skin was made for ({@link AccessOptions#skinKey()}) */
     final String accessKey = AccessOptions.skinKey();
+    /** FIX-FONT-LEAK: the VisUI skin this one borrows its bitmap font and drawables from; a reloaded VisUI (a new
+     *  application in the same JVM, as the screen tests do) makes a new skin, else {@link GameDress} no longer finds
+     *  the bitmap font by identity and the labels keep it instead of the theme's fonts */
+    private final Skin visSkin = VisUI.getSkin();
     private final boolean stock;
     private final UiFonts fonts;
 
@@ -253,7 +257,7 @@ public final class ShellSkin implements Disposable {
     public static synchronized boolean isCurrent(ShellSkin skin) {
         ShellTheme theme = ShellTheme.current();
         return skin != null && skin.theme == theme && skin.scale == scaleFor(theme)
-                && skin.accessKey.equals(AccessOptions.skinKey());
+                && skin.accessKey.equals(AccessOptions.skinKey()) && skin.visSkin == loadedVisSkin();
     }
 
     /** the skin of the current theme and scale, made on the first call (GL thread) and again when either changes */
@@ -261,13 +265,18 @@ public final class ShellSkin implements Disposable {
         ShellTheme theme = ShellTheme.current();
         int scale = scaleFor(theme);
         if (shared == null || shared.theme != theme || shared.scale != scale
-                || !shared.accessKey.equals(AccessOptions.skinKey())) {
+                || !shared.accessKey.equals(AccessOptions.skinKey()) || shared.visSkin != loadedVisSkin()) {
             if (shared != null && shared.owners == 0) {
                 shared.dispose();
             }
             shared = new ShellSkin(theme, scale);
         }
         return shared;
+    }
+
+    /** the loaded VisUI skin, null when VisUI is not loaded */
+    private static Skin loadedVisSkin() {
+        return VisUI.isLoaded() ? VisUI.getSkin() : null;
     }
 
     private static int scaleFor(ShellTheme theme) {

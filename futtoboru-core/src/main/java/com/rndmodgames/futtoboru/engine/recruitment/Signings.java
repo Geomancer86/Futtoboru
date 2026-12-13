@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.ToDoubleFunction;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
@@ -133,8 +134,15 @@ public final class Signings {
     static final int AI_IMPROVE_ROOM = 6;
     /** AIP-02: ... and has signed fewer than this many men this season (placeholder, D30; aims at 2-5 a season) */
     static final int AI_SIGNINGS_A_SEASON = 5;
-    /** AIP-02: how much better (ability, 0-1) its judges must rate a man than the weakest regular of his line */
-    static final double AI_IMPROVE_MARGIN = 0.01;
+    /**
+     * AIP-02: how much better (ability, 0-1) its judges must rate a man than the weakest regular of his line
+     * (placeholder, D30). FIX-RED-SLOW-1210: 0.01 -> 0.005. ENGREV-17 (ba91caa6b, 9 Dec) took the gatemen's expected loss
+     * off every gate forecast, so the AI's forecasts now match the takings it books; its money and its weekly lists moved
+     * and the seeded 1888 run's League clubs fell to 1.92 men a season (23 of 24 needed), below AIP-02's 2-5 aim; the
+     * forecast change kept as right, the margin recalibrated to the aim (seed 1: 1.92 and 2.25 men a club, 2.08 a
+     * season; AI debt within FIX-AIDEBT's caps).
+     */
+    static final double AI_IMPROVE_MARGIN = 0.005;
 
     private Signings() {
     }
@@ -196,10 +204,14 @@ public final class Signings {
 
     /** @return the weekly wage (whole shillings) he wants from this club for the season */
     public static int wantedShillings(SaveGame game, Club club, Player p, LocalDate day, RandomSource root) {
+        return wantedShillings(game, club, p, day, wants(p, root));
+    }
+
+    /** SIGN-UX-02: {@link #wantedShillings} for given wants (the fair-offer band tries the extremes of his hidden wants) */
+    static int wantedShillings(SaveGame game, Club club, Player p, LocalDate day, Wants w) {
         int season = CandidatePools.poolSeason(game, day);
         ContractBand band = ContractManager.bandOf(game, club, season);
         int asking = Math.max(MIN_ASK_SHILLINGS, ContractBand.shillings(ContractTerms.askingWage(p, band, day)));
-        Wants w = wants(p, root);
         int wanted = (int) Math.ceil(asking * w.greed() * standing(game, club, season) * distance(game, club, p, w));
         // RULE-WAGE: no man asks a League club for more than it may pay him
         return WageCap.clampShillings(wanted, WageCap.forClub(game, club, season));
@@ -355,17 +367,20 @@ public final class Signings {
             return GONE;
         }
         LocalDate day = now.toLocalDate();
+        if (p.getPerson().getCurrentClubId() != null && bidRoute(whyNot(game, club, p, day))) {
+            return GONE; // SIGN-FIX: another club's man is bid for, not offered terms (he would sit in two squads)
+        }
         if (p.getPerson().getBirthDate() != null && CandidatePools.age(p.getPerson(), now) < MIN_AGE) {
             return TOO_YOUNG;
         }
         if (openOffer(game, club.getId(), p.getId()) != null) {
             return WAITING;
         }
-        if (offer.isPaid() && !Registrations.professionalsAllowed(day)) {
-            return NO_PROFESSIONALS;
-        }
-        if (offer.isPaid() && !Registrations.professionalsAllowed(game, club, day)) {
+        if (offer.isPaid() && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day)) {
             return AMATEUR_BODY; // ARG-PLAY-3: the body is strictly amateur (no wages)
+        }
+        if (offer.isPaid() && !Registrations.professionalsAllowed(Registrations.countryOf(club), day)) {
+            return NO_PROFESSIONALS; // FIX-1211a (D80): by the club's own country's rules
         }
         if (offer.isPaid() && WageCap.over(Shortlists.pounds(offer.getWeeklyPence()), wageCap(game, club, day))) {
             return OVER_CAP; // RULE-WAGE: the League's rule, before any vote; nothing is stored
@@ -405,11 +420,11 @@ public final class Signings {
             if (vote.voted() && Shortlists.isHuman(game, club)) {
                 String body = vote.shortOfMoney()
                         ? LanguageModLoader.format(vote.approved() ? "signing_vote_money_yes_body" : "signing_vote_money_no_body",
-                                CandidateSources.name(p.getPerson()), money(club.getId(), offer.getWeeklyPence()),
+                                LetterTokens.player(p, CandidateSources.name(p.getPerson())), money(club.getId(), offer.getWeeklyPence()),
                                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
                                 vote.yes(), vote.no(), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, needed(club, weekly)))
                         : LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                                CandidateSources.name(p.getPerson()), money(club.getId(), offer.getWeeklyPence()),
+                                LetterTokens.player(p, CandidateSources.name(p.getPerson())), money(club.getId(), offer.getWeeklyPence()),
                                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, vote.bandWeekly()), vote.yes(), vote.no());
                 post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
                         CandidateSources.name(p.getPerson())), body);
@@ -490,6 +505,11 @@ public final class Signings {
         return null;
     }
 
+    /** SIGN-FIX-01/02: true when {@code why} (from {@link #whyNot}) says he is another club's man: the way in is a bid */
+    public static boolean bidRoute(String why) {
+        return WHY_ELSEWHERE.equals(why) || WHY_PASE.equals(why);
+    }
+
     /**
      * WHYNOT: when the club may sign the man but only as an amateur, because professionals are not engaged yet (the era
      * rule), the one line that says so, so "offer him a job" (a found day-job, part of professional terms) reads its
@@ -497,6 +517,11 @@ public final class Signings {
      */
     public static String whyNoProfessional(LocalDate day) {
         return Registrations.professionalsAllowed(day) ? null : WHY_NO_PROFESSIONALS;
+    }
+
+    /** FIX-1211a (D80): {@link #whyNoProfessional(LocalDate)} by {@code club}'s own country's rules */
+    public static String whyNoProfessional(Club club, LocalDate day) {
+        return Registrations.professionalsAllowed(Registrations.countryOf(club), day) ? null : WHY_NO_PROFESSIONALS;
     }
 
     /** His answer to an offer (status, reason, the wage he asks). */
@@ -591,6 +616,7 @@ public final class Signings {
         Registrations.daily(game, now, root);
         Trials.daily(game, now); // SCT-02: a trial whose friendly was called off lapses
         answerDue(game, now, root);
+        BidTalks.daily(game, now); // SIGN-FIX: a fee agreed whose terms were not put lapses
         Poaching.daily(game, now, root);
         ScotchProfessors.daily(game, now, root); // SCOT-PRO: men sent north for a Scot before 1893
         AmateurismoMarron.daily(game, now, root); // ARG-PLAY-3: money or a job under the table (amateur bodies)
@@ -602,6 +628,7 @@ public final class Signings {
             BetterTerms.aiDaily(game, now, root); // AIP-03 (D31): AI clubs reward a deserving regular by the same raise
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
+        BriefDesk.daily(game, now, root); // BRIEF-02: the recruitment desk works the open signing briefs
         keepEleven(game, now, root); // FIX-SCOTREG (D31): after the day's moves, no club is left under eleven men
     }
 
@@ -1116,12 +1143,15 @@ public final class Signings {
         String title = LanguageModLoader.format("signing_answer_title", name);
         String body;
         if (Offer.ACCEPTED.equals(o.getStatus())) {
-            body = LanguageModLoader.format("signing_answer_accepted_body", name, club.getName(), terms(o),
+            // SIGN-FOLLOW: the man and the club are links in the letter (LINK-ALL)
+            body = LanguageModLoader.format("signing_answer_accepted_body", p != null ? LetterTokens.player(p, name) : name,
+                    LetterTokens.club(club), terms(o),
                     Registrations.whenText(reg));
         } else if (Offer.ASKED.equals(o.getStatus())) {
-            body = LanguageModLoader.format("signing_answer_asked_body", name, money(o.getClub(), o.getAskedPence()), terms(o));
+            body = LanguageModLoader.format("signing_answer_asked_body", p != null ? LetterTokens.player(p, name) : name, money(o.getClub(), o.getAskedPence()), terms(o));
         } else {
-            body = LanguageModLoader.format("signing_answer_refused_body", name, reasonText(o));
+            body = LanguageModLoader.format("signing_answer_refused_body", p != null ? LetterTokens.player(p, name) : name,
+                    reasonText(o));
         }
         post(game, club, now, MSG_OFFER, title, body);
     }
@@ -1224,7 +1254,7 @@ public final class Signings {
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(title);
-        m.setPlainTextMessage(body);
+        LetterTokens.set(m, body); // LINK-ALL-01: marked names become links
         m.setMessageTime(now);
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.SHORTLIST);

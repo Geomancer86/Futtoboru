@@ -126,7 +126,7 @@ UNSOURCED_OK = {"estimate", "placeholder"}   # the only grades that may have an 
 RULE_KINDS = {"registration", "residence", "second-registration-consent", "registration-wait",
               "scottish-professional-ban", "retain-and-transfer", "max-wage"}
 RULE_VALUES = {"residence": ("miles", "years"), "registration-wait": ("days",), "max-wage": ("pence",)}
-RULE_BODIES = {"fa", "fa-council", "football-league", "sfa"}
+RULE_BODIES = {"fa", "fa-council", "football-league", "sfa", "aafl"}  # era/bodies.json ids (FIX-1211a: the AFA line)
 APPLIES_TO = {"professional", "amateur", "all"}
 WAGE_TYPES = {"example", "band", "cap"}
 STANDINGS = {"leading", "middling", "small", "any"}
@@ -262,7 +262,9 @@ NATIONAL_POST_ROLES = {"manager", "coach", "selector", "assistant", "trainer", "
 POST_APPOINTERS = {"committee", "council", "president"}
 DUAL_ROLES = {"allowed", "forbidden", "part-time"}
 FRIENDLY_RULES = {"body-arranges", "manager-proposes", "committee-approves"}
-ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
+MINI_CHAMPION = {"previous", "current"}  # ARG67-23
+MINI_FORMAT = {"knockout", "roundRobin"}  # ARG67-23
+ENUMS = {"mini_champion": MINI_CHAMPION, "mini_format": MINI_FORMAT, "era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
          "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_club_op": ERA_CLUB_OPS, "era_category": ERA_CATEGORIES,
          "era_priority": ERA_PRIORITIES, "confidence": CONFIDENCE, "occupation_category": OCCUPATION_CATEGORIES, "competition_type": COMPETITION_TYPES,
@@ -381,6 +383,9 @@ SPECS = {
                 # DC-06r: the day the poachers' clubs are first pointed at its men (SCOT-PRO2 letter)
                 "poachPointerFrom": ("date", False),
                 "namesFrom": ("ref:country", False),  # ENG65-POOLS (D80): whose name pool its men take
+                # FIX-1211a (D80, D30 placeholder): whose recruitment/rules.json rows its clubs read for a kind it has
+                # no row of its own (the home nations read England's until their associations' rules are researched)
+                "registrationRulesFrom": ("ref:country", False),
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -456,7 +461,9 @@ SPECS = {
                     "depth": ("list:depth_block", False),
                     # ARG67-19: an edition that was never finished (the 1970 Copa Argentina): season start year, the stage
                     # after which it stopped, a dated note
-                    "abandoned": ("list:cup_abandoned", False)},
+                    "abandoned": ("list:cup_abandoned", False),
+                    # ARG67-23: a league's dated mini-tournament (the Torneo de los 4), read by MiniTournament
+                    "miniTournaments": ("list:mini_tournament", False)},
     "cup_abandoned": {"season": ("int", True), "after": ("str", True), "note": ("str", True),
                       "sources": ("strs", True), "confidence": ("enum:confidence", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
@@ -523,7 +530,12 @@ SPECS = {
                "capacityHistory": ("list:ground_capacity", False), "works": ("list:ground_work", False),
                "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False),
                # FU-FLOODLIT: the day the floodlights were switched on
-               "floodlights": ("obj:ground_floodlights", False)},
+               "floodlights": ("obj:ground_floodlights", False),
+               # ENGREV-13/21: who owned the ground and what it cost, by season
+               "tenureHistory": ("list:ground_tenure", False)},
+    "ground_tenure": {"from": ("int", True), "owned": ("bool", False), "annualRent": ("num", False),
+                      "value": ("num", False), "landValue": ("num", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", False), "notes": ("str", False)},
     "ground_capacity": {"from": ("int", True), "capacity": ("int", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", False), "notes": ("str", False)},
     "ground_work": {"date": ("date", True), "kind": ("str", False), "name": ("str", False), "places": ("int", False),
@@ -682,7 +694,10 @@ SPECS = {
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
     # clubs. Money in pence (240 to the pound).
-    "rule": {"id": ("str", True), "rule": ("enum:rule_kind", True), "from": ("date", True), "until": ("date", False),
+    # FIX-1211a (D80): every rule names the country whose clubs it binds (a country with none of its own reads its
+    # countries.json `registrationRulesFrom` country's, kind by kind; with neither it has no such rule)
+    "rule": {"id": ("str", True), "rule": ("enum:rule_kind", True), "country": ("ref:country", True),
+             "from": ("date", True), "until": ("date", False),
              "body": ("enum:rule_body", True), "appliesTo": ("enum:applies_to", True), "days": ("int", False),
              "miles": ("int", False), "years": ("int", False), "pence": ("int", False),
              "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
@@ -978,6 +993,10 @@ SPECS = {
     "succession_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ENGREV-21b (D30): the board's aims (cup ties to win by standing) by country and from-year
+    "aims_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                  "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # ASM-03 (D89): a bloc rule (type bloc: criterion, op, value) or a non-voting stakeholder (type stakeholder: disposition)
     "bloc_rule": {"id": ("str", True), "type": ("str", True), "bloc": ("str", True), "criterion": ("str", False),
                   "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
@@ -1058,7 +1077,29 @@ SPECS = {
                           "cycleYears": ("int", False), "open": ("str", False), "matchdayGapDays": ("int", False),
                           "qualifyingOpen": ("str", False), "qualifyingYearsBefore": ("int", False),
                           "qualifyingGroupSize": ("int", False), "qualifyingGapDays": ("int", False),
-                          "drawDay": ("str", False)},
+                          "drawDay": ("str", False),
+                          # NAT-FMT (D88): a second group stage (`secondGroups`: the slots of each group, "1:2" =
+                          # runner-up... of first-stage group 2), the best third-placed sides that go through
+                          # (slots "T:1".."T:n") and the knock-out `bracket` rows (stage, key, home/away slots such as
+                          # "1:A", "W:qf1", "L:sf1")
+                          "secondGroups": ("list:tournament_second_group", False), "bestThirds": ("int", False),
+                          "bracket": ("list:tournament_bracket", False),
+                          # NAT-FMT-COPA (D88): the first-stage groups as the data draws them (`firstGroups`: each
+                          # group's teams), home-and-away groups (`legs: 2`), and the days between a one-host
+                          # tournament's matchdays (`groupGapDays`), stages (`stageGapDays`), a second group's
+                          # matchdays (`group2GapDays`) and the legs of a tie (`legGapDays`)
+                          "firstGroups": ("list:tournament_slot_group", False), "legs": ("int", False),
+                          "groupGapDays": ("int", False), "stageGapDays": ("int", False),
+                          "group2GapDays": ("int", False), "legGapDays": ("int", False),
+                          # a two-leg tie's play-off is played `playoffGapDays` after the second leg; the edition
+                          # closes on the final's play-off day when `closesOnPlayoff`
+                          "playoffGapDays": ("int", False), "closesOnPlayoff": ("bool", False)},
+    "tournament_second_group": {"slots": ("strs", True), "venue": ("str", False)},
+    # NAT-FMT-COPA: a slot "B:<country>" byes into the stage (the holder); `legs: 2` plays the tie home and away,
+    # `decide` = how a tie level after both legs is settled, in order (points, goal-difference, playoff, lots)
+    "tournament_bracket": {"stage": ("str", True), "key": ("str", True), "home": ("str", True),
+                           "away": ("str", True), "legs": ("int", False), "decide": ("strs", False),
+                           "playoffVenue": ("str", False), "dayOffset": ("int", False), "venue": ("str", False)},
     "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
                          "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
                          "seeded": ("bool", False), "sources": ("strs", True)},
@@ -1075,12 +1116,17 @@ SPECS = {
                            "notes": ("str", False)},
     "edition_group": {"group": ("str", True), "teams": ("refs:country", True)},
     # NAT-02 (NATIONAL_SIDES 2.3): the dated slots in which a body may play friendlies or tour
-    "national_window": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
+    "national_window": {"id": ("str", True), "body": ("str", False),
+                        # NAT-D-CONF (Q-NAT-9 A): a confederation's default window instead of a body's
+                        "confederation": ("str", False), "from": ("date", True), "until": ("date", False),
                         "kind": ("enum:window_kind", True), "months": ("nums", False), "dates": ("strs", False),
                         "assembleDays": ("int", True), "releaseDays": ("int", True), "maxMatches": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # NAT-02 (NATIONAL_SIDES 2.5): the national job of a body from a day
+    "confederation_membership": {"id": ("str", True), "from": ("date", False), "until": ("date", False),
+                                 "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                                 "notes": ("str", False)},
     "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
                        "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
                        "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
@@ -1116,12 +1162,24 @@ SPECS = {
                            "venue": ("str", True), "confidence": ("enum:data_confidence", True),
                            "sources": ("strs", True), "notes": ("str", False)},
     "national_side": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", False),
+                      "confederations": ("list:confederation_membership", True),
                       "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
                       "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
                       # NAT-D-ROI: the names the side bore by date (Irish Free State, Eire, Republic of Ireland)
                       "nameHistory": ("list:competition_name", False),
                       "sources": ("strs", True), "notes": ("str", False)},
+    # NAT-ARG67 (D88): a man the sourced line-ups of a side printed; `link` is the club man's data id he was LINKED to by
+    # a printed link (never by name), `person` his own record; in the pool from `from` to `until`
+    "national_capped": {"id": ("str", True), "country": ("ref:country", True), "person": ("ref:person", True),
+                        "link": ("str", False), "club": ("str", False), "from": ("date", True), "until": ("date", True),
+                        "caps": ("int", True), "firstCap": ("date", True), "lastCap": ("date", True),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # NAT-ARG67: a printed line-up, history only (no result kept, D17); xi and subs are `national_capped` ids
+    "national_lineup": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
+                        "opponent": ("str", True), "competition": ("str", True), "venue": ("str", False),
+                        "xi": ("strs", True), "subs": ("strs", False), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -1236,6 +1294,12 @@ SPECS.update({
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
     # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
     "depth_block": {**_DATED, "depth": ("enum:league_depth", True), **_GRADE},
+    # ARG67-23: a league's mini-tournament block (MiniTournament): the league and round its entrants are read at (0: the
+    # final table), how many, which champion waits for the final, the format, the final's legs, history's champion
+    "mini_tournament": {**_DATED, "league": ("ref:competition", True), "afterRound": ("int", True),
+                        "places": ("int", True), "champion": ("enum:mini_champion", True),
+                        "format": ("enum:mini_format", True), "finalLegs": ("int", True), "finalReplays": ("int", False), "holder": ("ref:club", False),
+                        **_GRADE},
     "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
                   "awayGoalsFrom": ("seasonkey", False), **_GRADE},
     # C2-11: a dated cup structure block (CupStructure): the draw of each round range, who enters at which round,
@@ -1277,6 +1341,8 @@ SPECS.update({
                            "league": ("ref:competition", False),
                            # ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
                            "perSection": ("bool", False),
+                           # ARG67-24: the language key of the edge's history line (a club's real route that year)
+                           "story": ("str", False), "storyClubs": ("refs:club", False),
                            # ARG67-03: which season of the league feeds the entry (a Regional reads the one just played)
                            "season": ("enum:qualification_season", False),
                            # ARG67-12: a PLAYOFF edge's tie rule and venue rule
@@ -1510,6 +1576,7 @@ PACK_FILES = {
     "career/backgrounds.json": ("career_background", None),
     "career/language_use.json": ("language_use", None),
     "career/succession.json": ("succession_rule", None),
+    "committee/aims.json": ("aims_rule", None),
     "people/family.json": ("succession_rule", None),
     "politics/blocs.json": ("bloc_rule", None),
     "politics/advisors.json": ("advisor_rule", None),
@@ -1526,6 +1593,8 @@ PACK_FILES = {
     "internationals/competitions.json": ("international_competition", None),
     "internationals/selection.json": ("national_selection", None),
     "internationals/sides.json": ("national_side", None),
+    "internationals/capped.json": ("national_capped", None),
+    "internationals/lineups.json": ("national_lineup", None),
     "internationals/editions.json": ("tournament_edition", None),
     "internationals/windows.json": ("national_window", None),
     "internationals/posts.json": ("national_posts", None),
@@ -1708,7 +1777,7 @@ def check_link_sources(rec: dict, where: str, rep: Report):
 
 
 GROUND_FACTS = {"ground_capacity": "capacity", "ground_work": "places", "ground_record": "attendance",
-                "ground_closed": None, "ground_floodlights": None}
+                "ground_closed": None, "ground_floodlights": None, "ground_tenure": None}
 
 
 def check_ground_fact(rec: dict, spec_name: str, where: str, rep: Report):
@@ -1939,6 +2008,8 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
         elif src == "FIXED":  # ARG67-12: named clubs, or a league's clubs at its places
             if not rec.get("clubs") and not _table_entrants(rec):
                 rep.error(where, "a `FIXED` edge names `clubs` or one table (`competition` / `pyramid` + `level`) with `places`")
+        elif src == "PLAYOFF" and _mini_playoff(rec):  # ARG67-23: a mini-tournament's winner; its block decides
+            pass
         elif src == "PLAYOFF":  # ARG67-12: two entrants and a rule for a level match
             if rec.get("tieRule") is None:
                 rep.error(where, "a `PLAYOFF` edge needs `tieRule`")
@@ -1957,10 +2028,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
         if rec.get("perSection") and (src != "LEAGUE_PLACE" or rec.get("fill")):
             rep.error(f"{where}.perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`")
-        if rec.get("season") is not None and src != "LEAGUE_PLACE":
-            rep.error(f"{where}.season", "`season` is a `LEAGUE_PLACE` edge's")
+        if rec.get("season") is not None and src != "LEAGUE_PLACE" and not (src == "PLAYOFF" and _mini_playoff(rec)):
+            rep.error(f"{where}.season", "`season` is a `LEAGUE_PLACE` edge's (or a mini-tournament `PLAYOFF`'s)")
         if (rec.get("tieRule") is not None or rec.get("venue") is not None) and src != "PLAYOFF":
             rep.error(f"{where}.tieRule", "`tieRule` and `venue` are a `PLAYOFF` edge's")
+
+
+def _mini_playoff(rec) -> bool:
+    """ARG67-23: a `PLAYOFF` edge read from a league mini-tournament: a `competition`, no table places, no pyramid."""
+    return rec.get("competition") is not None and not rec.get("places") and rec.get("pyramid") is None
 
 
 def _table_entrants(rec) -> bool:
@@ -3114,6 +3190,8 @@ def check_national_windows(data, where: str, rep: Report):
         seen.add(r.get("id"))
         if _dated(r.get("until")) and _dated(r.get("from")) and date_key(r["until"]) <= date_key(r["from"]):
             rep.error(w, f"`until` {r['until']} is not after `from` {r['from']}")
+        if ("body" in r) == ("confederation" in r):
+            rep.error(w, "give `body` or `confederation` (a default window), one of them")
         months, days = r.get("months"), r.get("dates")
         if bool(months) == bool(days):
             rep.error(w, "give `months` or `dates`, one of them")
@@ -3128,7 +3206,7 @@ def check_national_windows(data, where: str, rep: Report):
                 rep.error(f"{w}.{k}", "not negative")
         if isinstance(r.get("maxMatches"), int) and r["maxMatches"] < 1:
             rep.error(f"{w}.maxMatches", "one or more")
-    _body_rows(data, where, rep, lambda r: (r.get("body"), r.get("kind")))
+    _body_rows(data, where, rep, lambda r: (r.get("body") or "confederation:" + str(r.get("confederation")), r.get("kind")))
 
 
 def check_national_posts(data, where: str, rep: Report):
@@ -3203,10 +3281,44 @@ def check_national_sides(data, where: str, rep: Report):
         if r.get("country") in countries:
             rep.error(w, f"`{r.get('country')}` has two sides")
         countries.add(r.get("country"))
+        spells = [m for m in r.get("confederations") or [] if isinstance(m, dict)]
+        if not spells:
+            rep.error(w, f"side `{r.get('id')}` has no `confederations` (its default friendly windows come from them)")
+        dated = sorted(spells, key=lambda m: date_key(m["from"]) if _dated(m.get("from")) else ())
+        for a, b in zip(dated, dated[1:]):
+            if not _dated(a.get("until")) or not _dated(b.get("from")) or date_key(a["until"]) > date_key(b["from"]):
+                rep.error(w, f"side `{r.get('id')}`: confederation spells `{a.get('id')}` and `{b.get('id')}` overlap")
         if isinstance(r.get("tier"), int) and not 1 <= r["tier"] <= 4:
             rep.error(f"{w}.tier", "must be 1 to 4")
         if is_num(r.get("strength")) and not 0 <= r["strength"] <= 1:
             rep.error(f"{w}.strength", "must be from 0 to 1")
+
+
+def check_national_capped(data, where: str, rep: Report):
+    """NAT-ARG67: ids once; the pool span holds the printed caps; caps at least one; sourced."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"capped man `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if isinstance(r.get("caps"), int) and r["caps"] < 1:
+            rep.error(f"{w}.caps", "must be at least 1")
+        if all(isinstance(r.get(k), str) for k in ("from", "until", "firstCap", "lastCap")):
+            if not (date_key(r["from"]) <= date_key(r["firstCap"]) <= date_key(r["lastCap"]) <= date_key(r["until"])):
+                rep.error(w, "`from` <= `firstCap` <= `lastCap` <= `until` must hold")
+
+
+def check_national_lineups(data, where: str, rep: Report):
+    """NAT-ARG67: ids once; an XI of eleven; no score kept (history only, D17)."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"line-up `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if isinstance(r.get("xi"), list) and len(r["xi"]) != 11:
+            rep.error(f"{w}.xi", f"has {len(r['xi'])} men, not 11")
 
 
 def check_bank_rate(data, where: str, rep: Report):
@@ -3805,6 +3917,8 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "internationals/competitions.json": check_international_competitions,
                "internationals/selection.json": check_national_selection,
                "internationals/sides.json": check_national_sides,
+               "internationals/capped.json": check_national_capped,
+               "internationals/lineups.json": check_national_lineups,
                "internationals/editions.json": check_tournament_editions,
                "internationals/windows.json": check_national_windows,
                "internationals/posts.json": check_national_posts,
@@ -6348,7 +6462,7 @@ def check_board_skins(data, where: str, rep: Report):
     """TB-11 (D90): ui/board_skins.json, the looks of the tactics board. `skins`: unique kebab `id`, `nameKey`, `status`,
     `source` and `note` text, colours `ground`, `line`, `discRim`, `labelPlace`, `labelMan`, `labelRole` (#RRGGBB or
     token:<name>), numbers `groundScale` and `lineAlpha` (0..1), `lineWidth` (> 0), optional `discFill`,
-    `discRounded`, `stripes` {count, color, alpha}. `eras`: unique `id`, `from` date, `skin` an id above, a `source`.
+    `discRounded`, `stripes` {count, color, alpha}, TB-R1 `runoff` colour, `netAlpha` 0..1, `chalk` and `frame` flags. `eras`: unique `id`, `from` date, `skin` an id above, a `source`.
     Same reading as TacticBoardSkins.java."""
     if not isinstance(data, dict):
         rep.error(where, "expected an object")
@@ -6387,6 +6501,21 @@ def check_board_skins(data, where: str, rep: Report):
         lw = r.get("lineWidth")
         if not isinstance(lw, (int, float)) or isinstance(lw, bool) or lw <= 0:
             rep.error(w, "`lineWidth` must be a number above 0")
+        ro = r.get("runoff")
+        if ro is not None and not (isinstance(ro, str) and colour.fullmatch(ro)):
+            rep.error(w, "`runoff` must be #RRGGBB or token:<name>")
+        na = r.get("netAlpha")
+        if na is not None and (not isinstance(na, (int, float)) or isinstance(na, bool) or not 0 <= na <= 1):
+            rep.error(w, "`netAlpha` must be a number 0..1")
+        for k in ("chalk", "frame", "glowAdditive"):
+            if k in r and not isinstance(r[k], bool):
+                rep.error(w, f"`{k}` must be true or false")
+        for k in ("plate", "plateInk"):  # TB-R2: the name plate and its ink
+            if k in r and not (isinstance(r[k], str) and colour.fullmatch(r[k])):
+                rep.error(w, f"`{k}` must be #RRGGBB or token:<name>")
+        sf = r.get("shirtFade")  # TB-R2: how far the club's shirt fades into the ground (chalk tokens)
+        if sf is not None and (not isinstance(sf, (int, float)) or isinstance(sf, bool) or not 0 <= sf <= 1):
+            rep.error(w, "`shirtFade` must be a number 0..1")
         st = r.get("stripes")
         if st is not None and not (isinstance(st, dict) and isinstance(st.get("count"), int) and st["count"] > 0
                                    and isinstance(st.get("color"), str) and colour.fullmatch(st["color"])

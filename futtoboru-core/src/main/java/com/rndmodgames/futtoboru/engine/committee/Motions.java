@@ -119,10 +119,11 @@ public final class Motions {
     /** @return the money in pence the motion asks the club to pay once (0 for the band) */
     public static int costOf(SaveGame game, Club club, String kind, LocalDateTime now) {
         if (GroundWorks.isKind(kind)) {
-            return GroundWorks.of(kind).costPence();
+            return GroundWorks.priced(game, kind).costPence();
         }
         if (CommitteeMotion.FAMOUS_FRIENDLY.equals(kind)) {
-            return numbers().getInt(PressRules.FAMOUS_GUARANTEE);
+            return (int) Math.round(numbers().getInt(PressRules.FAMOUS_GUARANTEE) // ENGREV-13/21: 1888 pounds, carried to the career's price level
+                    * com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game, now.toLocalDate()).doubleValue());
         }
         if (CommitteeMotion.ADVERT.equals(kind)) {
             Newspaper paper = cheapestPaper(game, club, now);

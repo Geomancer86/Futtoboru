@@ -79,7 +79,7 @@ public class PlayerContractGenerator {
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.applyStaggered(contract, club, player,
                 startDate.toLocalDate());
 
-        Log.debug(Log.DATA_GENERATION, "PlayerContractGenerator", "Contract " + contract.getId() + ": player "
+        Log.each(Log.DATA_GENERATION, "PlayerContractGenerator", () -> "Contract " + contract.getId() + ": player "
                 + playerId + " at " + club.getName() + ", " + ContractType.getName(contract.getContractType()) + ", wage "
                 + contract.getWeeklyWage() + ", summer " + contract.getSummerWage() + ", to " + contract.getEndDate());
         return contract;

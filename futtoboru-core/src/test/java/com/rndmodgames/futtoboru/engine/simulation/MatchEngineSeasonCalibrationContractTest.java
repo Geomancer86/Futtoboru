@@ -138,27 +138,40 @@ class MatchEngineSeasonCalibrationContractTest extends BaseTest {
         }
     }
 
-    /** About 500 ECS matches a season (four seeds), about 2,000 over the four: Jenkins. */
+    /** About 500 ECS matches a season (four seeds), about 2,000 over the four (3 h 16 min): tag `calibration`, out of every tier, by hand (BUILD.md). */
+    /** Quick daily variant (CAL-DAILY): 40 pairings of 1889-90, one seed; a loose sanity band, the full bands are tag calibration. */
     @Test
     @Tag("slow")
+    void ecsQuickSeasonContractStaysSane() throws Exception {
+        Recording engine = new Recording();
+        List<EcsCalibrationHarness.Pairing> some = EcsCalibrationHarness.readPairings("1889-90").subList(0, 40);
+        MatchEngineCalibration.Report r = MatchEngineCalibration.runSeeds(engine,
+                new long[] { MatchEngineCalibrationContractTest.ECS_SEEDS[0] }, 1, some).pooled();
+        SeasonBand b = band("1889-90");
+        assertEquals(b.goals(), r.goals(), 1.2, "goals/game " + r);
+        assertEquals(0, engine.penaltiesPerMatch(), 0, "no penalty kicks before 1891");
+    }
+
+    @Test
+    @Tag("calibration")
     void ecs1889to90LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1889-90");
     }
 
     @Test
-    @Tag("slow")
+    @Tag("calibration")
     void ecs1890to91LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1890-91");
     }
 
     @Test
-    @Tag("slow")
+    @Tag("calibration")
     void ecs1891to92LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1891-92");
     }
 
     @Test
-    @Tag("slow")
+    @Tag("calibration")
     void ecs1892to93LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1892-93_first");
     }

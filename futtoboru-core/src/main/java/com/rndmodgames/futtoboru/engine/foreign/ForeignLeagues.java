@@ -766,8 +766,10 @@ public final class ForeignLeagues {
 
                 @Override
                 public List<Long> reached(String competition, String stage, LocalDate by) {
-                    // ARG67-05a: the digest plays no Torneo Regional: each group of its entry row (INVITATION edges, the
-                    // group in `stage`) is won by its first listed club, group A first (placeholder, D30)
+                    // ARG67-05a: the digest plays no Torneo Regional: each group of its entry row is won by its first
+                    // club, group A first (placeholder, D30). ARG67-22: the groups are the game's own
+                    // (SplitYear.regionalGroups: invitations and LEAGUE_PLACE edges); "first" is the club of the
+                    // earliest edge of the row, then the group's order
                     if (!Qualification.GROUP_WINNERS.equals(stage)) {
                         return List.of();
                     }
@@ -775,15 +777,21 @@ public final class ForeignLeagues {
                     if (regional == null) {
                         return List.of();
                     }
-                    java.util.TreeMap<String, String> winners = new java.util.TreeMap<>();
-                    for (Qualification.Edge e : regional.edges(Qualification.INVITATION)) {
-                        if (e.stage() != null && e.clubs() != null && !e.clubs().isEmpty()) {
-                            winners.putIfAbsent(e.stage(), e.clubs().get(0));
-                        }
-                    }
+                    Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
+                    Map<String, List<Long>> groups = com.rndmodgames.futtoboru.engine.season.SplitYear
+                            .regionalGroups(regional, year, d -> club(d), this, picks);
                     List<Long> out = new ArrayList<>();
-                    for (String d : winners.values()) {
-                        out.add(club(d));
+                    for (List<Long> g : groups.values()) {
+                        Long best = null;
+                        for (Long c : g) {
+                            if (best == null || regional.edges().indexOf(picks.get(c)) < regional.edges()
+                                    .indexOf(picks.get(best))) {
+                                best = c;
+                            }
+                        }
+                        if (best != null) {
+                            out.add(best);
+                        }
                     }
                     return out;
                 }

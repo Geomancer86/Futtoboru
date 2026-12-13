@@ -17,13 +17,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
     ],
     "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
-    "manager": "julio-pizzuti-1923",
+    "manager": "antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-09-10",
+      "to": "1967-12-17",
+      "matches": 15,
       "sources": [
-        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Antonio Enrique Collado (PDF page 55, round of 1967-09-10; last printed page 71, 1967-12-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "leon-batagliero-1910",
     "presidentSource": {
@@ -50,13 +57,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
     ],
     "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
-    "manager": "alberto-aguirre-1907",
+    "manager": "hector-gamarra-chaco-for-ever-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-09-10",
+      "to": "1967-11-05",
+      "matches": 8,
       "sources": [
-        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Héctor Gamarra (PDF page 55, round of 1967-09-10; last printed page 65, 1967-11-05)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "mario-orlandini-1902",
     "presidentSource": {
@@ -87,13 +101,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
     "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
-    "manager": "alfredo-anton-1923",
+    "manager": "jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-09-10",
+      "to": "1968-12-01",
+      "matches": 28,
       "sources": [
-        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=118"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: José María Barreiro (PDF page 55, round of 1967-09-10; last printed page 118, 1968-12-01)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "bartolome-lopez-1915",
     "presidentSource": {
@@ -126,13 +147,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
     ],
     "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
-    "manager": "antonio-moreno-1915",
+    "manager": "raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-09-10",
+      "to": "1967-12-17",
+      "matches": 15,
       "sources": [
-        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Raimundo Bibiani Orsi (PDF page 55, round of 1967-09-10; last printed page 71, 1967-12-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "angel-strembel-1914",
     "presidentSource": {

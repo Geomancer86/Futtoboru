@@ -243,6 +243,24 @@ public final class VisionQuiz {
         return LanguageModLoader.getValue(PREFIX + "_q_" + q.id() + "_" + option);
     }
 
+    /** UXP-20: the axes an answer pulls hardest (its top weight, ties kept), in words; empty when it pulls none */
+    public static String leans(Question q, String option) {
+        Map<String, Integer> w = q.weights(option);
+        int top = 0;
+        for (int v : w.values()) {
+            top = Math.max(top, v);
+        }
+        List<String> axes = new ArrayList<>();
+        if (top > 0) {
+            for (String a : axes()) {
+                if (w.getOrDefault(a, 0) == top) {
+                    axes.add(a);
+                }
+            }
+        }
+        return words(axes);
+    }
+
     /** "room for lower levels" / "a fairer game, clubs earning more": the axes in words */
     public static String words(List<String> axes) {
         List<String> w = new ArrayList<>();

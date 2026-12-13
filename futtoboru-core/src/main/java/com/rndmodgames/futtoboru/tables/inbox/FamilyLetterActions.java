@@ -49,7 +49,10 @@ public final class FamilyLetterActions {
         }
         VisTable buttons = new VisTable(true);
         for (String answer : FamilyLife.ANSWERS) {
-            buttons.add(button(game, answer, letter, refresh));
+            buttons.add(LetterNotes.choice(button(game, answer, letter, refresh), LanguageModLoader.getValue(
+                    FamilyLife.MARRY.equals(answer) ? "uxp15b_family_marry"
+                            : FamilyLife.NOT_YET.equals(answer) ? "uxp15b_family_not-yet" : "uxp15b_family_never"),
+                    UiTheme.size("text.wrap") / 3f)).left().top();
         }
         t.add(buttons).left();
         return t;
@@ -84,7 +87,9 @@ public final class FamilyLetterActions {
                     }
                 }
             });
-            buttons.add(b);
+            buttons.add(LetterNotes.choice(b, LanguageModLoader.getValue(Heirs.GRAMMAR.equals(path)
+                    ? "uxp15b_school_grammar" : Heirs.TRADE.equals(path) ? "uxp15b_school_trade"
+                            : "uxp15b_school_ground-staff"), UiTheme.size("text.wrap") / 3f)).left().top();
         }
         t.add(buttons).left();
         return t;

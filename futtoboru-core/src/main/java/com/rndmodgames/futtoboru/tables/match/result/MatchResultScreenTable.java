@@ -752,7 +752,11 @@ public class MatchResultScreenTable extends VisTable {
 
     /** the width of the result and ticker cards */
     static float cardWidth() {
-        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+        // RES-03a: a wider card from 1600 design pixels (the report's paragraphs keep their own readable width)
+        // RES-05: from 2000 design pixels the ticker's goals column opens and the card grows with it
+        int lgs = com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= GOALS_COLUMN_FROM ? 16
+                : com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 10 : 4;
+        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * lgs;
     }
 
     /** the room inside a card (its padding off) */
@@ -800,6 +804,8 @@ public class MatchResultScreenTable extends VisTable {
         intervalPanel.setName(INTERVAL_PANEL_NAME);
         intervalShown = false;
         tickerMatch = match;
+        tickerHome = homeClub;
+        tickerAway = awayClub;
         card.add(intervalPanel).growX().padTop(UiTheme.space("sm")).row();
         card.add(tickerControls()).center().padTop(UiTheme.space("md")).row();
         VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
@@ -812,7 +818,31 @@ public class MatchResultScreenTable extends VisTable {
         });
         card.add(skip).center().padTop(UiTheme.space("sm")).row();
         this.row().padTop(UiTheme.space("md"));
-        this.add(card).width(cardWidth()).row();
+        if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) {
+            // RES-03a (1600+ design pixels): the ticker's card with the ground's facts and the two elevens beside it
+            VisTable beside = new VisTable();
+            beside.top().left();
+            beside.add(detailsBlock(match, homeClub, awayClub, MatchVoices.inputOf(game.getSession().getGame(), match,
+                    Futtoboru.randomOf(game)))).left().top().growX().row();
+            VisTable lineups = lineupsCard(match, homeClub, awayClub);
+            if (lineups != null) {
+                beside.add(lineups).left().top().growX().padTop(UiTheme.space("sm")).row();
+            }
+            VisTable holder = new VisTable();
+            holder.add(card).width(cardWidth());
+            com.badlogic.gdx.scenes.scene2d.Actor row = new com.rndmodgames.futtoboru.ui.SideBySide(holder, beside,
+                    UiTheme.space("lg"), 0f, false);
+            if (com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= GOALS_COLUMN_FROM) {
+                // RES-05 (2000+ design pixels): a third column, the goals and the half-time score as the clock reaches them
+                tickerGoalsCard = new VisTable();
+                tickerGoalsCard.setName("ticker-goals");
+                tickerGoalsMinute = -1;
+                row = new com.rndmodgames.futtoboru.ui.SideBySide(row, tickerGoalsCard, UiTheme.space("lg"), 0f, false);
+            }
+            this.add(row).top().left().row();
+        } else {
+            this.add(card).width(cardWidth()).row();
+        }
         refreshTicker();
     }
 
@@ -900,11 +930,59 @@ public class MatchResultScreenTable extends VisTable {
         return n;
     }
 
+    /** RES-05: the ticker's goals column opens from this many design pixels (1440p at 1x and wider) */
+    static final int GOALS_COLUMN_FROM = (int) com.rndmodgames.futtoboru.ui.CardFlow.WIDE_FROM;
+    private VisTable tickerGoalsCard;
+    private int tickerGoalsMinute = -1;
+    private Club tickerHome;
+    private Club tickerAway;
+
+    /** RES-05: the goals so far (no spoiler: only what the clock has reached) and the half-time score once it has passed */
+    private void refreshTickerGoals(MinuteTicker ticker) {
+        if (tickerGoalsCard == null || tickerMatch == null || tickerGoalsMinute == ticker.minute()) {
+            return;
+        }
+        tickerGoalsMinute = ticker.minute();
+        MatchReport report = MatchReport.of(game.getSession().getGame(), tickerMatch);
+        tickerGoalsCard.clear();
+        tickerGoalsCard.setBackground(CompetitionUi.card());
+        tickerGoalsCard.pad(UiTheme.space("md"));
+        tickerGoalsCard.top().left();
+        tickerGoalsCard.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).left()
+                .padBottom(UiTheme.space("xs")).row();
+        int shown = 0;
+        for (MatchReport.GoalLine goal : report.getGoals()) {
+            if (goal.minute() > ticker.minute()) {
+                break;
+            }
+            String scorer = goal.scorer() != null ? goal.scorer() : LanguageModLoader.getValue("match_scorer_unknown");
+            String minute = LanguageModLoader.format("match_goal_minute", goal.minute());
+            String text = goal.home() ? scorer + "  " + minute : minute + "  " + scorer;
+            VisTable line = new VisTable(true);
+            line.add(goalCell(goal.home() ? text : "", goal.home() ? tickerHome : null, goal)).width(UiTheme.size("col.club")).right();
+            line.add(new WrapLabel(goal.homeScore() + " - " + goal.awayScore())).width(UiTheme.size("col.value")).center();
+            line.add(goalCell(goal.home() ? "" : text, goal.home() ? null : tickerAway, goal)).width(UiTheme.size("col.club")).left();
+            tickerGoalsCard.add(line).left().padTop(UiTheme.space("xxs")).row();
+            shown++;
+        }
+        if (shown == 0) {
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("match_no_goals"));
+            none.setColor(UiTheme.color("text.muted"));
+            tickerGoalsCard.add(none).left().row();
+        }
+        if (ticker.minute() >= MinuteTicker.HALF) {
+            VisTable half = new VisTable();
+            addHalfTime(half, report);
+            tickerGoalsCard.add(half).left().padTop(UiTheme.space("xs")).row();
+        }
+    }
+
     private void refreshTicker() {
         MinuteTicker ticker = tickerFlow.ticker();
         if (ticker == null || tickerBoard == null) {
             return;
         }
+        refreshTickerGoals(ticker);
         if (ticker.held() && !intervalShown && intervalPanel != null && tickerMatch != null) {
             intervalShown = true;
             if (game.getGameEngine() != null && game.getGameEngine().stopMinute() >= 60) {
@@ -1134,8 +1212,121 @@ public class MatchResultScreenTable extends VisTable {
         this.add(card).width(column).row();
         this.add(nextButton()).width(column).padTop(UiTheme.space("sm")).row(); // POL-27: the one primary click
 
-        // Details: ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral
-        // venue (a cup semi-final or final), else the home club's, shown with its picture
+        VisTable details = detailsBlock(match, homeClub, awayClub, voicesIn);
+        this.add(details).width(column).padTop(UiTheme.space("sm")).row();
+
+        // RES-03c: from 1600 design pixels the report column has the line-ups and the full-time count beside it
+        boolean wide = com.rndmodgames.futtoboru.ui.UiScale.isWide();
+        VisTable body = wide ? new VisTable() : this;
+        VisTable rail = wide ? new VisTable() : this;
+        if (wide) {
+            body.top().left();
+            rail.top().left();
+            VisTable lineups = lineupsCard(match, homeClub, awayClub);
+            if (lineups != null) {
+                rail.add(lineups).left().top().row();
+            }
+        }
+        // MD-01h: the captain's and the trainer's last word at the whistle (the secretary's own matches)
+        VisTable whistle = whistleTable(voicesIn);
+        if (whistle != null) {
+            body.add(CompetitionUi.heading(LanguageModLoader.getValue("voices_whistle_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            body.add(whistle).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
+        // PT-C02b: why it went so (both sides, when the match stored its causes) and the men hurt
+        VisTable why = whyTable(match, homeClub, awayClub);
+        if (why != null) {
+            body.add(CompetitionUi.heading(LanguageModLoader.getValue("match_why_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            body.add(why).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
+        // Goals (G-03): both sides in minute order, the half-time line between the halves
+        body.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).width(column).padTop(UiTheme.space("md")).row();
+        body.add(goalsTable(report, homeClub, awayClub)).padTop(UiTheme.space("xs")).row();
+
+        // F-06: the ratings of both XIs, the man of the match highlighted. STAT-01: a match with stored events shows
+        // each man's count from its log beside his mark instead; an instant match keeps the ratings alone
+        com.rndmodgames.futtoboru.engine.report.PlayerMatchStats men =
+                com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.of(match);
+        if (men == null) {
+            body.add(CompetitionUi.heading(LanguageModLoader.getValue("match_ratings_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            body.add(ratingsTable(match)).padTop(UiTheme.space("xs")).row();
+        } else {
+            body.add(CompetitionUi.heading(LanguageModLoader.getValue("match_men_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            body.add(MenCountTable.of(game, match, homeClub, awayClub, men)).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
+        // SUB-06: the substitutes of both sides (who came on, for whom, the minute; a named man who did not), only
+        // when either side named one (1965-66 on)
+        if (com.rndmodgames.futtoboru.engine.report.SubstituteWords.hasBench(match)) {
+            body.add(CompetitionUi.heading(LanguageModLoader.getValue("match_sub_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            body.add(substitutesTable(match)).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
+        // F-12 / MD-01i: the full-time panel: what the match has a count of (an instant match: the goals and the men
+        // hurt; an ECS match: its stored stats), and the rows it has none of named with "the reporter kept no count"
+        rail.add(CompetitionUi.heading(LanguageModLoader.getValue("match_stats_heading"))).left().padTop(UiTheme.space("md")).row();
+        int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
+        MatchStats fullTime = MatchStats.of(match);
+        MatchStatsTable stats = new MatchStatsTable(fullTime, homeClub.getName(), awayClub.getName(), year,
+            "text.primary", "text.secondary");
+        stats.setName("result-full-time");
+        rail.add(stats).padTop(UiTheme.space("xs")).row();
+        // VIEW-ENGRAVE (D-14): the shot map, the share of the ball and the tallies as a small printed card
+        com.rndmodgames.futtoboru.match.watch.StatEngravings engravings = com.rndmodgames.futtoboru.match.watch.StatEngravings
+            .of(com.rndmodgames.futtoboru.engine.report.MatchEvents.of(match), fullTime, homeClub.getName(),
+                awayClub.getName());
+        if (engravings != null) {
+            rail.add(engravings).padTop(UiTheme.space("sm")).row();
+        }
+
+        // Report (G-03): the headline and the paragraph left-aligned at a readable width
+        body.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("match_report_heading")), "match_report_heading")).width(column).padTop(UiTheme.space("md")).row();
+        VisTable reportTable = new VisTable();
+        reportTable.top().left();
+        if (olderEngineNote) {
+            reportTable.add(CompetitionUi.dim(LanguageModLoader.getValue("match_older_engine"))).left().padTop(UiTheme.space("xs")).row();
+        }
+        VisLabel headline = new WrapLabel(report.getHeadline());
+        headline.setFontScale(UiTheme.fontScale("subheading"));
+        headline.setWrap(true);
+        headline.setAlignment(Align.left);
+        reportTable.add(headline).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+        VisLabel paragraph = new WrapLabel(report.getParagraph());
+        paragraph.setWrap(true);
+        paragraph.setAlignment(Align.left);
+        reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
+        // STAT-01: the reporter's count of the men (most shots, the busiest keeper, balls won, passes found)
+        String count = men == null ? null : MenCountTable.reportLine(game.getSession().getGame(), match, men);
+        if (count != null) {
+            VisLabel countLine = new WrapLabel(count);
+            countLine.setName(MenCountTable.REPORT_NAME);
+            countLine.setWrap(true);
+            countLine.setAlignment(Align.left);
+            reportTable.add(countLine).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
+        }
+        // REF-01: who refereed and stood as umpires, and how the referee ruled on the disputed goal the report tells
+        VisLabel officials = new WrapLabel(OfficialsText.reportSentence(
+                MatchOfficials.of(game.getSession().getGame(), match), homeClub.getName(), awayClub.getName(),
+                OfficialsText.ruling(MatchFacts.of(game.getSession().getGame(), match), report.hasDisputedGoal()),
+                LanguageModLoader::getValue));
+        officials.setName(OFFICIALS_REPORT_NAME);
+        officials.setWrap(true);
+        officials.setAlignment(Align.left);
+        reportTable.add(officials).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
+        body.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+        if (wide) {
+            this.add(new com.rndmodgames.futtoboru.ui.SideBySide(body, rail, UiTheme.space("lg"), 0f, false))
+                    .top().left().padTop(UiTheme.space("sm")).row();
+        }
+    }
+
+    /**
+     * Details: ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral venue (a cup
+     * semi-final or final), else the home club's, shown with its picture. RES-03a: also the ticker's side column.
+     */
+    private VisTable detailsBlock(Match match, Club homeClub, Club awayClub, MatchVoices.Input voicesIn) {
         Stadium ground = NeutralVenues.stadiumOf(match, game.getSession().getGame());
         VisTable details = new VisTable();
         details.defaults().padTop(UiTheme.space("xxs"));
@@ -1174,97 +1365,57 @@ public class MatchResultScreenTable extends VisTable {
         details.add(game.getGroundArt().picture(GroundArt.groundId(ground), true, UiTheme.size("art.thumb.w"),
                 UiTheme.size("art.thumb.h"))).top().padRight(UiTheme.space("md"));
         details.add(facts).top().left().growX();
-        this.add(details).width(column).padTop(UiTheme.space("sm")).row();
+        return details;
+    }
 
-        // MD-01h: the captain's and the trainer's last word at the whistle (the secretary's own matches)
-        VisTable whistle = whistleTable(voicesIn);
-        if (whistle != null) {
-            this.add(CompetitionUi.heading(LanguageModLoader.getValue("voices_whistle_heading"))).width(column).padTop(UiTheme.space("md")).row();
-            this.add(whistle).width(column).padTop(UiTheme.space("xs")).row();
+    /**
+     * RES-03a: the two elevens as the match named them (the sheets it stored), home and away side by side, each man
+     * a link to his page; null when the match kept no sheets. The ticker's side column at 1080p and up.
+     */
+    private VisTable lineupsCard(Match match, Club homeClub, Club awayClub) {
+        MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+        VisTable home = lineupColumn(match.getHomeSheet(), homeClub, menu);
+        VisTable away = lineupColumn(match.getAwaySheet(), awayClub, menu);
+        if (home == null && away == null) {
+            return null;
         }
+        VisTable card = new VisTable();
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("md"));
+        card.top().left();
+        card.add(CompetitionUi.heading(LanguageModLoader.getValue("res03a_lineups_heading"))).colspan(2).left()
+                .padBottom(UiTheme.space("xs")).row();
+        card.add(EntityLink.toClub(menu, homeClub, homeClub.getName())).left().fillX().width(UiTheme.size("col.club")).padRight(UiTheme.space("md"));
+        card.add(EntityLink.toClub(menu, awayClub, awayClub.getName())).left().fillX().width(UiTheme.size("col.club")).row();
+        card.add(home).top().left().padRight(UiTheme.space("md"));
+        card.add(away).top().left();
+        card.setName("result-lineups");
+        return card;
+    }
 
-        // PT-C02b: why it went so (both sides, when the match stored its causes) and the men hurt
-        VisTable why = whyTable(match, homeClub, awayClub);
-        if (why != null) {
-            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_why_heading"))).width(column).padTop(UiTheme.space("md")).row();
-            this.add(why).width(column).padTop(UiTheme.space("xs")).row();
+    private VisTable lineupColumn(com.rndmodgames.futtoboru.data.TeamSheet sheet, Club club, MainMenuManager menu) {
+        if (sheet == null || club == null) {
+            return null;
         }
-
-        // Goals (G-03): both sides in minute order, the half-time line between the halves
-        this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).width(column).padTop(UiTheme.space("md")).row();
-        this.add(goalsTable(report, homeClub, awayClub)).padTop(UiTheme.space("xs")).row();
-
-        // F-06: the ratings of both XIs, the man of the match highlighted. STAT-01: a match with stored events shows
-        // each man's count from its log beside his mark instead; an instant match keeps the ratings alone
-        com.rndmodgames.futtoboru.engine.report.PlayerMatchStats men =
-                com.rndmodgames.futtoboru.engine.report.PlayerMatchStats.of(match);
-        if (men == null) {
-            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_ratings_heading"))).width(column).padTop(UiTheme.space("md")).row();
-            this.add(ratingsTable(match)).padTop(UiTheme.space("xs")).row();
-        } else {
-            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_men_heading"))).width(column).padTop(UiTheme.space("md")).row();
-            this.add(MenCountTable.of(game, match, homeClub, awayClub, men)).width(column).padTop(UiTheme.space("xs")).row();
+        VisTable column = new VisTable();
+        column.top().left();
+        for (Long id : sheet.selectedIds()) {
+            Player man = null;
+            if (club.getPlayers() != null) {
+                for (Player p : club.getPlayers()) {
+                    if (p != null && id.equals(p.getId())) {
+                        man = p;
+                        break;
+                    }
+                }
+            }
+            if (man == null) {
+                continue;
+            }
+            column.add(com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, man, fullName(man))).left().fillX()
+                    .width(UiTheme.size("col.club")).padTop(UiTheme.space("xxs")).row();
         }
-
-        // SUB-06: the substitutes of both sides (who came on, for whom, the minute; a named man who did not), only
-        // when either side named one (1965-66 on)
-        if (com.rndmodgames.futtoboru.engine.report.SubstituteWords.hasBench(match)) {
-            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_sub_heading"))).width(column).padTop(UiTheme.space("md")).row();
-            this.add(substitutesTable(match)).width(column).padTop(UiTheme.space("xs")).row();
-        }
-
-        // F-12 / MD-01i: the full-time panel: what the match has a count of (an instant match: the goals and the men
-        // hurt; an ECS match: its stored stats), and the rows it has none of named with "the reporter kept no count"
-        this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_stats_heading"))).width(column).padTop(UiTheme.space("md")).row();
-        int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-        MatchStats fullTime = MatchStats.of(match);
-        MatchStatsTable stats = new MatchStatsTable(fullTime, homeClub.getName(), awayClub.getName(), year,
-            "text.primary", "text.secondary");
-        stats.setName("result-full-time");
-        this.add(stats).padTop(UiTheme.space("xs")).row();
-        // VIEW-ENGRAVE (D-14): the shot map, the share of the ball and the tallies as a small printed card
-        com.rndmodgames.futtoboru.match.watch.StatEngravings engravings = com.rndmodgames.futtoboru.match.watch.StatEngravings
-            .of(com.rndmodgames.futtoboru.engine.report.MatchEvents.of(match), fullTime, homeClub.getName(),
-                awayClub.getName());
-        if (engravings != null) {
-            this.add(engravings).padTop(UiTheme.space("sm")).row();
-        }
-
-        // Report (G-03): the headline and the paragraph left-aligned at a readable width
-        this.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("match_report_heading")), "match_report_heading")).width(column).padTop(UiTheme.space("md")).row();
-        VisTable reportTable = new VisTable();
-        reportTable.top().left();
-        if (olderEngineNote) {
-            reportTable.add(CompetitionUi.dim(LanguageModLoader.getValue("match_older_engine"))).left().padTop(UiTheme.space("xs")).row();
-        }
-        VisLabel headline = new WrapLabel(report.getHeadline());
-        headline.setFontScale(UiTheme.fontScale("subheading"));
-        headline.setWrap(true);
-        headline.setAlignment(Align.left);
-        reportTable.add(headline).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
-        VisLabel paragraph = new WrapLabel(report.getParagraph());
-        paragraph.setWrap(true);
-        paragraph.setAlignment(Align.left);
-        reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
-        // STAT-01: the reporter's count of the men (most shots, the busiest keeper, balls won, passes found)
-        String count = men == null ? null : MenCountTable.reportLine(game.getSession().getGame(), match, men);
-        if (count != null) {
-            VisLabel countLine = new WrapLabel(count);
-            countLine.setName(MenCountTable.REPORT_NAME);
-            countLine.setWrap(true);
-            countLine.setAlignment(Align.left);
-            reportTable.add(countLine).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
-        }
-        // REF-01: who refereed and stood as umpires, and how the referee ruled on the disputed goal the report tells
-        VisLabel officials = new WrapLabel(OfficialsText.reportSentence(
-                MatchOfficials.of(game.getSession().getGame(), match), homeClub.getName(), awayClub.getName(),
-                OfficialsText.ruling(MatchFacts.of(game.getSession().getGame(), match), report.hasDisputedGoal()),
-                LanguageModLoader::getValue));
-        officials.setName(OFFICIALS_REPORT_NAME);
-        officials.setWrap(true);
-        officials.setAlignment(Align.left);
-        reportTable.add(officials).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
-        this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+        return column.getRows() == 0 ? null : column;
     }
 
     /** REV65-09: the name of the "what it means" strip (tests) */
@@ -1398,8 +1549,12 @@ public class MatchResultScreenTable extends VisTable {
         if (line == null) {
             return false;
         }
-        VisLabel label = new WrapLabel(LanguageModLoader.format("match_why_line", club.getName(), line));
-        label.setWrap(true);
+        // UXP-17: the club is a link
+        com.badlogic.gdx.scenes.scene2d.Actor label = com.rndmodgames.futtoboru.tables.widgets.MarkedText.line(
+                game.getSession().getGame(), LanguageModLoader.format("match_why_line",
+                        com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), line), "text.primary",
+                "match-why-line", com.rndmodgames.futtoboru.tables.widgets.MarkedText.via(
+                        game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager()));
         table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
         return true;
     }
@@ -1414,10 +1569,12 @@ public class MatchResultScreenTable extends VisTable {
             int days = injury.getDaysOut() != null ? injury.getDaysOut() : 0;
             String out = days > 0 ? LanguageModLoader.format("match_hurt_days", GameFormat.integer(days))
                     : LanguageModLoader.getValue("match_hurt_fit");
-            VisLabel label = new WrapLabel(LanguageModLoader.format("match_hurt_line", club.getName(),
-                    name != null ? name : "?", kind, out));
-            label.setColor(UiTheme.color("state.warning"));
-            label.setWrap(true);
+            com.badlogic.gdx.scenes.scene2d.Actor label = com.rndmodgames.futtoboru.tables.widgets.MarkedText.line(
+                    game.getSession().getGame(), LanguageModLoader.format("match_hurt_line",
+                            com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club),
+                            name != null ? name : "?", kind, out), "state.warning", "match-hurt-line",
+                    com.rndmodgames.futtoboru.tables.widgets.MarkedText.via(
+                            game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager()));
             table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
         }
         return true;

@@ -225,3 +225,14 @@ def test_validate_staging_wrapper_keeps_the_old_flags(staging, capsys, monkeypat
                                       "--promote-dry-run"])
     assert vs.main() == 0
     assert "nothing staged" in capsys.readouterr().out
+
+
+def test_possible_same_as_is_a_staging_hint_kept_out_of_core():
+    """FIX-DATA-1210: a staged person's `possibleSameAs` (an id or a list of ids, ARG67-COACH) never reaches the merged
+    core record; any other shape is an error."""
+    errors, plan = [], {}
+    out = vs.merge_list([], [{"id": "a", "possibleSameAs": "b"}, {"id": "c", "possibleSameAs": ["d", "e"]}],
+                        "people.json", errors, plan)
+    assert errors == [] and all("possibleSameAs" not in r for r in out)
+    vs.merge_list([], [{"id": "f", "possibleSameAs": 3}], "people.json", errors, plan)
+    assert errors and "possibleSameAs" in errors[0]

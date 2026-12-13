@@ -17,16 +17,27 @@ import java.util.function.Consumer;
  * froze with no bar for the whole read.
  *
  * <p>The static {@link #note} hook is set beside each "FINISHED LOADING x" log line of the loader.
+ *
+ * <p>LOAD-H1: a long step reports how far it is ({@link #count}: "People: 12,400 of 31,000"), which the bar shows
+ * beside the step's name. LOAD-H2: each step writes one INFO line when it ends, with what it counted and its time.
  */
 public final class LoadProgress implements ProgressSource {
 
     private static volatile String lastNote = "";
     private static volatile Consumer<String> noteListener;
+    /** LOAD-H1: what the step now running has counted (null: nothing yet) */
+    private static volatile Count count;
+    /** LOAD-H2: the notes of the step now running, for its INFO line */
+    private static final List<String> stepNotes = new ArrayList<>();
+
+    /** LOAD-H1: {@code done} of {@code total} items of a step; {@code nounKey} is the language key of what they are */
+    public record Count(String nounKey, int done, int total) {
+    }
 
     private final List<String> labelKeys = new ArrayList<>();
     private final List<Runnable> work = new ArrayList<>();
     private final List<Boolean> background = new ArrayList<>();
-    private int done;
+    private volatile int done;
     /** the background step now running (null: none) and what it threw */
     private Thread running;
     private volatile Throwable failure;
@@ -77,7 +88,8 @@ public final class LoadProgress implements ProgressSource {
 
     /** the language key of the step that runs next (what the bar says while it works); null when finished */
     public String currentKey() {
-        return finished() ? null : labelKeys.get(done);
+        int d = done; // once: a background step may finish meanwhile
+        return d >= labelKeys.size() ? null : labelKeys.get(d);
     }
 
     /** true while a background step is running (the caller should draw and come back) */
@@ -107,7 +119,7 @@ public final class LoadProgress implements ProgressSource {
             return false;
         }
         if (background.get(done)) {
-            Runnable r = work.get(done);
+            Runnable r = timed(labelKeys.get(done), work.get(done));
             Thread th = new Thread(() -> {
                 try {
                     r.run();
@@ -120,9 +132,42 @@ public final class LoadProgress implements ProgressSource {
             th.start();
             return true;
         }
-        work.get(done).run();
+        timed(labelKeys.get(done), work.get(done)).run();
         done++;
         return true;
+    }
+
+    /** LOAD-H2: the step with its count cleared first and one INFO line after (what it counted, its milliseconds) */
+    private static Runnable timed(String key, Runnable step) {
+        return () -> {
+            count = null;
+            synchronized (stepNotes) {
+                stepNotes.clear();
+            }
+            long start = System.nanoTime();
+            step.run();
+            long ms = (System.nanoTime() - start) / 1_000_000L;
+            Count c = count;
+            StringBuilder what = new StringBuilder();
+            synchronized (stepNotes) {
+                for (String n : stepNotes) {
+                    what.append(what.length() == 0 ? " " : ", ").append(n);
+                }
+            }
+            if (c != null) {
+                what.append(what.length() == 0 ? " " : ", ").append(c.done()).append(" of ").append(c.total())
+                        .append(' ').append(c.nounKey());
+            }
+            lastStepMs = ms;
+            Log.info(Log.DATA_LOADING, "LoadProgress", "Load step " + key + ":" + what + " in " + ms + " ms");
+        };
+    }
+
+    /** LOAD-H2: the milliseconds the last step took (tests read it) */
+    private static volatile long lastStepMs;
+
+    public static long lastStepMs() {
+        return lastStepMs;
     }
 
     private static void rethrow(Throwable t) {
@@ -171,10 +216,23 @@ public final class LoadProgress implements ProgressSource {
     /** The loader finished {@code what} ("5 CONTINENTS"): beside each FINISHED LOADING log line. */
     public static void note(String what) {
         lastNote = what == null ? "" : what;
+        synchronized (stepNotes) {
+            stepNotes.add(lastNote);
+        }
         Consumer<String> l = noteListener;
         if (l != null) {
             l.accept(lastNote);
         }
+    }
+
+    /** LOAD-H1: a step has done {@code done} of {@code total} {@code nounKey} (any thread: the bar reads it next frame) */
+    public static void count(String nounKey, int done, int total) {
+        count = new Count(nounKey, done, total);
+    }
+
+    @Override
+    public Count progressCount() {
+        return finished() ? null : count;
     }
 
     public static String lastNote() {

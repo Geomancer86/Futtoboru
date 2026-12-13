@@ -115,8 +115,8 @@ public final class Career1965 {
     }
 
     /** LONG-65: any 1965 start: season data id, the manager's country and club, the countries played, the engine */
-    static Career1965 start(String seasonDataId, String startCountry, String clubDataId, List<String> countries,
-            boolean ecs) {
+    public static Career1965 start(String seasonDataId, String startCountry, String clubDataId,
+            List<String> countries, boolean ecs) {
         return start(seasonDataId, startCountry, clubDataId, countries, ecs, LocalDateTime.of(1925, 7, 14, 0, 0));
     }
 

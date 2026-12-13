@@ -236,6 +236,10 @@ public final class GameOptions {
     public static final boolean DEFAULT_RECORD_MARKS = true;
     private static volatile boolean recordMarks = DEFAULT_RECORD_MARKS;
     /** QOL-INBOX: other clubs' results go into one weekly "Back numbers" digest (on) or arrive one letter each (off) */
+    /** CT-02: the Continue ticker's live feed (the target line and the bar always show) */
+    public static final boolean DEFAULT_CONTINUE_FEED = true;
+    private static volatile boolean continueFeed = DEFAULT_CONTINUE_FEED;
+
     public static final boolean DEFAULT_RESULTS_DIGEST = true;
     private static volatile boolean resultsDigest = DEFAULT_RESULTS_DIGEST;
     private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
@@ -451,6 +455,14 @@ public final class GameOptions {
     }
 
     /** QOL-INBOX: true when other clubs' results are filed into the weekly digest instead of one letter each */
+    public static boolean continueFeed() {
+        return continueFeed;
+    }
+
+    public static void setContinueFeed(boolean on) {
+        continueFeed = on;
+    }
+
     public static boolean resultsDigest() {
         return resultsDigest;
     }
@@ -573,6 +585,7 @@ public final class GameOptions {
         poundLine = preferences.getPoundLine();
         recordMarks = preferences.getRecordMarks();
         resultsDigest = preferences.getResultsDigest();
+        continueFeed = preferences.getContinueFeed();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
@@ -594,6 +607,7 @@ public final class GameOptions {
         todayValue = DEFAULT_TODAY_VALUE;
         poundLine = DEFAULT_POUND_LINE;
         resultsDigest = DEFAULT_RESULTS_DIGEST;
+        continueFeed = DEFAULT_CONTINUE_FEED;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;

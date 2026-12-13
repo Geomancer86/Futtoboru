@@ -43,6 +43,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.engine.recruitment.BidTalks;
 import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -68,8 +69,7 @@ public class ShortlistScreenTable extends VisTable {
     private String paperId;
     private String wanted = Advert.ANY;
     /** R-07: the terms being drafted (null = no form open) and the last send's result */
-    private Offer draft;
-    private String result;
+    private Long signing;
     /** PT-C04s: the list's sort and filter; opens in the order the men were listed */
     private final ListControls<CandidateListData.Column> controls = ListControls.forCandidates(null);
 
@@ -102,13 +102,34 @@ public class ShortlistScreenTable extends VisTable {
         VisLabel hint = new WrapLabel(text("shortlist_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        // UXP-24: the action, the notes and the controls are three cards that sit side by side where the window is wide
+        com.rndmodgames.futtoboru.ui.CardFlow head = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(720f);
+        VisTable notes = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        notes.add(hint).left().growX().minWidth(WrapLabel.narrowest()).row();
         // REC-READ: the order of the steps, once, above the list
         VisLabel steps = new WrapLabel(text("rec_read_steps_order"));
         steps.setWrap(true);
         steps.setName("rec-read-steps");
         steps.setColor(UiTheme.color("text.secondary"));
-        this.add(steps).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        VisTable stepsCard = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        stepsCard.add(steps).left().growX().minWidth(WrapLabel.narrowest()).row();
+
+        // UXP-24: the one thing to do first, with why
+        head.with(ShortlistActions.card(ShortlistActions.pick(save, currentClub, list, today),
+                () -> {
+                    if (menuManager != null) {
+                        menuManager.setActiveMainScreen(GameScreenId.CANDIDATES);
+                    }
+                }, man -> {
+                    selected = man.getId();
+                    updateDynamicComponents();
+                }, man -> {
+                    signing = man.getId();
+                    updateDynamicComponents();
+                }));
+        head.with(notes);
+        head.with(stepsCard);
 
         VisTable top = new VisTable(true);
         VisTextButton back = new VisTextButton(text("shortlist_back"));
@@ -127,21 +148,23 @@ public class ShortlistScreenTable extends VisTable {
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
                 .padLeft(UiTheme.space("lg"));
+        this.add(head).growX().left().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         this.add(top).left().row();
         this.add(controls.filterBar(this::updateDynamicComponents, today.toLocalDate(), // POS-c
                 com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub))).left().row();
 
         VisTable content = new VisTable(true);
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             if (p != null && p.getPerson() != null && e.getPlayer().equals(selected)) {
-                content.add(PerceptionCard.card(game.getSession(), CandidateSourcesText.name(p.getPerson()), p,
-                        Perception.report(save, p, game.random()), this::updateDynamicComponents)).left()
-                        .padBottom(UiTheme.space("lg")).row();
+                VisTable report = PerceptionCard.card(game.getSession(), CandidateSourcesText.name(p.getPerson()), p,
+                        Perception.report(save, p, game.random()), this::updateDynamicComponents);
+                report.setName(REPORT_NAME);
+                content.add(report).left().padBottom(UiTheme.space("lg")).row();
             }
         }
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             if (p != null && e.getPlayer().equals(comparing)) {
                 VisTable cmp = CompareCard.card(game, save, currentClub, p, () -> {
                     comparing = null;
@@ -152,37 +175,37 @@ public class ShortlistScreenTable extends VisTable {
                 }
             }
         }
-        if (draft != null) {
-            Player man = Shortlists.man(save, draft.getPlayer());
-            if (man == null || man.getPerson() == null) {
-                draft = null;
+        if (signing != null) { // SIGN-UX-01: the Signing view for the man whose Offer was pressed (every route)
+            Player man = Shortlists.manOrClub(save, signing);
+            VisTable view = man != null ? SigningView.view(save, currentClub, man, today, game.random(),
+                    this::updateDynamicComponents, menuManager) : null;
+            if (view == null) {
+                signing = null;
             } else {
-                content.add(SigningForm.form(save, currentClub, man, draft, result, today, game.random(), r -> {
-                    result = r;
-                    if (Signings.SENT.equals(r)) {
-                        draft = null;
-                    }
-                    updateDynamicComponents();
-                }, () -> {
-                    draft = null;
-                    result = null;
-                    updateDynamicComponents();
-                }, this::updateDynamicComponents)).left().padBottom(UiTheme.space("lg")).row();
+                view.setName(SIGNING_NAME);
+                content.add(view).left().padBottom(UiTheme.space("lg")).row();
             }
-        } else if (result != null) {
-            VisLabel done = new WrapLabel(text(Signings.resultKey(result)));
-            done.setColor(UiTheme.color("text.secondary"));
-            content.add(done).left().row();
         }
         content.add(com.rndmodgames.futtoboru.ui.UiFit.fit(rows(save, list, today))).left().top().row();
-        content.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top()
-                .padTop(UiTheme.space("lg")).row();
-        content.add(adverts(save, today)).left().top().padTop(UiTheme.space("lg")).row();
+        // UXP-24: the approaches and the adverts are cards that sit side by side where the window is wide
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(780f);
+        VisTable approaches = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        approaches.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top();
+        flow.with(approaches);
+        VisTable adverts = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        adverts.add(adverts(save, today)).left().top();
+        flow.with(adverts);
+        content.add(flow).growX().left().top().padTop(UiTheme.space("lg")).row();
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
         this.align(Align.top);
     }
+
+    /** the actor names of the open report and signing view (the headless tests find them) */
+    public static final String REPORT_NAME = "sl-report-card";
+    public static final String SIGNING_NAME = "sl-signing-view";
 
     /** ROLL-FLOW: the heading index of the source column, and how many headings stack in it (source, suggested, since) */
     static final int SOURCE_COL = 4;
@@ -225,7 +248,7 @@ public class ShortlistScreenTable extends VisTable {
             return rows;
         }
         for (ShortlistEntry e : shown) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             Person person = p != null ? p.getPerson() : null;
             if (person == null) {
                 continue;
@@ -265,7 +288,10 @@ public class ShortlistScreenTable extends VisTable {
             String playsFor = c != null && c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
             // ROLL-FLOW: the free-text columns wrap in a narrow column; the source, who suggested him and since
             // when are stacked in one (see the headings)
-            rows.add(WrapLabel.wrapped(playsFor)).left().width(UiTheme.size("col.number"));
+            Club playsForClub = person.getCurrentClubId() == null ? null : save.getClubById(person.getCurrentClubId());
+            rows.add(playsForClub != null && playsFor.equals(playsForClub.getName()) // UXP-24: his club is a link
+                    ? com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, playsForClub, playsFor)
+                    : WrapLabel.wrapped(playsFor)).left().width(UiTheme.size("col.number"));
             VisTable source = new VisTable();
             source.add(WrapLabel.wrapped(CandidateSourcesText.source(e))).left().width(UiTheme.size("col.long")).row();
             VisLabel by = WrapLabel.wrapped(CandidateSourcesText.suggestedBy(e));
@@ -298,6 +324,14 @@ public class ShortlistScreenTable extends VisTable {
                 st.setWrap(true);
                 offerCell.add(st).left().width(UiTheme.size("col.long")).row();
             }
+            String pending = BidTalks.pendingLine(save, currentClub, p); // SIGN-FIX-03
+            if (pending != null) {
+                VisLabel pl = new WrapLabel(pending);
+                pl.setWrap(true);
+                pl.setName("pending-answer");
+                pl.setColor(UiTheme.color("accent"));
+                offerCell.add(pl).left().width(UiTheme.size("col.long")).row();
+            }
             if (last == null || !last.isOpen()) {
                 VisTextButton offer = new VisTextButton(text("signing_offer"));
                 // WHYNOT (2026-12-03 playtest): when the offer would fail, the plain reason beside the button
@@ -308,14 +342,14 @@ public class ShortlistScreenTable extends VisTable {
                 offer.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
-                        draft = Signings.redraft(save, currentClub, p, last, today);
-                        NegotiationView.applyDefault(save, currentClub, p, draft, last, today);
-                        result = null;
+                        signing = p.getId();
                         updateDynamicComponents();
                     }
                 });
+                // SIGN-UX-01: Offer opens the Signing view for every route; it shows the gates and why Begin is greyed
+                boolean bidRoute = Signings.bidRoute(whyOffer);
                 offerCell.add(offer).left();
-                if (whyOffer != null) {
+                if (!bidRoute && whyOffer != null) {
                     offerCell.row();
                     VisLabel whyLabel = new WrapLabel(text(whyOffer));
                     whyLabel.setWrap(true);
@@ -392,6 +426,8 @@ public class ShortlistScreenTable extends VisTable {
             UiTooltips.tipText(send, why);
         } else if (who.isEmpty()) {
             UiTooltips.tip(send, "rec_read_why_no_watcher");
+        } else {
+            UiTooltips.tip(send, "watch_trip_button_tip"); // HELP-CTX-03
         }
         send.addListener(new ChangeListener() {
             @Override
@@ -436,7 +472,7 @@ public class ShortlistScreenTable extends VisTable {
     private List<ShortlistEntry> sorted(SaveGame save, List<ShortlistEntry> list, LocalDateTime today) {
         List<Candidate> cands = new ArrayList<>();
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             Candidate c = p != null && p.getPerson() != null ? Perception.candidateOf(save, p) : null;
             if (c != null && c.getPlayer() != null && c.getPlayer().getPerson() != null) {
                 cands.add(c);
@@ -450,7 +486,7 @@ public class ShortlistScreenTable extends VisTable {
         }
         List<CandidateListData.Item<ShortlistEntry>> items = new ArrayList<>();
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             Person person = p != null ? p.getPerson() : null;
             if (person == null) {
                 continue;
@@ -548,7 +584,7 @@ public class ShortlistScreenTable extends VisTable {
             final int cost = paper.costPence();
             String why = SpendConfirm.whyNot(currentClub, cost);
             place.setDisabled(why != null);
-            UiTooltips.tipText(place, why); // REC-READ: the reason on the greyed button
+            UiTooltips.tipText(place, why != null ? why : text("shortlist_advert_place_tip")); // REC-READ: the reason on the greyed button
             place.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {

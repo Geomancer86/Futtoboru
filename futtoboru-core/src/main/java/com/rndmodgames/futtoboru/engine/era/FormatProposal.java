@@ -85,7 +85,7 @@ public final class FormatProposal {
         return competition + "/" + year;
     }
 
-    private static String minuteKey(Proposal p) {
+    static String minuteKey(Proposal p) {
         return p.body() + "/" + p.competition() + "/" + p.fromYear();
     }
 
@@ -170,7 +170,7 @@ public final class FormatProposal {
         return Math.max(-1, Math.min(1, v));
     }
 
-    private static String describe(Proposal p) {
+    static String describe(Proposal p) {
         return LanguageModLoader.format("fmt_label", p.size(), p.sections(), p.up(), p.down());
     }
 
@@ -235,6 +235,10 @@ public final class FormatProposal {
         Message letter = letter(body.id(), LanguageModLoader.format("fmt_result_title", body.name()), text.toString(),
                 minuteKey(p), day);
         return new Outcome(passed, how, yes + no <= 0 ? 0 : yes / (yes + no), letter);
+    }
+
+    static String fmtShare(double w) {
+        return fmt(w);
     }
 
     private static String fmt(double w) {
@@ -349,6 +353,7 @@ public final class FormatProposal {
         double growth = AI_GROWTH * PresidentTraits.growth(vision);
         int size = Math.min(MAX_SIZE, base + Math.max(2, (int) Math.round(base * growth / 2) * 2));
         size -= size % 2;
+        size = Math.max(size, MIN_SIZE); // ASM-25 (D31): a league under the smallest legal size grows to it, not never
         Proposal p = new Proposal(body.id(), id, fromYear, size, 1, 0, 2, 2, null);
         // ASM-18 (D31): he weighs the same forecast the player reads, and does not table what costs more than it buys
         return FormatForecast.aiAccepts(FormatForecast.of(p, base)) ? p : null;
@@ -434,7 +439,7 @@ public final class FormatProposal {
         return sent;
     }
 
-    private static Message letter(String bodyId, String title, String text, String data, LocalDate today) {
+    static Message letter(String bodyId, String title, String text, String data, LocalDate today) {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MSG_RESULT);

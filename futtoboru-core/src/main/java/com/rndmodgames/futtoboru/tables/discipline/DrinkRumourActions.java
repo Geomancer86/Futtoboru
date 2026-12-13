@@ -74,6 +74,7 @@ public final class DrinkRumourActions {
                 default -> "ignore";
             }));
             why.setColor(UiTheme.color("text.secondary"));
+            why.setName(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.NOTE_PREFIX + b.getName()); // UXP-15b
             // ROLL-FLOW: the reason wraps (one line of it ran past the inbox's right edge at 1280 wide)
             t.add(why).left().colspan(2).row();
         }

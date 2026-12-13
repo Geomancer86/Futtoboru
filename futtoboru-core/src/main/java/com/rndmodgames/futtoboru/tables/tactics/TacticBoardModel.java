@@ -33,7 +33,9 @@ import com.rndmodgames.futtoboru.engine.team.SlotFit;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
+import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.ui.TacticBoard;
+import com.rndmodgames.futtoboru.ui.TokenLayout;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -88,7 +90,7 @@ public final class TacticBoardModel {
             Shape.Slot spot = engine.slot(i);
             Long id = shown == null ? null : shown.getPlayerId(i);
             Player p = id == null ? null : squad.get(id);
-            String man = p == null ? LanguageModLoader.getValue("tac_board_no_man") : nameOf(p);
+            String man = p == null ? LanguageModLoader.getValue("tac_board_no_man") : plateOf(p);
             RoleCatalogue.Role role = tactic.getRole(i) == null ? null : roles.role(tactic.getRole(i));
             // REV65-11: a disc moved off its spot stands where the player left it (the match plays it there too)
             slots.add(new TacticBoard.Slot(i, Shape.offsetDepth(spot.depth(), tactic.offsetDepth(i)),
@@ -114,7 +116,8 @@ public final class TacticBoardModel {
             }
             men.add(new TacticBoard.Man(p.getId(), nameOf(p), placed, bands, stars));
         }
-        return new TacticBoard.Model(shape.label(), slots, men, phasesOf(engine, tactic, roles));
+        return new TacticBoard.Model(shape.label(), slots, men, phasesOf(engine, tactic, roles),
+                club == null || day == null ? null : MatchPreviewScreenTable.kitColour(club, day));
     }
 
     /**
@@ -268,6 +271,15 @@ public final class TacticBoardModel {
             n++;
         }
         return n == 0 ? Perception.MAX - Perception.MIN : sum / n / 2.0;
+    }
+
+    /** TB-R2: the name plate of a man: his initial and surname ("E. Marsland") */
+    static String plateOf(Player p) {
+        if (p.getPerson() == null) {
+            return String.valueOf(p.getId());
+        }
+        String plate = TokenLayout.plate(p.getPerson().getName(), p.getPerson().getLastname());
+        return plate.isEmpty() ? String.valueOf(p.getId()) : plate;
     }
 
     private static String nameOf(Player p) {

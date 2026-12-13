@@ -82,6 +82,19 @@ public final class ListControls<C> {
         return line;
     }
 
+    /** UXP-02: the modern place filtered on (its id), null = every place or an era with lines only */
+    public String placeId() {
+        return placeId;
+    }
+
+    /** UXP-02: clears every filter (the "show everyone" a list offers when its filter leaves nothing) */
+    public void clearFilters() {
+        line = null;
+        place = null;
+        placeId = null;
+        favouredOnly = false;
+    }
+
     public boolean sorts(C c) {
         return c != null && c == column;
     }
@@ -98,6 +111,7 @@ public final class ListControls<C> {
     public VisLabel heading(String key, C c, Runnable refresh) {
         String arrow = sorts(c) ? (descending ? " v" : " ^") : "";
         VisLabel label = new WrapLabel(LanguageModLoader.getValue(key) + arrow);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(label, com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(key));
         if (c != null) {
             label.setName("sort-" + c.toString().toLowerCase(java.util.Locale.ROOT)); // QOL-13: tests click it
             label.addListener(new ClickListener() {

@@ -59,6 +59,7 @@ public class Message implements Serializable {
     private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
     private String answeredChoice;  // POL-26: the reply button the secretary pressed (its words), null when none recorded
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
+    private List<String> textLinks;  // LINK-ALL-01: spans of the body the builder marked as names, "start:end:kind:id" (LetterTokens); null = plain text
     private List<String> mentions;  // POL-25: the men and clubs the letter names, as "P:<id>" / "C:<id>" / "N:<id>" (see Mentions); null = none
 
     public Long getId() {
@@ -197,6 +198,15 @@ public class Message implements Serializable {
 
     public void setMentions(List<String> mentions) {
         this.mentions = mentions;
+    }
+
+    /** LINK-ALL-01: the names the letter builder marked in the body ({@code start:end:kind:id}); null: the text is plain */
+    public List<String> getTextLinks() {
+        return textLinks;
+    }
+
+    public void setTextLinks(List<String> textLinks) {
+        this.textLinks = textLinks;
     }
 
     public String getSender() {

@@ -51,6 +51,12 @@ public final class Cards {
         table.row();
     }
 
+    /** HELP-CTX-03: a section title label from bundle key {@code titleKey}, with the tip {@code tip_<titleKey>} when there is one */
+    public static VisLabel titleLabelKey(String titleKey) {
+        return com.rndmodgames.futtoboru.ui.UiTooltips.tip(titleLabel(LanguageModLoader.getValue(titleKey)),
+                com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(titleKey));
+    }
+
     /** a section title label (no hairline): for a title row inside a table of several columns */
     public static VisLabel titleLabel(String text) {
         VisLabel title = new WrapLabel(text);
@@ -79,6 +85,16 @@ public final class Cards {
         VisLabel key = dim(label);
         key.setWrap(true); // POL-23b: "Wage you may agree alone (a week)" wraps when the card squeezes its column
         table.add(key).left().minWidth(UiTheme.size("col.label")); // UX-SWEEP: a longer label widens the column, never clipped
+        table.add(value).left();
+        table.row();
+    }
+
+    /** UXP-03: a label: value row whose label carries the tooltip {@code tipKey} (a null key: none, as {@link #pair(VisTable, String, Actor)}) */
+    public static void pair(VisTable table, String label, Actor value, String tipKey) {
+        VisLabel key = dim(label);
+        key.setWrap(true);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(key, tipKey);
+        table.add(key).left().minWidth(UiTheme.size("col.label"));
         table.add(value).left();
         table.row();
     }

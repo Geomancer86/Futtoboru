@@ -33,7 +33,6 @@ class BidFormLayoutTest extends ScreenHarness {
         LocalDateTime day = LocalDateTime.of(1894, 10, 1, 9, 0);
         game.setGameDate(day);
         Player theirs = villa.getPlayers().get(villa.getPlayers().size() - 1);
-        BidForm.reset();
         for (float[] size : PAGE_SIZES) {
             Stage stage = stage();
             try {

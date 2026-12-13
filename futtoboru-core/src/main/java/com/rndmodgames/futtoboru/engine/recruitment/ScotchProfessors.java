@@ -9,6 +9,7 @@ import java.util.Comparator;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Player;
@@ -113,9 +114,15 @@ public final class ScotchProfessors {
 
     // ------------------------------------------------------------------------------------------------ who, when
 
-    /** @return true while the SFA bars professionals and England allows them (1885 to May 1893) */
+    /**
+     * @return true while the SFA bars professionals and England allows them (1885 to May 1893): the ban's country's
+     *         poacher ({@code countries.json poachedBy}) registers professionals by its own rules (FIX-1211a)
+     */
     public static boolean season(LocalDate day) {
-        return day != null && Registrations.scottishBan(day) && Registrations.professionalsAllowed(day);
+        com.rndmodgames.futtoboru.data.recruitment.RegistrationRule ban = day != null ? Registrations.scottishBanRule(day)
+                : null;
+        String poacher = ban != null ? com.rndmodgames.futtoboru.engine.country.CountryFacts.poachedBy(ban.getCountry()) : null;
+        return poacher != null && Registrations.professionalsAllowed(poacher, day);
     }
 
     public static boolean isScottishClub(Club c) {
@@ -177,6 +184,20 @@ public final class ScotchProfessors {
             pence = Math.min(pence, Signings.pence(cap));
         }
         return pence;
+    }
+
+    /**
+     * FIX-RED-SLOW-1210 (D31): what an AI club sends north: {@link #offerPence}, but no more than its committee's wage
+     * band (the wage its members pass without a vote), never under 30s. Since FIX-START-LEAGUES (222b51a2e) a League
+     * club has its League band from a 1890-91 start's first day, whose top (£5) every committee voted down (bands of
+     * £2-3), so no English AI club approached a Scot all season.
+     */
+    static int aiOfferPence(SaveGame game, Club club, LocalDate day) {
+        int top = offerPence(game, club, day);
+        BigDecimal bandPounds = com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club,
+                com.rndmodgames.futtoboru.engine.committee.Committee.bandWeekly(club), day);
+        int band = bandPounds != null ? Signings.pence(bandPounds) : top;
+        return Math.max(MIN_OFFER_PENCE, Math.min(top, band));
     }
 
     /** @return the open approach to this man, or null */
@@ -286,7 +307,8 @@ public final class ScotchProfessors {
             String name = CandidateSources.name(p.getPerson());
             Message m = Signings.post(game, scot, now, MSG_NOTICE,
                     LanguageModLoader.format("scotpro_notice_title", name, club.getName()),
-                    LanguageModLoader.format("scotpro_notice_body", name, club.getName(), Signings.money(offered),
+                    LanguageModLoader.format("scotpro_notice_body", LetterTokens.player(p, name),
+                            LetterTokens.club(club), Signings.money(offered),
                             GameFormat.mediumDate(a.getDue().toLocalDate()), Signings.money(JOB_PENCE))
                             + "\n\n" + noticeWhy(game, scot, p, offered, now.toLocalDate()));
             a.setLetter(m.getId());
@@ -454,7 +476,7 @@ public final class ScotchProfessors {
             if (club.getPlayers().size() >= band.getSquadSize() + Signings.AI_IMPROVE_ROOM) {
                 continue;
             }
-            int offered = offerPence(game, club, day);
+            int offered = aiOfferPence(game, club, day);
             if (!Poaching.canPay(game, club, (offered + 11) / 12, day)
                     || !CandidateSources.canAfford(club, EXPENSES_PENCE)) {
                 continue;
@@ -511,19 +533,19 @@ public final class ScotchProfessors {
         String body;
         if (fear < fearChance) {
             a.setStatus(ScotchApproach.REFUSED);
-            body = LanguageModLoader.format(plea ? "scotplay_refused_plea_body" : "scotpro_refused_body", name,
-                    scot.getName());
+            body = LanguageModLoader.format(plea ? "scotplay_refused_plea_body" : "scotpro_refused_body",
+                    LetterTokens.player(p, name), LetterTokens.club(scot));
         } else if (countered && (keepDraw < KEEP_IF_COUNTERED || (!humanScot && !Poaching.canLose(scot, p)))) {
             a.setStatus(ScotchApproach.KEPT);
             if (!humanScot) {
                 Shortlists.book(scot, JOB_PENCE, now); // the "job" his club found him
             }
-            body = LanguageModLoader.format("scotpro_kept_body", name, scot.getName())
+            body = LanguageModLoader.format("scotpro_kept_body", LetterTokens.player(p, name), LetterTokens.club(scot))
                     + " " + LanguageModLoader.getValue(PRESS_KEPT[pressLine % PRESS_KEPT.length]);
         } else {
             a.setStatus(ScotchApproach.SIGNED);
             sign(game, a, club, scot, p, now);
-            body = LanguageModLoader.format("scotpro_signed_body", name, club.getName(), Signings.money(a.getOfferedPence()))
+            body = LanguageModLoader.format("scotpro_signed_body", LetterTokens.player(p, name), LetterTokens.club(club), Signings.money(a.getOfferedPence()))
                     + " " + LanguageModLoader.getValue(PRESS_SIGNED[pressLine % PRESS_SIGNED.length]);
         }
         String title = LanguageModLoader.format("scotpro_outcome_title", name);

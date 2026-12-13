@@ -31,18 +31,19 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchHub;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
+import com.rndmodgames.futtoboru.ui.SquadRow;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * TAC65-13, headless: the Match Preview and its hub for a 1965 match (our 4-2-4 against their 4-3-3) at 1280x720 and
- * 960x540: the shapes read in their era words, the places in the 1965 words (a wing-half is "Midfield", a striker, a
+ * TAC65-13, headless: the Match Preview and its hub for a 1965 match (our 4-2-4 against their 4-3-3) at 1280x720,
+ * 1920x1080 and 2560x1440 (960x540 is no longer a target; 1280x720 is the no-clip smoke size): the shapes read in their era words, the places in the 1965 words (a wing-half is "Midfield", a striker, a
  * centre-half), the hub's orders card offers the 1965 shapes, nothing is clipped and the preview fits its panel. The
  * 1888 preview still reads its old figures and words (2-3-5, half back, centre forward).
  */
 @Tag("slow")
 class Preview1965LayoutTest extends SaveScreenHarness {
 
-    private static final int[][] WINDOWS = { { 1280, 720 }, { 960, 540 } };
+    private static final int[][] WINDOWS = { { 1280, 720 }, { 1920, 1080 }, { 2560, 1440 } };
     private static final LocalDate DAY_1965 = LocalDate.of(1965, 9, 4);
 
     @Test
@@ -129,7 +130,7 @@ class Preview1965LayoutTest extends SaveScreenHarness {
 
     @Test
     void theCatenaccioIsNamedInItsWordAndFits() {
-        openScreen(960, 540);
+        openScreen(1280, 720);
         Club club = game.getCurrentClub();
         Match next = nextMatch(club);
         Club other = game.getClubById(club.getId().equals(next.getHomeClubId()) ? next.getAwayClubId()
@@ -217,7 +218,8 @@ class Preview1965LayoutTest extends SaveScreenHarness {
         List<String> clipped = new ArrayList<>();
         for (Actor a : all) {
             if (a instanceof Label l && visibleChain(l) && l.getWidth() > 0 && !l.getText().toString().isBlank()) {
-                if (!l.getWrap() && l.getWidth() + EPS < l.getPrefWidth()) {
+                // the board's squad list cuts a long name with an ellipsis by design (whole name on the row's tooltip)
+                if (!l.getWrap() && l.getWidth() + EPS < l.getPrefWidth() && !(l.getParent() instanceof SquadRow)) {
                     clipped.add("'" + l.getText() + "' " + Math.round(l.getWidth()) + " of " + Math.round(l.getPrefWidth()));
                 }
                 float left = l.localToStageCoordinates(new Vector2(0, 0)).x;

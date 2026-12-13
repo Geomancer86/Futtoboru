@@ -11,6 +11,7 @@ import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
+import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
@@ -75,12 +76,24 @@ public class StaffScreenTable extends VisTable {
         }
         content.add(Cards.prose(LanguageModLoader.format("staff_overview_intro", club.getName()), "text.secondary"))
                 .padLeft(pad).padBottom(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        MainMenuManager menu = game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null
+                ? ((Futtoboru) game).getGameEngine().getMainMenuManager() : null;
+        if (menu != null) { // UXP-12: one primary action with its why line
+            content.add(StaffActions.card(save, club, menu, post -> {
+                open.add(post);
+                answers.remove(post);
+                updateDynamicComponents();
+            })).left().padLeft(pad).padBottom(pad).row();
+        }
         List<Row> rows = StaffOverview.rows(save, club);
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(pad).columnCap(900f); // RES-01: side by side when wide
         for (int i = 0; i < rows.size(); i++) {
             VisTable card = card(rows.get(i), i);
             card.setName(CARD_NAME + i);
-            content.add(card).left().padLeft(pad).padBottom(pad).row();
+            flow.with(card);
         }
+        flow.with(WhoDecidesPanel.card(save, club)); // RES-04b: who holds each power, beside the posts
+        content.add(flow).growX().left().padLeft(pad).padRight(pad).padBottom(pad).row();
         content.add().height(UiTheme.space("lg")).row();
     }
 
@@ -157,19 +170,48 @@ public class StaffScreenTable extends VisTable {
         }
     }
 
+    private Actor holderLink(Row row) {
+        SaveGame save = saveOf();
+        MainMenuManager menu = game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null
+                ? ((Futtoboru) game).getGameEngine().getMainMenuManager() : null;
+        if (save != null && row.holderId() != null) {
+            for (com.rndmodgames.futtoboru.data.Person p : save.getAllPersons()) {
+                if (p != null && row.holderId().equals(p.getId())) {
+                    return com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, p, row.holder());
+                }
+            }
+        }
+        return Cards.prose(row.holder(), "text.primary");
+    }
+
     private VisTable card(Row row, int index) {
         VisTable card = Cards.card();
-        float wide = UiTheme.size("text.wrap");
-        card.add(Cards.heading(row.label(), "subheading")).left().colspan(2).row();
+        float wide = UiTheme.size("text.wrap.narrow") - 60; // RES-03b: cards 470 px wide, three across at 1920
+        // RES-03b: at 1080p and up the post and its man sit beside what he does for the club (one row, not three)
+        boolean beside = com.rndmodgames.futtoboru.ui.UiScale.isWide();
         VisTable who = new VisTable(true);
-        who.add(Cards.prose(row.holder() != null ? row.holder() : LanguageModLoader.getValue("staff_overview_vacant"),
-                row.vacant() ? "state.warning" : "text.primary")).left();
+        // UXP-12: the man is a person link
+        who.add(row.holder() != null ? holderLink(row)
+                : Cards.prose(LanguageModLoader.getValue("staff_overview_vacant"), "state.warning")).left();
+        if (beside) {
+            who.row(); // FIX-FONT-LEAK: name and verdict side by side need 271 of the 240 px column at the real fonts
+        }
         if (row.skillWords() != null) {
             who.add(PerceptionCard.verdict(row.skillWords(), row.stars(), null, false)).left();
         }
-        card.add(who).left().colspan(2).row();
-        card.add(Cards.prose(row.effect(), "text.secondary")).left().colspan(2).width(wide)
-                .minWidth(WrapLabel.narrowest()).row();
+        VisLabel effect = Cards.prose(row.effect(), "text.secondary");
+        if (beside) {
+            VisTable left = new VisTable(true);
+            left.top().left();
+            left.add(Cards.heading(row.label(), "subheading")).left().row();
+            left.add(who).left().row();
+            card.add(left).left().top().width(UiTheme.size("col.xwide") - 60f);
+            card.add(effect).left().top().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        } else {
+            card.add(Cards.heading(row.label(), "subheading")).left().colspan(2).row();
+            card.add(who).left().colspan(2).row();
+            card.add(effect).left().colspan(2).width(wide).minWidth(WrapLabel.narrowest()).row();
+        }
         if (row.vacancy() != null) {
             com.kotcrab.vis.ui.widget.VisLabel line = Cards.prose(row.vacancy(), "text.primary");
             line.setName(VACANCY_NAME + index);

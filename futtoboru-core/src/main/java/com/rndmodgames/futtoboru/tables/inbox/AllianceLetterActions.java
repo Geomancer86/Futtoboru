@@ -46,8 +46,12 @@ public final class AllianceLetterActions {
             t.add(done).left();
             return t;
         }
-        t.add(button(game, LeagueFounding.JOIN, invited ? "alliance_join" : "alliance_stand", letter, refresh));
-        t.add(button(game, LeagueFounding.DECLINE, "alliance_decline", letter, refresh));
+        float half = UiTheme.size("text.wrap") / 2f;
+        t.add(LetterNotes.choice(button(game, LeagueFounding.JOIN, invited ? "alliance_join" : "alliance_stand", letter,
+                refresh), LanguageModLoader.getValue(invited ? "alliance_answer_join" : "alliance_answer_stand"), half))
+                .left().top();
+        t.add(LetterNotes.choice(button(game, LeagueFounding.DECLINE, "alliance_decline", letter, refresh),
+                LanguageModLoader.getValue("alliance_answer_decline"), half)).left().top();
         return t;
     }
 

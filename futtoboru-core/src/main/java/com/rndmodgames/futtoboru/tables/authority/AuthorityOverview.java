@@ -163,11 +163,16 @@ public final class AuthorityOverview {
         return n;
     }
 
-    /** The registration rules in force on the day, as the data lists them. */
-    public static List<RegistrationRule> rules(RecruitmentData data, LocalDate today) {
+    /**
+     * The registration rules in force on the day for {@code country}'s clubs, as the data lists them (FIX-1211a, D80:
+     * a Boca Juniors career reads the AFA's rows, a Liverpool one the FA's and the League's; a null country, the
+     * data's default country's).
+     */
+    public static List<RegistrationRule> rules(RecruitmentData data, LocalDate today, String country) {
         List<RegistrationRule> out = new ArrayList<>();
         if (data != null && today != null) {
-            out.addAll(data.rulesInForce(today));
+            out.addAll(data.rulesInForce(today, country != null ? country
+                    : com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault()));
         }
         return out;
     }

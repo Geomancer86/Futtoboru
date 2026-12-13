@@ -49,9 +49,21 @@ public final class PetitionLetterActions {
         }
         for (SupportersPetitions.Answer a : new SupportersPetitions.Answer[] { SupportersPetitions.Answer.HEAR,
                 SupportersPetitions.Answer.PROMISE, SupportersPetitions.Answer.STAND }) {
-            t.add(button(a, game, club, letter, messages, refresh));
+            VisTextButton b = button(a, game, club, letter, messages, refresh);
+            t.add(LetterNotes.choice(b, consequence(a))).left().row();
         }
         return t;
+    }
+
+    /**
+     * UXP-15: what an answer earns, read off the same gain the press uses at the two ends of the standing, so the line
+     * says when it pays without telling the secretary how his eleven truly stands.
+     */
+    static String consequence(SupportersPetitions.Answer a) {
+        boolean low = SupportersPetitions.gain(a, -1) > 0;
+        boolean high = SupportersPetitions.gain(a, 1) > 0;
+        return LanguageModLoader.getValue(low && high ? "uxp15_petition_always" : low ? "uxp15_petition_low"
+                : high ? "uxp15_petition_high" : "uxp15_petition_flat");
     }
 
     private static VisTextButton button(SupportersPetitions.Answer a, SaveGame game, Club club, Message letter,

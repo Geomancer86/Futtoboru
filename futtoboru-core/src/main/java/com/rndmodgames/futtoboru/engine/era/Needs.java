@@ -130,6 +130,7 @@ public final class Needs {
     /** every club's needs of one country on {@code day}, in club id order; pure reading of the world */
     static Map<Long, Map<String, Double>> clubNeeds(SaveGame game, String country, LocalDate day) {
         List<Club> clubs = new ArrayList<>();
+        Blocs.seatLeagues(game, country);
         for (Club c : game.getAllClubs()) {
             if (c != null && c.getId() != null && c.getCurrentLeague() != null && c.getCurrentLeague().getLevel() != null
                     && c.getCountry() != null && country.equals(c.getCountry().getDataId())) {

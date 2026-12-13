@@ -71,6 +71,7 @@ public final class GroundCallActions {
                 default -> "ground_call_why_off";
             }));
             why.setColor(UiTheme.color("text.secondary"));
+            why.setName(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.NOTE_PREFIX + b.getName()); // UXP-15b
             t.add(why).left().row();
         }
         return t;

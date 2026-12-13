@@ -502,15 +502,32 @@ public class MatchSimulator {
      * {@code head} null: the day's matches only.
      */
     public List<MatchOutcome> computeAll(MatchSimulator headSimulator, Prepared head, List<Prepared> prepared) {
+        return computeAll(headSimulator, head, prepared, null);
+    }
+
+    /**
+     * CT-01: as above; {@code done} (any thread, may be null) is told each outcome as its match finishes, for the
+     * Continue's progress. It only observes: the outcomes and their order are unchanged.
+     */
+    public List<MatchOutcome> computeAll(MatchSimulator headSimulator, Prepared head, List<Prepared> prepared,
+            java.util.function.BiConsumer<Prepared, MatchOutcome> done) {
         List<Supplier<MatchOutcome>> tasks = new ArrayList<>(prepared.size() + 1);
         if (head != null) {
             MatchSimulator sim = headSimulator != null ? headSimulator : this;
-            tasks.add(() -> sim.compute(head));
+            tasks.add(() -> told(done, head, sim.compute(head)));
         }
         for (Prepared p : prepared) {
-            tasks.add(() -> compute(p));
+            tasks.add(() -> told(done, p, compute(p)));
         }
         return run(tasks);
+    }
+
+    private static MatchOutcome told(java.util.function.BiConsumer<Prepared, MatchOutcome> done, Prepared p,
+            MatchOutcome outcome) {
+        if (done != null) {
+            done.accept(p, outcome);
+        }
+        return outcome;
     }
 
     /** The tasks' outcomes in order: on the pool (ECS engine, two or more tasks and threads), else on this thread. */

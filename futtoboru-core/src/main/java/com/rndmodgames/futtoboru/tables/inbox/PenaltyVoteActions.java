@@ -78,7 +78,9 @@ public final class PenaltyVoteActions {
                         }
                     }
                 });
-                buttons.add(b);
+                buttons.add(LetterNotes.choice(b, LanguageModLoader.getValue(
+                        c == Delegate.Choice.FOR ? "uxp15b_penalty_for" : "uxp15b_penalty_against"),
+                        UiTheme.size("text.wrap") / 2f)).left().top();
             }
             t.add(buttons).left().row();
         }

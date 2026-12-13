@@ -1,10 +1,13 @@
 package com.rndmodgames.futtoboru.ui;
 
 import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
 import com.badlogic.gdx.scenes.scene2d.InputListener;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.screens.SaveLoadingView;
 import com.rndmodgames.futtoboru.system.LoadProgress;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 
@@ -52,6 +55,57 @@ public final class LoadingOverlay extends VisTable {
         LoadingOverlay overlay = create(skin, titleKey, steps, then);
         stage.addActor(overlay);
         stage.setKeyboardFocus(overlay);
+    }
+
+    /**
+     * LOAD-H3: {@code steps} behind the loading view while the screen under it is held ({@link Futtoboru#holdScreen}):
+     * the screen is neither drawn nor acted and gets no input, so its database may be rebuilt off the render thread
+     * ({@link Futtoboru#newGameSteps(Long, boolean, String, boolean)}). The view is drawn first; each frame after the
+     * draw runs the steps a budget at a time (a background step only started or collected); when they are done the
+     * screen comes back and {@code then} runs on the same thread. {@code batch}: the held screen's batch (the view
+     * draws with it), or null. Without a window ({@code Gdx.gl} null: tests) everything runs at once.
+     */
+    public static void runHeld(Futtoboru game, Batch batch, String titleKey, LoadProgress steps, Runnable then) {
+        if (Gdx.gl == null || game == null) {
+            steps.runAll();
+            then.run();
+            return;
+        }
+        HeldBuild build = new HeldBuild(game, steps, then);
+        game.holdScreen(new SaveLoadingView(titleKey, steps, build::poll, batch));
+    }
+
+    /** LOAD-H3: a build behind a held screen; {@link #poll} runs after each drawn frame of the view */
+    private static final class HeldBuild {
+        private final Futtoboru game;
+        private final LoadProgress steps;
+        private final Runnable then;
+        private boolean over;
+
+        HeldBuild(Futtoboru game, LoadProgress steps, Runnable then) {
+            this.game = game;
+            this.steps = steps;
+            this.then = then;
+        }
+
+        void poll() {
+            if (over) {
+                return;
+            }
+            boolean finished;
+            try {
+                finished = steps.runFor(FRAME_BUDGET_NANOS);
+            } catch (RuntimeException | Error e) {
+                over = true;
+                game.releaseScreen(); // the crash screen, not a bar that never moves
+                throw e;
+            }
+            if (finished) {
+                over = true;
+                game.releaseScreen();
+                then.run();
+            }
+        }
     }
 
     /** the overlay itself, not yet on a stage (the layout test builds it on a headless stage) */

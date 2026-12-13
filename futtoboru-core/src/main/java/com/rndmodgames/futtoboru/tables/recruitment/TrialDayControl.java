@@ -76,6 +76,8 @@ public final class TrialDayControl {
         button.setDisabled(why != null);
         if (why != null) {
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, why);
+        } else {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "trialday_button_tip"); // HELP-CTX-03
         }
         button.addListener(new ChangeListener() {
             @Override

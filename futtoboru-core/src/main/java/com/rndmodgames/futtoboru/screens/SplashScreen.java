@@ -47,6 +47,11 @@ public class SplashScreen implements Screen {
     private LoadingPanel loadPanel;
 
     public SplashScreen(Game game) {
+        this(game, game instanceof Futtoboru ? ((Futtoboru) game).takeStartupLoad() : null);
+    }
+
+    /** LOAD-H1: the splash over {@code load} (null: nothing to load; tests give their own steps) */
+    SplashScreen(Game game, LoadProgress load) {
         this.game = game;
         this.stage = new UiStage(UiScale.newViewport());
         this.skin = ShellSkin.acquire();
@@ -65,7 +70,7 @@ public class SplashScreen implements Screen {
         mark.add(new WrapLabel(LanguageModLoader.getValue(MenuEra.forSave(com.rndmodgames.futtoboru.system.save.SaveSlots.latest()).caption()), skin.headingDimStyle))
                 .padTop(UiTheme.space("sm")).row();
         // FIX-LOADING: the database and the engine load behind the wordmark, a bar and the step now running
-        load = game instanceof Futtoboru ? ((Futtoboru) game).takeStartupLoad() : null;
+        this.load = load;
         if (load != null) {
             loadPanel = new LoadingPanel(skin, null, load, UiTheme.size("menu.column.w"));
             mark.add(loadPanel).padTop(UiTheme.space("lg"));
@@ -106,6 +111,15 @@ public class SplashScreen implements Screen {
         return alphaAt(t, ShellOptions.reducedMotion() || skin.motion(Motion.SCREEN_MAX) <= 0f);
     }
 
+    /** the bar of the load (null: nothing to load) */
+    LoadingPanel loadPanel() {
+        return loadPanel;
+    }
+
+    Stage stage() {
+        return stage;
+    }
+
     private boolean loaded() {
         return load == null || load.finished();
     }
@@ -138,7 +152,8 @@ public class SplashScreen implements Screen {
         stage.act(delta);
         stage.draw();
         if (!loaded()) {
-            // after the draw: the frame shows the bar, then a time budget of steps (render thread, never a worker)
+            // after the draw: the frame shows the bar, then a time budget of steps; LOAD-H1: the build steps run on
+            // their own thread, so this only starts or collects them (the engine step stays on the render thread)
             load.runFor(LoadingOverlay.FRAME_BUDGET_NANOS);
             return;
         }

@@ -28,7 +28,7 @@ class BorderlessFullscreenTest {
 
     @Test
     void borderlessAtTheDisplaySizeGivesAnExactDoubleAndTheMaximizedWindowDoesNot() {
-        assertEquals(2f, UiScale.autoScale(1f, 1f, 2560, 1440));
+        assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1440)); // RES-01: 1440p at 100% keeps 1x
         assertEquals(2f, UiScale.autoScale(1f, 1f, 3840, 2160));
         // the problem: a maximized window on 2560x1440 loses the taskbar and falls back to 1x
         assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1377));

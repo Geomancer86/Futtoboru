@@ -4,7 +4,10 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import com.rndmodgames.futtoboru.data.BidTalk;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.recruitment.Offer;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
@@ -16,6 +19,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -65,6 +69,16 @@ public final class OpenBid {
      * @param why     the line saying it, in period words
      */
     public record Answer(Outcome outcome, Integer counter, Integer fee, String why) {
+        /** the line as plain text (LINK-ALL-02: the builder may mark names in it; the letter keeps the marks) */
+        @Override
+        public String why() {
+            return LetterTokens.strip(why);
+        }
+
+        /** the line with its link marks, for {@link LetterTokens#set} */
+        public String marked() {
+            return why;
+        }
     }
 
     private OpenBid() {
@@ -158,6 +172,15 @@ public final class OpenBid {
             return new Answer(Outcome.GONE, null, null, LanguageModLoader.getValue("poach_counter_result_gone"));
         }
         String name = CandidateSources.name(man.getPerson());
+        // SIGN-E2E (D31): his move to another club is agreed and waits for its registration (the Council's consent):
+        // a second fee would be agreed and paid for the same man, and the later move found him gone
+        Registration agreed = Registrations.pendingOf(game, man.getId());
+        if (agreed != null && !buyer.getId().equals(agreed.getClub())) {
+            Club other = game.getClubById(agreed.getClub());
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.GONE, null, null,
+                    LanguageModLoader.format(KEY + "agreed_elsewhere", LetterTokens.player(man, name),
+                            other != null ? LetterTokens.club(other) : "?"))); // SIGN-FOLLOW: links
+        }
         AskingPrice.Ask ask = AskingPrice.answer(game, seller, man, now);
         if (ask.pence() == null) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.NO_FEE, null, null, ask.why()));
@@ -174,7 +197,7 @@ public final class OpenBid {
         }
         if (!Poaching.canLose(seller, man) && !Shortlists.isHuman(game, seller)) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null,
-                    LanguageModLoader.format(KEY + "cannot_spare", seller.getName())));
+                    LanguageModLoader.format(KEY + "cannot_spare", LetterTokens.club(seller))));
         }
         if (TransferFees.overCap(buyer, seller, offerPence, day)) {
             String cap = TransferFees.capLine(day);
@@ -185,15 +208,17 @@ public final class OpenBid {
         int offered = TransferMoney.shillings(seller, buyer, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));
         if (!Poaching.canPay(game, buyer, offered, day) || !TransferFees.affords(buyer, offered * 12, offerPence)) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.CANNOT_PAY, null, null,
-                    LanguageModLoader.format(KEY + "cannot_pay", name)));
+                    LanguageModLoader.format(KEY + "cannot_pay", LetterTokens.player(man, name))));
         }
         // GP-09b: the chairman holds the purse; a bid far past it is not made (an accepted counter is settled the same way)
         GameData budgetData = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
         if (TransferBudget.verdict(game, buyer, Shortlists.pounds(offerPence), budgetData) == TransferBudget.Verdict.REFUSE) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.OVER_BUDGET, null, null,
-                    LanguageModLoader.format(KEY + "over_budget", buyer.getName(), name)));
+                    LanguageModLoader.format(KEY + "over_budget", LetterTokens.club(buyer), LetterTokens.player(man, name))));
         }
         String money = TransferMoney.sellerText(buyer, seller, offerPence, day);
+        String sellerT = LetterTokens.club(seller); // LINK-ALL-02
+        String manT = LetterTokens.player(man, name);
         int[] counter = new int[1];
         Outcome o;
         if (counterPence != null) {
@@ -203,16 +228,88 @@ public final class OpenBid {
         }
         Answer a;
         if (o == Outcome.ACCEPTED) {
-            complete(game, buyer, seller, man, offered * 12, offerPence, now);
-            a = new Answer(o, null, offerPence, LanguageModLoader.format(KEY + "accepted", seller.getName(), name, money));
+            // SIGN-FIX decision 7: the fee is agreed, nothing moves yet: his personal terms follow (no silent 1.15x wage)
+            BidTalks.agree(game, buyer, man, offerPence, now);
+            a = new Answer(o, null, offerPence, LanguageModLoader.format("signfix_fee_agreed", sellerT, manT, money,
+                    GameFormat.mediumDate(day.plusDays(BidTalks.TERMS_DAYS))));
         } else if (o == Outcome.COUNTER) {
-            a = new Answer(o, counter[0], null, LanguageModLoader.format(KEY + "counter", seller.getName(), name, money,
+            a = new Answer(o, counter[0], null, LanguageModLoader.format(KEY + "counter", sellerT, manT, money,
                     TransferMoney.sellerText(buyer, seller, counter[0], day)));
         } else {
             a = new Answer(o, null, null, LanguageModLoader.format(
-                    counterPence != null ? KEY + "refused_after_counter" : KEY + "refused", seller.getName(), name, money));
+                    counterPence != null ? KEY + "refused_after_counter" : KEY + "refused", sellerT, manT, money));
         }
         return reply(game, buyer, seller, man, now, name, a);
+    }
+
+    // ------------------------------------------------------------------------------------------------ the terms
+
+    /** his answer to the terms: {@code status} is {@link Offer#ACCEPTED}, {@link Offer#ASKED} or {@link Offer#REFUSED} */
+    public record TermsAnswer(String status, Integer askedPence, String why, boolean closed) {
+    }
+
+    /**
+     * SIGN-FIX decision 7: the terms after an agreed fee. {@code terms} (a paid offer: the wage, summer pay, signing-on)
+     * go to the man by {@link Signings#decide}, the logic every free signing and every AI club's bid answer by. He
+     * accepts: the fee is paid, the registration made and he moves. He asks for more: the talk stays open with his
+     * figure. He refuses: the fee agreement ends and nothing is paid. A wage the club cannot carry is not put at all.
+     */
+    public static TermsAnswer terms(SaveGame game, Club buyer, Player man, Offer terms, LocalDateTime now,
+            RandomSource root) {
+        BidTalk talk = BidTalks.agreed(game, buyer, man);
+        Club seller = man != null && man.getPerson() != null && game != null
+                ? game.getClubById(man.getPerson().getCurrentClubId()) : null;
+        if (talk == null || seller == null || seller.getContractForPlayer(man.getId()) == null
+                || !seller.getPlayers().contains(man)) {
+            return new TermsAnswer(Offer.REFUSED, null, LanguageModLoader.getValue("poach_counter_result_gone"), true);
+        }
+        LocalDate day = now.toLocalDate();
+        String name = CandidateSources.name(man.getPerson());
+        terms.setKind(Offer.PROFESSIONAL);
+        terms.setClub(buyer.getId());
+        terms.setPlayer(man.getId());
+        terms.setRound(talk.getRound() + 1);
+        java.math.BigDecimal weekly = Shortlists.pounds(terms.getWeeklyPence());
+        if (com.rndmodgames.futtoboru.engine.contracts.WageCap.over(weekly, Signings.wageCap(game, buyer, day))) {
+            return new TermsAnswer(Offer.REFUSED, null, LanguageModLoader.getValue("signing_result_over_cap"), false);
+        }
+        int shillings = Math.max(1, terms.getWeeklyPence() / 12);
+        if (!Poaching.canPay(game, buyer, shillings, day)
+                || !TransferFees.affords(buyer, terms.getWeeklyPence(), talk.getFee())) {
+            return new TermsAnswer(Offer.REFUSED, null,
+                    LanguageModLoader.format(KEY + "cannot_pay", LetterTokens.player(man, name)), false);
+        }
+        Signings.Answer a = Signings.decide(game, buyer, terms, man, day, root);
+        if (Offer.REFUSED.equals(a.status()) && Signings.REASON_SIGNING_ON.equals(a.reason())
+                && a.signingOnWantedPence() != null) {
+            terms.setSigningOnPence(TransferTerms.clamp(buyer, day, a.signingOnWantedPence())); // the sum he names
+            a = Signings.decide(game, buyer, terms, man, day, root);
+        }
+        talk.setRound(terms.getRound());
+        if (Offer.ACCEPTED.equals(a.status())) {
+            complete(game, buyer, seller, man, terms.getWeeklyPence(), talk.getFee(), now);
+            Shortlists.pay(buyer, Shortlists.pounds(terms.getSigningOnPence()), now,
+                    com.rndmodgames.futtoboru.data.ClubExpenses::setAdministrativeExpenses);
+            talk.setDone(true);
+            talk.setTermsAnswer(LanguageModLoader.format("signfix_terms_done", name, Signings.terms(terms)));
+            Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME, LanguageModLoader.format("signfix_title_done", name),
+                    talk.getTermsAnswer(), man, seller);
+            return new TermsAnswer(Offer.ACCEPTED, null, talk.getTermsAnswer(), true);
+        }
+        if (Offer.ASKED.equals(a.status())) {
+            talk.setAskedPence(a.askedPence());
+            talk.setWagePence(a.askedPence());
+            talk.setTermsAnswer(LanguageModLoader.format("signing_answer_asked_body", name,
+                    Signings.money(a.askedPence()), Signings.terms(terms)));
+            return new TermsAnswer(Offer.ASKED, a.askedPence(), talk.getTermsAnswer(), false);
+        }
+        terms.setReason(a.reason());
+        String why = LanguageModLoader.format("signing_answer_refused_body", name, Signings.reasonText(terms));
+        talk.setTermsAnswer(why);
+        game.getBidTalks().remove(talk); // he will not come: the fee agreement ends, no money moved
+        Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME, LanguageModLoader.format("signfix_title_refused", name),
+                why, man, seller);
+        return new TermsAnswer(Offer.REFUSED, null, why, true);
     }
 
     /** the letter to the buyer (when it is the player's club), and the answer back */
@@ -221,7 +318,7 @@ public final class OpenBid {
         if (Shortlists.isHuman(game, buyer)) {
             Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME,
                     LanguageModLoader.format(KEY + "title_" + a.outcome().name().toLowerCase(java.util.Locale.ROOT), name),
-                    a.why(), man, seller);
+                    a.marked(), man, seller);
         }
         return a;
     }
@@ -248,7 +345,7 @@ public final class OpenBid {
         a.setStatus(Approach.LEFT);
         a.setReleased(true);
         int season = CandidatePools.poolSeason(game, today);
-        boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today, true) != null;
+        boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today, true, buyer) != null;
         Registration r = new Registration(p.getId(), buyer.getId(), season, now);
         r.setProfessional(true);
         r.setFromClub(seller.getId());

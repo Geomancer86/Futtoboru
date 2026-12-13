@@ -1,0 +1,1 @@
+# HELP-CTX-02: column headers on the covered screens without a tooltip yet (File:label_key). May only shrink.

@@ -96,6 +96,32 @@ public final class GroundHistory {
         return found != null ? found : base;
     }
 
+    /** ENGREV-13/21: who held the ground and what it was worth from a season on; a null field is not stated. */
+    public record Tenure(int from, Boolean owned, java.math.BigDecimal annualRent, java.math.BigDecimal value,
+            java.math.BigDecimal landValue) { }
+
+    /**
+     * ENGREV-13/21: the tenure of the ground in the season starting in {@code seasonStartYear}: the latest
+     * {@code tenureHistory} step on or before it, or null when the record has none that early (the record's own
+     * single {@code ownedByClub}, {@code annualRent}, {@code value} and {@code landValue} then stand, as before).
+     */
+    public static Tenure tenureFor(DataRecord ground, int seasonStartYear) {
+        JsonValue t = ground == null ? null : ground.raw("tenureHistory");
+        Tenure found = null;
+        for (JsonValue s = t != null && t.isArray() ? t.child : null; s != null; s = s.next) {
+            int from = s.getInt("from", Integer.MAX_VALUE);
+            if (from <= seasonStartYear && (found == null || from >= found.from())) {
+                found = new Tenure(from, s.has("owned") ? s.getBoolean("owned") : null, num(s, "annualRent"),
+                        num(s, "value"), num(s, "landValue"));
+            }
+        }
+        return found;
+    }
+
+    private static java.math.BigDecimal num(JsonValue s, String key) {
+        return s.has(key) ? java.math.BigDecimal.valueOf(s.getDouble(key)) : null;
+    }
+
     /** @return the capacity of a ground record for the season starting in {@code seasonStartYear} */
     public static Integer capacityFor(DataRecord ground, int seasonStartYear) {
         return of(ground).capacityFor(seasonStartYear, ground.integer("capacity"));

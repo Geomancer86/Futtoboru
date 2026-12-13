@@ -22,14 +22,14 @@ import com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /**
- * MGR-03 (D73), headless at 1280x720 and 960x540: the top bar's owner line names his post by his club's rung today
+ * MGR-03 (D73), headless at 1280x720 and 1920x1080: the top bar's owner line names his post by his club's rung today
  * (and follows the date to a later rung), and the job board lists Wolves' top post as "Secretary-manager". Fits, no
  * error.
  */
 @Tag("slow")
 class RoleTitleLayoutTest extends SaveScreenHarness {
 
-    private static final int[][] TITLE_SIZES = { { 1280, 720 }, { 960, 540 } };
+    private static final int[][] TITLE_SIZES = { { 1280, 720 }, { 1920, 1080 } };
 
     private static String fullName() {
         com.rndmodgames.futtoboru.data.Person p = application.getSession().getGame().getOwner();

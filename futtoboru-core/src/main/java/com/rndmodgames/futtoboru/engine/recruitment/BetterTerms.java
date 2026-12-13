@@ -10,6 +10,7 @@ import java.util.Comparator;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
@@ -124,7 +125,7 @@ public final class BetterTerms {
             Signings.post(game, club, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
                     LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                            CandidateSources.name(p.getPerson()), Signings.money(club.getId(), weeklyPence),
+                            LetterTokens.player(p, CandidateSources.name(p.getPerson())), Signings.money(club.getId(), weeklyPence),
                             com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {

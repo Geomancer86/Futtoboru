@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.team;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -88,10 +89,15 @@ public final class PushingForPlace {
 
     /** A digest line: "Name: word and stars - why". */
     public static String line(Push push) {
+        return LetterTokens.strip(lineMarked(push));
+    }
+
+    /** LINK-ALL-03: the line with the man's name marked for the digest letter */
+    public static String lineMarked(Push push) {
         Person per = push.player().getPerson();
         String name = per != null ? ((per.getName() != null ? per.getName() : "") + " "
                 + (per.getLastname() != null ? per.getLastname() : "")).trim() : "";
-        return LanguageModLoader.format("push_line", name,
+        return LanguageModLoader.format("push_line", LetterTokens.player(push.player(), name),
                 PerceptionStars.withText(push.word(), push.stars()), why(push));
     }
 

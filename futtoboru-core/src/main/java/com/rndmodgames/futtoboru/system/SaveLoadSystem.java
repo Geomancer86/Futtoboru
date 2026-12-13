@@ -430,7 +430,7 @@ public class SaveLoadSystem {
         return new PendingLoad(file, parsed, name);
     }
 
-    /** PT1-13b: the second part of {@link #loadGame}, on the render thread: the database rebuilt, the game built. */
+    /** PT1-13b: the second part of {@link #loadGame}: the database rebuilt, the game built (LOAD-H1: on the load worker). */
     public static LoadResult finishLoad(PendingLoad pending) {
         File file = pending.file;
         LoadResult result = SaveCodec.build(pending.parsed);
@@ -506,6 +506,7 @@ public class SaveLoadSystem {
                 .withRpgPicks("custom".equals(headerWorld(root, "difficulty")) ? headerWorld(root, "rpgPicks") : null)
                 .withSandboxTag(headerSandboxTag(root))
                 .withFinished(headerFinished(root))
+                .withRole(s != null ? s.getString("role", null) : null)
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 

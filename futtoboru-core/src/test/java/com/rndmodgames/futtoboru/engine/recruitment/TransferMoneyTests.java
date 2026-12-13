@@ -111,11 +111,16 @@ class TransferMoneyTests extends BaseTest {
         assertFalse(a.feeOwing());
         BigDecimal original = new BigDecimal("11450.00"); // £1,000 offered in the buyer's money, at its book rate
         BigDecimal received = original.multiply(rate.setScale(8, RoundingMode.HALF_UP)).setScale(2, RoundingMode.HALF_UP);
-        same(new BigDecimal("1000000").subtract(original).subtract(retainingBooks(boca, OCT_1965)).subtract(
+        // FIX-1211a (D80, re-pin): the buyer registers him by its own country's rules: Argentina has no FA Council
+        // retaining fee, so none is booked on either side (it was England's, read by a Boca club)
+        BigDecimal retaining = BookMoney.toBooks(boca, Shortlists.pounds(
+                Registrations.retainingFeePence(Registrations.countryOf(boca), OCT_1965)));
+        assertEquals(0, retaining.signum());
+        same(new BigDecimal("1000000").subtract(original).subtract(retaining).subtract(
                 BookMoney.toBooks(boca, Shortlists.pounds(TransferTerms.sharePence(boca, OCT_1965, 1000 * 240)))),
                 boca.getClubBalance(), "the buyer books the fee in pesos");
-        same(new BigDecimal("100000").add(received).add(Shortlists.pounds(Registrations.retainingFeePence(OCT_1965))),
-                everton.getClubBalance(), "the seller receives it in pounds at the day's rate");
+        same(new BigDecimal("100000").add(received), everton.getClubBalance(),
+                "the seller receives it in pounds at the day's rate");
         assertEquals("argentina", a.getToCountry());
         assertNull(a.getFromCountry(), "an English club of the test has no country object");
         assertEquals("ars-mn", a.getFeeCurrency());

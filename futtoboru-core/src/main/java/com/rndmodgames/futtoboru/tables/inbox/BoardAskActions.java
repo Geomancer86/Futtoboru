@@ -8,8 +8,10 @@ import com.rndmodgames.futtoboru.data.BoardBook;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.club.BoardAsks;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -54,8 +56,16 @@ public final class BoardAskActions {
                     }
                 }
             });
-            t.add(b);
+            t.add(LetterNotes.choice(b, consequence(game, club, answer))).top().padRight(UiTheme.space("xs"));
         }
         return t;
+    }
+
+    /** UXP-15: what this answer does to the board's confidence, from the call the button makes */
+    static String consequence(SaveGame game, Club club, String answer) {
+        BoardBook b = club.getBoard();
+        int delta = b == null ? 0 : BoardAsks.confidenceDelta(DatabaseLoader.getInstance().getGameData(),
+                b.getChairmanTrait(), answer, CommitteeManager.footballYear(game.getGameDate()));
+        return LanguageModLoader.getValue(delta > 0 ? "uxp15_ask_up" : delta < 0 ? "uxp15_ask_down" : "uxp15_ask_flat");
     }
 }

@@ -9,14 +9,14 @@ import org.junit.jupiter.api.Test;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 /**
- * FIX-FITPANE (D31): the eight most used screens on the v0.6.1 autumn save, in the real game screen at 960x540 (a
+ * FIX-FITPANE (D31): the eight most used screens on the v0.6.1 autumn save, in the real game screen at 1280x720 (smoke), 1920x1080 and 2560x1440 (a
  * 1920x1080 window at 200%) and 1280x720: nothing past the window, nothing clipped by the content panel's fit pane or a
  * list pane (the harness's pane check), every button listens, no error. Every failing screen is listed in one failure.
  */
 @Tag("slow")
 class FitPaneScreensLayoutTest extends SaveScreenHarness {
 
-    private static final int[][] FIT_SIZES = { { 960, 540 }, { 1280, 720 } };
+    private static final int[][] FIT_SIZES = { { 1280, 720 }, { 1920, 1080 }, { 2560, 1440 } };
     private static final GameScreenId[] SCREENS = { GameScreenId.HOME, GameScreenId.MAIN_SQUAD, GameScreenId.SCHEDULE,
             GameScreenId.FINANCES, GameScreenId.CANDIDATES, GameScreenId.JOB_BOARD, GameScreenId.COMMITTEE,
             GameScreenId.TRAINING };

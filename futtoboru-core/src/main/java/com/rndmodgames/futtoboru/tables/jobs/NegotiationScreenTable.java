@@ -56,6 +56,7 @@ public class NegotiationScreenTable extends VisTable {
     public NegotiationScreenTable(Game parent) {
         super(true);
 
+        setName(TABLE_NAME);
         this.game = parent;
         this.currentGame = ((Futtoboru)game).getSession().getGame();
         this.jobManager = ((Futtoboru)game).getJobManager();
@@ -111,6 +112,11 @@ public class NegotiationScreenTable extends VisTable {
             card.add(Cards.tinted(post, "text.secondary")).colspan(2).left().padBottom(UiTheme.space("xs")).row();
         }
 
+        if (club != null && menuManager != null) { // UXP-28: the other side of the table is a link
+            Cards.fact(card, LanguageModLoader.getValue("uxp28_job_club"),
+                    com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, club, club.getName()));
+        }
+
         // Current offer
         Cards.section(card, LanguageModLoader.getValue("jobs_current_offer"), 2);
         Cards.fact(card, LanguageModLoader.getValue("jobs_salary"),
@@ -128,6 +134,7 @@ public class NegotiationScreenTable extends VisTable {
             card.add(Cards.tinted(LanguageModLoader.format("jobs_new_salary_in", Money.SYMBOL), "text.secondary")).left()
                     .padRight(UiTheme.space("sm"));
             salaryField = new VisTextField(NegotiationInput.salaryText(currentOffer.getSalary()));
+            salaryField.setName(SALARY_NAME);
             card.add(salaryField).left().width(UiTheme.size("col.wide"));
             card.row();
             card.add(Cards.tinted(LanguageModLoader.getValue("jobs_new_contract_length"), "text.secondary")).left()
@@ -139,7 +146,28 @@ public class NegotiationScreenTable extends VisTable {
             problemLabel.setWrap(true);
             card.add(problemLabel).colspan(2).left().growX();
             card.row();
-            buttonsTable.add(button("jobs_submit_counter_offer", UiTheme.style("button.primary"),this::submit));
+            // UXP-28: the two views and the note under the primary, from the rule the button runs
+            Cards.section(card, LanguageModLoader.getValue("uxp28_job_views"), 2);
+            clubView = new WrapLabel("");
+            clubView.setName(CLUB_VIEW_NAME);
+            ownView = new WrapLabel("");
+            ownView.setName(OWN_VIEW_NAME);
+            Cards.fact(card, LanguageModLoader.getValue("uxp28_job_club_view"), clubView);
+            Cards.fact(card, LanguageModLoader.getValue("uxp28_job_own_view"), ownView);
+            noteLabel = Cards.prose("", "text.primary");
+            noteLabel.setName(NOTE_NAME);
+            card.add(noteLabel).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest())
+                    .padTop(UiTheme.space("xs")).row();
+            this.opening = jobOpening;
+            salaryField.setTextFieldListener((f, c) -> refreshViews());
+            contractLengthField.setTextFieldListener((f, c) -> refreshViews());
+            refreshViews();
+            VisTextButton walk = button("uxp28_job_walk", null, this::walkAway);
+            walk.setName(WALK_NAME);
+            buttonsTable.add(walk);
+            VisTextButton primary = button("uxp28_job_offer", UiTheme.style("button.primary"), this::submit);
+            primary.setName(PRIMARY_NAME);
+            buttonsTable.add(primary);
         } else {
             card.add(Cards.prose(LanguageModLoader.getValue("jobs_no_more_rounds"), "text.secondary")).colspan(2).left()
                     .width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
@@ -148,6 +176,44 @@ public class NegotiationScreenTable extends VisTable {
 
         this.add(card).top().left().width(UiTheme.size("panel.list")).pad(UiTheme.space("sm"));
     }
+    /** UXP-28: actor names (tests) */
+    public static final String PRIMARY_NAME = "negotiation-primary";
+    public static final String NOTE_NAME = "negotiation-note";
+    public static final String CLUB_VIEW_NAME = "negotiation-club-view";
+    public static final String OWN_VIEW_NAME = "negotiation-own-view";
+    public static final String SALARY_NAME = "negotiation-salary";
+    public static final String TABLE_NAME = "negotiation-table";
+    public static final String WALK_NAME = "negotiation-walk";
+
+    private VisLabel clubView;
+    private VisLabel ownView;
+    private VisLabel noteLabel;
+    private JobOpening opening;
+
+    /** UXP-28: redraws the views and the note from the fields (an unreadable field says so in the note). */
+    public void refreshViews() {
+        BigDecimal salary = NegotiationInput.parseSalary(salaryField.getText());
+        Integer months = NegotiationInput.parseContractMonths(contractLengthField.getText());
+        if (salary == null || months == null) {
+            clubView.setText("");
+            ownView.setText("");
+            noteLabel.setText(LanguageModLoader.getValue("uxp28_job_note_unreadable"));
+            return;
+        }
+        BigDecimal advertised = JobManager.advertisedSalary(opening, currentOffer);
+        clubView.setText(NegotiationNote.clubView(advertised, salary));
+        ownView.setText(NegotiationNote.ownView(advertised, salary));
+        noteLabel.setText(NegotiationNote.note(opening, currentOffer, salary, months));
+    }
+
+    /** UXP-28: walks away from the post: the offer is declined, as on the offers page. */
+    private void walkAway() {
+        if (jobManager != null && currentOffer != null) {
+            jobManager.rejectOffer(currentOffer);
+        }
+        backToOffers();
+    }
+
     /** Reads the fields; a counter-offer goes to the club, whose answer is shown on the offers screen. */
     private void submit() {
         if (jobManager == null || currentOffer == null) {

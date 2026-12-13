@@ -125,8 +125,34 @@ public final class UiTooltips {
         return out.toString();
     }
 
-    /** A header label from {@code labelKey} with the tooltip {@code tipKey} (may be null). */
+    /**
+     * A header label from {@code labelKey} with the tooltip {@code tipKey}; a null {@code tipKey} falls back to the
+     * convention key {@code "tip_" + labelKey} when the language files have it (HELP-CTX-02).
+     */
     public static VisLabel header(String labelKey, String tipKey) {
-        return tip(new WrapLabel(LanguageModLoader.getValue(labelKey)), tipKey);
+        return tip(new WrapLabel(LanguageModLoader.getValue(labelKey)), tipKey != null ? tipKey : conventionTip(labelKey));
+    }
+
+    /** HELP-CTX-02: the convention tooltip key of a column label ({@code tip_<labelKey>}), null when there is none. */
+    public static String conventionTip(String labelKey) {
+        String key = "tip_" + labelKey;
+        return LanguageModLoader.hasValue(key) ? key : null;
+    }
+
+    /** HELP-CTX-02: replaces the tooltip of {@code target} with {@code tipKey}'s text (a state that changes). */
+    public static <T extends Actor> T retip(T target, String tipKey) {
+        if (target != null) {
+            Tooltip.removeTooltip(target);
+            tip(target, tipKey);
+        }
+        return target;
+    }
+
+    /**
+     * HELP-CTX-02: a button's tooltip says why it is greyed and what to do ({@code offKey}) while it is disabled, and
+     * what it does ({@code onKey}, may be null) while it is not. Call again when the state changes.
+     */
+    public static <T extends com.kotcrab.vis.ui.widget.VisTextButton> T whyOff(T button, String offKey, String onKey) {
+        return retip(button, button.isDisabled() ? offKey : onKey);
     }
 }

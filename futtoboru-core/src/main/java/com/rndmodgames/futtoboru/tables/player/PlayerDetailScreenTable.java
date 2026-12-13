@@ -118,60 +118,89 @@ public class PlayerDetailScreenTable extends VisTable {
         // U-20: the player's name is in the header card (the big centred name above it said it twice)
         playerNameLabel.setText(player.getPerson().getName() + " " + player.getPerson().getLastname());
 
-        // F-17: header, season block and match log; U-20: each section a card, left-aligned in one column
+        // UXP-03: 1080p and up lay the page out in columns (they stack at 1280): the header with its one primary action,
+        // the staff's opinion beside the signing talks (another club's man or a free man), the season beside the career,
+        // the facts beside the contract, then the attributes four across
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        boolean own = save == null || com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer);
+        final Player shown = currentPlayer;
+        signingCard = null;
+        if (!own) {
+            VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.SigningView.view(save, save.getCurrentClub(), shown,
+                    save.getGameDate(), futtoboru.random(), () -> updateDynamicComponents(shown), menuManager); // SIGN-UX-01
+            if (bid != null) {
+                signingCard = Cards.wrap(bid);
+                signingCard.setName(SIGNING_CARD);
+            }
+        }
         target = contentTable;
-        buildHeaderSection();
+        buildHeaderSection(own);
         contentTable.row();
         contentTable.add(compareButton(player)).left().row(); // CMP-UI-01
+        if (!own) {
+            // R-04: another club's man is seen only through our observers (words or ranges)
+            VisTable opinion = new VisTable(true);
+            opinion.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.card(futtoboru.getSession(),
+                    shown.getPerson().getName() + " " + shown.getPerson().getLastname(), shown,
+                    com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, shown, futtoboru.random()),
+                    () -> updateDynamicComponents(shown))).left().top().growX().pad(UiTheme.space("xs"));
+            VisTable talks = new VisTable(true);
+            // WHYNOT (2026-12-03 playtest): say quickly whether the club may sign him, and if not why (read-only)
+            talks.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
+            if (signingCard != null) {
+                talks.row();
+                talks.add(signingCard).left().top().growX().pad(UiTheme.space("xs")); // GP-01b: the bid / signing view
+            }
+            contentTable.add(new com.rndmodgames.futtoboru.ui.SideBySide(opinion, talks, 0f, 0f, false)).left().top().growX();
+            contentTable.row();
+        }
+        VisTable seasonCol = new VisTable(true);
+        VisTable careerCol = new VisTable(true);
+        target = seasonCol;
         buildSeasonSection();
-        contentTable.row();
+        target = careerCol;
         buildCareerSection();
+        target = contentTable;
+        com.rndmodgames.futtoboru.ui.SideBySide seasonCareer = new com.rndmodgames.futtoboru.ui.SideBySide(seasonCol, careerCol, 0f, 0f, false);
+        if (save != null && PlayerFormCard.fits()) {
+            // RES-04c: 2560x1440 has room for a third column: his form, season and moves as our staff see him
+            // (the column takes the width the page's cards leave, so the strip right of them is not empty)
+            VisTable row = new VisTable();
+            row.top().left();
+            row.add(seasonCareer).left().top();
+            row.add(PlayerFormCard.card(menuManager, save, squadOf(shown), shown,
+                    PerceivedMarks.of(save, shown, futtoboru.random()), save.getGameDate().toLocalDate()))
+                    .left().top().growX().minWidth(UiTheme.size("col.club") + UiTheme.size("col.wide") * 0.8f)
+                    .padLeft(UiTheme.space("xs"));
+            contentTable.add(row).left().top().growX();
+        } else {
+            contentTable.add(seasonCareer).left().top().growX();
+        }
         contentTable.row();
 
-        // details: the facts, then the contract and languages under them (TEST-01: side by side they ran 190 px
-        // past a 1280x720 window)
-        VisTable details = new VisTable(true);
-        target = details;
+        // details: the facts beside the contract and languages (TEST-01: they ran 190 px past a 1280x720 window, so
+        // SideBySide stacks them when the panel is narrow)
+        VisTable facts = new VisTable(true);
+        target = facts;
         buildInfoSection();
-        details.row();
         VisTable side = new VisTable(true);
         target = side;
         buildContractSection();
         side.row();
         buildLanguagesSection();
-        details.add(side).left().top().growX();
         target = contentTable;
-        contentTable.add(details).left().top();
+        contentTable.add(new com.rndmodgames.futtoboru.ui.SideBySide(facts, side, 0f, 0f, false)).left().top().growX();
         contentTable.row();
 
         // Modifiers & Bonuses Section (v2.0 - 3d6 system)
         buildModifiersSection();
         contentTable.row();
-
-        // R-04: another club's man is seen only through our observers (words or ranges); ours are fully known
-        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
-        if (save != null && !com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer)) {
-            Player shown = currentPlayer;
-            contentTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.card(futtoboru.getSession(),
-                    shown.getPerson().getName() + " " + shown.getPerson().getLastname(), shown,
-                    com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, shown, futtoboru.random()),
-                    () -> updateDynamicComponents(shown))).left().pad(UiTheme.space("xs"));
-            // WHYNOT (2026-12-03 playtest): say quickly whether the club may sign him, and if not why (read-only)
-            contentTable.row();
-            contentTable.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
-            // GP-01b: the bid form: offer a fee for any registered man of another club
-            VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.BidForm.form(save, save.getCurrentClub(), shown,
-                    save.getGameDate(), () -> updateDynamicComponents(shown));
-            if (bid != null) {
-                contentTable.row();
-                contentTable.add(Cards.wrap(bid)).left().top().growX().pad(UiTheme.space("xs"));
-            }
+        if (!own) {
             return;
         }
 
-        // the attributes: two groups a row (technical, physical / mental, goalkeeping)
-        // FIX-PLAYERPAGE-960: each pair is a SideBySide, so at 960x540 (a ~738 px pane) the second card of a pair
-        // drops under the first instead of the page asking for 858 px
+        // the attributes of our own man, four cards across; each pair is a SideBySide, so a narrow panel drops the
+        // second card of a pair (and the second pair) under the first (FIX-PLAYERPAGE-960)
         VisTable technical = new VisTable(true);
         VisTable physical = new VisTable(true);
         VisTable mental = new VisTable(true);
@@ -184,12 +213,59 @@ public class PlayerDetailScreenTable extends VisTable {
         buildMentalAttributesSection();
         target = goalkeeping;
         buildGoalkeeperAttributesSection();
-        VisTable attributes = new VisTable(true);
-        attributes.add(new com.rndmodgames.futtoboru.ui.SideBySide(technical, physical, 0f, 0f, false)).left().top().growX();
-        attributes.row();
-        attributes.add(new com.rndmodgames.futtoboru.ui.SideBySide(mental, goalkeeping, 0f, 0f, false)).left().top().growX();
         target = contentTable;
-        contentTable.add(attributes).left().top();
+        contentTable.add(new com.rndmodgames.futtoboru.ui.SideBySide(
+                new com.rndmodgames.futtoboru.ui.SideBySide(technical, physical, 0f, 0f, false),
+                new com.rndmodgames.futtoboru.ui.SideBySide(mental, goalkeeping, 0f, 0f, false), 0f, 0f, false))
+                .left().top().growX();
+    }
+
+    /** UXP-03: names of the page's primary action and of the signing card it scrolls to (headless tests) */
+    public static final String PRIMARY = "player-primary";
+    public static final String SIGNING_CARD = "player-signing";
+    private VisTable signingCard;
+
+    /**
+     * UXP-03: the one obvious action: our own man, "Pick the side" (the team sheet, where his role is set); another
+     * club's man or a free man, "Sign him", which brings the signing view (its Target step) into view.
+     */
+    private VisTextButton primaryAction(boolean own) {
+        VisTextButton button = new VisTextButton(own ? LanguageModLoader.getValue("uxp_player_pick_side") : LanguageModLoader.getValue("uxp_player_sign"),
+                UiTheme.style("button.primary"));
+        button.setName(PRIMARY);
+        if (own) {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "tip_uxp_player_pick_side");
+            button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (menuManager != null) {
+                        menuManager.openTeamSheet();
+                    }
+                }
+            });
+            return button;
+        }
+        final VisTable card = signingCard;
+        if (card == null) {
+            button.setDisabled(true); // not ours to sign for: the card beside the opinion says why
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "tip_uxp_player_sign_off");
+            return button;
+        }
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "tip_uxp_player_sign");
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                scrollTo(card);
+            }
+        });
+        return button;
+    }
+
+    /** UXP-03: scrolls the page so that {@code card} is in view */
+    private void scrollTo(com.badlogic.gdx.scenes.scene2d.Actor card) {
+        scrollPane.layout();
+        com.badlogic.gdx.math.Vector2 at = card.localToAscendantCoordinates(contentTable, new com.badlogic.gdx.math.Vector2(0, 0));
+        scrollPane.scrollTo(at.x, at.y, card.getWidth(), card.getHeight(), false, true);
     }
 
     /** U-20: where the section builders put their card (the content, or a row of cards inside it) */
@@ -214,7 +290,7 @@ public class PlayerDetailScreenTable extends VisTable {
             line.setColor(UiTheme.color("state.negative"));
         } else {
             String era = day == null ? null
-                    : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNoProfessional(day);
+                    : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNoProfessional(mine, day);
             line = new WrapLabel(era != null ? LanguageModLoader.getValue(era)
                     : LanguageModLoader.getValue("signing_why_may_offer"));
             line.setColor(UiTheme.color("text.secondary"));
@@ -222,6 +298,15 @@ public class PlayerDetailScreenTable extends VisTable {
         line.setWrap(true);
         line.setName("whynot-offer");
         card.add(line).left().top().width(UiTheme.size("col.wide"));
+        String pending = com.rndmodgames.futtoboru.engine.recruitment.BidTalks.pendingLine(save, mine, man); // SIGN-FIX-03
+        if (pending != null) {
+            card.row();
+            VisLabel pl = new WrapLabel(pending);
+            pl.setWrap(true);
+            pl.setName("pending-answer");
+            pl.setColor(UiTheme.color("accent"));
+            card.add(pl).left().top().width(UiTheme.size("col.wide"));
+        }
         return Cards.wrap(card);
     }
 
@@ -281,14 +366,14 @@ public class PlayerDetailScreenTable extends VisTable {
         
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_current_club"))).left().width(UiTheme.size("col.label"));
         String clubName = LanguageModLoader.getValue("not_available");
+        com.rndmodgames.futtoboru.data.Club infoClub = null;
         if (currentPlayer.getPerson().getCurrentClubId() != null) {
-            com.rndmodgames.futtoboru.data.Club club = futtoboru.getSession().getGame().getClubById(
-                currentPlayer.getPerson().getCurrentClubId());
-            if (club != null) {
-                clubName = club.getName();
+            infoClub = futtoboru.getSession().getGame().getClubById(currentPlayer.getPerson().getCurrentClubId());
+            if (infoClub != null) {
+                clubName = infoClub.getName();
             }
         }
-        infoTable.add(new WrapLabel(clubName)).left();
+        infoTable.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, infoClub, clubName)).left(); // UXP-03
         infoTable.row();
         // AGE-01: a man who has retired says in which season
         String retired = PlayerDetailData.retiredSeasonText(currentPlayer);
@@ -302,6 +387,14 @@ public class PlayerDetailScreenTable extends VisTable {
         if (!caps.isEmpty()) {
             infoTable.add(Cards.dim(LanguageModLoader.getValue("nat09_label"))).left().width(UiTheme.size("col.label"));
             infoTable.add(new WrapLabel(String.join("\n", caps))).left().growX();
+            infoTable.row();
+        }
+        // NAT-ARG67b: the caps the sourced line-ups print for him, counted up to today
+        String sourced = com.rndmodgames.futtoboru.engine.internationals.NationalCapped.capsLine(currentPlayer,
+                futtoboru.getSession().getGame().getGameDate().toLocalDate());
+        if (!sourced.isEmpty()) {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("nat67b_label"))).left().width(UiTheme.size("col.label"));
+            infoTable.add(new WrapLabel(sourced)).left().growX();
             infoTable.row();
         }
         // TRF-03: a bar on the man says who laid it, since when and why
@@ -425,7 +518,7 @@ public class PlayerDetailScreenTable extends VisTable {
      */
     private void buildLanguagesSection() {
         VisTable table = new VisTable(true);
-        table.add(Cards.titleLabel(LanguageModLoader.getValue("player_languages"))).colspan(2).left();
+        table.add(Cards.titleLabelKey("player_languages")).colspan(2).left();
         table.row();
         com.rndmodgames.futtoboru.data.Person person = currentPlayer.getPerson();
         table.add(Cards.dim(LanguageModLoader.getValue("player_home_language"))).left().width(UiTheme.size("col.label"));
@@ -466,7 +559,7 @@ public class PlayerDetailScreenTable extends VisTable {
         VisTable contractTable = new VisTable(true);
         
         contractTable.row();
-        contractTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_contract_details"))).colspan(2).left().padBottom(UiTheme.space("xs"));
+        contractTable.add(Cards.titleLabelKey("player_contract_details")).colspan(2).left().padBottom(UiTheme.space("xs"));
         contractTable.row();
         
         // Get contract
@@ -488,7 +581,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 Log.error(Log.UI_CLUB, "PlayerDetailScreenTable", "Player club not found for club ID: " + 
                     currentPlayer.getPerson().getCurrentClubId());
             }
-        } else {
+        } else if (futtoboru.getSession().getGame() == null) { // UXP-03: a free man has no club and no contract, which is no error
             Log.error(Log.UI_CLUB, "PlayerDetailScreenTable", "Cannot lookup contract: currentClubId=" + 
                 (currentPlayer.getPerson() != null ? currentPlayer.getPerson().getCurrentClubId() : "null") + 
                 ", currentGame=" + (futtoboru.getSession().getGame() != null ? "not null" : "null"));
@@ -951,7 +1044,7 @@ public class PlayerDetailScreenTable extends VisTable {
         b.setName("player_compare_with");
         b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 com.rndmodgames.futtoboru.tables.recruitment.CompareDialog.open(b.getStage(), futtoboru, man,
                         menuManager != null ? menuManager.lastViewedBesides(man) : null);
             }
@@ -1001,7 +1094,7 @@ public class PlayerDetailScreenTable extends VisTable {
         VisTable modifiersTable = new VisTable(true);
         
         modifiersTable.row();
-        modifiersTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_modifiers_title"))).colspan(2).left().padBottom(UiTheme.space("xs"));
+        modifiersTable.add(Cards.titleLabelKey("player_modifiers_title")).colspan(2).left().padBottom(UiTheme.space("xs"));
         modifiersTable.row();
         
         // Get nationality modifier
@@ -1148,7 +1241,7 @@ public class PlayerDetailScreenTable extends VisTable {
         physicalAttributesTable.clear();
         
         physicalAttributesTable.row();
-        physicalAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_physical_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        physicalAttributesTable.add(Cards.titleLabelKey("player_physical_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         physicalAttributesTable.row();
         
         addAttributeRow(physicalAttributesTable, "Acceleration", currentPlayer.getAcceleration());
@@ -1169,7 +1262,7 @@ public class PlayerDetailScreenTable extends VisTable {
         mentalAttributesTable.clear();
         
         mentalAttributesTable.row();
-        mentalAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_mental_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        mentalAttributesTable.add(Cards.titleLabelKey("player_mental_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         mentalAttributesTable.row();
         
         addAttributeRow(mentalAttributesTable, "Concentration", currentPlayer.getConcentration());
@@ -1192,7 +1285,7 @@ public class PlayerDetailScreenTable extends VisTable {
         technicalAttributesTable.clear();
         
         technicalAttributesTable.row();
-        technicalAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_technical_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        technicalAttributesTable.add(Cards.titleLabelKey("player_technical_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         technicalAttributesTable.row();
         
         addAttributeRow(technicalAttributesTable, "Dribbling", currentPlayer.getDribbling());
@@ -1219,7 +1312,7 @@ public class PlayerDetailScreenTable extends VisTable {
         goalkeeperAttributesTable.clear();
         
         goalkeeperAttributesTable.row();
-        goalkeeperAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_goalkeeper_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        goalkeeperAttributesTable.add(Cards.titleLabelKey("player_goalkeeper_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         goalkeeperAttributesTable.row();
         
         addAttributeRow(goalkeeperAttributesTable, "Shot Stopping", currentPlayer.getShotStopping());
@@ -1240,7 +1333,9 @@ public class PlayerDetailScreenTable extends VisTable {
         table.row();
 
         // Attribute name
-        table.add(Cards.dim(attributeLabel(attributeKey))).left().width(UiTheme.size("col.label"));
+        // RES-03b: from 1600 design px the attribute names get the wide column, so four cards across use the page
+        table.add(Cards.dim(attributeLabel(attributeKey))).left()
+                .width(UiTheme.size(com.rndmodgames.futtoboru.ui.UiScale.isWide() ? "col.wide" : "col.label"));
         
         // STARS-01 (D46): our own man is fully known (R-04): his band word and exact stars; the figure only with
         // "Show figures" on (the bar of F-17 drew the hidden number, so it went)
@@ -1371,7 +1466,7 @@ public class PlayerDetailScreenTable extends VisTable {
     }
 
     /** F-17: portrait, name, age, position, club with its kit swatch, contract status and the fans' tier. */
-    private void buildHeaderSection() {
+    private void buildHeaderSection(boolean own) {
         VisTable header = new VisTable(true);
         com.rndmodgames.futtoboru.data.Person person = currentPlayer.getPerson();
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
@@ -1408,7 +1503,7 @@ public class PlayerDetailScreenTable extends VisTable {
             Color c = com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable.kitColour(club,
                     save.getGameDate().toLocalDate());
             clubLine.add(new Image(VisUI.getSkin().newDrawable("white", c))).size(UiTheme.size("swatch"));
-            clubLine.add(new WrapLabel(club.getName())).left();
+            clubLine.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, club, club.getName())).left(); // UXP-03
         } else {
             clubLine.add(new WrapLabel(LanguageModLoader.getValue("not_available"))).left();
         }
@@ -1423,6 +1518,8 @@ public class PlayerDetailScreenTable extends VisTable {
         text.add(fanVerdict(badge, tier)).left();
         text.row();
         text.add(noteLine(save, currentPlayer)).left();
+        text.row();
+        text.add(primaryAction(own)).left().padTop(UiTheme.space("xs")); // UXP-03
         header.add(text).left().top();
         place(header);
     }
@@ -1463,17 +1560,21 @@ public class PlayerDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
         VisTable block = new VisTable(true);
-        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_season_block"))).colspan(3).left().padBottom(UiTheme.space("xs"));
+        block.add(Cards.titleLabelKey("player_season_block")).colspan(2).left().padBottom(UiTheme.space("xs"));
         block.row();
         PlayerDetailData.Season season = PlayerDetailData.season(club, currentPlayer, save.getGameDate().toLocalDate());
-        block.add(Cards.dim(LanguageModLoader.getValue("player_season_apps"))).left().width(UiTheme.size("col.label"));
-        block.add(new WrapLabel(PlayerDetailData.appsText(season.apps, season.subApps, LanguageModLoader::getValue))).left().colspan(2); // SUB-06
-        block.row();
-        block.add(Cards.dim(LanguageModLoader.getValue("player_season_goals"))).left().width(UiTheme.size("col.label"));
-        block.add(new WrapLabel(String.valueOf(season.goals))).left().colspan(2);
-        block.row();
-        block.add(Cards.dim(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
-        block.add(markVerdict(season.average)).left().colspan(2); // STARS-01
+        // FIX-PERC-NAV (D46): another club's man is seen only through our observers, his own men are known
+        PerceivedMarks view = PerceivedMarks.of(save, currentPlayer, futtoboru.random());
+        java.util.List<Double> lastRatings = view.perceive(season.lastRatings);
+        VisTable seasonFacts = new VisTable(true); // UXP-03: the label column carries tooltips (Cards.pair with a tip key)
+        Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_apps"),
+                new WrapLabel(PlayerDetailData.appsText(season.apps, season.subApps, LanguageModLoader::getValue)),
+                "tip_uxp_player_season_apps"); // SUB-06
+        Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_goals"),
+                new WrapLabel(String.valueOf(season.goals)), "tip_uxp_player_season_goals");
+        Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_rating"), markVerdict(view.perceive(season.average), view),
+                "tip_uxp_player_season_rating"); // STARS-01
+        block.add(seasonFacts).left().colspan(2);
         block.row();
         // STAT-01: his count this season from the matches that stored their events (none on the instant result)
         String count = PlayerDetailData.seasonCountText(club, currentPlayer, save.getGameDate().toLocalDate(),
@@ -1484,30 +1585,30 @@ public class PlayerDetailScreenTable extends VisTable {
             VisLabel countLabel = new WrapLabel(count);
             countLabel.setName(SEASON_COUNT_NAME);
             countLabel.setWrap(true);
-            block.add(countLabel).left().colspan(2).width(UiTheme.size("col.club") * 1.6f);
+            block.add(countLabel).left().width(UiTheme.size("col.club") * 1.6f);
             block.row();
         }
         block.add(Cards.dim(LanguageModLoader.getValue("player_last_ratings"))).left().width(UiTheme.size("col.label"));
         VisTable spark = new VisTable();
         float maxH = UiTheme.size("spark.bar.h");
-        for (double r : season.lastRatings) {
+        for (double r : lastRatings) {
             // STARS-02 (D46): each bar says its mark in words and stars on hover
             Image bar = new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.ratingBandToken(r))));
             com.rndmodgames.futtoboru.ui.UiTooltips.tipText(bar, LanguageModLoader.format("stars_word_tip",
                     LanguageModLoader.getValue(PlayerDetailData.markWord(r).key()),
-                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsTip(PlayerDetailData.markStars(r))));
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsTip(view.stars(r))));
             spark.add(bar).size(UiTheme.size("spark.bar.w"), Math.max(1f, (float) (maxH * r / 10.0))).bottom()
                     .padRight(UiTheme.space("xs"));
         }
         // STARS-02: the graph labelled in words: the word of the bars' mean and their direction
-        PlayerDetailData.MarkWord sparkWord = PlayerDetailData.sparkWord(season.lastRatings);
+        PlayerDetailData.MarkWord sparkWord = PlayerDetailData.sparkWord(lastRatings);
         VisLabel caption = Cards.dim(sparkWord == null ? LanguageModLoader.getValue("player_spark_none")
                 : LanguageModLoader.format("player_spark_caption", LanguageModLoader.getValue(sparkWord.key()),
-                        LanguageModLoader.getValue(PlayerDetailData.trend(season.lastRatings).key())));
+                        LanguageModLoader.getValue(PlayerDetailData.trend(lastRatings).key())));
         spark.add(caption).bottom().left().padLeft(UiTheme.space("sm"));
-        block.add(spark).left().height(maxH).colspan(2);
+        block.add(spark).left().height(maxH);
         block.row();
-        java.util.List<Double> form = PlayerDetailData.lastMarks(club, currentPlayer);
+        java.util.List<Double> form = view.perceive(PlayerDetailData.lastMarks(club, currentPlayer));
         if (!form.isEmpty()) {
             StringBuilder words = new StringBuilder();
             for (double mark : form) {
@@ -1517,18 +1618,18 @@ public class PlayerDetailScreenTable extends VisTable {
             block.add(Cards.dim(LanguageModLoader.getValue("player_form_title"))).left().width(UiTheme.size("col.label"));
             VisLabel formLabel = new WrapLabel(words + ". " + LanguageModLoader.getValue(PlayerDetailData.trend(form).key()));
             formLabel.setWrap(true);
-            block.add(formLabel).left().colspan(2).width(UiTheme.size("col.wide") * 2);
+            block.add(formLabel).left().width(UiTheme.size("col.wide") * 2);
             block.row();
         }
 
-        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_match_log"))).colspan(3).left()
+        block.add(Cards.titleLabelKey("player_match_log")).colspan(2).left()
                 .padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
         java.util.List<PlayerDetailData.LogRow> rows = PlayerDetailData.log(club, currentPlayer,
                 id -> { com.rndmodgames.futtoboru.data.Club c = save.getClubById(id); return c == null ? "?" : c.getName(); },
                 id -> competitionName(save, id), LOG_ROWS);
         if (rows.isEmpty()) {
             block.row();
-            block.add(new WrapLabel(LanguageModLoader.getValue("player_match_log_empty"))).colspan(3).left();
+            block.add(new WrapLabel(LanguageModLoader.getValue("player_match_log_empty"))).colspan(2).left();
         }
         VisTable log = new VisTable(true);
         for (PlayerDetailData.LogRow row : rows) {
@@ -1544,14 +1645,14 @@ public class PlayerDetailScreenTable extends VisTable {
             log.add(result).left().width(UiTheme.size("col.score"));
             // STARS-01 (D46): his mark as stars, its word on hover (a figure only with "Show figures" on)
             if (row.rating > 0) {
-                log.add(markStarsCell(row.rating)).left();
+                log.add(markStarsCell(view.perceive(row.rating), view)).left();
             } else {
                 log.add(new WrapLabel("")).left();
             }
             log.add(new WrapLabel(row.goals > 0 ? String.valueOf(row.goals) : "")).left().width(UiTheme.size("col.short"));
         }
         block.row();
-        block.add(log).colspan(3).left();
+        block.add(log).colspan(2).left();
         place(block);
     }
 
@@ -1565,7 +1666,7 @@ public class PlayerDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
         VisTable block = new VisTable(true);
-        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_career_title"))).colspan(5).left()
+        block.add(Cards.titleLabelKey("player_career_title")).colspan(5).left()
                 .padBottom(UiTheme.space("xs"));
         java.util.List<PlayerDetailData.CareerRow> rows = PlayerDetailData.career(save.getAllClubs(), currentPlayer,
                 club, save.getGameDate().toLocalDate(),
@@ -1577,14 +1678,17 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
         block.row();
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_season"))).left().width(UiTheme.size("col.number"));
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_club"))).left().width(UiTheme.size("col.club"));
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_apps"))).left().width(UiTheme.size("col.short"));
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_goals"))).left().width(UiTheme.size("col.short"));
+        // RES-03b: from 1600 design px the career table takes wider columns (the page's right half is used)
+        boolean wideCareer = com.rndmodgames.futtoboru.ui.UiScale.isWide();
+        float cSeason = UiTheme.size(wideCareer ? "col.long" : "col.number");
+        float cClub = UiTheme.size(wideCareer ? "col.xwide" : "col.club");
+        float cShort = UiTheme.size(wideCareer ? "col.mid" : "col.short");
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_season"))).left().width(cSeason);
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_club"))).left().width(cClub);
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_apps"))).left().width(cShort);
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_goals"))).left().width(cShort);
         block.add(Cards.dim(LanguageModLoader.getValue("player_career_mark"))).left();
-        double spread = com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer) ? 0
-                : PlayerDetailData.markSpread(com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save,
-                        currentPlayer, futtoboru.random()));
+        PerceivedMarks view = PerceivedMarks.of(save, currentPlayer, futtoboru.random());
         for (PlayerDetailData.CareerRow row : rows) {
             block.row();
             VisLabel season = new WrapLabel(row.current
@@ -1592,20 +1696,23 @@ public class PlayerDetailScreenTable extends VisTable {
             if (row.current) {
                 season.setColor(UiTheme.color("accent"));
             }
-            block.add(season).left().width(UiTheme.size("col.number"));
-            block.add(new WrapLabel(row.club)).left().width(UiTheme.size("col.club"));
-            block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(UiTheme.size("col.short")); // SUB-06
-            block.add(new WrapLabel(String.valueOf(row.goals))).left().width(UiTheme.size("col.short"));
-            if (row.average > 0) {
+            block.add(season).left().width(cSeason);
+            com.rndmodgames.futtoboru.data.Club rowClub = row.clubId == null ? null : save.getClubById(row.clubId);
+            block.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, rowClub, row.club)).left()
+                    .width(cClub); // UXP-03: his clubs are links
+            block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(cShort); // SUB-06
+            block.add(new WrapLabel(String.valueOf(row.goals))).left().width(cShort);
+            double average = view.perceive(row.average);
+            if (average > 0) {
                 // D46: the word of his average mark with stars as sure as our view of him
                 VisTable mark = new VisTable();
                 mark.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
-                        LanguageModLoader.getValue(PlayerDetailData.markWord(row.average).key()),
-                        PlayerDetailData.careerStars(row.average, spread))).left();
-                mark.add(new WrapLabel(LanguageModLoader.getValue(PlayerDetailData.markWord(row.average).key()))).left()
+                        LanguageModLoader.getValue(PlayerDetailData.markWord(average).key()),
+                        view.stars(average))).left();
+                mark.add(new WrapLabel(LanguageModLoader.getValue(PlayerDetailData.markWord(average).key()))).left()
                         .padLeft(UiTheme.space("xs"));
                 if (com.rndmodgames.futtoboru.system.GameOptions.showFigures()) {
-                    mark.add(new WrapLabel(GameFormat.decimal(row.average, 1))).left().padLeft(UiTheme.space("xs"));
+                    mark.add(new WrapLabel(GameFormat.decimal(average, 1))).left().padLeft(UiTheme.space("xs"));
                 }
                 block.add(mark).left();
             } else {
@@ -1620,19 +1727,34 @@ public class PlayerDetailScreenTable extends VisTable {
      * figures" on; "not rated yet" when there is none.
      */
     public static com.badlogic.gdx.scenes.scene2d.Actor markVerdict(double mark) {
+        return markVerdict(mark, PerceivedMarks.known());
+    }
+
+    /** FIX-PERC-NAV: {@code mark} is already perceived through {@code view}; its stars are as sure as the view */
+    public static com.badlogic.gdx.scenes.scene2d.Actor markVerdict(double mark, PerceivedMarks view) {
         if (mark <= 0) {
             return new WrapLabel(LanguageModLoader.getValue("player_season_rating_none"));
         }
         return com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
-                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), PlayerDetailData.markStars(mark),
+                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), starsOf(mark, view),
                 GameFormat.decimal(mark, 1), false);
     }
 
     /** STARS-01 (D46): a mark in a dense row: the stars, the word on hover, the figure beside only with "Show figures" */
     public static com.badlogic.gdx.scenes.scene2d.Actor markStarsCell(double mark) {
+        return markStarsCell(mark, PerceivedMarks.known());
+    }
+
+    private static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating starsOf(double mark,
+            PerceivedMarks view) {
+        return view.isKnown() ? PlayerDetailData.markStars(mark) : view.stars(mark);
+    }
+
+    /** FIX-PERC-NAV: a mark already perceived through {@code view}, as stars (and the figure with "Show figures") */
+    public static com.badlogic.gdx.scenes.scene2d.Actor markStarsCell(double mark, PerceivedMarks view) {
         VisTable cell = new VisTable();
         cell.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
-                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), PlayerDetailData.markStars(mark)))
+                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), starsOf(mark, view)))
                 .left();
         if (com.rndmodgames.futtoboru.system.GameOptions.showFigures()) {
             cell.add(new WrapLabel(GameFormat.decimal(mark, 1))).left().padLeft(UiTheme.space("xs"));

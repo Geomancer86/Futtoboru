@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.grounds;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.time.DayOfWeek;
 import java.time.LocalDateTime;
@@ -226,7 +227,7 @@ public final class GroundExtension {
     static Message news(Club club, Stadium ground, GroundWork w, LocalDateTime today) {
         Message m = letter(MSG_NEWS, MessageCategory.MATCH, today);
         m.setTitle(LanguageModLoader.format("gp09c_news_title", club.getName()));
-        m.setPlainTextMessage(LanguageModLoader.format("gp09c_news_body", club.getName(), where(club),
+        LetterTokens.set(m, LanguageModLoader.format("gp09c_news_body", LetterTokens.club(club), where(club),
                 GameFormat.integer(w.getPlaces())));
         return m;
     }

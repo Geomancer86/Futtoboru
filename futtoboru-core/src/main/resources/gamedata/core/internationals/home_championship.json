@@ -1902,5 +1902,141 @@
       "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
     ],
     "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-040); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-sud-1967-01-17-uruguay-bolivia",
+    "date": "1967-01-17",
+    "home": "uruguay",
+    "away": "bolivia",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-18-chile-venezuela",
+    "date": "1967-01-18",
+    "home": "chile",
+    "away": "venezuela",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-21-uruguay-venezuela",
+    "date": "1967-01-21",
+    "home": "uruguay",
+    "away": "venezuela",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-22-chile-paraguay",
+    "date": "1967-01-22",
+    "home": "chile",
+    "away": "paraguay",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-25-paraguay-bolivia",
+    "date": "1967-01-25",
+    "home": "paraguay",
+    "away": "bolivia",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-26-uruguay-chile",
+    "date": "1967-01-26",
+    "home": "uruguay",
+    "away": "chile",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-28-venezuela-bolivia",
+    "date": "1967-01-28",
+    "home": "venezuela",
+    "away": "bolivia",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-01-29-uruguay-paraguay",
+    "date": "1967-01-29",
+    "home": "uruguay",
+    "away": "paraguay",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-02-01-paraguay-venezuela",
+    "date": "1967-02-01",
+    "home": "paraguay",
+    "away": "venezuela",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-sud-1967-02-01-chile-bolivia",
+    "date": "1967-02-01",
+    "home": "chile",
+    "away": "bolivia",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
   }
 ]

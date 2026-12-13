@@ -88,7 +88,11 @@ public class HomeScreenTable extends VisTable {
         cards.defaults().uniformX().growX().fillY().top().pad(UiTheme.space("xs"));
         if (dashboard.hasClub()) {
             // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
-            cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
+            cards.add(primaryCard(dashboard)).colspan(3); // UXP-09: the one thing to do first, with its why
+            cards.row();
+            cards.add(todayStrip(dashboard)).colspan(3);
+            cards.row();
+            cards.add(businessCard(dashboard)).colspan(3); // QOL-01: what needs you, across the columns
             cards.row();
             VisTable week = managerWeekCard(dashboard); // GP-06 / REV65-10: the manager rung only; 1888 keeps its layout
             if (week != null) {
@@ -101,7 +105,7 @@ public class HomeScreenTable extends VisTable {
             cards.row();
             cards.add(messagesCard(dashboard));
             cards.add(balanceCard(dashboard));
-            cards.add();
+            cards.add(latelyCard(dashboard));
         } else {
             cards.add(messagesCard(dashboard)).colspan(2);
             cards.add(jobsCard(dashboard));
@@ -114,9 +118,198 @@ public class HomeScreenTable extends VisTable {
 
     // ------------------------------------------------------------------ cards
 
+    /** UXP-09: widget names (the layout tests find them) */
+    static final String PRIMARY = "uxp09.primary";
+    static final String WHY = "uxp09.why";
+    static final String TODAY = "uxp09.today";
+    static final String NEEDS = "uxp09.needs";
+    static final String LATELY = "uxp09.lately";
+
+    private java.util.List<DeskData.Item> deskItems(HomeDashboard dashboard) {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        java.time.LocalDate today = dashboard.getDate() != null ? dashboard.getDate().toLocalDate() : null;
+        return DeskData.of(save, today, retainedCloses(save), DeskData.dayOf(dashboard.getNextFixture()));
+    }
+
+    /** UXP-09: the one thing to do first, chosen by priority, with a line on why (the top item of the desk, else the next day) */
+    private VisTable primaryCard(HomeDashboard dashboard) {
+        VisTable card = card("uxp09_first");
+        java.time.LocalDate today = dashboard.getDate() != null ? dashboard.getDate().toLocalDate() : null;
+        HomePrimary.Primary primary = HomePrimary.of(deskItems(dashboard));
+        String label;
+        String why;
+        DeskData.Item item = primary.item();
+        switch (primary.action()) {
+        case LETTER:
+            label = format("uxp09_go_letter", item.subject() != null ? item.subject() : "");
+            break;
+        case SQUAD:
+            label = text("uxp09_go_sheet");
+            break;
+        case RETAINED_LIST:
+            label = text("uxp09_go_retained");
+            break;
+        case SHORTLIST:
+            label = text("uxp09_go_offer");
+            break;
+        default:
+            label = format("uxp09_go_continue", GameFormat.weekdayDate(HomePrimary.nextDay(today)));
+            break;
+        }
+        if (item != null) {
+            why = format("uxp09_why_item", deskLine(item), dueText(item.due(), today));
+        } else if (dashboard.getLastResult() == null && dashboard.getUnreadMessages() > 0) {
+            why = format("uxp09_why_first", dashboard.getClubName());
+        } else {
+            HomeDashboard.Fixture next = dashboard.getNextFixture();
+            String when = next == null ? text("uxp09_why_nofixture")
+                    : format("uxp09_why_next", next.opponent() != null ? next.opponent() : text("dashboard_opponent_tbd"),
+                            next.daysUntil() <= 0 ? text("dashboard_today")
+                                    : next.daysUntil() == 1 ? text("dashboard_tomorrow")
+                                    : format("dashboard_in_days", next.daysUntil()));
+            why = format("uxp09_why_clear", when);
+        }
+        VisTextButton go = new VisTextButton(label, UiTheme.style("button.primary"));
+        go.setName(PRIMARY);
+        go.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (primary.action() == HomePrimary.Action.CONTINUE) {
+                    if (menuManager != null && menuManager.getTopMenu() != null) {
+                        menuManager.getTopMenu().continueOneDay();
+                    }
+                } else {
+                    openItem(item);
+                }
+            }
+        });
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(go, primary.action() == HomePrimary.Action.CONTINUE
+                ? "tip_uxp09_continue" : "tip_uxp09_go");
+        card.add(go).left().padBottom(UiTheme.space("xs"));
+        card.row();
+        VisLabel reason = new WrapLabel(why);
+        reason.setName(WHY);
+        reason.setWrap(true);
+        reason.setColor(UiTheme.color(primary.action() == HomePrimary.Action.CONTINUE ? "text.secondary" : "state.warning"));
+        card.add(reason).left().growX();
+        card.row();
+        return card;
+    }
+
+    /** UXP-09: the day's four facts in a row: the date, the next match, the place with a word, the money with a trend word */
+    private VisTable todayStrip(HomeDashboard dashboard) {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        VisTable strip = new VisTable();
+        strip.setName(TODAY);
+        strip.defaults().uniformX().growX().fillY().top().pad(UiTheme.space("xs"));
+
+        VisTable date = card("uxp09_t_date");
+        line(date, dashboard.getDate() != null ? GameFormat.weekdayDate(dashboard.getDate()) : "", "text.primary");
+        strip.add(date);
+
+        VisTable next = card("uxp09_t_next");
+        HomeDashboard.Fixture fixture = dashboard.getNextFixture();
+        com.rndmodgames.futtoboru.data.Match match = HomeDashboard.nextMatch(club, dashboard.getDate());
+        if (fixture == null || match == null) {
+            line(next, text("dashboard_no_fixture"), "text.muted");
+        } else {
+            boolean home = fixture.home();
+            com.rndmodgames.futtoboru.data.Club rival = save.getClubById(home ? match.getAwayClubId() : match.getHomeClubId());
+            String name = fixture.opponent() != null ? fixture.opponent() : text("dashboard_opponent_tbd");
+            VisLabel who = rival != null && menuManager != null
+                    ? com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, rival, name) : new WrapLabel(name);
+            next.add(who).left().growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xxs"));
+            next.row();
+            line(next, text(home ? "dashboard_home" : "dashboard_away") + ", "
+                    + GameFormat.weekdayDate(fixture.date()), "text.secondary");
+            if (menuManager != null && !match.isTestMatch()) {
+                next.add(com.rndmodgames.futtoboru.tables.schedule.FixturesPanel.competitionLink(save, match, menuManager))
+                        .left().growX().minWidth(UiTheme.space("none"));
+            } else {
+                line(next, fixture.competition() != null ? fixture.competition() : matchType(fixture.matchType()),
+                        "text.secondary");
+            }
+            next.row();
+        }
+        strip.add(next);
+
+        VisTable place = card("uxp09_t_place");
+        HomeDashboard.LeaguePosition league = dashboard.getLeaguePosition();
+        HomeDashboard.LeagueSlice slice = dashboard.getLeagueSlice();
+        if (league == null || slice == null) {
+            line(place, text("dashboard_no_league"), "text.muted");
+        } else {
+            boolean started = false;
+            for (HomeDashboard.TableRow r : slice.rows()) {
+                started |= r.played() > 0;
+            }
+            com.rndmodgames.futtoboru.data.League own = HomeDashboard.ownLeague(save, club);
+            VisLabel name = own != null && menuManager != null
+                    ? com.rndmodgames.futtoboru.tables.widgets.EntityLink.toLeague(menuManager, own, league.league())
+                    : new WrapLabel(league.league());
+            place.add(name).left().growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xxs"));
+            place.row();
+            if (!started) {
+                line(place, text("dashboard_season_not_started"), "text.muted");
+            } else {
+                line(place, text(HomePrimary.placeKey(league.position(), league.clubs())) + ", "
+                        + format("dashboard_position", league.position(), league.clubs()),
+                        league.position() == 1 ? "state.winner" : "text.primary");
+            }
+        }
+        strip.add(place);
+
+        VisTable money = card("uxp09_t_money");
+        BigDecimal balance = dashboard.getBalance();
+        line(money, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(balance),
+                balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
+        HomeDashboard.BalanceCue cue = dashboard.getBalanceCue();
+        if (cue != null) {
+            line(money, text(cue.trendKey()), cue.trendSign() > 0 ? "state.positive"
+                    : cue.trendSign() < 0 ? "state.negative" : "text.secondary");
+        } else {
+            line(money, text("uxp09_money_no_book"), "text.muted");
+        }
+        strip.add(money);
+        return strip;
+    }
+
+    /** UXP-09: the last three results (the other side a link) and the newest letters */
+    private VisTable latelyCard(HomeDashboard dashboard) {
+        VisTable card = card("uxp09_lately");
+        card.setName(LATELY);
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        java.util.List<HomeNews.Played> results = HomeNews.recentResults(save, save.getCurrentClub(), 3);
+        for (HomeNews.Played p : results) {
+            String outcome = text(p.goalsFor() > p.goalsAgainst() ? "dashboard_won"
+                    : p.goalsFor() < p.goalsAgainst() ? "dashboard_lost" : "dashboard_drawn");
+            VisTable row = new VisTable();
+            VisLabel score = new WrapLabel(format("uxp09_late_result", outcome, p.goalsFor(), p.goalsAgainst()));
+            score.setColor(UiTheme.color(p.goalsFor() > p.goalsAgainst() ? "state.positive"
+                    : p.goalsFor() < p.goalsAgainst() ? "state.negative" : "text.primary"));
+            row.add(score).left().padRight(UiTheme.space("xs"));
+            String name = p.opponent() != null ? p.opponent().getName() : "?";
+            row.add(p.opponent() != null && menuManager != null
+                    ? com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, p.opponent(), name)
+                    : new WrapLabel(name)).left().growX().minWidth(UiTheme.space("none"));
+            card.add(row).left().growX().padBottom(UiTheme.space("xxs"));
+            card.row();
+        }
+        if (results.isEmpty()) {
+            line(card, text("uxp09_late_none"), "text.muted");
+        }
+        for (com.rndmodgames.futtoboru.data.Message letter : HomeNews.newestLetters(save, dashboard.getDate(), 2)) {
+            line(card, format("uxp09_late_letter", letter.getTitle()), "text.secondary");
+        }
+        link(card, "inbox", GameScreenId.INBOX);
+        return card;
+    }
+
     /** QOL-01: "Today's business": what awaits a decision, the item due first on top, one button each. */
     private VisTable businessCard(HomeDashboard dashboard) {
-        VisTable card = card("desk_title");
+        VisTable card = card("uxp09_needs");
+        card.setName(NEEDS);
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         java.time.LocalDate today = dashboard.getDate() != null ? dashboard.getDate().toLocalDate() : null;
         java.util.List<DeskData.Item> items = DeskData.of(save, today, retainedCloses(save),
@@ -238,7 +431,7 @@ public class HomeScreenTable extends VisTable {
                 save.getCurrentClub(), contracts.runningSeason(save, save.getCurrentClub())).toLocalDate();
     }
 
-    private static String deskLine(DeskData.Item item) {
+    static String deskLine(DeskData.Item item) {
         switch (item.kind()) {
         case LETTER:
             return format("desk_letter", item.subject() != null ? item.subject() : "");
@@ -254,7 +447,7 @@ public class HomeScreenTable extends VisTable {
         }
     }
 
-    private static String dueText(java.time.LocalDate due, java.time.LocalDate today) {
+    static String dueText(java.time.LocalDate due, java.time.LocalDate today) {
         if (due == null) {
             return text("desk_no_date");
         }

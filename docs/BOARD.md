@@ -9,9 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
+| FIX-RED-1213 (BenchEra/EraCodedFlag/SeasonWindowGuard red + Jenkins fast-tier limit), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC66-30 (tactics sheet era picker + identity presets), TAC66-26 (fluid interchange, from b3/TAC66-26), SPD-02 (data pytest under 20 min) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-RED-1213`, `ws/FIX-DATA-1213`, `ws/TAC66-30`, `ws/TAC66-26`, `ws/SPD-02` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -20,8 +19,12 @@ merges a card deletes its row (CLAUDE.md "Before you start"). Old rows ECO-16, C
 MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: drop it). Sources: the 1965 review gaps
 (open bugs, QoL, UI/UX per area) and MATCH_VIEWER_PLAN / MATCH_ERA_ATMOSPHERE. Numbers are `placeholder` (D30); every
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
+**Producer 10 Dec (resolution): the UI targets 1920x1080 and up (producer machines: 4K and 1440p). UiScale is integer (1x/2x), so the real logical layouts are 1920x1080 (1080p at 1x, 4K at 2x) and 2560x1440 (1440p at 1x). Every screen card designs for 1920x1080 and tests 1920x1080, 2560x1440, 3840x2160; 1280x720 is a no-clip smoke check only; 960x540 is not a target. RES-01 goes first.**
+**OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| 1 | UI polish (producer 10 Dec: keep going until every screen is done) (M) | Per-screen UXP passes still to do: Staff, Committee, Personal details, Inbox letters, Cup detail, Statistics; ticker result at 1440p (66%); a 4K check; cross-border signing test once a world has clubs abroad | Sonnet | RES-04c, FIX-FONT-LEAK merge lines |
+| 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers (UXP-04 merged), Club (UXP-05 merged), League (UXP-06 merged), Fixtures (UXP-07 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
@@ -157,14 +160,23 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG-SEG | Argentine second tier 1965-89 (Primera B, from 1986 Nacional B; Primera C/D only for promotion edges): per season clubs, champion, promoted and relegated clubs with route, format, as printed (RSSSF, es Wikipedia); grep staged second-tier data first; stop on 403; no Wikidata | merged (research f31cfdf96) | second tier already staged 1965-89; added 1965-72 movements ledger (57 rows, 55 sourced) |
 | RB3-ARG-LIB2 | Libertadores follow-up: the 1976/1977/1979/1980 runners-up play-offs (who, date, score, rule), why 1969 Argentina sent no league entrants, the 1968 Primera-vs-Nacional wording, and es Wikipedia edition pages as second read for RB3-ARG-LIBs 249 one-read ties; stop on 403; no Wikidata | merged (research 7b1a92d6a) | 243 of 249 ties lifted to sourced; play-offs 1976/77/80; 1969 Velez + River declined |
 | RB3-ARG-CAP2 | Argentine grounds 1973-89 (Primera + Nacional clubs): dated capacities, openings, rebuilds (1978 World Cup works), ground moves and shared grounds as printed, with largest dated crowds from the MATCHDAY files as lower bounds; RB3-ARG-CAP shape; stop on 403; no Wikidata | merged (research c920a1446) | 32 grounds researched, 21 capacities (4 differs), 1978 works, ground moves 1973-89 |
-| RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | running | `b3/R-RB3-FOLD-1210` |
+| RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
+| ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
+| NAT-D-CSUR (D88: Chile/Peru/Paraguay windows 1965-72 from printed dates, managers 1965-89, posts/windows for the five new CONMEBOL sides) | BOOK3PRO | `b3/NAT-D-CSUR` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
-| ENGREV-13/21 | Liverpool 1965 ground rented £100/yr, "Vast", stand £600 / floodlights £12,000, "Mr Duckworth" lease; £100 wage band and cup-tie aim are 1888 scale | M · claimed B3 `b3/ENGREV-13-21` |
-| ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M |
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
+
+## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
+Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
+| Card | What | Model | Done when |
+|---|---|---|---|
+| SPD-01 | Nightly split: tag `long` on MatchEngineSeasonCalibrationContractTest (~150 min), CompetitionParityTests (~91 min), NewGame1967ArgentinaHeadlessTest (~15 min), ViewerTourTest (~12 min); `-Plong` run on TOSHIBA (`-Xmx3g`) beside the VM nightly; calibration ~500 matches Mon-Fri, 2,000 on Sat; the Windows full-tier nightly becomes weekly | sonnet | VM nightly verify under 3 h, green; Jenkinsfile + BUILD.md updated |
+| SPD-02 | Data pytest: session-scoped fixture caches `validate.validate(ROOT)` (11 calls; 17 s each on B3); mutation tests copy only the files they edit (24 files `copytree` the 44 MB pack) | sonnet | `python -m pytest tools/data` same pass count, under 20 min on B3 (was 1h56m) |
+| SPD-03 | Affected pins: `tools/test_level.py --affected` also picks tests that read a golden/seed file of a changed package; PM runs guards + the batch's affected tests once on the merged tree before pushing (CLAUDE.md step 4) | sonnet | a re-pin miss like ENG-FOGSTOP is caught before develop |
+| SPD-04 | Maven + lock: `.mvn/jvm.config` (`-XX:TieredStopAtLevel=1 -XX:+UseParallelGC`, Maven JVM only), compiler `useIncrementalCompilation=false` (recompile only stale files), `suite_lock` 3 slots on WS / 1 on B3; prune merged remote branches (758) and dead worktrees | sonnet | lane compile + guards measurably faster; branch count under 100 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**

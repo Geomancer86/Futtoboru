@@ -72,12 +72,15 @@ final class MonthView {
         bar.add().expandX();
         VisTextButton today = button("calendar_today", () -> go.accept(thisMonth));
         today.setDisabled(month.equals(thisMonth));
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(today, "tip_help_calendar_today_off", null); // HELP-CTX-02
         bar.add(today).right().padRight(UiTheme.space("md"));
         // QOL2-U4: the Month / List toggle; the shown one is the disabled one
         VisTextButton monthButton = button("cal4_view_month", () -> onView.accept(false));
         monthButton.setDisabled(!listMode);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(monthButton, "tip_help_view_shown", null);
         VisTextButton listButton = button("cal4_view_list", () -> onView.accept(true));
         listButton.setDisabled(listMode);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(listButton, "tip_help_view_shown", null);
         bar.add(monthButton).right();
         bar.add(listButton).right();
         return bar;
@@ -595,8 +598,19 @@ final class MonthView {
      * @param onMatch a click on a fixture (BUG-03: its Match Preview); null: not clickable
      */
     static VisTable upcomingCard(SaveGame save, ShellSkin skin, Consumer<Match> onMatch) {
+        return upcomingCard(save, skin, onMatch, m -> true);
+    }
+
+    /** UXP-07: the same, only the matches {@code keep} lets through (the competition filter) */
+    static VisTable upcomingCard(SaveGame save, ShellSkin skin, Consumer<Match> onMatch,
+            java.util.function.Predicate<Match> keep) {
         VisTable card = card("calendar_upcoming", skin);
-        List<CalendarData.Dated> next = CalendarData.upcomingForGame(save, UPCOMING);
+        List<CalendarData.Dated> next = new java.util.ArrayList<>();
+        for (CalendarData.Dated d : CalendarData.upcomingForGame(save, 400)) {
+            if (next.size() < UPCOMING && (d.entry().match() == null || keep.test(d.entry().match()))) {
+                next.add(d);
+            }
+        }
         if (next.isEmpty()) {
             VisLabel none = new WrapLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
             none.setColor(UiTheme.color("text.muted"));
@@ -770,7 +784,7 @@ final class MonthView {
         return button;
     }
 
-    private static Image strip(String colorToken) {
+    static Image strip(String colorToken) {
         return new Image(fill(colorToken));
     }
 

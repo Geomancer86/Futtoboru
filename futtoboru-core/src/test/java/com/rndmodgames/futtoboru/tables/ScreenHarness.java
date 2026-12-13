@@ -142,8 +142,12 @@ public abstract class ScreenHarness extends BaseTest {
         for (ScrollPane pane : collect(screen, ScrollPane.class)) {
             Actor content = pane.getActor();
             if (content instanceof Layout) {
-                assertTrue(((Layout) content).getPrefWidth() <= pane.getWidth() + EPS,
-                        where + ": the list wants " + ((Layout) content).getPrefWidth() + " of " + pane.getWidth());
+                // UXP-03: a pane that never scrolls sideways hands its content its own width, so what it must hold is the
+                // content's narrowest (columns that stack, SideBySide, ask for the wider one's minimum); a pane that may
+                // scroll sideways is held to what the content asks for
+                float wants = pane.isScrollingDisabledX() ? ((Layout) content).getMinWidth()
+                        : ((Layout) content).getPrefWidth();
+                assertTrue(wants <= pane.getWidth() + EPS, where + ": the list wants " + wants + " of " + pane.getWidth());
             }
         }
     }

@@ -43,8 +43,10 @@ public final class CupOptInLetterActions {
             t.add(done).left();
             return t;
         }
-        t.add(button(game, true, "cup_optin_enter", letter, refresh));
-        t.add(button(game, false, "cup_optin_decline", letter, refresh));
+        t.add(LetterNotes.choice(button(game, true, "cup_optin_enter", letter, refresh),
+                LanguageModLoader.getValue("uxp15_cup_enter"), UiTheme.size("text.wrap") / 2f)).top();
+        t.add(LetterNotes.choice(button(game, false, "cup_optin_decline", letter, refresh),
+                LanguageModLoader.getValue("uxp15_cup_decline"), UiTheme.size("text.wrap") / 2f)).top();
         return t;
     }
 

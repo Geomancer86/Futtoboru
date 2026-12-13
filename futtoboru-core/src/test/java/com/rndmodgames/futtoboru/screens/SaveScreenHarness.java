@@ -89,8 +89,9 @@ abstract class SaveScreenHarness {
         application = new Futtoboru();
         HeadlessApplicationConfiguration config = new HeadlessApplicationConfiguration();
         config.updatesPerSecond = 30;
-        new HeadlessApplication(application, config);
+        headless = new HarnessApplication(application, config);
         BaseTest.awaitHeadlessCreate();
+        headless.testThreadOwnsFrames();
         try (InputStream raw = SaveScreenHarness.class.getClassLoader().getResourceAsStream(SAVE)) {
             assertNotNull(raw, SAVE + " is missing");
             try (InputStream in = new GZIPInputStream(raw)) {
@@ -116,6 +117,106 @@ abstract class SaveScreenHarness {
         // and the load list are the same on every machine
         harnessFolder = java.nio.file.Files.createTempDirectory("futtoboru-screens").toFile();
         com.rndmodgames.futtoboru.system.SaveLoadSystem.setGameFolder(harnessFolder);
+    }
+
+    private static HarnessApplication headless;
+
+    /**
+     * FIX-HOME65-TABLE: the headless application whose posted runnables (libGDX timer tasks: Home's letter opening
+     * the Inbox, the Continue's day) run on the test thread, at each frame the harness draws, as the game runs them on
+     * its render thread. On the application's own loop thread they built widgets while the test thread built others:
+     * scene2d's shared pools and the fonts' glyph layouts were corrupted (an exception killed that thread, and later
+     * classes in the same JVM failed in {@code Table.obtainCell}).
+     */
+    static final class HarnessApplication extends BaseTest.Headless {
+        /** set once create() is over (its own posted runnable ran on the loop thread) */
+        volatile boolean onTestThread;
+        private final LoopGate gate;
+
+        HarnessApplication(Futtoboru listener, HeadlessApplicationConfiguration config) {
+            this(new LoopGate(listener), config);
+        }
+
+        private HarnessApplication(LoopGate gate, HeadlessApplicationConfiguration config) {
+            super(gate, config);
+            this.gate = gate;
+        }
+
+        /** from now on the test thread draws every frame and runs every posted runnable; the loop only idles */
+        void testThreadOwnsFrames() {
+            onTestThread = true;
+            gate.loopRenders = false;
+        }
+
+        @Override
+        public boolean executeRunnables() {
+            if (onTestThread && Thread.currentThread() == mainLoopThread) {
+                return false; // the test thread runs them (drain)
+            }
+            return super.executeRunnables();
+        }
+
+        /** runs the runnables posted so far, on the calling (test) thread */
+        void drain() {
+            super.executeRunnables();
+        }
+    }
+
+    /**
+     * FIX-1211a (LoadingScreenTests flake): the application listener as the loop thread sees it. Once the test thread
+     * owns the frames the loop no longer renders the game: it drew a held loading view on its own (the frames are
+     * serialised by the held lock, so the loop's frame could be the one that finished the New Career build), and it
+     * released the held view ({@code isScreenHeld} false) a moment before its {@code then} set the New Career screen,
+     * so the test thread, seeing the view gone, read the screen while it was still null ("New Career opens: null").
+     * Every frame of a harness test is now drawn on the test thread, in order, as the game draws them on its one render
+     * thread.
+     */
+    static final class LoopGate implements com.badlogic.gdx.ApplicationListener {
+        private final Futtoboru game;
+        volatile boolean loopRenders = true;
+
+        LoopGate(Futtoboru game) {
+            this.game = game;
+        }
+
+        @Override
+        public void create() {
+            game.create();
+        }
+
+        @Override
+        public void resize(int width, int height) {
+            game.resize(width, height);
+        }
+
+        @Override
+        public void render() {
+            if (loopRenders) {
+                game.render();
+            }
+        }
+
+        @Override
+        public void pause() {
+            game.pause();
+        }
+
+        @Override
+        public void resume() {
+            game.resume();
+        }
+
+        @Override
+        public void dispose() {
+            game.dispose();
+        }
+    }
+
+    /** the posted runnables (timer tasks) due now run on the test thread */
+    static void drainRunnables() {
+        if (headless != null) {
+            headless.drain();
+        }
     }
 
     /** the game folder of the screen tests (a temporary folder) */
@@ -153,11 +254,34 @@ abstract class SaveScreenHarness {
     void closeTheScreen() {
         UiDialogs.closeOpen();
         if (screen != null) {
+            awaitIdle(); // FIX-HOME65-TABLE: a pressed Continue finishes before the screen (and its worker) goes
             screen.dispose();
             screen = null;
         }
         MatchEngines.reset();
         GameOptions.reset();
+    }
+
+    /**
+     * FIX-HOME65-TABLE: draws frames until the top bar's Continue (its timer task, the worker, the day's end) is over,
+     * so no day runs on into the next test of the same JVM. False on a timeout.
+     */
+    boolean awaitIdle() {
+        if (screen == null || screen.menuManager == null || screen.menuManager.getTopMenu() == null) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable top = screen.menuManager.getTopMenu();
+        long until = System.currentTimeMillis() + 60_000;
+        while (top.isBusy() && System.currentTimeMillis() < until) {
+            screen.render(1 / 30f);
+            try {
+                Thread.sleep(10);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return false;
+            }
+        }
+        return !top.isBusy();
     }
 
     // ------------------------------------------------------------------------------------------------ driving
@@ -168,7 +292,13 @@ abstract class SaveScreenHarness {
             screen.dispose();
         }
         graphics.set(width, height);
-        screen = new MainGameScreen(application);
+        screen = new MainGameScreen(application) {
+            @Override
+            public void render(float delta) {
+                drainRunnables(); // FIX-HOME65-TABLE: timer tasks run on this thread, before the frame
+                super.render(delta);
+            }
+        };
         screen.resize(width, height);
         frame();
     }

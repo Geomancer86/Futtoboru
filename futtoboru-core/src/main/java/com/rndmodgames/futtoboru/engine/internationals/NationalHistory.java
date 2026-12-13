@@ -17,7 +17,10 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 public final class NationalHistory {
 
     /** One man of the caps table. */
-    public record Man(String name, int caps, int goals) {
+    public record Man(String name, int caps, int goals, Player player) {
+        public Man(String name, int caps, int goals) {
+            this(name, caps, goals, null);
+        }
     }
 
     /** One honour: the edition's name, its end year and whether the side won it or was the runner-up. */
@@ -39,6 +42,47 @@ public final class NationalHistory {
             double share = (2.0 * won + drawn) / (2.0 * played());
             return share >= 0.75 ? 5 : share >= 0.6 ? 4 : share >= 0.4 ? 3 : share >= 0.25 ? 2 : 1;
         }
+    }
+
+    /** NAT-ARG67: a printed line-up as history: the day, the opponent, the competition as printed, the XI and the bench. */
+    public record Printed(java.time.LocalDate date, String opponent, String competition, List<String> xi,
+            List<String> subs) {
+    }
+
+    /** NAT-ARG67: how many printed line-ups the page lists. */
+    public static final int PRINTED_SHOWN = 8;
+
+    /**
+     * NAT-ARG67 (D88, read-only): the latest sourced line-ups of {@code country} up to {@code day}, newest first, with
+     * the men's names from their own records. History only: no result is kept and nothing here is replayed (D17).
+     */
+    public static List<Printed> printed(String country, java.time.LocalDate day) {
+        com.rndmodgames.futtoboru.system.data.NationalData nat = CallUps.national();
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+        List<Printed> out = new ArrayList<>();
+        if (nat == null || country == null) {
+            return out;
+        }
+        java.util.Map<String, String> names = new java.util.HashMap<>();
+        for (com.rndmodgames.futtoboru.system.data.NationalData.Capped c : nat.capped(country)) {
+            Person p = db == null ? null : db.getPersonByDataId(c.person());
+            names.put(c.id(), p == null ? c.id() : name(p, null));
+        }
+        for (com.rndmodgames.futtoboru.system.data.NationalData.Lineup l : nat.lineupsUpTo(country, day)) {
+            if (out.size() >= PRINTED_SHOWN) {
+                break;
+            }
+            out.add(new Printed(l.date(), l.opponent(), l.competition(), named(names, l.xi()), named(names, l.subs())));
+        }
+        return out;
+    }
+
+    private static List<String> named(java.util.Map<String, String> names, List<String> ids) {
+        List<String> out = new ArrayList<>();
+        for (String id : ids) {
+            out.add(names.getOrDefault(id, id));
+        }
+        return out;
     }
 
     /** How many men each table shows. */
@@ -108,7 +152,7 @@ public final class NationalHistory {
         for (Player p : players) {
             for (CapRecord r : p.getCapRecords()) {
                 if (country.equals(r.getCountry()) && r.getCaps() > 0) {
-                    men.add(new Man(name(p.getPerson(), p.getId()), r.getCaps(), r.getGoals()));
+                    men.add(new Man(name(p.getPerson(), p.getId()), r.getCaps(), r.getGoals(), p));
                 }
             }
         }

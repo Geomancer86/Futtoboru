@@ -46,11 +46,18 @@ public final class ClubFrontPage {
                 game.getSession().database().getGameData());
         VisTable page = new VisTable(true);
         page.add(header(club, data, game, save, menu)).left().row();
+        VisTable squad = new VisTable(true);
+        squad.setName(SQUAD_NAME);
+        squad.add(heading(LanguageModLoader.getValue("club_front_squad"))).left().row();
         if (!data.strip.isEmpty()) {
-            page.add(heading(LanguageModLoader.getValue("club_front_squad"))).left().row();
-            page.add(strip(data, club, menu,
+            squad.add(strip(data, club, menu,
                     save.getGameDate() == null ? null : save.getGameDate().toLocalDate())).left().row();
+        } else { // UXP-05: an empty state with a way forward
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("club_front_no_squad"));
+            none.setColor(UiTheme.color("text.muted"));
+            squad.add(none).left().row();
         }
+        page.add(squad).left().row();
         page.add(heading(LanguageModLoader.getValue("club_front_results"))).left().row();
         page.add(results(data, menu)).left().row();
         if (!data.legends.isEmpty()) {
@@ -59,6 +66,11 @@ public final class ClubFrontPage {
         }
         return page;
     }
+
+    /** UXP-05: the name of the squad block (the primary action of another club's page scrolls to it) */
+    public static final String SQUAD_NAME = "club-front-squad";
+    /** UXP-05: the name of the secretary's link */
+    public static final String SECRETARY_NAME = "club-front-secretary";
 
     /** F-18: the name of the current-league link on the front page, for the links test (LINK-04). */
     public static final String LEAGUE_LINK_NAME = "club-front-league";
@@ -118,8 +130,25 @@ public final class ClubFrontPage {
         LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
         Color shirt = MatchPreviewScreenTable.kitColour(club, today);
         info.add(new Image(VisUI.getSkin().newDrawable("white", shirt))).size(UiTheme.size("preview.chip")).left().row();
-        if (data.secretary != null) {
-            line(info, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save, club) + ":", data.secretary);
+        {
+            // UXP-05: the secretary (or manager) is a link to his page; a post nobody holds says so
+            com.rndmodgames.futtoboru.data.Person top =
+                    com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(save, club);
+            VisLabel k = new WrapLabel(com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(save, club) + ":");
+            k.setColor(UiTheme.color("text.secondary"));
+            info.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
+            VisLabel who;
+            if (top != null && data.secretary != null) {
+                who = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, top, data.secretary);
+            } else {
+                who = new WrapLabel(data.secretary != null ? data.secretary
+                        : LanguageModLoader.getValue("club_post_vacant"));
+                if (data.secretary == null) {
+                    who.setColor(UiTheme.color("status.vacant"));
+                }
+            }
+            who.setName(SECRETARY_NAME);
+            info.add(who).left().row();
         }
         if (save.getCurrentClub() != null && club.getId() != null && club.getId().equals(save.getCurrentClub().getId())
                 && (save.getDelegateStanding() != null || !save.getDelegateBook().isEmpty())) {

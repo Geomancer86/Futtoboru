@@ -46,6 +46,11 @@ public class NationalDeskScreenTable extends VisTable {
     public static final String SQUAD_NAME = "nat-desk-squad";
     public static final String RESULTS_NAME = "nat-desk-results";
     public static final String NONE_NAME = "nat-desk-none";
+    /** UXP-27: the action card, its primary and why line, and the card of his club's men called up */
+    public static final String CARD_NAME = "nat-desk-actions";
+    public static final String PRIMARY_NAME = "nat-desk-primary";
+    public static final String WHY_NAME = "nat-desk-primary-why";
+    public static final String MINE_NAME = "nat-desk-mine";
     public static final String POOL_BUTTON_NAME = "nat-desk-pool";
     public static final String HISTORY_NAME = "nat-desk-history";
     /** NAT-23: the name of a side's history link is this plus the country id */
@@ -109,20 +114,28 @@ public class NationalDeskScreenTable extends VisTable {
         String side = CallUps.countryName(desk.country());
         content.add(CompetitionUi.title(LanguageModLoader.format("nat_desk_title", side))).padLeft(pad).padTop(pad).row();
 
+        content.add(primaryCard(save, desk, side)).padLeft(pad).padTop(UiTheme.space("sm")).left().row(); // UXP-27
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(780f); // UXP-27: the cards side by side where the window is wide
+        content.add(flow).growX().padLeft(pad).padRight(pad).padTop(UiTheme.space("md")).row();
+        VisTable calledUp = minesCard(save, desk);
+        if (calledUp != null) {
+            flow.with(calledUp);
+        }
+
         VisTable post = card(POST_NAME, LanguageModLoader.getValue("nat_desk_post"));
         line(post, LanguageModLoader.format("nat_desk_since", side,
                 desk.since() == null ? "" : GameFormat.mediumDate(desk.since())), "text.primary");
         Club club = save.getCurrentClub();
         line(post, club != null ? LanguageModLoader.format("nat_desk_club_too", club.getName())
                 : LanguageModLoader.getValue("nat_desk_no_club"), "text.secondary");
-        content.add(post).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(post);
 
         VisTable staff = staffCard.build(save, desk.country(), Futtoboru.randomOf((Futtoboru) game),
                 this::updateDynamicComponents); // NAT-16
-        content.add(staff).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(staff);
 
-        content.add(NationalBudgetCard.build(save, desk.country(), day, this::updateDynamicComponents)).padLeft(pad).padTop(UiTheme.space("md")).left()
-                .row(); // NAT-17
+        flow.with(NationalBudgetCard.build(save, desk.country(), day, this::updateDynamicComponents)); // NAT-17
 
         VisTable standing = card(STANDING_NAME, LanguageModLoader.getValue("nat_desk_standing"));
         String word = LanguageModLoader.getValue(CONFIDENCE_KEYS[desk.confidenceBand() - 1]);
@@ -136,7 +149,7 @@ public class NationalDeskScreenTable extends VisTable {
                     PerceptionStars.withText(aimWord, PerceptionStars.whole(NationalAims.stars(mine.aimLevel())))),
                     "text.primary");
         }
-        content.add(standing).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(standing);
 
         VisTable fixtures = card(FIXTURES_NAME, LanguageModLoader.getValue("nat_desk_fixtures"));
         if (desk.fixtures().isEmpty()) {
@@ -147,7 +160,7 @@ public class NationalDeskScreenTable extends VisTable {
                     CallUps.countryName(f.home()), CallUps.countryName(f.away()), competition(f.competition())),
                     "text.primary");
         }
-        content.add(fixtures).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(fixtures);
 
         if (desk.next() != null) {
             CallUps.Fixture next = desk.next();
@@ -174,10 +187,10 @@ public class NationalDeskScreenTable extends VisTable {
                 }
             });
             squad.add(name).left().padLeft(UiTheme.space("md")).row();
-            content.add(squad).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            flow.with(squad);
         }
 
-        content.add(arrangeCard(save, day, side)).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(arrangeCard(save, day, side));
 
         VisTable results = card(RESULTS_NAME, LanguageModLoader.getValue("nat_desk_results"));
         if (desk.results().isEmpty()) {
@@ -188,7 +201,7 @@ public class NationalDeskScreenTable extends VisTable {
                     CallUps.countryName(e.home()), e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away()),
                     competition(e.competition())), "text.primary");
         }
-        content.add(results).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(results);
 
         // NAT-23: the history page of the side and of each side it meets or met
         VisTable history = card(HISTORY_NAME, LanguageModLoader.getValue("nat23_histories"));
@@ -214,8 +227,57 @@ public class NationalDeskScreenTable extends VisTable {
             });
             history.add(link).left().padLeft(UiTheme.space("md")).row();
         }
-        content.add(history).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(history);
         content.add().height(UiTheme.space("lg")).row();
+    }
+
+    /** UXP-27: the primary: name the men for the next international, else the side's history */
+    private VisTable primaryCard(SaveGame save, NationalDesk desk, String side) {
+        CallUps.Fixture next = desk.next();
+        if (next == null) {
+            return com.rndmodgames.futtoboru.tables.jobs.JobsActions.card(CARD_NAME, PRIMARY_NAME, WHY_NAME,
+                    LanguageModLoader.format("uxp27_nd_history", side), "tip_uxp27_nd_history",
+                    LanguageModLoader.format("uxp27_nd_why_none", side), () -> {
+                        if (menuManager != null) {
+                            menuManager.setSelectedNationalSide(desk.country());
+                            menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_HISTORY);
+                        }
+                    });
+        }
+        String date = GameFormat.mediumDate(next.date());
+        Club own = save.getCurrentClub();
+        long ofMine = own == null ? 0 : desk.squad().stream().filter(m -> m.club() == own).count();
+        return com.rndmodgames.futtoboru.tables.jobs.JobsActions.card(CARD_NAME, PRIMARY_NAME, WHY_NAME,
+                LanguageModLoader.format("uxp27_nd_name", CallUps.countryName(next.home()),
+                        CallUps.countryName(next.away()), date),
+                "tip_uxp27_nd_name",
+                LanguageModLoader.format("uxp27_nd_why_next", competition(next.competition()), date,
+                        desk.squad().size(), ofMine), () -> {
+                            if (menuManager != null) {
+                                menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_POOL);
+                            }
+                        });
+    }
+
+    /** UXP-27: the men of his own club called up for the next international, with the date; null with no club or none */
+    private VisTable minesCard(SaveGame save, NationalDesk desk) {
+        Club own = save.getCurrentClub();
+        if (own == null || desk.next() == null) {
+            return null;
+        }
+        VisTable card = card(MINE_NAME, LanguageModLoader.format("uxp27_nd_mine", own.getName()));
+        String date = GameFormat.mediumDate(desk.next().date());
+        boolean any = false;
+        for (NationalDesk.Man m : desk.squad()) {
+            if (m.club() == own) {
+                any = true;
+                line(card, LanguageModLoader.format("uxp27_nd_man", name(m), date), "text.primary");
+            }
+        }
+        if (!any) {
+            line(card, LanguageModLoader.format("uxp27_nd_mine_none", date), "text.secondary");
+        }
+        return card;
     }
 
     /** NAT-18: offer a friendly inside a window of the body, to a side whose body has one open; the answer shows below. */
@@ -333,23 +395,16 @@ public class NationalDeskScreenTable extends VisTable {
         return (first + " " + last).trim();
     }
 
+    /** UXP-30's shared card, line and prose (NationalUx), so the desk looks like the other national screens */
     private static VisTable card(String name, String heading) {
-        VisTable card = new VisTable(true);
-        card.setName(name);
-        card.top().left();
-        card.add(CompetitionUi.heading(heading)).growX().left().row();
-        return card;
+        return NationalUx.card(name, heading);
     }
 
     private static void line(VisTable card, String text, String color) {
-        card.add(prose(text, color)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                .padLeft(UiTheme.space("md")).row();
+        NationalUx.line(card, text, color);
     }
 
     private static VisLabel prose(String text, String color) {
-        VisLabel label = new WrapLabel(text);
-        label.setWrap(true);
-        label.setColor(UiTheme.color(color));
-        return label;
+        return NationalUx.prose(text, color);
     }
 }

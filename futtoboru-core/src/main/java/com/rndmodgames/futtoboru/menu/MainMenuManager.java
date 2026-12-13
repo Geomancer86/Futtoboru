@@ -185,8 +185,10 @@ public class MainMenuManager {
         countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
         countryScreenTable.setMenuManager(this);
         lawsScreenTable = new com.rndmodgames.futtoboru.tables.laws.LawsScreenTable(game); // POL-06
+        lawsScreenTable.setMenuManager(this); // UXP-23
         staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
+        worldCupScreenTable.setMenuManager(this); // UXP-30
         nationalDeskScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable(game); // NAT-14a
         nationalDeskScreenTable.setMenuManager(this);
         nationalPoolScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalPoolScreenTable(game); // NAT-15
@@ -194,6 +196,7 @@ public class MainMenuManager {
         nationalMatchScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalMatchScreenTable(game); // NAT-19
         nationalMatchScreenTable.setMenuManager(this);
         nationalHistoryScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalHistoryScreenTable(game); // NAT-23
+        nationalHistoryScreenTable.setMenuManager(this); // UXP-30
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -211,6 +214,7 @@ public class MainMenuManager {
         historyScreenTable.setMenuManager(this);
         clubInfoScreenTable = new ClubInfoScreenTable(game);
         financesScreenTable = new FinancesScreenTable(game);
+        financesScreenTable.setMenuManager(this); // UXP-08
         committeeScreenTable = new com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable(game);
         trainingScreenTable = new com.rndmodgames.futtoboru.tables.club.TrainingScreenTable(game);
         competitionsScreenTable = new CompetitionsScreenTable(game);
@@ -273,6 +277,7 @@ public class MainMenuManager {
 
         // Set menu manager references
         clubBrowserScreenTable.setMenuManager(this);
+        jobBoardScreenTable.setMenuManager(this);
         clubDetailScreenTable.setMenuManager(this);
         jobOfferScreenTable.setMenuManager(this);
         negotiationScreenTable.setMenuManager(this);
@@ -281,8 +286,10 @@ public class MainMenuManager {
         
         
         // set the current screen by default; a drill-down (e.g. back from Settings) can still go Back to its entry
-        history.reset(MenuEntries.entryScreenFor(navigation.current(), menuHub));
-        setActiveMainScreen(navigation.current());
+        // FIX-PERC-NAV: a page whose subject this manager does not hold (a man, a club...) opens on Home instead
+        GameScreenId opening = MenuEntries.openingScreen(navigation.current());
+        history.reset(MenuEntries.entryScreenFor(opening, menuHub));
+        setActiveMainScreen(opening);
         
         /**
          * Dynamic Buttons Menu depending on the CURRENT_JOB
@@ -559,6 +566,7 @@ public class MainMenuManager {
     /** UX-01: draws the breadcrumb of the history now */
     private void refreshBreadcrumb() {
         if (breadcrumbBar != null) {
+            breadcrumbBar.setHelpScreen(history.current()); // HELP-CTX-01
             breadcrumbBar.show(Breadcrumb.crumbs(history.entries(), this::pageTitle, Breadcrumb.MAX_CRUMBS));
         }
     }

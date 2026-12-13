@@ -103,9 +103,17 @@ public final class SaveCodec {
      * presidencies, the president's agenda, the executive's motions and outcomes); an older save has none and plays on,
      * the state is made the first time the player stands for a presidency, ASM-10);
      * 18: the politics state holds the exposure ledger (temptations offered, exposure per channel, favours waiting to
-     * return, what came out, the advisors' moods); an older save has none and its presidents start clean, ASM-22).
+     * return, what came out, the advisors' moods); an older save has none and its presidents start clean, ASM-22);
+     * 19: the game holds its optional {@code cappedHolder} (the holding club of the sourced capped men of no club);
+     * an older save has none and the holder is made lazily on the first day a side's sourced pool needs it, NAT-ARG67);
+     * 20: the game holds its optional {@code signingBriefs} (the signing briefs filed with a club's transfer-fees
+     * holder); an older save has none, BRIEF-01);
+     * 21: the game holds its optional {@code bidTalks} (the player's bid forms and fee agreements waiting for terms);
+     * an older save has none and its bid forms open fresh, SIGN-FIX-04);
+     * 22: the game holds its optional {@code signingSteps} (each Signing view's step and a free man's drafted terms);
+     * an older save has none and its views open at the Target step, SIGN-FOLLOW).
      */
-    public static final int SAVE_VERSION = 18;
+    public static final int SAVE_VERSION = 22;
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;
@@ -332,6 +340,16 @@ public final class SaveCodec {
                 game.getMainAuthority());
     }
 
+    /** UXP-25: the player's post at the club in the era's words, null when it cannot be worked out (never blocks a save) */
+    private static String roleWord(SaveGame game, Club club) {
+        try {
+            String word = com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(game, club);
+            return word == null || word.isBlank() ? null : word;
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
     private static void writeSummary(Json json, SaveGame game, String saveName) {
         json.writeObjectStart("summary");
         json.writeValue("name", saveName);
@@ -346,6 +364,10 @@ public final class SaveCodec {
         if (club != null) {
             json.writeValue("club", club.getName());
             json.writeValue("clubDataId", club.getDataId());
+            String role = roleWord(game, club);
+            if (role != null) {
+                json.writeValue("role", role); // UXP-25: optional header field, no save version change
+            }
         }
         if (game.getGameDate() != null) {
             json.writeValue("gameDate", game.getGameDate().toString());

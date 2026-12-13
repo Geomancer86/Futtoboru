@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.club;
 
 import java.time.LocalDate;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -50,8 +51,10 @@ public final class ChairmanLetter {
         m.setMessageType(MESSAGE_TYPE);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.getValue("chairman_letter_title"));
-        m.setPlainTextMessage(LanguageModLoader.format("chairman_letter_body", name, club.getName(), budget, bill,
-                wageRule(day, club), Integer.toString(squad), LanguageModLoader.getValue("chairman_letter_signed")));
+        // LINK-ALL-01: the chairman and the club named in the text are links
+        LetterTokens.set(m, LanguageModLoader.format("chairman_letter_body", LetterTokens.person(owner, name),
+                LetterTokens.club(club), budget, bill, wageRule(day, club), Integer.toString(squad),
+                LanguageModLoader.getValue("chairman_letter_signed")));
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

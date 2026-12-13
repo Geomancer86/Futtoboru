@@ -68,6 +68,10 @@ public class SquadScreenTable extends VisTable{
             UiTheme.style("button.toggle"));
     private final VisTextButton depthTab = new VisTextButton(LanguageModLoader.getValue("squad_depth_tab"),
             UiTheme.style("button.toggle"));
+    /** UXP-02: the one main action of our own squad: pick the side (opens the team sheet) */
+    public static final String PICK_SIDE = "squad-pick-side";
+    private final VisTextButton pickSideButton = new VisTextButton(LanguageModLoader.getValue("uxp_squad_pick_side"),
+            UiTheme.style("button.primary"));
     private final TeamSheetEditor teamSheetEditor = new TeamSheetEditor();
     private final VisScrollPane teamSheetScrollPane = UiScroll.vertical(teamSheetEditor);
     private SquadDepthTable depthTable;
@@ -176,6 +180,14 @@ public class SquadScreenTable extends VisTable{
             }
         });
         tabRow.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(retainedListButton, "tip_ux_squad_retained_button"));
+        pickSideButton.setName(PICK_SIDE);
+        pickSideButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                showTeamSheet();
+            }
+        });
+        tabRow.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(pickSideButton, "tip_uxp_squad_pick_side"));
 
         // Players List Component (wrapped in scroll pane for horizontal scrolling)
         this.addSeparator();
@@ -219,7 +231,14 @@ public class SquadScreenTable extends VisTable{
         }
     }
 
+    /** UXP-02: "Pick the side" shows on our own club's list of men, where the next step is choosing the eleven */
+    private void showPickSide() {
+        boolean own = displayedClub != null && TeamSheets.isManaged(displayedClub, game.getSession().getGame());
+        pickSideButton.setVisible(own && playersTab.isChecked());
+    }
+
     private void showTab() {
+        showPickSide();
         if (depthTab.isChecked()) {
             if (displayedClub != null) {
                 depthTable.show(displayedClub);
@@ -299,6 +318,7 @@ public class SquadScreenTable extends VisTable{
         }
         
         // Update Players List Component
+        playersList.setClub(displayedClub);
         playersList.setCurrentPlayers(displayedClub.getPlayers());
         
         //

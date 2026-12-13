@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.internationals;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.util.List;
 
@@ -112,7 +113,7 @@ public final class NationalMatchDay {
         if (TournamentPlay.isTournament(game, f)) {
             return tournamentSides(game, f);
         }
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, f.date());
         NationalData nat = CallUps.national();
         NationalManagers.Post hm = NationalManagers.ensure(game, nat, f.home(), f.date());
         NationalManagers.Post am = NationalManagers.ensure(game, nat, f.away(), f.date());
@@ -133,7 +134,7 @@ public final class NationalMatchDay {
      * A side short of men is made up with generated men (Q-NAT-4 A), so this is null only without data.
      */
     static Sides tournamentSides(SaveGame game, CallUps.Fixture f) {
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, f.date());
         NationalData nat = CallUps.national();
         NationalSelection.Squad home = tournamentSquad(game, clubs, f.home(), f.date());
         NationalSelection.Squad away = tournamentSquad(game, clubs, f.away(), f.date());
@@ -194,7 +195,7 @@ public final class NationalMatchDay {
         if (messages != null) {
             Message m = report(game, f, e);
             if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
-                m.setPlainTextMessage(m.getPlainTextMessage() + " " + LanguageModLoader.getValue(
+                LetterTokens.append(m, " " + LanguageModLoader.getValue(
                         tie.winner().equals(NationalJob.country(game)) ? "nat21_ko_through" : "nat21_ko_out"));
             }
             messages.deliverMessage(m);
@@ -218,8 +219,8 @@ public final class NationalMatchDay {
         Message m = letter(MSG_PREVIEW, game);
         m.setTitle(LanguageModLoader.format("nat19_preview_title", paper.name(), CallUps.countryName(own),
                 CallUps.countryName(other)));
-        m.setPlainTextMessage(LanguageModLoader.format("nat19_preview_text", paper.name(), CallUps.countryName(own),
-                CallUps.countryName(other), f.venue() == null ? "" : f.venue(), GameFormat.mediumDate(f.date())));
+        LetterTokens.set(m, LanguageModLoader.format("nat19_preview_text", paper.name(), CallUps.linked(own),
+                CallUps.linked(other), f.venue() == null ? "" : f.venue(), GameFormat.mediumDate(f.date())));
         return m;
     }
 
@@ -236,8 +237,8 @@ public final class NationalMatchDay {
                 e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away())));
         String verdict = LanguageModLoader.getValue(mine > theirs ? "nat19_report_won"
                 : mine < theirs ? "nat19_report_lost" : "nat19_report_drawn");
-        m.setPlainTextMessage(LanguageModLoader.format("nat19_report_text", paper.name(), CallUps.countryName(own),
-                CallUps.countryName(other), mine, theirs, verdict));
+        LetterTokens.set(m, LanguageModLoader.format("nat19_report_text", paper.name(), CallUps.linked(own),
+                CallUps.linked(other), mine, theirs, verdict));
         return m;
     }
 

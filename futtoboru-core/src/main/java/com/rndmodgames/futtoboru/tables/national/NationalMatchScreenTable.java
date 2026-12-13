@@ -22,6 +22,8 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.ui.CardFlow;
+import com.rndmodgames.futtoboru.ui.EmptyState;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -47,10 +49,14 @@ public class NationalMatchScreenTable extends VisTable {
     public static final String REPORT_NAME = "nat-match-report";
     public static final String DESK_NAME = "nat-match-desk";
     public static final String NONE_NAME = "nat-match-none";
+    /** UXP-30: the two sides as links, and the why line under the primary */
+    public static final String SIDES_NAME = "nat-match-sides";
+    public static final String WHY_NAME = "nat-match-why";
 
     private final Game game;
     private final VisTable content = new VisTable(false);
     private MainMenuManager menuManager;
+    private CardFlow flow;
 
     public NationalMatchScreenTable(Game parent) {
         super(true);
@@ -94,10 +100,16 @@ public class NationalMatchScreenTable extends VisTable {
         title.setName(TITLE_NAME);
         content.add(title).padLeft(pad).padTop(pad).row();
         String venue = f != null ? f.venue() : played.venue();
+        VisTable sides = new VisTable();
+        NationalUx.row(sides, NationalUx.side(menuManager, home), NationalUx.piece(LanguageModLoader.getValue("uxp30_match_v"),
+                "text.secondary"), NationalUx.side(menuManager, away));
+        sides.setName(SIDES_NAME);
+        content.add(sides).padLeft(pad).left().row();
         content.add(prose(LanguageModLoader.format("nat19_when", GameFormat.mediumDate(day),
                 venue == null ? "" : venue), "text.secondary")).padLeft(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                     .row();
 
+        flow = new CardFlow(UiTheme.space("sm")).columnCap(700f);
         VisTable press = card(PRESS_NAME, LanguageModLoader.getValue("nat19_press"));
         Message letter = lastLetter(save, NationalMatchDay.MSG_PREVIEW);
         line(press, letter == null ? LanguageModLoader.getValue("nat19_press_none") : letter.getTitle(),
@@ -105,21 +117,14 @@ public class NationalMatchScreenTable extends VisTable {
         if (letter != null && letter.getPlainTextMessage() != null) {
             line(press, letter.getPlainTextMessage(), "text.secondary");
         }
-        content.add(press).padLeft(pad).padTop(UiTheme.space("md")).left().row();
-
         if (f != null) {
             sheetCard(save, country, f, pad);
-            VisTable go = new VisTable(true);
-            if (menuManager != null && menuManager.canWatchNational()) {
-                VisTextButton watch = button(WATCH_NAME, "nat19_watch", menuManager::watchNational);
-                go.add(watch).left();
-            }
-            VisTextButton play = button(PLAY_NAME, "nat19_play", this::playNow);
-            go.add(play).left();
-            content.add(go).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            flow.with(press);
         } else {
             resultCard(save, country, played, pad);
+            flow.with(press);
         }
+        content.add(flow).padLeft(pad).padTop(UiTheme.space("md")).left().growX().row();
         content.add().height(UiTheme.space("lg")).row();
     }
 
@@ -133,20 +138,32 @@ public class NationalMatchScreenTable extends VisTable {
                 : LanguageModLoader.format("nat19_sheet_named", named, inXi, NationalPool.XI), "text.primary");
         line(sheet, LanguageModLoader.getValue(state != null && state.tactic() != null ? "nat19_tactic_own"
                 : "nat19_tactic_era"), "text.secondary");
+        // UXP-30: the team sheet is the primary until a squad is named, then the match itself is
+        boolean named0 = named == 0;
+        VisLabel why = prose(LanguageModLoader.getValue(named0 ? "uxp30_match_why_sheet" : "uxp30_match_why_play"),
+                "text.secondary");
+        why.setName(WHY_NAME);
+        sheet.add(why).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
         VisTable row = new VisTable(true);
         row.add(button(SHEET_BUTTON_NAME, "nat19_sheet_button",
-                () -> menuManager.setActiveMainScreen(GameScreenId.NATIONAL_POOL))).left();
-        row.add(button(TACTICS_BUTTON_NAME, "nat19_tactics_button", () -> openTactics(save, country, f))).left();
-        sheet.add(row).left().padLeft(UiTheme.space("md")).row();
-        content.add(sheet).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+                () -> menuManager.setActiveMainScreen(GameScreenId.NATIONAL_POOL), named0)).left();
+        row.add(button(TACTICS_BUTTON_NAME, "nat19_tactics_button", () -> openTactics(save, country, f), false)).left();
+        sheet.add(row).left().row();
+        VisTable go = new VisTable(true);
+        if (menuManager != null && menuManager.canWatchNational()) {
+            go.add(button(WATCH_NAME, "nat19_watch", menuManager::watchNational, false)).left();
+        }
+        go.add(button(PLAY_NAME, "nat19_play", this::playNow, !named0)).left();
+        sheet.add(go).left().row();
+        flow.with(sheet);
     }
 
     private void resultCard(SaveGame save, String country, NationalRecord.Entry e, float pad) {
         VisTable result = card(RESULT_NAME, LanguageModLoader.getValue("nat19_result"));
-        line(result, LanguageModLoader.format("nat19_score", CallUps.countryName(e.home()), e.homeGoals(),
-                e.awayGoals(), CallUps.countryName(e.away())), "text.primary");
+        NationalUx.row(result, NationalUx.side(menuManager, e.home()), NationalUx.piece(e.homeGoals() + "-" + e.awayGoals(),
+                "text.primary"), NationalUx.side(menuManager, e.away()));
         line(result, scorers(e), "text.secondary");
-        content.add(result).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(result);
 
         VisTable report = card(REPORT_NAME, LanguageModLoader.getValue("nat19_report"));
         Message letter = lastLetter(save, NationalMatchDay.MSG_REPORT);
@@ -156,9 +173,8 @@ public class NationalMatchScreenTable extends VisTable {
                 line(report, letter.getPlainTextMessage(), "text.secondary");
             }
         }
-        content.add(report).padLeft(pad).padTop(UiTheme.space("md")).left().row();
-        content.add(button(DESK_NAME, "nat19_desk", this::backToDesk)).padLeft(pad).padTop(UiTheme.space("md"))
-                .left().row();
+        report.add(button(DESK_NAME, "nat19_desk", this::backToDesk, true)).left().row();
+        flow.with(report);
     }
 
     private static String scorers(NationalRecord.Entry e) {
@@ -234,14 +250,16 @@ public class NationalMatchScreenTable extends VisTable {
     }
 
     private void note(float pad, String key) {
-        VisLabel none = prose(LanguageModLoader.getValue(key), "text.secondary");
+        EmptyState none = new EmptyState(LanguageModLoader.getValue(key), LanguageModLoader.getValue("uxp30_match_none_why"),
+                menuManager == null ? null : LanguageModLoader.getValue("uxp30_match_none_go"),
+                () -> menuManager.setActiveMainScreen(GameScreenId.NATIONAL_DESK));
         none.setName(NONE_NAME);
-        content.add(none).padLeft(pad).padTop(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                .row();
+        content.add(none).padLeft(pad).padTop(pad).left().row();
     }
 
-    private static VisTextButton button(String name, String key, Runnable run) {
-        VisTextButton b = new VisTextButton(LanguageModLoader.getValue(key));
+    private static VisTextButton button(String name, String key, Runnable run, boolean primary) {
+        VisTextButton b = primary ? new VisTextButton(LanguageModLoader.getValue(key), UiTheme.style("button.primary"))
+                : new VisTextButton(LanguageModLoader.getValue(key));
         b.setName(name);
         b.addListener(new ChangeListener() {
             @Override
@@ -253,16 +271,11 @@ public class NationalMatchScreenTable extends VisTable {
     }
 
     private static VisTable card(String name, String heading) {
-        VisTable card = new VisTable(true);
-        card.setName(name);
-        card.top().left();
-        card.add(CompetitionUi.heading(heading)).growX().left().row();
-        return card;
+        return NationalUx.card(name, heading);
     }
 
     private static void line(VisTable card, String text, String color) {
-        card.add(prose(text, color)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                .padLeft(UiTheme.space("md")).row();
+        NationalUx.line(card, text, color);
     }
 
     private static VisLabel prose(String text, String color) {

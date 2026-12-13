@@ -170,6 +170,40 @@ public final class InboxData {
         return out;
     }
 
+    /** UXP-01: the letters of one kind (null: every kind), in the order given. */
+    public static List<Message> ofKind(List<Message> shown, Kind kind) {
+        if (kind == null) {
+            return shown;
+        }
+        List<Message> out = new ArrayList<>();
+        for (Message m : shown) {
+            if (kindOf(m) == kind) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * UXP-01: the letters that wait on the secretary's answer first (read or not), the rest after them, each part in the
+     * order it came in (a stable split).
+     */
+    public static List<Message> answersFirst(SaveGame game, List<Message> shown, LocalDate today) {
+        if (game == null || today == null) {
+            return shown;
+        }
+        List<Message> asking = new ArrayList<>();
+        List<Message> rest = new ArrayList<>();
+        for (Message m : shown) {
+            (ReplyMarks.awaiting(game, m, today) ? asking : rest).add(m);
+        }
+        if (asking.isEmpty()) {
+            return shown;
+        }
+        asking.addAll(rest);
+        return asking;
+    }
+
     /** QOL-14: the filed letters, newest first (ties: highest id first). */
     public static List<Message> filed(List<Message> all) {
         List<Message> out = new ArrayList<>();
@@ -249,6 +283,38 @@ public final class InboxData {
         return m.getReplyBy() != null
                 ? LanguageModLoader.format("inbox_reply_by", GameFormat.mediumDate(m.getReplyBy().toLocalDate()))
                 : LanguageModLoader.getValue("inbox_reply_no_date");
+    }
+
+    /**
+     * UXP-13: "Reply by 14 May 1889: 3 days left" (the last day: "today is the last day"), or the plain
+     * {@link #replyByLine} for a letter without a day to show; the date is in the game's form.
+     */
+    public static String deadlineLine(Message m, LocalDate today) {
+        if (m.getReplyBy() == null || today == null) {
+            return replyByLine(m);
+        }
+        LocalDate by = m.getReplyBy().toLocalDate();
+        long left = java.time.temporal.ChronoUnit.DAYS.between(today, by);
+        String when = left <= 0 ? LanguageModLoader.getValue("inbox_deadline_today")
+                : left == 1 ? LanguageModLoader.getValue("inbox_deadline_one")
+                : LanguageModLoader.format("inbox_deadline_days", left);
+        return LanguageModLoader.format("inbox_deadline", GameFormat.mediumDate(by), when);
+    }
+
+    /**
+     * UXP-13: the nearest letter of {@code shown} after (step 1) or before (step -1) position {@code at} that still
+     * awaits an answer on {@code today}, or null when none does.
+     */
+    public static Message unansweredNeighbour(SaveGame game, List<Message> shown, int at, int step, LocalDate today) {
+        if (at < 0 || today == null) {
+            return null;
+        }
+        for (int i = at + step; i >= 0 && i < shown.size(); i += step) {
+            if (ReplyMarks.awaiting(game, shown.get(i), today)) {
+                return shown.get(i);
+            }
+        }
+        return null;
     }
 
     /** DESK-01b: the Inbox entry of the left menu: "Inbox", or with the count of letters to answer. */

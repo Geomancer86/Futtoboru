@@ -307,6 +307,8 @@ public class ArrangeFriendlyTable extends VisTable {
 
     private void updateSendButton() {
         sendButton.setDisabled(currentClub == null || selectedDate == null || selectedOpponent() == null);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(sendButton, selectedDate == null
+                ? "tip_help_friendly_pick_date" : "tip_help_friendly_pick_opponent", null); // HELP-CTX-02
         updateLamps();
         updateGala();
         updateLight();

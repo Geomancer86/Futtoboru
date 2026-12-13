@@ -9,6 +9,7 @@ import java.util.Locale;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Player;
@@ -125,14 +126,30 @@ public final class AiOffers {
         targets.sort(Comparator.comparingDouble((Target t) -> -appeal(rival, t, day)).thenComparing(t -> t.man().getId()));
     }
 
+    /**
+     * BRIEF-02 (D31, one search for every buyer): true when {@code own} is a club {@code buyer} may buy men from on the
+     * day (another club with men, a fee asked between them). The player's recruitment desk reads this too.
+     */
+    static boolean sellsTo(SaveGame game, Club buyer, Club own, LocalDate day) {
+        return own.getId() != null && !own.getId().equals(buyer.getId()) && LeagueDetail.hasMen(game, own)
+                && Poaching.feeAsked(game, buyer, own, day);
+    }
+
+    /** BRIEF-02: true when {@code p} of {@code own} may be bought by {@code buyer} (on the market, not agreed away, the gates open) */
+    static boolean buyable(SaveGame game, Club buyer, Club own, Player p, LocalDate day) {
+        return p != null && p.getId() != null && p.getPosition() != null && Poaching.onMarket(game, own, p)
+                && Registrations.pendingOf(game, p.getId()) == null // SIGN-E2E: his move is agreed already
+                && !BidTalks.owesTerms(game, p.getId()) // SIGN-FIX: his fee is agreed, terms are owed
+                && TransferGates.allowed(p, own, buyer, day);
+    }
+
     /** the men of other clubs {@code rival} needs and could bid for on the day */
     static List<Target> targets(SaveGame game, Club rival, ClubJudges judges, LocalDate day) {
         List<Target> out = new ArrayList<>();
         Club human = game.getCurrentClub();
         boolean humanFull = human != null && openTo(game, human) >= MAX_OPEN_TO_PLAYER;
         for (Club own : ContractManager.uniqueClubs(game)) {
-            if (own.getId() == null || own.getId().equals(rival.getId()) || !LeagueDetail.hasMen(game, own)
-                    || !Poaching.feeAsked(game, rival, own, day)) {
+            if (!sellsTo(game, rival, own, day)) {
                 continue;
             }
             boolean mine = Shortlists.isHuman(game, own);
@@ -140,8 +157,7 @@ public final class AiOffers {
                 continue;
             }
             for (Player p : own.getPlayers()) {
-                if (p == null || p.getId() == null || p.getPosition() == null || !Poaching.onMarket(game, own, p)
-                        || !TransferGates.allowed(p, own, rival, day)) {
+                if (!buyable(game, rival, own, p, day)) {
                     continue;
                 }
                 // the player's man: only his own "will not sell" stops a bid; an AI club's: its asking price's answer
@@ -224,10 +240,17 @@ public final class AiOffers {
                 == TransferBudget.Verdict.REFUSE) {
             return null;
         }
-        String why = why(rival, own, p, t.need(), t.place(), fee, day);
+        String whyMarked = whyMarked(rival, own, p, t.need(), t.place(), fee, day);
+        String why = LetterTokens.strip(whyMarked);
         if (!mine) {
             // D31: between AI clubs the haggle already ran (aiFee): the fee is agreed and he moves
-            Approach a = Poaching.make(game, rival, own, p, offered * 12, now, fee);
+            // SIGN-FIX decision 7 (D31): his agreedWage is what he agrees to by the terms logic the player's offers meet
+            Integer agreedWage = aiTerms(game, rival, p, day, now, root);
+            if (agreedWage == null || !Poaching.canPay(game, rival, Math.max(1, agreedWage / 12), day)
+                    || !TransferFees.affords(rival, agreedWage, fee)) {
+                return null;
+            }
+            Approach a = Poaching.make(game, rival, own, p, agreedWage, now, fee);
             a.setOffer(true);
             a.setWhy(why);
             OpenBid.register(game, a, rival, own, p, now);
@@ -250,14 +273,38 @@ public final class AiOffers {
         return a;
     }
 
+    /**
+     * SIGN-FIX decision 7: the weekly wage (engine pence) {@code p} agrees to with {@code rival}: the fair terms put to
+     * him through {@link Signings#decide} (one round; what he asks he is given), or null when he refuses them.
+     */
+    static Integer aiTerms(SaveGame game, Club rival, Player p, LocalDate day, LocalDateTime now, RandomSource root) {
+        com.rndmodgames.futtoboru.data.recruitment.Offer o = Signings.draft(game, rival, p, now);
+        o.setKind(com.rndmodgames.futtoboru.data.recruitment.Offer.PROFESSIONAL);
+        FairOffer.fairTerms(game, rival, p, o, day);
+        o.setClub(rival.getId());
+        o.setPlayer(p.getId());
+        o.setRound(1);
+        Signings.Answer a = Signings.decide(game, rival, o, p, day, root);
+        if (com.rndmodgames.futtoboru.data.recruitment.Offer.ACCEPTED.equals(a.status())
+                || (Signings.REASON_SIGNING_ON.equals(a.reason()))) {
+            return o.getWeeklyPence();
+        }
+        return com.rndmodgames.futtoboru.data.recruitment.Offer.ASKED.equals(a.status()) ? a.askedPence() : null;
+    }
+
     /** "Leeds United offer £30,000 for Collins: they have no inside right of their own." */
     static String why(Club rival, Club own, Player p, Need need, Position place, int fee, LocalDate day) {
+        return LetterTokens.strip(whyMarked(rival, own, p, need, place, fee, day));
+    }
+
+    /** LINK-ALL-02: the same line with the rival club and the man marked as links (for the letter; stored plain) */
+    static String whyMarked(Club rival, Club own, Player p, Need need, Position place, int fee, LocalDate day) {
         // POS-c: the place he would play for the rival, in the day's words for its country (old words before)
         String where = (p.getPosition() == place
                 ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p, com.rndmodgames.futtoboru.engine.country.CountryContext.of(rival), day)
                 : com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(place, rival, day)).toLowerCase(Locale.ROOT);
-        return LanguageModLoader.format(KEY + "why", rival.getName(), TransferMoney.sellerText(rival, own, fee, day),
-                CandidateSources.name(p.getPerson()),
+        return LanguageModLoader.format(KEY + "why", LetterTokens.club(rival), TransferMoney.sellerText(rival, own, fee, day),
+                LetterTokens.player(p, CandidateSources.name(p.getPerson())),
                 LanguageModLoader.format(KEY + "need_" + need.name().toLowerCase(Locale.ROOT), where));
     }
 
@@ -293,12 +340,12 @@ public final class AiOffers {
         }
         if (!TransferFees.affords(x.rival(), a.getOfferedPence(), a.getFeePence())) {
             a.setStatus(Approach.STAYED);
-            return said(game, x, now, LanguageModLoader.format(KEY + "withdrawn", x.rival().getName(), x.name()));
+            return said(game, x, now, LanguageModLoader.format(KEY + "withdrawn", x.rivalT(), x.manT()));
         }
         boolean moved = OpenBid.register(game, a, x.rival(), x.own(), x.man(), now);
         String money = TransferMoney.sellerText(x.rival(), x.own(), a.getFeePence(), day);
         return said(game, x, now, LanguageModLoader.format(moved ? KEY + "accepted" : KEY + "accepted_council",
-                x.rival().getName(), x.name(), money));
+                x.rivalT(), x.manT(), money));
     }
 
     /**
@@ -322,7 +369,7 @@ public final class AiOffers {
             return accept(game, a, now);
         }
         a.setStatus(Approach.STAYED);
-        return said(game, x, now, LanguageModLoader.format(KEY + "walked", x.rival().getName(), x.name(),
+        return said(game, x, now, LanguageModLoader.format(KEY + "walked", x.rivalT(), x.manT(),
                 TransferMoney.sellerText(x.rival(), x.own(), feePence, day)));
     }
 
@@ -339,7 +386,7 @@ public final class AiOffers {
         }
         a.setStatus(Approach.STAYED);
         AskingPrice.refuse(x.own(), x.man(), now);
-        return said(game, x, now, LanguageModLoader.format(KEY + "will_not_sell", x.rival().getName(), x.name(),
+        return said(game, x, now, LanguageModLoader.format(KEY + "will_not_sell", x.rivalT(), x.manT(),
                 GameFormat.mediumDate(now.toLocalDate().plusDays(AskingPrice.HOLD_DAYS))));
     }
 
@@ -355,11 +402,19 @@ public final class AiOffers {
         Parties x = parties(game, a);
         a.setStatus(Approach.STAYED);
         if (x != null) {
-            said(game, x, now, LanguageModLoader.format(KEY + "lapsed", x.rival().getName(), x.name()));
+            said(game, x, now, LanguageModLoader.format(KEY + "lapsed", x.rivalT(), x.manT()));
         }
     }
 
     private record Parties(Club rival, Club own, Player man, String name) {
+        /** LINK-ALL-02: the rival club and the man as link marks for the letter text */
+        String rivalT() {
+            return LetterTokens.club(rival);
+        }
+
+        String manT() {
+            return LetterTokens.player(man, name);
+        }
     }
 
     private static Parties parties(SaveGame game, Approach a) {
@@ -383,6 +438,6 @@ public final class AiOffers {
                     LanguageModLoader.format(KEY + "outcome_title", x.name(), x.rival().getName()), line, x.man(),
                     x.rival());
         }
-        return line;
+        return LetterTokens.strip(line);
     }
 }

@@ -12,6 +12,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.Function;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Message;
@@ -177,7 +178,7 @@ public final class CallUps {
             return picked;
         }
         LocalDate day = today.toLocalDate();
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, today.toLocalDate());
         Set<String> chosen = new HashSet<>();
         for (Club club : clubs) {
             for (Player p : squad(club)) {
@@ -240,7 +241,7 @@ public final class CallUps {
     static List<Club> withMen(SaveGame game, List<Club> clubs) {
         List<Club> out = new ArrayList<>();
         for (Club c : clubs) {
-            if (com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c)) {
+            if (NationalCapped.isHolder(c) || com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c)) {
                 out.add(c);
             }
         }
@@ -332,9 +333,13 @@ public final class CallUps {
      * a manager "has named" (Mr Surname from the row's {@code person}); both when the committee keeps the final say.
      */
     static String body(Pick pick, String country, String date, NationalData.Selection row) {
+        return body(pick, country, date, row, fullName(pick.player()));
+    }
+
+    /** LINK-ALL-01: {@link #body} with the man's name as the caller wrote it (a {@link LetterTokens} link, or plain) */
+    static String body(Pick pick, String country, String date, NationalData.Selection row, String man) {
         String mode = row == null ? "committee" : row.mode();
         String person = row == null ? null : row.person();
-        String man = fullName(pick.player());
         if (person != null && !person.isBlank()) {
             String mr = LanguageModLoader.getValue("form_of_address_title") + " " + person.substring(person.lastIndexOf(' ') + 1);
             if ("manager".equals(mode)) {
@@ -351,14 +356,38 @@ public final class CallUps {
 
     /** The why line: "Ross is wanted for Scotland against England at Kennington Oval, London." */
     public static String why(Pick pick, Function<String, String> countryName) {
+        return LetterTokens.strip(whyMarked(pick, countryName, surname(pick.player())));
+    }
+
+    /** LINK-ALL-03: a country named in a letter, marked so the letter links to its page (plain when it has no record) */
+    public static String linked(String id, Function<String, String> countryName) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        return LetterTokens.country(db == null || id == null ? null : db.getCountryByDataId(id), countryName.apply(id));
+    }
+
+    /** LINK-ALL-03: {@link #linked(String, Function)} with the loaded database's name */
+    public static String linked(String id) {
+        return linked(id, CallUps::countryName);
+    }
+
+    /** LINK-ALL-01: {@link #why} with the man's short name as the caller wrote it (a link, or plain) */
+    static String whyMarked(Pick pick, Function<String, String> countryName, String shortName) {
         Fixture f = pick.fixture();
         String opponent = pick.country().equals(f.home()) ? f.away() : f.home();
+        String caps = capsWhy(pick); // NAT-ARG67b: "capped 12 times by 1967" for a sourced international
         if (f.venue() == null || f.venue().isBlank()) { // ENGREV-02: no venue on record: no "at ."
-            return LanguageModLoader.format("msg_callup_why_novenue", surname(pick.player()),
-                    countryName.apply(pick.country()), countryName.apply(opponent));
+            return LanguageModLoader.format("msg_callup_why_novenue", shortName,
+                    linked(pick.country(), countryName), linked(opponent, countryName)) + caps;
         }
-        return LanguageModLoader.format("msg_callup_why", surname(pick.player()), countryName.apply(pick.country()),
-                countryName.apply(opponent), f.venue());
+        return LanguageModLoader.format("msg_callup_why", shortName, linked(pick.country(), countryName),
+                linked(opponent, countryName), f.venue()) + caps;
+    }
+
+    /** NAT-ARG67b: the sourced-caps clause of a pick's why line (with its leading space), or "" for any other man. */
+    static String capsWhy(Pick pick) {
+        LocalDate day = pick.fixture().date();
+        int n = NationalCapped.sourcedCaps(pick.player(), day);
+        return n <= 0 ? "" : " " + LanguageModLoader.format("nat67b_why", n, day.getYear());
     }
 
     /** NAT-14a: the player's side's squad for {@code f}, one letter to the national manager naming every man and club. */
@@ -367,8 +396,10 @@ public final class CallUps {
         StringBuilder men = new StringBuilder();
         for (Pick pick : picks) {
             if (country.equals(pick.country())) {
-                men.append(LanguageModLoader.format("nat_squad_letter_man", fullName(pick.player()),
-                        pick.club() == null || pick.club().getName() == null ? "" : pick.club().getName())).append('\n');
+                men.append(LanguageModLoader.format("nat_squad_letter_man",
+                        LetterTokens.player(pick.player(), fullName(pick.player())), // LINK-ALL-01
+                        pick.club() == null || pick.club().getName() == null ? "" : LetterTokens.club(pick.club())))
+                        .append('\n');
             }
         }
         if (men.length() == 0) {
@@ -380,8 +411,8 @@ public final class CallUps {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(country),
                 countryName.apply(opponent), GameFormat.mediumDate(f.date())));
-        m.setPlainTextMessage(LanguageModLoader.format("nat_squad_letter_text", countryName.apply(country),
-                countryName.apply(opponent), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().trim());
+        LetterTokens.set(m, LanguageModLoader.format("nat_squad_letter_text", linked(country, countryName),
+                linked(opponent, countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().trim());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
@@ -391,14 +422,15 @@ public final class CallUps {
         Fixture f = pick.fixture();
         String date = GameFormat.mediumDate(f.date());
         String country = countryName.apply(pick.country());
-        String text = body(pick, country, date, rule(national(), pick.country(), f.date())) + "\n\n"
-                + why(pick, countryName);
+        String text = body(pick, linked(pick.country(), countryName), date, rule(national(), pick.country(), f.date()),
+                LetterTokens.player(pick.player(), fullName(pick.player()))) + "\n\n"
+                + whyMarked(pick, countryName, LetterTokens.player(pick.player(), surname(pick.player())));
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MSG_CALL_UP);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("msg_callup_title", fullName(pick.player()), country, date));
-        m.setPlainTextMessage(text);
+        LetterTokens.set(m, text); // LINK-ALL-01
         m.setActionData("natspare:" + pick.player().getId()); // NAT-22: the inbox offers "ask to spare him"
         m.setIsRead(false);
         m.setIsDeleted(false);

@@ -55,6 +55,9 @@ public class InboxScreenTable extends VisTable {
     /** QOL-14: what is typed in the tray's search field */
     private String query = "";
     private final com.kotcrab.vis.ui.widget.VisTextField searchField = new com.kotcrab.vis.ui.widget.VisTextField();
+    /** UXP-01: the kind filter beside the search (null: every kind) */
+    private InboxData.Kind kindFilter = null;
+    private final com.kotcrab.vis.ui.widget.VisSelectBox<String> kindBox = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
     private final VisLabel listCount = new WrapLabel("", UiTheme.style("label.small"));
     
     // Layout components
@@ -89,7 +92,8 @@ public class InboxScreenTable extends VisTable {
         // U-21: the letter on a page of a readable width, centred in the content area (its one scroll)
         VisTable letterPage = new VisTable();
         letterPage.top();
-        letterPage.add(messageDetailTable).growX().top().maxWidth(UiTheme.size("inbox.letter.w"))
+        letterPage.add(messageDetailTable).growX().top().maxWidth(UiTheme.size("inbox.letter.w") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 4f / 3f : 1f)
+                        + (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? UiTheme.size("inbox.side.w") + UiTheme.space("md") : 0f))
                 .pad(UiTheme.space("xs"));
         messageDetailScrollPane = UiScroll.vertical(letterPage);
         messageDetailScrollPane.setFadeScrollBars(false);
@@ -103,6 +107,24 @@ public class InboxScreenTable extends VisTable {
             refreshList();
         });
         listCount.setColor(UiTheme.color("text.secondary"));
+        // UXP-01: every kind, then letters, wires, papers and circulars
+        kindBox.setName("inbox-kind");
+        String[] kinds = new String[InboxData.Kind.values().length + 1];
+        kinds[0] = LanguageModLoader.getValue("inbox_kind_all");
+        kinds[InboxData.Kind.LETTER.ordinal() + 1] = LanguageModLoader.getValue("inbox_kind_letter");
+        kinds[InboxData.Kind.TELEGRAM.ordinal() + 1] = LanguageModLoader.getValue("inbox_kind_telegram");
+        kinds[InboxData.Kind.NEWSPAPER.ordinal() + 1] = LanguageModLoader.getValue("inbox_kind_newspaper");
+        kinds[InboxData.Kind.CIRCULAR.ordinal() + 1] = LanguageModLoader.getValue("inbox_kind_circular");
+        kindBox.setItems(kinds);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(kindBox, "tip_inbox_kind");
+        kindBox.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                int at = kindBox.getSelectedIndex();
+                kindFilter = at <= 0 ? null : InboxData.Kind.values()[at - 1];
+                refreshList();
+            }
+        });
 
         // Load screen
         updateDynamicComponents();
@@ -154,6 +176,13 @@ public class InboxScreenTable extends VisTable {
     public void setSearch(String text) {
         searchField.setText(text == null ? "" : text);
         query = searchField.getText();
+        refreshList();
+    }
+
+    /** UXP-01: picks a kind in the kind filter (null: every kind) */
+    public void setKind(InboxData.Kind kind) {
+        kindBox.setSelectedIndex(kind == null ? 0 : kind.ordinal() + 1);
+        kindFilter = kind;
         refreshList();
     }
 
@@ -434,10 +463,11 @@ public class InboxScreenTable extends VisTable {
         // QOL-14: the search field over the list, then the list's title
         listColumn.add(searchField).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs"))
                 .padLeft(UiTheme.space("xs"));
+        listColumn.add(kindBox).padBottom(UiTheme.space("xs")).padLeft(UiTheme.space("xs"));
         listColumn.row();
-        listColumn.add(listCount).left().padBottom(UiTheme.space("xs")).padLeft(UiTheme.space("xs"));
+        listColumn.add(listCount).left().colspan(2).padBottom(UiTheme.space("xs")).padLeft(UiTheme.space("xs"));
         listColumn.row();
-        listColumn.add(messagesScrollPane).grow();
+        listColumn.add(messagesScrollPane).grow().colspan(2);
 
         this.row();
         this.add(filtersTable).width(UiTheme.size("inbox.filters.w")).fillY().top();
@@ -461,7 +491,11 @@ public class InboxScreenTable extends VisTable {
         if (shown.isEmpty()) {
             boolean searching = !com.rndmodgames.futtoboru.tables.main.FindData.fold(query).isEmpty();
             String empty = searching ? LanguageModLoader.format("inbox_search_none", query.trim())
-                    : LanguageModLoader.getValue(filedView ? "inbox_filed_empty" : "inbox_no_messages");
+                    : kindFilter != null ? LanguageModLoader.getValue("inbox_kind_none")
+                    : filedView ? LanguageModLoader.getValue("inbox_filed_empty")
+                    : tab == InboxData.Tab.TO_ANSWER ? LanguageModLoader.getValue("inbox_empty_to_answer")
+                    : tab == InboxData.Tab.ALL ? LanguageModLoader.getValue("inbox_empty_tray")
+                    : LanguageModLoader.getValue("inbox_empty_tab");
             VisLabel none = label(empty, "text.muted", false);
             none.setName("inbox-empty");
             none.setWrap(true);
@@ -517,6 +551,10 @@ public class InboxScreenTable extends VisTable {
         return currentGame != null && currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
     }
 
+    /** UXP-13: names of the buttons to the previous and next letter that waits for an answer */
+    static final String PREV_UNANSWERED = "inbox-prev-unanswered";
+    static final String NEXT_UNANSWERED = "inbox-next-unanswered";
+
     /** U-21: Back to list, the letter's place in the list, Previous / Next */
     private VisTable readingBar(List<Message> shown) {
         VisTable bar = new VisTable(true);
@@ -538,6 +576,15 @@ public class InboxScreenTable extends VisTable {
         }
         bar.add(stepButton("inbox_previous_letter", neighbour(shown, at, -1))).right();
         bar.add(stepButton("inbox_next_letter", neighbour(shown, at, 1))).right();
+        // UXP-13: the nearest letter before and after this one that still wants an answer
+        VisTextButton prevAsk = stepButton("inbox_previous_unanswered",
+                InboxData.unansweredNeighbour(currentGame, shown, at, -1, today()));
+        prevAsk.setName(PREV_UNANSWERED);
+        VisTextButton nextAsk = stepButton("inbox_next_unanswered",
+                InboxData.unansweredNeighbour(currentGame, shown, at, 1, today()));
+        nextAsk.setName(NEXT_UNANSWERED);
+        bar.add(prevAsk).right().padLeft(UiTheme.space("sm"));
+        bar.add(nextAsk).right();
         return bar;
     }
 
@@ -589,6 +636,20 @@ public class InboxScreenTable extends VisTable {
         // min AND pref width 0: the row then asks for no more than the list's width (a Label's widths are its whole
         // text, which pushed the date off the row); growX hands the subject what is left, cut with "..."
         messageRow.add(subject).left().growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+        // UXP-01: a letter that waits on an answer says so in the row
+        if (currentGame != null && currentGame.getGameDate() != null && com.rndmodgames.futtoboru.engine.messages
+                .ReplyMarks.awaiting(currentGame, message, today())) {
+            messageRow.add(label(LanguageModLoader.getValue("inbox_row_answer"), "state.warning", true))
+                    .padLeft(UiTheme.space("xs"));
+        }
+
+        // RES-01: from 1600 design pixels the list has room for the sender (it did not fit at 1280x720)
+        if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) {
+            VisLabel from = label(MessageView.senderName(message), "text.secondary", true);
+            from.setEllipsis(true);
+            messageRow.add(from).width(UiTheme.size("inbox.sender.w") * 1.5f).minWidth(UiTheme.space("none"))
+                    .padLeft(UiTheme.space("xs"));
+        }
 
         // Date
         String dateStr = LanguageModLoader.getValue("inbox_no_date");
@@ -637,7 +698,9 @@ public class InboxScreenTable extends VisTable {
                     actions.add(new WrapLabel(text)).left();
                 }
             });
-            actions.add(button).padRight(UiTheme.space("xs"));
+            button.setName(accept ? "invitation-accept" : "invitation-decline");
+            actions.add(LetterNotes.choice(button, LanguageModLoader.getValue(accept ? "friendly_invitation_accept_note"
+                    : "friendly_invitation_decline_note"), UiTheme.size("text.wrap.narrow") / 2f)).top().padRight(UiTheme.space("xs"));
         }
         com.rndmodgames.futtoboru.tables.schedule.FixtureLetterActions.addTo(actions, currentGame, matchId,
                 () -> displayMessageDetail(message)); // FC-01b
@@ -884,21 +947,36 @@ public class InboxScreenTable extends VisTable {
             titleLabel.setWrap(true);
             messageDetailTable.add(titleLabel).growX().padTop(UiTheme.space("xs")).row();
         }
+        // UXP-13: why you got this, and the day to answer by with the days left
+        messageDetailTable.add(LetterContext.header(currentGame, message, MessageView.senderName(message),
+                message.getCategory() != null ? categoryName(message.getCategory()) : "", today())).growX()
+                .padTop(UiTheme.space("xxs")).row();
         messageDetailTable.add().height(UiTheme.space("xs")).row();
+        // UXP-01: the one obvious action sits above the letter (the answers' jump, or the "open" button of a digest)
+        VisTable topSlot = new VisTable();
+        messageDetailTable.add(topSlot).left().growX().row();
         if (NewspaperView.isPaper(message)) {
             messageDetailTable.add(NewspaperView.of(message, currentGame)).growX().pad(UiTheme.space("xs")).row(); // F-09
         } else {
             String dateText = message.getMessageTime() != null ? message.getMessageTime().format(dateFormatter) : "";
-            messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText, MessageView.via(menuManager), currentGame)).growX()
-                    .pad(UiTheme.space("xs")).row(); // F-19: letter, telegram or circular
+            VisTable paper = MessageView.of(message, InboxData.kindOf(message), dateText, MessageView.via(menuManager), currentGame);
+            boolean wide = com.rndmodgames.futtoboru.ui.UiScale.isWide();
+            float sideW = UiTheme.size("inbox.side.w");
+            VisTable side = LetterContext.side(currentGame, message, MessageView.via(menuManager), today(), sideW);
+            if (side == null) {
+                messageDetailTable.add(paper).growX().pad(UiTheme.space("xs")).row(); // F-19: letter, telegram or circular
+            } else if (wide) { // UXP-13: the prose with a column of related facts beside it
+                VisTable both = new VisTable();
+                both.add(paper).growX().top();
+                both.add(side).width(sideW).top().padLeft(UiTheme.space("md"));
+                messageDetailTable.add(both).growX().pad(UiTheme.space("xs")).row();
+            } else { // collapsed: the facts under the letter
+                messageDetailTable.add(paper).growX().pad(UiTheme.space("xs")).row();
+                messageDetailTable.add(side).growX().pad(UiTheme.space("xs")).row();
+            }
         }
 
-        // DESK-01b: a letter awaiting an answer says by when
-        if (currentGame != null && currentGame.getGameDate() != null && com.rndmodgames.futtoboru.engine.messages
-                .ReplyMarks.awaiting(currentGame, message, currentGame.getGameDate().toLocalDate())) {
-            messageDetailTable.add(label(InboxData.replyByLine(message), "state.warning", true)).left()
-                    .pad(UiTheme.space("xs")).row();
-        }
+        // DESK-01b: a letter awaiting an answer says by when: in the header now (UXP-13)
 
         // GP-16: the first letter of a kind this career carries its one-time help line (it stays while that letter is open)
         String helpKey = helpKeyFor(message);
@@ -917,6 +995,13 @@ public class InboxScreenTable extends VisTable {
             if (actions != null) {
                 replyBox.add(actions).left().pad(UiTheme.space("xs")).row();
             }
+        }
+
+        // UXP-13: the desk's shortlist, approved inside the letter
+        VisTable briefPick = BriefLetterActions.of(currentGame, message, ((Futtoboru) game).random(),
+                UiTheme.size("text.wrap"), () -> displayMessageDetail(message));
+        if (briefPick != null) {
+            replyBox.add(briefPick).left().pad(UiTheme.space("xs")).row();
         }
 
         // DIS-01: a discipline case (Accept his apology / Fine him / Leave him out)
@@ -1117,6 +1202,22 @@ public class InboxScreenTable extends VisTable {
         } else if (replyBox.hasChildren()) {
             watchReplyButtons(replyBox, replyBox, message);
             messageDetailTable.add(replyBox).left().growX().row();
+            // UXP-01: a letter that asks something says so on top, with a jump to its answers (long letters)
+            topSlot.add(label(LanguageModLoader.getValue("inbox_answer_wanted"), "state.warning", false)).left()
+                    .padRight(UiTheme.space("sm"));
+            VisTextButton jump = new VisTextButton(LanguageModLoader.getValue("inbox_answer_jump"),
+                    UiTheme.style("button.primary"));
+            jump.setName("inbox-jump");
+            jump.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    messageDetailScrollPane.layout();
+                    com.badlogic.gdx.math.Vector2 at = replyBox.localToAscendantCoordinates(
+                            messageDetailScrollPane.getActor(), new com.badlogic.gdx.math.Vector2(0, 0));
+                    messageDetailScrollPane.scrollTo(at.x, at.y, replyBox.getWidth(), replyBox.getHeight());
+                }
+            });
+            topSlot.add(jump).left();
         }
 
         // DELEG-01: "Hand to…" picker + "handle all from now on", and the answered-thread stamp line
@@ -1128,7 +1229,11 @@ public class InboxScreenTable extends VisTable {
 
         // Action button (if applicable)
         if (message.getActionScreen() != null) {
-            messageDetailTable.add().height(UiTheme.space("sm")).row();
+            boolean answerPending = answer == null && replyBox.hasChildren();
+            VisTable actionAt = answerPending ? messageDetailTable : topSlot; // UXP-01
+            if (answerPending) {
+                messageDetailTable.add().height(UiTheme.space("sm")).row();
+            }
             
             String buttonText = LanguageModLoader.getValue("inbox_view_draw");
             if (message.getMessageType() != null && message.getMessageType().equals("LEAGUE_DRAW")) {
@@ -1145,7 +1250,8 @@ public class InboxScreenTable extends VisTable {
                 buttonText = LanguageModLoader.getValue("inbox_view_related");
             }
             
-            VisTextButton actionButton = new VisTextButton(buttonText);
+            VisTextButton actionButton = answerPending ? new VisTextButton(buttonText)
+                    : new VisTextButton(buttonText, UiTheme.style("button.primary"));
             actionButton.setName("inbox-action");
             actionButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 // POLISH-01: a click (keyboard and disabled state too), as the other buttons
@@ -1154,7 +1260,7 @@ public class InboxScreenTable extends VisTable {
                     actionHandler.accept(message);
                 }
             });
-            messageDetailTable.add(actionButton).pad(UiTheme.space("xs")).row();
+            actionAt.add(actionButton).left().pad(UiTheme.space("xs")).row();
 
             // FS-01: the first-day letter has a second button, to the club's information
             if (com.rndmodgames.futtoboru.engine.preseason.Preseason.MSG_WELCOME.equals(message.getMessageType())) {
@@ -1167,7 +1273,7 @@ public class InboxScreenTable extends VisTable {
                         }
                     }
                 });
-                messageDetailTable.add(clubButton).pad(UiTheme.space("xs")).row();
+                actionAt.add(clubButton).left().pad(UiTheme.space("xs")).row();
             }
         }
         
@@ -1203,7 +1309,10 @@ public class InboxScreenTable extends VisTable {
         } else {
             base = InboxData.filter(relevantMessages(), tab);
         }
-        return InboxData.search(base, query); // QOL-14
+        if (!filedView && tab != InboxData.Tab.TO_ANSWER) { // UXP-01: the letters asking an answer first
+            base = InboxData.answersFirst(currentGame, base, today());
+        }
+        return InboxData.search(InboxData.ofKind(base, kindFilter), query); // QOL-14, UXP-01
     }
 
     /** DESK-01b: the letters awaiting an answer, the one due first on top. */

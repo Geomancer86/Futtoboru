@@ -13,6 +13,7 @@ import java.util.Map;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
@@ -167,10 +168,10 @@ public final class CandidateSources {
             Player p = c.getPlayer();
             Person person = p.getPerson();
             String body = c.getPlaysFor() != null
-                    ? LanguageModLoader.format("recruit_letter_body", position(p), c.getPlaysFor(), club.getName(),
-                            age(person, now), name(person))
-                    : LanguageModLoader.format("recruit_letter_body_free", position(p), club.getName(),
-                            age(person, now), name(person));
+                    ? LanguageModLoader.format("recruit_letter_body", position(p), c.getPlaysFor(), LetterTokens.club(club),
+                            age(person, now), LetterTokens.player(p, name(person)))
+                    : LanguageModLoader.format("recruit_letter_body_free", position(p), LetterTokens.club(club),
+                            age(person, now), LetterTokens.player(p, name(person)));
             post(game, club, now, MSG_LETTER, LanguageModLoader.format("recruit_letter_title", name(person)), body,
                     List.of(e));
         }
@@ -356,7 +357,7 @@ public final class CandidateSources {
                 post(game, club, now, MSG_ADVERT,
                         LanguageModLoader.format("recruit_advert_title", paperName, name(p.getPerson())),
                         LanguageModLoader.format("recruit_advert_body", paperName, position(p), playsFor,
-                                age(p.getPerson(), now), name(p.getPerson())),
+                                age(p.getPerson(), now), LetterTokens.player(p, name(p.getPerson()))),
                         List.of(e));
             }
         }
@@ -467,7 +468,7 @@ public final class CandidateSources {
                     : LanguageModLoader.getValue("recruit_no_club");
             post(game, club, now, MSG_TIP, LanguageModLoader.format("recruit_tip_title", role, o.name(),
                     name(p.getPerson())),
-                    LanguageModLoader.format("recruit_tip_body", role, o.name(), name(p.getPerson()), position(p),
+                    LanguageModLoader.format("recruit_tip_body", role, o.name(), LetterTokens.player(p, name(p.getPerson())), position(p),
                             playsFor, age(p.getPerson(), now), words(view(game, root, o, p, best))),
                     List.of(e));
         }
@@ -646,7 +647,7 @@ public final class CandidateSources {
             agent = data().getAgents().get(e.getDetail());
             secretaryWatches(game, club, p, LETTER_MINUTES);
             Candidate c = Perception.candidateOf(game, p);
-            lines.append(LanguageModLoader.format("recruit_agent_line", name(p.getPerson()), position(p),
+            lines.append(LanguageModLoader.format("recruit_agent_line", LetterTokens.player(p, name(p.getPerson())), position(p),
                     c != null && c.getPlaysFor() != null ? c.getPlaysFor() : LanguageModLoader.getValue("recruit_no_club"),
                     age(p.getPerson(), now), words(agentsWord(p, agent)))).append('\n');
         }
@@ -711,7 +712,7 @@ public final class CandidateSources {
                     ShortlistEntry e = released(game, club, p, now);
                     if (e != null) {
                         entries.add(e);
-                        lines.append(LanguageModLoader.format("recruit_released_line", name(p.getPerson()),
+                        lines.append(LanguageModLoader.format("recruit_released_line", LetterTokens.player(p, name(p.getPerson())),
                                 position(p), e.getDetail())).append('\n');
                     }
                 }
@@ -796,7 +797,7 @@ public final class CandidateSources {
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(title);
-        m.setPlainTextMessage(body);
+        LetterTokens.set(m, body); // LINK-ALL-02: marked names become links
         m.setMessageTime(now);
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.SHORTLIST);

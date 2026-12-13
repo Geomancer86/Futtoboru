@@ -22,7 +22,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.inbox.CommitteeLetterActions;
 import com.rndmodgames.futtoboru.tables.inbox.CounselPanel;
 
-/** ASM-16 (D46): headless at 1280x720 and 960x540: the casting and agenda letters carry the advisors' panel, which fits. */
+/** ASM-16 (D46): headless at 1280x720 and 1920x1080: the casting and agenda letters carry the advisors' panel, which fits. */
 @Tag("slow")
 class CounselLayoutTest extends SaveScreenHarness {
 
@@ -104,7 +104,7 @@ class CounselLayoutTest extends SaveScreenHarness {
     }
 
     @Test
-    void theAdvisorsPanelFitsAt960x540() {
-        check(960, 540);
+    void theAdvisorsPanelFitsAt1920x1080() {
+        check(1920, 1080);
     }
 }

@@ -68,6 +68,26 @@ final class ClubFacts {
         return card;
     }
 
+    /** RIVAL-MONEY: the Balance row(s): exact for the viewer's own club, else a word and a band, and the last published report's figure */
+    static final String BALANCE_NAME = "club_balance_fact";
+    static final String REPORT_NAME = "club_report_fact";
+
+    static void balanceFacts(Table table, com.rndmodgames.futtoboru.game.Futtoboru game,
+            com.rndmodgames.futtoboru.system.SaveGame save, Club club) {
+        if (club.getClubBalance() == null) {
+            return;
+        }
+        Club viewer = save == null ? null : save.getCurrentClub();
+        boolean own = viewer != null && club.getId() != null && club.getId().equals(viewer.getId());
+        String text = com.rndmodgames.futtoboru.engine.finances.PerceivedMoney.balance(save,
+                com.rndmodgames.futtoboru.game.Futtoboru.randomOf(game), viewer, club);
+        Cards.fact(table, LanguageModLoader.getValue("club_balance"), text,
+                own && club.getClubBalance().signum() < 0 ? "state.negative" : null).setName(BALANCE_NAME);
+        String report = own ? null : com.rndmodgames.futtoboru.engine.finances.PerceivedMoney.lastReport(save, club);
+        if (report != null) {
+            Cards.fact(table, "", report, null).setName(REPORT_NAME);
+        }
+    }
     /** the club's facts (name, full name, its country or state on {@code today} (W65-15, null = its own), founded) */
     static void clubFacts(Table table, Club club, java.time.LocalDate today) {
         Cards.fact(table, t("club_label_club"), club.getName());
@@ -140,7 +160,7 @@ final class ClubFacts {
             return null;
         }
         VisTable card = Cards.card();
-        Cards.section(card, t("club_stadium_information"), 2);
+        Cards.sectionKey(card, "club_stadium_information", 2);
         // DESK-ART: a small code-drawn picture of the ground (its stands, pavilion, banks and crowd from the ground data)
         com.rndmodgames.futtoboru.ui.gfx.PixelPicture vignette = com.rndmodgames.futtoboru.ui.gfx.GroundVignette.picture(s,
                 (int) UiTheme.size("vignette.scale"));
@@ -213,7 +233,7 @@ final class ClubFacts {
             return null;
         }
         VisTable card = Cards.card();
-        Cards.section(card, t("club_historical_summary"), 2);
+        Cards.sectionKey(card, "club_historical_summary", 2);
         if (description) {
             VisLabel text = Cards.prose(s.getDescription(), "text.primary");
             card.add(text).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();

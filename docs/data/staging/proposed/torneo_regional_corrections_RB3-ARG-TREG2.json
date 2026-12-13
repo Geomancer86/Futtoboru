@@ -1,0 +1,107 @@
+{
+  "batch": "RB3-ARG-TREG2",
+  "note": "Corrections to RB3-ARG-TREG (results_torneo_regional_1967-72.csv and torneo_regional_1967-72.json). Apply by hand at fold time; validate does not apply them.",
+  "corrections": [
+    {
+      "id": "treg-1968-A-r2-sarmiento-sanmartin",
+      "target": "results_torneo_regional_1967-72.csv, 1968 regional-second-stage group A, Sarmiento (Catamarca) v San Martin (Tucuman); json years[1968].format.tieBreaks and flags",
+      "question": "second-round scores and tie-break",
+      "answer": {
+        "leg1": {
+          "date": "1968-07-28",
+          "home": "sarmiento-catamarca",
+          "away": "club-atletico-san-martin-tucuman",
+          "score": "0-3"
+        },
+        "leg2": {
+          "date": "1968-08-04",
+          "home": "club-atletico-san-martin-tucuman",
+          "away": "sarmiento-catamarca",
+          "score": "0-0"
+        },
+        "aggregate": "San Martin 3-0, no tie-break needed",
+        "winner": "club-atletico-san-martin-tucuman",
+        "drop_in_json": "the clause saying the tie ended 0-0 agg on AdI with no tie-break printed"
+      },
+      "evidence": [
+        {
+          "source": "https://www.rsssf.org/tablesa/argint68.html",
+          "quote": "Sarmiento (Catamarca) 0-3 San Martin (Tucuman) [Jul 28]; San Martin (Tucuman) 0-0 Sarmiento (Catamarca) [Aug 4]",
+          "read": "fetch-tool summary; no tie-break note printed"
+        },
+        {
+          "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1968",
+          "quote": "first leg 28 de julio Sarmiento (Catamarca) 0 - 3 San Martin (Tucuman); second leg 4 de agosto San Martin (Tucuman) 0 - 0 Sarmiento (Catamarca)",
+          "read": "fetch-tool summary; no tie-break text for this pairing"
+        },
+        {
+          "source": "https://ascensodelinterior.com.ar/noticias/13508/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1968/",
+          "quote": "both legs printed 0-0 (28/07 in Catamarca, 04/08 in Tucuman), no tie-break text; readers Gallo (07/03/2022) and Luciano (28/10/2023): the first leg was 3-0 for the Tucumanos, 'segun la RSSSF fue 3 a 0'",
+          "read": "AdI is the outlier and its own readers correct it"
+        },
+        {
+          "source": "https://www.lagaceta.com.ar/nota/842629/deportes/todo-historia-san-martin-se-codeo-mejores-nacional-1968.html",
+          "quote": "San Martin 'gano su grupo en el Regional'; final v Central Cordoba 0-0, then 3-0 in Tucuman",
+          "read": "does not print the Sarmiento tie; consistent with San Martin advancing"
+        }
+      ],
+      "confidence": "sourced",
+      "csv_fix": "set the leg-1 row to 0-3 and clear the 'differs' flag; the tie winner stays San Martin (Tucuman)"
+    },
+    {
+      "id": "treg-1967-B-r1-policial-tesorieri",
+      "target": "results_torneo_regional_1967-72.csv, 1967 group B first round Policial v Tesorieri (both legs flagged differs); json years[1967].flags",
+      "question": "who went through, coin toss to Policial but Tesorieri plays on",
+      "answer": {
+        "leg1": {
+          "date": "1967-07-16",
+          "venue": "Catamarca",
+          "home": "atletico-policial-catamarca",
+          "away": "tesorieri",
+          "score": "3-3 (scorers on AdI: Albarracin, Sanchez, Rivero; Luna 2, Fuentes)"
+        },
+        "leg2": {
+          "date": "1967-07-23",
+          "venue": "La Rioja",
+          "home": "tesorieri",
+          "away": "atletico-policial-catamarca",
+          "score": "0-0"
+        },
+        "tie_break": "coin toss",
+        "winner": "Americo Tesorieri (La Rioja)",
+        "club_id_note": "Tesorieri is the La Rioja club (Liga Riojana per RSSSF); keep tesorieri-la-rioja as in TREG, the staged americo-tesorieri-catamarca is the unsure pair; Policial is atletico-policial-catamarca",
+        "second_round": "Tesorieri lost to Alianza (San Juan) 0-2 (30 Jul, La Rioja) and 0-3 (6 Aug, San Juan); Policial plays no later match"
+      },
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1967",
+          "quote": "Americo Tesorieri gano el lanzamiento de moneda",
+          "read": "the only page that names Tesorieri as the toss winner"
+        },
+        {
+          "source": "https://www.rsssf.org/tablesa/argint67.html",
+          "quote": "second-leg line carries 'Policial qualified by toss of coin', but Policial appears in no second-stage match and Tesorieri plays Alianza 0-2 / 0-3",
+          "read": "the note and the table disagree; the table is consistent with Tesorieri"
+        },
+        {
+          "source": "https://ascensodelinterior.com.ar/noticias/13398/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1967/",
+          "quote": "'Atletico Policial clasifico a la Segunda Ronda por sorteo con una moneda.' then Americo Tesorieri v Alianza in the second round; reader Luciano (14/08/2015): 'Seba, vas a tener que corregir esta parte' (put Americo Tesorieri)",
+          "read": "AdI text names Policial, its own second-round table and a reader name Tesorieri"
+        }
+      ],
+      "confidence": "differs",
+      "reading": "RSSSF and AdI print Policial in the toss sentence, but all three pages print Tesorieri as the club that played the second round, and es Wikipedia names Tesorieri as the toss winner. The played matches are the harder evidence: Tesorieri advanced. The toss sentence on RSSSF and AdI most likely names the wrong club (AdI follows RSSSF, so one shared slip).",
+      "csv_fix": "note the tie winner as Tesorieri (toss); keep the differs flag, listing es Wikipedia and the second-round tables against the RSSSF/AdI sentence"
+    }
+  ],
+  "other_findings": [
+    {
+      "target": "json years[1969].entrantsPrinted",
+      "note": "RSSSF argint69 also prints Godoy Cruz AT in the Mendoza third-stage play-off v Atletico San Martin (not in AdI or es Wikipedia); staged in torneo_regional_entrants_1967-72.csv as a differs row"
+    },
+    {
+      "target": "json years[1971].entrantsPrinted group 3",
+      "note": "es Wikipedia 1971 prints 'Petrolero Argentino' (Neuquen) where AdI and RSSSF print Petroleros de Huincul; same club assumed"
+    }
+  ]
+}

@@ -33,9 +33,9 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 
 /**
- * PT1-13b: a save loaded from inside a game. While the worker reads and parses the file, the old game's screen keeps
- * drawing (here: its render path, the database's clubs and the old game's clubs read on every poll). It must never
- * meet a database being rebuilt: the rebuild happens only on the polling (render) thread, after the worker is done.
+ * PT1-13b, LOAD-H1: a save loaded from inside a game. The worker reads, parses, rebuilds the database and builds the
+ * game while the render thread keeps drawing the loading view (its step and count each frame), never waiting on the
+ * load; the old game's screen is held meanwhile (not drawn), so it never meets a database being rebuilt.
  */
 @Tag("slow")
 class InGameLoadRaceTest {
@@ -67,19 +67,30 @@ class InGameLoadRaceTest {
         SaveGame old = first.getGame();
         String renderThread = Thread.currentThread().getName();
 
+        drawOldScreen(old, renderThread); // a frame of the old game's screen, before Load is pressed
+
         ExecutorService worker = Executors.newSingleThreadExecutor();
-        SaveLoading<SaveLoadSystem.PendingLoad> loading = new SaveLoading<>(worker);
+        SaveLoading<LoadResult> loading = new SaveLoading<>(worker);
         AtomicReference<LoadResult> loaded = new AtomicReference<>();
         AtomicReference<Throwable> failed = new AtomicReference<>();
+        LoadGameDialog.LoadPhase phase = new LoadGameDialog.LoadPhase();
+        java.util.Set<String> steps = new java.util.LinkedHashSet<>();
         int frames = 0;
+        long longestPoll = 0;
         try {
-            assertTrue(LoadGameDialog.loadOffThread(loading, autumn, 0, loaded::set, failed::set));
+            assertTrue(LoadGameDialog.loadOffThread(loading, autumn, 0, phase, loaded::set, failed::set));
             long deadline = System.currentTimeMillis() + 60_000;
             while (loading.loading()) {
-                drawOldScreen(old, renderThread); // a frame of the old game's screen
+                // LOAD-H1: a frame of the loading view (the old screen is held: never drawn while the worker builds)
+                assertTrue(phase.fraction() >= 0f && phase.fraction() <= 1f);
+                steps.add(phase.currentKey());
+                phase.progressCount();
                 frames++;
+                long start = System.nanoTime();
                 loading.poll();
+                longestPoll = Math.max(longestPoll, (System.nanoTime() - start) / 1_000_000L);
                 assertTrue(System.currentTimeMillis() < deadline, "the load finished");
+                Thread.yield();
             }
         } finally {
             worker.shutdownNow();
@@ -87,12 +98,15 @@ class InGameLoadRaceTest {
         assertNull(failed.get(), String.valueOf(failed.get()));
         assertNotNull(loaded.get());
         assertTrue(loaded.get().isLoaded(), String.valueOf(loaded.get().getStatus()));
-        assertTrue(frames > 1, "the old screen was drawn while the worker read the file: " + frames + " frames");
-        assertEquals(renderThread, DatabaseLoader.builtOnThread(), "the database was rebuilt on the render thread");
+        assertTrue(frames > 1, "the window was drawn while the worker loaded: " + frames + " frames");
+        assertTrue(steps.contains(LoadGameDialog.LoadPhase.STEP_READ), steps.toString());
+        assertTrue(longestPoll < 250, "a frame waited " + longestPoll + " ms on the load");
+        assertFalse(renderThread.equals(DatabaseLoader.builtOnThread()), "the database was rebuilt on the worker");
         assertFalse(DatabaseLoader.isRebuilding());
+        drawOldScreen(loaded.get().getGame(), DatabaseLoader.builtOnThread()); // the new game's screen
     }
 
-    /** What a screen's draw reads: never while the database is being rebuilt, and never rebuilt off this thread. */
+    /** What a screen's draw reads: never while the database is being rebuilt. */
     private static void drawOldScreen(SaveGame old, String renderThread) {
         assertFalse(DatabaseLoader.isRebuilding(), "a frame met the database half built");
         assertEquals(renderThread, DatabaseLoader.builtOnThread(), "the database was rebuilt off the render thread");

@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.engine.contracts.WageRush;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.inbox.LetterNotes;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -46,11 +47,17 @@ public final class WageClaimLetterActions {
         }
         VisLabel note = WrapLabel.wrapped("");
         note.setColor(UiTheme.color("text.secondary"));
-        t.add(button("trf17_btn_accept", WageRush.Answer.ACCEPT, game, w, letter, messages, root, refresh, note));
-        t.add(button("trf17_btn_negotiate", WageRush.Answer.NEGOTIATE, game, w, letter, messages, root, refresh, note));
-        t.add(button("trf17_btn_refuse", WageRush.Answer.REFUSE, game, w, letter, messages, root, refresh, note));
-        t.row();
-        t.add(note).colspan(3).left().growX();
+        // UXP-15b: three answers stack, each with what it costs and risks (the wage in the club's own money)
+        String asked = com.rndmodgames.futtoboru.engine.recruitment.Signings.money(w.getClubId(), w.getAskedPence());
+        String half = com.rndmodgames.futtoboru.engine.recruitment.Signings.money(w.getClubId(),
+                WageRush.halfWayPence(game.getClubById(w.getClubId()), WageRush.playerOf(game, w), w));
+        t.add(LetterNotes.choice(button("trf17_btn_accept", WageRush.Answer.ACCEPT, game, w, letter, messages, root,
+                refresh, note), LanguageModLoader.format("uxp15b_wage_accept", asked))).left().row();
+        t.add(LetterNotes.choice(button("trf17_btn_negotiate", WageRush.Answer.NEGOTIATE, game, w, letter, messages,
+                root, refresh, note), LanguageModLoader.format("uxp15b_wage_half", half))).left().row();
+        t.add(LetterNotes.choice(button("trf17_btn_refuse", WageRush.Answer.REFUSE, game, w, letter, messages, root,
+                refresh, note), LanguageModLoader.getValue("uxp15b_wage_refuse"))).left().row();
+        t.add(note).left().growX();
         return t;
     }
 

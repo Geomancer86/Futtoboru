@@ -22,6 +22,8 @@ public class RouteGoalState implements Serializable {
     /** the worst place that counts, 0 for none */
     public int place;
     public boolean perSection;
+    /** ARG67-26: the club is the champion who waits for the final of a mini-tournament (its objective is to win it) */
+    public boolean waits;
     public String stage;
     /** "qualified" or "missed" once settled, else null */
     public String result;

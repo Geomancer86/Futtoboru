@@ -1,0 +1,21 @@
+{
+ "club": "boca-juniors",
+ "season": 1965,
+ "verdict": "no membership correction: cesar-luis-menotti-1938 is correctly in the Boca 1965 squad (6 line-ups, 1 goal printed)",
+ "corrections": [
+  {
+   "kind": "squad-position",
+   "club": "boca-juniors",
+   "season": 1965,
+   "person": "cesar-luis-menotti-1938",
+   "field": "position",
+   "old": "forward",
+   "new": "midfield",
+   "confidence": "unverified",
+   "sources": [
+    "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+   ],
+   "notes": "Optional. The AFA 1965 line-ups print him in the pair behind the forwards: \"Silvio Marzolini; Antonio Rattín y César Menotti; Oscar Pianetti, Alfredo Rojas, Norberto Menéndez y Alberto González\" (GK; 4 backs; 2 midfielders; 4 forwards). Use the game's midfield label."
+  }
+ ]
+}

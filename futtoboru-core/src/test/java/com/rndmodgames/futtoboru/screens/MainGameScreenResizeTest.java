@@ -121,6 +121,38 @@ class MainGameScreenResizeTest {
         }
     }
 
+    /** FIX-PERC-NAV: a screen built anew opens on Home, not on a man's page whose subject only the old screen held */
+    @Test
+    void aNewScreenOpensOnHomeNotOnTheOldScreensPlayerPage() {
+        UiScale.setSetting(1f);
+        UiScale.setSystemScale(1f);
+        graphics.set(1280, 720);
+        com.rndmodgames.futtoboru.system.SaveGame game = application.getSession().getGame();
+        MainGameScreen first = new MainGameScreen(application);
+        try {
+            first.menuManager.setSelectedPlayer(game.getCurrentClub().getPlayers().get(0));
+            first.menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.PLAYER_DETAIL);
+            assertEquals(com.rndmodgames.futtoboru.menu.GameScreenId.PLAYER_DETAIL,
+                    application.getSession().navigation().current());
+        } finally {
+            first.dispose();
+        }
+        graphics.set(1920, 1080);
+        MainGameScreen second = new MainGameScreen(application);
+        try {
+            assertEquals(com.rndmodgames.futtoboru.menu.GameScreenId.HOME,
+                    application.getSession().navigation().current(), "no page of the old screen's subject");
+            second.resize(1920, 1080);
+            second.render(1 / 60f);
+        } finally {
+            second.dispose();
+        }
+        assertEquals(com.rndmodgames.futtoboru.menu.GameScreenId.HOME, com.rndmodgames.futtoboru.menu.MenuEntries
+                .openingScreen(com.rndmodgames.futtoboru.menu.GameScreenId.PLAYER_DETAIL));
+        assertEquals(com.rndmodgames.futtoboru.menu.GameScreenId.MAIN_SQUAD, com.rndmodgames.futtoboru.menu.MenuEntries
+                .openingScreen(com.rndmodgames.futtoboru.menu.GameScreenId.MAIN_SQUAD));
+    }
+
     private void walk(float setting, float systemScale) {
         UiScale.setSetting(setting);
         UiScale.setSystemScale(systemScale);

@@ -5,16 +5,28 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.DisciplineCase;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.discipline.RuleBook;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-FYEAR: an April event counts in the season it closes; the next season starts at the 1 May rollover. */
 class FootballYearTests {
+
+    /**
+     * FIX-RED-SLOW-1210: the season reckoning reads {@link ContractCalendar}'s static calendar year; an earlier test
+     * class in the same JVM that started a calendar-year career (Argentina) left it set, and the April assertions
+     * then counted on the calendar year. These checks are England's year.
+     */
+    @BeforeEach
+    void englandsYear() {
+        ContractCalendar.useEngland();
+    }
 
     private static SaveGame game() {
         SaveGame g = new SaveGame();

@@ -77,7 +77,7 @@ public final class ClubRecordsPanel {
     /** @return the card of the secretary's career: seasons, cups, men signed, clubs that dismissed him */
     public static VisTable career(SaveGame game) {
         VisTable card = Cards.card();
-        Cards.section(card, LanguageModLoader.getValue("career_heading"), 2);
+        Cards.sectionKey(card, "career_heading", 2);
         CareerRecord c = game != null && game.getCareerRecord() != null ? game.getCareerRecord() : new CareerRecord();
         Cards.fact(card, LanguageModLoader.getValue("career_difficulty"), difficultyTag(game)); // DIFF-03
         String aid = com.rndmodgames.futtoboru.system.newgame.RpgPicks.recordLine(

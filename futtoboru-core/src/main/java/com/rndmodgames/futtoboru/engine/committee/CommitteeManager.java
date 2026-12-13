@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
@@ -136,6 +137,7 @@ public final class CommitteeManager {
             Map<Long, List<Club>> tables) {
         LocalDateTime today = game.getGameDate();
         ClubCommittee c = ensure(game, club, root);
+        startBand(game, club, c); // SIGN-E2E: a band before the first expectations
         boolean ours = club == game.getCurrentClub();
         int year = footballYear(today);
         League league = leagueOf(game, club);
@@ -331,6 +333,44 @@ public final class CommitteeManager {
         return c;
     }
 
+    /**
+     * SIGN-E2E (D31): every committee still without a wage band gets its start band ({@link #startBand}); the new
+     * game calls it once the clubs' books are in their own money (after the pack's books), the day step on each day.
+     */
+    public static void startBands(SaveGame game) {
+        if (game == null || game.getAllClubs() == null) {
+            return;
+        }
+        for (Club club : game.getAllClubs()) {
+            if (club != null && club.getCommittee() != null) {
+                startBand(game, club, club.getCommittee());
+            }
+        }
+    }
+
+    /**
+     * SIGN-E2E (D31): a committee seated before its first expectations (a career opening on 1 April, before the
+     * season's League is drawn up) has its wage band from the first day, by the same rule as
+     * {@link #setExpectations}: the dated band of its standing today, never below the middle of its contract band.
+     * Before it the band stayed unset and read as the 1888 default (40s), so a 1965 board voted down every wage a
+     * man of the day asks (£2 a week) until the summer: no signing could be made.
+     */
+    static void startBand(SaveGame game, Club club, ClubCommittee c) {
+        if (c.getWageBandPence() != null || game == null || game.getGameDate() == null
+                || DatabaseLoader.getInstance() == null) {
+            return;
+        }
+        LocalDateTime today = game.getGameDate();
+        ContractBand contract = ContractManager.bandOf(game, club, footballYear(today));
+        if (contract == null || contract.getSeasonWageMax() == null || contract.getSeasonWageMax().signum() <= 0) {
+            return; // the club's terms are not drawn up yet (mid-setup): its first day or first vote fills it
+        }
+        WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
+                ? DatabaseLoader.getInstance().getRecruitmentData().band(standingNow(game, club), today.toLocalDate(),
+                        club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
+        c.setWageBandPence(wageBandPence(club, band, contract));
+    }
+
     /** The club's seeded members (president, treasurer, 2-4 committee men) added to {@code c}. */
     private static void seatMembers(SaveGame game, Club club, ClubCommittee c, RandomSource root) {
         seatFrom(game, club, c, root.fork("committee:" + key(club)));
@@ -405,8 +445,8 @@ public final class CommitteeManager {
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
             // FIX-ARGREV-07: no cup tie asked in a season with no cup of the club's country (Copa Argentina 1965-68)
-            c.setCupTiesExpected("leading".equals(c.getStanding())
-                    && !com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 1 : 0);
+            c.setCupTiesExpected(com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 0
+                    : AimsRules.cupTies(c.getStanding(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), year));
         }
         // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
@@ -1111,6 +1151,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.addAll(RouteGoals.lines(game, c)); // ARG67-10
+        lines.addAll(RouteGoals.storyLines(club, c.getSeasonYear())); // ARG67-24: the year's real route, why the place is this club's
         lines.addAll(RouteGoals.feederLines(game, club, c, c.getSeasonYear())); // FIX-ARGREV-07: the league's road on
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
@@ -1149,7 +1190,7 @@ public final class CommitteeManager {
             String titleKey, String textKey, Object... args) {
         CommitteeMember president = c.member(CommitteeMember.PRESIDENT);
         Object[] all = new Object[args.length + 2];
-        all[0] = club.getName();
+        all[0] = LetterTokens.club(club); // LINK-ALL-01: the club in the text is a link
         all[1] = president != null ? president.getFullName() : "";
         System.arraycopy(args, 0, all, 2, args.length);
         Message m = new Message();
@@ -1157,7 +1198,7 @@ public final class CommitteeManager {
         m.setMessageType(type);
         m.setPriority(MessageType.isWarning(type) ? MessagePriority.URGENT : MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format(titleKey, club.getName(), GameFormat.mediumDate(today.toLocalDate())));
-        m.setPlainTextMessage(LanguageModLoader.format(textKey, all));
+        LetterTokens.set(m, LanguageModLoader.format(textKey, all));
         m.setActionData(club.getId());
         m.setIsRead(false);
         m.setIsDeleted(false);

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.authority;
 
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import java.time.LocalDate;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
@@ -7,6 +8,7 @@ import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -116,26 +118,35 @@ public class AuthorityScreenTable extends VisTable {
         facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
         facts.add(new WrapLabel(seasonLabel(currentGame))).left().row();
         content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
-        content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
+        nextMeeting = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(currentGame);
+        if (today != null) { // UXP-23: the one rule that matters next, with its why
+            content.add(com.rndmodgames.futtoboru.tables.laws.NextRule.widget(
+                    com.rndmodgames.futtoboru.tables.laws.NextRule.of(currentGame, today), GameScreenId.LAWS,
+                    club != null ? GameScreenId.COMMITTEE : GameScreenId.LAWS, menuManager))
+                .left().padLeft(pad()).padTop(UiTheme.space("sm")).row();
+        }
+        content.add(AuthorityActions.card(currentGame, club, menuManager, actions(club))).padLeft(pad()) // UXP-24
+                .padTop(UiTheme.space("sm")).left().row();
 
+        flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md")).columnCap(780f);
+        content.add(flow).growX().padLeft(pad()).padRight(pad()).padBottom(UiTheme.space("lg")).row();
         section(text("authority_bodies"));
         // FIX-ARG-WORLD: the bodies of the player's own country (the AAFL for an Argentine club)
         com.rndmodgames.futtoboru.system.data.LivingHistoryData bodies = com.rndmodgames.futtoboru.engine.era.Meetings.data();
         String country = clubCountry(currentGame);
         for (String body : AuthorityOverview.bodiesFor(bodies, country, today)) {
-            content.add(bodyRow(body, today, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
-                .padLeft(pad()).padBottom(UiTheme.space("xs")).row();
+            put(bodyRow(body, today, AuthorityOverview.circularCount(era, currentGame, today, body)));
         }
 
         section(text("authority_your_club"));
-        content.add(clubDealings(club)).growX().padLeft(pad()).row();
+        put(clubDealings(club));
 
         com.rndmodgames.futtoboru.engine.era.MeetingCard card = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(currentGame);
         if (card != null) { // W-06: the next meeting, its motions in words + stars, the last result (none in Sandbox)
             section(text("authority_meeting_card"));
             VisTable cardTable = meetingCard(card);
             cardTable.setName(MEETING_CARD_NAME);
-            content.add(cardTable).growX().padLeft(pad()).row();
+            put(cardTable);
         }
 
         // GB-2: the offices he holds; FIX-ARG-WORLD: only in the country of the League committee and the FA council
@@ -144,7 +155,7 @@ public class AuthorityScreenTable extends VisTable {
             section(text("gb_offices"));
             VisTable offices = officesCard(today);
             offices.setName(OFFICES_CARD_NAME);
-            content.add(offices).growX().padLeft(pad()).row();
+            put(offices);
         }
 
         for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body chaired : bodies.bodies()) { // ASM-13
@@ -152,7 +163,7 @@ public class AuthorityScreenTable extends VisTable {
                 section(LanguageModLoader.format("asm13_desk_title", bodyText(BODY_KEY, chaired.id(), today)));
                 VisTable desk = presidentDesk(chaired);
                 desk.setName(DESK_NAME + chaired.id());
-                content.add(desk).growX().padLeft(pad()).row();
+                put(desk);
             }
         }
 
@@ -160,8 +171,8 @@ public class AuthorityScreenTable extends VisTable {
         for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b : bodies.bodies()) {
             if (com.rndmodgames.futtoboru.engine.era.Presidency.holds(currentGame, b)) {
                 section(com.rndmodgames.localization.LanguageModLoader.format("asm15_section", b.name()));
-                content.add(new AdvisorsPanel(currentGame, bodies, b, today,
-                        Futtoboru.randomOf((Futtoboru) game), this::updateDynamicComponents)).growX().padLeft(pad()).row();
+                put(new AdvisorsPanel(currentGame, bodies, b, today,
+                        Futtoboru.randomOf((Futtoboru) game), this::updateDynamicComponents));
             }
         }
 
@@ -177,33 +188,46 @@ public class AuthorityScreenTable extends VisTable {
             }
             book.add(new RuleBookPanel(com.rndmodgames.futtoboru.engine.era.SandboxRules.picks(currentGame),
                     currentGame, null)).left().padTop(UiTheme.space("sm")).row();
-            content.add(book).growX().padLeft(pad()).row();
+            put(book);
         }
 
         section(text("rules_title")); // W-12: every rule, when and how (all settings)
-        content.add(new RulesOfGamePanel(currentGame)).growX().padLeft(pad()).row();
+        put(new RulesOfGamePanel(currentGame));
 
         section(text("authority_circulars"));
-        content.add(circulars(era, today)).growX().padLeft(pad()).row();
+        put(circulars(era, today));
 
         section(text("authority_rules"));
-        content.add(rules(today)).padLeft(pad()).row();
+        put(rules(today));
 
         section(text("leagues"));
         VisTable leagues = new VisTable(true);
         listActiveLeagues(leagues);
-        content.add(leagues).padLeft(pad()).row();
+        put(leagues);
 
         section(text("teams"));
         VisTable teams = new VisTable(true);
         listActiveTeams(teams);
-        content.add(teams).padLeft(pad()).padBottom(UiTheme.space("lg")).row();
+        put(teams);
     }
 
+    /** RES-03b: starts the next card, headed {@code title}; {@link #put} fills it. Cards flow side by side when wide. */
     private void section(String title) {
-        content.add(CompetitionUi.heading(title)).growX()
-            .pad(UiTheme.space("md"), pad(), UiTheme.space("xs"), pad()).row();
+        cur = Cards.card();
+        cur.add(CompetitionUi.heading(title)).growX().padBottom(UiTheme.space("xs")).row();
+        flow.with(cur);
     }
+
+    private void put(Actor actor) {
+        cur.add(actor).growX().left().row();
+    }
+
+    private VisTable cur;
+    /** UXP-23: the next meeting card of the day (null: none), for the body rows' meeting dates */
+    private com.rndmodgames.futtoboru.engine.era.MeetingCard nextMeeting;
+    /** UXP-23: the name of a body row's next-meeting line */
+    public static final String BODY_MEETING_PREFIX = "authority-body-meeting-";
+    private com.rndmodgames.futtoboru.ui.CardFlow flow;
 
     private VisTable actions(Club club) {
         VisTable row = new VisTable(true);
@@ -243,6 +267,13 @@ public class AuthorityScreenTable extends VisTable {
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
             .padLeft(UiTheme.space("lg"));
+        if (nextMeeting != null && body.equals(nextMeeting.bodyId()) && nextMeeting.next() != null) { // UXP-23
+            VisLabel meets = CompetitionUi.dim(LanguageModLoader.format("uxp23_body_meets",
+                    GameFormat.weekdayDate(nextMeeting.next())));
+            meets.setName(BODY_MEETING_PREFIX + body);
+            t.row();
+            t.add(meets).left().colspan(3).padTop(UiTheme.space("xxs"));
+        }
         return t;
     }
 
@@ -394,28 +425,33 @@ public class AuthorityScreenTable extends VisTable {
         }
         int year = today == null ? 0 : Committee.lastElection(currentGame, today.getYear());
         if (year > 0) {
-            StringBuilder names = new StringBuilder();
-            for (Long id : Committee.members(currentGame, year)) {
-                Club c = currentGame.getClubById(id);
-                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
-            }
-            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year,
-                    names.toString())));
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year, "")));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
+            t.add(clubLinks(Committee.members(currentGame, year))).left().row(); // UXP-24: every club a link
         }
         int councilYear = today == null || council == null ? 0
                 : Council.FA.lastElection(currentGame, today.getYear());
         if (councilYear > 0) { // GB-3: the club men on the council, while he sits there
-            StringBuilder names = new StringBuilder();
-            for (Long id : Council.FA.members(currentGame, councilYear)) {
-                Club c = currentGame.getClubById(id);
-                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
-            }
-            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
-                    names.toString())));
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear, "")));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
+            t.add(clubLinks(Council.FA.members(currentGame, councilYear))).left().row();
         }
         return t;
+    }
+
+    /** UXP-24: clubs by id as links to their pages, three to a row (a club not in the game stays plain text) */
+    private VisTable clubLinks(java.util.Collection<Long> ids) {
+        VisTable grid = new VisTable();
+        grid.defaults().left().padRight(UiTheme.space("md"));
+        int n = 0;
+        for (Long id : ids) {
+            Club c = currentGame.getClubById(id);
+            grid.add(EntityLink.toClub(menuManager, c, c == null ? String.valueOf(id) : c.getName())).left();
+            if (++n % 3 == 0) {
+                grid.row();
+            }
+        }
+        return grid;
     }
 
     /** ASM-13: the five vision axes as the world reads them: words + stars, the trend and the why; his stated ones marked */
@@ -540,15 +576,16 @@ public class AuthorityScreenTable extends VisTable {
     private VisTable rules(LocalDate today) {
         VisTable t = new VisTable(true);
         t.defaults().left();
-        List<RegistrationRule> rules = AuthorityOverview.rules(
-                ((Futtoboru) game).getSession().database().getRecruitmentData(), today);
+        List<RegistrationRule> rules = AuthorityOverview.rules( // FIX-1211a: the club's own country's rules
+                ((Futtoboru) game).getSession().database().getRecruitmentData(), today,
+                com.rndmodgames.futtoboru.engine.recruitment.Registrations.countryOf(currentGame.getCurrentClub()));
         int shown = 0;
         for (RegistrationRule r : rules) {
             if (r.getKind() == null) {
                 continue;
             }
             // TEST-01: wrapped columns (five fixed ones ran 150 px past a 1280x720 window)
-            t.add(wrapped(CompetitionUi.dim(text(BODY_KEY + r.getBody())))).width(UiTheme.size("col.wide")).left().top();
+            t.add(wrapped(CompetitionUi.dim(bodyText(BODY_KEY, r.getBody(), today)))).width(UiTheme.size("col.wide")).left().top();
             t.add(wrapped(new WrapLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
             t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
                 .width(UiTheme.size("col.long")).left().top();
@@ -580,7 +617,21 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     /** the number a rule carries (days, miles, years, money), or "" */
-    static String ruleFigure(RegistrationRule r) {
+    /** UXP-22: the words of a rule's body and of its kind, as the Authorities screen shows them */
+    public static String bodyWord(String body) {
+        return text(BODY_KEY + body);
+    }
+
+    /** FIX-1211a: a rule's body by its name of the day (the aafl reads the AFA from 1934; era/bodies.json) */
+    public static String bodyWord(String body, LocalDate day) {
+        return bodyText(BODY_KEY, body, day);
+    }
+
+    public static String ruleWord(RegistrationRule r) {
+        return text(RULE_KEY + r.getKind().dataId());
+    }
+
+    public static String ruleFigure(RegistrationRule r) {
         if (r.getDays() != null) {
             return LanguageModLoader.format("authority_rule_days", r.getDays());
         }
@@ -612,7 +663,7 @@ public class AuthorityScreenTable extends VisTable {
             League league = leagues.get(i);
             leaguesListTable.add(CompetitionUi.dim(text(league == top ? "top_level_league" : "authority_other_league")))
                     .width(UiTheme.size("col.label"));
-            VisLabel name = new WrapLabel(league.getName());
+            VisLabel name = EntityLink.toLeague(menuManager, league, league.getName()); // LINK-ALL-02
             name.setName(LEAGUE_ROW_NAME + i);
             leaguesListTable.add(name).row();
         }
@@ -633,7 +684,7 @@ public class AuthorityScreenTable extends VisTable {
         List<Club> clubs = seasonClubs(currentGame, () -> ((Futtoboru) game).getSession().database().getSeasons());
         float gap = UiTheme.space("xxs");
         for (Club club : clubs) {
-            teamsListTable.add(WrapLabel.wrapped(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap); // POL-23: a long full name wraps
+            teamsListTable.add(EntityLink.toClub(menuManager, currentGame.getClubById(club.getId()), club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap); // POL-23: a long full name wraps
             teamsListTable.add(new WrapLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
                 .width(UiTheme.size("col.mid")).right().padTop(gap);
             if (club.getUrlSource() != null) {

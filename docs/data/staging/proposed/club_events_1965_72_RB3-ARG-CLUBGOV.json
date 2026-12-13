@@ -1,0 +1,83 @@
+[
+  {
+    "club": "rosario-central",
+    "date": "1965-01-31",
+    "kind": "election",
+    "text": "Boerio (padre) beats Flynn with 61% of the vote; 7913 vote, the second-highest turnout in the club history.",
+    "quote": "\"Adolfo Boerio (padre) le ganó con el 61% de los votos a Federico Flynn\"; \"7913\"",
+    "source": "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+    "confidence": "unverified"
+  },
+  {
+    "club": "rosario-central",
+    "date": "1967",
+    "kind": "policy",
+    "text": "Under president Adolfo Boerio the club sets goals beyond taking part: youth divisions first, then own-academy players plus some experienced men from other clubs; third in the overall table, called historic.",
+    "quote": "\"bajo la presidencia de Adolfo Boerio\" (es wiki, 1967 paragraph)",
+    "source": "https://es.wikipedia.org/wiki/Club_Atlético_Rosario_Central",
+    "confidence": "unverified"
+  },
+  {
+    "club": "rosario-central",
+    "date": "1970-01-25",
+    "kind": "election",
+    "text": "Vesco beats Boerio with 57%.",
+    "quote": "\"El 25 de enero de 1970 Víctor Vesco venció con el 57% de los votos a Boerio\"",
+    "source": "https://www.lacapital.com.ar/edicion-impresa/historia-las-urnas-n743496.html",
+    "confidence": "sourced"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "date": "1968-03",
+    "kind": "resignation",
+    "text": "President Carlos Radrizzani resigns on becoming head of the Avellaneda district (jefe comunal), a political office taken while president.",
+    "quote": "\"Renunció en marzo de 1968 por su asunción a jefe comunal del partido de Avellaneda.\"",
+    "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente",
+    "confidence": "unverified"
+  },
+  {
+    "club": "velez-sarsfield",
+    "date": "1969",
+    "kind": "succession",
+    "text": "Amalfitani (president since 1941, reelected nine times) is followed in one year by Pareja (1969), Trimarco (1969-70) and Feijoo (from 11 April 1970).",
+    "quote": "table rows 1941-1969, 1969-1969, 1969-1970, 1970-1976",
+    "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield",
+    "confidence": "unverified"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "date": "1970",
+    "kind": "succession",
+    "text": "Mariano Mangano ends the longest consecutive presidency in the club history (1960-1970); the Libertadores of 1968-70, the Intercontinental and the 1967 Metropolitano fall in it.",
+    "quote": "\"Mariano Mangano fue quien más años consecutivos ocupó el cargo de presidente del club\"",
+    "source": "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata",
+    "confidence": "unverified"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "date": "1967",
+    "kind": "title",
+    "text": "Under president Baldomero Pico (1967-68) Racing wins the first world club title of an Argentine club.",
+    "quote": "\"Baldomero Pico consiguió el primer campeonato mundial de un club argentino en la historia en 1967.\"",
+    "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club",
+    "confidence": "unverified"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "date": "1972",
+    "kind": "succession",
+    "text": "Osvaldo Valiño takes office (1972/1976); the page notes he later resigned after an internal plot led by his vice president (the resignation date is outside 1965-72).",
+    "quote": "note 5: \"Ante una conspiración interna encabezada por su vicepresidente, renunció al cargo.\"",
+    "source": "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro",
+    "confidence": "unverified"
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "date": "1969-06-20",
+    "kind": "succession",
+    "text": "Three presidents in 1969: Felices to 19 Jun, Fuentes 20 Jun-17 Dec, Maders from 18 Dec.",
+    "quote": "table dates",
+    "source": "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba",
+    "confidence": "unverified"
+  }
+]

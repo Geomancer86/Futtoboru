@@ -70,7 +70,8 @@ public final class ResponsibilitiesCard {
         // his judging stars: the player picks the responsible man by the same rating form
         if (person.getJudgement() != null) {
             Cards.pair(card, LanguageModLoader.getValue("pd_responsibilities_judging"),
-                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(judgingStars(person.getJudgement())));
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(judgingStars(person.getJudgement())),
+                    "tip_uxp17_judging");
         }
 
         Observer committee = firstCommitteeMan(save, club);

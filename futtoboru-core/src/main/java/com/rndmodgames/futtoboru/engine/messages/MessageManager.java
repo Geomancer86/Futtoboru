@@ -331,12 +331,14 @@ public class MessageManager {
             content.append("\n\n");
         }
 
-        String countryName = country != null && country.getCommonName() != null ? country.getCommonName()
+        String countryName = country != null && country.getCommonName() != null
+                ? com.rndmodgames.futtoboru.engine.messages.LetterTokens.country(country, country.getCommonName()) // LINK-ALL-02
                 : LanguageModLoader.getValue("msg_welcome_default_country");
 
         // Add starting club or unemployed status
         if (startingClub != null) {
-            String clubName = startingClub.getName() != null ? startingClub.getName()
+            String clubName = startingClub.getName() != null
+                    ? com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(startingClub)
                     : LanguageModLoader.getValue("msg_welcome_default_club");
             if (country != null) {
                 content.append(LanguageModLoader.format("msg_welcome_managing_in", clubName, countryName));
@@ -360,7 +362,7 @@ public class MessageManager {
 
         content.append(LanguageModLoader.getValue("msg_welcome_closing"));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null); // System message
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -393,14 +395,14 @@ public class MessageManager {
 
         // Build message content with club list
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_created_text", formal,
+        content.append(LanguageModLoader.format("msg_league_created_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, formal), // LINK-ALL-02
                 league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0));
         content.append("\n\n");
         
         if (league.getLeagueClubs() != null) {
             for (int i = 0; i < league.getLeagueClubs().size(); i++) {
                 content.append("- ");
-                content.append(league.getLeagueClubs().get(i).getName());
+                content.append(com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(league.getLeagueClubs().get(i)));
                 if (i < league.getLeagueClubs().size() - 1) {
                     content.append("\n");
                 }
@@ -409,7 +411,7 @@ public class MessageManager {
         
         content.append("\n\n").append(LanguageModLoader.format("msg_league_created_first_season", formatDate(firstLeagueDay)));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null); // System message
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -445,9 +447,9 @@ public class MessageManager {
         message.setIsMandatory(true);  // CRITICAL: Blocks time advancement
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_draw_text", league.getName()));
+        content.append(LanguageModLoader.format("msg_league_draw_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName()))));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -483,9 +485,9 @@ public class MessageManager {
         message.setTitle(LanguageModLoader.getValue("msg_fixtures_released_title"));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_fixtures_released_text", league.getName(), formatDate(firstLeagueDay)));
+        content.append(LanguageModLoader.format("msg_fixtures_released_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName()), formatDate(firstLeagueDay)));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -509,7 +511,7 @@ public class MessageManager {
         StringBuilder content = new StringBuilder();
         content.append(LanguageModLoader.format("msg_season_starts_soon_text", formatDate(seasonStartDate)));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -533,7 +535,7 @@ public class MessageManager {
         message.setTitle(LanguageModLoader.format("msg_welcome_to_competition_title", league.getName()));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_welcome_accepted", club.getName(), league.getName()));
+        content.append(LanguageModLoader.format("msg_league_welcome_accepted", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName())));
         content.append("\n\n");
 
         if (league.getLeagueClubs() != null) {
@@ -546,7 +548,7 @@ public class MessageManager {
 
         content.append(LanguageModLoader.getValue("msg_good_luck"));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -578,9 +580,9 @@ public class MessageManager {
         message.setTitle(LanguageModLoader.format("msg_welcome_to_competition_title", cup.getName()));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_cup_welcome_text", club.getName(), cup.getName()));
+        content.append(LanguageModLoader.format("msg_cup_welcome_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName())));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -603,9 +605,9 @@ public class MessageManager {
         message.setTitle(LanguageModLoader.format("msg_cup_draw_date_title", cup.getName()));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_cup_draw_date_text", cup.getName(), formatDate(drawDate)));
+        content.append(LanguageModLoader.format("msg_cup_draw_date_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName()), formatDate(drawDate)));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -630,12 +632,12 @@ public class MessageManager {
 
         StringBuilder content = new StringBuilder();
         if (roundName != null) {
-            content.append(LanguageModLoader.format("msg_cup_draw_result_round", roundName, cup.getName()));
+            content.append(LanguageModLoader.format("msg_cup_draw_result_round", roundName, com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName())));
         } else {
-            content.append(LanguageModLoader.format("msg_cup_draw_result_done", cup.getName()));
+            content.append(LanguageModLoader.format("msg_cup_draw_result_done", com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName())));
         }
         content.append("\n\n");
-        content.append(LanguageModLoader.format("msg_cup_draw_result_opponent", club.getName(), opponent.getName()));
+        content.append(LanguageModLoader.format("msg_cup_draw_result_opponent", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent)));
         content.append("\n\n");
 
         if (matchDate != null) {
@@ -644,7 +646,7 @@ public class MessageManager {
             content.append(LanguageModLoader.getValue("msg_cup_draw_result_no_date"));
         }
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -679,9 +681,9 @@ public class MessageManager {
         message.setIsMandatory(true);  // Blocks time advancement
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_cup_draw_text", roundLabel, cup.getName()));
+        content.append(LanguageModLoader.format("msg_cup_draw_text", roundLabel, com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName())));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -776,7 +778,7 @@ public class MessageManager {
 
         message.setActionScreen(GameScreenId.MATCH_RESULT);
         message.setActionData(match.getId());
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -822,7 +824,7 @@ public class MessageManager {
         // Match type
         content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -869,7 +871,7 @@ public class MessageManager {
         content.append("\n\n");
         content.append(LanguageModLoader.getValue("msg_important_dates_closing"));
         
-        message.setPlainTextMessage(content.toString());
+        com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
         message.setIsDeleted(false);

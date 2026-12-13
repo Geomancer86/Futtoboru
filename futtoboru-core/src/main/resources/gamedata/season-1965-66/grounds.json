@@ -28,7 +28,16 @@
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Heart of Midlothian. Quote: \"24,000 | -v- Heart of Midlothian on 8 March 1952 at Broomfield Park\""
     },
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "albion-rovers-ground-1965",
@@ -59,7 +68,16 @@
         "https://en.wikipedia.org/wiki/Cliftonhill"
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Rangers. Quote: \"Cliftonhill's record attendance was set on 8 February 1936 when 27,381 watched the visit of Rangers.\""
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "alloa-athletic-ground-1965",
@@ -81,7 +99,16 @@
       }
     ],
     "opened": 1895,
-    "description": "alloa-athletic's home ground in 1965-66, Recreation Park, opened 1895."
+    "description": "alloa-athletic's home ground in 1965-66, Recreation Park, opened 1895.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "altrincham-ground",
@@ -90,7 +117,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
     ],
-    "notes": "START-89: generated ground for altrincham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for altrincham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "arbroath-ground-1965",
@@ -121,7 +157,16 @@
         "https://en.wikipedia.org/wiki/Gayfield_Park"
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Rangers, Scottish Cup 3rd round. Quote: \"Gayfield's record attendance of 13,510 was set against Rangers in February 1952.\""
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "ayr-united-ground-1965",
@@ -143,7 +188,16 @@
       }
     ],
     "opened": 1888,
-    "description": "ayr-united's home ground in 1965-66, Somerset Park, opened 1888."
+    "description": "ayr-united's home ground in 1965-66, Somerset Park, opened 1888.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "barnet-1965-ground",
@@ -152,7 +206,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for barnet-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for barnet-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "bath-city-1965-ground",
@@ -161,7 +224,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for bath-city-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for bath-city-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "bedford-town-ground",
@@ -170,7 +242,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
     ],
-    "notes": "START-89: generated ground for bedford-town 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for bedford-town 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "berwick-rangers-ground-1965",
@@ -181,7 +262,16 @@
     ],
     "notes": "SCOT65-DATA (RP-SCOT65, en Wikipedia, two reads): 1965 name and opening year as printed. 'The ground was opened with a game against Aston Villa.' (no year in the sentence; year 1954 is the infobox Opened cell, per the second read). No 1960-70 capacity (current 4,099). Capacity: no 1960-70 figure is printed; generated by strength band (placeholder, D30).",
     "opened": 1954,
-    "description": "berwick-rangers's home ground in 1965-66, Shielfield Park, opened 1954."
+    "description": "berwick-rangers's home ground in 1965-66, Shielfield Park, opened 1954.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "bootham-crescent-york",
@@ -203,7 +293,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "brechin-city-ground-1965",
@@ -214,7 +313,16 @@
     ],
     "notes": "SCOT65-DATA (RP-SCOT65, en Wikipedia, two reads): 1965 name and opening year as printed. Glebe_Park_(Brechin) was 404, Glebe_Park a disambiguation (not retried). 'Glebe Park opened in 1919.' No 1960-70 capacity (4,083 current, no year). Capacity: no 1960-70 figure is printed; generated by strength band (placeholder, D30).",
     "opened": 1919,
-    "description": "brechin-city's home ground in 1965-66, Glebe Park, opened 1919."
+    "description": "brechin-city's home ground in 1965-66, Glebe Park, opened 1919.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "brisbane-road",
@@ -234,6 +342,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
       }
     ]
   },
@@ -258,7 +375,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "burton-albion-1965-ground",
@@ -267,7 +393,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for burton-albion-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for burton-albion-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "cambridge-united-ground",
@@ -278,7 +413,16 @@
     ],
     "notes": "PROMO-CAMB-HER: opening match a friendly v Cambridge University Press on 31 August 1932 (Wikipedia). No 1960s capacity printed (modern figures 7,953 infobox, 8,127 stadium section; see abbey-stadium-cambridge), so no capacity here: the builder gives the placeholder band (D30, D67). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1932,
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "carrow-road",
@@ -309,7 +453,16 @@
         "https://en.wikipedia.org/wiki/Carrow_Road"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Norwich City v Leicester City, FA Cup 6th round. Quote: \"Carrow Road saw a crowd of 43,984 when hosting Leicester City for an FA Cup match in 1963.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "celtic-park-1892",
@@ -341,7 +494,16 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for colchester-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for colchester-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "corby-town-1965-ground",
@@ -350,7 +512,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for corby-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for corby-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "corinthian-casuals-1965-ground",
@@ -359,7 +530,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for corinthian-casuals-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for corinthian-casuals-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "cowdenbeath-ground-1965",
@@ -390,7 +570,16 @@
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Rangers, League Cup tie. Quote: \"A record crowd of 25,586 attended a Scottish League Cup tie against Rangers in 1949.\""
     },
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "crook-town-1965-ground",
@@ -399,7 +588,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for crook-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for crook-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "dartford-1965-ground",
@@ -408,7 +606,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for dartford-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for dartford-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "dens-park",
@@ -440,7 +647,16 @@
         "https://en.wikipedia.org/wiki/Dens_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Dundee v Rangers, Scottish Cup. Quote: \"43,024 v Rangers ... 7 February 1953\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "dumbarton-ground-1965",
@@ -471,7 +687,16 @@
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Raith Rovers, Scottish Cup (lost 4-1). Quote: \"...the ground's record attendance was set in the same year, 18,001...\""
     },
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "east-end-park",
@@ -492,7 +717,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "east-fife-ground-1965",
@@ -523,7 +757,16 @@
         "https://en.wikipedia.org/wiki/Bayview_Park,_Methil"
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Raith Rovers (local derby). Quote: \"a record attendance of 22,515 was present for a local derby against Raith Rovers\""
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "east-stirlingshire-ground-1965",
@@ -554,7 +797,16 @@
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Partick Thistle, Scottish Cup 3rd round. Quote: \"...when 12,000 people watched the match.\""
     },
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "easter-road",
@@ -585,7 +837,16 @@
         "https://en.wikipedia.org/wiki/Easter_Road"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Hibernian v Heart of Midlothian. Quote: \"A record attendance of 65,860 was set by an Edinburgh derby against Hearts played on 2 January 1950.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "elgin-city-fc-ground",
@@ -594,7 +855,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Elgin_City_F.C."
     ],
-    "notes": "START-89: generated ground for elgin-city-fc 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for elgin-city-fc 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "field-mill-mansfield",
@@ -615,7 +885,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "fir-park",
@@ -647,7 +926,16 @@
         "https://en.wikipedia.org/wiki/Fir_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Motherwell v Rangers, Scottish Cup replay (1951-52). Quote: \"The record attendance for the stadium is 35,632 against Rangers in a 1951-52 Scottish Cup replay.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "fleetwood-1965-ground",
@@ -656,7 +944,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for fleetwood-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for fleetwood-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "folkestone-town-1965-ground",
@@ -665,7 +962,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for folkestone-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for folkestone-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "forfar-athletic-ground-1965",
@@ -676,7 +982,16 @@
     ],
     "notes": "SCOT65-DATA (RP-SCOT65, en Wikipedia, two reads): 1965 name and opening year as printed. Opened 1888 is the infobox cell only (second read: no body sentence). Seated grandstand opened 1959 (first read). Station_Park is a disambiguation (not retried). No 1960-70 capacity (current 6,777). Capacity: no 1960-70 figure is printed; generated by strength band (placeholder, D30).",
     "opened": 1888,
-    "description": "forfar-athletic's home ground in 1965-66, Station Park, opened 1888."
+    "description": "forfar-athletic's home ground in 1965-66, Station Park, opened 1888.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "fraserburgh-1965-ground",
@@ -685,7 +1000,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "START-89: generated ground for fraserburgh-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for fraserburgh-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "gala-fairydean-rovers-ground",
@@ -694,7 +1018,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "START-89: generated ground for gala-fairydean-rovers 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for gala-fairydean-rovers 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "gateshead-1965-ground",
@@ -703,7 +1036,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for gateshead-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for gateshead-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "glasgow-university-1965-ground",
@@ -712,7 +1054,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "START-89: generated ground for glasgow-university-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for glasgow-university-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "grantham-1965-ground",
@@ -721,7 +1072,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for grantham-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for grantham-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "gravesend-and-northfleet-1965-ground",
@@ -730,7 +1090,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for gravesend-and-northfleet-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for gravesend-and-northfleet-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "greenock-morton-ground-1965",
@@ -749,7 +1118,16 @@
         "https://en.wikipedia.org/wiki/Cappielow"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Morton v Celtic. Quote: \"The record attendance of 23,500 was for a league-deciding match against Celtic in 1922.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "guildford-city-1965-ground",
@@ -758,7 +1136,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for guildford-city-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for guildford-city-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hamilton-academical-ground-1965",
@@ -767,7 +1154,16 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for hamilton-academical 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+    "notes": "Generated ground for hamilton-academical 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hampden-park-1903",
@@ -790,7 +1186,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hendon-1965-ground",
@@ -799,7 +1204,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for hendon-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for hendon-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hereford-united-ground",
@@ -809,7 +1223,16 @@
       "https://en.wikipedia.org/wiki/Hereford_United_F.C."
     ],
     "notes": "PROMO-CAMB-HER: Edgar Street, played at throughout (Wikipedia; no opening year printed). No 1960s capacity printed (modern infobox 5,250; see edgar-street-hereford), so no capacity here: the builder gives the placeholder band (D30, D67). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "ibrox-park-1899",
@@ -840,7 +1263,16 @@
         "https://en.wikipedia.org/wiki/Ibrox_Stadium"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Rangers v Celtic, league. Quote: \"On 2 January 1939, the Old Firm game against Celtic attracted a crowd of 118,567\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "inverness-caledonian-ground",
@@ -849,7 +1281,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
     ],
-    "notes": "START-89: generated ground for inverness-caledonian 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for inverness-caledonian 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "kidderminster-harriers-1965-ground",
@@ -858,7 +1299,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for kidderminster-harriers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for kidderminster-harriers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "leytonstone-1965-ground",
@@ -867,7 +1317,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for leytonstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for leytonstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "love-street",
@@ -890,7 +1349,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "merthyr-tydfil-1965-ground",
@@ -899,7 +1367,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for merthyr-tydfil-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for merthyr-tydfil-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "montrose-ground-1965",
@@ -921,7 +1398,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-alnwick-ground",
@@ -930,7 +1416,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-alnwick 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-alnwick 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-andover-ground",
@@ -939,7 +1434,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-andover 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-andover 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ashford-ground",
@@ -948,7 +1452,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ashford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ashford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ashington-ground",
@@ -957,7 +1470,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ashington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ashington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-atherstone-ground",
@@ -966,7 +1488,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-atherstone 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-atherstone 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-aylesbury-ground",
@@ -975,7 +1506,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-aylesbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-aylesbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-bacup-ground",
@@ -984,7 +1524,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-bacup 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-bacup 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-banbury-ground",
@@ -993,7 +1542,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-banbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-banbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-barnstaple-ground",
@@ -1002,7 +1560,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-barnstaple 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-barnstaple 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-basingstoke-ground",
@@ -1011,7 +1578,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-basingstoke 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-basingstoke 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-belper-ground",
@@ -1020,7 +1596,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-belper 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-belper 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-bideford-ground",
@@ -1029,7 +1614,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-bideford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-bideford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-billingham-ground",
@@ -1038,7 +1632,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-billingham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-billingham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-bishops-stortford-ground",
@@ -1047,7 +1650,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-bishops-stortford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-bishops-stortford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-blyth-ground",
@@ -1056,7 +1668,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-blyth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-blyth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-boston-ground",
@@ -1065,7 +1686,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-boston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-boston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-braintree-ground",
@@ -1074,7 +1704,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-braintree 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-braintree 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-bridlington-ground",
@@ -1083,7 +1722,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-bridlington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-bridlington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-bromsgrove-ground",
@@ -1092,7 +1740,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-bromsgrove 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-bromsgrove 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-bury-st-edmunds-ground",
@@ -1101,7 +1758,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-bury-st-edmunds 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-bury-st-edmunds 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-buxton-ground",
@@ -1110,7 +1776,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-buxton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-buxton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-cambridge-ground",
@@ -1119,7 +1794,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-cambridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-cambridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-canterbury-ground",
@@ -1128,7 +1812,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-canterbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-canterbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-chelmsford-ground",
@@ -1137,7 +1830,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-chelmsford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-chelmsford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-chesham-ground",
@@ -1146,7 +1848,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-chesham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-chesham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-chorley-ground",
@@ -1155,7 +1866,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-chorley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-chorley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-clacton-ground",
@@ -1164,7 +1884,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-clacton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-clacton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-clitheroe-ground",
@@ -1173,7 +1902,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-clitheroe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-clitheroe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-colne-ground",
@@ -1182,7 +1920,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-colne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-colne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-congleton-ground",
@@ -1191,7 +1938,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-congleton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-congleton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-consett-ground",
@@ -1200,7 +1956,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-consett 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-consett 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-crawley-ground",
@@ -1209,7 +1974,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-crawley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-crawley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-darwen-ground",
@@ -1218,7 +1992,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-darwen 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-darwen 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-dorchester-ground",
@@ -1227,7 +2010,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-dorchester 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-dorchester 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-dorking-ground",
@@ -1236,7 +2028,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-dorking 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-dorking 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-dover-ground",
@@ -1245,7 +2046,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-dover 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-dover 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-dudley-ground",
@@ -1254,7 +2064,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-dudley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-dudley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-eastbourne-ground",
@@ -1263,7 +2082,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-eastbourne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-eastbourne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ely-ground",
@@ -1272,7 +2100,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ely 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ely 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-evesham-ground",
@@ -1281,7 +2118,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-evesham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-evesham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-fareham-ground",
@@ -1290,7 +2136,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-fareham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-fareham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-frickley-ground",
@@ -1299,7 +2154,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-frickley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-frickley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-gainsborough-ground",
@@ -1308,7 +2172,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-gainsborough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-gainsborough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-goole-ground",
@@ -1317,7 +2190,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-goole 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-goole 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-harrogate-ground",
@@ -1326,7 +2208,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-harrogate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-harrogate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-harwich-ground",
@@ -1335,7 +2226,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-harwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-harwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-hastings-ground",
@@ -1344,7 +2244,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-hastings 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-hastings 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-havant-ground",
@@ -1353,7 +2262,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-havant 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-havant 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-hexham-ground",
@@ -1362,7 +2280,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-hexham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-hexham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-hinckley-ground",
@@ -1371,7 +2298,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-hinckley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-hinckley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-hitchin-ground",
@@ -1380,7 +2316,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-hitchin 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-hitchin 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-horsham-ground",
@@ -1389,7 +2334,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-horsham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-horsham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ilkeston-ground",
@@ -1398,7 +2352,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ilkeston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ilkeston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-jarrow-ground",
@@ -1407,7 +2370,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-jarrow 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-jarrow 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-keighley-ground",
@@ -1416,7 +2388,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-keighley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-keighley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-kendal-ground",
@@ -1425,7 +2406,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-kendal 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-kendal 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-kettering-ground",
@@ -1434,7 +2424,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-kettering 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-kettering 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-kings-lynn-ground",
@@ -1443,7 +2442,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-kings-lynn 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-kings-lynn 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-lancaster-ground",
@@ -1452,7 +2460,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-lancaster 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-lancaster 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-leek-ground",
@@ -1461,7 +2478,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-leek 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-leek 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-letchworth-ground",
@@ -1470,7 +2496,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-letchworth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-letchworth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-leyland-ground",
@@ -1479,7 +2514,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-leyland 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-leyland 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-lichfield-ground",
@@ -1488,7 +2532,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-lichfield 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-lichfield 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-loughborough-ground",
@@ -1497,7 +2550,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-loughborough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-loughborough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-louth-ground",
@@ -1506,7 +2568,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-louth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-louth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-lowestoft-ground",
@@ -1515,7 +2586,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-lowestoft 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-lowestoft 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ludlow-ground",
@@ -1524,7 +2604,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ludlow 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ludlow 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-lymington-ground",
@@ -1533,7 +2622,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-lymington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-lymington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-macclesfield-ground",
@@ -1542,7 +2640,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-macclesfield 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-macclesfield 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-maidenhead-ground",
@@ -1551,7 +2658,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-maidenhead 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-maidenhead 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-maidstone-ground",
@@ -1560,7 +2676,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-maidstone 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-maidstone 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-march-ground",
@@ -1569,7 +2694,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-march 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-march 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-margate-ground",
@@ -1578,7 +2712,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-margate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-margate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-matlock-ground",
@@ -1587,7 +2730,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-matlock 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-matlock 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-minehead-ground",
@@ -1596,7 +2748,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-minehead 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-minehead 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-morecambe-ground",
@@ -1605,7 +2766,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-morecambe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-morecambe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-morpeth-ground",
@@ -1614,7 +2784,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-morpeth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-morpeth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-nantwich-ground",
@@ -1623,7 +2802,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-nantwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-nantwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-nelson-ground",
@@ -1632,7 +2820,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-nelson 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-nelson 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-newbury-ground",
@@ -1641,7 +2838,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-newbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-newbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-northwich-ground",
@@ -1650,7 +2856,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-northwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-northwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-nuneaton-ground",
@@ -1659,7 +2874,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-nuneaton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-nuneaton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ossett-ground",
@@ -1668,7 +2892,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ossett 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ossett 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-oswestry-ground",
@@ -1677,7 +2910,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-oswestry 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-oswestry 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-penrith-ground",
@@ -1686,7 +2928,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-penrith 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-penrith 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-pontefract-ground",
@@ -1695,7 +2946,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-pontefract 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-pontefract 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-poole-ground",
@@ -1704,7 +2964,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-poole 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-poole 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-prescot-ground",
@@ -1713,7 +2982,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-prescot 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-prescot 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-radcliffe-ground",
@@ -1722,7 +3000,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-radcliffe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-radcliffe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ramsgate-ground",
@@ -1731,7 +3018,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ramsgate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ramsgate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-redditch-ground",
@@ -1740,7 +3036,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-redditch 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-redditch 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-redhill-ground",
@@ -1749,7 +3054,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-redhill 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-redhill 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-retford-ground",
@@ -1758,7 +3072,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-retford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-retford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ripon-ground",
@@ -1767,7 +3090,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ripon 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ripon 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-rugby-ground",
@@ -1776,7 +3108,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-rugby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-rugby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-rugeley-ground",
@@ -1785,7 +3126,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-rugeley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-rugeley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-runcorn-ground",
@@ -1794,7 +3144,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-runcorn 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-runcorn 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-rushden-ground",
@@ -1803,7 +3162,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-rushden 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-rushden 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-salisbury-ground",
@@ -1812,7 +3180,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-salisbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-salisbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-seaham-ground",
@@ -1821,7 +3198,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-seaham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-seaham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-selby-ground",
@@ -1830,7 +3216,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-selby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-selby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-sittingbourne-ground",
@@ -1839,7 +3234,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-sittingbourne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-sittingbourne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-skegness-ground",
@@ -1848,7 +3252,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-skegness 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-skegness 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-skipton-ground",
@@ -1857,7 +3270,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-skipton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-skipton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-slough-ground",
@@ -1866,7 +3288,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-slough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-slough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-spalding-ground",
@@ -1875,7 +3306,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-spalding 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-spalding 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-spennymoor-ground",
@@ -1884,7 +3324,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-spennymoor 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-spennymoor 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-st-albans-ground",
@@ -1893,7 +3342,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-st-albans 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-st-albans 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-stafford-ground",
@@ -1902,7 +3360,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-stafford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-stafford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-stamford-ground",
@@ -1911,7 +3378,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-stamford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-stamford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-stanley-ground",
@@ -1920,7 +3396,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-stanley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-stanley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-stevenage-ground",
@@ -1929,7 +3414,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-stevenage 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-stevenage 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-stockton-ground",
@@ -1938,7 +3432,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-stockton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-stockton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-stourbridge-ground",
@@ -1947,7 +3450,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-stourbridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-stourbridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-sudbury-ground",
@@ -1956,7 +3468,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-sudbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-sudbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-tamworth-ground",
@@ -1965,7 +3486,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-tamworth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-tamworth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-thorne-ground",
@@ -1974,7 +3504,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-thorne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-thorne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-tonbridge-ground",
@@ -1983,7 +3522,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-tonbridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-tonbridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-ulverston-ground",
@@ -1992,7 +3540,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-ulverston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-ulverston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-wellington-ground",
@@ -2001,7 +3558,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-wellington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-wellington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-whitby-ground",
@@ -2010,7 +3576,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-whitby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-whitby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-whitehaven-ground",
@@ -2019,7 +3594,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-whitehaven 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-whitehaven 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-winchester-ground",
@@ -2028,7 +3612,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-winchester 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-winchester 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-witney-ground",
@@ -2037,7 +3630,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-witney 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-witney 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-woking-ground",
@@ -2046,7 +3648,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-woking 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-woking 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-worksop-ground",
@@ -2055,7 +3666,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-worksop 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-worksop 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "nl65-worthing-ground",
@@ -2064,7 +3684,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for nl65-worthing 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for nl65-worthing 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "north-end-park-cowdenbeath",
@@ -2085,7 +3714,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "oxford-united-ground-1965",
@@ -2094,7 +3732,16 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for oxford-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for oxford-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "partick-thistle-ground-1965",
@@ -2113,7 +3760,16 @@
         "https://en.wikipedia.org/wiki/Firhill_Stadium"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Partick Thistle v Rangers. Quote: \"club record of 49,838 for a Partick Thistle game against Rangers in 1922\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "peebles-rovers-1965-ground",
@@ -2122,7 +3778,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "START-89: generated ground for peebles-rovers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for peebles-rovers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "peterborough-united-ground-1965",
@@ -2131,7 +3796,16 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for peterborough-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for peterborough-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "plainmoor",
@@ -2154,7 +3828,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "portman-road",
@@ -2185,7 +3868,16 @@
         ]
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "queen-of-the-south-ground-1965",
@@ -2216,7 +3908,16 @@
         "https://en.wikipedia.org/wiki/Palmerston_Park"
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Hearts, Scottish Cup 3rd round. Quote: \"The highest recorded attendance at Palmerston Park was set on 23 February 1952, when a crowd of 26,552...\""
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "queens-park-ground-1965",
@@ -2238,7 +3939,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "raith-rovers-ground-1965",
@@ -2260,7 +3970,16 @@
       }
     ],
     "opened": 1891,
-    "description": "raith-rovers's home ground in 1965-66, Stark's Park, opened 1891."
+    "description": "raith-rovers's home ground in 1965-66, Stark's Park, opened 1891.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "recreation-ground-aldershot",
@@ -2281,7 +4000,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "romford-1965-ground",
@@ -2290,7 +4018,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for romford-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for romford-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "ross-county-ground",
@@ -2299,7 +4036,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ross_County_F.C."
     ],
-    "notes": "START-89: generated ground for ross-county 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for ross-county 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "rugby-park",
@@ -2329,7 +4075,16 @@
         "https://en.wikipedia.org/wiki/Rugby_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Kilmarnock v Rangers. Quote: \"35,995 v Rangers ... 10 March 1962\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "scarborough-1965-ground",
@@ -2338,7 +4093,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for scarborough-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for scarborough-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "scunthorpe-united-ground-1965",
@@ -2347,7 +4111,16 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for scunthorpe-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+    "notes": "Generated ground for scunthorpe-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "sealand-road",
@@ -2368,7 +4141,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "selkirk-1965-ground",
@@ -2377,7 +4159,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "START-89: generated ground for selkirk-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for selkirk-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "shawfield",
@@ -2410,7 +4201,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for south-liverpool-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for south-liverpool-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "south-shields-1965-ground",
@@ -2419,7 +4219,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for south-shields-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for south-shields-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "southend-stadium",
@@ -2441,7 +4250,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "st-johnstone-ground-1965",
@@ -2471,7 +4289,16 @@
         "https://en.wikipedia.org/wiki/Muirton_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): St Johnstone v Dundee, Scottish Cup. Quote: \"Highest attendance: 29,972 v. Dundee (10 February 1951)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "stenhousemuir-ground-1965",
@@ -2491,7 +4318,16 @@
         "https://en.wikipedia.org/wiki/Ochilview_Park"
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v East Fife, Scottish Cup quarter-final. Quote: \"Ochilview Park recorded its largest official attendance on 11 March 1950, when 12,525 spectators attended\""
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "stirling-albion-fc-ground-1965",
@@ -2510,6 +4346,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
       }
     ]
   },
@@ -2531,7 +4376,16 @@
         "https://en.wikipedia.org/wiki/Stair_Park"
       ],
       "notes": "SCOT65-DATA (RP-SCOT65, both reads agree): v Rangers, Scottish Cup. Quote: \"The record attendance of 6,000 was set by a Scottish Cup tie against Rangers in 1948.\""
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "tannadice-park",
@@ -2562,7 +4416,16 @@
         "https://en.wikipedia.org/wiki/Tannadice_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Dundee United v FC Barcelona, Inter-Cities Fairs Cup. Quote: \"28,000 (16 November 1966, Dundee United v Barcelona)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "third-lanark-ground-1965",
@@ -2584,7 +4447,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "victoria-ground-stoke",
@@ -2614,7 +4486,16 @@
         "https://en.wikipedia.org/wiki/Victoria_Ground"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Stoke City v Arsenal, First Division. Quote: \"A record crowd of 51,380 packed into the Victoria Ground on 29 March 1937 to watch a First Division match against Arsenal.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wealdstone-1965-ground",
@@ -2623,7 +4504,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for wealdstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for wealdstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wellingborough-town-1965-ground",
@@ -2632,7 +4522,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for wellingborough-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for wellingborough-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "weymouth-1965-ground",
@@ -2641,7 +4540,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for weymouth-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for weymouth-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wigan-athletic-ground",
@@ -2650,7 +4558,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Wigan_Athletic_F.C."
     ],
-    "notes": "START-89: generated ground for wigan-athletic 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for wigan-athletic 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wimbledon-1965-ground",
@@ -2659,7 +4576,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for wimbledon-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for wimbledon-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wisbech-town-1965-ground",
@@ -2668,7 +4594,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for wisbech-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for wisbech-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "workington-ground-1965",
@@ -2677,7 +4612,16 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for workington 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+    "notes": "Generated ground for workington 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wycombe-wanderers-1965-ground",
@@ -2686,7 +4630,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for wycombe-wanderers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for wycombe-wanderers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "yeovil-town-1965-ground",
@@ -2695,6 +4648,15 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
-    "notes": "START-89: generated ground for yeovil-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for yeovil-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   }
 ]

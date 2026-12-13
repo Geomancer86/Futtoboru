@@ -317,11 +317,25 @@ class SeasonEndFlowTest {
         sweep("30 April " + (year + 1));
         assertEquals(year, engine().getContractManager().runningSeason(game), label(year) + " runs to 30 April");
         if (carrySave != null) { // Save Game on the season's last day: the save the next walk carries on from
+            // FIX-1890: the v0.6.1 fixture ticks England only and a carried career keeps the save's countries; since
+            // DC-03c a league is founded only where its country is ticked, so the career CARRY-90 walks into 1890-91
+            // is one that ticked Ireland too (the Irish League of 1890 is founded in it)
+            com.rndmodgames.futtoboru.data.Country ireland = application.getSession().database()
+                    .getCountryByDataId("ireland");
+            assertNotNull(ireland, "Ireland in the 1888-89 world");
+            boolean ticked = game.getSelectedCountries().stream().anyMatch(c -> "ireland".equals(c.getDataId()));
+            if (!ticked) {
+                game.getSelectedCountries().add(ireland);
+            }
             try {
                 Files.write(carrySave.toPath(), SaveCodec.encode(game, "ROLL-FLOW april", game.getGameDate())
                         .getBytes(StandardCharsets.UTF_8));
             } catch (IOException e) {
                 throw new AssertionError("the April save", e);
+            } finally {
+                if (!ticked) {
+                    game.getSelectedCountries().remove(ireland);
+                }
             }
             carrySave = null;
         }

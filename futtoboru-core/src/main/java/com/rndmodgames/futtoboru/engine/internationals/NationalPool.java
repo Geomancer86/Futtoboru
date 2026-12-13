@@ -87,7 +87,7 @@ public final class NationalPool {
         NationalData.Selection row = CallUps.rule(CallUps.national(), country, day);
         NationalSelection.Params wide = new NationalSelection.Params(Integer.MAX_VALUE, 0, null, -1e9,
                 row == null ? null : row.rules());
-        List<Club> clubs = CallUps.withMen(game, ContractManager.uniqueClubs(game));
+        List<Club> clubs = CallUps.withMen(game, NationalCapped.uniqueClubs(game, day));
         return NationalSelection.choose(clubs, country, day, wide, p -> false).men();
     }
 
@@ -249,7 +249,7 @@ public final class NationalPool {
             return;
         }
         List<Player> called = new ArrayList<>();
-        for (Club club : ContractManager.uniqueClubs(game)) {
+        for (Club club : NationalCapped.uniqueClubs(game, day)) {
             if (club == null || club.getPlayers() == null) {
                 continue;
             }
@@ -272,7 +272,7 @@ public final class NationalPool {
         NationalData nat = CallUps.national();
         AwayWindows.Span span = AwayWindows.current().span(f, country);
         boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
-        List<Club> pool = CallUps.withMen(game, ContractManager.uniqueClubs(game));
+        List<Club> pool = CallUps.withMen(game, NationalCapped.uniqueClubs(game, day));
         for (CallUps.Pick pick : picks(game, pool, f, country, nat, CallUps.managerNudge(game, nat, f, country))) {
             pick.player().setCallUp(f.date().atStartOfDay(), f.id());
             pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),

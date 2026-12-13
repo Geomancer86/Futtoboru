@@ -55,9 +55,60 @@ public final class RouteGoals {
         if (split != null) {
             entered.add(split.first()); // a split year's league is played as its first competition (the Metropolitano)
         }
+        entered.addAll(earnedBefore(game, rules, club, year));
         RouteGoal.Goal g = rules.isEmpty() || club.getDataId() == null ? null
                 : RouteGoal.pick(rules, club.getDataId(), leagueId, entered, c.getTargetPosition());
-        c.setRoute(g == null ? null : state(g, year));
+        RouteGoalState s = g == null ? null : state(g, year);
+        if (s != null) {
+            s.waits = waitsForFinal(game, club, g, year);
+        }
+        c.setRoute(s);
+    }
+
+    /**
+     * ARG67-26: true when the club is the champion who waits for the final of the mini-tournament the goal reads: its
+     * objective is to win that final, not to qualify for the tournament.
+     */
+    public static boolean waitsForFinal(SaveGame game, Club club, RouteGoal.Goal g, int year) {
+        if (!Qualification.PLAYOFF.equals(g.source()) || g.via() == null || club == null || club.getId() == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.engine.cup.MiniTournament m = com.rndmodgames.futtoboru.engine.cup.MiniTournament
+                .at(g.via(), year);
+        if (m == null || !m.previousChampion()) {
+            return false;
+        }
+        return club.getId().equals(com.rndmodgames.futtoboru.engine.season.LeagueMiniTournaments.waiting(game, m, year));
+    }
+
+    /**
+     * ARG67-22: the targets the club has already earned at the season's start by a place in its league's season before
+     * ({@code LEAGUE_PLACE} edges with season {@link Qualification#PREVIOUS}: that table is played), so its objective
+     * is what the target leads to (the Liga Mendocina's 1966 champion plays the Regional 1967: win its group).
+     */
+    static java.util.Set<String> earnedBefore(SaveGame game, List<Qualification.Rule> rules, Club club, int year) {
+        java.util.Set<String> out = new java.util.HashSet<>();
+        if (game == null || club == null || club.getId() == null) {
+            return out;
+        }
+        for (Qualification.Rule r : rules) {
+            List<Qualification.Edge> previous = new ArrayList<>();
+            for (Qualification.Edge e : r.edges(Qualification.LEAGUE_PLACE)) {
+                if (Qualification.PREVIOUS.equals(e.season())) {
+                    previous.add(e);
+                }
+            }
+            if (previous.isEmpty()) {
+                continue;
+            }
+            Qualification.Rule only = new Qualification.Rule(r.to(), r.from(), r.until(), r.qualificationDay(), previous,
+                    r.constraints(), r.excludeIfIn(), r.fallback(), null, r.closed());
+            if (Qualification.resolve(only, new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null,
+                    null, null), year, id -> true, 0).picks().containsKey(club.getId())) {
+                out.add(r.to());
+            }
+        }
+        return out;
     }
 
     static RouteGoalState state(RouteGoal.Goal g, int year) {
@@ -88,6 +139,21 @@ public final class RouteGoals {
     }
 
     /**
+     * ARG67-24: the history lines of the rows that name the club by a story (the year's real route: "In 1969 the Cordoba
+     * place went to Talleres after a play-off with Sportivo Belgrano"), empty when no row does. Read from the rows only.
+     */
+    public static List<String> storyLines(Club club, int year) {
+        List<String> out = new ArrayList<>();
+        if (club == null || club.getDataId() == null) {
+            return out;
+        }
+        for (String key : Qualification.stories(Qualification.rulesAt(year), club.getDataId())) {
+            out.add(LanguageModLoader.format(key));
+        }
+        return out;
+    }
+
+    /**
      * FIX-ARGREV-07 (D31, D80): the route line of a club with no objective of its own whose league sends clubs on by
      * name (an interior club: the Liga Cordobesa's entrants to the Torneo Regional, whose group winners play the
      * Nacional): where the league's road goes and who takes it this season. Read from the season's rows only: the
@@ -111,7 +177,13 @@ public final class RouteGoals {
                 members.add(m.getDataId());
             }
         }
+        String leagueId = Leagues.declaredIdOf(game, league);
         for (Qualification.Rule r : rules) {
+            String place = placeLine(game, league, leagueId, r, rules);
+            if (place != null) {
+                out.add(place);
+                return out;
+            }
             List<String> sent = new ArrayList<>();
             boolean us = false;
             for (Qualification.Edge e : r.edges()) {
@@ -151,6 +223,46 @@ public final class RouteGoals {
         return out;
     }
 
+    /**
+     * ARG67-22: the line of a row whose place edge reads the league's table (its champion enters the row's target), or
+     * null; with the competition the target feeds, if a row reads it.
+     */
+    private static String placeLine(SaveGame game, League league, String leagueId, Qualification.Rule r,
+            List<Qualification.Rule> rules) {
+        if (leagueId == null) {
+            return null;
+        }
+        for (Qualification.Edge e : r.edges(Qualification.LEAGUE_PLACE)) {
+            if (!leagueId.equals(e.competition()) || e.places() == null || e.places().isEmpty()) {
+                continue;
+            }
+            int worst = 0;
+            for (int p : e.places()) {
+                worst = Math.max(worst, p);
+            }
+            String key = (Qualification.PREVIOUS.equals(e.season()) ? "route_feeder_place_previous"
+                    : "route_feeder_place") + (worst <= 1 ? "" : "_top");
+            String line = LanguageModLoader.format(key, league.getName(), name(game, r.to()), worst);
+            String onward = onward(r, rules);
+            return onward == null ? line
+                    : line + " " + LanguageModLoader.format("route_feeder_onward", name(game, r.to()), name(game, onward));
+        }
+        return null;
+    }
+
+    /** the competition a row's target feeds (another row reads it), or null */
+    private static String onward(Qualification.Rule r, List<Qualification.Rule> rules) {
+        String onward = null;
+        for (Qualification.Rule next : rules) {
+            for (Qualification.Edge e : next.edges()) {
+                if (r.to().equals(e.competition()) && !next.to().equals(r.to())) {
+                    onward = next.to();
+                }
+            }
+        }
+        return onward;
+    }
+
     private static Club clubOf(League league, String dataId) {
         for (Club m : league.getLeagueClubs()) {
             if (m != null && dataId.equals(m.getDataId())) {
@@ -167,6 +279,14 @@ public final class RouteGoals {
         if (Qualification.STAGE.equals(s.source)) {
             key = Qualification.GROUP_WINNERS.equals(s.stage) ? "route_goal_group" : "route_goal_stage";
         } else if (Qualification.PLAYOFF.equals(s.source)) {
+            com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null
+                    ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(s.via, s.year) : null;
+            if (m != null) { // ARG67-23: the league's mini-tournament, then its final against the champion
+                if (s.waits) { // ARG67-26: the champion who waits plays the final only
+                    return LanguageModLoader.format("route_goal_mini_champion", target, via);
+                }
+                return miniText(game, target, via, m);
+            }
             key = "route_goal_playoff";
         } else if (s.place <= 1) {
             key = "route_goal_win";
@@ -174,6 +294,35 @@ public final class RouteGoals {
             key = s.perSection ? "route_goal_zone" : "route_goal_top";
         }
         return LanguageModLoader.format(key, target, via, Qualification.STAGE.equals(s.source) ? s.stage : s.place);
+    }
+
+    /**
+     * ARG67-23: the road through a league's mini-tournament: "Reach the {target}: finish in the top four of the {league}
+     * at mid-season to play the {mini}; its winner meets last season's champion for the {target} place."
+     */
+    public static String miniText(SaveGame game, String target, String via,
+            com.rndmodgames.futtoboru.engine.cup.MiniTournament m) {
+        return LanguageModLoader.format(m.midSeason() ? "route_goal_mini" : "route_goal_mini_final", target, via,
+                countWord(m.places()), name(game, m.league()), LanguageModLoader.format(
+                        m.previousChampion() ? "mini_champion_previous" : "mini_champion_current"));
+    }
+
+    /** ARG67-23: a small count in words ("four"); the digits past the bundle's words */
+    public static String countWord(int n) {
+        switch (n) {
+        case 2:
+            return LanguageModLoader.format("mini_count_2");
+        case 3:
+            return LanguageModLoader.format("mini_count_3");
+        case 4:
+            return LanguageModLoader.format("mini_count_4");
+        case 5:
+            return LanguageModLoader.format("mini_count_5");
+        case 6:
+            return LanguageModLoader.format("mini_count_6");
+        default:
+            return String.valueOf(n);
+        }
     }
 
     /** The outcome as a word with stars (D46): "Delighted ★★★★★ ...". */

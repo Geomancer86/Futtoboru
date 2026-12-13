@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.training;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
@@ -698,7 +699,7 @@ public final class Training {
                 int days = recoveryDays(game, club, lo + rng.nextInt(hi - lo + 1), rules);
                 p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
                 report.addInjury();
-                hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                hurt.add(LanguageModLoader.format("msg_training_injury_line", LetterTokens.player(p, nameOf(p)), days,
                         GameFormat.mediumDate(day.plusDays(days))));
             }
             if (fit && pmRng != null && Availability.isAvailable(p) && pmRng.nextDouble() < pmChance && pmOn) {
@@ -707,7 +708,7 @@ public final class Training {
                 int days = recoveryDays(game, club, lo + pmRng.nextInt(hi - lo + 1), rules);
                 p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
                 report.addInjury();
-                hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                hurt.add(LanguageModLoader.format("msg_training_injury_line", LetterTokens.player(p, nameOf(p)), days,
                         GameFormat.mediumDate(day.plusDays(days))));
             }
             if (ip != null && ip.chance() > 0 && Availability.isAvailable(p)) { // TR-IND: his own session's knock
@@ -718,7 +719,7 @@ public final class Training {
                     int days = recoveryDays(game, club, lo + indRng.nextInt(hi - lo + 1), rules);
                     p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
                     report.addInjury();
-                    hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                    hurt.add(LanguageModLoader.format("msg_training_injury_line", LetterTokens.player(p, nameOf(p)), days,
                             GameFormat.mediumDate(day.plusDays(days))));
                 }
             }
@@ -732,14 +733,14 @@ public final class Training {
             if (messages != null && club == game.getCurrentClub() && !spree.isEmpty()) {
                 StringBuilder names = new StringBuilder();
                 for (Player p : spree) {
-                    names.append(names.length() > 0 ? ", " : "").append(nameOf(p));
+                    names.append(names.length() > 0 ? ", " : "").append(LetterTokens.player(p, nameOf(p)));
                 }
                 Message m = new Message();
                 m.setCategory(MessageCategory.MATCH);
                 m.setMessageType(MSG_TRAINING_SPREE);
                 m.setPriority(MessagePriority.NORMAL);
                 m.setTitle(LanguageModLoader.format("msg_training_spree_title", GameFormat.mediumDate(day)));
-                m.setPlainTextMessage(LanguageModLoader.format("msg_training_spree_text", names.toString(),
+                LetterTokens.set(m, LanguageModLoader.format("msg_training_spree_text", names.toString(),
                         GameFormat.mediumDate(day)));
                 m.setIsRead(false);
                 m.setIsDeleted(false);
@@ -758,7 +759,7 @@ public final class Training {
             m.setMessageType(MSG_TRAINING_INJURY);
             m.setPriority(MessagePriority.NORMAL);
             m.setTitle(LanguageModLoader.format("msg_training_injury_title", GameFormat.mediumDate(day)));
-            m.setPlainTextMessage(text.toString());
+            LetterTokens.set(m, text.toString()); // LINK-ALL-03
             m.setIsRead(false);
             m.setIsDeleted(false);
             messages.deliverMessage(m);
@@ -880,13 +881,11 @@ public final class Training {
     }
 
     /**
-     * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
-     * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
-     * already booked for it, when the tie is tomorrow, or when the club cannot pay. TR-4b: no vote and no full house
-     * here (those are {@link #requestWeek}); the committee's carried motion and the tests book through this.
+     * UXP-18: why a week away cannot be booked now (the one check {@link #bookSpecialWeek} and the Training screen's
+     * greyed offer both use), or null when it can: no such week, no tie in the window, one already booked for it, the
+     * tie is tomorrow, or the club cannot pay.
      */
-    public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
-            TrainingRules rules) {
+    public static Booking whyNotBook(Club club, String weekId, LocalDateTime today, TrainingRules rules) {
         TrainingRules.Week w = AwayVenues.week(rules, weekId);
         if (w == null || club == null || today == null) {
             return Booking.UNKNOWN;
@@ -903,9 +902,24 @@ public final class Training {
             return Booking.TOO_LATE;
         }
         BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
-        if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
-            return Booking.NO_MONEY;
+        return balance.compareTo(Shortlists.pounds(q.totalPence())) < 0 ? Booking.NO_MONEY : null;
+    }
+
+    /**
+     * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
+     * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
+     * already booked for it, when the tie is tomorrow, or when the club cannot pay. TR-4b: no vote and no full house
+     * here (those are {@link #requestWeek}); the committee's carried motion and the tests book through this.
+     */
+    public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
+            TrainingRules rules) {
+        Booking no = whyNotBook(club, weekId, today, rules);
+        if (no != null) {
+            return no;
         }
+        TrainingRules.Week w = AwayVenues.week(rules, weekId);
+        Quote q = quote(club, weekId, today, rules);
+        Match tie = q.tie();
         LocalDate start = today.toLocalDate().plusDays(1);
         SpecialTrainingWeek booked = new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
                 start.plusDays(q.days() - 1L).atStartOfDay(), q.stayPence());

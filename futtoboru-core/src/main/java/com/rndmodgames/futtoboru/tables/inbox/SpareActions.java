@@ -6,6 +6,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
@@ -46,11 +47,13 @@ public final class SpareActions {
         if (callUp ? ClubLevers.canAsk(game, p) : ClubLevers.ASKED.equals(p.getSpareAsk())) {
             LocalDate day = game.getGameDate().toLocalDate();
             if (callUp) {
-                t.add(button(ASK_NAME, "nat22_ask_button", () -> ClubLevers.ask(game, p, day, messages), letter,
-                        refresh));
+                t.add(LetterNotes.choice(button(ASK_NAME, "nat22_ask_button", () -> ClubLevers.ask(game, p, day, messages),
+                        letter, refresh), LanguageModLoader.getValue("uxp20_spare_ask"))).left();
             } else {
-                t.add(button(SPARE_NAME, "nat22_spare_button", () -> ClubLevers.answer(p, true), letter, refresh));
-                t.add(button(KEEP_NAME, "nat22_keep_button", () -> ClubLevers.answer(p, false), letter, refresh));
+                t.add(LetterNotes.choice(button(SPARE_NAME, "nat22_spare_button", () -> ClubLevers.answer(p, true), letter,
+                        refresh), LanguageModLoader.getValue("uxp20_spare_grant"), UiTheme.size("text.wrap") / 2f)).left().top();
+                t.add(LetterNotes.choice(button(KEEP_NAME, "nat22_keep_button", () -> ClubLevers.answer(p, false), letter,
+                        refresh), LanguageModLoader.getValue("uxp20_spare_keep"), UiTheme.size("text.wrap") / 2f)).left().top();
             }
             return t;
         }

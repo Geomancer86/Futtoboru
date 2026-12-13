@@ -54,7 +54,7 @@ public final class NationalData {
 
     /** NAT-02: a dated slot in which a body may play friendlies or tour; empty {@code months} = {@code dates} apply. */
     public record Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
-            List<String> dates, int assembleDays, int releaseDays, int maxMatches) {
+            List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation) {
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -115,9 +115,27 @@ public final class NationalData {
         }
     }
 
+    /** NAT-D-CONF: a spell of a side in a confederation; no {@code from} = since the side began, no {@code until} = open. */
+    public record Membership(String id, LocalDate from, LocalDate until) {
+    }
+
     /** A side: {@code tier} 1 to 4, {@code strength} 0 to 1, the T4 standing squad as person ids. */
     public record Side(String id, String country, int tier, double strength, List<String> colours,
-            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory, LocalDate from) {
+            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory, LocalDate from,
+            List<Membership> confederations) {
+
+        /** The confederation the side belonged to on a day (dated rows, `until` exclusive); null when it had none. */
+        public String confederationOn(LocalDate day) {
+            if (confederations == null || day == null) {
+                return null;
+            }
+            for (Membership m : confederations) {
+                if ((m.from() == null || !day.isBefore(m.from())) && (m.until() == null || day.isBefore(m.until()))) {
+                    return m.id();
+                }
+            }
+            return null;
+        }
 
         /** NAT-24b: true when the side had played its first international by {@code day} (no `from`: always). */
         public boolean existsOn(LocalDate day) {
@@ -131,11 +149,32 @@ public final class NationalData {
         }
     }
 
+    /**
+     * NAT-ARG67: a man the sourced line-ups of a side printed. {@code person} is his own record; {@code link} (may be
+     * null) the club man's data id the research LINKED him to by a printed link (never by name). He is in the call-up
+     * pool from {@code from} to {@code until}; {@code firstCap}/{@code lastCap} are the printed caps.
+     */
+    public record Capped(String id, String country, String person, String link, String club, LocalDate from,
+            LocalDate until, int caps, LocalDate firstCap, LocalDate lastCap) {
+
+        public boolean activeOn(LocalDate day) {
+            return day != null && !day.isBefore(from) && !day.isAfter(until);
+        }
+    }
+
+    /** NAT-ARG67: a printed line-up, history only (no result is kept, D17): its men are {@link Capped} ids. */
+    public record Lineup(String id, String country, LocalDate date, String opponent, String competition, String venue,
+            List<String> xi, List<String> subs) {
+    }
+
+    private final Map<String, List<Capped>> capped = new LinkedHashMap<>();
+    private final Map<String, List<Lineup>> lineups = new LinkedHashMap<>();
     private final Map<String, Competition> competitions = new LinkedHashMap<>();
     private final Map<String, List<Selection>> selections = new LinkedHashMap<>();
     private final Map<String, Side> sides = new LinkedHashMap<>();
     private final Map<String, Edition> editions = new LinkedHashMap<>();
     private final Map<String, List<Window>> windows = new LinkedHashMap<>();
+    private final Map<String, List<Window>> confederationWindows = new LinkedHashMap<>();
     private final Map<String, List<Posts>> posts = new LinkedHashMap<>();
 
     private NationalData() {
@@ -183,10 +222,16 @@ public final class NationalData {
                 months.add(m.asInt());
             }
             String until = r.str("until");
-            out.windows.computeIfAbsent(r.str("body"), k -> new ArrayList<>()).add(new Window(r.str("id"),
+            Window row = new Window(r.str("id"),
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), r.str("kind"), months,
                     r.strs("dates"), r.integer("assembleDays"), r.integer("releaseDays"),
-                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches")));
+                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches"), r.str("confederation"));
+            if (row.body() != null) {
+                out.windows.computeIfAbsent(row.body(), k -> new ArrayList<>()).add(row);
+            }
+            if (row.confederation() != null) { // Q-NAT-9 A: a confederation's default window, for a side with none of its own
+                out.confederationWindows.computeIfAbsent(row.confederation(), k -> new ArrayList<>()).add(row);
+            }
         }
         for (DataRecord r : data.records("national_posts", null)) {
             List<Post> list = new ArrayList<>();
@@ -213,8 +258,102 @@ public final class NationalData {
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
                     r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r),
-                    r.str("from") == null ? null : day(r.str("from"))));
+                    r.str("from") == null ? null : day(r.str("from")), memberships(r)));
         }
+        for (DataRecord r : data.records("national_capped", null)) {
+            out.capped.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Capped(r.str("id"),
+                    r.str("country"), r.ref("person"), r.str("link"), r.str("club"), day(r.str("from")),
+                    day(r.str("until")), r.integer("caps") == null ? 0 : r.integer("caps"), day(r.str("firstCap")),
+                    day(r.str("lastCap"))));
+        }
+        for (DataRecord r : data.records("national_lineup", null)) {
+            out.lineups.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Lineup(r.str("id"),
+                    r.str("country"), day(r.str("date")), r.str("opponent"), r.str("competition"), r.str("venue"),
+                    r.strs("xi"), r.strs("subs")));
+        }
+        return out;
+    }
+
+    /** NAT-ARG67: the men of {@code country}'s sourced line-ups in the pool on {@code day} (empty when none). */
+    public List<Capped> cappedOn(String country, LocalDate day) {
+        List<Capped> out = new ArrayList<>();
+        for (Capped c : capped.getOrDefault(country, List.of())) {
+            if (c.activeOn(day)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /** NAT-ARG67: the countries with sourced capped men. */
+    public java.util.Set<String> cappedCountries() {
+        return Collections.unmodifiableSet(capped.keySet());
+    }
+
+    /** NAT-ARG67: every sourced capped man of {@code country} (the data order). */
+    public List<Capped> capped(String country) {
+        return Collections.unmodifiableList(capped.getOrDefault(country, List.of()));
+    }
+
+    /**
+     * NAT-ARG67b: how many printed line-ups (eleven and subs) up to and including {@code day} name the man with this
+     * data id, as his own capped record ({@code person}) or as the club man a record links to ({@code link}); 0 for
+     * any other man. Counted from the line-ups' dates only: a later cap is never shown.
+     */
+    public int sourcedCapsUpTo(String dataId, LocalDate day) {
+        if (dataId == null || day == null) {
+            return 0;
+        }
+        int n = 0;
+        for (LocalDate d : capDates().getOrDefault(dataId, List.of())) {
+            if (!d.isAfter(day)) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    private Map<String, List<LocalDate>> capDatesIndex;
+
+    private synchronized Map<String, List<LocalDate>> capDates() {
+        if (capDatesIndex == null) {
+            Map<String, Capped> byId = new java.util.HashMap<>();
+            for (List<Capped> list : capped.values()) {
+                for (Capped c : list) {
+                    byId.put(c.id(), c);
+                }
+            }
+            Map<String, List<LocalDate>> idx = new java.util.HashMap<>();
+            for (List<Lineup> list : lineups.values()) {
+                for (Lineup l : list) {
+                    List<String> all = new ArrayList<>(l.xi());
+                    all.addAll(l.subs());
+                    for (String capId : new java.util.LinkedHashSet<>(all)) {
+                        Capped c = byId.get(capId);
+                        if (c == null) {
+                            continue;
+                        }
+                        idx.computeIfAbsent(c.person(), k -> new ArrayList<>()).add(l.date());
+                        if (c.link() != null) {
+                            idx.computeIfAbsent(c.link(), k -> new ArrayList<>()).add(l.date());
+                        }
+                    }
+                }
+            }
+            capDatesIndex = idx;
+        }
+        return capDatesIndex;
+    }
+
+    /** NAT-ARG67: the printed line-ups of {@code country} up to and including {@code day}, newest first. */
+    public List<Lineup> lineupsUpTo(String country, LocalDate day) {
+        List<Lineup> out = new ArrayList<>();
+        for (Lineup l : lineups.getOrDefault(country, List.of())) {
+            if (day == null || !l.date().isAfter(day)) {
+                out.add(l);
+            }
+        }
+        out.sort((a, b) -> b.date().compareTo(a.date()));
         return out;
     }
 
@@ -320,6 +459,41 @@ public final class NationalData {
     public List<Window> windows(String body, LocalDate day) {
         List<Window> out = new ArrayList<>();
         for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (w.covers(day)) {
+                out.add(w);
+            }
+        }
+        return out;
+    }
+
+    private static List<Membership> memberships(DataRecord r) {
+        List<Membership> out = new ArrayList<>();
+        for (JsonValue m = child(r.raw("confederations")); m != null; m = m.next) {
+            String from = m.getString("from", null);
+            String until = m.getString("until", null);
+            out.add(new Membership(m.getString("id"), from == null ? null : day(from), until == null ? null : day(until)));
+        }
+        return out;
+    }
+
+    /**
+     * @return whether the body has a window row of {@code kind} in the calendar year of {@code day}: its own rows win
+     *         over the defaults for every year they span (a year with rows but none open that day has no defaults)
+     */
+    public boolean hasWindows(String body, String kind, LocalDate day) {
+        for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (kind.equals(w.kind()) && w.from().getYear() <= day.getYear()
+                    && (w.until() == null || w.until().getYear() >= day.getYear())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** @return the confederation's default windows that cover the day (Q-NAT-9 A, placeholder rows) */
+    public List<Window> confederationWindows(String confederation, LocalDate day) {
+        List<Window> out = new ArrayList<>();
+        for (Window w : confederationWindows.getOrDefault(confederation, Collections.emptyList())) {
             if (w.covers(day)) {
                 out.add(w);
             }

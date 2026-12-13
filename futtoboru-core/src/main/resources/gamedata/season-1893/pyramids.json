@@ -60,6 +60,102 @@
         "until": "1964"
       },
       {
+        "from": "1967",
+        "until": "1969",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "expand",
+            "targetSize": 22,
+            "confidence": "medium",
+            "notes": "22 clubs, the 1967 Metropolitano's two zones of 11 (two promoted for 1967, two down and two up for 1968 and for 1969: the links below)."
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)",
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)",
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1969_(Argentina)",
+          "https://www.rsssf.org/tablesa/arg67.html"
+        ],
+        "confidence": "medium",
+        "notes": "ARG67-HB (D85): the Primera's size in the calendar-year seasons 1967-1969, read by ReElectionManager.dataSize (HIST-BLOCK, ASM-19). Only a size that does not grow is dated here: growth years would open a second vote beside the table moves of the links below."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "expand",
+            "targetSize": 21,
+            "confidence": "medium",
+            "notes": "21 clubs: 1971 p2 \"Lo disputaron 19 clubes, dos menos que el año anterior\" (19 in 1971, two fewer than the year before); es Wikipedia: Deportivo Moron went down after 1969 and no club came up."
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)",
+          "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=2"
+        ],
+        "confidence": "medium",
+        "notes": "ARG67-HB (D85): the Primera's size in the calendar-year seasons 1970-1970, read by ReElectionManager.dataSize (HIST-BLOCK, ASM-19). Only a size that does not grow is dated here: growth years would open a second vote beside the table moves of the links below."
+      },
+      {
+        "from": "1971",
+        "until": "1971",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "expand",
+            "targetSize": 19,
+            "confidence": "medium",
+            "notes": "19 clubs: 1971 p2 \"Lo disputaron 19 clubes, dos menos que el año anterior, por cuanto descendieron Lanús, Quilmes y Unión y solamente ascendió Ferro\"."
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1971_(Argentina)",
+          "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=2"
+        ],
+        "confidence": "medium",
+        "notes": "ARG67-HB (D85): the Primera's size in the calendar-year seasons 1971-1971, read by ReElectionManager.dataSize (HIST-BLOCK, ASM-19). Only a size that does not grow is dated here: growth years would open a second vote beside the table moves of the links below."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "expand",
+            "targetSize": 18,
+            "confidence": "medium",
+            "notes": "18 clubs: es Wikipedia, Los Andes and Platense went down after 1971 and one club came up."
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1972_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "ARG67-HB (D85): the Primera's size in the calendar-year seasons 1972-1972, read by ReElectionManager.dataSize (HIST-BLOCK, ASM-19). Only a size that does not grow is dated here: growth years would open a second vote beside the table moves of the links below."
+      },
+      {
+        "from": "1973",
+        "until": "1973",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "expand",
+            "targetSize": 17,
+            "confidence": "medium",
+            "notes": "17 clubs: es Wikipedia 1973 \"el número de participantes se redujo a 17\"; 1973 p2 \"descendieron Lanús y Banfield y ascendió All Boys\"."
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1973_(Argentina)",
+          "https://www.historical-lineups.com/wp-content/uploads/2019/11/1973.pdf#page=2"
+        ],
+        "confidence": "medium",
+        "notes": "ARG67-HB (D85): the Primera's size in the calendar-year seasons 1973-1973, read by ReElectionManager.dataSize (HIST-BLOCK, ASM-19). Only a size that does not grow is dated here: growth years would open a second vote beside the table moves of the links below."
+      },
+      {
         "from": "1965",
         "until": "1965",
         "upper": 1,

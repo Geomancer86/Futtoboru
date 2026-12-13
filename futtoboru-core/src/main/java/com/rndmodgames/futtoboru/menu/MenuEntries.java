@@ -122,7 +122,21 @@ public final class MenuEntries {
             // MC-05: the governing bodies are reached from the Authority screen
             Map.entry(GameScreenId.AUTHORITIES, GameScreenId.AUTHORITY));
 
+    /**
+     * FIX-PERC-NAV: screens that show one chosen subject (a man, a club, a league, an offer, a draw). The subject is
+     * held by the {@link MainMenuManager} that picked it, so a manager built anew (another window size, a load) cannot
+     * restore them: it opens on Home instead.
+     */
+    public static final java.util.Set<GameScreenId> SUBJECT_SCREENS = java.util.Set.of(GameScreenId.LEAGUE_DETAIL,
+            GameScreenId.CUP_DETAIL, GameScreenId.CUP_PLAYOFFS, GameScreenId.PLAYER_DETAIL, GameScreenId.CLUB_DETAIL,
+            GameScreenId.JOB_OFFER, GameScreenId.NEGOTIATION, GameScreenId.LEAGUE_DRAW, GameScreenId.CUP_DRAW);
+
     private MenuEntries() {
+    }
+
+    /** @return the screen a new {@link MainMenuManager} opens on: {@code last} unless its subject is gone, then Home */
+    public static GameScreenId openingScreen(GameScreenId last) {
+        return last == null || last == GameScreenId.NONE || SUBJECT_SCREENS.contains(last) ? GameScreenId.HOME : last;
     }
 
     /** @return the entries a manager ({@code true}) or a person without a club ({@code false}) sees, in order */

@@ -938,7 +938,7 @@ public class Club implements Serializable {
             return;
         }
         getPlayerContracts().add(contract);
-        Log.debug(Log.DATA_GENERATION, "Club", "Added contract ID " + contract.getId() + 
+        Log.each(Log.DATA_GENERATION, "Club", () -> "Added contract ID " + contract.getId() + 
             " for player ID " + contract.getPlayerId() + " to club " + getName() + 
             " (total contracts: " + getPlayerContracts().size() + ")");
     }

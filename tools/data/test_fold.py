@@ -238,3 +238,24 @@ def test_field_value_rows_keep_one_row_per_fact():
     assert k({"id": "everton", "name": "Everton"}) == "everton"  # plain records keep their id key
     corr = {"kind": "person", "id": "x", "field": "born", "old": "1865", "new": "1870"}
     assert k(corr)[0] == "person"  # corrections keep their own key
+
+
+def test_new_proposal_file_is_copied_verbatim(staging):
+    """RB3-FOLD-1210 (2026-12-10): a new proposed file of per-row facts (coach spells: one club, many rows) kept one row
+    per club, because `key_of` falls back to the club; with no top-level copy yet the file must arrive unchanged."""
+    rows = [{"club": "boca-juniors", "person": "a-coach", "from": "1965-04-18"},
+            {"club": "boca-juniors", "person": "b-coach", "from": "1965-09-01"},
+            {"club": "river-plate", "person": "c-coach", "from": "1965-04-18"}]
+    put(staging, "incoming/x/proposed/club_coaches_x.json", rows)
+    res = fi.fold(staging, "x")
+    assert res.outputs["proposed/club_coaches_x.json"] == rows
+    assert res.stats["proposed/club_coaches_x.json"]["new"] == 3 and not res.conflicts
+
+
+def test_wrapped_club_list_folds_into_a_list_proposal(staging):
+    """RB3-FOLD-1210: a {batch, clubs: [...]} new_clubs.json was kept out whole as 'differs from the top-level file'."""
+    put(staging, "proposed/new_clubs.json", [{"id": "a-ar-unresolved", "name": "A"}])
+    put(staging, "incoming/x/proposed/new_clubs.json",
+        {"batch": "x", "clubs": [{"id": "a-ar-unresolved", "name": "A"}, {"id": "b-ar-unresolved", "name": "B"}]})
+    res = fi.fold(staging, "x")
+    assert [c["id"] for c in res.outputs["proposed/new_clubs.json"]] == ["a-ar-unresolved", "b-ar-unresolved"]

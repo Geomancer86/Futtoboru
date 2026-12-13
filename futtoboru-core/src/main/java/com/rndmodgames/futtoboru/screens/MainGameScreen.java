@@ -160,6 +160,7 @@ public class MainGameScreen implements Screen {
         }
         contentPanel.add(contentScroll).grow();
         gameWindowTable.add(contentPanel).grow();
+        mainGameMenu.setTickerHost(contentPanel); // CT-02: the Continue ticker covers the main area
 
         // Initialize Toast Manager
         toastManager = new ToastManager(stage);
@@ -172,6 +173,8 @@ public class MainGameScreen implements Screen {
             toastManager.setScreenPadding(inset, inset);
         }
         com.rndmodgames.futtoboru.tables.recruitment.SigningForm.setToaster(this::toastShort); // BUG-05
+        com.rndmodgames.futtoboru.tables.recruitment.SigningForm.setOpener(
+                com.rndmodgames.futtoboru.tables.widgets.MarkedText.via(menuManager)); // UXP-17
         mainGameMenu.setToaster(this::toastShort); // BUG-01: why a run stopped
         toastManager.toFront(); // TODO FIX: showing the toast in front/foreground is not priority as they are mostly for debug
         
@@ -186,6 +189,11 @@ public class MainGameScreen implements Screen {
     /** UX-01: the trail of pages under the top bar */
     private com.rndmodgames.futtoboru.ui.BreadcrumbBar breadcrumbBar;
     private VisTable contentPanel;
+
+    /** CT-02 tests: the main area the Continue ticker covers */
+    com.badlogic.gdx.scenes.scene2d.Actor contentPanel() {
+        return contentPanel;
+    }
 
     /** U-20h: the theme of the front end, held while the screen lives; a new theme or UI scale builds a new screen */
     private ShellSkin skin;
@@ -539,6 +547,9 @@ public class MainGameScreen implements Screen {
         if (scenes != null) {
             scenes.dispose();
             scenes = null;
+        }
+        if (mainGameMenu != null) {
+            mainGameMenu.release(); // FIX-HOME65-TABLE: no Continue worker or fail-safe outlives the screen
         }
         stage.dispose();
         ShellSkin.release(skin);

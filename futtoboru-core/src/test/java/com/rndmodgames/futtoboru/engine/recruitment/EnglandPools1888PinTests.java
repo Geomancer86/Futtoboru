@@ -77,5 +77,10 @@ class EnglandPools1888PinTests extends BaseTest {
     // the england 1860s pool lost three men (1038 -> 1035: Elliot Pilkington's placeholder 1865 birth sourced as
     // 1890-04-02; duplicate Harry Hammond and Arthur Worrall records folded) and the barred lists grew with the rebuilt
     // 1889-90..1925-26 packs' sourced men; nothing was added to any 1860s/1870s pool. Was 1632898928.
-    private static final int PIN_HASH = 1733769143;
+    // re-pinned by FIX-RED-SLOW-1210 (D31): FIX-BATCH56 (2d9607b5c) rebuilt the name pools from the merged packs with
+    // the 1900-02 packs in (test_shipped_pools_are_current_and_valid): sourced men born in the 1860s/1870s who played in
+    // 1900-02 joined the pools (england 1860s 1100 -> 1196 people, 1870s 709 -> 791; scotland 1870s 362 -> 381) and the
+    // barred lists grew (england +77, scotland +16); nothing removed; regions, count and the birth/home-nations checks
+    // unchanged. Was 1733769143.
+    private static final int PIN_HASH = 1694768237;
 }

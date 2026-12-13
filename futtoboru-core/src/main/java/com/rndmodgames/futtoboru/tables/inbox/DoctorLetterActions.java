@@ -64,7 +64,7 @@ public final class DoctorLetterActions {
                 }
             }
         });
-        t.add(b).left().row();
+        t.add(LetterNotes.choice(b, LanguageModLoader.getValue("uxp15_doctor_note"))).left().row();
         t.add(why).left().growX();
         return t;
     }

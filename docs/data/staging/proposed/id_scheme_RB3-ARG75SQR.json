@@ -1,0 +1,4190 @@
+[
+  {
+    "old": "abel-anibal-alves-3-1865",
+    "new": "abel-anibal-alves-boca-juniors-1975"
+  },
+  {
+    "old": "abel-ernesto-herrera-4-1865",
+    "new": "abel-ernesto-herrera-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "abel-fontana-3-1865",
+    "new": "abel-fontana-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "adolfo-david-castellano-4-1865",
+    "new": "adolfo-david-castellano-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "agustin-alberto-balbuena-3-1865",
+    "new": "agustin-alberto-balbuena-club-atletico-independiente-1975"
+  },
+  {
+    "old": "agustin-alberto-escudero-2-1865",
+    "new": "agustin-alberto-escudero-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "agustin-enrique-irusta-3-1865",
+    "new": "agustin-enrique-irusta-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "agustin-luis-angel-herrera-3-1865",
+    "new": "agustin-luis-angel-herrera-all-boys-1975"
+  },
+  {
+    "old": "agustin-luis-minocchio-2-1865",
+    "new": "agustin-luis-minocchio-club-atletico-independiente-1975"
+  },
+  {
+    "old": "agustin-mario-cejas-2-1865",
+    "new": "agustin-mario-cejas-club-atletico-huracan-1975"
+  },
+  {
+    "old": "alberto-angel-lute-2-1865",
+    "new": "alberto-angel-lute-club-atletico-temperley-1975"
+  },
+  {
+    "old": "alberto-antonio-coria-4-1865",
+    "new": "alberto-antonio-coria-newells-old-boys-1975"
+  },
+  {
+    "old": "alberto-antonio-coria-5-1865",
+    "new": "alberto-antonio-coria-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "alberto-beltran-5-1865",
+    "new": "alberto-beltran-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "alberto-cesar-tarantini-3-1865",
+    "new": "alberto-cesar-tarantini-boca-juniors-1975"
+  },
+  {
+    "old": "alberto-enrique-carrasco-4-1865",
+    "new": "alberto-enrique-carrasco-newells-old-boys-1975"
+  },
+  {
+    "old": "alberto-enrique-mendoza-2-1865",
+    "new": "alberto-enrique-mendoza-club-atletico-temperley-1975"
+  },
+  {
+    "old": "alberto-federico-barril-3-1865",
+    "new": "alberto-federico-barril-banfield-athletic-club-1975"
+  },
+  {
+    "old": "alberto-fidel-rodriguez-2-1865",
+    "new": "alberto-fidel-rodriguez-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "alberto-jesus-benitez-3-1865",
+    "new": "alberto-jesus-benitez-banfield-athletic-club-1975"
+  },
+  {
+    "old": "alberto-luis-fanesi-4-1865",
+    "new": "alberto-luis-fanesi-club-atletico-huracan-1975"
+  },
+  {
+    "old": "alberto-mario-jorge-3-1865",
+    "new": "alberto-mario-jorge-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "alberto-nestor-choque-2-1865",
+    "new": "alberto-nestor-choque-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "alberto-nicanor-perassi-2-1865",
+    "new": "alberto-nicanor-perassi-rosario-central-1975"
+  },
+  {
+    "old": "alberto-pedro-vivalda-3-1865",
+    "new": "alberto-pedro-vivalda-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "alberto-pompeo-tardivo-3-1865",
+    "new": "alberto-pompeo-tardivo-velez-sarsfield-1975"
+  },
+  {
+    "old": "alberto-victor-cardaccio-2-1865",
+    "new": "alberto-victor-cardaccio-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "alcides-merlo-3-1865",
+    "new": "alcides-merlo-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "aldo-fernando-rodriguez-5-1865",
+    "new": "aldo-fernando-rodriguez-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "aldo-fernando-rodriguez-6-1865",
+    "new": "aldo-fernando-rodriguez-club-atletico-independiente-1975"
+  },
+  {
+    "old": "aldo-oscar-mendez-3-1865",
+    "new": "aldo-oscar-mendez-argentinos-juniors-1975"
+  },
+  {
+    "old": "aldo-ramon-gonzalez-2-1865",
+    "new": "aldo-ramon-gonzalez-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "aldo-roque-espinoza-4-1865",
+    "new": "aldo-roque-espinoza-club-atletico-huracan-1975"
+  },
+  {
+    "old": "aldo-ruben-rodriguez-2-1865",
+    "new": "aldo-ruben-rodriguez-colon-santa-fe-1975"
+  },
+  {
+    "old": "alejandro-edelmiro-mascareno-4-1865",
+    "new": "alejandro-edelmiro-mascareno-aldosivi-1975"
+  },
+  {
+    "old": "alejandro-estanislao-semenewicz-4-1865",
+    "new": "alejandro-estanislao-semenewicz-club-atletico-independiente-1975"
+  },
+  {
+    "old": "alejandro-juan-maggio-3-1865",
+    "new": "alejandro-juan-maggio-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "alejandro-juan-onnis-3-1865",
+    "new": "alejandro-juan-onnis-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "alejandro-sabella-3-1865",
+    "new": "alejandro-sabella-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "alejo-escos-2-1865",
+    "new": "alejo-escos-club-atletico-temperley-1975"
+  },
+  {
+    "old": "alfio-basile-2-1865",
+    "new": "alfio-basile-club-atletico-huracan-1975"
+  },
+  {
+    "old": "alfonso-dante-roma-4-1865",
+    "new": "alfonso-dante-roma-club-atletico-huracan-1975"
+  },
+  {
+    "old": "alfonso-dante-roma-5-1865",
+    "new": "alfonso-dante-roma-argentinos-juniors-1975"
+  },
+  {
+    "old": "alfredo-domingo-obberti-4-1865",
+    "new": "alfredo-domingo-obberti-newells-old-boys-1975"
+  },
+  {
+    "old": "alfredo-gomez-2-1865",
+    "new": "alfredo-gomez-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "alfredo-mariano-gironacci-3-1865",
+    "new": "alfredo-mariano-gironacci-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "alfredo-pedro-quinteros-2-1865",
+    "new": "alfredo-pedro-quinteros-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "alfredo-raul-letanu-4-1865",
+    "new": "alfredo-raul-letanu-boca-juniors-1975"
+  },
+  {
+    "old": "alfredo-raul-letanu-5-1865",
+    "new": "alfredo-raul-letanu-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "alfredo-ricardo-anhielo-4-1865",
+    "new": "alfredo-ricardo-anhielo-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "alfredo-ruben-franco-4-1865",
+    "new": "alfredo-ruben-franco-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "alfredo-veira-4-1865",
+    "new": "alfredo-veira-aldosivi-1975"
+  },
+  {
+    "old": "amadeo-santiago-zunino-3-1865",
+    "new": "amadeo-santiago-zunino-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "amancio-nicolas-farias-2-1865",
+    "new": "amancio-nicolas-farias-all-boys-1975"
+  },
+  {
+    "old": "americo-rios-2-1865",
+    "new": "americo-rios-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "americo-ruben-gallego-3-1865",
+    "new": "americo-ruben-gallego-newells-old-boys-1975"
+  },
+  {
+    "old": "americo-sena-2-1865",
+    "new": "americo-sena-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "anastasio-malaquin-3-1865",
+    "new": "anastasio-malaquin-velez-sarsfield-1975"
+  },
+  {
+    "old": "andres-cesar-veron-3-1865",
+    "new": "andres-cesar-veron-club-atletico-huracan-1975"
+  },
+  {
+    "old": "andres-donato-chazarreta-2-1865",
+    "new": "andres-donato-chazarreta-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "andres-orlando-rebottaro-4-1865",
+    "new": "andres-orlando-rebottaro-newells-old-boys-1975"
+  },
+  {
+    "old": "angel-antonio-del-fabro-2-1865",
+    "new": "angel-antonio-del-fabro-velez-sarsfield-1975"
+  },
+  {
+    "old": "angel-antonio-guerrero-2-1865",
+    "new": "angel-antonio-guerrero-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "angel-jorge-mamberto-5-1865",
+    "new": "angel-jorge-mamberto-all-boys-1975"
+  },
+  {
+    "old": "angel-jose-leroyer-4-1865",
+    "new": "angel-jose-leroyer-colon-santa-fe-1975"
+  },
+  {
+    "old": "angel-luis-fredes-2-1865",
+    "new": "angel-luis-fredes-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "angel-mauricio-badia-2-1865",
+    "new": "angel-mauricio-badia-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "angel-omar-areco-2-1865",
+    "new": "angel-omar-areco-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "angel-osvaldo-pereyra-3-1865",
+    "new": "angel-osvaldo-pereyra-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "angel-vicchio-2-1865",
+    "new": "angel-vicchio-all-boys-1975"
+  },
+  {
+    "old": "anibal-elias-deibe-2-1865",
+    "new": "anibal-elias-deibe-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "anibal-francisco-cibeyra-3-1865",
+    "new": "anibal-francisco-cibeyra-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "anibal-omar-bordoli-2-1865",
+    "new": "anibal-omar-bordoli-boca-juniors-1975"
+  },
+  {
+    "old": "antonino-rodolfo-spilinga-4-1865",
+    "new": "antonino-rodolfo-spilinga-all-boys-1975"
+  },
+  {
+    "old": "antonio-alvarez-2-1865",
+    "new": "antonio-alvarez-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "antonio-carlos-marquez-2-1865",
+    "new": "antonio-carlos-marquez-club-atletico-temperley-1975"
+  },
+  {
+    "old": "antonio-garcia-ameijenda-3-1865",
+    "new": "antonio-garcia-ameijenda-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "antonio-gerardo-retamar-2-1865",
+    "new": "antonio-gerardo-retamar-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "antonio-mercuri-3-1865",
+    "new": "antonio-mercuri-club-atletico-temperley-1975"
+  },
+  {
+    "old": "antonio-rosa-alderete-4-1865",
+    "new": "antonio-rosa-alderete-talleres-cordoba-1975"
+  },
+  {
+    "old": "antonio-rosl-3-1865",
+    "new": "antonio-rosl-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "antonio-sanseverino-5-1865",
+    "new": "antonio-sanseverino-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "antonio-segundo-vergara-3-1865",
+    "new": "antonio-segundo-vergara-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "antonio-syeyyguil-5-1865",
+    "new": "antonio-syeyyguil-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "armando-antonio-schual-2-1865",
+    "new": "armando-antonio-schual-club-atletico-temperley-1975"
+  },
+  {
+    "old": "armando-daniel-palka-2-1865",
+    "new": "armando-daniel-palka-all-boys-1975"
+  },
+  {
+    "old": "armando-ignacio-quinteros-4-1865",
+    "new": "armando-ignacio-quinteros-velez-sarsfield-1975"
+  },
+  {
+    "old": "armando-miguel-olmedo-3-1865",
+    "new": "armando-miguel-olmedo-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "armando-oscar-ovide-4-1865",
+    "new": "armando-oscar-ovide-boca-juniors-1975"
+  },
+  {
+    "old": "armando-rafael-capurro-4-1865",
+    "new": "armando-rafael-capurro-newells-old-boys-1975"
+  },
+  {
+    "old": "arsenio-julio-ribeca-5-1865",
+    "new": "arsenio-julio-ribeca-newells-old-boys-1975"
+  },
+  {
+    "old": "arturo-angel-vilar-3-1865",
+    "new": "arturo-angel-vilar-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "arturo-facal-2-1865",
+    "new": "arturo-facal-banfield-athletic-club-1975"
+  },
+  {
+    "old": "atilano-gonzalez-3-1865",
+    "new": "atilano-gonzalez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "atilano-gonzalez-4-1865",
+    "new": "atilano-gonzalez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "atilio-raul-herrera-4-1865",
+    "new": "atilio-raul-herrera-club-atletico-huracan-1975"
+  },
+  {
+    "old": "aurelio-jose-pascuttini-3-1865",
+    "new": "aurelio-jose-pascuttini-rosario-central-1975"
+  },
+  {
+    "old": "baudilio-jauregui-3-1865",
+    "new": "baudilio-jauregui-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "benito-emilio-valencia-3-1865",
+    "new": "benito-emilio-valencia-club-atletico-temperley-1975"
+  },
+  {
+    "old": "benito-florencio-rodriguez-4-1865",
+    "new": "benito-florencio-rodriguez-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "bernardo-oscar-aguayo-3-1865",
+    "new": "bernardo-oscar-aguayo-velez-sarsfield-1975"
+  },
+  {
+    "old": "blas-goyena-2-1865",
+    "new": "blas-goyena-club-atletico-independiente-1975"
+  },
+  {
+    "old": "camilo-abelardo-aguilar-4-1865",
+    "new": "camilo-abelardo-aguilar-colon-santa-fe-1975"
+  },
+  {
+    "old": "carlos-a-dominguez-2-1865",
+    "new": "carlos-a-dominguez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-adalberto-ruiz-2-1865",
+    "new": "carlos-adalberto-ruiz-club-atletico-independiente-1975"
+  },
+  {
+    "old": "carlos-adolfo-buttice-2-1865",
+    "new": "carlos-adolfo-buttice-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "carlos-alberto-alvarez-5-1865",
+    "new": "carlos-alberto-alvarez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-alberto-alvarez-6-1865",
+    "new": "carlos-alberto-alvarez-argentinos-juniors-1975"
+  },
+  {
+    "old": "carlos-alberto-arregui-4-1865",
+    "new": "carlos-alberto-arregui-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "carlos-alberto-avanzi-5-1865",
+    "new": "carlos-alberto-avanzi-cipolletti-1975"
+  },
+  {
+    "old": "carlos-alberto-carrio-4-1865",
+    "new": "carlos-alberto-carrio-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "carlos-alberto-castriota-2-1865",
+    "new": "carlos-alberto-castriota-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-alberto-d-agostino-2-1865",
+    "new": "carlos-alberto-d-agostino-argentinos-juniors-1975"
+  },
+  {
+    "old": "carlos-alberto-della-savia-3-1865",
+    "new": "carlos-alberto-della-savia-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "carlos-alberto-demarta-5-1865",
+    "new": "carlos-alberto-demarta-club-atletico-temperley-1975"
+  },
+  {
+    "old": "carlos-alberto-fenoy-3-1865",
+    "new": "carlos-alberto-fenoy-velez-sarsfield-1975"
+  },
+  {
+    "old": "carlos-alberto-fernandez-3-1865",
+    "new": "carlos-alberto-fernandez-club-atletico-temperley-1975"
+  },
+  {
+    "old": "carlos-alberto-fernandez-4-1865",
+    "new": "carlos-alberto-fernandez-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "carlos-alberto-filippetto-2-1865",
+    "new": "carlos-alberto-filippetto-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "carlos-alberto-gomez-5-1865",
+    "new": "carlos-alberto-gomez-rosario-central-1975"
+  },
+  {
+    "old": "carlos-alberto-leone-4-1865",
+    "new": "carlos-alberto-leone-club-atletico-huracan-1975"
+  },
+  {
+    "old": "carlos-alberto-munutti-4-1865",
+    "new": "carlos-alberto-munutti-argentinos-juniors-1975"
+  },
+  {
+    "old": "carlos-alberto-pinasco-3-1865",
+    "new": "carlos-alberto-pinasco-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "carlos-alberto-rodriguez-3-1865",
+    "new": "carlos-alberto-rodriguez-chacarita-juniors-1975"
+  },
+  {
+    "old": "carlos-alberto-salina-2-1865",
+    "new": "carlos-alberto-salina-rosario-central-1975"
+  },
+  {
+    "old": "carlos-alberto-suarez-3-1865",
+    "new": "carlos-alberto-suarez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-alberto-torres-2-1865",
+    "new": "carlos-alberto-torres-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "carlos-alberto-trullet-5-1865",
+    "new": "carlos-alberto-trullet-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "carlos-alberto-vidal-6-1865",
+    "new": "carlos-alberto-vidal-rosario-central-1975"
+  },
+  {
+    "old": "carlos-alberto-vidal-7-1865",
+    "new": "carlos-alberto-vidal-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "carlos-alberto-zamaro-2-1865",
+    "new": "carlos-alberto-zamaro-colon-santa-fe-1975"
+  },
+  {
+    "old": "carlos-alejandro-leone-4-1865",
+    "new": "carlos-alejandro-leone-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-alejandro-leone-5-1865",
+    "new": "carlos-alejandro-leone-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "carlos-alejandro-vocos-gimenez-2-1865",
+    "new": "carlos-alejandro-vocos-gimenez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-alfredo-gay-3-1865",
+    "new": "carlos-alfredo-gay-club-atletico-independiente-1975"
+  },
+  {
+    "old": "carlos-alfredo-tejeda-2-1865",
+    "new": "carlos-alfredo-tejeda-boca-juniors-1975"
+  },
+  {
+    "old": "carlos-alfredo-torres-3-1865",
+    "new": "carlos-alfredo-torres-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "carlos-alfredo-zambrano-2-1865",
+    "new": "carlos-alfredo-zambrano-cipolletti-1975"
+  },
+  {
+    "old": "carlos-angel-biasutto-3-1865",
+    "new": "carlos-angel-biasutto-boca-juniors-1975"
+  },
+  {
+    "old": "carlos-angel-biasutto-4-1865",
+    "new": "carlos-angel-biasutto-rosario-central-1975"
+  },
+  {
+    "old": "carlos-angel-lopez-4-1865",
+    "new": "carlos-angel-lopez-colon-santa-fe-1975"
+  },
+  {
+    "old": "carlos-angel-lopez-5-1865",
+    "new": "carlos-angel-lopez-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "carlos-antonio-carrizo-3-1865",
+    "new": "carlos-antonio-carrizo-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "carlos-antonio-esposito-3-1865",
+    "new": "carlos-antonio-esposito-velez-sarsfield-1975"
+  },
+  {
+    "old": "carlos-aragones-2-1865",
+    "new": "carlos-aragones-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "carlos-argentino-rearte-2-1865",
+    "new": "carlos-argentino-rearte-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "carlos-augusto-escandon-2-1865",
+    "new": "carlos-augusto-escandon-velez-sarsfield-1975"
+  },
+  {
+    "old": "carlos-cesar-rodriguez-2-1865",
+    "new": "carlos-cesar-rodriguez-rosario-central-1975"
+  },
+  {
+    "old": "carlos-daniel-aimar-3-1865",
+    "new": "carlos-daniel-aimar-rosario-central-1975"
+  },
+  {
+    "old": "carlos-domingo-aloi-2-1865",
+    "new": "carlos-domingo-aloi-velez-sarsfield-1975"
+  },
+  {
+    "old": "carlos-eduardo-camargo-3-1865",
+    "new": "carlos-eduardo-camargo-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "carlos-enrique-guaita-2-1865",
+    "new": "carlos-enrique-guaita-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "carlos-enrique-raschia-6-1865",
+    "new": "carlos-enrique-raschia-club-atletico-temperley-1975"
+  },
+  {
+    "old": "carlos-ernesto-romero-2-1865",
+    "new": "carlos-ernesto-romero-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-guillermo-fren-4-1865",
+    "new": "carlos-guillermo-fren-argentinos-juniors-1975"
+  },
+  {
+    "old": "carlos-hector-bertero-3-1865",
+    "new": "carlos-hector-bertero-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "carlos-horacio-salinas-4-1865",
+    "new": "carlos-horacio-salinas-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "carlos-jose-barisio-4-1865",
+    "new": "carlos-jose-barisio-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "carlos-jose-veglio-3-1865",
+    "new": "carlos-jose-veglio-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "carlos-luis-ischia-3-1865",
+    "new": "carlos-luis-ischia-chacarita-juniors-1975"
+  },
+  {
+    "old": "carlos-manuel-morete-3-1865",
+    "new": "carlos-manuel-morete-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "carlos-maria-garcia-cambon-4-1865",
+    "new": "carlos-maria-garcia-cambon-boca-juniors-1975"
+  },
+  {
+    "old": "carlos-maria-pintos-4-1865",
+    "new": "carlos-maria-pintos-all-boys-1975"
+  },
+  {
+    "old": "carlos-oscar-pachame-5-1865",
+    "new": "carlos-oscar-pachame-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "carlos-patricio-ignacio-monsalvo-2-1865",
+    "new": "carlos-patricio-ignacio-monsalvo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "carlos-picerni-4-1865",
+    "new": "carlos-picerni-newells-old-boys-1975"
+  },
+  {
+    "old": "carlos-raul-panizo-4-1865",
+    "new": "carlos-raul-panizo-club-atletico-temperley-1975"
+  },
+  {
+    "old": "carlos-roberto-salguero-2-1865",
+    "new": "carlos-roberto-salguero-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "carlos-rodolfo-pacheco-4-1865",
+    "new": "carlos-rodolfo-pacheco-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "carlos-roque-lizondo-3-1865",
+    "new": "carlos-roque-lizondo-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "carlos-ruben-muruaga-2-1865",
+    "new": "carlos-ruben-muruaga-velez-sarsfield-1975"
+  },
+  {
+    "old": "carlos-santiago-rodriguez-2-1865",
+    "new": "carlos-santiago-rodriguez-argentinos-juniors-1975"
+  },
+  {
+    "old": "carlos-segundo-quipildor-3-1865",
+    "new": "carlos-segundo-quipildor-banfield-athletic-club-1975"
+  },
+  {
+    "old": "carlos-vicente-squeo-5-1865",
+    "new": "carlos-vicente-squeo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "cayetano-alberto-santos-guayama-3-1865",
+    "new": "cayetano-alberto-santos-guayama-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "cecilio-suarez-2-1865",
+    "new": "cecilio-suarez-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "celso-benjamin-fernandez-4-1865",
+    "new": "celso-benjamin-fernandez-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "cesar-anibal-leiva-2-1865",
+    "new": "cesar-anibal-leiva-club-atletico-independiente-1975"
+  },
+  {
+    "old": "cesar-jose-lorea-3-1865",
+    "new": "cesar-jose-lorea-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "cesar-oscar-britez-4-1865",
+    "new": "cesar-oscar-britez-colon-santa-fe-1975"
+  },
+  {
+    "old": "cesar-oscar-britez-5-1865",
+    "new": "cesar-oscar-britez-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ciro-benigno-lucero-2-1865",
+    "new": "ciro-benigno-lucero-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "claudio-crocco-3-1865",
+    "new": "claudio-crocco-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "claudio-dario-casares-4-1865",
+    "new": "claudio-dario-casares-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "claudio-norberto-sanchez-calleja-2-1865",
+    "new": "claudio-norberto-sanchez-calleja-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "claudio-oscar-marangoni-5-1865",
+    "new": "claudio-oscar-marangoni-chacarita-juniors-1975"
+  },
+  {
+    "old": "claudio-premici-4-1865",
+    "new": "claudio-premici-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "daniel-alberto-gallegos-2-1865",
+    "new": "daniel-alberto-gallegos-argentinos-juniors-1975"
+  },
+  {
+    "old": "daniel-alberto-krabler-4-1865",
+    "new": "daniel-alberto-krabler-all-boys-1975"
+  },
+  {
+    "old": "daniel-alberto-masotto-2-1865",
+    "new": "daniel-alberto-masotto-argentinos-juniors-1975"
+  },
+  {
+    "old": "daniel-alberto-miguel-3-1865",
+    "new": "daniel-alberto-miguel-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "daniel-alberto-passarella-3-1865",
+    "new": "daniel-alberto-passarella-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "daniel-alberto-willington-3-1865",
+    "new": "daniel-alberto-willington-talleres-cordoba-1975"
+  },
+  {
+    "old": "daniel-alfonso-duso-2-1865",
+    "new": "daniel-alfonso-duso-colon-santa-fe-1975"
+  },
+  {
+    "old": "daniel-antonio-sperandio-4-1865",
+    "new": "daniel-antonio-sperandio-newells-old-boys-1975"
+  },
+  {
+    "old": "daniel-baglioni-3-1865",
+    "new": "daniel-baglioni-banfield-athletic-club-1975"
+  },
+  {
+    "old": "daniel-cesar-saita-2-1865",
+    "new": "daniel-cesar-saita-rosario-central-1975"
+  },
+  {
+    "old": "daniel-dario-vassolo-4-1865",
+    "new": "daniel-dario-vassolo-chacarita-juniors-1975"
+  },
+  {
+    "old": "daniel-eduardo-castro-3-1865",
+    "new": "daniel-eduardo-castro-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "daniel-ernesto-olivares-5-1865",
+    "new": "daniel-ernesto-olivares-colon-santa-fe-1975"
+  },
+  {
+    "old": "daniel-gustavo-scaglia-2-1865",
+    "new": "daniel-gustavo-scaglia-newells-old-boys-1975"
+  },
+  {
+    "old": "daniel-horacio-marangoni-6-1865",
+    "new": "daniel-horacio-marangoni-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "daniel-jose-tagliani-4-1865",
+    "new": "daniel-jose-tagliani-velez-sarsfield-1975"
+  },
+  {
+    "old": "daniel-jose-tagliani-5-1865",
+    "new": "daniel-jose-tagliani-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "daniel-juan-tomas-silguero-3-1865",
+    "new": "daniel-juan-tomas-silguero-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "daniel-mario-crespo-3-1865",
+    "new": "daniel-mario-crespo-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "daniel-miguel-roda-2-1865",
+    "new": "daniel-miguel-roda-velez-sarsfield-1975"
+  },
+  {
+    "old": "daniel-mumbach-2-1865",
+    "new": "daniel-mumbach-club-atletico-temperley-1975"
+  },
+  {
+    "old": "daniel-norberto-garcia-4-1865",
+    "new": "daniel-norberto-garcia-boca-juniors-1975"
+  },
+  {
+    "old": "daniel-oscar-flores-4-1865",
+    "new": "daniel-oscar-flores-chacarita-juniors-1975"
+  },
+  {
+    "old": "daniel-osvaldo-acevedo-3-1865",
+    "new": "daniel-osvaldo-acevedo-all-boys-1975"
+  },
+  {
+    "old": "daniel-osvaldo-cuina-3-1865",
+    "new": "daniel-osvaldo-cuina-club-atletico-independiente-1975"
+  },
+  {
+    "old": "daniel-osvaldo-lezana-2-1865",
+    "new": "daniel-osvaldo-lezana-club-atletico-independiente-1975"
+  },
+  {
+    "old": "daniel-osvaldo-serrano-3-1865",
+    "new": "daniel-osvaldo-serrano-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "daniel-pedro-killer-4-1865",
+    "new": "daniel-pedro-killer-rosario-central-1975"
+  },
+  {
+    "old": "daniel-ramon-lucia-2-1865",
+    "new": "daniel-ramon-lucia-club-atletico-independiente-1975"
+  },
+  {
+    "old": "daniel-ruben-borgna-5-1865",
+    "new": "daniel-ruben-borgna-colon-santa-fe-1975"
+  },
+  {
+    "old": "daniel-vicente-arico-4-1865",
+    "new": "daniel-vicente-arico-argentinos-juniors-1975"
+  },
+  {
+    "old": "daniel-vidotto-3-1865",
+    "new": "daniel-vidotto-club-atletico-independiente-1975"
+  },
+  {
+    "old": "dardo-daniel-jara-3-1865",
+    "new": "dardo-daniel-jara-newells-old-boys-1975"
+  },
+  {
+    "old": "dardo-norberto-urchevik-4-1865",
+    "new": "dardo-norberto-urchevik-argentinos-juniors-1975"
+  },
+  {
+    "old": "dario-cesar-tessori-5-1865",
+    "new": "dario-cesar-tessori-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "dario-emilio-tadini-2-1865",
+    "new": "dario-emilio-tadini-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "dario-luis-felman-3-1865",
+    "new": "dario-luis-felman-boca-juniors-1975"
+  },
+  {
+    "old": "david-jose-maria-rubino-2-1865",
+    "new": "david-jose-maria-rubino-all-boys-1975"
+  },
+  {
+    "old": "david-orlando-millicay-4-1865",
+    "new": "david-orlando-millicay-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "dionisio-arturo-traverso-2-1865",
+    "new": "dionisio-arturo-traverso-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "domingo-agustin-zilli-3-1865",
+    "new": "domingo-agustin-zilli-all-boys-1975"
+  },
+  {
+    "old": "domingo-angel-solia-3-1865",
+    "new": "domingo-angel-solia-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "domingo-angel-solia-4-1865",
+    "new": "domingo-angel-solia-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "domingo-antonio-d-andrea-3-1865",
+    "new": "domingo-antonio-d-andrea-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "domingo-antonio-d-andrea-4-1865",
+    "new": "domingo-antonio-d-andrea-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "domingo-antonio-dandrea-2-1865",
+    "new": "domingo-antonio-dandrea-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "domingo-iellamo-4-1865",
+    "new": "domingo-iellamo-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "domingo-ricardo-salinas-4-1865",
+    "new": "domingo-ricardo-salinas-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "edgar-oscar-fernandez-4-1865",
+    "new": "edgar-oscar-fernandez-colon-santa-fe-1975"
+  },
+  {
+    "old": "edgardo-hector-coltrinari-2-1865",
+    "new": "edgardo-hector-coltrinari-all-boys-1975"
+  },
+  {
+    "old": "edgardo-roberto-di-meola-5-1865",
+    "new": "edgardo-roberto-di-meola-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "eduardo-alberto-pipastrelli-4-1865",
+    "new": "eduardo-alberto-pipastrelli-banfield-athletic-club-1975"
+  },
+  {
+    "old": "eduardo-antonio-commisso-3-1865",
+    "new": "eduardo-antonio-commisso-club-atletico-independiente-1975"
+  },
+  {
+    "old": "eduardo-armando-griguol-2-1865",
+    "new": "eduardo-armando-griguol-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "eduardo-daniel-ciccarello-3-1865",
+    "new": "eduardo-daniel-ciccarello-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "eduardo-daniel-filipetti-2-1865",
+    "new": "eduardo-daniel-filipetti-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "eduardo-daniel-montilla-3-1865",
+    "new": "eduardo-daniel-montilla-banfield-athletic-club-1975"
+  },
+  {
+    "old": "eduardo-daniel-uzin-3-1865",
+    "new": "eduardo-daniel-uzin-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "eduardo-emilio-delgado-3-1865",
+    "new": "eduardo-emilio-delgado-chacarita-juniors-1975"
+  },
+  {
+    "old": "eduardo-enrique-quiroga-3-1865",
+    "new": "eduardo-enrique-quiroga-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "eduardo-enrique-quiroga-4-1865",
+    "new": "eduardo-enrique-quiroga-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "eduardo-enrique-zottola-3-1865",
+    "new": "eduardo-enrique-zottola-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "eduardo-felipe-velazquez-2-1865",
+    "new": "eduardo-felipe-velazquez-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "eduardo-garcia-3-1865",
+    "new": "eduardo-garcia-rosario-central-1975"
+  },
+  {
+    "old": "eduardo-garcia-4-1865",
+    "new": "eduardo-garcia-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "eduardo-isidro-sanchez-4-1865",
+    "new": "eduardo-isidro-sanchez-club-atletico-huracan-1975"
+  },
+  {
+    "old": "eduardo-jose-maria-raschetti-3-1865",
+    "new": "eduardo-jose-maria-raschetti-rosario-central-1975"
+  },
+  {
+    "old": "eduardo-maryllack-5-1865",
+    "new": "eduardo-maryllack-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "eduardo-miguel-mendez-3-1865",
+    "new": "eduardo-miguel-mendez-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "eduardo-miguel-solari-4-1865",
+    "new": "eduardo-miguel-solari-rosario-central-1975"
+  },
+  {
+    "old": "eduardo-porcari-2-1865",
+    "new": "eduardo-porcari-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "eduardo-rafael-dallovere-3-1865",
+    "new": "eduardo-rafael-dallovere-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "eduardo-raul-quinto-pages-2-1865",
+    "new": "eduardo-raul-quinto-pages-newells-old-boys-1975"
+  },
+  {
+    "old": "eduardo-rene-astudillo-4-1865",
+    "new": "eduardo-rene-astudillo-talleres-cordoba-1975"
+  },
+  {
+    "old": "eduardo-roberto-marasco-4-1865",
+    "new": "eduardo-roberto-marasco-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "elbio-oscar-paiva-2-1865",
+    "new": "elbio-oscar-paiva-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "eleazar-jose-soria-3-1865",
+    "new": "eleazar-jose-soria-club-atletico-independiente-1975"
+  },
+  {
+    "old": "elio-omar-barro-3-1865",
+    "new": "elio-omar-barro-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "eliseo-jorge-petrocelli-3-1865",
+    "new": "eliseo-jorge-petrocelli-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "emilio-francisco-lopez-3-1865",
+    "new": "emilio-francisco-lopez-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "emilio-jose-stagnaro-2-1865",
+    "new": "emilio-jose-stagnaro-cipolletti-1975"
+  },
+  {
+    "old": "emilio-roberto-kohli-3-1865",
+    "new": "emilio-roberto-kohli-newells-old-boys-1975"
+  },
+  {
+    "old": "enrique-abel-figueroa-4-1865",
+    "new": "enrique-abel-figueroa-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "enrique-bernardo-vidalle-3-1865",
+    "new": "enrique-bernardo-vidalle-boca-juniors-1975"
+  },
+  {
+    "old": "enrique-juan-reggi-4-1865",
+    "new": "enrique-juan-reggi-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "enrique-lopez-guido-2-1865",
+    "new": "enrique-lopez-guido-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "enrique-salvador-chazarreta-3-1865",
+    "new": "enrique-salvador-chazarreta-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "enzo-daniel-bulleri-3-1865",
+    "new": "enzo-daniel-bulleri-newells-old-boys-1975"
+  },
+  {
+    "old": "enzo-ferrero-3-1865",
+    "new": "enzo-ferrero-boca-juniors-1975"
+  },
+  {
+    "old": "enzo-hector-trossero-4-1865",
+    "new": "enzo-hector-trossero-colon-santa-fe-1975"
+  },
+  {
+    "old": "enzo-hector-trossero-5-1865",
+    "new": "enzo-hector-trossero-club-atletico-independiente-1975"
+  },
+  {
+    "old": "epifanio-medina-3-1865",
+    "new": "epifanio-medina-all-boys-1975"
+  },
+  {
+    "old": "ernesto-enrique-mastrangelo-4-1865",
+    "new": "ernesto-enrique-mastrangelo-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "ernesto-juan-alvarez-4-1865",
+    "new": "ernesto-juan-alvarez-colon-santa-fe-1975"
+  },
+  {
+    "old": "ernesto-ruben-araos-4-1865",
+    "new": "ernesto-ruben-araos-colon-santa-fe-1975"
+  },
+  {
+    "old": "esteban-adolfo-silva-2-1865",
+    "new": "esteban-adolfo-silva-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "esteban-ernesto-pogany-4-1865",
+    "new": "esteban-ernesto-pogany-club-atletico-independiente-1975"
+  },
+  {
+    "old": "esteban-ernesto-pogany-5-1865",
+    "new": "esteban-ernesto-pogany-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "esteban-horacio-corbalan-2-1865",
+    "new": "esteban-horacio-corbalan-club-atletico-temperley-1975"
+  },
+  {
+    "old": "esteban-horacio-corbalan-3-1865",
+    "new": "esteban-horacio-corbalan-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "esteban-luis-cvitkovic-3-1865",
+    "new": "esteban-luis-cvitkovic-club-atletico-temperley-1975"
+  },
+  {
+    "old": "esteban-panasiuk-2-1865",
+    "new": "esteban-panasiuk-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "eusebio-jacinto-roldan-3-1865",
+    "new": "eusebio-jacinto-roldan-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "federico-horster-2-1865",
+    "new": "federico-horster-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "felix-lorenzo-orte-3-1865",
+    "new": "felix-lorenzo-orte-banfield-athletic-club-1975"
+  },
+  {
+    "old": "fernando-carlos-donaires-3-1865",
+    "new": "fernando-carlos-donaires-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "fernando-fachetti-2-1865",
+    "new": "fernando-fachetti-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "fernando-luduena-2-1865",
+    "new": "fernando-luduena-talleres-cordoba-1975"
+  },
+  {
+    "old": "fernando-omar-vaccaro-4-1865",
+    "new": "fernando-omar-vaccaro-all-boys-1975"
+  },
+  {
+    "old": "fernando-zappia-4-1865",
+    "new": "fernando-zappia-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "francisco-alberto-groppa-2-1865",
+    "new": "francisco-alberto-groppa-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "francisco-amancio-rivadero-4-1865",
+    "new": "francisco-amancio-rivadero-talleres-cordoba-1975"
+  },
+  {
+    "old": "francisco-antonio-mustico-5-1865",
+    "new": "francisco-antonio-mustico-aldosivi-1975"
+  },
+  {
+    "old": "francisco-antonio-ruiz-4-1865",
+    "new": "francisco-antonio-ruiz-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "francisco-dario-gonzalez-2-1865",
+    "new": "francisco-dario-gonzalez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "francisco-faustino-russo-4-1865",
+    "new": "francisco-faustino-russo-club-atletico-huracan-1975"
+  },
+  {
+    "old": "francisco-jose-vicino-2-1865",
+    "new": "francisco-jose-vicino-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "francisco-lavorato-5-1865",
+    "new": "francisco-lavorato-all-boys-1975"
+  },
+  {
+    "old": "francisco-omar-azzolini-4-1865",
+    "new": "francisco-omar-azzolini-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "francisco-oscar-scalese-2-1865",
+    "new": "francisco-oscar-scalese-club-atletico-temperley-1975"
+  },
+  {
+    "old": "francisco-pablo-galay-4-1865",
+    "new": "francisco-pablo-galay-aldosivi-1975"
+  },
+  {
+    "old": "francisco-pedro-manuel-sa-4-1865",
+    "new": "francisco-pedro-manuel-sa-club-atletico-independiente-1975"
+  },
+  {
+    "old": "franco-aversa-2-1865",
+    "new": "franco-aversa-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "franco-frassoldatti-5-1865",
+    "new": "franco-frassoldatti-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "franco-luis-simoncini-2-1865",
+    "new": "franco-luis-simoncini-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "gabriel-arias-4-1865",
+    "new": "gabriel-arias-rosario-central-1975"
+  },
+  {
+    "old": "gabriel-arias-5-1865",
+    "new": "gabriel-arias-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "gerardo-daniel-artigue-3-1865",
+    "new": "gerardo-daniel-artigue-colon-santa-fe-1975"
+  },
+  {
+    "old": "gerardo-federico-menna-2-1865",
+    "new": "gerardo-federico-menna-colon-santa-fe-1975"
+  },
+  {
+    "old": "gerardo-francisco-villalba-3-1865",
+    "new": "gerardo-francisco-villalba-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "gerardo-rios-3-1865",
+    "new": "gerardo-rios-boca-juniors-1975"
+  },
+  {
+    "old": "geronimo-luis-saccardi-3-1865",
+    "new": "geronimo-luis-saccardi-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "gilberto-sandalio-machado-gomez-3-1865",
+    "new": "gilberto-sandalio-machado-gomez-cipolletti-1975"
+  },
+  {
+    "old": "gregorio-domingo-dubrowszcyk-3-1865",
+    "new": "gregorio-domingo-dubrowszcyk-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "gualberto-vidal-mugione-3-1865",
+    "new": "gualberto-vidal-mugione-talleres-cordoba-1975"
+  },
+  {
+    "old": "guillermo-carlos-deckers-3-1865",
+    "new": "guillermo-carlos-deckers-cipolletti-1975"
+  },
+  {
+    "old": "guillermo-federico-ocampo-3-1865",
+    "new": "guillermo-federico-ocampo-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "gustavo-daniel-gerardo-desimone-2-1865",
+    "new": "gustavo-daniel-gerardo-desimone-chacarita-juniors-1975"
+  },
+  {
+    "old": "gustavo-de-simone-1865",
+    "new": "gustavo-de-simone-chacarita-juniors-1975"
+  },
+  {
+    "old": "hector-alberto-bailetti-2-1865",
+    "new": "hector-alberto-bailetti-boca-juniors-1975"
+  },
+  {
+    "old": "hector-alberto-ojea-2-1865",
+    "new": "hector-alberto-ojea-velez-sarsfield-1975"
+  },
+  {
+    "old": "hector-alfredo-fernandez-3-1865",
+    "new": "hector-alfredo-fernandez-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "hector-angel-arregui-3-1865",
+    "new": "hector-angel-arregui-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "hector-angel-bocanelli-4-1865",
+    "new": "hector-angel-bocanelli-talleres-cordoba-1975"
+  },
+  {
+    "old": "hector-carlos-cabello-2-1865",
+    "new": "hector-carlos-cabello-club-atletico-temperley-1975"
+  },
+  {
+    "old": "hector-eduardo-comas-4-1865",
+    "new": "hector-eduardo-comas-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "hector-eleuterio-montes-3-1865",
+    "new": "hector-eleuterio-montes-newells-old-boys-1975"
+  },
+  {
+    "old": "hector-ernesto-ambrosich-2-1865",
+    "new": "hector-ernesto-ambrosich-talleres-cordoba-1975"
+  },
+  {
+    "old": "hector-ernesto-de-antoni-2-1865",
+    "new": "hector-ernesto-de-antoni-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "hector-horacio-scotta-4-1865",
+    "new": "hector-horacio-scotta-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "hector-hugo-contreras-3-1865",
+    "new": "hector-hugo-contreras-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "hector-humberto-kees-4-1865",
+    "new": "hector-humberto-kees-boca-juniors-1975"
+  },
+  {
+    "old": "hector-jorge-cabezal-3-1865",
+    "new": "hector-jorge-cabezal-club-atletico-independiente-1975"
+  },
+  {
+    "old": "hector-jorge-gonzalez-3-1865",
+    "new": "hector-jorge-gonzalez-argentinos-juniors-1975"
+  },
+  {
+    "old": "hector-jorge-roganti-2-1865",
+    "new": "hector-jorge-roganti-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "hector-lopez-3-1865",
+    "new": "hector-lopez-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "hector-luis-rando-4-1865",
+    "new": "hector-luis-rando-all-boys-1975"
+  },
+  {
+    "old": "hector-miguel-mariano-4-1865",
+    "new": "hector-miguel-mariano-colon-santa-fe-1975"
+  },
+  {
+    "old": "hector-miguel-zelada-3-1865",
+    "new": "hector-miguel-zelada-rosario-central-1975"
+  },
+  {
+    "old": "hector-norberto-bargas-2-1865",
+    "new": "hector-norberto-bargas-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "hector-oscar-artico-4-1865",
+    "new": "hector-oscar-artico-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "hector-oscar-cordary-2-1865",
+    "new": "hector-oscar-cordary-club-atletico-independiente-1975"
+  },
+  {
+    "old": "hector-oscar-milano-4-1865",
+    "new": "hector-oscar-milano-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "hector-osvaldo-lopez-4-1865",
+    "new": "hector-osvaldo-lopez-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "hector-osvaldo-pitarch-5-1865",
+    "new": "hector-osvaldo-pitarch-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "hector-osvaldo-pitarch-6-1865",
+    "new": "hector-osvaldo-pitarch-banfield-athletic-club-1975"
+  },
+  {
+    "old": "hector-osvaldo-romano-4-1865",
+    "new": "hector-osvaldo-romano-argentinos-juniors-1975"
+  },
+  {
+    "old": "hector-petit-3-1865",
+    "new": "hector-petit-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "hector-raul-pignani-3-1865",
+    "new": "hector-raul-pignani-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "hector-roberto-dragonetti-4-1865",
+    "new": "hector-roberto-dragonetti-all-boys-1975"
+  },
+  {
+    "old": "hector-rodolfo-baley-4-1865",
+    "new": "hector-rodolfo-baley-colon-santa-fe-1975"
+  },
+  {
+    "old": "hector-ruben-candau-4-1865",
+    "new": "hector-ruben-candau-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "hector-ubaldino-delpiano-2-1865",
+    "new": "hector-ubaldino-delpiano-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "heriberto-luis-correa-4-1865",
+    "new": "heriberto-luis-correa-velez-sarsfield-1975"
+  },
+  {
+    "old": "heriberto-luis-correa-5-1865",
+    "new": "heriberto-luis-correa-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "heriberto-oscar-recavarren-4-1865",
+    "new": "heriberto-oscar-recavarren-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "heriberto-oscar-recavarren-5-1865",
+    "new": "heriberto-oscar-recavarren-club-atletico-temperley-1975"
+  },
+  {
+    "old": "heriberto-segundo-gonzalez-3-1865",
+    "new": "heriberto-segundo-gonzalez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "hilario-armando-bravi-2-1865",
+    "new": "hilario-armando-bravi-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "horacio-alfredo-yonadi-3-1865",
+    "new": "horacio-alfredo-yonadi-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "horacio-angel-vanasco-2-1865",
+    "new": "horacio-angel-vanasco-club-atletico-temperley-1975"
+  },
+  {
+    "old": "horacio-arturo-magalhaes-2-1865",
+    "new": "horacio-arturo-magalhaes-club-atletico-temperley-1975"
+  },
+  {
+    "old": "horacio-daniel-rojas-2-1865",
+    "new": "horacio-daniel-rojas-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "horacio-edgardo-coll-4-1865",
+    "new": "horacio-edgardo-coll-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "horacio-eduardo-ruiz-3-1865",
+    "new": "horacio-eduardo-ruiz-chacarita-juniors-1975"
+  },
+  {
+    "old": "horacio-eduardo-ruiz-4-1865",
+    "new": "horacio-eduardo-ruiz-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "horacio-enrique-rodriguez-4-1865",
+    "new": "horacio-enrique-rodriguez-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "horacio-hector-bianchini-4-1865",
+    "new": "horacio-hector-bianchini-chacarita-juniors-1975"
+  },
+  {
+    "old": "horacio-hector-bianchini-5-1865",
+    "new": "horacio-hector-bianchini-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "horacio-jorge-rodriguez-3-1865",
+    "new": "horacio-jorge-rodriguez-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "horacio-miguel-de-filippo-4-1865",
+    "new": "horacio-miguel-de-filippo-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "horacio-nelson-cordoba-4-1865",
+    "new": "horacio-nelson-cordoba-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "horacio-norberto-palmieri-5-1865",
+    "new": "horacio-norberto-palmieri-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "horacio-omar-vigna-2-1865",
+    "new": "horacio-omar-vigna-rosario-central-1975"
+  },
+  {
+    "old": "horacio-oscar-bongiovanni-5-1865",
+    "new": "horacio-oscar-bongiovanni-all-boys-1975"
+  },
+  {
+    "old": "horacio-oscar-salinas-5-1865",
+    "new": "horacio-oscar-salinas-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "horacio-ramon-insaurralde-3-1865",
+    "new": "horacio-ramon-insaurralde-all-boys-1975"
+  },
+  {
+    "old": "horacio-raul-cordero-4-1865",
+    "new": "horacio-raul-cordero-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "horacio-raul-cordero-5-1865",
+    "new": "horacio-raul-cordero-argentinos-juniors-1975"
+  },
+  {
+    "old": "horacio-rene-ibanez-3-1865",
+    "new": "horacio-rene-ibanez-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "horacio-rene-quiroz-2-1865",
+    "new": "horacio-rene-quiroz-velez-sarsfield-1975"
+  },
+  {
+    "old": "hortencio-leiva-2-1865",
+    "new": "hortencio-leiva-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "hugo-alberto-iervasi-3-1865",
+    "new": "hugo-alberto-iervasi-velez-sarsfield-1975"
+  },
+  {
+    "old": "hugo-alberto-moreno-4-1865",
+    "new": "hugo-alberto-moreno-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "hugo-alberto-vaca-3-1865",
+    "new": "hugo-alberto-vaca-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "hugo-alberto-villarruel-4-1865",
+    "new": "hugo-alberto-villarruel-colon-santa-fe-1975"
+  },
+  {
+    "old": "hugo-castillo-1865",
+    "new": "hugo-castillo-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "hugo-daniel-mauri-2-1865",
+    "new": "hugo-daniel-mauri-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "hugo-daniel-promanzio-4-1865",
+    "new": "hugo-daniel-promanzio-newells-old-boys-1975"
+  },
+  {
+    "old": "hugo-eduardo-villaverde-4-1865",
+    "new": "hugo-eduardo-villaverde-colon-santa-fe-1975"
+  },
+  {
+    "old": "hugo-ernesto-gottardi-5-1865",
+    "new": "hugo-ernesto-gottardi-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "hugo-ernesto-zavagno-5-1865",
+    "new": "hugo-ernesto-zavagno-rosario-central-1975"
+  },
+  {
+    "old": "hugo-hector-casas-2-1865",
+    "new": "hugo-hector-casas-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "hugo-jose-saggioratto-4-1865",
+    "new": "hugo-jose-saggioratto-club-atletico-independiente-1975"
+  },
+  {
+    "old": "hugo-jose-saggioratto-5-1865",
+    "new": "hugo-jose-saggioratto-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "hugo-luis-alvarez-3-1865",
+    "new": "hugo-luis-alvarez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "hugo-luis-cabezas-3-1865",
+    "new": "hugo-luis-cabezas-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "hugo-marcelino-gottfrit-4-1865",
+    "new": "hugo-marcelino-gottfrit-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "hugo-nelson-lacava-schell-4-1865",
+    "new": "hugo-nelson-lacava-schell-boca-juniors-1975"
+  },
+  {
+    "old": "hugo-norberto-aicardi-2-1865",
+    "new": "hugo-norberto-aicardi-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "hugo-norberto-mateos-3-1865",
+    "new": "hugo-norberto-mateos-banfield-athletic-club-1975"
+  },
+  {
+    "old": "hugo-orlando-gatti-3-1865",
+    "new": "hugo-orlando-gatti-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "hugo-oscar-coscia-4-1865",
+    "new": "hugo-oscar-coscia-colon-santa-fe-1975"
+  },
+  {
+    "old": "hugo-oscar-lopez-2-1865",
+    "new": "hugo-oscar-lopez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "hugo-osvaldo-pena-5-1865",
+    "new": "hugo-osvaldo-pena-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "hugo-paulino-sanchez-4-1865",
+    "new": "hugo-paulino-sanchez-boca-juniors-1975"
+  },
+  {
+    "old": "hugo-rene-echauri-4-1865",
+    "new": "hugo-rene-echauri-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "hugo-ruben-pedraza-5-1865",
+    "new": "hugo-ruben-pedraza-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "hugo-salomon-abdala-4-1865",
+    "new": "hugo-salomon-abdala-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "hugo-spadaro-4-1865",
+    "new": "hugo-spadaro-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "hugo-valenzuela-4-1865",
+    "new": "hugo-valenzuela-velez-sarsfield-1975"
+  },
+  {
+    "old": "hugo-victor-marinello-2-1865",
+    "new": "hugo-victor-marinello-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "humberto-pablo-taborda-3-1865",
+    "new": "humberto-pablo-taborda-talleres-cordoba-1975"
+  },
+  {
+    "old": "humberto-rafael-bravo-4-1865",
+    "new": "humberto-rafael-bravo-talleres-cordoba-1975"
+  },
+  {
+    "old": "humberto-roberto-rizzo-4-1865",
+    "new": "humberto-roberto-rizzo-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "humberto-zuccarelli-5-1865",
+    "new": "humberto-zuccarelli-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "ibrahim-hallar-4-1865",
+    "new": "ibrahim-hallar-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "isidoro-oscar-vera-3-1865",
+    "new": "isidoro-oscar-vera-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "jaime-daniel-skilki-2-1865",
+    "new": "jaime-daniel-skilki-velez-sarsfield-1975"
+  },
+  {
+    "old": "javier-bernardo-graziottin-2-1865",
+    "new": "javier-bernardo-graziottin-newells-old-boys-1975"
+  },
+  {
+    "old": "joaquin-osvaldo-lopez-2-1865",
+    "new": "joaquin-osvaldo-lopez-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "jorge-adrian-calderon-4-1865",
+    "new": "jorge-adrian-calderon-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "jorge-alberto-almada-3-1865",
+    "new": "jorge-alberto-almada-club-atletico-temperley-1975"
+  },
+  {
+    "old": "jorge-alberto-buzzo-3-1865",
+    "new": "jorge-alberto-buzzo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "jorge-alberto-francisco-valdano-3-1865",
+    "new": "jorge-alberto-francisco-valdano-newells-old-boys-1975"
+  },
+  {
+    "old": "jorge-alberto-funes-4-1865",
+    "new": "jorge-alberto-funes-colon-santa-fe-1975"
+  },
+  {
+    "old": "jorge-alberto-garcia-3-1865",
+    "new": "jorge-alberto-garcia-rosario-central-1975"
+  },
+  {
+    "old": "jorge-alberto-garello-3-1865",
+    "new": "jorge-alberto-garello-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "jorge-alberto-ortiz-4-1865",
+    "new": "jorge-alberto-ortiz-newells-old-boys-1975"
+  },
+  {
+    "old": "jorge-alberto-quinteros-2-1865",
+    "new": "jorge-alberto-quinteros-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "jorge-alberto-strada-3-1865",
+    "new": "jorge-alberto-strada-colon-santa-fe-1975"
+  },
+  {
+    "old": "jorge-alberto-videla-3-1865",
+    "new": "jorge-alberto-videla-aldosivi-1975"
+  },
+  {
+    "old": "jorge-alejandro-godoy-4-1865",
+    "new": "jorge-alejandro-godoy-all-boys-1975"
+  },
+  {
+    "old": "jorge-amadeo-rossi-5-1865",
+    "new": "jorge-amadeo-rossi-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "jorge-angel-gonzalez-2-1865",
+    "new": "jorge-angel-gonzalez-colon-santa-fe-1975"
+  },
+  {
+    "old": "jorge-angel-lescano-2-1865",
+    "new": "jorge-angel-lescano-colon-santa-fe-1975"
+  },
+  {
+    "old": "jorge-armando-francisco-nogueira-3-1865",
+    "new": "jorge-armando-francisco-nogueira-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "jorge-armando-sanabria-3-1865",
+    "new": "jorge-armando-sanabria-club-atletico-huracan-1975"
+  },
+  {
+    "old": "jorge-carlos-altamir-3-1865",
+    "new": "jorge-carlos-altamir-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "jorge-carlos-pellegrini-3-1865",
+    "new": "jorge-carlos-pellegrini-rosario-central-1975"
+  },
+  {
+    "old": "jorge-carlos-zapata-2-1865",
+    "new": "jorge-carlos-zapata-velez-sarsfield-1975"
+  },
+  {
+    "old": "jorge-carrascosa-3-1865",
+    "new": "jorge-carrascosa-club-atletico-huracan-1975"
+  },
+  {
+    "old": "jorge-daniel-ferreyra-3-1865",
+    "new": "jorge-daniel-ferreyra-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "jorge-daniel-nino-2-1865",
+    "new": "jorge-daniel-nino-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "jorge-daniel-ribolzi-4-1865",
+    "new": "jorge-daniel-ribolzi-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "jorge-hector-guerci-3-1865",
+    "new": "jorge-hector-guerci-argentinos-juniors-1975"
+  },
+  {
+    "old": "jorge-j-benitez-2-1865",
+    "new": "jorge-j-benitez-boca-juniors-1975"
+  },
+  {
+    "old": "jorge-jose-benitez-3-1865",
+    "new": "jorge-jose-benitez-boca-juniors-1975"
+  },
+  {
+    "old": "jorge-jose-pereyra-2-1865",
+    "new": "jorge-jose-pereyra-club-atletico-huracan-1975"
+  },
+  {
+    "old": "jorge-jurado-3-1865",
+    "new": "jorge-jurado-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "jorge-luis-ghiso-3-1865",
+    "new": "jorge-luis-ghiso-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "jorge-luis-ghiso-4-1865",
+    "new": "jorge-luis-ghiso-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "jorge-luis-isamat-3-1865",
+    "new": "jorge-luis-isamat-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "jorge-mario-olguin-3-1865",
+    "new": "jorge-mario-olguin-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "jorge-milton-riveiro-2-1865",
+    "new": "jorge-milton-riveiro-argentinos-juniors-1975"
+  },
+  {
+    "old": "jorge-nestor-ballejos-3-1865",
+    "new": "jorge-nestor-ballejos-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "jorge-omar-parisi-3-1865",
+    "new": "jorge-omar-parisi-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "jorge-omar-vazquez-3-1865",
+    "new": "jorge-omar-vazquez-club-atletico-temperley-1975"
+  },
+  {
+    "old": "jorge-orlando-lopez-3-1865",
+    "new": "jorge-orlando-lopez-argentinos-juniors-1975"
+  },
+  {
+    "old": "jorge-oscar-brites-3-1865",
+    "new": "jorge-oscar-brites-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "jorge-oscar-dorado-3-1865",
+    "new": "jorge-oscar-dorado-cipolletti-1975"
+  },
+  {
+    "old": "jorge-oscar-santecchia-4-1865",
+    "new": "jorge-oscar-santecchia-aldosivi-1975"
+  },
+  {
+    "old": "jorge-osvaldo-bartero-2-1865",
+    "new": "jorge-osvaldo-bartero-velez-sarsfield-1975"
+  },
+  {
+    "old": "jorge-paolino-3-1865",
+    "new": "jorge-paolino-club-atletico-huracan-1975"
+  },
+  {
+    "old": "jorge-reynaldo-benito-2-1865",
+    "new": "jorge-reynaldo-benito-all-boys-1975"
+  },
+  {
+    "old": "jorge-rodolfo-salas-4-1865",
+    "new": "jorge-rodolfo-salas-newells-old-boys-1975"
+  },
+  {
+    "old": "jorge-ruben-iman-4-1865",
+    "new": "jorge-ruben-iman-colon-santa-fe-1975"
+  },
+  {
+    "old": "jorge-troncoso-5-1865",
+    "new": "jorge-troncoso-velez-sarsfield-1975"
+  },
+  {
+    "old": "jorge-ubaldo-traverso-3-1865",
+    "new": "jorge-ubaldo-traverso-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "jorge-victor-alarcon-2-1865",
+    "new": "jorge-victor-alarcon-all-boys-1975"
+  },
+  {
+    "old": "jose-a-peralta-2-1865",
+    "new": "jose-a-peralta-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "jose-alberto-ciucci-2-1865",
+    "new": "jose-alberto-ciucci-colon-santa-fe-1975"
+  },
+  {
+    "old": "jose-alberto-perez-3-1865",
+    "new": "jose-alberto-perez-club-atletico-independiente-1975"
+  },
+  {
+    "old": "jose-alberto-sotelo-4-1865",
+    "new": "jose-alberto-sotelo-club-atletico-temperley-1975"
+  },
+  {
+    "old": "jose-antonio-castro-2-1865",
+    "new": "jose-antonio-castro-velez-sarsfield-1975"
+  },
+  {
+    "old": "jose-antonio-ibarra-2-1865",
+    "new": "jose-antonio-ibarra-club-atletico-independiente-1975"
+  },
+  {
+    "old": "jose-antonio-lencina-4-1865",
+    "new": "jose-antonio-lencina-club-atletico-independiente-1975"
+  },
+  {
+    "old": "jose-antonio-palacios-3-1865",
+    "new": "jose-antonio-palacios-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "jose-antonio-salinas-3-1865",
+    "new": "jose-antonio-salinas-colon-santa-fe-1975"
+  },
+  {
+    "old": "jose-arturo-lo-gatto-4-1865",
+    "new": "jose-arturo-lo-gatto-banfield-athletic-club-1975"
+  },
+  {
+    "old": "jose-bautista-romero-3-1865",
+    "new": "jose-bautista-romero-banfield-athletic-club-1975"
+  },
+  {
+    "old": "jose-benigno-benitez-2-1865",
+    "new": "jose-benigno-benitez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "jose-carlos-bonada-2-1865",
+    "new": "jose-carlos-bonada-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "jose-carlos-costas-3-1865",
+    "new": "jose-carlos-costas-newells-old-boys-1975"
+  },
+  {
+    "old": "jose-daniel-valencia-3-1865",
+    "new": "jose-daniel-valencia-talleres-cordoba-1975"
+  },
+  {
+    "old": "jose-daniel-van-tuyne-4-1865",
+    "new": "jose-daniel-van-tuyne-rosario-central-1975"
+  },
+  {
+    "old": "jose-demetrio-solorzano-3-1865",
+    "new": "jose-demetrio-solorzano-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "jose-enrique-di-francesca-2-1865",
+    "new": "jose-enrique-di-francesca-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "jose-felix-bulacio-3-1865",
+    "new": "jose-felix-bulacio-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "jose-humberto-romero-4-1865",
+    "new": "jose-humberto-romero-rosario-central-1975"
+  },
+  {
+    "old": "jose-jorge-gonzalez-4-1865",
+    "new": "jose-jorge-gonzalez-rosario-central-1975"
+  },
+  {
+    "old": "jose-luis-alvarez-2-1865",
+    "new": "jose-luis-alvarez-boca-juniors-1975"
+  },
+  {
+    "old": "jose-luis-brown-2-1865",
+    "new": "jose-luis-brown-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "jose-luis-burtovoy-1865",
+    "new": "jose-luis-burtovoy-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "jose-luis-ceballos-4-1865",
+    "new": "jose-luis-ceballos-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "jose-luis-danguise-4-1865",
+    "new": "jose-luis-danguise-newells-old-boys-1975"
+  },
+  {
+    "old": "jose-luis-mendez-2-1865",
+    "new": "jose-luis-mendez-all-boys-1975"
+  },
+  {
+    "old": "jose-luis-miranda-3-1865",
+    "new": "jose-luis-miranda-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "jose-luis-pavoni-3-1865",
+    "new": "jose-luis-pavoni-newells-old-boys-1975"
+  },
+  {
+    "old": "jose-luis-saldano-5-1865",
+    "new": "jose-luis-saldano-colon-santa-fe-1975"
+  },
+  {
+    "old": "jose-luis-terzaghi-3-1865",
+    "new": "jose-luis-terzaghi-banfield-athletic-club-1975"
+  },
+  {
+    "old": "jose-luis-tesare-2-1865",
+    "new": "jose-luis-tesare-boca-juniors-1975"
+  },
+  {
+    "old": "jose-luis-varela-4-1865",
+    "new": "jose-luis-varela-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "jose-luis-zarate-2-1865",
+    "new": "jose-luis-zarate-velez-sarsfield-1975"
+  },
+  {
+    "old": "jose-manuel-herrera-2-1865",
+    "new": "jose-manuel-herrera-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "jose-maria-avellaneda-4-1865",
+    "new": "jose-maria-avellaneda-talleres-cordoba-1975"
+  },
+  {
+    "old": "jose-maria-suarez-4-1865",
+    "new": "jose-maria-suarez-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "jose-mario-fossa-4-1865",
+    "new": "jose-mario-fossa-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "jose-mario-molina-3-1865",
+    "new": "jose-mario-molina-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "jose-miguel-sanchez-4-1865",
+    "new": "jose-miguel-sanchez-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "jose-omar-reinaldi-4-1865",
+    "new": "jose-omar-reinaldi-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "jose-orlando-berta-4-1865",
+    "new": "jose-orlando-berta-newells-old-boys-1975"
+  },
+  {
+    "old": "jose-orlando-sanabria-2-1865",
+    "new": "jose-orlando-sanabria-boca-juniors-1975"
+  },
+  {
+    "old": "jose-orlando-sanabria-3-1865",
+    "new": "jose-orlando-sanabria-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "jose-ruben-scalise-3-1865",
+    "new": "jose-ruben-scalise-club-atletico-huracan-1975"
+  },
+  {
+    "old": "jose-santos-romero-5-1865",
+    "new": "jose-santos-romero-all-boys-1975"
+  },
+  {
+    "old": "jose-vicente-vega-3-1865",
+    "new": "jose-vicente-vega-chacarita-juniors-1975"
+  },
+  {
+    "old": "juan-agustin-torga-3-1865",
+    "new": "juan-agustin-torga-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "juan-alberto-taverna-3-1865",
+    "new": "juan-alberto-taverna-banfield-athletic-club-1975"
+  },
+  {
+    "old": "juan-alberto-troilo-4-1865",
+    "new": "juan-alberto-troilo-chacarita-juniors-1975"
+  },
+  {
+    "old": "juan-aleman-2-1865",
+    "new": "juan-aleman-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "juan-antonio-ramon-burgos-5-1865",
+    "new": "juan-antonio-ramon-burgos-rosario-central-1975"
+  },
+  {
+    "old": "juan-carlos-borquez-2-1865",
+    "new": "juan-carlos-borquez-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "juan-carlos-castillo-4-1865",
+    "new": "juan-carlos-castillo-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "juan-carlos-diaz-4-1865",
+    "new": "juan-carlos-diaz-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "juan-carlos-ferreyra-4-1865",
+    "new": "juan-carlos-ferreyra-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "juan-carlos-garcia-4-1865",
+    "new": "juan-carlos-garcia-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "juan-carlos-garcia-sangenis-5-1865",
+    "new": "juan-carlos-garcia-sangenis-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "juan-carlos-gutierrez-3-1865",
+    "new": "juan-carlos-gutierrez-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "juan-carlos-ibanez-3-1865",
+    "new": "juan-carlos-ibanez-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "juan-carlos-lindstrom-2-1865",
+    "new": "juan-carlos-lindstrom-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "juan-carlos-lopez-3-1865",
+    "new": "juan-carlos-lopez-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "juan-carlos-marenda-3-1865",
+    "new": "juan-carlos-marenda-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "juan-carlos-merlo-4-1865",
+    "new": "juan-carlos-merlo-club-atletico-temperley-1975"
+  },
+  {
+    "old": "juan-carlos-nani-3-1865",
+    "new": "juan-carlos-nani-boca-juniors-1975"
+  },
+  {
+    "old": "juan-carlos-nani-4-1865",
+    "new": "juan-carlos-nani-argentinos-juniors-1975"
+  },
+  {
+    "old": "juan-carlos-pereyra-4-1865",
+    "new": "juan-carlos-pereyra-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "juan-carlos-piris-3-1865",
+    "new": "juan-carlos-piris-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "juan-carlos-roig-3-1865",
+    "new": "juan-carlos-roig-banfield-athletic-club-1975"
+  },
+  {
+    "old": "juan-carlos-rojas-2-1865",
+    "new": "juan-carlos-rojas-club-atletico-temperley-1975"
+  },
+  {
+    "old": "juan-carlos-tesan-2-1865",
+    "new": "juan-carlos-tesan-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "juan-carlos-veron-4-1865",
+    "new": "juan-carlos-veron-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "juan-carlos-vilches-3-1865",
+    "new": "juan-carlos-vilches-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "juan-cesar-silva-3-1865",
+    "new": "juan-cesar-silva-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "juan-de-dios-esteban-gonzalez-2-1865",
+    "new": "juan-de-dios-esteban-gonzalez-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "juan-de-dios-laguna-4-1865",
+    "new": "juan-de-dios-laguna-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "juan-de-la-cruz-kairuz-3-1865",
+    "new": "juan-de-la-cruz-kairuz-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "juan-domingo-antonio-rocchia-3-1865",
+    "new": "juan-domingo-antonio-rocchia-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "juan-domingo-gimenez-2-1865",
+    "new": "juan-domingo-gimenez-argentinos-juniors-1975"
+  },
+  {
+    "old": "juan-domingo-lopez-4-1865",
+    "new": "juan-domingo-lopez-club-atletico-independiente-1975"
+  },
+  {
+    "old": "juan-eleuterio-flores-3-1865",
+    "new": "juan-eleuterio-flores-cipolletti-1975"
+  },
+  {
+    "old": "juan-enrique-strak-3-1865",
+    "new": "juan-enrique-strak-cipolletti-1975"
+  },
+  {
+    "old": "juan-francisco-castro-4-1865",
+    "new": "juan-francisco-castro-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "juan-jose-ferrera-2-1865",
+    "new": "juan-jose-ferrera-club-atletico-independiente-1975"
+  },
+  {
+    "old": "juan-jose-irigoyen-5-1865",
+    "new": "juan-jose-irigoyen-argentinos-juniors-1975"
+  },
+  {
+    "old": "juan-jose-lauro-2-1865",
+    "new": "juan-jose-lauro-all-boys-1975"
+  },
+  {
+    "old": "juan-jose-lopez-4-1865",
+    "new": "juan-jose-lopez-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "juan-leopoldo-benitez-2-1865",
+    "new": "juan-leopoldo-benitez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "juan-manuel-chacon-3-1865",
+    "new": "juan-manuel-chacon-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "juan-manuel-ramos-2-1865",
+    "new": "juan-manuel-ramos-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "juan-manuel-sanz-4-1865",
+    "new": "juan-manuel-sanz-cipolletti-1975"
+  },
+  {
+    "old": "juan-manuel-sotelo-3-1865",
+    "new": "juan-manuel-sotelo-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "juan-miguel-tutino-4-1865",
+    "new": "juan-miguel-tutino-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "juan-paul-salvador-gomez-2-1865",
+    "new": "juan-paul-salvador-gomez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "juan-pedro-gauna-3-1865",
+    "new": "juan-pedro-gauna-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "juan-ramon-rocha-3-1865",
+    "new": "juan-ramon-rocha-newells-old-boys-1975"
+  },
+  {
+    "old": "juan-ramon-veron-1865",
+    "new": "juan-ramon-veron-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "juan-ricardo-de-angelis-2-1865",
+    "new": "juan-ricardo-de-angelis-all-boys-1975"
+  },
+  {
+    "old": "juan-rogelio-guillermo-2-1865",
+    "new": "juan-rogelio-guillermo-velez-sarsfield-1975"
+  },
+  {
+    "old": "julio-cesar-bon-4-1865",
+    "new": "julio-cesar-bon-colon-santa-fe-1975"
+  },
+  {
+    "old": "julio-daniel-asad-4-1865",
+    "new": "julio-daniel-asad-velez-sarsfield-1975"
+  },
+  {
+    "old": "julio-eduardo-caceres-4-1865",
+    "new": "julio-eduardo-caceres-rosario-central-1975"
+  },
+  {
+    "old": "julio-felipe-luna-2-1865",
+    "new": "julio-felipe-luna-cipolletti-1975"
+  },
+  {
+    "old": "julio-gonzalez-3-1865",
+    "new": "julio-gonzalez-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "julio-juan-omar-greco-4-1865",
+    "new": "julio-juan-omar-greco-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "julio-leonardo-villafane-3-1865",
+    "new": "julio-leonardo-villafane-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "leonardo-labonia-2-1865",
+    "new": "leonardo-labonia-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "leopoldo-jacinto-luque-3-1865",
+    "new": "leopoldo-jacinto-luque-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "leopoldo-jacinto-luque-4-1865",
+    "new": "leopoldo-jacinto-luque-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "luciano-eduardo-polo-2-1865",
+    "new": "luciano-eduardo-polo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "luciano-martin-figueroa-3-1865",
+    "new": "luciano-martin-figueroa-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "luciano-martin-figueroa-4-1865",
+    "new": "luciano-martin-figueroa-club-atletico-temperley-1975"
+  },
+  {
+    "old": "luis-adolfo-galvan-4-1865",
+    "new": "luis-adolfo-galvan-talleres-cordoba-1975"
+  },
+  {
+    "old": "luis-alberto-barbieri-4-1865",
+    "new": "luis-alberto-barbieri-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "luis-alberto-cucurull-2-1865",
+    "new": "luis-alberto-cucurull-boca-juniors-1975"
+  },
+  {
+    "old": "luis-alberto-gerez-2-1865",
+    "new": "luis-alberto-gerez-boca-juniors-1975"
+  },
+  {
+    "old": "luis-alberto-giribet-3-1865",
+    "new": "luis-alberto-giribet-club-atletico-independiente-1975"
+  },
+  {
+    "old": "luis-alberto-gonzalez-3-1865",
+    "new": "luis-alberto-gonzalez-argentinos-juniors-1975"
+  },
+  {
+    "old": "luis-alberto-jometon-2-1865",
+    "new": "luis-alberto-jometon-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "luis-alberto-jorge-2-1865",
+    "new": "luis-alberto-jorge-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "luis-alberto-landaburu-2-1865",
+    "new": "luis-alberto-landaburu-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "luis-alberto-lobo-3-1865",
+    "new": "luis-alberto-lobo-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "luis-alberto-napoli-4-1865",
+    "new": "luis-alberto-napoli-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "luis-alberto-ramos-3-1865",
+    "new": "luis-alberto-ramos-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "luis-alberto-rivero-2-1865",
+    "new": "luis-alberto-rivero-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "luis-alberto-roselli-4-1865",
+    "new": "luis-alberto-roselli-velez-sarsfield-1975"
+  },
+  {
+    "old": "luis-alberto-roselli-5-1865",
+    "new": "luis-alberto-roselli-banfield-athletic-club-1975"
+  },
+  {
+    "old": "luis-antonio-luduena-4-1865",
+    "new": "luis-antonio-luduena-talleres-cordoba-1975"
+  },
+  {
+    "old": "luis-da-rosa-2-1865",
+    "new": "luis-da-rosa-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "luis-domingo-raimondi-4-1865",
+    "new": "luis-domingo-raimondi-aldosivi-1975"
+  },
+  {
+    "old": "luis-eduardo-delpiano-2-1865",
+    "new": "luis-eduardo-delpiano-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "luis-eduardo-molinari-2-1865",
+    "new": "luis-eduardo-molinari-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "luis-gustavo-soler-3-1865",
+    "new": "luis-gustavo-soler-banfield-athletic-club-1975"
+  },
+  {
+    "old": "luis-hector-papandrea-4-1865",
+    "new": "luis-hector-papandrea-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "luis-jose-fortunato-4-1865",
+    "new": "luis-jose-fortunato-aldosivi-1975"
+  },
+  {
+    "old": "luis-maria-gimenez-2-1865",
+    "new": "luis-maria-gimenez-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "luis-mario-saraco-2-1865",
+    "new": "luis-mario-saraco-boca-juniors-1975"
+  },
+  {
+    "old": "luis-meraldo-la-fuente-2-1865",
+    "new": "luis-meraldo-la-fuente-boca-juniors-1975"
+  },
+  {
+    "old": "luis-norberto-belvedere-5-1865",
+    "new": "luis-norberto-belvedere-all-boys-1975"
+  },
+  {
+    "old": "luis-norberto-belvedere-6-1865",
+    "new": "luis-norberto-belvedere-club-atletico-temperley-1975"
+  },
+  {
+    "old": "luis-omar-alfonso-2-1865",
+    "new": "luis-omar-alfonso-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "luis-omar-chichizola-2-1865",
+    "new": "luis-omar-chichizola-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "luis-oscar-del-veliz-2-1865",
+    "new": "luis-oscar-del-veliz-club-atletico-temperley-1975"
+  },
+  {
+    "old": "luis-osvaldo-altamirano-2-1865",
+    "new": "luis-osvaldo-altamirano-club-atletico-independiente-1975"
+  },
+  {
+    "old": "luis-roberto-dalla-valle-2-1865",
+    "new": "luis-roberto-dalla-valle-club-atletico-independiente-1975"
+  },
+  {
+    "old": "manuel-alberto-cheiles-3-1865",
+    "new": "manuel-alberto-cheiles-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "manuel-antonio-rios-2-1865",
+    "new": "manuel-antonio-rios-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "manuel-antonio-ruiz-3-1865",
+    "new": "manuel-antonio-ruiz-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "manuel-benjamin-pereyra-5-1865",
+    "new": "manuel-benjamin-pereyra-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "manuel-horacio-santillan-4-1865",
+    "new": "manuel-horacio-santillan-velez-sarsfield-1975"
+  },
+  {
+    "old": "manuel-rosendo-magan-3-1865",
+    "new": "manuel-rosendo-magan-velez-sarsfield-1975"
+  },
+  {
+    "old": "manuel-rosendo-magan-4-1865",
+    "new": "manuel-rosendo-magan-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "marcelino-eduardo-britapaja-4-1865",
+    "new": "marcelino-eduardo-britapaja-velez-sarsfield-1975"
+  },
+  {
+    "old": "marcelino-eduardo-britapaja-5-1865",
+    "new": "marcelino-eduardo-britapaja-banfield-athletic-club-1975"
+  },
+  {
+    "old": "marcelino-rodriguez-martinez-2-1865",
+    "new": "marcelino-rodriguez-martinez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "marcelo-antonio-trobbiani-4-1865",
+    "new": "marcelo-antonio-trobbiani-boca-juniors-1975"
+  },
+  {
+    "old": "mariano-biondi-4-1865",
+    "new": "mariano-biondi-club-atletico-temperley-1975"
+  },
+  {
+    "old": "mariano-luis-pasini-2-1865",
+    "new": "mariano-luis-pasini-chacarita-juniors-1975"
+  },
+  {
+    "old": "mario-acastello-2-1865",
+    "new": "mario-acastello-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "mario-alberto-kempes-4-1865",
+    "new": "mario-alberto-kempes-rosario-central-1975"
+  },
+  {
+    "old": "mario-alberto-mazza-2-1865",
+    "new": "mario-alberto-mazza-all-boys-1975"
+  },
+  {
+    "old": "mario-alberto-rizzi-3-1865",
+    "new": "mario-alberto-rizzi-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "mario-benitez-2-1865",
+    "new": "mario-benitez-boca-juniors-1975"
+  },
+  {
+    "old": "mario-enrique-raffart-4-1865",
+    "new": "mario-enrique-raffart-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "mario-estanislao-killer-2-1865",
+    "new": "mario-estanislao-killer-rosario-central-1975"
+  },
+  {
+    "old": "mario-finarolli-4-1865",
+    "new": "mario-finarolli-velez-sarsfield-1975"
+  },
+  {
+    "old": "mario-finarolli-5-1865",
+    "new": "mario-finarolli-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "mario-hector-schujovitzky-2-1865",
+    "new": "mario-hector-schujovitzky-chacarita-juniors-1975"
+  },
+  {
+    "old": "mario-hermino-gomez-2-1865",
+    "new": "mario-hermino-gomez-velez-sarsfield-1975"
+  },
+  {
+    "old": "mario-nicasio-zanabria-5-1865",
+    "new": "mario-nicasio-zanabria-newells-old-boys-1975"
+  },
+  {
+    "old": "mario-roberto-carballo-4-1865",
+    "new": "mario-roberto-carballo-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "mario-ruben-mendoza-4-1865",
+    "new": "mario-ruben-mendoza-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "mario-ruben-moreno-2-1865",
+    "new": "mario-ruben-moreno-velez-sarsfield-1975"
+  },
+  {
+    "old": "mario-sebastian-franceschini-3-1865",
+    "new": "mario-sebastian-franceschini-boca-juniors-1975"
+  },
+  {
+    "old": "martin-enrique-rico-5-1865",
+    "new": "martin-enrique-rico-club-atletico-huracan-1975"
+  },
+  {
+    "old": "martin-enrique-rico-6-1865",
+    "new": "martin-enrique-rico-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "mateo-di-donato-4-1865",
+    "new": "mateo-di-donato-aldosivi-1975"
+  },
+  {
+    "old": "miguel-alberto-nicolau-4-1865",
+    "new": "miguel-alberto-nicolau-boca-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-alfredo-benito-5-1865",
+    "new": "miguel-angel-alfredo-benito-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-arguello-3-1865",
+    "new": "miguel-angel-arguello-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "miguel-angel-arigoni-4-1865",
+    "new": "miguel-angel-arigoni-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "miguel-angel-astrada-4-1865",
+    "new": "miguel-angel-astrada-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "miguel-angel-bordon-4-1865",
+    "new": "miguel-angel-bordon-chacarita-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-brindisi-3-1865",
+    "new": "miguel-angel-brindisi-club-atletico-huracan-1975"
+  },
+  {
+    "old": "miguel-angel-britos-2-1865",
+    "new": "miguel-angel-britos-club-atletico-independiente-1975"
+  },
+  {
+    "old": "miguel-angel-bustos-2-1865",
+    "new": "miguel-angel-bustos-argentinos-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-candedo-4-1865",
+    "new": "miguel-angel-candedo-club-atletico-huracan-1975"
+  },
+  {
+    "old": "miguel-angel-carrizo-3-1865",
+    "new": "miguel-angel-carrizo-argentinos-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-colacray-2-1865",
+    "new": "miguel-angel-colacray-newells-old-boys-1975"
+  },
+  {
+    "old": "miguel-angel-corvo-4-1865",
+    "new": "miguel-angel-corvo-banfield-athletic-club-1975"
+  },
+  {
+    "old": "miguel-angel-del-curto-4-1865",
+    "new": "miguel-angel-del-curto-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-diaz-3-1865",
+    "new": "miguel-angel-diaz-aldosivi-1975"
+  },
+  {
+    "old": "miguel-angel-garcia-3-1865",
+    "new": "miguel-angel-garcia-boca-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-gasparoni-2-1865",
+    "new": "miguel-angel-gasparoni-chacarita-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-gette-3-1865",
+    "new": "miguel-angel-gette-argentinos-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-giachello-4-1865",
+    "new": "miguel-angel-giachello-newells-old-boys-1975"
+  },
+  {
+    "old": "miguel-angel-gonzalez-3-1865",
+    "new": "miguel-angel-gonzalez-argentinos-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-juarez-3-1865",
+    "new": "miguel-angel-juarez-rosario-central-1975"
+  },
+  {
+    "old": "miguel-angel-laciar-3-1865",
+    "new": "miguel-angel-laciar-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "miguel-angel-lencina-4-1865",
+    "new": "miguel-angel-lencina-aldosivi-1975"
+  },
+  {
+    "old": "miguel-angel-leyes-3-1865",
+    "new": "miguel-angel-leyes-club-atletico-huracan-1975"
+  },
+  {
+    "old": "miguel-angel-lopez-2-1865",
+    "new": "miguel-angel-lopez-club-atletico-independiente-1975"
+  },
+  {
+    "old": "miguel-angel-manzi-3-1865",
+    "new": "miguel-angel-manzi-rosario-central-1975"
+  },
+  {
+    "old": "miguel-angel-mulet-4-1865",
+    "new": "miguel-angel-mulet-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-onzari-4-1865",
+    "new": "miguel-angel-onzari-chacarita-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-oviedo-4-1865",
+    "new": "miguel-angel-oviedo-talleres-cordoba-1975"
+  },
+  {
+    "old": "miguel-angel-patire-3-1865",
+    "new": "miguel-angel-patire-talleres-cordoba-1975"
+  },
+  {
+    "old": "miguel-angel-privitera-2-1865",
+    "new": "miguel-angel-privitera-argentinos-juniors-1975"
+  },
+  {
+    "old": "miguel-angel-puppo-4-1865",
+    "new": "miguel-angel-puppo-velez-sarsfield-1975"
+  },
+  {
+    "old": "miguel-angel-raimondo-3-1865",
+    "new": "miguel-angel-raimondo-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "miguel-angel-ramon-bigolin-2-1865",
+    "new": "miguel-angel-ramon-bigolin-newells-old-boys-1975"
+  },
+  {
+    "old": "miguel-angel-reguera-5-1865",
+    "new": "miguel-angel-reguera-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-restelli-3-1865",
+    "new": "miguel-angel-restelli-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-rodriguez-2-1865",
+    "new": "miguel-angel-rodriguez-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "miguel-angel-russo-3-1865",
+    "new": "miguel-angel-russo-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-salvador-cataldo-2-1865",
+    "new": "miguel-angel-salvador-cataldo-velez-sarsfield-1975"
+  },
+  {
+    "old": "miguel-angel-salvador-pappalardo-5-1865",
+    "new": "miguel-angel-salvador-pappalardo-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "miguel-angel-sernia-3-1865",
+    "new": "miguel-angel-sernia-aldosivi-1975"
+  },
+  {
+    "old": "miguel-angel-tojo-3-1865",
+    "new": "miguel-angel-tojo-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "miguel-angel-torres-4-1865",
+    "new": "miguel-angel-torres-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "miguel-angel-vidal-1865",
+    "new": "miguel-angel-vidal-banfield-athletic-club-1975"
+  },
+  {
+    "old": "miguel-aristides-rodriguez-3-1865",
+    "new": "miguel-aristides-rodriguez-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "miguel-armando-olmedo-2-1865",
+    "new": "miguel-armando-olmedo-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "miguel-arnaldo-toledo-3-1865",
+    "new": "miguel-arnaldo-toledo-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "miguel-carlucci-2-1865",
+    "new": "miguel-carlucci-velez-sarsfield-1975"
+  },
+  {
+    "old": "miguel-osvaldo-gonzalez-3-1865",
+    "new": "miguel-osvaldo-gonzalez-boca-juniors-1975"
+  },
+  {
+    "old": "miguel-rito-achaval-2-1865",
+    "new": "miguel-rito-achaval-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "miguel-santos-piazza-3-1865",
+    "new": "miguel-santos-piazza-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "nelson-agresta-2-1865",
+    "new": "nelson-agresta-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "nelson-agresta-del-cerro-3-1865",
+    "new": "nelson-agresta-del-cerro-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "nelson-pedro-chabay-3-1865",
+    "new": "nelson-pedro-chabay-club-atletico-huracan-1975"
+  },
+  {
+    "old": "nelson-ruben-moraes-ribeiro-2-1865",
+    "new": "nelson-ruben-moraes-ribeiro-chacarita-juniors-1975"
+  },
+  {
+    "old": "nestor-david-amiconi-2-1865",
+    "new": "nestor-david-amiconi-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "nestor-hugo-diomedi-2-1865",
+    "new": "nestor-hugo-diomedi-club-atletico-independiente-1975"
+  },
+  {
+    "old": "nestor-jose-armendariz-3-1865",
+    "new": "nestor-jose-armendariz-club-atletico-independiente-1975"
+  },
+  {
+    "old": "nestor-jose-della-ceca-3-1865",
+    "new": "nestor-jose-della-ceca-cipolletti-1975"
+  },
+  {
+    "old": "nestor-jose-oca-3-1865",
+    "new": "nestor-jose-oca-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "nestor-juan-doroni-3-1865",
+    "new": "nestor-juan-doroni-boca-juniors-1975"
+  },
+  {
+    "old": "nestor-leonel-scotta-4-1865",
+    "new": "nestor-leonel-scotta-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "nestor-manuel-hernandorena-3-1865",
+    "new": "nestor-manuel-hernandorena-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "nestor-oscar-oviedo-4-1865",
+    "new": "nestor-oscar-oviedo-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "nestor-santiago-colque-3-1865",
+    "new": "nestor-santiago-colque-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "nestor-togneri-3-1865",
+    "new": "nestor-togneri-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "nicolas-antonio-valdivia-4-1865",
+    "new": "nicolas-antonio-valdivia-all-boys-1975"
+  },
+  {
+    "old": "nicolas-miguel-garcia-2-1865",
+    "new": "nicolas-miguel-garcia-cipolletti-1975"
+  },
+  {
+    "old": "nicolas-novello-2-1865",
+    "new": "nicolas-novello-banfield-athletic-club-1975"
+  },
+  {
+    "old": "nicolas-roselli-3-1865",
+    "new": "nicolas-roselli-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "norberto-angel-fabbian-3-1865",
+    "new": "norberto-angel-fabbian-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "norberto-daniel-diaz-3-1865",
+    "new": "norberto-daniel-diaz-argentinos-juniors-1975"
+  },
+  {
+    "old": "norberto-daniel-outes-3-1865",
+    "new": "norberto-daniel-outes-club-atletico-independiente-1975"
+  },
+  {
+    "old": "norberto-eiras-4-1865",
+    "new": "norberto-eiras-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "norberto-hector-diaz-3-1865",
+    "new": "norberto-hector-diaz-newells-old-boys-1975"
+  },
+  {
+    "old": "norberto-horacio-d-angelo-3-1865",
+    "new": "norberto-horacio-d-angelo-banfield-athletic-club-1975"
+  },
+  {
+    "old": "norberto-horacio-d-angelo-4-1865",
+    "new": "norberto-horacio-d-angelo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "norberto-luis-cavagna-3-1865",
+    "new": "norberto-luis-cavagna-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "norberto-luis-rosetti-3-1865",
+    "new": "norberto-luis-rosetti-rosario-central-1975"
+  },
+  {
+    "old": "norberto-mario-giuliano-4-1865",
+    "new": "norberto-mario-giuliano-club-atletico-huracan-1975"
+  },
+  {
+    "old": "norberto-omar-eresuma-4-1865",
+    "new": "norberto-omar-eresuma-aldosivi-1975"
+  },
+  {
+    "old": "norberto-osvaldo-alonso-4-1865",
+    "new": "norberto-osvaldo-alonso-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "norberto-osvaldo-peratta-3-1865",
+    "new": "norberto-osvaldo-peratta-velez-sarsfield-1975"
+  },
+  {
+    "old": "norberto-ruben-espada-2-1865",
+    "new": "norberto-ruben-espada-cipolletti-1975"
+  },
+  {
+    "old": "norberto-ruben-madurga-2-1865",
+    "new": "norberto-ruben-madurga-banfield-athletic-club-1975"
+  },
+  {
+    "old": "obdulio-lopez-2-1865",
+    "new": "obdulio-lopez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "omar-alcides-chamorro-4-1865",
+    "new": "omar-alcides-chamorro-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "omar-alfredo-galvan-3-1865",
+    "new": "omar-alfredo-galvan-chacarita-juniors-1975"
+  },
+  {
+    "old": "omar-angel-marchese-4-1865",
+    "new": "omar-angel-marchese-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "omar-jorge-liguori-3-1865",
+    "new": "omar-jorge-liguori-club-atletico-temperley-1975"
+  },
+  {
+    "old": "omar-jose-beccerica-4-1865",
+    "new": "omar-jose-beccerica-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "omar-luis-chiodin-2-1865",
+    "new": "omar-luis-chiodin-rosario-central-1975"
+  },
+  {
+    "old": "omar-pedro-roldan-3-1865",
+    "new": "omar-pedro-roldan-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "omar-ruben-larrosa-4-1865",
+    "new": "omar-ruben-larrosa-club-atletico-huracan-1975"
+  },
+  {
+    "old": "omar-ruben-mehmed-3-1865",
+    "new": "omar-ruben-mehmed-velez-sarsfield-1975"
+  },
+  {
+    "old": "omar-valentin-bargas-4-1865",
+    "new": "omar-valentin-bargas-newells-old-boys-1975"
+  },
+  {
+    "old": "orlando-antonio-espeche-4-1865",
+    "new": "orlando-antonio-espeche-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "orlando-enrique-genolet-4-1865",
+    "new": "orlando-enrique-genolet-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "orlando-osmar-de-jesus-molina-3-1865",
+    "new": "orlando-osmar-de-jesus-molina-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "orlando-pedro-corro-2-1865",
+    "new": "orlando-pedro-corro-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "orlando-peregrino-ruiz-3-1865",
+    "new": "orlando-peregrino-ruiz-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "orlando-ponce-2-1865",
+    "new": "orlando-ponce-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "oscar-abelardo-pagiola-3-1865",
+    "new": "oscar-abelardo-pagiola-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "oscar-alberto-brandli-4-1865",
+    "new": "oscar-alberto-brandli-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "oscar-alberto-brandli-5-1865",
+    "new": "oscar-alberto-brandli-banfield-athletic-club-1975"
+  },
+  {
+    "old": "oscar-alberto-cuesta-3-1865",
+    "new": "oscar-alberto-cuesta-argentinos-juniors-1975"
+  },
+  {
+    "old": "oscar-alberto-lamberti-4-1865",
+    "new": "oscar-alberto-lamberti-rosario-central-1975"
+  },
+  {
+    "old": "oscar-alberto-luraschi-5-1865",
+    "new": "oscar-alberto-luraschi-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "oscar-alberto-ortiz-3-1865",
+    "new": "oscar-alberto-ortiz-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "oscar-alfredo-aviles-3-1865",
+    "new": "oscar-alfredo-aviles-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "oscar-alfredo-ceccotti-2-1865",
+    "new": "oscar-alfredo-ceccotti-newells-old-boys-1975"
+  },
+  {
+    "old": "oscar-alfredo-garcia-4-1865",
+    "new": "oscar-alfredo-garcia-velez-sarsfield-1975"
+  },
+  {
+    "old": "oscar-alfredo-lopez-2-1865",
+    "new": "oscar-alfredo-lopez-boca-juniors-1975"
+  },
+  {
+    "old": "oscar-alfredo-moris-4-1865",
+    "new": "oscar-alfredo-moris-banfield-athletic-club-1975"
+  },
+  {
+    "old": "oscar-alfredo-rubiola-4-1865",
+    "new": "oscar-alfredo-rubiola-rosario-central-1975"
+  },
+  {
+    "old": "oscar-americo-agonil-3-1865",
+    "new": "oscar-americo-agonil-rosario-central-1975"
+  },
+  {
+    "old": "oscar-andres-candia-3-1865",
+    "new": "oscar-andres-candia-all-boys-1975"
+  },
+  {
+    "old": "oscar-angel-palavecino-4-1865",
+    "new": "oscar-angel-palavecino-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "oscar-antonio-coullery-4-1865",
+    "new": "oscar-antonio-coullery-newells-old-boys-1975"
+  },
+  {
+    "old": "oscar-benjamin-perez-4-1865",
+    "new": "oscar-benjamin-perez-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "oscar-daniel-langone-2-1865",
+    "new": "oscar-daniel-langone-banfield-athletic-club-1975"
+  },
+  {
+    "old": "oscar-domingo-blanco-3-1865",
+    "new": "oscar-domingo-blanco-all-boys-1975"
+  },
+  {
+    "old": "oscar-emilio-gizzi-4-1865",
+    "new": "oscar-emilio-gizzi-chacarita-juniors-1975"
+  },
+  {
+    "old": "oscar-enrique-alvarez-4-1865",
+    "new": "oscar-enrique-alvarez-aldosivi-1975"
+  },
+  {
+    "old": "oscar-enrique-haack-3-1865",
+    "new": "oscar-enrique-haack-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "oscar-fachetti-3-1865",
+    "new": "oscar-fachetti-talleres-cordoba-1975"
+  },
+  {
+    "old": "oscar-feliciano-craiyacich-3-1865",
+    "new": "oscar-feliciano-craiyacich-rosario-central-1975"
+  },
+  {
+    "old": "oscar-ferrero-3-1865",
+    "new": "oscar-ferrero-chacarita-juniors-1975"
+  },
+  {
+    "old": "oscar-giantomasi-4-1865",
+    "new": "oscar-giantomasi-all-boys-1975"
+  },
+  {
+    "old": "oscar-hector-quintabani-4-1865",
+    "new": "oscar-hector-quintabani-argentinos-juniors-1975"
+  },
+  {
+    "old": "oscar-horacio-benitez-4-1865",
+    "new": "oscar-horacio-benitez-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "oscar-jorge-suarez-3-1865",
+    "new": "oscar-jorge-suarez-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "oscar-jorge-suarez-4-1865",
+    "new": "oscar-jorge-suarez-club-atletico-temperley-1975"
+  },
+  {
+    "old": "oscar-jose-ochoaizpur-3-1865",
+    "new": "oscar-jose-ochoaizpur-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "oscar-mas-4-1865",
+    "new": "oscar-mas-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "oscar-omar-bello-meza-4-1865",
+    "new": "oscar-omar-bello-meza-club-atletico-temperley-1975"
+  },
+  {
+    "old": "oscar-pezzano-4-1865",
+    "new": "oscar-pezzano-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "oscar-ramon-fornari-4-1865",
+    "new": "oscar-ramon-fornari-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "oscar-ramon-fornari-5-1865",
+    "new": "oscar-ramon-fornari-velez-sarsfield-1975"
+  },
+  {
+    "old": "oscar-roberto-coria-3-1865",
+    "new": "oscar-roberto-coria-club-atletico-independiente-1975"
+  },
+  {
+    "old": "oscar-rogelio-quiroga-4-1865",
+    "new": "oscar-rogelio-quiroga-talleres-cordoba-1975"
+  },
+  {
+    "old": "oscar-sabino-regenhardt-3-1865",
+    "new": "oscar-sabino-regenhardt-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "oscar-santos-may-2-1865",
+    "new": "oscar-santos-may-argentinos-juniors-1975"
+  },
+  {
+    "old": "oscar-verdun-2-1865",
+    "new": "oscar-verdun-club-atletico-temperley-1975"
+  },
+  {
+    "old": "oscar-victor-trossero-4-1865",
+    "new": "oscar-victor-trossero-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "osvaldo-alberto-tuler-2-1865",
+    "new": "osvaldo-alberto-tuler-argentinos-juniors-1975"
+  },
+  {
+    "old": "osvaldo-alejandro-perez-5-1865",
+    "new": "osvaldo-alejandro-perez-all-boys-1975"
+  },
+  {
+    "old": "osvaldo-andres-salas-2-1865",
+    "new": "osvaldo-andres-salas-talleres-cordoba-1975"
+  },
+  {
+    "old": "osvaldo-cesar-ardiles-4-1865",
+    "new": "osvaldo-cesar-ardiles-club-atletico-huracan-1975"
+  },
+  {
+    "old": "osvaldo-daniel-colangelo-3-1865",
+    "new": "osvaldo-daniel-colangelo-argentinos-juniors-1975"
+  },
+  {
+    "old": "osvaldo-daniel-morandini-3-1865",
+    "new": "osvaldo-daniel-morandini-all-boys-1975"
+  },
+  {
+    "old": "osvaldo-diosnel-mazo-4-1865",
+    "new": "osvaldo-diosnel-mazo-colon-santa-fe-1975"
+  },
+  {
+    "old": "osvaldo-edmundo-gutierrez-4-1865",
+    "new": "osvaldo-edmundo-gutierrez-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "osvaldo-ernesto-mesa-2-1865",
+    "new": "osvaldo-ernesto-mesa-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "osvaldo-miguel-carrica-4-1865",
+    "new": "osvaldo-miguel-carrica-club-atletico-independiente-1975"
+  },
+  {
+    "old": "osvaldo-miguel-cerqueiro-4-1865",
+    "new": "osvaldo-miguel-cerqueiro-velez-sarsfield-1975"
+  },
+  {
+    "old": "osvaldo-miguel-cerqueiro-5-1865",
+    "new": "osvaldo-miguel-cerqueiro-banfield-athletic-club-1975"
+  },
+  {
+    "old": "osvaldo-omar-perez-3-1865",
+    "new": "osvaldo-omar-perez-club-atletico-huracan-1975"
+  },
+  {
+    "old": "osvaldo-oscar-ghini-2-1865",
+    "new": "osvaldo-oscar-ghini-velez-sarsfield-1975"
+  },
+  {
+    "old": "osvaldo-oscar-gutierrez-4-1865",
+    "new": "osvaldo-oscar-gutierrez-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "osvaldo-pastor-barreiro-4-1865",
+    "new": "osvaldo-pastor-barreiro-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "osvaldo-pastor-barreiro-5-1865",
+    "new": "osvaldo-pastor-barreiro-chacarita-juniors-1975"
+  },
+  {
+    "old": "osvaldo-raul-risaletto-2-1865",
+    "new": "osvaldo-raul-risaletto-rosario-central-1975"
+  },
+  {
+    "old": "osvaldo-ricardo-cerutti-3-1865",
+    "new": "osvaldo-ricardo-cerutti-argentinos-juniors-1975"
+  },
+  {
+    "old": "osvaldo-ruben-potente-4-1865",
+    "new": "osvaldo-ruben-potente-boca-juniors-1975"
+  },
+  {
+    "old": "osvaldo-ruben-scigliano-3-1865",
+    "new": "osvaldo-ruben-scigliano-all-boys-1975"
+  },
+  {
+    "old": "osvaldo-simon-gonzalez-3-1865",
+    "new": "osvaldo-simon-gonzalez-boca-juniors-1975"
+  },
+  {
+    "old": "osvaldo-simon-gonzalez-4-1865",
+    "new": "osvaldo-simon-gonzalez-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "otmar-ruben-pellegrini-2-1865",
+    "new": "otmar-ruben-pellegrini-rosario-central-1975"
+  },
+  {
+    "old": "pablo-agustin-comelles-3-1865",
+    "new": "pablo-agustin-comelles-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "pablo-antonio-florencio-zuccarini-3-1865",
+    "new": "pablo-antonio-florencio-zuccarini-chacarita-juniors-1975"
+  },
+  {
+    "old": "pablo-antonio-florencio-zuccarini-4-1865",
+    "new": "pablo-antonio-florencio-zuccarini-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "pablo-de-las-mercedes-cardenas-4-1865",
+    "new": "pablo-de-las-mercedes-cardenas-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "pastor-meaurio-2-1865",
+    "new": "pastor-meaurio-cipolletti-1975"
+  },
+  {
+    "old": "patricio-jose-hernandez-3-1865",
+    "new": "patricio-jose-hernandez-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "pedro-alcides-bareiro-2-1865",
+    "new": "pedro-alcides-bareiro-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "pedro-alexi-gonzalez-4-1865",
+    "new": "pedro-alexi-gonzalez-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "pedro-chazarreta-4-1865",
+    "new": "pedro-chazarreta-chacarita-juniors-1975"
+  },
+  {
+    "old": "pedro-chazarreta-5-1865",
+    "new": "pedro-chazarreta-club-atletico-temperley-1975"
+  },
+  {
+    "old": "pedro-d-mari-2-1865",
+    "new": "pedro-d-mari-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "pedro-ferreyra-2-1865",
+    "new": "pedro-ferreyra-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "pedro-hidalgo-2-1865",
+    "new": "pedro-hidalgo-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "pedro-larraquy-3-1865",
+    "new": "pedro-larraquy-velez-sarsfield-1975"
+  },
+  {
+    "old": "pedro-luis-zeballos-3-1865",
+    "new": "pedro-luis-zeballos-argentinos-juniors-1975"
+  },
+  {
+    "old": "pedro-oscar-albornoz-2-1865",
+    "new": "pedro-oscar-albornoz-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "pedro-raul-gomez-4-1865",
+    "new": "pedro-raul-gomez-aldosivi-1975"
+  },
+  {
+    "old": "pedro-raul-gomez-vila-2-1865",
+    "new": "pedro-raul-gomez-vila-aldosivi-1975"
+  },
+  {
+    "old": "pedro-remigio-magallanes-4-1865",
+    "new": "pedro-remigio-magallanes-club-atletico-independiente-1975"
+  },
+  {
+    "old": "pedro-vicente-patti-4-1865",
+    "new": "pedro-vicente-patti-club-atletico-temperley-1975"
+  },
+  {
+    "old": "percy-rojas-2-1865",
+    "new": "percy-rojas-club-atletico-independiente-1975"
+  },
+  {
+    "old": "rafael-domingo-moreno-4-1865",
+    "new": "rafael-domingo-moreno-argentinos-juniors-1975"
+  },
+  {
+    "old": "rafael-eduardo-alamino-2-1865",
+    "new": "rafael-eduardo-alamino-club-atletico-temperley-1975"
+  },
+  {
+    "old": "rafael-giardini-4-1865",
+    "new": "rafael-giardini-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "rafael-horacio-yanani-3-1865",
+    "new": "rafael-horacio-yanani-cipolletti-1975"
+  },
+  {
+    "old": "rafael-ricardo-almeida-3-1865",
+    "new": "rafael-ricardo-almeida-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "ramon-cesar-boveda-3-1865",
+    "new": "ramon-cesar-boveda-rosario-central-1975"
+  },
+  {
+    "old": "ramon-gerardo-ledesma-3-1865",
+    "new": "ramon-gerardo-ledesma-club-atletico-temperley-1975"
+  },
+  {
+    "old": "ramon-gerardo-ledesma-4-1865",
+    "new": "ramon-gerardo-ledesma-cipolletti-1975"
+  },
+  {
+    "old": "ramon-hector-ponce-3-1865",
+    "new": "ramon-hector-ponce-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "ramon-humberto-delpiano-2-1865",
+    "new": "ramon-humberto-delpiano-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "ramon-ojeda-6-1865",
+    "new": "ramon-ojeda-gimnasia-y-esgrima-de-jujuy-1975"
+  },
+  {
+    "old": "ramon-orlando-gomez-3-1865",
+    "new": "ramon-orlando-gomez-all-boys-1975"
+  },
+  {
+    "old": "ramon-orlando-gomez-4-1865",
+    "new": "ramon-orlando-gomez-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "ramon-oscar-benitez-3-1865",
+    "new": "ramon-oscar-benitez-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "ramon-ricardo-chapay-2-1865",
+    "new": "ramon-ricardo-chapay-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "ramon-roberto-noguera-5-1865",
+    "new": "ramon-roberto-noguera-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ramon-rodriguez-2-1865",
+    "new": "ramon-rodriguez-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "raul-alberto-giustozzi-3-1865",
+    "new": "raul-alberto-giustozzi-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "raul-alberto-poncio-3-1865",
+    "new": "raul-alberto-poncio-colon-santa-fe-1975"
+  },
+  {
+    "old": "raul-alberto-silva-4-1865",
+    "new": "raul-alberto-silva-club-atletico-independiente-1975"
+  },
+  {
+    "old": "raul-alberto-silva-5-1865",
+    "new": "raul-alberto-silva-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "raul-eduardo-navarro-4-1865",
+    "new": "raul-eduardo-navarro-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "raul-francisco-aguero-4-1865",
+    "new": "raul-francisco-aguero-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "raul-gonzalez-4-1865",
+    "new": "raul-gonzalez-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "raul-horacio-battu-2-1865",
+    "new": "raul-horacio-battu-colon-santa-fe-1975"
+  },
+  {
+    "old": "raul-humberto-grimoldi-5-1865",
+    "new": "raul-humberto-grimoldi-chacarita-juniors-1975"
+  },
+  {
+    "old": "raul-omar-nunez-3-1865",
+    "new": "raul-omar-nunez-argentinos-juniors-1975"
+  },
+  {
+    "old": "raul-oscar-costantino-4-1865",
+    "new": "raul-oscar-costantino-colon-santa-fe-1975"
+  },
+  {
+    "old": "raul-oscar-galeassi-2-1865",
+    "new": "raul-oscar-galeassi-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "raul-oscar-mielle-2-1865",
+    "new": "raul-oscar-mielle-club-atletico-temperley-1975"
+  },
+  {
+    "old": "raul-osvaldo-freire-3-1865",
+    "new": "raul-osvaldo-freire-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "raul-osvaldo-sala-4-1865",
+    "new": "raul-osvaldo-sala-boca-juniors-1975"
+  },
+  {
+    "old": "raul-paz-1865",
+    "new": "raul-paz-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "raul-roque-alfaro-3-1865",
+    "new": "raul-roque-alfaro-newells-old-boys-1975"
+  },
+  {
+    "old": "raul-tamagnone-4-1865",
+    "new": "raul-tamagnone-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "reinaldo-carlos-merlo-3-1865",
+    "new": "reinaldo-carlos-merlo-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "reinhart-ramon-mantaras-3-1865",
+    "new": "reinhart-ramon-mantaras-colon-santa-fe-1975"
+  },
+  {
+    "old": "rene-alberto-alderete-4-1865",
+    "new": "rene-alberto-alderete-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "rene-domingo-taritolay-1865",
+    "new": "rene-domingo-taritolay-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "rene-enrique-manceda-4-1865",
+    "new": "rene-enrique-manceda-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "rene-enrique-manceda-5-1865",
+    "new": "rene-enrique-manceda-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "rene-orlando-houseman-3-1865",
+    "new": "rene-orlando-houseman-club-atletico-huracan-1975"
+  },
+  {
+    "old": "renee-castillo-2-1865",
+    "new": "renee-castillo-aldosivi-1975"
+  },
+  {
+    "old": "ricardo-alberto-rodas-3-1865",
+    "new": "ricardo-alberto-rodas-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "ricardo-aniceto-roldan-5-1865",
+    "new": "ricardo-aniceto-roldan-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "ricardo-antonio-lavolpe-4-1865",
+    "new": "ricardo-antonio-lavolpe-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "ricardo-antonio-lavolpe-5-1865",
+    "new": "ricardo-antonio-lavolpe-banfield-athletic-club-1975"
+  },
+  {
+    "old": "ricardo-antonio-rigolino-3-1865",
+    "new": "ricardo-antonio-rigolino-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ricardo-cesar-ruiz-moreno-3-1865",
+    "new": "ricardo-cesar-ruiz-moreno-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ricardo-daniel-bertoni-4-1865",
+    "new": "ricardo-daniel-bertoni-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ricardo-daniel-cherini-3-1865",
+    "new": "ricardo-daniel-cherini-talleres-cordoba-1975"
+  },
+  {
+    "old": "ricardo-daniel-fusani-3-1865",
+    "new": "ricardo-daniel-fusani-argentinos-juniors-1975"
+  },
+  {
+    "old": "ricardo-domingo-prostamo-2-1865",
+    "new": "ricardo-domingo-prostamo-argentinos-juniors-1975"
+  },
+  {
+    "old": "ricardo-elbio-pavoni-3-1865",
+    "new": "ricardo-elbio-pavoni-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ricardo-enrique-bochini-3-1865",
+    "new": "ricardo-enrique-bochini-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ricardo-enrique-salvador-2-1865",
+    "new": "ricardo-enrique-salvador-club-atletico-temperley-1975"
+  },
+  {
+    "old": "ricardo-enrique-salvador-3-1865",
+    "new": "ricardo-enrique-salvador-cipolletti-1975"
+  },
+  {
+    "old": "ricardo-enrique-troncone-3-1865",
+    "new": "ricardo-enrique-troncone-newells-old-boys-1975"
+  },
+  {
+    "old": "ricardo-ernesto-mayoz-2-1865",
+    "new": "ricardo-ernesto-mayoz-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "ricardo-francisco-volk-3-1865",
+    "new": "ricardo-francisco-volk-banfield-athletic-club-1975"
+  },
+  {
+    "old": "ricardo-gustavo-meroni-2-1865",
+    "new": "ricardo-gustavo-meroni-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ricardo-hector-pondal-2-1865",
+    "new": "ricardo-hector-pondal-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "ricardo-heriberto-bertole-4-1865",
+    "new": "ricardo-heriberto-bertole-boca-juniors-1975"
+  },
+  {
+    "old": "ricardo-heriberto-bertole-5-1865",
+    "new": "ricardo-heriberto-bertole-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ricardo-jesus-ramon-oliva-2-1865",
+    "new": "ricardo-jesus-ramon-oliva-colon-santa-fe-1975"
+  },
+  {
+    "old": "ricardo-jose-bouzo-3-1865",
+    "new": "ricardo-jose-bouzo-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "ricardo-jose-ferrero-3-1865",
+    "new": "ricardo-jose-ferrero-rosario-central-1975"
+  },
+  {
+    "old": "ricardo-jose-franceschini-3-1865",
+    "new": "ricardo-jose-franceschini-boca-juniors-1975"
+  },
+  {
+    "old": "ricardo-julio-villa-4-1865",
+    "new": "ricardo-julio-villa-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "ricardo-omar-girado-3-1865",
+    "new": "ricardo-omar-girado-banfield-athletic-club-1975"
+  },
+  {
+    "old": "ricardo-oscar-alonso-3-1865",
+    "new": "ricardo-oscar-alonso-boca-juniors-1975"
+  },
+  {
+    "old": "ricardo-oscar-lizzi-2-1865",
+    "new": "ricardo-oscar-lizzi-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "ricardo-osvaldo-pellerano-4-1865",
+    "new": "ricardo-osvaldo-pellerano-argentinos-juniors-1975"
+  },
+  {
+    "old": "ricardo-ovidio-ferlich-4-1865",
+    "new": "ricardo-ovidio-ferlich-aldosivi-1975"
+  },
+  {
+    "old": "ricardo-ramon-march-2-1865",
+    "new": "ricardo-ramon-march-rosario-central-1975"
+  },
+  {
+    "old": "ricardo-roberto-maletti-4-1865",
+    "new": "ricardo-roberto-maletti-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "ricardo-santiago-mier-segovia-3-1865",
+    "new": "ricardo-santiago-mier-segovia-velez-sarsfield-1975"
+  },
+  {
+    "old": "rito-ramon-fernandez-3-1865",
+    "new": "rito-ramon-fernandez-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "roberto-aldo-salvatierra-3-1865",
+    "new": "roberto-aldo-salvatierra-argentinos-juniors-1975"
+  },
+  {
+    "old": "roberto-alfredo-perfumo-2-1865",
+    "new": "roberto-alfredo-perfumo-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "roberto-arnaldo-barrera-2-1865",
+    "new": "roberto-arnaldo-barrera-club-atletico-independiente-1975"
+  },
+  {
+    "old": "roberto-arnaldo-crosatto-3-1865",
+    "new": "roberto-arnaldo-crosatto-chacarita-juniors-1975"
+  },
+  {
+    "old": "roberto-artemio-gramajo-3-1865",
+    "new": "roberto-artemio-gramajo-club-atletico-huracan-1975"
+  },
+  {
+    "old": "roberto-cecilio-raul-cabral-3-1865",
+    "new": "roberto-cecilio-raul-cabral-rosario-central-1975"
+  },
+  {
+    "old": "roberto-cesar-franco-4-1865",
+    "new": "roberto-cesar-franco-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "roberto-domingo-carozza-2-1865",
+    "new": "roberto-domingo-carozza-club-atletico-atlanta-1975"
+  },
+  {
+    "old": "roberto-domingo-rogel-4-1865",
+    "new": "roberto-domingo-rogel-boca-juniors-1975"
+  },
+  {
+    "old": "roberto-hugo-carril-3-1865",
+    "new": "roberto-hugo-carril-rosario-central-1975"
+  },
+  {
+    "old": "roberto-juan-avanzi-4-1865",
+    "new": "roberto-juan-avanzi-velez-sarsfield-1975"
+  },
+  {
+    "old": "roberto-larroque-2-1865",
+    "new": "roberto-larroque-talleres-cordoba-1975"
+  },
+  {
+    "old": "roberto-lucas-claverino-3-1865",
+    "new": "roberto-lucas-claverino-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "roberto-luis-astudillo-3-1865",
+    "new": "roberto-luis-astudillo-banfield-athletic-club-1975"
+  },
+  {
+    "old": "roberto-mario-esposito-4-1865",
+    "new": "roberto-mario-esposito-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "roberto-mario-esposito-5-1865",
+    "new": "roberto-mario-esposito-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "roberto-mouzo-3-1865",
+    "new": "roberto-mouzo-boca-juniors-1975"
+  },
+  {
+    "old": "roberto-nestor-agueropolis-4-1865",
+    "new": "roberto-nestor-agueropolis-newells-old-boys-1975"
+  },
+  {
+    "old": "roberto-oscar-gonzalo-3-1865",
+    "new": "roberto-oscar-gonzalo-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "roberto-osvaldo-diaz-4-1865",
+    "new": "roberto-osvaldo-diaz-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "roberto-osvaldo-rodriguez-3-1865",
+    "new": "roberto-osvaldo-rodriguez-newells-old-boys-1975"
+  },
+  {
+    "old": "roberto-raul-vicente-3-1865",
+    "new": "roberto-raul-vicente-chacarita-juniors-1975"
+  },
+  {
+    "old": "roberto-roque-del-valle-carrizo-2-1865",
+    "new": "roberto-roque-del-valle-carrizo-cipolletti-1975"
+  },
+  {
+    "old": "roberto-santiago-cerminatto-3-1865",
+    "new": "roberto-santiago-cerminatto-rosario-central-1975"
+  },
+  {
+    "old": "roberto-stawkowy-3-1865",
+    "new": "roberto-stawkowy-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "roberto-telch-4-1865",
+    "new": "roberto-telch-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "rodolfo-alfredo-juarez-2-1865",
+    "new": "rodolfo-alfredo-juarez-club-atletico-temperley-1975"
+  },
+  {
+    "old": "rodolfo-alfredo-juarez-3-1865",
+    "new": "rodolfo-alfredo-juarez-cipolletti-1975"
+  },
+  {
+    "old": "rodolfo-carlos-ingaramo-3-1865",
+    "new": "rodolfo-carlos-ingaramo-newells-old-boys-1975"
+  },
+  {
+    "old": "rodolfo-cesar-rodriguez-3-1865",
+    "new": "rodolfo-cesar-rodriguez-chacarita-juniors-1975"
+  },
+  {
+    "old": "rodolfo-cesar-rodriguez-4-1865",
+    "new": "rodolfo-cesar-rodriguez-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "rodolfo-dominguez-4-1865",
+    "new": "rodolfo-dominguez-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "rodolfo-enrique-zimmermann-4-1865",
+    "new": "rodolfo-enrique-zimmermann-colon-santa-fe-1975"
+  },
+  {
+    "old": "rodolfo-estanislao-caceres-3-1865",
+    "new": "rodolfo-estanislao-caceres-banfield-athletic-club-1975"
+  },
+  {
+    "old": "rodolfo-juan-zuvialde-4-1865",
+    "new": "rodolfo-juan-zuvialde-jorge-newbery-junin-ar-unresolved-1975"
+  },
+  {
+    "old": "rodolfo-luis-perretta-2-1865",
+    "new": "rodolfo-luis-perretta-velez-sarsfield-1975"
+  },
+  {
+    "old": "rodolfo-luis-raffaelli-3-1865",
+    "new": "rodolfo-luis-raffaelli-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "rolando-domingo-niro-4-1865",
+    "new": "rolando-domingo-niro-argentinos-juniors-1975"
+  },
+  {
+    "old": "rolando-figueredo-2-1865",
+    "new": "rolando-figueredo-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "rolando-oviedo-2-1865",
+    "new": "rolando-oviedo-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "roque-alberto-avallay-5-1865",
+    "new": "roque-alberto-avallay-club-atletico-huracan-1975"
+  },
+  {
+    "old": "roque-alberto-maturano-2-1865",
+    "new": "roque-alberto-maturano-all-boys-1975"
+  },
+  {
+    "old": "roque-osvaldo-babino-2-1865",
+    "new": "roque-osvaldo-babino-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ruben-alberto-flores-3-1865",
+    "new": "ruben-alberto-flores-cipolletti-1975"
+  },
+  {
+    "old": "ruben-alberto-lucangioli-4-1865",
+    "new": "ruben-alberto-lucangioli-aldosivi-1975"
+  },
+  {
+    "old": "ruben-alberto-rios-5-1865",
+    "new": "ruben-alberto-rios-club-atletico-huracan-1975"
+  },
+  {
+    "old": "ruben-alberto-schroh-4-1865",
+    "new": "ruben-alberto-schroh-banfield-athletic-club-1975"
+  },
+  {
+    "old": "ruben-alcides-cerdan-3-1865",
+    "new": "ruben-alcides-cerdan-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "ruben-alcides-cicapolli-3-1865",
+    "new": "ruben-alcides-cicapolli-newells-old-boys-1975"
+  },
+  {
+    "old": "ruben-alcides-giordano-4-1865",
+    "new": "ruben-alcides-giordano-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ruben-alcides-giordano-5-1865",
+    "new": "ruben-alcides-giordano-argentinos-juniors-1975"
+  },
+  {
+    "old": "ruben-angel-guibaudo-5-1865",
+    "new": "ruben-angel-guibaudo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ruben-angel-guibaudo-6-1865",
+    "new": "ruben-angel-guibaudo-club-atletico-temperley-1975"
+  },
+  {
+    "old": "ruben-angel-tamagni-3-1865",
+    "new": "ruben-angel-tamagni-club-atletico-temperley-1975"
+  },
+  {
+    "old": "ruben-antonio-sacconi-3-1865",
+    "new": "ruben-antonio-sacconi-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "ruben-baltasar-astigarraga-3-1865",
+    "new": "ruben-baltasar-astigarraga-velez-sarsfield-1975"
+  },
+  {
+    "old": "ruben-dionisio-coletti-4-1865",
+    "new": "ruben-dionisio-coletti-club-atletico-belgrano-1975"
+  },
+  {
+    "old": "ruben-domingo-mitchell-2-1865",
+    "new": "ruben-domingo-mitchell-colon-santa-fe-1975"
+  },
+  {
+    "old": "ruben-flotta-3-1865",
+    "new": "ruben-flotta-banfield-athletic-club-1975"
+  },
+  {
+    "old": "ruben-galvan-3-1865",
+    "new": "ruben-galvan-club-atletico-independiente-1975"
+  },
+  {
+    "old": "ruben-horacio-galletti-4-1865",
+    "new": "ruben-horacio-galletti-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "ruben-jose-sune-4-1865",
+    "new": "ruben-jose-sune-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "ruben-mario-cabrera-3-1865",
+    "new": "ruben-mario-cabrera-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "ruben-norberto-bruno-3-1865",
+    "new": "ruben-norberto-bruno-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "ruben-norberto-rodriguez-3-1865",
+    "new": "ruben-norberto-rodriguez-rosario-central-1975"
+  },
+  {
+    "old": "ruben-omar-brunetti-2-1865",
+    "new": "ruben-omar-brunetti-club-atletico-temperley-1975"
+  },
+  {
+    "old": "ruben-omar-favret-4-1865",
+    "new": "ruben-omar-favret-boca-juniors-1975"
+  },
+  {
+    "old": "ruben-omar-gimenez-2-1865",
+    "new": "ruben-omar-gimenez-chacarita-juniors-1975"
+  },
+  {
+    "old": "ruben-omar-sanchez-3-1865",
+    "new": "ruben-omar-sanchez-boca-juniors-1975"
+  },
+  {
+    "old": "ruben-oscar-di-bastiano-3-1865",
+    "new": "ruben-oscar-di-bastiano-club-atletico-temperley-1975"
+  },
+  {
+    "old": "ruben-oscar-glaria-3-1865",
+    "new": "ruben-oscar-glaria-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "ruben-oscar-glaria-4-1865",
+    "new": "ruben-oscar-glaria-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ruben-oscar-pagnanini-4-1865",
+    "new": "ruben-oscar-pagnanini-estudiantes-la-plata-1975"
+  },
+  {
+    "old": "ruben-oscar-peracca-5-1865",
+    "new": "ruben-oscar-peracca-gimnasia-y-esgrima-la-plata-1975"
+  },
+  {
+    "old": "ruben-ramon-insaurralde-2-1865",
+    "new": "ruben-ramon-insaurralde-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "ruben-ramon-paira-3-1865",
+    "new": "ruben-ramon-paira-velez-sarsfield-1975"
+  },
+  {
+    "old": "ruben-rodolfo-papandrea-3-1865",
+    "new": "ruben-rodolfo-papandrea-ferro-carril-oeste-1975"
+  },
+  {
+    "old": "rubens-castaneda-2-1865",
+    "new": "rubens-castaneda-newells-old-boys-1975"
+  },
+  {
+    "old": "salvador-angel-spadano-4-1865",
+    "new": "salvador-angel-spadano-atletico-de-la-juventud-alianza-san-juan-1975"
+  },
+  {
+    "old": "salvador-aurelio-antonio-pasini-4-1865",
+    "new": "salvador-aurelio-antonio-pasini-chacarita-juniors-1975"
+  },
+  {
+    "old": "salvador-aurelio-antonio-pasini-5-1865",
+    "new": "salvador-aurelio-antonio-pasini-club-atletico-temperley-1975"
+  },
+  {
+    "old": "salvador-giagischia-2-1865",
+    "new": "salvador-giagischia-club-atletico-independiente-1975"
+  },
+  {
+    "old": "samuel-villagra-2-1865",
+    "new": "samuel-villagra-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "santos-ricardo-veliz-4-1865",
+    "new": "santos-ricardo-veliz-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "sebastian-gregorio-astudillo-4-1865",
+    "new": "sebastian-gregorio-astudillo-chacarita-juniors-1975"
+  },
+  {
+    "old": "sebastian-horacio-ovelar-4-1865",
+    "new": "sebastian-horacio-ovelar-argentinos-juniors-1975"
+  },
+  {
+    "old": "sergio-alejandro-paparella-2-1865",
+    "new": "sergio-alejandro-paparella-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "sergio-anibal-spataro-2-1865",
+    "new": "sergio-anibal-spataro-club-atletico-temperley-1975"
+  },
+  {
+    "old": "sergio-apolo-robles-4-1865",
+    "new": "sergio-apolo-robles-newells-old-boys-1975"
+  },
+  {
+    "old": "sergio-bismark-villar-3-1865",
+    "new": "sergio-bismark-villar-san-lorenzo-de-almagro-1975"
+  },
+  {
+    "old": "sergio-elio-angel-fortunato-4-1865",
+    "new": "sergio-elio-angel-fortunato-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "sergio-esteban-gigli-2-1865",
+    "new": "sergio-esteban-gigli-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "sergio-osvaldo-rossell-2-1865",
+    "new": "sergio-osvaldo-rossell-velez-sarsfield-1975"
+  },
+  {
+    "old": "sergio-rene-novoa-3-1865",
+    "new": "sergio-rene-novoa-club-atletico-independiente-1975"
+  },
+  {
+    "old": "silvio-ramon-sotelo-3-1865",
+    "new": "silvio-ramon-sotelo-banfield-athletic-club-1975"
+  },
+  {
+    "old": "sinforiano-uliambre-2-1865",
+    "new": "sinforiano-uliambre-chacarita-juniors-1975"
+  },
+  {
+    "old": "tomas-vicente-rossi-2-1865",
+    "new": "tomas-vicente-rossi-colon-santa-fe-1975"
+  },
+  {
+    "old": "toribio-ramon-adorno-4-1865",
+    "new": "toribio-ramon-adorno-chacarita-juniors-1975"
+  },
+  {
+    "old": "ubaldo-matildo-fillol-5-1865",
+    "new": "ubaldo-matildo-fillol-river-plate-buenos-aires-1975"
+  },
+  {
+    "old": "valentin-horacio-sanchez-3-1865",
+    "new": "valentin-horacio-sanchez-all-boys-1975"
+  },
+  {
+    "old": "vicente-alberto-pernia-4-1865",
+    "new": "vicente-alberto-pernia-boca-juniors-1975"
+  },
+  {
+    "old": "vicente-raul-d-abramo-2-1865",
+    "new": "vicente-raul-d-abramo-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "victor-alfredo-bottaniz-4-1865",
+    "new": "victor-alfredo-bottaniz-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "victor-exequiel-pereyra-3-1865",
+    "new": "victor-exequiel-pereyra-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "victor-h-d-mari-2-1865",
+    "new": "victor-h-d-mari-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "victor-hugo-arroyo-5-1865",
+    "new": "victor-hugo-arroyo-club-atletico-independiente-1975"
+  },
+  {
+    "old": "victor-hugo-d-mari-3-1865",
+    "new": "victor-hugo-d-mari-club-atletico-san-martin-tucuman-1975"
+  },
+  {
+    "old": "victor-hugo-palomba-5-1865",
+    "new": "victor-hugo-palomba-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "victor-jorge-mancinelli-4-1865",
+    "new": "victor-jorge-mancinelli-rosario-central-1975"
+  },
+  {
+    "old": "victor-juan-binello-3-1865",
+    "new": "victor-juan-binello-talleres-cordoba-1975"
+  },
+  {
+    "old": "victor-longo-3-1865",
+    "new": "victor-longo-club-atletico-huracan-1975"
+  },
+  {
+    "old": "victor-rodolfo-marchetti-4-1865",
+    "new": "victor-rodolfo-marchetti-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "victoriano-gerardo-domine-4-1865",
+    "new": "victoriano-gerardo-domine-club-atletico-tucuman-1975"
+  },
+  {
+    "old": "victorio-antonio-panasci-2-1865",
+    "new": "victorio-antonio-panasci-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "victorio-coronel-2-1865",
+    "new": "victorio-coronel-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "victorio-nicolas-cocco-3-1865",
+    "new": "victorio-nicolas-cocco-club-atletico-union-santa-fe-1975"
+  },
+  {
+    "old": "victorio-orlando-ocano-4-1865",
+    "new": "victorio-orlando-ocano-talleres-cordoba-1975"
+  },
+  {
+    "old": "waldino-palacios-3-1865",
+    "new": "waldino-palacios-juventud-antoniana-salta-1975"
+  },
+  {
+    "old": "walter-hernan-martin-2-1865",
+    "new": "walter-hernan-martin-gimnasia-y-esgrima-de-mendoza-1975"
+  },
+  {
+    "old": "walter-horacio-durso-5-1865",
+    "new": "walter-horacio-durso-velez-sarsfield-1975"
+  },
+  {
+    "old": "walter-horacio-durso-6-1865",
+    "new": "walter-horacio-durso-all-boys-1975"
+  },
+  {
+    "old": "walter-mario-trueba-3-1865",
+    "new": "walter-mario-trueba-banfield-athletic-club-1975"
+  },
+  {
+    "old": "walter-mario-trueba-4-1865",
+    "new": "walter-mario-trueba-racing-club-avellaneda-1975"
+  },
+  {
+    "old": "wenceslao-recalde-2-1865",
+    "new": "wenceslao-recalde-bartolome-mitre-posadas-1975"
+  },
+  {
+    "old": "zezinho-1865",
+    "new": "zezinho-all-boys-1975"
+  }
+]

@@ -401,6 +401,12 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** BRIEF-01 (save v20): the signing briefs filed with the clubs' transfer-fees holders (optional; older saves have none) */
+    private List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs = new ArrayList<>();
+    /** SIGN-FIX-04 (save v21): the player's talks with other clubs over a man (bid, agreed fee, terms); older saves have none */
+    private List<com.rndmodgames.futtoboru.data.BidTalk> bidTalks = new ArrayList<>();
+    /** SIGN-FOLLOW (save v22): where the player's Signing view stands on each man (begun, a free man's draft) */
+    private List<com.rndmodgames.futtoboru.data.SigningStepState> signingSteps = new ArrayList<>();
     /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
     /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
@@ -761,6 +767,42 @@ public class SaveGame implements Serializable {
         this.delegateRecords = delegateRecords;
     }
 
+    /** BRIEF-01: the signing briefs, every club's (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.SigningBrief> getSigningBriefs() {
+        if (signingBriefs == null) {
+            signingBriefs = new ArrayList<>();
+        }
+        return signingBriefs;
+    }
+
+    /** SIGN-FIX-04: the player's talks over other clubs' men (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.BidTalk> getBidTalks() {
+        if (bidTalks == null) {
+            bidTalks = new ArrayList<>();
+        }
+        return bidTalks;
+    }
+
+    public void setBidTalks(List<com.rndmodgames.futtoboru.data.BidTalk> bidTalks) {
+        this.bidTalks = bidTalks;
+    }
+
+    /** SIGN-FOLLOW: the Signing views' steps and drafts (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.SigningStepState> getSigningSteps() {
+        if (signingSteps == null) {
+            signingSteps = new ArrayList<>();
+        }
+        return signingSteps;
+    }
+
+    public void setSigningSteps(List<com.rndmodgames.futtoboru.data.SigningStepState> signingSteps) {
+        this.signingSteps = signingSteps;
+    }
+
+    public void setSigningBriefs(List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs) {
+        this.signingBriefs = signingBriefs;
+    }
+
     /** W65-10: the saved squads of AI-only clubs (never null; empty in older saves) */
     public List<com.rndmodgames.futtoboru.data.AiSquad> getAiSquads() {
         if (aiSquads == null) {
@@ -934,6 +976,11 @@ public class SaveGame implements Serializable {
             offers = new ArrayList<>();
         }
         return offers;
+    }
+
+    /** @return CT-02: the registrations, or null when none were ever filed (does not create the list) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Registration> peekRegistrations() {
+        return registrations;
     }
 
     /** @return the R-07 registrations (never null) */
@@ -1157,6 +1204,20 @@ public class SaveGame implements Serializable {
             nationalVacancies = new ArrayList<>();
         }
         return nationalVacancies;
+    }
+
+    /**
+     * NAT-ARG67 (D88): the holding "club" of the sourced capped men who play for no club of the world (optional in
+     * the save; null until a side with sourced caps needs one). It is never in the club list, so no AI loop sees it.
+     */
+    private com.rndmodgames.futtoboru.data.Club cappedHolder;
+
+    public com.rndmodgames.futtoboru.data.Club getCappedHolder() {
+        return cappedHolder;
+    }
+
+    public void setCappedHolder(com.rndmodgames.futtoboru.data.Club cappedHolder) {
+        this.cappedHolder = cappedHolder;
     }
 
     /** @return what the player keeps for his national side (never null, live list; NAT-15) */

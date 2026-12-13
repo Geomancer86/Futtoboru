@@ -39,8 +39,11 @@ public final class PresidentChoiceLetterActions {
             t.add(done).left();
             return t;
         }
-        t.add(button(game, false, "comision_president_stay", letter, refresh));
-        t.add(button(game, true, "comision_president_hand", letter, refresh));
+        float half = UiTheme.size("text.wrap") / 2f;
+        t.add(LetterNotes.choice(button(game, false, "comision_president_stay", letter, refresh),
+                LanguageModLoader.getValue("comision_president_done_stay"), half)).left().top();
+        t.add(LetterNotes.choice(button(game, true, "comision_president_hand", letter, refresh),
+                LanguageModLoader.getValue("comision_president_done_hand"), half)).left().top();
         return t;
     }
 

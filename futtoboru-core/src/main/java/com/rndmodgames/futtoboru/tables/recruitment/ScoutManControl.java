@@ -67,7 +67,8 @@ public final class ScoutManControl {
                 }
             }
         });
-        cell.add(b).left();
+        b.getLabel().setWrap(true); // UXP-24: a long name wraps; the row fits 1280 wide
+        cell.add(b).left().width(UiTheme.size("col.wide"));
         return cell;
     }
 

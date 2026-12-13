@@ -16,7 +16,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * Among rows of the same kind that hold, the one with the latest {@code from} wins. Pure lookups: nothing is drawn, no
  * country or year is named in code (callers pass {@code CountryContext.of(club)} and the season year).
  */
-final class DatedRules {
+public final class DatedRules {
 
     /** One row of the file. */
     private record Row(String group, String key, String country, int from, int to, double value, String confidence) {
@@ -24,7 +24,7 @@ final class DatedRules {
 
     private final List<Row> rows = new ArrayList<>();
 
-    static DatedRules load(String resource) {
+    public static DatedRules load(String resource) {
         DatedRules t = new DatedRules();
         try (InputStream in = DatedRules.class.getClassLoader().getResourceAsStream(resource)) {
             if (in != null) {
@@ -62,7 +62,7 @@ final class DatedRules {
         return best;
     }
 
-    double value(String group, String key, String country, int year, double def) {
+    public double value(String group, String key, String country, int year, double def) {
         Row r = find(group, key, country, year);
         return r != null ? r.value : def;
     }

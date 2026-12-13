@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.era;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDate;
@@ -156,7 +157,7 @@ public final class ClubDissolution {
         m.setPriority(MessagePriority.URGENT);
         m.setSender(club.getName());
         m.setTitle(LanguageModLoader.format("club_rescue_title", club.getName()));
-        m.setPlainTextMessage(LanguageModLoader.format("club_rescue_text", club.getName(),
+        LetterTokens.set(m, LanguageModLoader.format("club_rescue_text", LetterTokens.club(club),
                 BookMoney.text(club, BookMoney.toBooks(club, debt)), BookMoney.text(club, BookMoney.toBooks(club, pounds)),
                 com.rndmodgames.localization.GameFormat.mediumDate(e.effective())));
         m.setActionData(op.club());

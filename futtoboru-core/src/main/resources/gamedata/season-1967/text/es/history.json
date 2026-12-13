@@ -1,5 +1,15 @@
 {
   "club": {
+    "club-deportivo-maipu": {
+      "hook": "El Botellero rojo y blanco de Maipú, Mendoza, fundado en 1927 y en la Primera Nacional desde 2021.",
+      "history": [
+        "Deportivo Maipú se fundó oficialmente el 16 de diciembre de 1927 en Maipú, Mendoza, a partir de clubes locales anteriores, el Sportivo Maipú (1912) y el Pedal Club Maipú. Viste de rojo con una banda blanca y juega en el estadio Omar Higinio Sperdutti, inaugurado el 8 de marzo de 1932.",
+        "Ganó la Liga Mendocina en 1953, 1958, 1985 y 2003, jugó la Primera B Nacional entre 1986 y 1992 y está de vuelta en la segunda categoría desde el ascenso de 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
+      ]
+    },
     "sportivo-barracas": {
       "hook": "Un club de remo convertido en equipo de fútbol cuyo estadio albergó la Copa América de 1921.",
       "history": [

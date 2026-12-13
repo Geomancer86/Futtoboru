@@ -322,7 +322,7 @@ class ScreenSweepTest {
     }
 
     /** the selection a drill-down needs, as the screen that leads to it sets it */
-    private static void prepare(MainMenuManager menu, GameScreenId id, SaveGame game) {
+    static void prepare(MainMenuManager menu, GameScreenId id, SaveGame game) {
         Club club = game.getCurrentClub();
         Competition cup = game.getAllCups().isEmpty() ? null : game.getAllCups().get(0);
         switch (id) {
@@ -528,7 +528,9 @@ class ScreenSweepTest {
                 if (text.contains("???") || NULL_WORD.matcher(text).find()) {
                     add(findings, seen, where + ": (d) label shows \"" + text + "\": " + describe(actor));
                 } else if (!bundleValues.contains(text)
-                        && (KEY_LIKE.matcher(text).matches() || bundle.containsKey(text))) {
+                        && (KEY_LIKE.matcher(text).matches()
+                                // FIX-CALLUP: a word of running prose (a letter wrapped word by word) may spell a key ("selection")
+                                || (bundle.containsKey(text) && !inside(actor, "HorizontalFlowGroup")))) {
                     add(findings, seen, where + ": (d) raw bundle key \"" + text + "\": " + describe(actor));
                 }
             }

@@ -29,6 +29,10 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.era.FormatProposal;
+import com.rndmodgames.futtoboru.engine.era.Meetings;
+import com.rndmodgames.futtoboru.engine.era.OfficeHolders;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -50,6 +54,7 @@ class TestlandSeasonTest {
     private static final long SEED = 1900L;
     private static final String SEASON = "1900";
     private static final String LEAGUE = "testland-league";
+    private static final String AUTHORITY = "testland-fa-body";
     private static final int CLUBS = 4;
     /** a double round robin of four clubs: six matches each */
     private static final int MATCHES_EACH = 2 * (CLUBS - 1);
@@ -137,6 +142,7 @@ class TestlandSeasonTest {
         gap("cup-played", findCompetition(game, "testland-cup") != null && game.getAllClubs().stream()
                 .anyMatch(c -> c.getPlayedMatches().stream()
                         .anyMatch(m -> m.getMatchType() != null && m.getMatchType() == Match.CUP_MATCH)));
+        authority(game);
         gap("currency-is-testlands", home.getCurrency() != null && "TLD".equals(home.getCurrency().code()));
         game.getAllClubs().stream().filter(c -> c.getCountry() == null || !"testland".equals(c.getCountry().getDataId()))
                 .limit(3).forEach(c -> notes.add("outside Testland: " + c.getDataId()));
@@ -145,6 +151,24 @@ class TestlandSeasonTest {
         gap("player-club-is-in-testland", game.getCurrentClub() != null
                 && game.getCurrentClub().getCountry() != null
                 && "testland".equals(game.getCurrentClub().getCountry().getDataId()));
+    }
+
+    /**
+     * ASM-25 (D80): Testland's authority is data only ({@code era/bodies.json}): its president is elected on the bloc
+     * vote and its yearly meeting votes a league format, both seen in the season just played.
+     */
+    private void authority(SaveGame game) {
+        LivingHistoryData.Body body = Meetings.data().body(AUTHORITY);
+        gap("authority-in-world", body != null);
+        if (body == null) {
+            return;
+        }
+        long elections = game.getAllMessages().stream()
+                .filter(m -> m != null && OfficeHolders.MSG_ELECTION.equals(m.getMessageType())).count();
+        long formats = FormatProposal.minutes(game).size();
+        notes.add("authority: " + elections + " election letter(s), format minutes " + FormatProposal.minutes(game));
+        gap("president-elected", elections > 0);
+        gap("format-voted", formats > 0);
     }
 
     private static List<Club> membersOf(SaveGame game, Competition comp) {

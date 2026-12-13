@@ -32,12 +32,43 @@ public class SpanishRegisterTest {
     /** Words that end in -iste/-aste but are not a tu past tense. */
     static final String NOT_PAST = "triste|existe|insiste|persiste|resiste|consiste|asiste|desiste|baste|contraste|engaste|chiste|desgaste|engaste|baste|gaste";
 
-    static final Pattern TU = Pattern.compile("(?iu)(?<![\\p{L}])(tu|tus|te|ti|contigo|puedes|quieres|tienes|eres|estás|sabes|vas|verás|ves|debes|necesitas|conoces|llevas|eliges|contestas|pongas|hagas|elijas|vayas|tengas|puedas|vuestr[oa]s?|vosotros|(?!(?:" + NOT_PAST
+    static final Pattern TU = Pattern.compile("(?iu)(?<![\\p{L}])(tu|tus|te|ti|contigo|puedes|quieres|tienes|eres|estás|sabes|vas|verás|ves|debes|necesitas|conoces|llevas|eliges|contestas|pongas|hagas|elijas|vayas|tengas|puedas|sigues|aceptas|empiezas|dejas|lees|pagas|tendrás|podrás|serás|harás|editas|hablas|buscas|piensas|haces|dices|crees|prefieres|pides|llegas|has(?=\\s+\\p{L}+(?:ado|ido|to|cho|so)\\b)|os|vuestr[oa]s?|vosotros|(?!(?:" + NOT_PAST
             + ")\\b)\\p{L}+(?:aste|iste|steis))(?![\\p{L}])");
 
     static final Pattern TU_IMPERATIVE = Pattern.compile("(?u)(^|[.:;?!¿¡]\\s*)(Elige|Escribe|Fija|Decide|Ofrece|Hazle"
             + "|Escucha|Abre|Pon|Pulsa|Mira|Piensa|Revisa|Considera|Responde|Usa|Haz|Ve|Ten|Cuida|Recuerda|Pregunta"
-            + "|Cambia|Prueba|Compara|Contesta|Busca|Lee|Cierra|Compra|Vuelve|Avanza|Envia|Envía)\\b");
+            + "|Cambia|Prueba|Compara|Contesta|Busca|Lee|Cierra|Compra|Vuelve|Avanza|Envia|Envía"
+            // SP-TU: more tu imperatives (tooltips and help lines) that read like third person; "Dale" and "Ven" bare
+            + "|Olvida|Aprende|Siéntate|Muévete|Ofrécele|Presenta|Baja|Sube|Rellena|Encomienda|Borra|Cancela|Adopta|Contrata|Entrega"
+            + "|Retira|Guarda|Deja|Juega|Alterna|Muestra|Marca|Salta|Devuelve|Pasa|Añade|Ordena|Recorre|Organiza|Entrena|Quita|Sigue"
+            + "|Filtra|Dirige|Deshace|Ponlos|Toma|Paga|Espera|Vende|Firma|Acepta|Rechaza|Confirma|Selecciona|Ajusta|Activa|Desactiva"
+            + "|Pide|Mueve|Ayuda|Publica|Reinicia|Conserva|Combina|Dibuja|Descansa|Calcula|Sal|Ven|Di|Dale|Mantén)\\b");
+
+    /**
+     * Third-person lines the imperative pattern misreads (a man "Juega en", "Pide" a wage, a button that "Muestra"):
+     * reviewed one by one, key by key (SP-TU). A new key lands here only after a native read says it is third person.
+     */
+    static final java.util.Set<String> THIRD_PERSON = loadAllowlist();
+
+    /** The reviewed keys live in src/test/resources/spanish-register-allowlist.txt, one per line. */
+    private static java.util.Set<String> loadAllowlist() {
+        java.util.Set<String> keys = new java.util.HashSet<>();
+        try (java.io.InputStream in = SpanishRegisterTest.class.getClassLoader()
+                .getResourceAsStream("spanish-register-allowlist.txt")) {
+            if (in == null) {
+                throw new IllegalStateException("spanish-register-allowlist.txt missing");
+            }
+            for (String line : new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8).split("\\R")) {
+                String key = line.trim();
+                if (!key.isEmpty() && !key.startsWith("#")) {
+                    keys.add(key);
+                }
+            }
+        } catch (IOException e) {
+            throw new IllegalStateException(e);
+        }
+        return keys;
+    }
 
     /** Dressing-room and player-to-player lines keep tu. */
     static final java.util.Set<String> LABELS = java.util.Set.of("tac_step_toss_captaindecides", "scene_keeper_trial",
@@ -48,7 +79,9 @@ public class SpanishRegisterTest {
             "era.sfl-1946-league-resumes.title");
 
     static boolean exempt(String key) {
-        return LABELS.contains(key) || key.startsWith("voices_") || key.startsWith("voice_");
+        String bare = key.contains("@") ? key.substring(0, key.indexOf('@')) : key;
+        return LABELS.contains(key) || LABELS.contains(bare) || THIRD_PERSON.contains(bare) || key.startsWith("voices_")
+                || key.startsWith("voice_");
     }
 
     /** Keys the Spanish files themselves define: the base bundle plus the language's own fragments, not the en_uk fallback. */
@@ -99,6 +132,13 @@ public class SpanishRegisterTest {
         assertTrue(TU.matcher("Aceptaste sus disculpas").find());
         assertTrue(TU.matcher("Tu carta llegó tarde").find());
         assertTrue(TU_IMPERATIVE.matcher("Detenido. Elige un club").find());
+        assertTrue(TU_IMPERATIVE.matcher("Fija los precios").find());
+        assertTrue(TU_IMPERATIVE.matcher("Detenido. Olvida el reglamento").find());
+        assertTrue(TU_IMPERATIVE.matcher("Muestra solo un tipo de mensaje").find());
+        assertTrue(TU.matcher("Ya has escrito").find());
+        assertTrue(TU.matcher("¿Dónde empiezas?").find());
+        assertTrue(TU.matcher("los clubes que os apoyan").find());
+        assertTrue(!TU_IMPERATIVE.matcher("Fije los precios").find());
         assertTrue(!TU.matcher("Acepte su invitación; triste asunto").find());
         assertTrue(!TU_IMPERATIVE.matcher("Elija un club").find());
     }

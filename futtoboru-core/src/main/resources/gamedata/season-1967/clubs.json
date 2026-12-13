@@ -1,5 +1,95 @@
 [
   {
+    "id": "andes-talleres-mendoza",
+    "name": "Andes Talleres (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Andes_Talleres_Sport_Club",
+      "https://www.rsssf.org/tablesa/argint83.html"
+    ],
+    "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83). Town: Godoy Cruz, Mendoza. Es Wikipedia club article \"Andes Talleres Sport Club\": founded 9 Jul 1933. The article places the club in Godoy Cruz (Greater Mendoza); RSSSF brackets Mendoza.",
+    "fullName": "Andes Talleres Sport Club",
+    "founded": 1933
+  },
+  {
+    "id": "atletico-argentino-mendoza",
+    "name": "Atlético Argentino (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_(Mendoza)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+      "https://www.rsssf.org/tablesa/argint76.html"
+    ],
+    "notes": "RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1976). Town: San José (Guaymallén), Mendoza. Founded 10 Jan 1924 (es Wikipedia club article). Celeste and white; ground Mauricio Serra; Liga Mendocina. Printed 'Atletico Argentino (Mendoza)'; the locality is San José, Guaymallén.",
+    "fullName": "Club Atlético Argentino",
+    "founded": 1924
+  },
+  {
+    "id": "boca-juniors-mendoza",
+    "name": "Boca Juniors (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza1967.html"
+    ],
+    "notes": "ARG67-21 (D85): printed 'Boca Juniors' in the Liga Mendocina 1967 final table (https://rsssf.org/tablesa/arg-mendoza1967.html; research id boca-juniors-mendoza-ar-unresolved, RB3-ARG-REG67B, one read: unverified). Province Mendoza; town, founding, colours and ground not printed. Research note: Printed \"Boca Juniors\" in the Liga Mendocina 1967-68 tables (relegated 1968); town not printed, province from the league. Not matched to a staged Boca Juniors."
+  },
+  {
+    "id": "club-deportivo-maipu",
+    "name": "Deportivo Maipú",
+    "fullName": "Club Deportivo Maipú",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
+    ],
+    "notes": "R-357: es Wikipedia: Maipú, Mendoza; founded officially 16 December 1927 (active since 1926; founding place and founders not printed); predecessors Sportivo Maipú (1912) and Pedal Club Maipú; red shirt with a white band; Botellero, Cruzado. Ground Estadio Omar Higinio Sperdutti, capacity 9,260, opened 8 March 1932. Liga Mendocina 1953, 1958, 1985, 2003; Primera B Nacional 1986-92; Federal A from 2007-08; Primera Nacional from 2021 (promoted 2020). First 100,000 of 137,584 characters read.",
+    "founded": 1927
+  },
+  {
+    "id": "gutierrez-sport-club-mendoza",
+    "name": "Gutiérrez Sport Club (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Guti%C3%A9rrez_Sport_Club",
+      "https://www.rsssf.org/tablesa/arg2-89.html"
+    ],
+    "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: General Gutiérrez, Maipú, Mendoza. Es Wikipedia club article \"Gutiérrez Sport Club\": founded 17 Jun 1923. Taken because the lead names the same town/league as the printed form.",
+    "fullName": "Gutiérrez Sport Club",
+    "founded": 1923
+  },
+  {
+    "id": "huracan-las-heras-mendoza",
+    "name": "Huracán Las Heras (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_Las_Heras",
+      "https://www.rsssf.org/tablesa/arg85.html",
+      "https://www.rsssf.org/tablesa/argint85.html",
+      "https://www.rsssf.org/tablesa/argint86.html"
+    ],
+    "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Las Heras, Mendoza. Es Wikipedia club article \"Club Atlético Huracán Las Heras\": founded 24 Dec 1939. Taken because the lead names the same town/league as the printed form.",
+    "fullName": "Club Atlético Huracán Las Heras",
+    "founded": 1939
+  },
+  {
+    "id": "lujan-sport-club-mendoza",
+    "name": "Luján Sport Club",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luj%C3%A1n_Sport_Club",
+      "https://www.rsssf.org/tablesa/argint86.html"
+    ],
+    "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Luján de Cuyo, Mendoza. Es Wikipedia club article \"Luján Sport Club\": founded 15 Jul 1922. Taken because the lead names the same town/league as the printed form.",
+    "fullName": "Luján Sport Club",
+    "founded": 1922
+  },
+  {
     "id": "sportivo-barracas",
     "name": "Sportivo Barracas",
     "fullName": "Club Sportivo Barracas",

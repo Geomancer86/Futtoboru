@@ -60,6 +60,7 @@ import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.system.newgame.RegenShare;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
+import com.rndmodgames.futtoboru.engine.club.StartClubWords;
 import com.rndmodgames.futtoboru.system.newgame.StartProgress;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -252,10 +253,21 @@ public class NewCareerScreen implements Screen {
 
     // ------------------------------------------------------------------ choices
 
-    /** FIX-LOADING: the tests' frames: runs a loading overlay on the stage (a season card's rebuild) to its end */
+    /**
+     * FIX-LOADING: the tests' frames: polls the held loading view (a season card's rebuild, LOAD-H3) until the world is
+     * built and this screen is back
+     */
     void finishLoading() {
-        for (int guard = 0; guard < 10_000 && stage.getRoot().findActor(LoadingOverlay.NAME) != null; guard++) {
-            stage.act(1 / 60f);
+        long deadline = System.nanoTime() + 600_000_000_000L;
+        while (game.pollHeld() && System.nanoTime() < deadline) {
+            if (game.isScreenHeld()) {
+                try {
+                    Thread.sleep(1); // a build step runs on its own thread
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    return;
+                }
+            }
         }
     }
 
@@ -269,7 +281,8 @@ public class NewCareerScreen implements Screen {
             after.run();
             return;
         }
-        LoadingOverlay.run(stage, skin, "load_building_world", builder.useSeasonSteps(season), () -> {
+        // LOAD-H3: the build off the render thread, this screen held (not drawn, no input) until it is done
+        LoadingOverlay.runHeld(game, stage.getBatch(), "load_building_world", builder.useSeasonSteps(season, true), () -> {
             pickSeason(season);
             after.run();
         });
@@ -419,7 +432,7 @@ public class NewCareerScreen implements Screen {
         footerError.setEllipsis(true);
         TextButton backButton = new VisTextButton(text("back"));
         backButton.addListener(changed(this::back));
-        String nextKey = step == START ? "newcareer_start" : "next";
+        String nextKey = step == START ? "uxp21_start_career" : "next";
         TextButton nextButton = skin.primary(new VisTextButton(LanguageModLoader.getValue(nextKey)));
         nextButton.addListener(changed(this::next));
 
@@ -504,6 +517,13 @@ public class NewCareerScreen implements Screen {
                 name.setName("season-name");
                 name.setWrap(true);
                 line.add(name).growX().left().minWidth(WrapLabel.narrowest()).row();
+                String pitch = pitchOf(option.season());
+                if (!pitch.isEmpty()) { // UXP-21: what this start is like and what the secretary does there
+                    Label pitchLabel = new WrapLabel(pitch, skin.smallTextStyle);
+                    pitchLabel.setName("season-pitch");
+                    pitchLabel.setWrap(true);
+                    line.add(pitchLabel).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                }
                 Label sub = new WrapLabel(rowLine(option), skin.smallDimStyle);
                 sub.setName("season-row-line");
                 sub.setWrap(true); // the League / Starts line wraps inside its card
@@ -531,6 +551,43 @@ public class NewCareerScreen implements Screen {
             names.add(nameOf(c));
         }
         return String.join(", ", names);
+    }
+
+    /** UXP-21: the two-line pitch of a start, from the language data by the season's id ("" when none is written) */
+    static String pitchOf(Season season) {
+        if (season == null || season.getDataId() == null) {
+            return "";
+        }
+        String key = "uxp21_pitch_" + season.getDataId().replaceAll("[^A-Za-z0-9]", "_");
+        return LanguageModLoader.hasValue(key) ? LanguageModLoader.getValue(key) : "";
+    }
+
+    /** UXP-21: the line under the summary that sums up the pick, the why of "Start the career" */
+    String startWhy() {
+        if (choices.manager() == null) {
+            return text("uxp21_why_manager");
+        }
+        if (unattached) {
+            return text("uxp21_why_unattached");
+        }
+        if (NewCareerBuilder.hasClub(choices.profession()) && choices.club() == null) {
+            return text("uxp21_why_pick");
+        }
+        if (choices.club() == null) {
+            return text("uxp21_why_world");
+        }
+        StartDate dial = startPicked ? choices.startDate() : builder.defaultStart(choices.season());
+        java.time.LocalDateTime day = choices.season() != null && choices.season().getStartDate() != null
+                ? dial.target(choices.season().getStartDate(),
+                        choices.startingCountry() != null ? choices.startingCountry().getDataId() : null)
+                : null;
+        com.rndmodgames.futtoboru.engine.club.StartPost.Card post = builder.startPost(choices);
+        String role = post != null ? post.title()
+                : choices.profession() != null ? backgroundName(choices.profession()) : "";
+        StartClubWords.Card words = StartClubWords.of(choices.club(), startPeers.isEmpty()
+                ? List.of(choices.club()) : startPeers);
+        return LanguageModLoader.format("uxp21_why_start", role, choices.club().getName(),
+                day != null ? GameFormat.longDate(day) : "", words.expectsWord());
     }
 
     /** FIX-SEASON-YEARS: the row's one short line, league shape and start date */
@@ -1236,8 +1293,11 @@ public class NewCareerScreen implements Screen {
 
     /** W-01: the why line of the world setting; Living History and Sandbox say their rules arrive as today */
     private String worldModeWhyText() {
-        String why = text(choices.worldMode().whyKey());
         String sub = choices.worldMode().subtitleKey();
+        if (choices.worldMode() == WorldMode.SANDBOX) { // UXP-25: the pitch of a sandbox, like the pitch of a start
+            return text(sub) + ". " + text("uxp25_pitch_sandbox");
+        }
+        String why = text(choices.worldMode().whyKey());
         return sub == null ? why : text(sub) + ". " + why;
     }
 
@@ -1952,6 +2012,7 @@ public class NewCareerScreen implements Screen {
 
         content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();
         List<Club> clubs = builder.clubsFor(choices);
+        startPeers = clubs;
         // LD-05 (D73): a level the chosen world makes AI only offers no club; say why where the clubs would be
         List<String> hidden = NewCareerBuilder.hasClub(choices.profession()) ? builder.hiddenWhy(choices) : List.of();
         for (String why : hidden) {
@@ -2028,6 +2089,9 @@ public class NewCareerScreen implements Screen {
         }
     }
 
+    /** UXP-21: the clubs the start step offers, the yardstick of each card's standing, ground and money words */
+    private List<Club> startPeers = new ArrayList<>();
+
     /** one club card of the start step (the pick, its badge and name, the Alliance tag where it applies) */
     private Button clubCard(final Club club, float badgeSize, java.time.LocalDate startDay, FoundingRule rule) {
         Button card = card(club, () -> {
@@ -2048,6 +2112,13 @@ public class NewCareerScreen implements Screen {
         Label name = new WrapLabel(club.getName(), skin.smallTextStyle);
         name.setWrap(true);
         card.add(name).growX().left().minWidth(UiTheme.space("none"));
+        // UXP-21: standing, ground and money as words with stars, and what the board expects (no hidden numbers)
+        StartClubWords.Card words = StartClubWords.of(club, startPeers);
+        card.row();
+        Label judged = new WrapLabel(words.line() + "\n" + words.expectsLine(), skin.smallDimStyle);
+        judged.setName("club-words");
+        judged.setWrap(true);
+        card.add(judged).colspan(2).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs"));
         if (CombinationClubs.isCombinationClub(club.getDataId(), startDay, rule)) {
             // ALL-01f2: a club the Alliance will ask in 1889: tag and why line
             card.row();
@@ -2354,6 +2425,12 @@ public class NewCareerScreen implements Screen {
             route.setName("start-route-line");
             route.setWrap(true);
             summary.add(route).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
+        }
+        if (started) {
+            Label why = new WrapLabel(startWhy(), skin.smallAccentStyle);
+            why.setName("uxp21-start-why");
+            why.setWrap(true);
+            summary.add(why).colspan(2).growX().minWidth(UiTheme.space("none")).left().padTop(UiTheme.space("sm")).row();
         }
         skin.shell(summary);
     }

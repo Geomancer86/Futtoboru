@@ -248,7 +248,7 @@ public class GameData {
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
         ENUMS.put("rule_kind", new TreeSet<>(Arrays.asList("registration", "residence", "second-registration-consent",
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
-        ENUMS.put("rule_body", new TreeSet<>(Arrays.asList("fa", "fa-council", "football-league", "sfa")));
+        ENUMS.put("rule_body", new TreeSet<>(Arrays.asList("fa", "fa-council", "football-league", "sfa", "aafl")));
         ENUMS.put("applies_to", new TreeSet<>(Arrays.asList("professional", "amateur", "all")));
         ENUMS.put("wage_type", new TreeSet<>(Arrays.asList("example", "band", "cap")));
         ENUMS.put("standing", new TreeSet<>(Arrays.asList("leading", "middling", "small", "any")));
@@ -289,6 +289,9 @@ public class GameData {
             depths.add(d.id());
         }
         ENUMS.put("league_depth", depths);
+        // ARG67-23: a league mini-tournament's waiting champion and format (MiniTournament)
+        ENUMS.put("mini_champion", new TreeSet<>(Arrays.asList("previous", "current")));
+        ENUMS.put("mini_format", new TreeSet<>(Arrays.asList("knockout", "roundRobin")));
         ENUMS.put("detail_scope", new TreeSet<>(Arrays.asList("start", "T1", "T2", "T3", "T4")));
         ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
         // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
@@ -360,6 +363,8 @@ public class GameData {
                 "poachPointerFrom", "date",
                 // ENG65-POOLS (D80): a country with no name pool of its own whose men take another's (CandidatePools)
                 "namesFrom", "ref:country",
+                // FIX-1211a (D80): whose registration rules its clubs read for a kind it has none of (RecruitmentData)
+                "registrationRulesFrom", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
@@ -430,7 +435,13 @@ public class GameData {
                 // C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
                 "depth", "list:depth_block",
                 // ARG67-19: an edition never finished (the 1970 Copa Argentina): season, stage, dated note
-                "abandoned", "list:cup_abandoned");
+                "abandoned", "list:cup_abandoned",
+                // ARG67-23: a league's dated mini-tournament (the Torneo de los 4), read by MiniTournament
+                "miniTournaments", "list:mini_tournament");
+        spec("mini_tournament", "from", "seasonkey!", "until", "seasonkey", "league", "ref:competition!",
+                "afterRound", "int!", "places", "int!", "champion", "enum:mini_champion!", "format", "enum:mini_format!",
+                "finalLegs", "int!", "finalReplays", "int", "holder", "ref:club", "sources", "strs", "confidence", "enum:data_confidence",
+                "notes", "str");
         spec("cup_abandoned", "season", "int!", "after", "str!", "note", "str!", "sources", "strs!",
                 "confidence", "enum:confidence");
         spec("depth_block", "from", "seasonkey!", "until", "seasonkey", "depth", "enum:league_depth!",
@@ -537,7 +548,9 @@ public class GameData {
                 // ARG67-03: which season of the league feeds the entry
                 "season", "enum:qualification_season",
                 // ARG67-12: a PLAYOFF edge's tie rule and venue rule
-                "tieRule", "enum:qualification_tie_rule", "venue", "enum:qualification_venue");
+                "tieRule", "enum:qualification_tie_rule", "venue", "enum:qualification_venue",
+                // ARG67-24: the language key of the edge's history line (a club's real route that year)
+                "story", "str", "storyClubs", "refs:club");
         // CONT-06: a city's clubs are soft refs (a club only a later pack holds, as a founder in a core-only tree)
         spec("qualification_city", "id", "str!", "name", "str", "clubs", "refs?:club!", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
@@ -584,7 +597,11 @@ public class GameData {
                 "estimates", "strs",
                 // GRD-01 (D61 F4): a ground through time (docs/DATA_MODEL.md); all optional
                 "capacityHistory", "list:ground_capacity", "works", "list:ground_work", "recordGate", "obj:ground_record",
-                "closed", "obj:ground_closed", "floodlights", "obj:ground_floodlights");
+                "closed", "obj:ground_closed", "floodlights", "obj:ground_floodlights",
+                // ENGREV-13/21: who owned the ground and what it cost, by season (at that date's money)
+                "tenureHistory", "list:ground_tenure");
+        spec("ground_tenure", "from", "int!", "owned", "bool", "annualRent", "num", "value", "num", "landValue", "num",
+                "confidence", "enum:data_confidence!", "sources", "strs", "notes", "str");
         spec("ground_capacity", "from", "int!", "capacity", "int!", "confidence", "enum:data_confidence!", "sources",
                 "strs", "notes", "str");
         spec("ground_work", "date", "date!", "kind", "str", "name", "str", "places", "int", "confidence",
@@ -697,7 +714,8 @@ public class GameData {
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
-        spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
+        // FIX-1211a (D80): the country whose clubs the rule binds
+        spec("rule", "id", "str!", "rule", "enum:rule_kind!", "country", "ref:country!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",
                 "pence", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("wage", "id", "str!", "type", "enum:wage_type!", "from", "date!", "until", "date", "standing",
@@ -837,6 +855,9 @@ public class GameData {
         // SUCC-01 (D83): one succession / family rule number by country and from-year (placeholder, D30)
         spec("succession_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
                 "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ENGREV-21b (D80, D30): the board's aims by country and from-year, the shape of a succession rule
+        spec("aims_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
+                "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ASM-03 (D89): a bloc rule (a club falls in the bloc when every row of that bloc holds) or a non-voting stakeholder
         spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
                 "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
@@ -893,7 +914,16 @@ public class GameData {
                 // NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; open, qualifyingOpen = MM-DD)
                 "editionsFrom", "int", "editionsUntil", "int", "cycleYears", "int", "open", "str",
                 "matchdayGapDays", "int", "qualifyingOpen", "str", "qualifyingYearsBefore", "int",
-                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str");
+                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str",
+                // NAT-FMT: a second group stage, the best third-placed sides and the knock-out bracket
+                "secondGroups", "list:tournament_second_group", "bestThirds", "int",
+                "bracket", "list:tournament_bracket",
+                // NAT-FMT-COPA: fixed first-stage groups, home-and-away groups and the gaps between days
+                "firstGroups", "list:tournament_slot_group", "legs", "int", "groupGapDays", "int", "stageGapDays", "int",
+                "group2GapDays", "int", "legGapDays", "int", "playoffGapDays", "int", "closesOnPlayoff", "bool");
+        spec("tournament_second_group", "slots", "strs!", "venue", "str");
+        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!", "legs", "int",
+                "decide", "strs", "playoffVenue", "str", "dayOffset", "int", "venue", "str"); // NAT-FMT-COPA
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",
@@ -907,7 +937,7 @@ public class GameData {
                 "notes", "str");
         spec("edition_group", "group", "str!", "teams", "refs:country!");
         // NAT-02 (2.3): the dated slots in which a body may play friendlies or tour
-        spec("national_window", "id", "str!", "body", "str!", "from", "date!", "until", "date",
+        spec("national_window", "id", "str!", "body", "str", "confederation", "str", "from", "date!", "until", "date",
                 "kind", "enum:window_kind!", "months", "nums", "dates", "strs", "assembleDays", "int!",
                 "releaseDays", "int!", "maxMatches", "int", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
@@ -937,9 +967,19 @@ public class GameData {
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        spec("national_side", "id", "str!", "country", "ref:country!", "from", "date", "tier", "int!", "strength", "num!",
+        // NAT-D-CONF: a side's confederation by date (`until` exclusive); none on a day = no default windows then
+        spec("confederation_membership", "id", "str!", "from", "date", "until", "date", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_side", "id", "str!", "country", "ref:country!", "confederations", "list:confederation_membership!", "from", "date", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "nameHistory", "list:competition_name",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // NAT-ARG67 (D88): a man the sourced line-ups printed (his pool span) and a printed line-up (history only, D17)
+        spec("national_capped", "id", "str!", "country", "ref:country!", "person", "ref:person!", "link", "str",
+                "club", "str", "from", "date!", "until", "date!", "caps", "int!", "firstCap", "date!", "lastCap", "date!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_lineup", "id", "str!", "country", "ref:country!", "date", "date!", "opponent", "str!",
+                "competition", "str!", "venue", "str", "xi", "strs!", "subs", "strs",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)
@@ -1089,6 +1129,7 @@ public class GameData {
         PACK_FILES.put("health/treatments.json", new String[] { "treatment_option", null });
         PACK_FILES.put("career/difficulty.json", new String[] { "difficulty_mod", null });
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
+        PACK_FILES.put("committee/aims.json", new String[] { "aims_rule", null });
         PACK_FILES.put("career/succession.json", new String[] { "succession_rule", null });
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
         PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
@@ -1108,6 +1149,8 @@ public class GameData {
         PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
         PACK_FILES.put("internationals/selection.json", new String[] { "national_selection", null });
         PACK_FILES.put("internationals/sides.json", new String[] { "national_side", null });
+        PACK_FILES.put("internationals/capped.json", new String[] { "national_capped", null }); // NAT-ARG67
+        PACK_FILES.put("internationals/lineups.json", new String[] { "national_lineup", null });
         PACK_FILES.put("internationals/editions.json", new String[] { "tournament_edition", null }); // NAT-02
         PACK_FILES.put("internationals/windows.json", new String[] { "national_window", null });
         PACK_FILES.put("internationals/posts.json", new String[] { "national_posts", null });
@@ -3061,6 +3104,7 @@ public class GameData {
         case "ground_record":
         case "ground_closed":
         case "ground_floodlights":
+        case "ground_tenure":
             checkGroundFact(v, specName, where);
             break;
         case "ground":
@@ -3574,6 +3618,7 @@ public class GameData {
         case "difficulty_mod":
         case "language_use":
         case "succession_rule":
+        case "aims_rule":
         case "career_background":
         case "charity_tuning":
         case "travel_tuning":
@@ -3642,6 +3687,9 @@ public class GameData {
             return;
         case "national_window":
             checkSourced(v, where);
+            if (v.has("body") == v.has("confederation")) {
+                report.error(where, "give `body` or `confederation` (a default window), one of them");
+            }
             if (v.has("until") && v.getString("until", "").compareTo(v.getString("from", "")) <= 0) {
                 report.error(where, "`until` is not after `from`");
             }
@@ -3724,6 +3772,10 @@ public class GameData {
             if (v.has("until") && v.getString("until", "").compareTo(v.getString("from", "")) <= 0) {
                 report.error(where, "`until` is not after `from`");
             }
+            return;
+        case "national_capped":
+        case "national_lineup":
+            checkSourced(v, where);
             return;
         case "national_side":
             checkSourced(v, where);

@@ -153,7 +153,7 @@ public final class InboxBudget {
             folded++;
         }
         if (digest != null) {
-            digest.setPlainTextMessage(digestBody(game, digest));
+            LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
             digest.setIsRead(false); // new names on it: it comes back to the top of the tray
         }
         return folded;
@@ -168,7 +168,7 @@ public final class InboxBudget {
         m.setFoldedInto(digest.getId());
         m.setIsFiled(true);
         m.setIsRead(true);
-        digest.setPlainTextMessage(digestBody(game, digest));
+        LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
     }
 
@@ -215,7 +215,7 @@ public final class InboxBudget {
             LocalDate from = weekStart(digest.getMessageTime().toLocalDate());
             for (com.rndmodgames.futtoboru.data.ReserveResult r
                     : com.rndmodgames.futtoboru.engine.team.SecondEleven.resultsBetween(club, from, from.plusDays(6))) {
-                body.append('\n').append(reserveLine(game, r));
+                body.append('\n').append(reserveLineMarked(game, r));
             }
         }
         body.append(pushingLines(game, digest));
@@ -236,7 +236,7 @@ public final class InboxBudget {
         if (!men.isEmpty()) {
             out.append("\n\n").append(LanguageModLoader.getValue("push_intro"));
             for (PushingForPlace.Push p : men) {
-                out.append('\n').append(PushingForPlace.line(p));
+                out.append('\n').append(PushingForPlace.lineMarked(p));
             }
         }
         return out.toString();
@@ -257,19 +257,24 @@ public final class InboxBudget {
         }
         digest.setIsPushing(true);
         digest.setActionScreen(GameScreenId.MAIN_SQUAD);
-        digest.setPlainTextMessage(digestBody(game, digest));
+        LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
         return digest;
     }
 
     /** RES-01: "Second eleven, Sat 6 Oct: 3-1 at home to Bolton Wanderers' reserves" */
     public static String reserveLine(SaveGame game, com.rndmodgames.futtoboru.data.ReserveResult r) {
+        return LetterTokens.strip(reserveLineMarked(game, r));
+    }
+
+    /** LINK-ALL-03: the same line with the opponent's club marked for the letter */
+    public static String reserveLineMarked(SaveGame game, com.rndmodgames.futtoboru.data.ReserveResult r) {
         Club other = game.getClubById(r.getOpponentId());
         String name = r.getOpponentName() != null ? r.getOpponentName()
                 : other != null && other.getName() != null ? other.getName() : "";
         return LanguageModLoader.format(r.isHome() ? "second_xi_digest_home" : "second_xi_digest_away",
                 GameFormat.mediumDate(r.getDate()), r.getGoalsFor(), r.getGoalsAgainst(),
-                name);
+                LetterTokens.club(other, name));
     }
 
     /**
@@ -281,7 +286,7 @@ public final class InboxBudget {
             return null;
         }
         Message digest = digestOf(game, weekStart(today), today);
-        digest.setPlainTextMessage(digestBody(game, digest));
+        LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
         return digest;
     }
@@ -337,10 +342,9 @@ public final class InboxBudget {
         Person trainer = StaffRoles.trainerOf(game, club);
         String body;
         if (trainer != null && Math.floorMod(week, 2L) == 0) {
-            body = LanguageModLoader.format(QUIET_TRAINER[variant], nameOf(trainer));
+            body = LanguageModLoader.format(QUIET_TRAINER[variant], LetterTokens.person(trainer, nameOf(trainer)));
         } else {
-            body = LanguageModLoader.format(QUIET_COMMITTEE[variant], club.getName() != null ? club.getName()
-                    : "");
+            body = LanguageModLoader.format(QUIET_COMMITTEE[variant], LetterTokens.club(club));
         }
         Message quiet = new Message();
         quiet.setId(game.nextLetterId());
@@ -348,7 +352,7 @@ public final class InboxBudget {
         quiet.setMessageType(MSG_QUIET);
         quiet.setPriority(MessagePriority.LOW);
         quiet.setTitle(LanguageModLoader.getValue("inbox_quiet_title"));
-        quiet.setPlainTextMessage(body);
+        LetterTokens.set(quiet, body);
         quiet.setMessageTime(today.atTime(9, 0));
         quiet.setIsRead(false);
         quiet.setIsDeleted(false);

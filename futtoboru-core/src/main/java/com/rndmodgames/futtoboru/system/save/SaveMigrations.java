@@ -72,6 +72,18 @@ public final class SaveMigrations {
         // ASM-22 (D89): v17 -> v18 adds the optional exposure ledger to game.politics (temptations, exposure,
         // exposureDue, exposed, advisorMoods); an older save holds none, so its president starts with a clean ledger
         STEPS.put(17, UnaryOperator.identity());
+        // NAT-ARG67 (D88): v18 -> v19 adds the optional game.cappedHolder (the holding club of the sourced capped men);
+        // an older save holds none and the holder is made lazily the first day a side's sourced pool needs it
+        STEPS.put(18, UnaryOperator.identity());
+        // BRIEF-01: v19 -> v20 adds the optional game.signingBriefs (the signing briefs filed with a club's fee holder);
+        // an older save holds none
+        STEPS.put(19, UnaryOperator.identity());
+        // SIGN-FIX-04: v20 -> v21 adds the optional game.bidTalks (bid forms and agreed fees awaiting terms, once
+        // static memory); an older save holds none and its forms open fresh
+        STEPS.put(20, UnaryOperator.identity());
+        // SIGN-FOLLOW: v21 -> v22 adds the optional game.signingSteps (the Signing views' steps and drafts, once static
+        // memory); an older save holds none and its views open at the Target step
+        STEPS.put(21, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

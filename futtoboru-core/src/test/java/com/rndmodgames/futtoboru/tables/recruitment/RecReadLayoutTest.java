@@ -151,6 +151,11 @@ class RecReadLayoutTest extends ScreenHarness {
                 place(stage, size, screen);
                 press(buttonLabelled(screen, LanguageModLoader.getValue("signing_offer")));
                 settle(stage);
+                TextButton begin = screen.findActor(SigningView.BEGIN); // SIGN-UX-01: the view opens at its Target step
+                if (begin != null && !begin.isDisabled()) {
+                    press(begin);
+                    settle(stage);
+                }
                 TextButton pro = buttonLabelled(screen, LanguageModLoader.getValue("signing_kind_professional"));
                 assertNotNull(pro, "the form opens with its kinds");
                 press(pro);

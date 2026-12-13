@@ -387,5 +387,155 @@
       "travelNear": 80,
       "travelFar": 300
     }
+  },
+  {
+    "id": "posts-cbd-1914",
+    "body": "cbd",
+    "from": "1914-09-20",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88, D30): placeholder national job copied from the FAI shape, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no Uruguayan currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-cbd-1950",
+    "body": "cbd",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88, D30): placeholder national job copied from the FAI shape, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no Uruguayan currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-auf-1900",
+    "body": "auf",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88, D30): placeholder national job copied from the FAI shape, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no Uruguayan currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-auf-1950",
+    "body": "auf",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88, D30): placeholder national job copied from the FAI shape, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no Uruguayan currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
   }
 ]

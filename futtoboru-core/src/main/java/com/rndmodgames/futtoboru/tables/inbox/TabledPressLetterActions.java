@@ -9,6 +9,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CommitteeMotion;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.engine.messages.PressRelations;
 import com.rndmodgames.futtoboru.data.PressBook;
 import com.rndmodgames.futtoboru.engine.committee.TabledMotions;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -73,7 +74,12 @@ public final class TabledPressLetterActions {
                     }
                 }
             });
-            t.add(b);
+            t.add(LetterNotes.choice(b, LanguageModLoader.getValue(switch (s) {
+                case SUPPORT -> "uxp15b_tabled_support";
+                case OPPOSE -> "uxp15b_tabled_oppose";
+                default -> "uxp15b_tabled_amend";
+            })))
+                    .left().row(); // three buttons stack
         }
         return t;
     }
@@ -118,11 +124,16 @@ public final class TabledPressLetterActions {
                     }
                 }
             });
-            t.add(b).left();
-            t.row();
-            if (why != null) {
-                t.add(new WrapLabel(LanguageModLoader.getValue(why))).left().row();
+            String note = LanguageModLoader.getValue(switch (statement) {
+                case PressRelations.PROMISE_BETTER -> "uxp15b_press_promise_better";
+                case PressRelations.LEAK_RUMOUR -> "uxp15b_press_leak_rumour";
+                case PressRelations.NO_COMMENT -> "uxp15b_press_no_comment";
+                default -> "uxp15b_press_letter_editor";
+            });
+            if (why != null) { // the reason it cannot be done now replaces what it would do
+                note = LanguageModLoader.getValue(why);
             }
+            t.add(LetterNotes.choice(b, note)).left().row();
         }
         return t;
     }

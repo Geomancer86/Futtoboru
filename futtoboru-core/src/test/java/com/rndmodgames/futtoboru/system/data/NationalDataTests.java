@@ -55,11 +55,11 @@ class NationalDataTests {
         GameData data = shipped();
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(20, n.competitions().size());
+        assertEquals(25, n.competitions().size());
         assertEquals(16, n.competition("world-cup-1966").sides());
         assertEquals(4, n.competition("world-cup-1966").groups());
         assertEquals(8, n.competition("european-nations-cup-1968").groups());
-        assertEquals(28, n.sides().size()); // NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
+        assertEquals(33, n.sides().size()); // NAT-FMT-COPA: + Bolivia, Colombia, Ecuador, Paraguay, Venezuela; NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
         assertEquals(1, n.side("england").tier());
         assertEquals(3, n.side("uruguay").tier());
         assertEquals(3, n.side("brazil").tier());
@@ -70,7 +70,7 @@ class NationalDataTests {
     void homeChampionshipIsStillRead() {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
-        assertEquals(125, fixtures.size()); // 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 (NAT-D-ROI)
+        assertEquals(135, fixtures.size()); // 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
         assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 
@@ -85,7 +85,7 @@ class NationalDataTests {
         assertFalse(n.selection("scotland", LocalDate.of(1890, 1, 1)).picksAbroad());
         assertEquals("selection-scotland-1954", n.selection("scotland", LocalDate.of(1954, 1, 1)).id());
         assertNull(n.selection("england", LocalDate.of(1880, 1, 1)), "before the first row");
-        assertNull(n.selection("brazil", LocalDate.of(1966, 1, 1)), "no row: the caller's default");
+        assertNull(n.selection("chile", LocalDate.of(1966, 1, 1)), "no row: the caller's default");
     }
 
     @Test

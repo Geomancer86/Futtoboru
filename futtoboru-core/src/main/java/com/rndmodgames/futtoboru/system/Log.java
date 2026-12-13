@@ -98,6 +98,21 @@ public final class Log {
         }
     }
 
+    /**
+     * LOAD-H2: true when the per-item lines ({@link #each}) are written: {@code -Dfuttoboru.log.each=true}. Off by
+     * default: a build generates tens of thousands of men, one line each filled the log between splash and save load.
+     */
+    public static boolean eachEnabled() {
+        return Boolean.getBoolean("futtoboru.log.each");
+    }
+
+    /** LOAD-H2: a DEBUG line about one generated item (a man, a contract): only with {@link #eachEnabled()} */
+    public static void each(String category, String tag, java.util.function.Supplier<String> message) {
+        if (eachEnabled()) {
+            debug(category, tag, message.get());
+        }
+    }
+
     // ---- warn ----
 
     public static void warn(String category, String message) {

@@ -185,7 +185,7 @@ public final class ScotchProfessorsCard {
         job.setName("scotpro-job");
         String why = scot != null ? SpendConfirm.whyNot(scot, ScotchProfessors.JOB_PENCE) : null;
         job.setDisabled(why != null);
-        UiTooltips.tipText(job, why);
+        UiTooltips.tipText(job, why != null ? why : text("scotpro_job_tip"));
         job.addListener(changed(() -> {
             if (!job.isDisabled()) {
                 ScotchProfessors.counter(save, a, true, today);
@@ -198,10 +198,12 @@ public final class ScotchProfessorsCard {
         plea.addListener(changed(() -> ScotchProfessors.plead(save, a), refresh));
         VisTextButton ride = new VisTextButton(text("scotpro_let_ride"));
         ride.setName("scotpro-ride");
+        UiTooltips.tip(ride, "scotpro_ride_tip"); // HELP-CTX-03
         ride.addListener(changed(() -> ScotchProfessors.counter(save, a, false, today), refresh));
-        t.add(plea).left();
-        t.add(job).left();
-        t.add(ride).left();
+        float third = UiTheme.size("text.wrap") / 3f; // UXP-15b: the tip's words, under each button
+        t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(plea, text("scotplay_plead_tip"), third)).left().top();
+        t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(job, text("scotpro_job_tip"), third)).left().top();
+        t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(ride, text("scotpro_ride_tip"), third)).left().top();
         return t;
     }
 

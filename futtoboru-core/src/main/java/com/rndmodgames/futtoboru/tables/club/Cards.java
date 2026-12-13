@@ -9,6 +9,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.screens.MenuScreen;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 
 /**
@@ -91,7 +92,7 @@ public final class Cards {
         if (valueToken != null) {
             v.setColor(UiTheme.color(valueToken));
         }
-        table.add(v).left().expandX();
+        table.add(v).left().growX(); // UXP-05: the value fills its card's width (the text stays left)
         table.row();
         return v;
     }
@@ -106,11 +107,42 @@ public final class Cards {
         table.row();
     }
 
+    /** UXP-03: a fact row whose label carries the tooltip {@code tipKey} (a null key: none) */
+    public static VisLabel fact(Table table, String label, String value, String valueToken, String tipKey) {
+        VisLabel v = fact(table, label, value, valueToken);
+        tipLast(table, tipKey);
+        return v;
+    }
+
+    /** UXP-03: a fact row whose value is an actor and whose label carries the tooltip {@code tipKey} */
+    public static void fact(Table table, String label, Actor value, String tipKey) {
+        fact(table, label, value);
+        tipLast(table, tipKey);
+    }
+
+    /** the label of the row just added (the cell before the value) gets the tip */
+    private static void tipLast(Table table, String tipKey) {
+        com.badlogic.gdx.utils.Array<com.badlogic.gdx.scenes.scene2d.ui.Cell> cells = table.getCells();
+        if (tipKey != null && cells.size >= 2) {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(cells.get(cells.size - 2).getActor(), tipKey);
+        }
+    }
+
     /** a section title inside a card: the subheading font in the heading colour, a little air above */
     public static void section(Table table, String title, int colspan) {
+        section(table, title, colspan, null);
+    }
+
+    /** HELP-CTX-03: a section whose title is bundle key {@code titleKey}: it carries the tip {@code tip_<titleKey>} when there is one */
+    public static void sectionKey(Table table, String titleKey, int colspan) {
+        section(table, LanguageModLoader.getValue(titleKey), colspan,
+                com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(titleKey));
+    }
+
+    private static void section(Table table, String title, int colspan, String tipKey) {
         String text = title.endsWith(":") ? title.substring(0, title.length() - 1) : title;
-        table.add(heading(text, "subheading")).colspan(colspan).left().padTop(UiTheme.space("xs"))
-                .padBottom(UiTheme.space("xxs"));
+        table.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(heading(text, "subheading"), tipKey)).colspan(colspan).left()
+                .padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xxs"));
         table.row();
     }
 

@@ -24,6 +24,8 @@ import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 public final class RecruitmentData {
 
     private final List<RegistrationRule> rules = new ArrayList<>();
+    /** FIX-1211a: countries.json {@code registrationRulesFrom} (a country to the one whose rows it borrows) */
+    private final Map<String, String> rulesFrom = new LinkedHashMap<>();
     private final List<WageRecord> wages = new ArrayList<>();
     private final Map<String, Origin> origins = new LinkedHashMap<>();
     private final Map<String, OriginClub> originClubs = new LinkedHashMap<>();
@@ -38,9 +40,15 @@ public final class RecruitmentData {
         RecruitmentData out = new RecruitmentData();
         for (DataRecord r : data.all(GameData.RULE)) {
             out.rules.add(new RegistrationRule(r.id(), r.runtimeId(),
-                    RegistrationRule.Kind.fromDataId(r.str("rule")), day(r.str("from")), day(r.str("until")),
+                    RegistrationRule.Kind.fromDataId(r.str("rule")), r.ref("country"), day(r.str("from")),
+                    day(r.str("until")),
                     r.str("body"), r.str("appliesTo"), r.integer("days"), r.integer("miles"), r.integer("years"),
                     r.integer("pence"), r.str("confidence"), r.strs("sources")));
+        }
+        for (DataRecord r : data.all(GameData.COUNTRY)) {
+            if (r.ref("registrationRulesFrom") != null) {
+                out.rulesFrom.put(r.id(), r.ref("registrationRulesFrom"));
+            }
         }
         for (DataRecord r : data.all(GameData.WAGE)) {
             out.wages.add(new WageRecord(r.id(), r.runtimeId(), "band".equals(r.str("type")), day(r.str("from")),
@@ -148,7 +156,7 @@ public final class RecruitmentData {
         return Collections.unmodifiableList(rules);
     }
 
-    /** @return the rules in force on that day, in file order */
+    /** @return the rules of every country in force on that day, in file order */
     public List<RegistrationRule> rulesInForce(LocalDate day) {
         List<RegistrationRule> out = new ArrayList<>();
         for (RegistrationRule r : rules) {
@@ -159,10 +167,66 @@ public final class RecruitmentData {
         return out;
     }
 
-    /** @return the latest-starting rule of a kind in force on that day, or null */
+    /**
+     * FIX-1211a (D80): the rules that bind {@code country}'s clubs on that day, in file order: its own rows, and for a
+     * kind it has no row of at all, the rows of its {@code registrationRulesFrom} country (countries.json; the home
+     * nations read England's, a placeholder). A country with neither has no rule of that kind: never another's.
+     */
+    public List<RegistrationRule> rulesInForce(LocalDate day, String country) {
+        List<RegistrationRule> out = new ArrayList<>();
+        for (RegistrationRule r : rulesOf(country)) {
+            if (r.inForceOn(day)) {
+                out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /** FIX-1211a: every row (any date) that binds {@code country}'s clubs, as {@link #rulesInForce(LocalDate, String)} */
+    public List<RegistrationRule> rulesOf(String country) {
+        List<RegistrationRule> out = new ArrayList<>();
+        if (country == null) {
+            return out;
+        }
+        java.util.Set<RegistrationRule.Kind> own = java.util.EnumSet.noneOf(RegistrationRule.Kind.class);
+        for (RegistrationRule r : rules) {
+            if (country.equals(r.getCountry()) && r.getKind() != null) {
+                own.add(r.getKind());
+            }
+        }
+        String from = rulesFrom.get(country);
+        for (RegistrationRule r : rules) {
+            if (country.equals(r.getCountry())
+                    || (from != null && from.equals(r.getCountry()) && r.getKind() != null && !own.contains(r.getKind()))) {
+                out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /** FIX-1211a: true when {@code country}'s clubs have a row of that kind on any date (own or borrowed) */
+    public boolean hasKind(RegistrationRule.Kind kind, String country) {
+        for (RegistrationRule r : rulesOf(country)) {
+            if (r.getKind() == kind) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** @return the latest-starting rule of a kind of any country in force on that day, or null (the SFA's ban) */
     public RegistrationRule rule(RegistrationRule.Kind kind, LocalDate day) {
+        return latest(kind, rulesInForce(day));
+    }
+
+    /** FIX-1211a (D80): the latest-starting rule of a kind binding {@code country}'s clubs on that day, or null */
+    public RegistrationRule rule(RegistrationRule.Kind kind, LocalDate day, String country) {
+        return latest(kind, rulesInForce(day, country));
+    }
+
+    private static RegistrationRule latest(RegistrationRule.Kind kind, List<RegistrationRule> rows) {
         RegistrationRule best = null;
-        for (RegistrationRule r : rulesInForce(day)) {
+        for (RegistrationRule r : rows) {
             if (r.getKind() == kind && (best == null || r.getFrom().isAfter(best.getFrom()))) {
                 best = r;
             }

@@ -1,0 +1,55 @@
+[
+  {
+    "country": "england",
+    "scope": "important games (not all matches)",
+    "date": null,
+    "season": "1898-99",
+    "rule": "\"Neutral linesmen were first used on a regular basis in 1898-99, but only for 'important' games.\" / \"Neutral linesmen for important games were not introduced until the 1898-99 season.\"",
+    "before": "club-supplied: \"Each club could still nominate a umpire to help the referee\"; umpires became linesmen in 1891 (FA Council minute 27 May 1892: umpires to be abolished, linesmen appointed)",
+    "sources": [
+      "https://leicestershirefootballarchive.com/wp-content/uploads/2023/08/Introduct-Victorian-Football-1.pdf",
+      "https://spartacus-educational.com/Freferee.htm"
+    ],
+    "confidence": "sourced",
+    "notes": "Two independent reads agree on 1898-99 for important games. The date when ALL league matches had neutral linesmen was not found (a search snippet of a 2023 Sport in History article said 1899/1900; that page returned HTTP 500 so it is not counted as a read). The FA Council minute of 27 May 1892 is quoted in the Portsmouth PDF (read) but says nothing on who appointed linesmen."
+  },
+  {
+    "country": "scotland",
+    "scope": "Scottish Cup ties only",
+    "date": "1920-05-05",
+    "season": "1920-21",
+    "rule": "\"On a show of hands the proposal of the Aberdeen Club that neutral linesmen be appointed to act in Scottish Cup tie games was carried.\" (SFA AGM, 5 May 1920)",
+    "before": "clubs supplied linesmen (one secondary article seen in a search, undated; not read)",
+    "sources": [
+      "http://thebeautifuldribblinggame.com/season-1920-21/"
+    ],
+    "confidence": "unverified",
+    "notes": "One read only (transcribed Airdrie and Coatbridge Advertiser, 8 May 1920). Covers Scottish Cup ties only; when neutral linesmen became general in the Scottish League was not found. Effective date after the AGM not printed. Possibly 20 years after England's 1898-99 for big games."
+  },
+  {
+    "country": "argentina",
+    "scope": "unknown",
+    "date": null,
+    "season": null,
+    "rule": "No AFA rule found. Only: club linesmen persisted \"hasta bien entrado el siglo XX\"; 1922 interior chronicle: \"cada equipo presentaba su propio linier\".",
+    "before": "each side presented its own linesman (1922, Salto/Pergamino match)",
+    "sources": [
+      "https://saltonline.com.ar/futbol/insolita_expulsion/"
+    ],
+    "confidence": "unverified",
+    "notes": "No source found for the AFA date; AFA first division and the interior leagues are separate questions. A search snippet said the AFA hired British referees after 1947 (not read, not used). The REV65-06 placeholder 1950-07-01 is supported by no read source for Argentina, and for England the printed date is far earlier (1898-99 for big games). Keep the placeholder flagged for Argentina until an AFA source is found."
+  },
+  {
+    "country": "all (reference)",
+    "scope": "origin of linesmen",
+    "date": null,
+    "season": "1891-92",
+    "rule": "\"The umpires are replaced by linesmen.\" (1891 laws)",
+    "sources": [
+      "https://leicestershirefootballarchive.com/wp-content/uploads/2023/08/Introduct-Victorian-Football-1.pdf",
+      "https://pure.port.ac.uk/ws/files/1210361/The_Emergence_of_Training_and_Assessment_for_Referees_in_Association_Football_Post_print_for_Open_Access_.pdf"
+    ],
+    "confidence": "sourced",
+    "notes": "Year only (1891); the club-nominated umpires of 1888-91 became linesmen."
+  }
+]

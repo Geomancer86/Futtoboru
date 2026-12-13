@@ -45,14 +45,29 @@ unverified), **a qualification link** from Metropolitano zone places and from Re
    rows, the rows are extended: zone places, Torneo Regional winners, invitations / *plazas fijas*, play-offs and ties.
    The sourced rule per year:
 
-| Year | Metropolitano places | Interior route | Play-offs / ties | Citation |
-|---|---|---|---|---|
-| 1967 | to be sourced (code: 6 per zone) | to be sourced (staging, 2 reads: 4 Torneo Regional group winners) | to be sourced | to be sourced |
-| 1968 | to be sourced | to be sourced | to be sourced | to be sourced |
-| 1969 | to be sourced (code: 13) | to be sourced | to be sourced | to be sourced |
-| 1970 | to be sourced | to be sourced (staging, 1 read: Regional + plazas fijas) | to be sourced | to be sourced |
-| 1971 | to be sourced | to be sourced | to be sourced | to be sourced |
-| 1972 | to be sourced | to be sourced | to be sourced | to be sourced |
+   Status (11 Dec, rows in `season-1965/qualification.json`; merged = in the game, placeholder = in the game at D30 or
+   one-read confidence, unknown = no source read). The liga column is how a regional league chose its Regional entrant
+   (RB3-ARG-PLAZAS/PLAZAS2, `docs/data/staging/regional_plazas_1967-72_RB3-ARG-PLAZAS.csv`).
+
+| Year | Nacional entry | Regional entrants by liga (ARG67-20/22) | Status |
+|---|---|---|---|
+| 1967 | 6 per Metropolitano zone + 4 Regional group winners (RSSSF, en Wikipedia) | Mendoza: previous year's champion, `LEAGUE_PLACE` season previous (RSSSF, medium); every other liga invited | merged; Mendoza edge placeholder (medium); Cordoba's two places unknown |
+| 1968 | 12 Metropolitano + 4 Regional | Mendoza: Torneo de los 4 (top 4 after round 15 bar the 1967 champion, knockout) winner v the 1967 champion over two legs, a `PLAYOFF` edge to group C (RSSSF arg-mendoza68, sourced: IR beat Argentino); Cordoba: its own Torneo Clasificacion | merged (Metropolitano places placeholder); Mendoza played in the world (ARG67-23); Cordoba invited (Clasificacion not in the world) |
+| 1969 | 13 Metropolitano + 5 Regional (fifth-place phase) | Mendoza: same route (San Martin beat Godoy Cruz on kicks) | merged (placeholder places); Mendoza played (ARG67-23) |
+| 1970 | Metropolitano + 4 plazas fijas + 2 Regional | Mendoza: Torneo de los 4 (round robin; printed top 2 of each zone, the world's one table gives its top 4, placeholder) winner v the 1969 champion for the Nacional plaza (Gimnasia); Cordoba champion place (medium) | merged; Mendoza plaza played (ARG67-23); Regional groups placeholder |
+| 1971 | plazas fijas + 7 Regional group winners | Mendoza: Torneo de los 4 (top 4 after round 18, round robin) winner v the 1970 champion to group C; Gimnasia (M) by Nacional 1970 record; Cordoba champion place | merged; Mendoza played (ARG67-23); other liga entrants invited |
+| 1972 | plazas fijas + Regional + repechaje | Mendoza: the second Torneo of 1971 (places 2-5 of the final table) winner v the 1971 champion for the Nacional plaza (San Martin); direct place to the Cordoba champion; Independiente (Trelew) by Liga del Valle title | merged; Mendoza plaza played (ARG67-23); Trelew placeholder; others invited |
+
+   ARG67-23: a league mini-tournament is a competition record's dated `miniTournaments` block (league, round or
+   final table, places, which champion waits, knockout or round robin, the final's legs, history's champion);
+   `LeagueMiniTournaments` plays it in the world (midweek cup matches that count in no table) and a `PLAYOFF` edge
+   with that `competition` and no places reads its winner (`season` previous for the next year's place). While it
+   is to be played the Regional group waits and the Nacional waits; a world that plays none sends the edge's
+   `clubs` (history's winner, D17). Left: the 1968/69 second Torneos for the Copa Argentina.
+
+   Other ligas (Jujuy, Del Sur, Tucuman, Salta, San Juan...): previous-year champion is a pattern in the tables, not a
+   printed rule (unknown), so they stay invited. A `LEAGUE_PLACE` season edge may name `clubs`: history's holders, used
+   only where the world holds no table of that season (before the career's start, D17).
 
    The row shape (1967 shown; the values are placeholders until research lands):
 

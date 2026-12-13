@@ -141,6 +141,26 @@ public final class CompetitionUi {
         return table.add(away).width(clubWidth).left();
     }
 
+    /**
+     * UXP-29b: a "Home - Away" line for a card that takes the width its column gives: the two names share it equally
+     * (home right-aligned, away left-aligned, the middle centred between them), each at least half a club column wide.
+     */
+    public static Cell<?> fixtureRowFlex(Table table, Actor home, Actor middle, Actor away) {
+        if (home instanceof Label h) {
+            h.setAlignment(Align.right);
+        }
+        if (middle instanceof Label m) {
+            m.setAlignment(Align.center);
+        }
+        if (away instanceof Label a) {
+            a.setAlignment(Align.left);
+        }
+        float club = UiTheme.size("col.club");
+        table.add(home).minWidth(club * 0.5f).prefWidth(club).growX().uniformX().right();
+        table.add(middle).width(UiTheme.size("col.score")).center();
+        return table.add(away).minWidth(club * 0.5f).prefWidth(club).growX().uniformX().left();
+    }
+
     /** a club name (ellipsised to its cell), in the accent when it is the player's club */
     public static VisLabel club(Club club, Club own, int align) {
         String name = club == null || club.getName() == null ? "" : club.getName();

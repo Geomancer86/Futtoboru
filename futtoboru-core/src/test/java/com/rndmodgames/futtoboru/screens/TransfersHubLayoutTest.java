@@ -21,7 +21,7 @@ class TransfersHubLayoutTest extends SaveScreenHarness {
 
     @Test
     void theHubFitsAndItsDoorsOpenTheirScreens() {
-        for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+        for (int[] size : new int[][] { { 1920, 1080 }, { 1280, 720 } }) {
             openScreen(size[0], size[1]);
             open(GameScreenId.TRANSFERS);
             String where = "transfers " + size[0] + "x" + size[1];

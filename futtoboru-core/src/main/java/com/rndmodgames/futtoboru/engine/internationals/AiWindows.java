@@ -74,15 +74,11 @@ public final class AiWindows {
             }
         }
         Map<String, NationalData.Window> open = new TreeMap<>();
-        for (Map.Entry<String, String> body : windows.bodyCountry().entrySet()) {
-            for (NationalData.Window w : national.windows(body.getKey(), day)) {
-                if (!(KIND_FRIENDLY.equals(w.kind()) || KIND_TOUR.equals(w.kind())) || !AwayWindows.inSlot(w, day)) {
-                    continue;
-                }
-                NationalData.Window held = open.get(body.getValue());
-                if (held == null || w.id().compareTo(held.id()) < 0) {
-                    open.put(body.getValue(), w);
-                }
+        for (String country : windows.windowCountries()) {
+            NationalData.Window w = windows.friendlyWindow(country, day);
+            NationalData.Side side = national.side(country);
+            if (w != null && (side == null || side.existsOn(day))) {
+                open.put(country, w);
             }
         }
         for (Map.Entry<String, NationalData.Window> side : open.entrySet()) {

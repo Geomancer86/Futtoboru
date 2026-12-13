@@ -1,5 +1,15 @@
 {
   "club": {
+    "club-deportivo-maipu": {
+      "hook": "The red-and-white Botellero of Maipú, Mendoza, founded in 1927 and in the Primera Nacional from 2021.",
+      "history": [
+        "Deportivo Maipú was founded officially on 16 December 1927 in Maipú, Mendoza, from older local sides, Sportivo Maipú (1912) and Pedal Club Maipú. It plays in red with a white band at the Estadio Omar Higinio Sperdutti, opened on 8 March 1932.",
+        "It won the Liga Mendocina in 1953, 1958, 1985 and 2003, played the Primera B Nacional in 1986-92 and has been back in the second division since the 2020 promotion."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
+      ]
+    },
     "sportivo-barracas": {
       "hook": "A rowing club turned football side whose stadium hosted the 1921 Copa América.",
       "history": [

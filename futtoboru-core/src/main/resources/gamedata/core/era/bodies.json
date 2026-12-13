@@ -662,6 +662,7 @@
     {
       "id": "aafl",
       "name": "Argentine Association Football League",
+      "meets": "04-15",
       "from": "1893-02-21",
       "kind": "league",
       "country": "argentina",
@@ -805,7 +806,7 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Argentine_Football_Association"
       ],
-      "notes": "ARG-PLAY-3 (D71 Q4): the Argentine league as a body, founded on its authorities.json date (21 February 1893, Alexander Watson Hutton). It ran the game itself, with no national association above it (W65-04: FIFA from 1 July 1912 and CONMEBOL from 9 July 1916 as dated parents). No yearly meeting yet (no `meets`). Seats, majority and powers are D30 placeholders; the amateur rule is the authority's `amateurUntil`. W65-04: the same body is today's AFA, id unchanged; `nameHistory` from the AFA page's names list (1903, 1912, the 1927 merger season, 1931, and the merger of 3 November 1934 that formed the Asociacion del Futbol Argentino).",
+      "notes": "ARG-PLAY-3 (D71 Q4): the Argentine league as a body, founded on its authorities.json date (21 February 1893, Alexander Watson Hutton). It ran the game itself, with no national association above it (W65-04: FIFA from 1 July 1912 and CONMEBOL from 9 July 1916 as dated parents). ARG67-HB: the yearly meeting is `meets` 15 April, the day of the AFA's ordinary assembly the 1983 chronicle prints (p165, 'Asamblea Ordinaria de AFA realizada el 15-04-1982'), used for every year as a placeholder (D30) until each year's assembly is sourced; it carries HIST-BLOCK (ASM-19). Seats, majority and powers are D30 placeholders; the amateur rule is the authority's `amateurUntil`. W65-04: the same body is today's AFA, id unchanged; `nameHistory` from the AFA page's names list (1903, 1912, the 1927 merger season, 1931, and the merger of 3 November 1934 that formed the Asociacion del Futbol Argentino).",
       "nameHistory": [
         {
           "from": "1893-02-21",
@@ -1380,6 +1381,7 @@
       "from": "1914-06-08",
       "kind": "national",
       "country": "brazil",
+      "authority": "cbd",
       "parents": [
         {
           "id": "conmebol",
@@ -1401,6 +1403,7 @@
       "from": "1900-03-30",
       "kind": "national",
       "country": "uruguay",
+      "authority": "auf",
       "parents": [
         {
           "id": "conmebol",
@@ -1443,6 +1446,7 @@
       "from": "1906-06-18",
       "kind": "national",
       "country": "paraguay",
+      "authority": "apf",
       "parents": [
         {
           "id": "conmebol",
@@ -1485,6 +1489,7 @@
       "from": "1925-09-12",
       "kind": "national",
       "country": "bolivia",
+      "authority": "fbf",
       "parents": [
         {
           "id": "conmebol",
@@ -1506,6 +1511,7 @@
       "from": "1925-05-30",
       "kind": "national",
       "country": "ecuador",
+      "authority": "fef",
       "parents": [
         {
           "id": "conmebol",
@@ -1527,6 +1533,7 @@
       "from": "1924-10-12",
       "kind": "national",
       "country": "colombia",
+      "authority": "fcf",
       "parents": [
         {
           "id": "conmebol",
@@ -1548,6 +1555,7 @@
       "from": "1926-12-01",
       "kind": "national",
       "country": "venezuela",
+      "authority": "fvf",
       "parents": [
         {
           "id": "conmebol",

@@ -138,19 +138,28 @@ public class TacticBoard extends WidgetGroup {
      * What the board draws: the shape's name, its eleven slots and the squad's fit in each of them. TB-07:
      * {@code phases} the per-slot phase spots (empty: the shape has none).
      */
-    public record Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases) {
+    public record Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases, Color shirt) {
         public Model {
             slots = List.copyOf(slots);
             squad = List.copyOf(squad);
             phases = phases == null || phases.size() != slots.size() ? List.of() : List.copyOf(phases);
         }
 
+        public Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases) {
+            this(shape, slots, squad, phases, null);
+        }
+
         public Model(String shape, List<Slot> slots, List<Man> squad) {
-            this(shape, slots, squad, List.of());
+            this(shape, slots, squad, List.of(), null);
         }
 
         public Model(String shape, List<Slot> slots) {
-            this(shape, slots, List.of(), List.of());
+            this(shape, slots, List.of(), List.of(), null);
+        }
+
+        /** TB-R2: the same board in a club's shirt colour (the kit data; null: the skin's own disc colour) */
+        public Model withShirt(Color shirt) {
+            return new Model(shape, slots, squad, phases, shirt);
         }
 
         /** @return true when the engine has phase spots for this shape */
@@ -159,24 +168,24 @@ public class TacticBoard extends WidgetGroup {
         }
     }
 
-    /** margins as shares of the board: bottom, the front line's height, and how far a lateral of 1 reaches from the middle */
-    private static final float MARGIN_BOTTOM = 0.05f, FRONT = 0.86f, LATERAL_SPAN = 0.46f;
 
-    /** labels on a disc: place, man, role, fit word */
-    private static final int LABELS = 4;
+    /** TB-R2: how long a token takes to slide to its new place after a swap */
+    public static final float SWAP_SECONDS = 0.15f;
 
     private final Model model;
-    private final List<VisTable> discs = new ArrayList<>();
-    private final List<VisLabel> labels = new ArrayList<>();
+    private final List<TokenActor> discs = new ArrayList<>();
+    private final TokenArt art = new TokenArt();
     private int cursorSlot = -1, heldSlot = -1;
-    private final List<VisLabel> fitWords = new ArrayList<>();
-    private final List<VisTable> markRows = new ArrayList<>();
+    /** TB-R2: where the men stood before a swap (by man id, board coordinates): the tokens slide from there */
+    private java.util.Map<Long, float[]> slideFrom = new java.util.HashMap<>();
     private Man focus;
     private View view = View.SHAPE;
     private final List<VisTable> foes = new ArrayList<>();
     private final List<VisLabel> foeLabels = new ArrayList<>();
     private Opposition opposition;
     private TacticBoardSkins.Skin skin;
+    /** TB-R1: the pitch texture of the skin shown (made on the first draw, on the render thread) */
+    private final PitchTexture pitch = new PitchTexture();
 
     public TacticBoard(Model model) {
         this.model = model;
@@ -186,34 +195,9 @@ public class TacticBoard extends WidgetGroup {
         setName(NAME);
         setTransform(false);
         for (Slot s : model.slots()) {
-            VisTable disc = new VisTable();
-            disc.setName(DISC + s.index());
-            disc.setBackground(discLook(skin.discRim().color()));
-            disc.pad(UiTheme.space("xxs"));
-            disc.add(label(PLACE + s.index(), s.place(), "text.muted")).row();
-            disc.add(label(MAN + s.index(), s.man(), "text.primary")).row();
-            disc.add(label(ROLE + s.index(), s.role(), "text.secondary")).row();
-            VisLabel fit = label(FIT + s.index(), "", "text.primary");
-            fitWords.add(fit);
-            disc.add(fit).row();
-            VisTable marks = new VisTable();
-            for (int k = 0; k < s.marks().size(); k++) {
-                Mark m = s.marks().get(k);
-                VisLabel g = new WrapLabel(m.glyph());
-                g.setWrap(false);
-                g.setName(MARK + s.index() + "-" + m.id());
-                g.setEllipsis(true);
-                g.setAlignment(Align.center);
-                g.setColor(UiTheme.color("state.warning"));
-                UiTooltips.tip(g, m.tipKey());
-                marks.add(g).padLeft(k == 0 ? 0 : UiTheme.space("xxs"));
-            }
-            markRows.add(marks);
-            if (!s.marks().isEmpty()) {
-                disc.add(marks).row();
-            }
-            discs.add(disc);
-            addActor(disc);
+            TokenActor token = new TokenActor(art, s.index(), s.place(), s.man(), s.role(), s.marks(), false);
+            discs.add(token);
+            addActor(token);
         }
         setSkin(skin);
         focus(null);
@@ -230,11 +214,10 @@ public class TacticBoard extends WidgetGroup {
      */
     public void focus(Man man) {
         this.focus = man;
-        for (int i = 0; i < fitWords.size(); i++) {
+        for (int i = 0; i < discs.size(); i++) {
             int band = bandAt(i);
-            VisLabel w = fitWords.get(i);
-            w.setText(band >= 1 ? LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.SlotFit.wordKey(band)) : "");
-            w.setColor(band >= 1 ? UiTheme.color("fit." + band) : UiTheme.color("text.primary"));
+            discs.get(i).setBand(band, band >= 1
+                    ? LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.SlotFit.wordKey(band)) : "");
         }
         invalidateHierarchy();
     }
@@ -249,21 +232,33 @@ public class TacticBoard extends WidgetGroup {
         if (next == null) {
             return;
         }
-        skin = next;
-        mark(cursorSlot, heldSlot);
-        for (VisLabel l : labels) {
-            String n = l.getName();
-            TacticBoardSkins.Tone t = n.startsWith(PLACE) ? skin.labelPlace()
-                    : n.startsWith(MAN) ? skin.labelMan() : n.startsWith(ROLE) ? skin.labelRole() : null;
-            if (t != null) {
-                l.setColor(t.color());
-            }
+        if (next != skin) {
+            pitch.dispose(); // the texture of the old skin goes now; the new one is made at the next draw
         }
+        skin = next;
+        TokenActor.Look look = look();
+        for (TokenActor t : discs) {
+            t.setLook(look);
+        }
+        mark(cursorSlot, heldSlot);
+        invalidateHierarchy();
     }
 
-    private com.badlogic.gdx.scenes.scene2d.utils.Drawable discLook(Color rim) {
-        return skin.discFill() == null ? CompetitionUi.card(rim)
-                : CompetitionUi.card(skin.discFill().color(), rim, skin.discRounded());
+    /** TB-R2: the colours of a token on this skin: the shirt (faded into the ground on chalk), plate, ink and accent */
+    public TokenActor.Look look() {
+        Color ground = skin.ground().color();
+        Color shirt = model.shirt() != null ? model.shirt().cpy()
+                : skin.discFill() != null ? skin.discFill().color() : UiTheme.color("text.muted");
+        if (skin.shirtFade() > 0f) {
+            shirt = TokenLayout.faded(shirt, skin.runoff() != null ? skin.runoff().color() : ground, skin.shirtFade());
+        }
+        return new TokenActor.Look(shirt, ground, skin.plate().color(), skin.plateInk().color(),
+                UiTheme.color("board.accent"), UiTheme.color("state.warning"), skin.glowAdditive());
+    }
+
+    /** TB-R2: the glow a place shows now: its band's colour and blend on this skin; null for no band */
+    public TokenLayout.Glow glowAt(int i) {
+        return TokenLayout.glow(bandAt(i), skin.glowAdditive());
     }
 
     private VisLabel label(String name, String text, String color) {
@@ -273,9 +268,6 @@ public class TacticBoard extends WidgetGroup {
         l.setEllipsis(true);
         l.setAlignment(Align.center);
         l.setColor(UiTheme.color(color));
-        if (!name.startsWith(FOE)) {
-            labels.add(l);
-        }
         return l;
     }
 
@@ -332,9 +324,35 @@ public class TacticBoard extends WidgetGroup {
         return null;
     }
 
-    /** TB-02: the disc of place {@code index} (the drag source and target of the editing panel) */
+    /** TB-02: the token of place {@code index} (the drag source and target of the editing panel) */
     public Actor disc(int index) {
         return discs.get(index);
+    }
+
+    /** TB-R2: the token of place {@code index} */
+    public TokenActor token(int index) {
+        return discs.get(index);
+    }
+
+    /**
+     * TB-R2: after a swap the tokens slide (0.15 s) from where the same men stood on the board {@code old} to their new
+     * places. Only men who moved slide; call before the first layout.
+     */
+    public void slideFrom(TacticBoard old) {
+        slideFrom = new java.util.HashMap<>();
+        if (old == null) {
+            return;
+        }
+        if (old.getWidth() <= 0f) { // not laid out yet: it still owes its own slides
+            slideFrom.putAll(old.slideFrom);
+            return;
+        }
+        for (Slot s : old.model.slots()) {
+            TokenActor t = old.discs.get(s.index());
+            if (s.manId() != null && t.getWidth() > 0f) {
+                slideFrom.put(s.manId(), new float[] { t.getX(), t.getY() });
+            }
+        }
     }
 
     /** TB-02: marks the place the keyboard stands on and the one whose man was picked up (-1: none) */
@@ -342,9 +360,7 @@ public class TacticBoard extends WidgetGroup {
         cursorSlot = cursor;
         heldSlot = held;
         for (int i = 0; i < discs.size(); i++) {
-            Color rim = i == held ? UiTheme.color("state.warning")
-                    : i == cursor ? UiTheme.color("text.heading") : skin.discRim().color();
-            discs.get(i).setBackground(discLook(rim));
+            discs.get(i).setState(i == cursor && i != held, i == held);
         }
     }
 
@@ -418,30 +434,56 @@ public class TacticBoard extends WidgetGroup {
 
     /** REV65-11: the lateral a drag of {@code dx} pixels to the right moves a disc by (positive: to the left) */
     public double lateralDelta(float dx) {
-        float span = getWidth() * LATERAL_SPAN;
+        float span = fit().pitchW() * PitchGeometry.LATERAL_REACH;
         return span <= 0 ? 0 : -dx / span;
     }
 
     /** REV65-11: the depth a drag of {@code dy} pixels up the board moves a disc by (positive: toward the goal attacked) */
     public double depthDelta(float dy) {
-        float span = getHeight() * (FRONT - MARGIN_BOTTOM);
+        float span = fit().pitchH() * (PitchGeometry.FRONT_AT - PitchGeometry.KEEPER_AT);
         return span <= 0 ? 0 : dy / span;
     }
 
+    /** TB-R1: the full pitch (68 x 105 m plus run-off) fitted into the board's box */
+    public PitchGeometry.Fit fit() {
+        return PitchGeometry.fit(getWidth(), getHeight());
+    }
+
+    private float pixelsPerUnit() {
+        com.badlogic.gdx.scenes.scene2d.Stage st = getStage();
+        return st == null || st.getViewport().getWorldHeight() <= 0 ? 1f
+                : st.getViewport().getScreenHeight() / st.getViewport().getWorldHeight();
+    }
+
+    @Override
+    protected void setStage(com.badlogic.gdx.scenes.scene2d.Stage stage) {
+        if (stage == null) {
+            pitch.dispose(); // off the screen: the texture goes with it
+            art.dispose();
+        }
+        super.setStage(stage);
+    }
+
+    /** TB-R1: frees the pitch texture (the screen's dispose) */
+    public void dispose() {
+        pitch.dispose();
+        art.dispose();
+    }
+
     private float xAt(double lateral) {
-        return getWidth() * (0.5f - (float) lateral * LATERAL_SPAN);
+        return PitchGeometry.xOfLateral(fit(), lateral);
     }
 
     private float yAt(double depth) {
-        return getHeight() * (MARGIN_BOTTOM + (float) depth * (FRONT - MARGIN_BOTTOM));
+        return PitchGeometry.yOfDepth(fit(), depth);
     }
 
     @Override
     public void layout() {
         float w = getWidth();
         float h = getHeight();
-        // a disc is as wide as the closest two places of one row allow
-        float gap = w * 0.20f;
+        // a token is as wide as the closest two places of one row allow
+        float gap = fit().pitchW() * 0.20f;
         for (Slot a : model.slots()) {
             for (Slot b : model.slots()) {
                 if (a.index() < b.index() && Math.abs(depthOf(a) - depthOf(b)) < 0.12) {
@@ -450,32 +492,24 @@ public class TacticBoard extends WidgetGroup {
             }
         }
         float pad = UiTheme.space("xxs");
-        // TB-05 (D31): a disc is never wider than the gap, so two close places (4-2-4's strikers on a narrow board)
-        // don't overlap; its labels ellipsise instead (the old 56 px floor made them overlap at 960x540)
+        // TB-05 (D31): a token is never wider than the gap, so two close places (4-2-4's strikers on a narrow board)
+        // don't overlap; its words shrink and ellipsise instead
         float dw = Math.max(1f, gap - pad);
         for (int i = 0; i < discs.size(); i++) {
-            VisTable d = discs.get(i);
+            TokenActor d = discs.get(i);
             Slot s = model.slots().get(i);
-            for (int k = 0; k < LABELS; k++) {
-                VisLabel lb = labels.get(i * LABELS + k);
-                d.getCell(lb).width(dw - 2 * pad);
-                ((DiscLabel) lb).fit(dw - 2 * pad);
-            }
-            int n = s.marks().size();
-            if (n > 0) { // the marks share the disc's width; their glyphs ellipsise before they cross its edge
-                float each = Math.max(1f, (dw - 2 * pad - (n - 1) * pad) / n);
-                for (Cell<?> c : markRows.get(i).getCells()) {
-                    c.width(each);
-                }
-                markRows.get(i).invalidate();
-                d.getCell(markRows.get(i)).width(dw - 2 * pad);
-            }
-            d.invalidate();
-            d.setSize(dw, d.getPrefHeight());
-            d.validate();
+            d.arrange(dw);
             float x = Math.max(0, Math.min(w - dw, centreX(s) - dw / 2f));
-            float y = Math.max(0, Math.min(h - d.getHeight(), centreY(s) - d.getHeight() / 2f));
-            d.setPosition(x, y);
+            float y = Math.max(0, Math.min(h - d.getHeight(), centreY(s) - d.discCentreY()));
+            float[] from = s.manId() == null ? null : slideFrom.remove(s.manId());
+            if (from != null && (Math.abs(from[0] - x) > 0.5f || Math.abs(from[1] - y) > 0.5f)) {
+                d.setPosition(from[0], from[1]);
+                d.clearActions();
+                d.addAction(com.badlogic.gdx.scenes.scene2d.actions.Actions.moveTo(x, y, SWAP_SECONDS,
+                        com.badlogic.gdx.math.Interpolation.smooth));
+            } else if (d.getActions().size == 0) {
+                d.setPosition(x, y);
+            }
         }
         layoutFoes(w, h, pad);
     }
@@ -527,12 +561,13 @@ public class TacticBoard extends WidgetGroup {
         }
     }
 
-    /** TB-09: the ghosts stand mirrored in the upper half: their goal line at the top, their front at mid-board */
+    /** TB-09: the ghosts stand mirrored in the upper half: their goal line at the top, their front line short of the halfway line */
     private void layoutFoes(float w, float h, float pad) {
         if (opposition == null) {
             return;
         }
-        float dw = Math.max(1f, w / 6f);
+        PitchGeometry.Fit fit = fit();
+        float dw = Math.max(1f, fit.pitchW() / 6f);
         for (int i = 0; i < foes.size(); i++) {
             Foe m = opposition.men().get(i);
             VisTable d = foes.get(i);
@@ -541,7 +576,8 @@ public class TacticBoard extends WidgetGroup {
             d.setSize(dw, d.getPrefHeight());
             d.validate();
             float cx = xAt(-m.lateral());
-            float cy = yAt(0.5 + 0.5 * (1 - m.depth()));
+            float cy = fit.pitchY() + fit.pitchH() * (1f - PitchGeometry.KEEPER_AT
+                    - (float) m.depth() * (PitchGeometry.FRONT_AT - PitchGeometry.KEEPER_AT));
             d.setPosition(Math.max(0, Math.min(w - dw, cx - dw / 2f)),
                     Math.max(0, Math.min(h - d.getHeight(), cy - d.getHeight() / 2f)));
         }
@@ -553,53 +589,46 @@ public class TacticBoard extends WidgetGroup {
         float saved = batch.getPackedColor();
         Drawable white = VisUI.getSkin().getDrawable("white");
         float a = getColor().a * parentAlpha;
-        Color grass = skin.ground().color();
-        float gs = skin.groundScale();
-        batch.setColor(grass.r * gs, grass.g * gs, grass.b * gs, a);
-        white.draw(batch, getX(), getY(), getWidth(), getHeight());
-        TacticBoardSkins.Stripes st = skin.stripes();
-        if (st != null) { // faint bands across the board, every other one
-            Color sc = st.color().color();
-            batch.setColor(sc.r, sc.g, sc.b, a * st.alpha());
-            float bandH = getHeight() / st.count();
-            for (int b = 0; b < st.count(); b += 2) {
-                white.draw(batch, getX(), getY() + b * bandH, getWidth(), bandH);
-            }
-        }
-        Color line = skin.line().color();
-        batch.setColor(line.r, line.g, line.b, a * skin.lineAlpha());
-        float t = Math.max(1f, getHeight() / 240f * skin.lineWidth());
-        float top = getY() + getHeight() * (FRONT + 0.05f);
-        white.draw(batch, getX() + 2, getY() + 2, getWidth() - 4, t); // own goal line
-        white.draw(batch, getX() + 2, top, getWidth() - 4, t); // halfway line
-        white.draw(batch, getX() + 2, getY() + 2, t, top - getY() - 2); // touch lines
-        white.draw(batch, getX() + getWidth() - 2 - t, getY() + 2, t, top - getY() - 2);
-        float boxW = getWidth() * 0.5f;
-        float boxH = getHeight() * 0.16f;
-        white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2, t, boxH); // penalty area
-        white.draw(batch, getX() + (getWidth() + boxW) / 2f - t, getY() + 2, t, boxH);
-        white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2 + boxH, boxW, t);
-        for (int i = 0; i < discs.size(); i++) { // TB-03: the glow, three soft rings behind the disc
-            int band = bandAt(i);
-            if (band >= 1) {
-                VisTable d = discs.get(i);
-                Color c = UiTheme.color("fit." + band);
-                for (int ring = 3; ring >= 1; ring--) {
-                    float grow = ring * UiTheme.space("xxs");
-                    batch.setColor(c.r, c.g, c.b, a * (0.55f - 0.15f * ring));
-                    float x0 = Math.max(0, d.getX() - grow);
-                    float y0 = Math.max(0, d.getY() - grow);
-                    float x1 = Math.min(getWidth(), d.getRight() + grow);
-                    float y1 = Math.min(getHeight(), d.getTop() + grow);
-                    white.draw(batch, getX() + x0, getY() + y0, x1 - x0, y1 - y0); // inside the board only
-                }
-            }
-        }
+        Color runoff = skin.runoff() != null ? skin.runoff().color() : skin.ground().color();
+        batch.setColor(runoff.r, runoff.g, runoff.b, a);
+        white.draw(batch, getX(), getY(), getWidth(), getHeight()); // the run-off fills the letterbox too
+        PitchGeometry.Fit fit = fit();
+        Color none = UiTheme.color("tint.none"); // the texture is drawn as it is
+        batch.setColor(none.r, none.g, none.b, a);
+        batch.draw(pitch.get(skin, fit.boxH() * pixelsPerUnit()), getX() + fit.boxX(), getY() + fit.boxY(),
+                fit.boxW(), fit.boxH());
+        drawGlows(batch, a);
         if (view != View.SHAPE) {
             drawPhase(batch, white, a);
         }
         batch.setPackedColor(saved);
         super.draw(batch, parentAlpha);
+    }
+
+    /**
+     * TB-R2: one radial glow sprite under each place, tinted by its fit band; added to the ground on a dark skin, laid
+     * over it on a light one. The sprite follows its token (it slides with it after a swap).
+     */
+    private void drawGlows(Batch batch, float a) {
+        int src = batch.getBlendSrcFunc(), dst = batch.getBlendDstFunc();
+        for (int i = 0; i < discs.size(); i++) {
+            TokenLayout.Glow g = glowAt(i);
+            if (g == null) {
+                continue;
+            }
+            TokenActor t = discs.get(i);
+            Color c = UiTheme.color(g.token());
+            float size = Math.max(t.diameter() * 2.8f, 1f);
+            if (g.additive()) {
+                batch.setBlendFunction(com.badlogic.gdx.graphics.GL20.GL_SRC_ALPHA, com.badlogic.gdx.graphics.GL20.GL_ONE);
+            } else {
+                batch.setBlendFunction(src, dst);
+            }
+            batch.setColor(c.r, c.g, c.b, a * g.alpha());
+            batch.draw(art.glowTex(), getX() + t.getX() + t.discCentreX() - size / 2f,
+                    getY() + t.getY() + t.discCentreY() - size / 2f, size, size);
+        }
+        batch.setBlendFunction(src, dst);
     }
 
     /** TB-07: an arrow from each shape spot to the phase spot, and (defending) a faint line up from a marking man */

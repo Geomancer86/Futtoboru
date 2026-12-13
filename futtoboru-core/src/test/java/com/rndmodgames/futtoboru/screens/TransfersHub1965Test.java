@@ -29,7 +29,7 @@ class TransfersHub1965Test extends SaveScreenHarness {
             game = career.game;
             NewGameFixture.bind(application, game);
             application.getSession().navigation().reset();
-            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+            for (int[] size : new int[][] { { 1920, 1080 }, { 1280, 720 } }) {
                 application.getSession().navigation().reset(); // each size starts on Home, not on the hub
                 openScreen(size[0], size[1]);
                 String where = "1965 " + size[0] + "x" + size[1];
@@ -47,7 +47,7 @@ class TransfersHub1965Test extends SaveScreenHarness {
                     assertNotNull(find(TransfersScreenTable.DOOR_NAME + door), where + ": door " + door);
                 }
                 String page = text(stage().getRoot());
-                assertTrue(page.contains("Transfers: "), where + "\n" + page);
+                assertTrue(page.contains("Transfers:"), where + "\n" + page);
                 assertFalse(page.contains("transfers_"), where + ": a raw key\n" + page);
                 assertSound(where);
             }

@@ -75,8 +75,10 @@ public final class MurkOrderPanel {
 
         VisTable forecast = new VisTable(true);
         forecast.setName(FORECAST_NAME);
-        forecast.add(CompetitionUi.dim(LanguageModLoader.getValue("murk_forecast"))).left()
-                .width(UiTheme.size("preview.col.pos"));
+        // FIX-RED-1210b: the caption wraps in its column ("How murky it may get" is wider than 110 px)
+        VisLabel forecastCaption = CompetitionUi.dim(LanguageModLoader.getValue("murk_forecast"));
+        forecastCaption.setWrap(true);
+        forecast.add(forecastCaption).left().width(UiTheme.size("preview.col.pos"));
         forecast.add(PerceptionCard.verdict(LanguageModLoader.getValue(MurkOrders.wordKey(murk)),
                 MurkOrders.rating(murk), null, false)).left();
         panel.add(forecast).left().colspan(2).row();

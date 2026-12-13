@@ -245,9 +245,102 @@ public class TeamSheetEditor extends VisTable {
         VisTable wrap = new VisTable();
         wrap.setName(BOARD_NAME);
         wrap.add(boardPanel).left();
-        add(wrap).left().colspan(2).padBottom(UiTheme.space("sm")).row();
+        VisTable into = stack != null ? stack : this;
+        into.add(wrap).left().colspan(2).padBottom(UiTheme.space("sm")).row();
         if (hadFocus && getStage() != null) {
             getStage().setKeyboardFocus(boardPanel);
+        }
+    }
+
+    /** RES-03b: where the board and the cards go while the wide layout holds them in one column beside the opponent */
+    private VisTable stack;
+
+    /** RES-03b: the next opponent beside the pitch (from 1600 design px): shape and style, form, the men to fear and out */
+    private VisTable opponentCard() {
+        if (!com.rndmodgames.futtoboru.ui.UiScale.isWide() || !editable || benchMatch == null || game == null
+                || random == null || club == null) {
+            return null;
+        }
+        boolean home = club.getId() != null && club.getId().equals(benchMatch.getHomeClubId());
+        Long otherId = home ? benchMatch.getAwayClubId() : benchMatch.getHomeClubId();
+        Club other = otherId != null ? game.getClubById(otherId) : null;
+        if (other == null) {
+            return null;
+        }
+        TeamSheet theirs = TeamSheets.preview(benchMatch, other, !home, game, random);
+        com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Card c =
+                com.rndmodgames.futtoboru.tables.match.preview.OppositionData.of(
+                        com.rndmodgames.futtoboru.engine.recruitment.ClubJudges.of(game, club, random), benchMatch, other,
+                        theirs, id -> {
+                            Club x = game.getClubById(id);
+                            return x != null ? x.getName() : null;
+                        }, p -> com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, other));
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        card.setName(OPPONENT_NAME);
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(
+                LanguageModLoader.format("opp_title", c.clubName()), "subheading")).left().row();
+        float w = UiTheme.size("text.wrap.narrow");
+        if (c.shape() != null) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(LanguageModLoader.format("opp_shape_style",
+                    com.rndmodgames.futtoboru.tables.match.preview.MatchHub.shapeWord(c.shape()),
+                    LanguageModLoader.getValue(c.style().labelKey())), "text.primary")).left().width(w)
+                    .minWidth(WrapLabel.narrowest()).row();
+        }
+        oppSection(card, "opp_form", w, c.form(), c.results());
+        oppSection(card, "opp_fear", w, null, c.toFear());
+        oppSection(card, "opp_out", w, null, c.out());
+        return card;
+    }
+
+    /** the actor name of the opponent card (tests) */
+    public static final String OPPONENT_NAME = "team-sheet-opponent";
+    /** RES-04b: the actor name of our own side's card (from a 2000 px stage, beside the opponent's) */
+    public static final String OURS_NAME = "team-sheet-ours";
+
+    /** RES-04b: our side as the committee's sheet reads today (shape and style, form, results, men out) */
+    private VisTable oursCard() {
+        if (com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() < 2000 || !editable || benchMatch == null || game == null
+                || random == null || club == null || sheet == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Card c =
+                com.rndmodgames.futtoboru.tables.match.preview.OppositionData.of(
+                        com.rndmodgames.futtoboru.engine.recruitment.ClubJudges.of(game, club, random), benchMatch, club,
+                        sheet, id -> {
+                            Club x = game.getClubById(id);
+                            return x != null ? x.getName() : null;
+                        }, p -> com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club));
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        card.setName(OURS_NAME);
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(
+                LanguageModLoader.format("team_sheet_ours_title", c.clubName()), "subheading")).left().row();
+        float w = UiTheme.size("text.wrap.narrow");
+        if (c.shape() != null) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(LanguageModLoader.format("team_sheet_ours_shape",
+                    com.rndmodgames.futtoboru.tables.match.preview.MatchHub.shapeWord(c.shape()),
+                    LanguageModLoader.getValue(c.style().labelKey())), "text.primary")).left().width(w)
+                    .minWidth(WrapLabel.narrowest()).row();
+        }
+        oppSection(card, "opp_form", w, c.form(), c.results());
+        oppSection(card, "opp_out", w, null, c.out());
+        return card;
+    }
+
+    private static void oppSection(VisTable card, String headKey, float w,
+            com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text first,
+            List<com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text> more) {
+        VisLabel head = new WrapLabel(LanguageModLoader.getValue(headKey));
+        head.setColor(UiTheme.color("text.heading"));
+        card.add(head).left().padTop(UiTheme.space("sm")).row();
+        if (first != null) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(
+                    com.rndmodgames.futtoboru.tables.match.preview.OppositionData.render(first), "text.primary"))
+                    .left().width(w).minWidth(WrapLabel.narrowest()).row();
+        }
+        for (com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text t : more) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(
+                    com.rndmodgames.futtoboru.tables.match.preview.OppositionData.render(t), "text.secondary"))
+                    .left().width(w).minWidth(WrapLabel.narrowest()).row();
         }
     }
 
@@ -268,6 +361,13 @@ public class TeamSheetEditor extends VisTable {
             return;
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
+        addPrimary(); // UXP-22
+        VisTable opponent = opponentCard(); // RES-03b
+        stack = opponent != null ? new VisTable(true) : null;
+        if (stack != null) {
+            stack.top().left();
+        }
+        VisTable into = null;
 
         // U-20: two columns of cards: the eleven and then the reserves (the squad men not on the sheet) on the left;
         // shape, style and captain with the warnings on the right
@@ -394,6 +494,10 @@ public class TeamSheetEditor extends VisTable {
             tactics.add(warnings).left().padTop(UiTheme.space("xs"));
             tactics.row();
         }
+        if (editable) { // UXP-22: every man who cannot play, on the sheet or not, with his reason
+            tactics.add(outList(squad)).left().padTop(UiTheme.space("xs"));
+            tactics.row();
+        }
         // TAC-06: how well the club knows the tactic in force (words and stars, each layer on hover; no effect yet)
         if (game != null) {
             tactics.add(new FamiliarityLine(game, club, sheet.getTactic())).left().padTop(UiTheme.space("xs"));
@@ -508,13 +612,14 @@ public class TeamSheetEditor extends VisTable {
             addBoard();
         }
         // FIX-FITPANE: the tactics move under the eleven when the panel is too narrow for both (960x540)
-        add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
+        into = stack != null ? stack : this;
+        into.add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
                 .colspan(2);
         // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over. Its table
         // is ~850 px wide, so it sits under both columns (beside the tactics it pushed them past a 1280x720 window)
         if (editable) {
-            row();
-            add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
+            into.row();
+            into.add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
                 sheet = TeamSheets.standing(club);
                 rebuild();
                 if (onChange != null) {
@@ -523,10 +628,154 @@ public class TeamSheetEditor extends VisTable {
             }).withGame(game)).colspan(2).top().left().padTop(UiTheme.space("sm"));
             // XI2-FR: friendlies for the second eleven (arrange, cancel, how the reserves looked)
             if (game != null && game.getGameDate() != null) {
-                row();
-                add(new ReserveFriendliesCard(game, club)).colspan(2).top().left().padTop(UiTheme.space("sm"));
+                into.row();
+                into.add(new ReserveFriendliesCard(game, club)).colspan(2).top().left().padTop(UiTheme.space("sm"));
             }
         }
+        if (stack != null) { // RES-03b: the pitch and the cards in one column, the next opponent beside them
+            VisTable ours = oursCard(); // RES-04b: at 1440p our side's card stands beside the opponent's
+            Actor beside = opponent;
+            if (ours != null) {
+                VisTable both = new VisTable(true);
+                both.top().left();
+                both.add(opponent).top().left();
+                both.add(ours).top().left();
+                beside = both;
+            }
+            add(new com.rndmodgames.futtoboru.ui.SideBySide(stack, beside, UiTheme.space("md"), 0, false)).top().left()
+                    .colspan(2);
+        }
+    }
+
+    /** UXP-22: actor names of the primary action, its why line, the opponent link and the list of men out (tests) */
+    public static final String PRIMARY_NAME = "team-sheet-primary";
+    public static final String PRIMARY_WHY_NAME = "team-sheet-primary-why";
+    public static final String OPPONENT_LINK_NAME = "team-sheet-opponent-link";
+    public static final String OUT_LIST_NAME = "team-sheet-out";
+
+    /** UXP-22: the club's next match, the one the sheet is for (null: none fixed) */
+    Club nextOpponent() {
+        if (benchMatch == null || club == null || game == null) {
+            return null;
+        }
+        boolean home = club.getId() != null && club.getId().equals(benchMatch.getHomeClubId());
+        Long otherId = home ? benchMatch.getAwayClubId() : benchMatch.getHomeClubId();
+        return otherId != null ? game.getClubById(otherId) : null;
+    }
+
+    /**
+     * UXP-22: "Name the eleven for Everton (away), Sat 7 Sep", the committee's best eleven offered with Accept / Cancel,
+     * the opponent as a link and a why line saying what the sheet lacks today. Shown for the player's own club.
+     */
+    private void addPrimary() {
+        if (!editable || club == null || sheet == null) {
+            return;
+        }
+        VisTable bar = new VisTable(true);
+        bar.setName(PRIMARY_NAME + "-bar");
+        Club other = nextOpponent();
+        String why;
+        if (benchMatch == null || other == null) {
+            why = LanguageModLoader.getValue("uxp22_sheet_why_no_match");
+        } else {
+            boolean home = club.getId().equals(benchMatch.getHomeClubId());
+            String date = benchMatch.getMatchDateTime() != null ? GameFormat.mediumDate(benchMatch.getMatchDateTime().toLocalDate()) : "-";
+            VisTextButton primary = new VisTextButton(LanguageModLoader.format(
+                    home ? "uxp22_sheet_primary_home" : "uxp22_sheet_primary_away", other.getName(), date),
+                    com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.PRIMARY);
+            primary.setName(PRIMARY_NAME);
+            UiTooltips.tip(primary, "tip_uxp22_sheet_primary");
+            primary.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    askBest();
+                }
+            });
+            bar.add(primary).left();
+            VisLabel link = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menu, other, other.getName());
+            link.setName(OPPONENT_LINK_NAME);
+            bar.add(link).left().padLeft(UiTheme.space("sm"));
+            TeamSheets.Check check = TeamSheets.check(sheet, club, game, benchMatch);
+            if (check.playsShort()) {
+                why = LanguageModLoader.format("uxp22_sheet_why_short", check.fitMen());
+            } else if (!check.unavailable().isEmpty()) {
+                why = LanguageModLoader.format("uxp22_sheet_why_out", check.unavailable().size());
+            } else if (check.hasEmptyPlaces()) {
+                why = LanguageModLoader.format("uxp22_sheet_why_empty", TeamShape.SLOTS - check.filled());
+            } else {
+                why = LanguageModLoader.getValue("uxp22_sheet_why_ready");
+            }
+        }
+        if (bar.hasChildren()) {
+            add(bar).left().colspan(2).row();
+        }
+        VisLabel line = new WrapLabel(why);
+        line.setName(PRIMARY_WHY_NAME);
+        line.setWrap(true);
+        line.setColor(UiTheme.color("text.secondary"));
+        add(line).left().colspan(2).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                .padBottom(UiTheme.space("sm")).row();
+    }
+
+    /** UXP-22: the date a man is out until, by his reason, or null */
+    static java.time.LocalDateTime outUntil(Player p, Availability.Reason reason) {
+        switch (reason) {
+            case UNREGISTERED:
+                return p.getRegistrationDue();
+            case SUSPENDED:
+                return p.getSuspendedUntil();
+            case FA_SUSPENDED:
+                return p.getFaBanUntil();
+            case AWAY:
+                return p.getAwayUntil();
+            case INJURED:
+                return p.getInjury() != null ? p.getInjury().getUntil() : null;
+            default:
+                return null;
+        }
+    }
+
+    /** UXP-22: the reason a man cannot play the next match as a line ("Awaiting registration, until 31 Aug") */
+    private String outReason(Player p, Availability.Reason reason) {
+        if (reason == Availability.Reason.AVAILABLE) {
+            return barred().contains(p.getId()) ? barredLine(p) : foreignLine(p);
+        }
+        String word = LanguageModLoader.getValue(reason.labelKey());
+        java.time.LocalDateTime until = outUntil(p, reason);
+        return until != null ? LanguageModLoader.format("uxp22_sheet_out_until", word, GameFormat.mediumDate(until.toLocalDate()))
+                : word;
+    }
+
+    /** UXP-22: each man of the squad who cannot play (unfit, suspended, unregistered, away, barred), each with why */
+    private VisTable outList(Map<Long, Player> squad) {
+        VisTable card = card("uxp22_sheet_out_heading");
+        card.setName(OUT_LIST_NAME);
+        VisTable rows = new VisTable(true);
+        java.util.Set<Long> barred = barred();
+        java.util.Set<Long> foreign = foreignBarred();
+        int n = 0;
+        for (Player p : squad.values()) {
+            Availability.Reason reason = TeamSheets.reasonOut(p);
+            boolean deadline = reason == Availability.Reason.AVAILABLE && barred.contains(p.getId());
+            boolean abroad = reason == Availability.Reason.AVAILABLE && !deadline && foreign.contains(p.getId());
+            if (reason == Availability.Reason.AVAILABLE && !deadline && !abroad) {
+                continue;
+            }
+            rows.add(com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p))).left()
+                    .width(UiTheme.size("col.wide"));
+            VisLabel why = new WrapLabel(outReason(p, reason));
+            why.setWrap(true);
+            why.setColor(UiTheme.color("state.critical"));
+            rows.add(why).left().width(UiTheme.size("col.xwide")).row();
+            n++;
+        }
+        if (n == 0) {
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("uxp22_sheet_out_none"));
+            none.setColor(UiTheme.color("text.secondary"));
+            rows.add(none).left();
+        }
+        card.add(rows).left();
+        return card;
     }
 
     /** SHEET-01: "Best shape and style": what it would change, then Accept / Cancel. */
