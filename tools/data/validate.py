@@ -6420,8 +6420,23 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("version", "confidence", "notes", "roles", "discOffset"):
+        if k not in ("version", "confidence", "notes", "roles", "discOffset", "namedMarker"):
             rep.error(where, f"unknown field `{k}`")
+    if "namedMarker" in data:  # TAC66-29: the instant result's factors for a named man-marker (dated, placeholder)
+        nm = data["namedMarker"]
+        if not isinstance(nm, dict):
+            rep.error(where, "`namedMarker` must be an object")
+        else:
+            for k in nm:
+                if k not in ("fromSeason", "attack", "defence", "note"):
+                    rep.error(where, f"`namedMarker` has unknown field `{k}`")
+            for k in ("attack", "defence"):
+                v = nm.get(k)
+                if isinstance(v, bool) or not isinstance(v, (int, float)) or not 0.9 <= v <= 1.1:
+                    rep.error(where, f"`namedMarker.{k}` must be a number in [0.9, 1.1]")
+            fs = nm.get("fromSeason")
+            if isinstance(fs, bool) or not isinstance(fs, int):
+                rep.error(where, "`namedMarker.fromSeason` must be an integer season")
     if "discOffset" in data:  # REV65-11: the tactics board's disc offset bounds (shares of half length / half width)
         off = data["discOffset"]
         if not isinstance(off, dict):
