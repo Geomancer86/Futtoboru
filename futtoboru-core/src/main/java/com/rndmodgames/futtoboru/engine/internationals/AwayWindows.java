@@ -208,7 +208,7 @@ public final class AwayWindows {
      * with no window row of its own, so a body's researched rows always win. Null when there is none.
      */
     NationalData.Window confederationWindow(String country, LocalDate day, String kind) {
-        if (national == null || country == null || hasOwnFriendlyRows(country, day)) {
+        if (national == null || country == null || hasOwnFriendlyRows(country, day) && !sparseOwnRows(country, day)) {
             return null;
         }
         NationalData.Side side = national.side(country);
@@ -229,6 +229,24 @@ public final class AwayWindows {
             }
         }
         return any;
+    }
+
+    /** NATARG-08 placeholder (D30): a year whose own window rows allow fewer matches than this is filled from the confederation. */
+    static final int MIN_OWN_MATCHES = 6;
+
+    /**
+     * NATARG-08: whether the own friendly and tour rows of {@code country}'s bodies allow fewer than
+     * {@link #MIN_OWN_MATCHES} matches in the year of {@code day}: the confederation's default window then also
+     * fills the days outside its own rows, so a side with a few sourced dates still plays a year of friendlies.
+     */
+    boolean sparseOwnRows(String country, LocalDate day) {
+        int n = 0;
+        for (Map.Entry<String, String> body : bodyCountry.entrySet()) {
+            if (country.equals(body.getValue())) {
+                n += national.ownMatchesInYear(body.getKey(), day);
+            }
+        }
+        return n < MIN_OWN_MATCHES;
     }
 
     /** Whether a body of {@code country} has a friendly or tour window row of its own that covers {@code day}. */
@@ -262,7 +280,7 @@ public final class AwayWindows {
                 }
             }
         }
-        if (held != null || hasOwnFriendlyRows(country, day)) {
+        if (held != null || hasOwnFriendlyRows(country, day) && !sparseOwnRows(country, day)) {
             return held;
         }
         NationalData.Window w = confederationWindow(country, day, AiWindows.KIND_FRIENDLY);

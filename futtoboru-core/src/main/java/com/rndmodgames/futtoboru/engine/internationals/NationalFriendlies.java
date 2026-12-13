@@ -225,7 +225,7 @@ public final class NationalFriendlies {
         return c == null || c.existsOn(day);
     }
 
-    private static String continent(String country) {
+    static String continent(String country) {
         DatabaseLoader db = DatabaseLoader.getInstance();
         Country c = db == null ? null : db.getCountryByDataId(country);
         return c == null || c.getContinent() == null ? null : c.getContinent().getDataId();

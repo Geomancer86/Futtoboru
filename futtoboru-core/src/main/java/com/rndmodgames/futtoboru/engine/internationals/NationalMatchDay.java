@@ -216,8 +216,36 @@ public final class NationalMatchDay {
                         tie.winner().equals(NationalJob.country(game)) ? "nat21_ko_through" : "nat21_ko_out"));
             }
             messages.deliverMessage(m);
+            Press.Paper second = secondPaper(game);
+            if (second != null) { // NATARG-02: the country's other paper (the English-language one) reports it too
+                Message other = report(game, f, e, second);
+                if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
+                    LetterTokens.append(other, " " + LanguageModLoader.getValue(
+                            tie.winner().equals(NationalJob.country(game)) ? "nat21_ko_through" : "nat21_ko_out"));
+                }
+                messages.deliverMessage(other);
+            }
         }
         return e;
+    }
+
+    /**
+     * NATARG-02: a second paper of the player's country, read in the year: the last of its press that is not the own
+     * paper (the data lists the English-language paper after the Spanish ones); null when the country has one paper.
+     */
+    static Press.Paper secondPaper(SaveGame game) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Press press = db == null ? Press.none() : db.getPress();
+        LocalDate day = game.getGameDate() == null ? null : game.getGameDate().toLocalDate();
+        java.util.List<Press.Paper> all = press.forCountry(NationalJob.country(game))
+                .during(day == null ? null : day.getYear()).all();
+        Press.Paper own = paper(game);
+        for (int i = all.size() - 1; i >= 0; i--) {
+            if (!all.get(i).id().equals(own.id())) {
+                return all.get(i);
+            }
+        }
+        return null;
     }
 
     /** The paper of the player's country (the default press when it has none of its own). */
@@ -244,12 +272,16 @@ public final class NationalMatchDay {
 
     /** The paper's word after the match: the score and a line by the result. */
     public static Message report(SaveGame game, CallUps.Fixture f, NationalRecord.Entry e) {
+        return report(game, f, e, paper(game));
+    }
+
+    /** The report of {@code paper} on the match. */
+    static Message report(SaveGame game, CallUps.Fixture f, NationalRecord.Entry e, Press.Paper paper) {
         String own = NationalJob.country(game);
         boolean home = own.equals(e.home());
         int mine = home ? e.homeGoals() : e.awayGoals();
         int theirs = home ? e.awayGoals() : e.homeGoals();
         String other = home ? e.away() : e.home();
-        Press.Paper paper = paper(game);
         Message m = letter(MSG_REPORT, game);
         m.setTitle(LanguageModLoader.format("nat19_report_title", paper.name(), CallUps.countryName(e.home()),
                 e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away())));

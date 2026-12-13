@@ -157,7 +157,7 @@ public class NationalDeskScreenTable extends VisTable {
         }
         for (CallUps.Fixture f : desk.fixtures()) {
             line(fixtures, LanguageModLoader.format("nat_desk_fixture", GameFormat.mediumDate(f.date()),
-                    CallUps.countryName(f.home()), CallUps.countryName(f.away()), competition(f.competition())),
+                    CallUps.countryName(f.home()), CallUps.countryName(f.away()), competition(f.competition(), f.date())),
                     "text.primary");
         }
         flow.with(fixtures);
@@ -201,7 +201,7 @@ public class NationalDeskScreenTable extends VisTable {
         for (NationalRecord.Entry e : desk.results()) {
             line(results, LanguageModLoader.format("nat_desk_result", GameFormat.mediumDate(e.day()),
                     CallUps.countryName(e.home()), e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away()),
-                    competition(e.competition())), "text.primary");
+                    competition(e.competition(), e.day())), "text.primary");
         }
         flow.with(results);
 
@@ -254,7 +254,7 @@ public class NationalDeskScreenTable extends VisTable {
                         CallUps.countryName(next.away()), date),
                 "tip_uxp27_nd_name",
                 LanguageModLoader.format(desk.provisional() ? "uxp27_nd_why_provisional" : "uxp27_nd_why_next",
-                        competition(next.competition()), date,
+                        competition(next.competition(), next.date()), date,
                         desk.squad().size(), ofMine), () -> {
                             if (menuManager != null) {
                                 menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_POOL);
@@ -390,10 +390,10 @@ public class NationalDeskScreenTable extends VisTable {
         box.setItems(names);
     }
 
-    private static String competition(String c) {
+    private static String competition(String c, java.time.LocalDate day) {
         return c == null || c.isBlank() ? LanguageModLoader.getValue("nat_desk_friendly")
                 : AiWindows.KIND_FRIENDLY.equals(c) ? LanguageModLoader.getValue("nat_desk_friendly")
-                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : NationalUx.competitionName(c);
+                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : NationalUx.competitionName(c, day);
     }
 
     private static String name(NationalDesk.Man m) {
