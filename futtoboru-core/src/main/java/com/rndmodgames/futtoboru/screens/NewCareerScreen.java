@@ -1710,7 +1710,7 @@ public class NewCareerScreen implements Screen {
         startPicked = true;
         choices.startDate(startOptions().get(index));
         if (startWhy != null) {
-            startWhy.setText(text(choices.startDate().whyKey()));
+            startWhy.setText(startWhyLine(choices.startDate()));
         }
     }
 
@@ -1965,7 +1965,7 @@ public class NewCareerScreen implements Screen {
         ShellChoice startChoice = skin.segmented(startLabels, starts.indexOf(choices.startDate()), this::pickStart);
         startChoice.setName("start-dial");
         content.add(startChoice).left().row();
-        startWhy = new WrapLabel(text(choices.startDate().whyKey()), skin.smallDimStyle);
+        startWhy = new WrapLabel(startWhyLine(choices.startDate()), skin.smallDimStyle);
         startWhy.setName("start-why");
         startWhy.setWrap(true);
         shareWidth(content.add(startWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
@@ -2708,6 +2708,12 @@ public class NewCareerScreen implements Screen {
     }
 
     /** FIX-START-REENTRY: the day the running start takes the club to, from the country's calendar data */
+    /** ARG67R-09: the start's why line with the day it runs to, from the season's own start data */
+    String startWhyLine(StartDate start) {
+        return start.why(choices.season() == null ? null : choices.season().getStartDate(),
+                choices.startingCountry() != null ? choices.startingCountry().getDataId() : null);
+    }
+
     private java.time.LocalDate workingTarget() {
         if (choices.season() == null || choices.season().getStartDate() == null) {
             return null;

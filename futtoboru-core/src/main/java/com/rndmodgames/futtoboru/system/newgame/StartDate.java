@@ -75,6 +75,13 @@ public enum StartDate {
         return day.isAfter(seasonStart) ? day : seasonStart;
     }
 
+    /** ARG67R-09: the choice's one-line "why" with the day it runs to, from the season's start data ("From 3 Mar 1967: ...") */
+    public String why(LocalDateTime seasonStart, String country) {
+        LocalDateTime day = seasonStart == null ? null : target(seasonStart, country);
+        return com.rndmodgames.localization.LanguageModLoader.format(whyKey(),
+                day == null ? "" : com.rndmodgames.localization.GameFormat.mediumDate(day.toLocalDate()));
+    }
+
     /** FIX-START-REENTRY: the day the start runs the club up to (opening day or the pre-season month), from the calendar data */
     public LocalDateTime target(LocalDateTime seasonStart, String country) {
         return this == OPENING ? openingDay(seasonStart, country) : deskDay(seasonStart);

@@ -33,11 +33,18 @@ public final class CalendarRules {
         final MonthDay anchor;
         final boolean onOrAfter;
         final DayOfWeek weekday;
+        /** ARG67R-03: a league's regular match day when it is not the opening's weekday (null: the same weekday) */
+        final DayOfWeek matchWeekday;
 
         public DayRule(MonthDay anchor, boolean onOrAfter, DayOfWeek weekday) {
+            this(anchor, onOrAfter, weekday, null);
+        }
+
+        DayRule(MonthDay anchor, boolean onOrAfter, DayOfWeek weekday, DayOfWeek matchWeekday) {
             this.anchor = anchor;
             this.onOrAfter = onOrAfter;
             this.weekday = weekday;
+            this.matchWeekday = matchWeekday;
         }
 
         /** The date in the season starting in {@code startYear} (July to December that year, else the next). */
@@ -450,6 +457,9 @@ public final class CalendarRules {
                 founding = monthDay(league.getString("founding"));
             }
             opens = dayRule(league.get("opens"), opens);
+            if (league.has("matchDay")) { // ARG67R-03: the league's regular match day, the opening day kept as sourced
+                opens = new DayRule(opens.anchor, opens.onOrAfter, opens.weekday, weekday(league.getString("matchDay"), null));
+            }
             closes = dayRule(league.get("closes"), closes);
             midweek = weekday(league.getString("midweek", null), midweek);
             if (league.has("breakFrom") && league.has("breakTo")) {

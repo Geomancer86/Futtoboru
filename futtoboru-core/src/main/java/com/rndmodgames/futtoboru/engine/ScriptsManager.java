@@ -541,6 +541,27 @@ public class ScriptsManager {
                     java.time.LocalDateTime seasonEnd = calendar.leagueClosing()
                             .atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
                     
+                    // ARG67R-03: the letter gives this league's own first and last match day, not its country's calendar
+                    if (fixtures != null) {
+                        java.time.LocalDateTime first = null;
+                        java.time.LocalDateTime last = null;
+                        for (com.rndmodgames.futtoboru.data.Match fixture : fixtures) {
+                            java.time.LocalDateTime at = fixture == null ? null : fixture.getMatchDateTime();
+                            if (at != null && (first == null || at.isBefore(first))) {
+                                first = at;
+                            }
+                            if (at != null && (last == null || at.isAfter(last))) {
+                                last = at;
+                            }
+                        }
+                        if (first != null && !first.isBefore(seasonStart)) {
+                            seasonStart = first;
+                        }
+                        if (last != null) {
+                            seasonEnd = last;
+                        }
+                    }
+
                     // Only send league welcome message to player's club (if player has a club)
                     com.rndmodgames.futtoboru.data.Club playerClub = currentGame.getCurrentClub();
                     if (playerClub != null && league.getLeagueClubs() != null) {

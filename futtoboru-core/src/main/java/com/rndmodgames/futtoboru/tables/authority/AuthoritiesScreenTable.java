@@ -94,6 +94,8 @@ public class AuthoritiesScreenTable extends VisTable {
                     (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
                             body, office, today, Futtoboru.randomOf((Futtoboru) game)),
                     body -> blocLines(save, body, today, Futtoboru.randomOf((Futtoboru) game)))
+                .withHomeCountry(save.getCurrentClub() == null || save.getCurrentClub().getCountry() == null ? null
+                        : save.getCurrentClub().getCountry().getDataId())
                 .withLobbying(lobbying(save, today, Futtoboru.randomOf((Futtoboru) game)))
                 .withFormatting(formatting(save, today, Futtoboru.randomOf((Futtoboru) game),
                         ((Futtoboru) game).getGameEngine() != null

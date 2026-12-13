@@ -29,6 +29,7 @@
           "source": "https://www.rsssf.org/tablesa/arg67.html",
           "notes": "The Nacional's last day, 17 December 1967 (RSSSF arg67). Weekday is the calendar day of that date, not a printed rule."
         },
+        "matchDay": "sunday",
         "sources": [
           "https://www.rsssf.org/tablesa/arg67.html"
         ],

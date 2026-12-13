@@ -288,8 +288,11 @@ public class ReElectionManager {
                 + vote.getMeeting().toLocalDate());
 
         MessageManager messages = game.getGameEngine().getMessageManager();
-        messages.deliverMessage(callMessage(league, season, vote));
         Club own = ownClub();
+        // ARG67R-10: the call goes to the player whose league it is, or whose club is in the vote; not to another body's club
+        if (Leagues.isNewsFor(save(), league) || (own != null && vote.candidates().contains(own.getId()))) {
+            messages.deliverMessage(callMessage(league, season, vote));
+        }
         if (own != null && own.getId().equals(vote.getOwnClubId())) {
             messages.deliverMessage(applyMessage(league, season, vote, own, now)); // ALL-01d
         }
