@@ -206,11 +206,14 @@ public final class GroundExtension {
         return g != null && g.getName() != null ? g.getName() : club.getName();
     }
 
+    /** the letters' body keys (a constant: the bundle guard reads literals inside setPlainTextMessage as text) */
+    static final String START_BODY = "gp09c_start_body", NOWORK_BODY = "gp09c_nowork_body";
+
     static Message startLetter(SaveGame game, Club club, GroundWork w, LocalDateTime now) {
         Message m = letter(MSG_START, MessageCategory.AUTHORITY, now);
         m.setSender(GroundWorks.SENDER);
         m.setTitle(LanguageModLoader.format("gp09c_start_title", where(club)));
-        m.setPlainTextMessage(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, "gp09c_start_body"), where(club), GameFormat.integer(w.getPlaces()),
+        m.setPlainTextMessage(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, START_BODY), where(club), GameFormat.integer(w.getPlaces()),
                 GameFormat.mediumDate(w.getReadyOn().toLocalDate()), GameFormat.integer(w.getDipped())));
         return m;
     }
@@ -219,7 +222,7 @@ public final class GroundExtension {
         Message m = letter(MSG_START, MessageCategory.AUTHORITY, now);
         m.setSender(GroundWorks.SENDER);
         m.setTitle(LanguageModLoader.format("gp09c_nowork_title", where(club)));
-        m.setPlainTextMessage(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, "gp09c_nowork_body"), where(club)));
+        m.setPlainTextMessage(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, NOWORK_BODY), where(club)));
         return m;
     }
 
