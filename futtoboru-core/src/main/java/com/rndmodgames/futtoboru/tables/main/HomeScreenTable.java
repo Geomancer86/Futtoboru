@@ -649,7 +649,7 @@ public class HomeScreenTable extends VisTable {
                 line(card, format("dashboard_scorers", result.scorers()), "text.secondary");
             }
             if (result.attendance() > 0) {
-                line(card, format("dashboard_attendance", result.attendance()), "text.secondary");
+                line(card, format("dashboard_attendance", com.rndmodgames.localization.GameFormat.integer(result.attendance())), "text.secondary");
             }
         }
         link(card, "match_history", GameScreenId.MATCH_HISTORY);
