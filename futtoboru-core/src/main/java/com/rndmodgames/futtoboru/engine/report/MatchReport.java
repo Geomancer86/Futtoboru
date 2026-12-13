@@ -92,6 +92,7 @@ public final class MatchReport {
         VARIANTS.put("report_disputed_lm", 3);
         VARIANTS.put("report_disputed_denied_lm", 2);
         VARIANTS.put("report_voice_crowd_lm", 2);
+        VARIANTS.put("report_voice_flag_ln", 2); // FIX-LEFTOVERS-1213: the same call, neutral linesmen (1965)
         VARIANTS.put("report_voice_flag_lm", 2); // ENG-LINESMEN: a club linesman's flag decided a call
         VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
@@ -735,7 +736,8 @@ public final class MatchReport {
                         return format(variant(linesmen ? "report_voice_crowd_lm" : "report_voice_crowd"), f.home(), when);
                     }
                     if (i.detail() == 3) { // ENG-LINESMEN: a club linesman's flag carried the referee
-                        return format(variant("report_voice_flag_lm"), team(i.home()), when);
+                        return format(variant(crew != null && crew.neutral() ? "report_voice_flag_ln" : "report_voice_flag_lm"),
+                                team(i.home()), when);
                     }
                     // REF-01: the home umpire by name (same variant count, so the report's stream is unchanged)
                     return crew == null ? format(variant("report_voice_lean"), f.home(), when)

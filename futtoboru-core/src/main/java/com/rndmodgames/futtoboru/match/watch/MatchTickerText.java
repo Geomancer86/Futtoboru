@@ -70,6 +70,11 @@ public final class MatchTickerText {
         commentary.linesmen(linesmen);
     }
 
+    /** FIX-LEFTOVERS-1213: neutral linesmen (1965) instead of club linesmen. */
+    public void neutral(boolean neutral) {
+        commentary.neutral(neutral);
+    }
+
     /** True for the lines the ticker sets in heavier type (goals, the whistles, the woodwork). */
     public static boolean emphasised(MatchEvent e) {
         switch (e.type()) {

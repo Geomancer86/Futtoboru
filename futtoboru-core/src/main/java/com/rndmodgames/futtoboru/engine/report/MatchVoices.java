@@ -530,6 +530,7 @@ public final class MatchVoices {
         if (crew != null) {
             ticker.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
             ticker.linesmen(crew.linesmen()); // ERA-1891-VIEW
+            ticker.neutral(crew.neutral());
         }
         Picker corners = new Picker(matchKey, text);
         for (MatchEvent e : log.events()) {
