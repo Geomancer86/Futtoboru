@@ -9,6 +9,7 @@ import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.TreeMap;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -91,9 +92,11 @@ public final class AiLeanings {
     private final List<RoleRule> roles;
     private final double clearMargin;
     private final Map<String, List<Row>> rows;
+    private final Set<String> sideIds;
 
     private AiLeanings(Map<String, TraitLean> traits, Map<String, BookLean> books, BookLean defaultBook,
-            List<RoleRule> roles, double clearMargin, Map<String, List<Row>> rows) {
+            List<RoleRule> roles, double clearMargin, Map<String, List<Row>> rows, Set<String> sideIds) {
+        this.sideIds = sideIds;
         this.traits = traits;
         this.books = books;
         this.defaultBook = defaultBook;
@@ -151,6 +154,7 @@ public final class AiLeanings {
             }
         }
         Map<String, List<Row>> rows = new LinkedHashMap<>();
+        Set<String> sides = new java.util.LinkedHashSet<>();
         if (identities != null) {
             JsonValue root = new JsonReader().parse(identities);
             if (root == null || root.getInt("version", 0) != 1) {
@@ -165,8 +169,12 @@ public final class AiLeanings {
                 }
                 JsonValue src = c.get("source");
                 String shape = c.getString("shape", null);
-                rows.computeIfAbsent(c.getString("club"), k -> new ArrayList<>())
-                        .add(new Row(c.getString("club"), LocalDate.parse(c.getString("from")),
+                String id = c.getString("side", c.getString("club", null));
+                if (c.has("side")) {
+                    sides.add(id); // NAT-IDENT: a national side's row, not a club's
+                }
+                rows.computeIfAbsent(id, k -> new ArrayList<>())
+                        .add(new Row(id, LocalDate.parse(c.getString("from")),
                                 LocalDate.parse(c.getString("until")), shape != null ? TeamShape.valueOf(shape) : null,
                                 settings, c.getBoolean("markDanger", false), src.getString("tag"),
                                 src.getString("ref"), words(c.get("tags")), words(c.get("roles")),
@@ -174,7 +182,7 @@ public final class AiLeanings {
             }
         }
         return new AiLeanings(Collections.unmodifiableMap(traits), Collections.unmodifiableMap(books), defaultBook,
-                List.copyOf(roles), margin, rows);
+                List.copyOf(roles), margin, rows, Set.copyOf(sides));
     }
 
     private static List<String> words(JsonValue list) {
@@ -255,6 +263,11 @@ public final class AiLeanings {
     /** TAC66-30: the data ids of every club with a row, file order */
     public List<String> clubIds() {
         return List.copyOf(rows.keySet());
+    }
+
+    /** NAT-IDENT: true when {@code id} is a national side's (a row keyed by {@code side}), not a club's. */
+    public boolean isSide(String id) {
+        return sideIds.contains(id);
     }
 
     /** @return every row of the club, file order */

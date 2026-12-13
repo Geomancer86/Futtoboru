@@ -58,8 +58,20 @@ public final class PlayLike {
      */
     public static List<Entry> entries(AiLeanings leanings, LocalDate today, String country,
             Function<String, ClubInfo> club) {
+        return entries(leanings, today, country, club, false);
+    }
+
+    /**
+     * NAT-IDENT: as above; {@code national} picks the national sides' rows (the player manages a national side) instead
+     * of the clubs' (a side's {@link ClubInfo} is its name and country).
+     */
+    public static List<Entry> entries(AiLeanings leanings, LocalDate today, String country,
+            Function<String, ClubInfo> club, boolean national) {
         List<Entry> out = new ArrayList<>();
         for (String id : leanings.clubIds()) {
+            if (leanings.isSide(id) != national) {
+                continue;
+            }
             List<AiLeanings.Row> rows = new ArrayList<>(leanings.rows(id));
             rows.sort(Comparator.comparing(AiLeanings.Row::from));
             LocalDate from = null, until = null;
