@@ -53,11 +53,16 @@ public final class ChairmanLetter {
         m.setTitle(LanguageModLoader.getValue("chairman_letter_title"));
         // LINK-ALL-01: the chairman and the club named in the text are links
         LetterTokens.set(m, LanguageModLoader.format("chairman_letter_body", LetterTokens.person(owner, name),
-                LetterTokens.club(club), budget, bill, wageRule(day, club), Integer.toString(squad),
+                LetterTokens.club(club), budget, bill, wageRule(day, club) + basisLine(wages), Integer.toString(squad),
                 LanguageModLoader.getValue("chairman_letter_signed")));
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
+    }
+
+    /** FIX-REV3-MONEY (REV3-01): " " and what the budget is reckoned on (the Finances line says the same), or "" */
+    static String basisLine(WageBudget wages) {
+        return wages != null && wages.basisKey() != null ? " " + LanguageModLoader.getValue(wages.basisKey()) : "";
     }
 
     /** the line on the League's wage rule on the day: no maximum wage, or the cap still in force */

@@ -650,6 +650,11 @@ public class CommitteeScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, means),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
                         com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)));
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.MeansBasis basis = // FIX-REV3-MONEY (REV3-01)
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.meansBasis(game, club, season, now.toLocalDate());
+        if (basis != null) {
+            line = line + " " + LanguageModLoader.getValue(basis.key());
+        }
         int pct = com.rndmodgames.futtoboru.engine.contracts.WageRelief.grantPercent(club, season);
         return pct <= 0 ? line : line + " " + LanguageModLoader.format("means_grant_line", GameFormat.integer(pct));
     }
