@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV65-R3 (fresh review of the 1965 England + 1967 Argentina careers from screen dumps: bugs and QoL as cards), NAT-IDENT (national sides as Play-like identities, sourced: e.g. Ramsey England 1966), SPD-04 (Maven JVM flags + incremental compile, prune merged branches), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV65-R3`, `ws/NAT-IDENT`, `ws/SPD-04`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
+| REV65-R3 (fresh review of the 1965 England + 1967 Argentina careers from screen dumps: bugs and QoL as cards), SPD-04 (Maven JVM flags + incremental compile, prune merged branches), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV65-R3`, `ws/SPD-04`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
