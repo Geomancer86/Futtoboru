@@ -130,7 +130,8 @@ class NationalJobTests {
         assertEquals("scotland", desk.country());
         assertEquals(List.of("f-next", "f-later"), desk.fixtures().stream().map(CallUps.Fixture::id).toList());
         assertEquals("f-next", desk.next().id());
-        assertTrue(desk.squad().isEmpty(), "nobody called up yet");
+        assertTrue(desk.squad().stream().noneMatch(m -> m.player().getCallUpMatch() != null), "nobody called up yet");
+        assertEquals(!desk.squad().isEmpty(), desk.provisional(), "FIX-NATARG-A: any man shown is the provisional squad");
         assertEquals(List.of("r3", "r1"), desk.results().stream().map(NationalRecord.Entry::fixtureId).toList());
         assertEquals(3, desk.score(desk.results().get(0))[0], "the side's own goals first");
         assertEquals("ireland", desk.opponent("ireland", "scotland"));
