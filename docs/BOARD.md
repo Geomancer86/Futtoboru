@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-ASM (D89 review: authority politics in play, Argentina 1967 club board -> AFA presidency), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ASM`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| REV-NAC67-B (review the 1967 Nacional as played: fixtures, format, interior clubs, crowds/money after Aug, match stats, who qualified), REV-ASM (D89 review: authority politics in play, Argentina 1967 club board -> AFA presidency), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAC67-B`, `ws/REV-ASM`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
