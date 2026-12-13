@@ -34,7 +34,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * trainers' news is a few letters and a digest; generated trainers carry their club's country's names; a pase between
  * two Argentine clubs is quoted in m$n.
  */
-@Tag("slow")
+@Tag("long")
 class Arg67rCareerTest {
 
     @Test

@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ARG67R-D (ARG67R-01 gameplay half: interior clubs' season income beyond 8 league games (friendlies, visits of Buenos Aires clubs, local cups), AI too; accented AFA name), REV-NATARG (D88+D85 review: Argentina national side 1965-67, 1966 World Cup + 1967 Sudamericano, from dumps; bugs as cards), REV-SCO65 (D80 review: a Scotland 1965-66 club career from dumps; bugs as cards), FIX-ARG67R-B (ARG67R-02/04/07/11/13: wage budget check, @argentina@manager words, trainer news flood + names, m$n symbol, NPEs with no club),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG67R-D`, `ws/REV-NATARG`, `ws/REV-SCO65`, `ws/FIX-ARG67R-B`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-ARG67R-D (ARG67R-01 gameplay half: interior clubs' season income beyond 8 league games (friendlies, visits of Buenos Aires clubs, local cups), AI too; accented AFA name), REV-NATARG (D88+D85 review: Argentina national side 1965-67, 1966 World Cup + 1967 Sudamericano, from dumps; bugs as cards), REV-SCO65 (D80 review: a Scotland 1965-66 club career from dumps; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG67R-D`, `ws/REV-NATARG`, `ws/REV-SCO65`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,6 +168,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
+| ARG67R-14 | Talleres 1967 weekly wage budget 89,328 -> 144,018 m$n (+61%) between day one and June on the same "ground" basis: trace the cause; if real (dues/gates), the letter/Finances say why it grew | S |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
