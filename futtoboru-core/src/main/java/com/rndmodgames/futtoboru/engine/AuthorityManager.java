@@ -1347,6 +1347,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         int round = edition.getDrawnRounds() + 1;
         List<Match> matches = getMatchesForEdition(edition);
         List<Match> ties = new ArrayList<>();
+        List<Match> before = new ArrayList<>(); // FIX-L4-CUPS: the round before's ties (not their replays)
         LocalDate previousRoundDay = null;
         int lastRound = 0;
         for (Match m : matches) {
@@ -1356,9 +1357,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             lastRound = Math.max(lastRound, m.getRound());
             if (m.getRound() == round) {
                 ties.add(m);
-            } else if (m.getRound() == round - 1 && m.getMatchDateTime() != null) {
-                LocalDate d = m.getMatchDateTime().toLocalDate();
-                previousRoundDay = previousRoundDay == null || d.isAfter(previousRoundDay) ? d : previousRoundDay;
+            } else if (m.getRound() == round - 1) {
+                before.add(m);
+                if (m.getMatchDateTime() != null) {
+                    LocalDate d = m.getMatchDateTime().toLocalDate();
+                    previousRoundDay = previousRoundDay == null || d.isAfter(previousRoundDay) ? d : previousRoundDay;
+                }
             }
         }
         if (ties.isEmpty()) {
@@ -1384,8 +1388,31 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 clubs.add(id);
             }
         }
+        // FIX-L4-CUPS (L4-03): a tie of the round before still in replays by the time the round must be drawn goes
+        // into the draw as "the winner of" that tie (as the FA drew them), so its round is played on its day; waiting
+        // for it (a third replay on 19 October) left the first round proper undrawn on its day and the clubs drawn
+        // against the qualifiers without a tie. Its slot is filled when the tie is decided (CupBracketManager)
+        List<Match> pending = new ArrayList<>();
         if (clubs.size() < 2 * ties.size()) {
-            return; // a tie of the round before is not decided yet
+            LocalDate roundDay = null;
+            for (Match tie : ties) {
+                LocalDate d = tie.getMatchDateTime() != null ? tie.getMatchDateTime().toLocalDate() : null;
+                roundDay = d != null && (roundDay == null || d.isBefore(roundDay)) ? d : roundDay;
+            }
+            if (roundDay == null || currentDate.toLocalDate().isBefore(roundDay.minusDays(LATE_DRAW_DAYS))) {
+                return; // a tie of the round before is not decided yet, and the round can wait for it
+            }
+            for (Match m : before) {
+                if (!clubs.contains(m.getHomeClubId()) && !clubs.contains(m.getAwayClubId())) {
+                    pending.add(m);
+                }
+            }
+            if (clubs.size() + pending.size() != 2 * ties.size()) {
+                Log.warn(Log.ENGINE_AUTHORITY, "AuthorityManager", edition.getName() + " round " + round + ": "
+                        + clubs.size() + " clubs and " + pending.size() + " undecided ties for " + ties.size()
+                        + " ties; the draw waits");
+                return;
+            }
         }
         SeasonCalendar calendar = cupCalendar(cup, edition, currentDate);
         if (previousRoundDay != null
@@ -1395,8 +1422,18 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (round == edition.getQualifyingRounds() + 1 && currentDate.toLocalDate().isBefore(calendar.cupFirstDraw())) {
             return; // FIX-CUPDRAW: the qualifiers wait for the first round proper's draw day (January)
         }
+        for (Match m : pending) {
+            clubs.add(-m.getId()); // FIX-L4-CUPS: a place for the winner of a tie still undecided
+        }
         drawRound(cup, edition, round, ties, clubs, lastRound);
     }
+
+    /**
+     * FIX-L4-CUPS: the round's draw goes ahead this many days before its day with a tie of the round before still
+     * undecided (in the draw as its winner); the FA Cup's first round proper was drawn on the Monday before the
+     * Saturday. Placeholder (D30).
+     */
+    static final int LATE_DRAW_DAYS = 5;
 
     /**
      * FIX-CUPDRAW: the dates of the qualifying rounds of an edition drawn on {@code drawDay} (before the first round
@@ -1637,6 +1674,19 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         messageManager.deliverMessage(msg);
     }
 
+    /**
+     * FIX-L4-CUPS: a drawn tie's two places, a club id or (negative) the winner of an undecided tie of the round before.
+     * In a draw with such places every tie's links are the draw's own (a winner fills only the place drawn for it).
+     */
+    private static void setDrawn(Match tie, Long home, Long away, boolean pendingSlots) {
+        tie.setHomeClubId(home != null && home >= 0 ? home : null);
+        tie.setAwayClubId(away != null && away >= 0 ? away : null);
+        if (pendingSlots) {
+            tie.setParentMatch1Id(home != null && home < 0 ? -home : null);
+            tie.setParentMatch2Id(away != null && away < 0 ? -away : null);
+        }
+    }
+
     private void drawRound(Competition cup, CompetitionEdition edition, int round, List<Match> ties, List<Long> clubs,
             int lastRound) {
         java.util.Collections.sort(clubs); // the draw does not depend on the order the ties finished in
@@ -1665,17 +1715,20 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         Club player = currentGame.getCurrentClub();
         boolean playerDrawn = false;
         boolean roundLetter = roundLetterOnly(cup, edition); // SCO-CUP
+        // FIX-L4-CUPS: a negative id is the winner of the undecided tie of that id: the slot stays empty, linked to it
+        boolean pendingSlots = false;
+        for (Long id : clubs) {
+            pendingSlots |= id != null && id < 0;
+        }
         for (int i = 0; i < ties.size(); i++) {
-            ties.get(i).setHomeClubId(clubs.get(2 * i));
-            ties.get(i).setAwayClubId(clubs.get(2 * i + 1));
+            setDrawn(ties.get(i), clubs.get(2 * i), clubs.get(2 * i + 1), pendingSlots);
         }
         com.rndmodgames.futtoboru.engine.cup.CupClashes.redateLate(currentGame, ties,
                 currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null); // FIX-LONG1
         com.rndmodgames.futtoboru.engine.cup.CupClashes.resolve(currentGame, ties); // START65-11: a League day gives way
         for (int i = 0; i < ties.size(); i++) {
             Match tie = ties.get(i);
-            tie.setHomeClubId(clubs.get(2 * i));
-            tie.setAwayClubId(clubs.get(2 * i + 1));
+            setDrawn(tie, clubs.get(2 * i), clubs.get(2 * i + 1), pendingSlots);
             Club home = currentGame.getClubById(tie.getHomeClubId());
             Club away = currentGame.getClubById(tie.getAwayClubId());
             for (Club c : new Club[] { home, away }) {
@@ -1762,6 +1815,15 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             }
             edition.setExemptClubsIds(exempt);
         }
+        // FIX-L4-CUPS (L4-02): a start season's data list drawn without its structure gives the byes by level (the
+        // 1965-66 League Cup: the Fourth Division in round 1, as sourced; byes were drawn among all 83 clubs)
+        com.rndmodgames.futtoboru.engine.cup.CupStructure seasonStructure = structure == null && knockoutClubs == null
+                && edition.getStartDate() != null
+                ? com.rndmodgames.futtoboru.engine.cup.CupStructure.of(currentGame, cup,
+                        com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, edition.getStartDate().toLocalDate()))
+                : null;
+        List<List<Long>> byeTiers = seasonStructure != null ? seasonStructure.byeTiers(currentGame, entrants)
+                : List.of(List.of(), List.of());
         List<Match> allMatches = structure != null
             ? bracketGenerator.generateStructuredBracket(
                 entryRounds, cup.getId(), edition.getId(),
@@ -1784,7 +1846,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 entrants,
                 cup.getId(),
                 edition.getId(),
-                rounds -> cupRoundDates(cup, rounds, currentDate))
+                rounds -> cupRoundDates(cup, rounds, currentDate),
+                byeTiers.get(0), byeTiers.get(1))
             : bracketGenerator.generateEntryBracket(edition.getParticipantClubsIds(), edition.getExemptClubsIds(),
                 edition.getQualifyingRounds(),
                 com.rndmodgames.futtoboru.engine.cup.CupEntry.PROPER_CLUBS - edition.getExemptClubsIds().size(),
@@ -2971,6 +3034,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             if (edition.getName() != null && edition.getName().contains(nextSeasonNameFragment)) {
                 return false; // Already exists
             }
+            if (edition.getStartDate() != null && com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup,
+                    edition.getStartDate().toLocalDate()) == nextYear) {
+                // FIX-L4-CUPS (L4-06): this season's edition already opened under another name ("1965 FA Charity
+                // Shield"): once it was played on 14 August a second "FA Charity Shield 1965-66" of no clubs opened
+                return false;
+            }
         }
         return true;
     }
@@ -3064,6 +3133,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         com.rndmodgames.futtoboru.engine.cup.CupOptIn.send(currentGame, edition, structure, messageManager, replyBy);
     }
 
+    /** FIX-L4-CUPS: true when the edition's entry is its qualification record's alone (closed: no club applies) */
+    static boolean closedEntry(Competition cup, CompetitionEdition edition) {
+        if (cup == null || cup.getDataId() == null || edition == null || edition.getStartDate() == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.engine.cup.Qualification.Rule rule = com.rndmodgames.futtoboru.engine.cup.Qualification
+                .at(cup.getDataId(), com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup,
+                        edition.getStartDate().toLocalDate()));
+        return rule != null && rule.closed();
+    }
+
     /** CUP-02: the player's club hears whether and how it is in the next cup, with the reason (a "why" line) */
     void cupEntryLetter(Competition cup, CompetitionEdition edition,
             com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry) {
@@ -3076,6 +3156,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         boolean member = com.rndmodgames.futtoboru.engine.cup.NationalCups.member(currentGame, cup, own);
         if (!member && !com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)) {
             return; // FIX-CUP-MEMBER (D31): another association's cup (the FA Cup for River Plate) sends no letter
+        }
+        if (!entry.entrants().contains(own.getId()) && closedEntry(cup, edition)) {
+            return; // FIX-L4-CUPS (L4-06): a cup of qualifiers only (the Charity Shield's two clubs) writes to them alone
         }
         if (!member) {
             // SCO-CUP: the why line of a cup abroad (an English club and the Scottish Cup)
