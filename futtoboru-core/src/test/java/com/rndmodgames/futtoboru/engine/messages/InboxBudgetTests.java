@@ -236,4 +236,10 @@ class InboxBudgetTests extends BaseTest {
         assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY,
                 com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(null));
     }
+
+    @Test
+    void digestFooterIsSingularForOneLetter() {
+        assertTrue(InboxBudget.footer(1).startsWith("1 notice in all"), InboxBudget.footer(1));
+        assertTrue(InboxBudget.footer(3).startsWith("3 notices in all"), InboxBudget.footer(3));
+    }
 }

@@ -118,7 +118,7 @@ class EnglandAgents1965Tests extends BaseTest {
         assertEquals("red-rose-football-final", WeeklyPaper.paperOf(club("preston-north-end", "england"), press).id());
         assertEquals("midland-saturday-football-mail", WeeklyPaper.paperOf(club("aston-villa", "england"), press).id());
         assertEquals("metropolitan-saturday-final", WeeklyPaper.paperOf(club("royal-arsenal", "england"), press).id());
-        assertEquals("scottish-saturday-sports-post", WeeklyPaper.paperOf(club("celtic", "scotland"), press).id());
+        assertEquals("glasgow-herald", WeeklyPaper.paperOf(club("celtic", "scotland"), press).id()); // SCO65-02
         // every 1965 region has a paper of its own
         for (String region : EnglandPools1965Tests.UK65) {
             assertTrue(press.forRegion(region).regions().contains(region), region);

@@ -168,6 +168,8 @@ public class NationalDeskScreenTable extends VisTable {
                     CallUps.countryName(next.home()), CallUps.countryName(next.away())));
             if (desk.squad().isEmpty()) {
                 line(squad, LanguageModLoader.getValue("nat_desk_squad_none"), "text.secondary");
+            } else if (desk.provisional()) { // FIX-NATARG-A: the selectors' men before the letters go
+                line(squad, LanguageModLoader.getValue("nat_desk_squad_provisional"), "text.secondary");
             } else {
                 line(squad, LanguageModLoader.format("nat_desk_squad_why", side), "text.secondary");
             }
@@ -251,7 +253,8 @@ public class NationalDeskScreenTable extends VisTable {
                 LanguageModLoader.format("uxp27_nd_name", CallUps.countryName(next.home()),
                         CallUps.countryName(next.away()), date),
                 "tip_uxp27_nd_name",
-                LanguageModLoader.format("uxp27_nd_why_next", competition(next.competition(), next.date()), date,
+                LanguageModLoader.format(desk.provisional() ? "uxp27_nd_why_provisional" : "uxp27_nd_why_next",
+                        competition(next.competition(), next.date()), date,
                         desk.squad().size(), ofMine), () -> {
                             if (menuManager != null) {
                                 menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_POOL);
@@ -271,7 +274,8 @@ public class NationalDeskScreenTable extends VisTable {
         for (NationalDesk.Man m : desk.squad()) {
             if (m.club() == own) {
                 any = true;
-                line(card, LanguageModLoader.format("uxp27_nd_man", name(m), date), "text.primary");
+                line(card, LanguageModLoader.format(desk.provisional() ? "uxp27_nd_man_provisional" : "uxp27_nd_man",
+                        name(m), date), "text.primary");
             }
         }
         if (!any) {

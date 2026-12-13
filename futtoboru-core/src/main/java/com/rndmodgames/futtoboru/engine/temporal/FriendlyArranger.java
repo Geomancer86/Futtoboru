@@ -121,7 +121,9 @@ public class FriendlyArranger {
             }
             clubs.add(club);
         }
-        clubs.sort(Comparator.comparing(c -> c.getName() != null ? c.getName() : ""));
+        // SCO65-04: the manager's own country first, then the neighbours, each by name
+        clubs.sort(Comparator.<Club, Boolean>comparing(c -> !FriendlyReach.sameCountry(own, c))
+                .thenComparing(c -> c.getName() != null ? c.getName() : ""));
         return clubs;
     }
 
@@ -549,8 +551,8 @@ public class FriendlyArranger {
                 }
             }
             for (int i = 0; pick < 0 && i < seekers.size(); i++) {
-                if (FriendlyReach.withinReach(own, seekers.get(i))) {
-                    pick = i;
+                if (FriendlyReach.pairingAllowed(own, seekers.get(i), day)) {
+                    pick = i; // SCO65-04: the neighbour country's side only as an occasional visit
                 }
             }
             if (pick < 0) {
@@ -769,8 +771,8 @@ public class FriendlyArranger {
         }
         Club from = null;
         for (Club c : seekers) {
-            if (FriendlyReach.withinReach(c, player)) {
-                from = c; // FIX-ARG-MATCHDAY: the first seeker within reach writes
+            if (FriendlyReach.pairingAllowed(c, player, day)) {
+                from = c; // FIX-ARG-MATCHDAY: the first seeker within reach writes; SCO65-04: of the manager's country, or an occasional visit
                 break;
             }
         }
