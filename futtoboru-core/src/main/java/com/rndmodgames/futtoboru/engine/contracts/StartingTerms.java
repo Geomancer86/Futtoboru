@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.contracts;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
@@ -26,8 +27,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * {@link ContractBand#getSquadSize()} (by ability, ties by id) are on amateur terms (expenses only).
  *
  * <p>A League club pays its professionals no more than {@link #WAGE_SHARE} of what its ground can take: the League
- * home games at {@link #MEAN_FILL} of the capacity (the instant result's gate is 60-90% of it) at the League admission,
- * plus the members' subscriptions, spread over the playing weeks. Above it every professional's wage and summer pay
+ * home games at the crowd the day's sale brings ({@link #saleCrowd}, ECO88-01) at the League admission, the expected
+ * friendlies and Cup ties ({@link #otherGates}), plus the members' subscriptions, spread over the playing weeks. Above it every professional's wage and summer pay
  * are cut by the same share, never below {@link #MIN_WAGE_SHILLINGS}: a small ground's club paid less than the band
  * sourced at Everton (Stoke's men won a rise to five shillings a week, Albion's earned about ten, docs/data/history/
  * clubs/stoke.md and west-bromwich-albion.md). Placeholder rule (D30): by 1894 over 70% of gross receipts went on
@@ -37,8 +38,18 @@ public final class StartingTerms {
 
     /** share of the expected receipts a committee spends on professionals' wages (placeholder, D30) */
     public static final double WAGE_SHARE = 0.6;
-    /** the mean gate as a share of the ground (MatchSimulator: 60-90%) */
+    /** the mean gate as a share of the ground (MatchSimulator: 60-90%; GroundRent's reckoning) */
     public static final double MEAN_FILL = 0.75;
+
+    /**
+     * ECO88-01 (D31): the League crowd a committee reckons its wages on: what the day's sale brings on average
+     * ({@code LeagueGate.expectedSale}, about 58% of a 10,000 ground), not {@link #MEAN_FILL}. Before it the means
+     * planned on three gates in four of the ground, the books took under three in five, and the day-one bills the
+     * means allowed ran the 1888 League clubs into debt (Notts County -GBP 663, Derby -505 from April to December).
+     */
+    static double saleCrowd(int capacity) {
+        return com.rndmodgames.futtoboru.engine.finances.LeagueGate.expectedSale(capacity);
+    }
     /** the lowest season wage a cut leaves a professional (Stoke's five shillings) */
     public static final int MIN_WAGE_SHILLINGS = 5;
 
@@ -117,23 +128,63 @@ public final class StartingTerms {
      */
     static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames) {
         double leak = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(club,
-                (int) Math.round(capacity * MEAN_FILL));
+                (int) Math.round(saleCrowd(capacity)));
         // MEANS-01 rule 2: the club's own League price (GATE-02) and its stature (as its gates read it, D60 P6)
         double pence = com.rndmodgames.futtoboru.engine.finances.GatePrice.pence(club, economy,
                 com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH);
         double stature = com.rndmodgames.futtoboru.engine.club.ClubStature.gateFactor(club);
-        BigDecimal perGame = BigDecimal.valueOf(capacity * MEAN_FILL * (1.0 - leak) * pence * stature)
+        BigDecimal perGame = BigDecimal.valueOf(saleCrowd(capacity) * (1.0 - leak) * pence * stature)
                 .divide(PENCE_PER_POUND, 10, RoundingMode.HALF_UP);
         BigDecimal recent = WageRelief.recentHomeGate(club); // and its own recent crowds, once it has four
         return meansOf(recent != null ? recent : perGame, homeGames, economy, yearlyCharges(club));
     }
 
-    /** MEANS-01: {@link #WAGE_SHARE} of a season's receipts (a home gate of {@code perGame} pounds) a playing week. */
+    /**
+     * MEANS-01: {@link #WAGE_SHARE} of a season's receipts (a home gate of {@code perGame} pounds) a playing week.
+     * ECO88-01 (D31): the receipts are the League gates, the expected friendlies and Cup ties ({@link #otherGates}) and
+     * the members' subscriptions, less the year's charges, as the books take them.
+     */
     static BigDecimal meansOf(BigDecimal perGame, int homeGames, ClubEconomy economy, BigDecimal charges) {
-        BigDecimal receipts = perGame.multiply(BigDecimal.valueOf(homeGames)).add(economy.getSubscriptions())
+        BigDecimal receipts = perGame.multiply(BigDecimal.valueOf(homeGames))
+                .add(otherGates(perGame, homeGames, economy)).add(economy.getSubscriptions())
                 .subtract(charges).max(BigDecimal.ZERO);
         return receipts.multiply(BigDecimal.valueOf(WAGE_SHARE))
                 .divide(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS), 2, RoundingMode.HALF_UP);
+    }
+
+    /** ECO88-01: the home Cup ties a club reckons on a season (placeholder, D30: one, the first round's) */
+    public static final double CUP_HOME_TIES = 1.0;
+    /** ECO88-01: the Cup ties, home and away, that take a Saturday from the friendlies (placeholder, D30) */
+    public static final int CUP_SATURDAYS = 2;
+
+    /**
+     * ECO88-01 (D31): what a season's friendlies and Cup ties bring beside the League gates, in pounds, from the same
+     * economy row the day's sale reads. Friendlies: the playing Saturdays the League and the Cup leave free
+     * ({@link ContractCalendar#SEASON_WEEKS} less two League games a home game, less {@link #CUP_SATURDAYS}), each
+     * filled at the row's {@code friendlyChance} (the AI clubs' own seeking chance), each drawing
+     * {@code friendlyCrowd} of a League crowd (never above {@code friendlyCrowdMax}) at the friendly price; the home
+     * side keeps the gate less the visitors' take and the visitors get the take, so a friendly is worth half its gate
+     * on the average of home and away. Cup: {@link #CUP_HOME_TIES} home tie at the Cup price. A club with a League
+     * Saturday every week (1965's 42 games) has no friendly to reckon on. The same for every club (D31, D80: data).
+     * Before it a committee of 1888 planned its wages on its League gates alone, roughly half of what a League club
+     * took (Everton 1888-89: gate receipts GBP 4,328 against League gates of about GBP 1,300, staging
+     * accounts-everton-1888-89).
+     */
+    public static BigDecimal otherGates(BigDecimal perGame, int homeGames, ClubEconomy economy) {
+        if (perGame == null || perGame.signum() <= 0 || economy == null || economy.getLeagueAdmissionPence() <= 0) {
+            return BigDecimal.ZERO;
+        }
+        double league = economy.getLeagueAdmissionPence();
+        double crowd = perGame.doubleValue() * 240.0 / league; // the League crowd the gate stands for
+        double friendlyCrowd = crowd * economy.getFriendlyCrowd();
+        if (economy.getFriendlyCrowdMax() > 0) {
+            friendlyCrowd = Math.min(friendlyCrowd, economy.getFriendlyCrowdMax());
+        }
+        double friendlyGate = friendlyCrowd * economy.getFriendlyAdmissionPence() / 240.0;
+        int free = Math.max(0, ContractCalendar.SEASON_WEEKS - 2 * homeGames - CUP_SATURDAYS);
+        double friendlies = free * Math.max(0, Math.min(1, economy.getFriendlyChance())) * friendlyGate / 2.0;
+        double cup = CUP_HOME_TIES * perGame.doubleValue() * economy.getCupAdmissionPence() / league;
+        return BigDecimal.valueOf(friendlies + cup).setScale(4, RoundingMode.HALF_UP);
     }
 
     /**
@@ -183,9 +234,11 @@ public final class StartingTerms {
 
     private static BigDecimal weeklyMeans(int capacity, ClubEconomy economy, int homeGames, double counted,
             BigDecimal charges) {
-        BigDecimal gates = BigDecimal.valueOf(homeGames * capacity * MEAN_FILL * counted * economy.getLeagueAdmissionPence())
+        BigDecimal perGame = BigDecimal.valueOf(saleCrowd(capacity) * counted * economy.getLeagueAdmissionPence())
                 .divide(PENCE_PER_POUND, 4, RoundingMode.HALF_UP);
-        BigDecimal receipts = gates.add(economy.getSubscriptions()).subtract(charges).max(BigDecimal.ZERO);
+        BigDecimal receipts = perGame.multiply(BigDecimal.valueOf(homeGames))
+                .add(otherGates(perGame, homeGames, economy)).add(economy.getSubscriptions()).subtract(charges)
+                .max(BigDecimal.ZERO);
         return receipts.multiply(BigDecimal.valueOf(WAGE_SHARE))
                 .divide(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS), 2, RoundingMode.HALF_UP);
     }
@@ -210,6 +263,88 @@ public final class StartingTerms {
             if (means != null) {
                 means = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, means); // ECO-11: its money
                 cutToMeans(club, means);
+            }
+        }
+    }
+
+    /**
+     * ECO88-01 (D31, FIX-RED-1213): once every start fit has run (the bands, the means, a pack's bill, a small league's
+     * share), each professional's ask for the engagement he holds is the wage he signed for: he signed those terms, so
+     * he does not start "wage-short" against an ask the band would set today (Spirits read 0.36 of the ask after the
+     * start's cut, -3.84 spirits a week from the first day). A new engagement (the rollover, a re-signing) asks anew.
+     * Draw-free; the player's club and the AI's alike.
+     */
+    public static void anchorAsks(SaveGame g) {
+        if (g == null || g.getAllClubs() == null) {
+            return;
+        }
+        for (Club club : g.getAllClubs()) {
+            if (club == null || club.getPlayerContracts() == null) {
+                continue;
+            }
+            for (PlayerContract c : club.getPlayerContracts()) {
+                if (c != null && !c.isAmateur() && c.getWeeklyWage() != null && c.getWeeklyWage().signum() > 0
+                        && c.getSeason() != null) {
+                    c.signAsk(c.getWeeklyWage());
+                }
+            }
+        }
+    }
+
+    /**
+     * ECO88-01 (L4-01): the running costs a committee reckons beside its men's pay until the opening day, as a share of
+     * that pay (placeholder, D30: the 1888 books run at roughly half the wage bill; nothing sourced for 1965).
+     */
+    public static final double CLOSE_SEASON_RUNNING = 0.5;
+
+    /**
+     * ECO88-01 (L4-01, D31): what the club pays until its League's opening day from {@code day}: each week's pay of its
+     * engagements as the books will charge it ({@link ContractTerms#weeklyPay}: summer pay in the close season, the
+     * season's wage in a playing week without a match, as April of a start), plus {@link #CLOSE_SEASON_RUNNING} of it
+     * for the running costs. Zero on or after the opening day. In the club's own money.
+     */
+    public static BigDecimal closeSeasonNeed(Club club, LocalDate day) {
+        if (club == null || day == null || club.getPlayerContracts() == null) {
+            return BigDecimal.ZERO;
+        }
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        LocalDate opening = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(day, country)
+                .leagueOpening();
+        if (opening == null || !opening.isAfter(day)) {
+            return BigDecimal.ZERO;
+        }
+        BigDecimal pay = BigDecimal.ZERO;
+        for (LocalDate week = day; week.isBefore(opening); week = week.plusWeeks(1)) {
+            for (PlayerContract c : club.getPlayerContracts()) {
+                BigDecimal w = ContractTerms.weeklyPay(club, c, week);
+                if (w != null) {
+                    pay = pay.add(w);
+                }
+            }
+        }
+        return pay.multiply(BigDecimal.valueOf(1.0 + CLOSE_SEASON_RUNNING)).setScale(2, RoundingMode.HALF_UP);
+    }
+
+    /**
+     * ECO88-01 (L4-01, D31): on a new game every club opens with at least its close season in hand
+     * ({@link #closeSeasonNeed}): a committee did not start the summer unable to pay its retained men to the opening
+     * day (the guarantors, the directors' loan or the bank carried it, the data names none). A generated balance short
+     * of it is raised to it; one above it stands. Before it a 1965 Fourth Division club (Lincoln: a generated GBP 5,000
+     * against GBP 245 a week of summer pay and running costs) was in debt before its first League match on 21 August.
+     * Draw-free; the player's club and the AI's alike.
+     */
+    public static void coverCloseSeason(SaveGame g) {
+        if (g == null || g.getAllClubs() == null || g.getGameDate() == null) {
+            return;
+        }
+        LocalDate day = g.getGameDate().toLocalDate();
+        for (Club club : g.getAllClubs()) {
+            if (club == null || club.getClubBalance() == null) {
+                continue;
+            }
+            BigDecimal need = closeSeasonNeed(club, day);
+            if (club.getClubBalance().compareTo(need) < 0) {
+                club.setClubBalance(need);
             }
         }
     }

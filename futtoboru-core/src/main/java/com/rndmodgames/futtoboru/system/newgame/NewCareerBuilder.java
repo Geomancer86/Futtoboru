@@ -1452,6 +1452,10 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(currentGame, database().getGameData());
         // FIX-RED460: the load fitted wages before stature; every club starts within the means its votes will read
         com.rndmodgames.futtoboru.engine.contracts.StartingTerms.refitToMeans(currentGame);
+        // ECO88-01 (FIX-RED-1213): every man's ask for the engagement he starts on is the wage he signed for
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.anchorAsks(currentGame);
+        // ECO88-01 (L4-01): every club opens with its close season's pay to the opening day in hand
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.coverCloseSeason(currentGame);
         // MGR-10 (D73): every club latches its rung on the start day (stature read above); the player starts in his
         // club's rung (a 1965 English club: Manager), every AI top post takes its title too (D31)
         String startRung = com.rndmodgames.futtoboru.engine.club.StartPost.assign(currentGame);
