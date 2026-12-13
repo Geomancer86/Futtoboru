@@ -57,11 +57,23 @@ class Eng88ReviewDumpTest {
     @Test
     void dumpThreeCareers() throws Exception {
         ScreenSweepTest.loadBundle();
-        dump("1888-89", "england", "preston-north-end", 3);
-        dump("1888-89", "england", "everton", 3);
+        dump("1888-89", "england", "preston-north-end", 3, false, null, 200, "");
+        dump("1888-89", "england", "everton", 3, false, null, 200, "");
     }
 
-    private void dump(String seasonId, String countryId, String clubId, int months) throws Exception {
+    /**
+     * REV-1888-B: the same two careers on the ECS engine from the start to 2 Jan 1889 (Sep-Dec: league match days, FA Cup
+     * qualifying where the club enters), with every played match's ticker at Key/Extended/Full to target/eng88-review/.
+     */
+    @Test
+    void dumpAutumn1888() throws Exception {
+        ScreenSweepTest.loadBundle();
+        dump("1888-89", "england", "preston-north-end", 0, true, LocalDate.of(1889, 1, 2), 420, "-autumn");
+        dump("1888-89", "england", "everton", 0, true, LocalDate.of(1889, 1, 2), 420, "-autumn");
+    }
+
+    private void dump(String seasonId, String countryId, String clubId, int months, boolean ecs, LocalDate until,
+            int maxDays, String suffix) throws Exception {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         if (application == null) {
@@ -92,15 +104,16 @@ class Eng88ReviewDumpTest {
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
                 .countries(new ArrayList<>(List.of(home))).startingCountry(home)
                 .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId(clubId))
-                .ecsEngine(false).seed(SEED));
+                .ecsEngine(ecs).seed(SEED));
         app.getSession().navigation().reset();
-        Path dir = Path.of("target", "eng88-review", seasonId + "-" + clubId);
+        Path dir = Path.of("target", "eng88-review", seasonId + "-" + clubId + suffix);
         Files.createDirectories(dir);
         StringBuilder log = new StringBuilder();
         FuttoboruGameEngine engine = app.getGameEngine();
-        LocalDate stop = game.getGameDate().toLocalDate().plusMonths(months);
+        com.rndmodgames.futtoboru.data.Club mine = game.getCurrentClub(); // kept: a dismissed secretary has none later
+        LocalDate stop = until != null ? until : game.getGameDate().toLocalDate().plusMonths(months);
         int days = 0;
-        while (days < 200 && game.getCurrentClub() != null && game.getGameDate().toLocalDate().isBefore(stop)) {
+        while (days < maxDays && game.getCurrentClub() != null && game.getGameDate().toLocalDate().isBefore(stop)) {
             LocalDateTime before = game.getGameDate();
             for (int press = 0; press < 8; press++) {
                 for (Message m : game.getAllMessages()) {
@@ -136,6 +149,15 @@ class Eng88ReviewDumpTest {
         }
         Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
 
+        if (ecs) {
+            StringBuilder matches = new StringBuilder();
+            if (mine != null) {
+                for (com.rndmodgames.futtoboru.data.Match m : mine.getPlayedMatches()) {
+                    matches.append(com.rndmodgames.futtoboru.match.watch.TickerReplay.dump(game, m));
+                }
+            }
+            Files.writeString(dir.resolve("matches_ticker.txt"), matches, StandardCharsets.UTF_8);
+        }
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);
         graphics.set(1920, 1080);
