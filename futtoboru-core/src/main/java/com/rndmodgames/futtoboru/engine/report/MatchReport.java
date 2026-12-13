@@ -74,6 +74,8 @@ public final class MatchReport {
         // E-17: sentences from the ECS events
         VARIANTS.put("report_weather_fine", 3);
         VARIANTS.put("report_weather_rain", 3);
+        VARIANTS.put("report_weather_grey", 2);
+        VARIANTS.put("report_weather_drizzle", 2);
         VARIANTS.put("report_weather_wet", 3);
         VARIANTS.put("report_weather_muddy", 2);
         VARIANTS.put("report_weather_frozen", 2);
@@ -297,6 +299,17 @@ public final class MatchReport {
     /** Sentences in the paragraph (tests: 3 to 6). */
     int sentenceCount() {
         return sentences;
+    }
+
+    /** REV88-11: the report's sky word for a dry-ground match, cut as the preview's forecast is (fair, overcast, drizzle, rain). */
+    public static String skyKey(double wetness) {
+        if (wetness >= RAIN_WETNESS) {
+            return "report_weather_rain";
+        }
+        if (wetness >= 0.1) {
+            return "report_weather_drizzle";
+        }
+        return wetness >= 0.03 ? "report_weather_grey" : "report_weather_fine";
     }
 
     /** True when the report tells of a disputed goal (tests). */
@@ -662,8 +675,8 @@ public final class MatchReport {
                 case WET:
                     return format(variant("report_weather_wet"), f.home(), f.away());
                 default:
-                    return format(variant(play.wetness() >= RAIN_WETNESS ? "report_weather_rain"
-                            : "report_weather_fine"), f.home(), f.away());
+                    // FIX-REV88-E (REV88-11): the report reads the sky the preview forecast names (one set of cuts)
+                    return format(variant(skyKey(play.wetness())), f.home(), f.away());
             }
         }
 
