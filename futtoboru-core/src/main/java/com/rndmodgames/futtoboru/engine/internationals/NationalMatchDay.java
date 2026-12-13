@@ -167,7 +167,7 @@ public final class NationalMatchDay {
     }
 
     /** NAT-IDENT: an AI side's famous identity of the day (modern_identities.json, a {@code side} row), or null. */
-    static Tactic identityTactic(String country, LocalDate day) {
+    public static Tactic identityTactic(String country, LocalDate day) {
         NationalData.Side side = CallUps.national().side(country);
         com.rndmodgames.futtoboru.engine.tactics.AiLeanings.Identity id = side == null ? null
                 : com.rndmodgames.futtoboru.engine.tactics.AiLeanings.loadDefault().identity(side.id(), day);

@@ -35,7 +35,58 @@ public final class NationalSelection {
     /** Placeholder (D30): reputation (0..100) standing weight in the score. */
     static final double REPUTATION_WEIGHT = 0.15;
 
+    /** Placeholder (D30): the default line shape of an XI (keeper, backs, halves, forwards) when a row names no quota. */
+    static final int[] DEFAULT_SHAPE = { 1, 4, 3, 3 };
+
+    /** Largest squad that gets a default quota (a "wide" pool of every eligible man has none). */
+    static final int DEFAULT_QUOTA_MAX = 40;
+
     private NationalSelection() {
+    }
+
+    /**
+     * NATREV-07: {@code men} (best first) with the best balanced XI of {@code n} moved to the front, so the first
+     * {@code n} are one keeper, backs, halves and forwards, not the three best keepers.
+     */
+    static List<Chosen> balanced(List<Chosen> men, int n) {
+        if (men.size() <= n) {
+            return men;
+        }
+        int[] cap = defaultQuota(n);
+        int[] by = new int[cap.length];
+        List<Chosen> front = new ArrayList<>();
+        for (Chosen c : men) {
+            int l = Math.min(line(c.player()), cap.length - 1);
+            if (front.size() < n && by[l] < cap[l]) {
+                by[l]++;
+                front.add(c);
+            }
+        }
+        for (Chosen c : men) {
+            if (front.size() >= n) {
+                break;
+            }
+            if (!front.contains(c)) {
+                front.add(c);
+            }
+        }
+        List<Chosen> out = new ArrayList<>(front);
+        for (Chosen c : men) {
+            if (!front.contains(c)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /** NATREV-07: the most men by line (GOAL, BACK, HALF, FORWARD) a side of {@code size} may hold: the XI shape scaled. */
+    static int[] defaultQuota(int size) {
+        double scale = size / 11.0;
+        int[] q = new int[DEFAULT_SHAPE.length];
+        for (int i = 0; i < q.length; i++) {
+            q[i] = Math.max(1, (int) Math.ceil(DEFAULT_SHAPE[i] * scale - 1e-9));
+        }
+        return q;
     }
 
     /**
@@ -67,7 +118,7 @@ public final class NationalSelection {
     /** The squad, best first (score, then id); the XI is its first men. */
     public record Squad(List<Chosen> men) {
 
-        /** @return the best {@code n} of the squad: the XI */
+        /** @return the first {@code n} men of the squad: the XI ({@link #balanced} puts a balanced XI first) */
         public List<Chosen> xi(int n) {
             return men.subList(0, Math.min(n, men.size()));
         }
@@ -146,6 +197,9 @@ public final class NationalSelection {
         List<Chosen> out = new ArrayList<>();
         Set<Player> taken = Collections.newSetFromMap(new IdentityHashMap<>());
         int[] quota = params.quota();
+        if (quota == null && params.size() > 0 && params.size() <= DEFAULT_QUOTA_MAX) {
+            quota = defaultQuota(params.size()); // NATREV-07: every side, player and AI, is balanced by line
+        }
         if (quota != null) {
             int[] byLine = new int[quota.length];
             for (Chosen c : cands) {
@@ -169,6 +223,9 @@ public final class NationalSelection {
         }
         out.sort(Comparator.comparingDouble((Chosen c) -> -scores.get(c.player()))
                 .thenComparing(c -> c.player().getId() != null ? c.player().getId() : Long.MAX_VALUE));
+        if (params.size() <= DEFAULT_QUOTA_MAX) {
+            out = balanced(out, 11);
+        }
         return new Squad(out);
     }
 

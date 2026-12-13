@@ -97,6 +97,11 @@ public final class PersonActions {
             why = confidence >= 0 && confidence < WORRIED
                     ? LanguageModLoader.format("uxp16_why_worried", body, t(Committee.confidenceKey(confidence)))
                     : LanguageModLoader.format("uxp16_why_committee", body);
+        } else if (com.rndmodgames.futtoboru.engine.internationals.NationalJob.holds(save)) {
+            // NATREV-10: a national manager is in post: his page offers his desk, never a club's job board
+            buttons.add(button(t("natrev_desk"), PRIMARY, true, "tip_natrev_desk",
+                    () -> menu.setActiveMainScreen(GameScreenId.NATIONAL_DESK)));
+            why = t("natrev_why_desk");
         } else {
             JobOffer offer = jobs == null ? null : jobs.getPlayerOffers(me).stream().findFirst().orElse(null);
             JobOpening open = jobs == null || offer != null ? null : suitable(save, jobs);
