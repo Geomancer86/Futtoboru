@@ -70,6 +70,27 @@ class InboxBudgetTests extends BaseTest {
         return out;
     }
 
+    /** REV88-12: the digest is dated at its last item, never before the days it lists. */
+    @Test
+    void theDigestIsDatedAtItsLastItem() {
+        for (int i = 0; i < 9; i++) {
+            notice("Notice " + i, MONDAY.plusDays(i % 3), 8 + i);
+        }
+        InboxBudget.applyCap(world.game, MONDAY.plusDays(2));
+        Message digest = ofType(InboxBudget.MSG_DIGEST).get(0);
+        LocalDateTime last = null;
+        for (Message m : InboxBudget.foldedInto(world.game, digest)) {
+            if (last == null || m.getMessageTime().isAfter(last)) {
+                last = m.getMessageTime();
+            }
+        }
+        assertNotNull(last);
+        assertFalse(digest.getMessageTime().isBefore(last), "dated " + digest.getMessageTime() + ", last item " + last);
+        Message late = notice("Late notice", MONDAY.plusDays(3), 9);
+        InboxBudget.applyCap(world.game, MONDAY.plusDays(3));
+        assertEquals(late.getMessageTime(), digest.getMessageTime());
+    }
+
     @Test
     void theLettersPastTheCapFoldIntoOneDigest() {
         List<Message> week = new ArrayList<>();
@@ -235,5 +256,11 @@ class InboxBudgetTests extends BaseTest {
                 com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung("secretary"));
         assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY,
                 com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(null));
+    }
+
+    @Test
+    void digestFooterIsSingularForOneLetter() {
+        assertTrue(InboxBudget.footer(1).startsWith("1 notice in all"), InboxBudget.footer(1));
+        assertTrue(InboxBudget.footer(3).startsWith("3 notices in all"), InboxBudget.footer(3));
     }
 }

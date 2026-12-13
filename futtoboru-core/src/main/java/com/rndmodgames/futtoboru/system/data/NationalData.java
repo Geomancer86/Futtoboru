@@ -500,6 +500,21 @@ public final class NationalData {
         return false;
     }
 
+    /**
+     * NATARG-08: the matches a body's own friendly and tour window rows allow in the calendar year of {@code day}
+     * (the sum of their {@code maxMatches}).
+     */
+    public int ownMatchesInYear(String body, LocalDate day) {
+        int n = 0;
+        for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (("friendly".equals(w.kind()) || "tour".equals(w.kind())) && w.from().getYear() <= day.getYear()
+                    && (w.until() == null || w.until().getYear() >= day.getYear())) {
+                n += Math.max(1, w.maxMatches());
+            }
+        }
+        return n;
+    }
+
     /** @return the confederation's default windows that cover the day (Q-NAT-9 A, placeholder rows) */
     public List<Window> confederationWindows(String confederation, LocalDate day) {
         List<Window> out = new ArrayList<>();

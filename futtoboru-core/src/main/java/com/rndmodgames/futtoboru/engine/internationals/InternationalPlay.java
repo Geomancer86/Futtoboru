@@ -102,7 +102,9 @@ public final class InternationalPlay {
         game.getNationalRecord().add(e);
         Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
         Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
-        matchFees(game, CallUps.national(), f); // NAT-17: each Association pays its XI's match fees
+        matchFees(game, CallUps.national(), f);
+        matchCosts(game, CallUps.national(), f); // NATARG-04: the trip and the camp of the match
+        // NAT-17: each Association pays its XI's match fees
         ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
         NationalManagers.result(game, CallUps.national(), e); // NAT-13: the run of results judges a generated manager
         return e;
@@ -121,6 +123,34 @@ public final class InternationalPlay {
                     NationalBudget.currency(row), f.date());
             String other = country.equals(f.home()) ? f.away() : f.home();
             NationalBudget.charge(game, row, country, f.date(), NationalBudget.FEE, other, each * CallUps.SIDE);
+        }
+    }
+
+    /** NATARG-04 placeholder (D30): a camp costs this share of the row's near-trip cost, for each match */
+    static final double CAMP_SHARE = 0.5;
+
+    /**
+     * NATARG-04: what a match costs each Association beyond the XI's fees: the away side's trip (a neutral ground
+     * sends both; near or far by continent, the row's rates) and the camp of every match. A friendly or tour the
+     * player arranged paid its trip when it was arranged ({@link NationalFriendlies}). Placeholder rates (D30).
+     */
+    static void matchCosts(SaveGame game, NationalData nat, CallUps.Fixture f) {
+        boolean neutral = TournamentPlay.neutral(game, f);
+        for (String country : new String[] { f.home(), f.away() }) {
+            NationalData.Posts row = NationalBudget.row(country, f.date());
+            if (row == null || row.currency() == null) {
+                continue;
+            }
+            String other = country.equals(f.home()) ? f.away() : f.home();
+            boolean travels = neutral || country.equals(f.away());
+            boolean paid = f.id() != null && f.id().startsWith("arr-") && NationalJob.holds(game, country);
+            if (travels && !paid) {
+                boolean far = !String.valueOf(NationalFriendlies.continent(country))
+                        .equals(String.valueOf(NationalFriendlies.continent(other)));
+                NationalBudget.charge(game, row, country, f.date(), NationalBudget.TRAVEL, other,
+                        far ? row.travelFar() : row.travelNear());
+            }
+            NationalBudget.charge(game, row, country, f.date(), NationalBudget.CAMP, other, row.travelNear() * CAMP_SHARE);
         }
     }
 

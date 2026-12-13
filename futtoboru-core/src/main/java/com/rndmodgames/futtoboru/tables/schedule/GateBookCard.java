@@ -292,6 +292,9 @@ final class GateBookCard {
             if (row.played() && row.home() && row.charged() != null) {
                 lines.add(small(LanguageModLoader.format("gate_price_charged", Money.format(row.charged())),
                         "text.secondary")).growX().minWidth(UiTheme.space("none")).row();
+                // FIX-REV88-E (REV88-09): the sum is gross of the visitors' share, net of what never reached the till
+                lines.add(small(LanguageModLoader.getValue("gate_sum_basis"), "text.secondary")).growX()
+                        .minWidth(UiTheme.space("none")).row();
             }
             if (row.played() && !row.friendly()) {
                 lines.add(small(LanguageModLoader.format("gate_book_taken", Money.format(row.taken())),
