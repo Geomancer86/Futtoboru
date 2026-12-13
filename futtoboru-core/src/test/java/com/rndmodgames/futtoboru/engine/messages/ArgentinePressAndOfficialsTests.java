@@ -44,7 +44,7 @@ class ArgentinePressAndOfficialsTests {
             // ENG65-AGENTS: the 1960s papers of the 1965-66 pack (the default load reads every pack; a game of an
             // era prints only its own, see WeeklyPaper.inEra)
             "northern-saturday-sports", "red-rose-football-final", "midland-saturday-football-mail",
-            "metropolitan-saturday-final", "western-football-herald", "scottish-saturday-sports-post",
+            "metropolitan-saturday-final", "western-football-herald",
             "ulster-football-sun");
 
     static Press press;
@@ -107,7 +107,7 @@ class ArgentinePressAndOfficialsTests {
     @Test
     void englandAndCountriesWithoutAPressOfTheirOwnAreUnchanged() {
         assertEquals(ENGLISH_PAPERS, ids(press.forCountry("england")));
-        assertEquals(ENGLISH_PAPERS, ids(press.forCountry("scotland")));
+        assertEquals(ENGLISH_PAPERS, ids(press.forCountry("wales"))); // SCO65-02: Scotland has its own press now
         assertEquals(ENGLISH_PAPERS, ids(press.forCountry(null)));
         assertEquals("mill-towns-pioneer", press.forPlace("england", "lancashire").id());
         assertEquals("metropolitan-football-review", press.forPlace("england", "london").id());

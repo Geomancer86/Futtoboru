@@ -14,10 +14,11 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * NAT-14a (D88): what the national desk shows on a day, read from the game (no draw, no change): the player's side and
  * since when, his standing with it (the NAT-13 manager state of his side), the side's coming fixtures, the men called
  * up for the next one with their clubs, and the side's last results from the {@link NationalRecord}. Null when he holds
- * no national post.
+ * no national post. FIX-NATARG-A: before the letters go (a week ahead), {@code squad} is the provisional one, the men
+ * the call-up would send if it went today ({@code provisional} true), so the desk never sits at "0 called up".
  */
 public record NationalDesk(String country, LocalDate since, int confidence, int played, List<CallUps.Fixture> fixtures,
-        CallUps.Fixture next, List<Man> squad, List<NationalRecord.Entry> results) {
+        CallUps.Fixture next, List<Man> squad, List<NationalRecord.Entry> results, boolean provisional) {
 
     /** Fixtures shown ahead. */
     public static final int FIXTURES = 5;
@@ -66,6 +67,14 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
             }
             squad.sort(Comparator.comparing((Man m) -> m.player().getId() == null ? Long.MAX_VALUE : m.player().getId()));
         }
+        boolean provisional = false;
+        if (next != null && squad.isEmpty()) {
+            List<Club> pool = CallUps.withMen(game, NationalCapped.uniqueClubs(game, day));
+            for (CallUps.Pick pick : NationalPool.picks(game, pool, next, country, CallUps.national(), null)) {
+                squad.add(new Man(pick.player(), pick.club()));
+            }
+            provisional = !squad.isEmpty();
+        }
         List<NationalRecord.Entry> results = new ArrayList<>();
         List<NationalRecord.Entry> all = NationalRecord.all(game);
         for (int i = all.size() - 1; i >= 0 && results.size() < RESULTS; i--) {
@@ -75,7 +84,7 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
             }
         }
         return new NationalDesk(country, held.since(), post == null ? NationalManagers.START_CONFIDENCE : post.confidence(),
-                post == null ? 0 : post.played(), shown, next, squad, results);
+                post == null ? 0 : post.played(), shown, next, squad, results, provisional);
     }
 
     /** @return the side's goals in {@code e}, then the other side's */

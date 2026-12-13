@@ -28,6 +28,8 @@ public class ClubEconomy {
     private BigDecimal subscriptions = BigDecimal.ZERO;
     private double overheads = 1.0;
     private double friendlyChance;
+    /** ARG67R-01: the seeking chance of a club with no match within a week of the day (0 = none; interior leagues, placeholder D30) */
+    private double idleFriendlyChance;
     private double friendlyGuarantee;
     /** ECO65-PH3 (placeholder, D30): a domestic visitor's guarantee as a share of what the home club pays a foreign one */
     private double domesticGuaranteeShare = 0.1;
@@ -80,6 +82,7 @@ public class ClubEconomy {
         e.subscriptions = club.getSubscriptions();
         e.overheads = overheads;
         e.friendlyChance = friendlyChance;
+        e.idleFriendlyChance = idleFriendlyChance;
         e.friendlyGuarantee = friendlyGuarantee;
         e.domesticGuaranteeShare = domesticGuaranteeShare;
         e.friendlyGateShare = friendlyGateShare;
@@ -249,6 +252,14 @@ public class ClubEconomy {
     }
 
     /** The chance an AI club with a free Saturday in the playing season seeks a friendly for it */
+    public double getIdleFriendlyChance() {
+        return idleFriendlyChance;
+    }
+
+    public void setIdleFriendlyChance(double idleFriendlyChance) {
+        this.idleFriendlyChance = idleFriendlyChance;
+    }
+
     public double getFriendlyChance() {
         return friendlyChance;
     }

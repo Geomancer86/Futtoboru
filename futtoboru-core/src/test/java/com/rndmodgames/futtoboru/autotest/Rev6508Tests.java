@@ -39,6 +39,14 @@ class Rev6508Tests extends BaseTest {
     }
 
     @Test
+    void aNationalManagerWithoutAClubReadsManagerWords() {
+        Career1965 run = Career1965.start();
+        com.rndmodgames.futtoboru.engine.internationals.NationalJob.appoint(run.game, "scotland",
+                run.game.getGameDate().toLocalDate(), true, null);
+        assertEquals("sp_title_mgr", SecretaryProfileCard.rungKey(run.game, null, "sp_title"));
+    }
+
+    @Test
     void aBackgroundClubPaysAndKeepsItsBooksAtTheSeasonsScale() {
         Career1965 run = Career1965.start();
         LocalDate day = LocalDate.of(1965, 9, 6);

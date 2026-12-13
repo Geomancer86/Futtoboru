@@ -2,7 +2,6 @@ package com.rndmodgames.futtoboru.engine.internationals;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
@@ -32,10 +31,10 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 
 /**
- * NAT-ARG67 (D88): in a 1967 Argentina career the national side's pool is built from the sourced men capped in the
- * period: a man linked BY A PRINTED LINK to a club man of the world is that club man, any other is his own record in the
- * holding club (no name is matched); the AI selector (D31) and the player's pool draw on the same men; the printed
- * line-ups are history only.
+ * NAT-ARG67 (D88), FIX-NATARG-A: in a 1967 Argentina career the national side's pool is the men of the world's clubs; a
+ * sourced capped row linked BY A PRINTED LINK to a club man is that club man (the selectors favour him), any other row
+ * is history only and never a playable record (no name is matched); the AI selector (D31) and the player's pool draw on
+ * the same men; the printed line-ups are history only.
  */
 @Tag("slow")
 class NationalCappedTests extends BaseTest {
@@ -80,63 +79,53 @@ class NationalCappedTests extends BaseTest {
     }
 
     @Test
-    void thePoolHoldsEverySourcedManCappedAroundTheDay() {
+    void theLinkedSourcedMenAreTheClubMenAndNoOtherRowIsPlayable() {
         NationalData nat = CallUps.national();
         List<NationalData.Capped> active = nat.cappedOn(ARG, DAY);
         assertTrue(active.size() >= 60, "sourced men capped around 1967: " + active.size());
         Set<String> pool = poolPersons(NationalPool.eligible(game, ARG, DAY));
-        int linkedToClub = 0;
-        int own = 0;
-        for (NationalData.Capped c : active) {
-            boolean clubMan = c.link() != null && pool.contains(c.link());
-            boolean ownRecord = pool.contains(c.person());
-            assertTrue(clubMan || ownRecord, c.id() + " is in the 1967 Argentina pool");
-            assertFalse(clubMan && ownRecord, c.id() + " is one man, not two: the printed link makes him the club man");
-            if (clubMan) {
-                linkedToClub++;
-            } else {
-                own++;
+        Set<String> clubMen = new HashSet<>();
+        for (Club c : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+            for (Player p : c.getPlayers()) {
+                if (p.getPerson() != null && p.getPerson().getDataId() != null) {
+                    clubMen.add(p.getPerson().getDataId());
+                }
             }
         }
-        assertTrue(linkedToClub > 0, "men linked by a printed link are the club men of the world");
-        assertTrue(own > 0, "capped men with no club record of the world are their own records");
-        assertEquals(own, game.getCappedHolder().getPlayers().size(), "the holding club holds exactly the own records");
-    }
-
-    @Test
-    void theHoldingClubIsNotInTheClubListAndTheMenAreMadeOnce() {
-        Club holder = game.getCappedHolder();
-        assertNotNull(holder);
-        assertTrue(NationalCapped.isHolder(holder));
-        int size = holder.getPlayers().size();
-        NationalPool.eligible(game, ARG, DAY);
-        NationalPool.eligible(game, ARG, DAY);
-        assertEquals(size, holder.getPlayers().size(), "asking again makes no second record");
-        assertFalse(com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game).contains(holder));
-        assertTrue(NationalCapped.uniqueClubs(game, DAY).contains(holder));
-        Set<Long> ids = new HashSet<>();
-        for (Player p : holder.getPlayers()) {
-            assertTrue(ids.add(p.getId()), "ids are distinct");
-            assertEquals(ARG, NationalSelection.nationality(p));
+        int linked = 0;
+        for (NationalData.Capped c : active) {
+            assertFalse(pool.contains(c.person()), c.id() + ": a capped row's own record is history only");
+            if (c.link() != null && clubMen.contains(c.link())) {
+                linked++;
+            }
+        }
+        assertTrue(linked > 0, "men linked by a printed link are the club men of the world");
+        for (String id : pool) {
+            assertTrue(clubMen.contains(id), id + " is a club man");
         }
     }
 
     @Test
-    void theAiSelectorDrawsItsSquadFromThePool() {
+    void noHoldingClubIsMade() {
+        NationalPool.eligible(game, ARG, DAY);
+        Club holder = game.getCappedHolder();
+        assertTrue(holder == null || holder.getPlayers().isEmpty(), "no made-up men");
+        for (Club c : NationalCapped.uniqueClubs(game, DAY)) {
+            assertFalse(NationalCapped.isHolder(c));
+        }
+    }
+
+    @Test
+    void theAiSelectorFavoursTheLinkedClubMen() {
         CallUps.Fixture f = new CallUps.Fixture("nat-arg67-test", DAY.plusDays(10), ARG, "uruguay", "Estadio Monumental",
                 "Friendly");
         List<Club> clubs = CallUps.withMen(game, NationalCapped.uniqueClubs(game, DAY));
         List<CallUps.Pick> picks = CallUps.choose(clubs, f, ARG);
         assertFalse(picks.isEmpty());
-        Set<String> sourced = new HashSet<>();
-        for (NationalData.Capped c : CallUps.national().cappedOn(ARG, f.date())) {
-            sourced.add(c.person());
-            if (c.link() != null) {
-                sourced.add(c.link());
-            }
-        }
+        Set<String> sourced = NationalCapped.pooled(ARG, f.date());
         int capped = 0;
         for (CallUps.Pick p : picks) {
+            assertFalse(NationalCapped.isHolder(p.club()));
             if (sourced.contains(p.player().getPerson().getDataId())) {
                 capped++;
             }

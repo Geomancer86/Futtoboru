@@ -7,7 +7,9 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
@@ -15,6 +17,8 @@ import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
@@ -62,13 +66,24 @@ class NationalCappedCapsTests extends BaseTest {
         DatabaseLoader.resetDatabaseLoaderInstance();
     }
 
-    /** a capped record named in the earliest printed line-ups of the data, and the line-up dates naming him */
+    /**
+     * a capped record named in a printed line-up whose link is a club man of the 1967 world (FIX-NATARG-A: only those
+     * are playable), and the line-up dates naming him
+     */
     private static NationalData.Capped aCappedMan(List<LocalDate> datesOut) {
         NationalData nat = CallUps.national();
-        for (NationalData.Lineup l : nat.lineupsUpTo(ARG, LocalDate.of(1970, 1, 1))) {
+        Set<String> clubMen = new HashSet<>();
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            for (Player p : club.getPlayers()) {
+                if (p.getPerson() != null && p.getPerson().getDataId() != null) {
+                    clubMen.add(p.getPerson().getDataId());
+                }
+            }
+        }
+        for (NationalData.Lineup l : nat.lineupsUpTo(ARG, LocalDate.of(2100, 1, 1))) {
             for (String capId : l.xi()) {
                 NationalData.Capped c = nat.capped(ARG).stream().filter(x -> x.id().equals(capId)).findFirst().orElse(null);
-                if (c == null) {
+                if (c == null || c.link() == null || !clubMen.contains(c.link())) {
                     continue;
                 }
                 for (NationalData.Lineup m : nat.lineupsUpTo(ARG, LocalDate.of(2100, 1, 1))) {
@@ -79,14 +94,16 @@ class NationalCappedCapsTests extends BaseTest {
                 return c;
             }
         }
-        throw new AssertionError("no capped man in a printed line-up");
+        throw new AssertionError("no linked capped man in a printed line-up");
     }
 
     private static Player find(NationalData.Capped c, LocalDate day) {
-        for (NationalSelection.Chosen ch : NationalPool.eligible(game, ARG, day)) {
-            String id = ch.player().getPerson() == null ? null : ch.player().getPerson().getDataId();
-            if (c.person().equals(id) || c.link() != null && c.link().equals(id)) {
-                return ch.player();
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            for (Player p : club.getPlayers()) {
+                String id = p.getPerson() == null ? null : p.getPerson().getDataId();
+                if (c.link().equals(id)) {
+                    return p;
+                }
             }
         }
         return null;

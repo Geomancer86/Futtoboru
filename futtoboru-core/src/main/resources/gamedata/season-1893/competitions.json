@@ -2,7 +2,7 @@
   {
     "id": "argentine-metropolitano",
     "name": "Metropolitano",
-    "longName": "Campeonato Metropolitano of the Primera Division (Asociacion del Futbol Argentino)",
+    "longName": "Campeonato Metropolitano of the Primera Division (Asociación del Fútbol Argentino)",
     "type": "LEAGUE",
     "country": "argentina",
     "authority": "argentine-association-football-league",
@@ -80,7 +80,7 @@
   {
     "id": "argentine-nacional",
     "name": "Nacional",
-    "longName": "Campeonato Nacional of the Primera Division (Asociacion del Futbol Argentino)",
+    "longName": "Campeonato Nacional of the Primera Division (Asociación del Fútbol Argentino)",
     "type": "LEAGUE",
     "country": "argentina",
     "authority": "argentine-association-football-league",
@@ -139,7 +139,7 @@
   {
     "id": "argentine-torneo-regional",
     "name": "Torneo Regional",
-    "longName": "Torneo Regional of the Asociacion del Futbol Argentino (the interior leagues qualifier for the Nacional)",
+    "longName": "Torneo Regional of the Asociación del Fútbol Argentino (the interior leagues qualifier for the Nacional)",
     "type": "LEAGUE",
     "country": "argentina",
     "authority": "argentine-association-football-league",
@@ -391,7 +391,7 @@
   {
     "id": "argentine-primera-b",
     "name": "Argentine Primera B",
-    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "longName": "Primera B, the second division of the Asociación del Fútbol Argentino",
     "type": "LEAGUE",
     "country": "argentina",
     "level": 2,
@@ -405,7 +405,7 @@
   {
     "id": "argentine-primera-c",
     "name": "Argentine Primera C",
-    "longName": "Primera C, the third division of the Asociacion del Futbol Argentino",
+    "longName": "Primera C, the third division of the Asociación del Fútbol Argentino",
     "type": "LEAGUE",
     "country": "argentina",
     "level": 3,
@@ -419,7 +419,7 @@
   {
     "id": "argentine-primera-d",
     "name": "Argentine Primera D (Primera Aficionados)",
-    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociacion del Futbol Argentino",
+    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociación del Fútbol Argentino",
     "type": "LEAGUE",
     "country": "argentina",
     "level": 4,

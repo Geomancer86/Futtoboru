@@ -256,6 +256,8 @@ public final class SecretaryProfileCard {
     public static String rungKey(SaveGame save, Club club, String key) {
         boolean manager = save != null && club != null && com.rndmodgames.futtoboru.engine.club.ClubRoles
                 .isManager(com.rndmodgames.futtoboru.engine.club.RoleTitles.of(save, club).rung());
+        // NATARG: a national side's man without a club is the side's manager (the desk calls him so), never the secretary
+        manager = manager || (club == null && com.rndmodgames.futtoboru.engine.internationals.NationalJob.deskOnly(save));
         return manager ? key + "_mgr" : key;
     }
 

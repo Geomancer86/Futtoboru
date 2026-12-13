@@ -1498,6 +1498,9 @@ public class DatabaseLoader {
             e.setSubscriptions(r.decimal("subscriptions"));
             e.setOverheads(r.decimal("overheads").doubleValue());
             e.setFriendlyChance(r.decimal("friendlyChance").doubleValue());
+            if (r.has("idleFriendlyChance")) { // ARG67R-01
+                e.setIdleFriendlyChance(r.decimal("idleFriendlyChance").doubleValue());
+            }
             if (r.has("friendlyGuarantee")) {
                 e.setFriendlyGuarantee(r.decimal("friendlyGuarantee").doubleValue());
             }

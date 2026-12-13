@@ -862,8 +862,8 @@ public final class TrainerHiring {
      * the surplus); every other club's change goes to the week's news digest only, with no letter (FIX-ARGREV-10).
      */
     private static void news(SaveGame game, Club rival, LocalDateTime now, String key, Object... args) {
-        if (game.getCurrentClub() == null) {
-            return;
+        if (game.getCurrentClub() == null || !sameCountryClubs(game.getCurrentClub(), rival)) {
+            return; // SCO65-04: a rival trainer of another country's league is no news to this career
         }
         Message m = message(game, MSG_RIVAL, MessagePriority.LOW, now);
         m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
@@ -873,6 +873,12 @@ public final class TrainerHiring {
         if (!inPlayersLeague(game, rival) || rivalLettersThisWeek(game, m, now.toLocalDate()) >= RIVAL_LETTERS_PER_WEEK) {
             com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate());
         }
+    }
+
+    /** SCO65-04: true when both clubs are of one country (or either is unknown) */
+    static boolean sameCountryClubs(Club a, Club b) {
+        return a.getCountry() == null || b == null || b.getCountry() == null
+                || java.util.Objects.equals(a.getCountry().getDataId(), b.getCountry().getDataId());
     }
 
     /** ARG67R-07: the rival-trainer letters (not {@code except}) of {@code today}'s week still in the tray */

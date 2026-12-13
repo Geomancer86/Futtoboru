@@ -656,6 +656,11 @@ public class CommitteeScreenTable extends VisTable {
         if (basis != null) {
             line = line + " " + LanguageModLoader.getValue(basis.key());
         }
+        com.rndmodgames.futtoboru.engine.finances.WageBudget pair = // FIX-REV88-09b: the same pair, in words and stars
+                com.rndmodgames.futtoboru.engine.finances.WageBudget.of(game, club);
+        if (pair != null && pair.over()) {
+            line = line + " " + pair.keepingLine(club);
+        }
         int pct = com.rndmodgames.futtoboru.engine.contracts.WageRelief.grantPercent(club, season);
         return pct <= 0 ? line : line + " " + LanguageModLoader.format("means_grant_line", GameFormat.integer(pct));
     }
@@ -749,7 +754,7 @@ public class CommitteeScreenTable extends VisTable {
         List<String> lines = new ArrayList<>();
         String mood = LanguageModLoader.getValue(
                 CommitteeBodies.confidenceKey(CommitteeBodies.kindOf(game, club), c.getConfidence()));
-        List<String> causes = new ArrayList<>();
+        java.util.Set<String> causes = new java.util.LinkedHashSet<>(); // REV88-11: one line per cause
         for (CommitteeMover m : CommitteeReadout.lately(c)) {
             if (m.isRetainedList()) {
                 continue; // named on its own line below

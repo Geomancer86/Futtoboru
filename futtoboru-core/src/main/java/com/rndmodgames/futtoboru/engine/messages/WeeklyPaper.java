@@ -1680,8 +1680,22 @@ public final class WeeklyPaper {
         long seed = game.getSeed() == null ? 0L : game.getSeed();
         List<String> lines = new ArrayList<>();
         if (!leagues.isEmpty()) {
-            lines.addAll(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
-                    key -> t(key)));
+            // SCO65-02: the club's own continent leads; leagues of other continents stay a short tail (placeholder cap)
+            List<String> near = new ArrayList<>();
+            List<String> far = new ArrayList<>();
+            for (String id : leagues) {
+                (sameContinent(game.getCurrentClub(), id) ? near : far).add(id);
+            }
+            if (!near.isEmpty()) {
+                lines.addAll(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(near, seed, from, monday,
+                        key -> t(key)));
+            }
+            if (!far.isEmpty()) {
+                List<String> tail = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(far, seed, from,
+                        monday, key -> t(key));
+                int room = near.isEmpty() ? ABROAD_FAR_LINES : Math.min(ABROAD_FAR_LINES, 1);
+                lines.addAll(tail.subList(0, Math.min(room, tail.size())));
+            }
         }
         // CONT-11: the notable continental results settled abroad in the background
         lines.addAll(com.rndmodgames.futtoboru.engine.cup.ContinentalBackground.weekLines(game, from, monday,
@@ -1694,6 +1708,21 @@ public final class WeeklyPaper {
         for (String line : lines) {
             out.append(line).append('\n');
         }
+    }
+
+    /** SCO65-02 (placeholder): the most lines of leagues on another continent than the club's a paper prints */
+    public static final int ABROAD_FAR_LINES = 2;
+
+    /** SCO65-02: true when a foreign league lies on the continent of the club's country (no country: true, nothing filtered) */
+    static boolean sameContinent(Club club, String league) {
+        com.rndmodgames.futtoboru.data.Country own = club == null ? null : club.getCountry();
+        if (own == null || own.getContinent() == null || own.getContinent().getDataId() == null) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.data.Country there = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
+                .getCountryByDataId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.entry(league).country());
+        return there == null || there.getContinent() == null
+                || own.getContinent().getDataId().equals(there.getContinent().getDataId());
     }
 
     /** H-14a: the 1966 World Cup's round news (group tables, quarter-finals, semi-finals, the final). */

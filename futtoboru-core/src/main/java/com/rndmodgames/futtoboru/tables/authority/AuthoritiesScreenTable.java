@@ -167,6 +167,26 @@ public class AuthoritiesScreenTable extends VisTable {
     }
 
     /** UXP-27: the primary: your club's body and its next meeting (the Authority page holds the motions) */
+    /**
+     * FIX-SCO65-B (SCO65-06): the league's name with its article when the data's long name has one ("the Scottish
+     * League"); never a country literal.
+     */
+    static String bodyName(League league, com.rndmodgames.futtoboru.data.Club club) {
+        if (league == null || league.getName() == null) {
+            return club.getName();
+        }
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+        com.rndmodgames.futtoboru.system.data.GameData data = db != null ? db.getGameData() : null;
+        com.rndmodgames.futtoboru.system.data.DataRecord rec = data != null && league.getDataId() != null
+                ? data.get(com.rndmodgames.futtoboru.system.data.GameData.COMPETITION, league.getDataId()) : null;
+        return withArticle(league.getName(), rec != null ? rec.str("longName", null) : null);
+    }
+
+    /** "the Scottish League" when the long name starts with "The "; the name as it is otherwise */
+    static String withArticle(String name, String longName) {
+        return longName != null && longName.startsWith("The ") && !name.startsWith("The ") ? "the " + name : name;
+    }
+
     private VisTable card(SaveGame save) {
         com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
         com.rndmodgames.futtoboru.engine.era.MeetingCard meeting = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(save);
@@ -181,7 +201,7 @@ public class AuthoritiesScreenTable extends VisTable {
             go = com.rndmodgames.futtoboru.menu.GameScreenId.JOB_BOARD;
         } else {
             League league = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.leagueOf(save, club);
-            String body = league != null && league.getName() != null ? league.getName() : club.getName();
+            String body = bodyName(league, club);
             if (meeting != null && meeting.next() != null) {
                 String date = GameFormat.mediumDate(meeting.next());
                 label = LanguageModLoader.format("uxp27_au_meeting", meeting.bodyName(), date);

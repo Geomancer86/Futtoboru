@@ -154,4 +154,18 @@ class DerbyWeekTests extends BaseTest {
         assertTrue(draw < 0 && loss < DressingRoomWord.effect(DressingRoomWord.TOWN, 0, 1, 0, 0), "a bigger sting");
         assertEquals(4.0, DressingRoomWord.effect(DressingRoomWord.TOWN, 1, 0, 0, 0), 1e-9, "other words unchanged");
     }
+
+    /** FIX-REV88-D (REV88-13): a friendly thrashing costs the committee one point, not a League defeat's three plus. */
+    @Test
+    void aHeavyFriendlyDefeatWeighsLikeAnyFriendlyDefeat() {
+        Match narrow = played(10L, mine, stranger, 0, 1);
+        narrow.setMatchType(Match.FRIENDLY_MATCH);
+        Match heavy = played(11L, mine, stranger, 0, 10);
+        heavy.setMatchType(Match.FRIENDLY_MATCH);
+        List<CommitteeMover> movers = new ArrayList<>();
+        assertEquals(delta(mine, narrow, false, null), delta(mine, heavy, false, movers), "0-10 friendly v 0-1");
+        assertFalse(movers.stream().anyMatch(x -> CommitteeMover.HEAVY_DEFEAT.equals(x.getCause())));
+        Match league = played(12L, mine, stranger, 0, 10);
+        assertTrue(delta(mine, league, false, null) < delta(mine, heavy, false, null), "the League one still hurts");
+    }
 }

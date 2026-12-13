@@ -754,8 +754,12 @@ public final class CommitteeManager {
             }
             boolean home = club.getId().equals(m.getHomeClubId());
             int margin = home ? m.getHomeGoals() - m.getAwayGoals() : m.getAwayGoals() - m.getHomeGoals();
-            int weight = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH ? 1 : 3;
+            boolean friendly = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH;
+            int weight = friendly ? 1 : 3;
             boolean rival = derby != null && weight > 1 && derby.test(m);
+            // FIX-REV88-D (REV88-13): a heavy defeat weighs more only in the League or the Cup; a friendly (a gate, a
+            // trial of men, often a weakened side) costs its one point however wide, as a League defeat had cost three
+            int heavy = !friendly && margin <= -4 ? 2 : 0;
             if (margin > 0) {
                 up += weight;
                 mover(movers, to, CommitteeMover.WIN, true, weight, m.getId());
@@ -765,9 +769,9 @@ public final class CommitteeManager {
                     mover(movers, to, CommitteeMover.DERBY_WIN, true, extra, m.getId());
                 }
             } else if (margin < 0) {
-                down += weight + (margin <= -4 ? 2 : 0);
-                mover(movers, to, margin <= -4 ? CommitteeMover.HEAVY_DEFEAT : CommitteeMover.DEFEAT, false,
-                        weight + (margin <= -4 ? 2 : 0), m.getId());
+                down += weight + heavy;
+                mover(movers, to, heavy > 0 ? CommitteeMover.HEAVY_DEFEAT : CommitteeMover.DEFEAT, false,
+                        weight + heavy, m.getId());
                 if (rival) {
                     int extra = derbyRule(CommitteeNight.DERBY_DEFEAT_WEIGHT);
                     down += extra;

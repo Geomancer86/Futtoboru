@@ -33,6 +33,8 @@ public final class NationalBudget {
     public static final String WAGE = "wage";
     public static final String TRAVEL = "travel";
     public static final String FEE = "fee";
+    /** NATARG-04: the camp of a match (the squad's days together), booked for every international played */
+    public static final String CAMP = "camp";
 
     /** years of ledger kept (this one and the last) */
     private static final int KEEP_YEARS = 2;

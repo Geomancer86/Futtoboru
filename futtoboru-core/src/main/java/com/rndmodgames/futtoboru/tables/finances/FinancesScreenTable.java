@@ -139,6 +139,10 @@ public class FinancesScreenTable extends VisTable {
                     + (wages.basisKey() != null ? " " + LanguageModLoader.getValue(wages.basisKey()) : ""));
             budget.setName(WAGE_BUDGET_NAME);
             page.add(budget).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
+            VisLabel keeping = WrapLabel.wrapped(wages.keepingLine(club)); // FIX-REV88-09b: words and stars
+            keeping.setName(WAGE_KEEPING_NAME);
+            keeping.setColor(UiTheme.color(wages.over() ? "state.negative" : "state.positive"));
+            page.add(keeping).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
             java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
                     com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
             if (transfers != null) {
@@ -886,6 +890,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** GP-11 card name; its lines are {@code finance-season-<id>}, the warning {@link #SEASON_WARNING} */
+    public static final String WAGE_KEEPING_NAME = "finance-wage-keeping";
     public static final String SEASON_CARD = "finance-season-forecast";
     public static final String SEASON_WARNING = "finance-season-warning";
     private static final java.util.Map<String, String[]> SEASON_KEYS = java.util.Map.of(
@@ -1236,6 +1241,28 @@ public class FinancesScreenTable extends VisTable {
         t.row();
     }
 
+    /**
+     * FIX-REV88-E (REV88-10): true for a bare entry the club holds as the visitor of a match (the guarantee it took,
+     * no gate, no crowd): those are the "away" count, never a home match of the row.
+     */
+    static boolean visitorsEntry(Club club, MatchIncome income) {
+        if (club == null || club.getId() == null || income == null || income.getMatchId() == null
+                || club.getPlayedMatches() == null) {
+            return false;
+        }
+        boolean bare = (income.getTicketRevenue() == null || income.getTicketRevenue().signum() == 0)
+                && (income.getAttendance() == null || income.getAttendance() == 0);
+        if (!bare) {
+            return false;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && income.getMatchId().equals(m.getId())) {
+                return club.getId().equals(m.getAwayClubId());
+            }
+        }
+        return false;
+    }
+
     /** FIX-INCOME (bug 8): this season's played matches of that type where the club was the visitor */
     int awayPlayed(Club club, int matchType) {
         if (club.getPlayedMatches() == null || club.getId() == null) {
@@ -1297,6 +1324,27 @@ public class FinancesScreenTable extends VisTable {
     private static final String[] DEBT_LEVEL = { null, "finances_debt_level1", "finances_debt_level2",
             "finances_debt_level3" };
 
+    /**
+     * FIX-REV88-E (REV88-09): the lines that tie the Season Budget to the committee's weekly wage budget and to the
+     * Expenditure total: the wage row is the engaged wage bill over the weeks, the weekly budget is what the means
+     * allow, and what the books spent outside the four heads (fees, journeys, guarantees) is named.
+     */
+    java.util.List<String> budgetNotes(Club club, Budget b) {
+        java.util.List<String> notes = new java.util.ArrayList<>();
+        SaveGame save = game.getSession().getGame();
+        com.rndmodgames.futtoboru.engine.finances.WageBudget wb = com.rndmodgames.futtoboru.engine.finances.WageBudget
+                .of(save, club);
+        if (wb != null) {
+            notes.add(LanguageModLoader.format("finances_budget_wages_basis", books(wb.bill()), books(wb.budget())));
+        }
+        BigDecimal outside = club.getSeasonExpenditure() == null ? BigDecimal.ZERO
+                : club.getSeasonExpenditure().subtract(b.actualSpend());
+        if (outside.signum() > 0) {
+            notes.add(LanguageModLoader.format("finances_budget_outside", books(outside)));
+        }
+        return notes;
+    }
+
     /** G-12: budget vs actual (whole season, to date, so far) and the club's debt */
     private void displayBudget(Club club) {
         Budget b = club.getBudget();
@@ -1341,6 +1389,11 @@ public class FinancesScreenTable extends VisTable {
         }
         t.row();
         page.add(t).left().pad(UiTheme.space("sm")).row();
+        for (String note : budgetNotes(club, b)) { // FIX-REV88-E (REV88-09): the budget's figures come from one reckoning
+            VisLabel l = Cards.prose(note, "text.secondary");
+            l.setName("finance-budget-note");
+            page.add(l).left().growX().minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm")).row();
+        }
 
         // the debt
         section(LanguageModLoader.getValue("finances_debt"));
@@ -1617,7 +1670,8 @@ public class FinancesScreenTable extends VisTable {
                 !income.getMatchDate().isBefore(seasonStart)) {
                 
                 // Only count each match once (by match ID)
-                if (income.getMatchId() != null && !countedMatchIds.contains(income.getMatchId())) {
+                if (income.getMatchId() != null && !countedMatchIds.contains(income.getMatchId())
+                        && !visitorsEntry(club, income)) {
                     // If match date is in the past, assume it was played (tickets were sold)
                     // If match date is in the future, it's still selling tickets, so we can count it too
                     // (income represents tickets sold so far)

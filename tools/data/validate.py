@@ -689,7 +689,7 @@ SPECS = {
                 "leagueAdmissionPence": ("num", True), "cupAdmissionPence": ("num", True),
                 "friendlyAdmissionPence": ("num", True), "friendlyCrowd": ("num", True),
                 "friendlyCrowdMax": ("int", True),
-                "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
+                "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True), "idleFriendlyChance": ("num", False),
                 "friendlyGuarantee": ("num", False), "domesticGuaranteeShare": ("num", False), "friendlyGateShare": ("num", False),
                 "admissionSteps": ("nums", False),
                 # CAL-GATE65b: the League crowd curve on a club's own members' money (LeagueGate.membersShare)
@@ -4010,7 +4010,7 @@ def check_economies(data: list, where: str, rep: Report):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and v < 0:
                 rep.error(rw, f"`{f}` {v} is negative")
-        for f in ("friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare"):
+        for f in ("friendlyCrowd", "overheads", "friendlyChance", "idleFriendlyChance", "friendlyGateShare", "domesticGuaranteeShare"):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
                 rep.error(rw, f"`{f}` {v} is outside 0-1")

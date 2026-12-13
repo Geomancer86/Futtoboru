@@ -137,17 +137,17 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     c = _csv_ids(staging, "participants_1967_argentina-c_*.csv")
     d = _csv_ids(staging, "participants_1967_argentina-d_*.csv")
     doc["editions"] += [
-        edition("argentine-primera-division-1967", "argentine-primera-division", "1967 Argentine Primera Division (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-division-1967", "argentine-primera-division", "1967 Argentine Primera Division (Asociación del Fútbol Argentino)",
                 metro, [RSSSF, "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"],
                 "ARG67-08 (RB3-ARG67R): the 22 clubs of the 1967 Metropolitano, two zones of 11; the Primera's year is the Metropolitano "
                 "(3 Mar to 6 Aug, Estudiantes 3-0 Racing) and the Nacional (8 Sep to 17 Dec, Independiente)."),
-        edition("argentine-primera-b-1967", "argentine-primera-b", "1967 Argentine Primera B (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-b-1967", "argentine-primera-b", "1967 Argentine Primera B (Asociación del Fútbol Argentino)",
                 b, ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1967_(Argentina)"],
                 "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre."),
-        edition("argentine-primera-c-1967", "argentine-primera-c", "1967 Argentine Primera C (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-c-1967", "argentine-primera-c", "1967 Argentine Primera C (Asociación del Fútbol Argentino)",
                 c, ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1967_(Argentina)"],
                 "ARG67-08 (RB3-ARG67CD): the 17 clubs of the participants list; Liniers promoted."),
-        edition("argentine-primera-d-1967", "argentine-primera-d", "1967 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-d-1967", "argentine-primera-d", "1967 Argentine Primera D / Primera Aficionados (Asociación del Fútbol Argentino)",
                 d, ["https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1967"],
                 "ARG67-08 (RB3-ARG67CD): the clubs of the participants list; Villa San Carlos is left out (no identity yet: "
                 "`villa-san-carlos-ar-unresolved`)."),

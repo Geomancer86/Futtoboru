@@ -126,6 +126,10 @@ public final class CompetitionStand {
         }
         Match next = nextTie(edition, own, game.getGameDate());
         if (next != null) {
+            if (com.rndmodgames.futtoboru.engine.cup.CupGroupStage.isSectionMatch(next)) { // FIX-SCO65-B: a section, not "Round ?"
+                return LanguageModLoader.format("uxp23_cup_section_next", sectionName(edition, own),
+                        next.getMatchDateTime().format(fmt));
+            }
             return LanguageModLoader.format("uxp23_cup_next", roundOf(edition, next), next.getMatchDateTime().format(fmt));
         }
         Match last = null;
@@ -134,6 +138,13 @@ public final class CompetitionStand {
                     && (last == null || (m.getRound() != null && last.getRound() != null && m.getRound() > last.getRound()))) {
                 last = m;
             }
+        }
+        if (last != null && com.rndmodgames.futtoboru.engine.cup.CupGroupStage.isSectionMatch(last)) {
+            if (!com.rndmodgames.futtoboru.engine.cup.CupGroupStage.complete(edition)) {
+                return LanguageModLoader.format("uxp23_cup_section_wait", sectionName(edition, own));
+            }
+            boolean on = com.rndmodgames.futtoboru.engine.cup.CupGroupStage.qualifiers(edition).contains(own.getId());
+            return LanguageModLoader.getValue(on ? "uxp23_cup_sections_through" : "uxp23_cup_sections_out");
         }
         if (last != null) {
             Long winner = CupDetailScreenTable.winnerId(last);
@@ -182,6 +193,13 @@ public final class CompetitionStand {
             }
         }
         return next;
+    }
+
+    private static String sectionName(CompetitionEdition edition, Club own) {
+        com.rndmodgames.futtoboru.data.CupSection sec = com.rndmodgames.futtoboru.engine.cup.CupGroupStage
+                .sectionOf(edition, own.getId());
+        return sec != null ? LanguageModLoader.format("cup_section_n", sec.getNumber())
+                : LanguageModLoader.getValue("cup_sections");
     }
 
     private static String roundOf(CompetitionEdition edition, Match m) {
