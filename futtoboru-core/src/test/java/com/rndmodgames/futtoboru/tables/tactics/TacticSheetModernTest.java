@@ -53,7 +53,7 @@ class TacticSheetModernTest extends BaseTest {
 
     private static final float EPS = 0.5f;
     /** width, height, UI scale */
-    private static final float[][] SIZES = { { 1280, 720, 1 }, { 2560, 1440, 2 } };
+    private static final float[][] SIZES = { { 1280, 720, 1 }, { 1920, 1080, 1.5f }, { 2560, 1440, 2 } };
     private static boolean loadedVisUi;
 
     private static Object dflt(Class<?> type) {
@@ -243,6 +243,9 @@ class TacticSheetModernTest extends BaseTest {
                 find(sheet, ModernInstructionsPanel.PICK + "tempo");
                 // roles, takers
                 find(sheet, SlotRolePanel.NAME);
+                find(sheet, PlayLikePanel.NAME); // TAC66-30: the "Play like..." card, inside the no-clip checks above
+                assertNotNull(sheet.findActor(PlayLikePanel.PICK) != null ? sheet.findActor(PlayLikePanel.PICK)
+                        : sheet.findActor(PlayLikePanel.WHY), where + ": a choice or the reason there is none");
                 find(sheet, SetPieceTakersPanel.CORNER);
                 find(sheet, SetPieceTakersPanel.FREE_KICK);
                 find(sheet, SetPieceTakersPanel.LONG_THROW);
@@ -278,6 +281,7 @@ class TacticSheetModernTest extends BaseTest {
         find(sheet, TacticSheetScreenTable.STEP + "passing-combination");
         assertNull(sheet.findActor(SlotRolePanel.NAME));
         assertNull(sheet.findActor(SetPieceTakersPanel.NAME));
+        assertNull(sheet.findActor(PlayLikePanel.NAME), "1888 keeps its own book (TAC66-30)");
     }
 
     @Test
