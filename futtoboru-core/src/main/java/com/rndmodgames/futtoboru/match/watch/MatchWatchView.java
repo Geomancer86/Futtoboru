@@ -378,6 +378,7 @@ public final class MatchWatchView {
         this.text.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
         this.text.linesmen(crew.linesmen()); // ERA-1891-VIEW: the referee on the field, two linesmen, from 1891-92
         this.text.neutral(crew.neutral());
+        this.text.rivalry(com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(homeClub, awayClub)); // ARGMD-05
         this.voices.officials(crew, awayClub.getName());
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
