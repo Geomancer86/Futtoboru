@@ -169,6 +169,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 |---|---|---|
 | ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
 | SCO65-02/04 | Scottish press as data (Glasgow Herald, Daily Record, Sunday Post...; no English regional papers, no "Abroad" Colombian results in a Scottish inbox) + Scottish friendly pools and trainer-news filter (no Dorking/Belper) | M, next WS slot |
+| SCO65-02/04 | Scottish press as data (Glasgow Herald, Daily Record, Sunday Post...; no English regional papers or "Abroad" Colombian results in a Scottish inbox) + Scottish friendly pools and trainer-news filter (no Dorking/Belper) | M, next WS slot |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
