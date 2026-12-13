@@ -93,12 +93,19 @@ final class OnBallRole {
      * shielding (holding it up), the shot of the wide man who cuts inside (wShot), and his carry inside: the share of
      * his dribble's aim turned toward goal and the dribble's weight (cutInside).
      */
-    static final double OUTLET_GAIN = 0.6, TARGET_LOFT_GAIN = 0.9, TARGET_CROSS_GAIN = 0.4, TARGET_HOLD_GAIN = 0.5,
-            SHOT_GAIN = 0.5, CUT_TURN = 1.0, CUT_DRIBBLE_GAIN = 0.3;
+    static final double OUTLET_GAIN = 1.0, TARGET_LOFT_GAIN = 0.9, TARGET_CROSS_GAIN = 0.4, TARGET_HOLD_GAIN = 0.5,
+            SHOT_GAIN = 1.5, CUT_TURN = 1.0, CUT_DRIBBLE_GAIN = 0.3;
     /** TAC66-11 (placeholder D30): the target man counts as in the goalmouth within this of its middle, m. */
     static final double TARGET_BOX_M = 14;
     /** TAC66-11 (placeholder D30): a wide man cuts inside from this far off the middle, m. */
     static final double CUT_WIDE_M = 10;
+    /**
+     * FIX-ECS65-RED (placeholder D30): the wide man who cuts inside has a go from further out, this many metres of shot
+     * range per unit of his wShot, and his carry in toward goal counts this much per unit of cutInside in the
+     * direction choice (the carry step's pull up the wing and the crowded middle had turned him back to the line:
+     * over 12 seeds he carried inside little and shot no more than a plain winger).
+     */
+    static final double CUT_SHOT_RANGE_M = 4, CUT_IN_GAIN = 1.0;
     /** TAC-03 (placeholder D30): forwards hustling the backs charge from this much further per unit. */
     static final double HUSTLE_CHARGE_GAIN = 1.0;
     private static final double[] DIR_COS = {1, 0.9238795325112867, 0.9238795325112867, 0.7071067811865476,
@@ -684,10 +691,12 @@ final class OnBallRole {
         double gx = s * hl;
         double dg = AiGeometry.dist(bx, by, gx, 0);
         double pick = rnd.nextDouble(); // B-02: tips close calls between a high and a low aim
-        if (dg < (p.shotRangeM + tc.talkEffect.shotRangeM())) {
+        // FIX-ECS65-RED: the wide man who cuts inside shoots from further out (0 for every other man: exact as before)
+        double shotRange = p.shotRangeM + tc.talkEffect.shotRangeM() + (roleShot > 0 ? CUT_SHOT_RANGE_M * roleShot : 0);
+        if (dg < shotRange) {
             double angle = AiGeometry.clamp01(Math.abs(gx - bx) / (dg + 1e-9) * 1.2);
             double q = aimShot(i, bx, by, gx, sk.kicking, pressure, pick);
-            double u = (p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
+            double u = (p.wShot * t.uShot * (1 - dg / shotRange) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
                     * angle + (dg < 14 ? 0.4 : 0)) * (0.7 + 0.8 * q);
             if (counter) {
                 u *= 1 + COUNTER_SHOT; // TAC66-05: on the counter he shoots before they are back
@@ -938,6 +947,7 @@ final class OnBallRole {
         double wDribble = rnd.nextDouble() * p.whim;
         double gdx = s;
         double gdy = 0;
+        boolean cutting = false;
         if (fwd > hl - 30) {
             double ux = gx - bx;
             double uy = -by;
@@ -955,6 +965,7 @@ final class OnBallRole {
             double m = Math.sqrt(vx * vx + vy * vy) + 1e-9;
             gdx = vx / m;
             gdy = vy / m;
+            cutting = true;
         }
         double close = AiGeometry.clamp01(1 - nearest / p.closeControlM);
         double tight = AiGeometry.lerp(p.touchPowerTightWorst, p.touchPowerTightBest, sk.dribbling);
@@ -976,6 +987,9 @@ final class OnBallRole {
             // ENG-FIX1: a carry or turn step's bonus counts in the direction choice too (it was read only on the
             // best direction, which inside the last 30 m points at the goal, so up the wing to the line never had it)
             double score = v + plans.bonus(i, ActionIntent.DRIBBLE_TOUCH, -1, false, cx, cy);
+            if (cutting) {
+                score += CUT_IN_GAIN * roleCut * Math.max(0, cx * gdx + cy * gdy); // FIX-ECS65-RED: in toward goal
+            }
             if (score > bestScore) {
                 bestScore = score;
                 bestV = v;
