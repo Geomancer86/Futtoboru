@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-REFGUARD-REG (D31: ReferenceDataGuardTest red since ARG67-04, RegionalLeagues reads edition participants), REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-REV3-CAREER (REV3-10/11/13 tenure count, last honour + champions aim, repeated generated names / Boca trainer), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REFGUARD-REG`, `ws/REV-NAT66`, `ws/FIX-REV3-MONEY`, `ws/FIX-REV3-CAREER`, `ws/FIX-FOULS65` | 2026-12-13 |
+| REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-REV3-CAREER (REV3-10/11/13 tenure count, last honour + champions aim, repeated generated names / Boca trainer), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66`, `ws/FIX-REV3-MONEY`, `ws/FIX-REV3-CAREER`, `ws/FIX-FOULS65` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
