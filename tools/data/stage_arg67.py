@@ -167,8 +167,8 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     for r in member_editions(staging, write_clubs=write):  # ARG67-21: a printed full list replaces a names-only edition
         doc["editions"] = [e for e in doc["editions"] if e.get("competition") != r["competition"]] + [r]
     cal =next(copy.deepcopy(x) for x in s66["countryCalendars"] if x["country"] == "argentina")
-    cal["league"]["opens"] = {"onOrAfter": "03-03", "weekday": "friday", "confidence": "unverified", "source": RSSSF,
-                              "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). Weekday is the calendar day of that date, not a printed rule."}
+    cal["league"]["opens"] = {"onOrAfter": "03-03", "weekday": "sunday", "confidence": "unverified", "source": RSSSF,
+                              "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). NAC67-08: the game's first League day is the Metropolitano's first round, the first Sunday on or after the printed day (SplitYear: 5 March 1967), so the New Game card, the welcome letter and the fixtures name one day."}
     cal["league"]["closes"] = {"onOrBefore": "12-17", "weekday": "sunday", "confidence": "unverified", "source": RSSSF,
                                "notes": "The Nacional's last day, 17 December 1967 (RSSSF arg67). Weekday is the calendar day of that date, not a printed rule."}
     cal["league"]["matchDay"] = "sunday"  # ARG67R-03: the rounds after the sourced Friday opening (placeholder, D30)

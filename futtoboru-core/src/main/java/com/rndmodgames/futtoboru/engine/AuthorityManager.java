@@ -254,7 +254,11 @@ public class AuthorityManager {
             
             for (League league : leagues) {
                 if (league == null || league.isLapsed()) continue; // LG-1892e: a lapsed league plays no more
-                
+                // NAC67-02: a split year's zones end in semi-finals and a final: SplitYear names that champion
+                if (com.rndmodgames.futtoboru.engine.season.SplitYear.ownsCompletion(currentGame, league)) {
+                    continue;
+                }
+
                 // RS-01: a division in sections waits for its section winners' play-off (scheduled here)
                 if (com.rndmodgames.futtoboru.engine.season.LeagueSections.waitsForPlayOff(currentGame, league,
                         standingsManager)) {

@@ -126,6 +126,25 @@ public final class SplitYear {
     private SplitYear() {
     }
 
+    /**
+     * NAC67-02 (D31, D80): true while the league's season being played is a split year's first tournament (its zones):
+     * the split's own step ({@link #daily}) keeps its table and names its champion after the knock-out stages the data
+     * lists (semi-finals, the final), so the ordinary league completion (a "champion" from a zone table, its prize and
+     * a vote) never runs for it.
+     */
+    public static boolean ownsCompletion(SaveGame game, League league) {
+        if (league == null || league.getDataId() == null) {
+            return false;
+        }
+        CompetitionEdition e = LeagueSections.playing(league, game != null ? game.getGameDate() : null);
+        if (e == null || e.getStartDate() == null) {
+            return false;
+        }
+        int year = e.getStartDate().getYear();
+        return splits(league, year) && !e.getSections().isEmpty()
+                && e.getSections().size() == zones(game, league.getDataId(), year);
+    }
+
     /** @return true when the league's season of {@code year} is played as the Metropolitano and the Nacional */
     public static boolean splits(League league, int year) {
         return league != null && league.getDataId() != null && ForeignLeagues.split(league.getDataId(), year) != null;
@@ -393,6 +412,14 @@ public final class SplitYear {
             metro.setFinalStandings(reorder(merged, first));
             resetRows(game, primera);
             Honours.titleWon(game, game.getClubById(champion));
+            // NAC67-02: the league's prize goes to the final's winner and loser, once the final is played
+            DatabaseLoader db = DatabaseLoader.getInstance();
+            Leagues.Prizes prizes = Leagues.prizesOf(db != null ? db.getGameData() : null,
+                    Leagues.declaredIdOf(game, primera),
+                    com.rndmodgames.futtoboru.engine.AuthorityManager.LEAGUE_CHAMPION_PRIZE,
+                    com.rndmodgames.futtoboru.engine.AuthorityManager.LEAGUE_RUNNER_UP_PRIZE);
+            com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(game.getClubById(champion), prizes.champion());
+            com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(game.getClubById(runnerUp), prizes.runnerUp());
             letter(game, messages, LanguageModLoader.format("split_metro_champion_title", year, name(game, champion)),
                     LanguageModLoader.format("split_metro_champion_text", year, name(game, champion),
                             name(game, runnerUp), hasFinal ? fin.getHomeGoals() + "-" + fin.getAwayGoals() : "-"));

@@ -562,6 +562,7 @@ public class ScriptsManager {
                             seasonEnd = last;
                         }
                     }
+                    seasonEnd = splitSeasonEnd(league, seasonStart, seasonEnd); // NAC67-08: the final's day
 
                     // Only send league welcome message to player's club (if player has a club)
                     com.rndmodgames.futtoboru.data.Club playerClub = currentGame.getCurrentClub();
@@ -864,6 +865,26 @@ public class ScriptsManager {
         script.setIsExecuted(true);
         Log.info(Log.ENGINE_SCRIPTS, "CUP CREATION SUCCESSFUL!");
         Log.info(Log.ENGINE_SCRIPTS, "========================================");
+    }
+
+    /**
+     * NAC67-08 (D80): a split year's first tournament ends with its knock-out, whose final is not drawn when the welcome
+     * goes out: the season closes on the edition's own last day (the final's, set by {@code SplitYear.open} from the
+     * data), not on the last zone fixture. Any other league: {@code fromFixtures} as given.
+     */
+    static java.time.LocalDateTime splitSeasonEnd(com.rndmodgames.futtoboru.data.League league,
+            java.time.LocalDateTime seasonStart, java.time.LocalDateTime fromFixtures) {
+        if (league == null || seasonStart == null
+                || !com.rndmodgames.futtoboru.engine.season.SplitYear.splits(league, seasonStart.getYear())) {
+            return fromFixtures;
+        }
+        com.rndmodgames.futtoboru.data.CompetitionEdition e =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.editionFor(league, seasonStart);
+        java.time.LocalDateTime end = e != null ? e.getEndDate() : null;
+        if (end == null || (fromFixtures != null && !end.isAfter(fromFixtures))) {
+            return fromFixtures;
+        }
+        return end.toLocalDate().atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
     }
 
     /**
