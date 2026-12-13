@@ -184,6 +184,14 @@ public final class AiParams {
      * replace the curve with sourced tactics.
      */
     public double coverTightenPerSeasonM = 0.27, coverBehindMinM = 4.0;
+    /**
+     * FIX-FOULS65 (MATCHREV-02, placeholder D30): above 0 the cover man holds his point while a team-mate is nearer the
+     * dribbler (the first defender still on him) instead of lunging or charging as a second man; 0 (the engine's
+     * default, 1888-1945) keeps the B-08 cover man who goes in whenever the carrier comes within reach. The post-war
+     * cover point ({@link #coverBehindMinM} 2.8 m, era/scoring.json) put him within reach of every carrier the first
+     * defender held up: trips and charges from behind doubled (fouls ~25 to ~50 a match). Set by era/scoring.json.
+     */
+    public double coverHoldsBehindMate = 0;
 
     /** CAL-E: {@link #coverBehindM} in the season starting {@code seasonStartYear}. */
     public double coverBehindM(int seasonStartYear) {

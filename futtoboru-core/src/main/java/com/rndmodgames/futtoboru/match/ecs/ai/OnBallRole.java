@@ -311,10 +311,36 @@ final class OnBallRole {
         BodyComponent b = c.body[i];
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         c.go(i, tx, ty, far > 4 ? c.sprint(i) : c.cruise(i));
+        if (p.coverHoldsBehindMate > 0 && mateNearerCarrier(i)) {
+            return true; // FIX-FOULS65: he covers; the first defender engages
+        }
         if (!tackle(i)) {
             chargeCarrier(i);
         }
         return true;
+    }
+
+    /**
+     * FIX-FOULS65: a team-mate (on the field) stands nearer the opposing dribbler than i, as i believes it: the first
+     * defender is still on him, so the cover man holds his point instead of going in as a second man.
+     */
+    private boolean mateNearerCarrier(int i) {
+        int carrier = dribbler(i);
+        if (carrier < 0) {
+            return false;
+        }
+        PerceptionComponent pc = c.perception[i];
+        BodyComponent b = c.body[i];
+        double cx = pc.x(carrier);
+        double cy = pc.y(carrier);
+        double mine = AiGeometry.dist(b.x, b.y, cx, cy);
+        for (int j = 0; j < c.cached; j++) {
+            if (j != i && c.side[j] == c.side[i] && c.onField(j)
+                    && AiGeometry.dist(pc.x(j), pc.y(j), cx, cy) < mine) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
