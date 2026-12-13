@@ -108,6 +108,8 @@ class PlayableGateJobsTests extends JobGameTestBase {
         LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(game, DatabaseLoader.getInstance(),
                 application.random(), null);
         game.setGameDate(LocalDateTime.of(1890, 4, 30, 0, 0));
+        // DC-03c: a league founds only in a country the career ticked; this English career ticked Scotland too
+        game.getSelectedCountries().add(DatabaseLoader.getInstance().getCountryByDataId("scotland"));
         League sl = null;
         for (League l : LeagueFoundingDay.daily(ctx, game.getGameDate())) {
             sl = "scottish-league".equals(l.getDataId()) ? l : sl;

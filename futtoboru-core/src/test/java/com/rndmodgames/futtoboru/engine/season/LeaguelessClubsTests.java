@@ -42,6 +42,7 @@ class LeaguelessClubsTests extends BaseTest {
     private static PlayerBot newGame() {
         PlayerBot.Strategy s = new PlayerBot.Strategy();
         s.clubDataId = "nottingham-forest";
+        s.alsoCountries = List.of("scotland", "ireland"); // DC-03c: a league founds only in a ticked country
         return PlayerBot.newGame(1888L, s);
     }
 
@@ -85,7 +86,8 @@ class LeaguelessClubsTests extends BaseTest {
         LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(g, db, application.random(), null);
         int before = scots(g);
         g.setGameDate(FOUNDED);
-        League sl = LeagueFoundingDay.daily(ctx, g.getGameDate()).get(0);
+        League sl = LeagueFoundingDay.daily(ctx, g.getGameDate()).stream()
+                .filter(l -> "scottish-league".equals(l.getDataId())).findFirst().orElseThrow();
         assertEquals(11, sl.getLeagueClubs().size(), "the League keeps its eleven founders");
         assertEquals(before + 11 + 19, scots(g), "founders and league-less clubs enter (PACK-90: the Irish League may found the same day)");
         assertTrue(Leagues.inTwoLeagues(g).isEmpty());

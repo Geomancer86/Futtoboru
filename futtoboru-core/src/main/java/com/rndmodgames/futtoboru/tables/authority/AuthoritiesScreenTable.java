@@ -523,6 +523,6 @@ public class AuthoritiesScreenTable extends VisTable {
             return "-";
         }
         java.time.LocalDate d = a.getFoundingDate().toLocalDate();
-        return d.getMonthValue() == 1 && d.getDayOfMonth() == 1 ? String.valueOf(d.getYear()) : GameFormat.mediumDate(d);
+        return d.getMonthValue() == 1 && d.getDayOfMonth() == 1 ? String.valueOf(d.getYear()) : GameFormat.mediumDate(d); // SEASON-WINDOW-OK: a year-only founding date
     }
 }

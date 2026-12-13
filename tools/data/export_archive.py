@@ -34,6 +34,7 @@ import argparse
 import csv
 import io
 import json
+import math
 import re
 import sys
 import zipfile
@@ -153,9 +154,11 @@ def fame_of(strength, evidence=None, roles=()) -> int:
 
 
 def round_half_up(v: float) -> int:
-    """Java Math.round (half up), not Python's banker's rounding."""
+    """Java Math.round (half up), not Python's banker's rounding. A value within float noise of a half (-15.5 summed
+    as -15.500000000000002) is snapped to it first, so the result is the same on every Python (3.12 sums floats with
+    compensation, 3.10 does not: the sample flipped -1.5/-1.6 on Jenkins)."""
     import math
-    return int(math.floor(v + 0.5))
+    return int(math.floor(round(v, 9) + 0.5))
 
 
 def round1(v: float) -> float:
@@ -200,7 +203,7 @@ def shape_of(attributes: dict, scale: float = 1.0) -> dict:
     vals = {a: float(attributes[a]) for a in SHAPE_ATTRIBUTES if attributes.get(a) is not None}
     if not vals:
         return {}
-    mean = sum(vals.values()) / len(vals)
+    mean = math.fsum(vals.values()) / len(vals)  # exact on every Python version
     return {a: round1((v - mean) * scale) for a, v in sorted(vals.items())}
 
 
