@@ -1,0 +1,12 @@
+{
+  "id": "corner_against_zonal",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-27 (TACTICS_MODERN.md 1): the corner set-up `zonal`: a man on each post, three across the six-yard line and one on the penalty spot hold their zones and attack the ball that comes into them, whoever runs in; the rest take their built-in places. Positions out from the own goal line, across with + toward the corner flag's side. Placeholder (D30).",
+  "when": {"restart": "CORNER_KICK", "side": "against", "routine": "zonal"},
+  "positions": {"near-post": [0.8, 3.0], "far-post": [0.8, -3.0], "six-near": [5.5, 6.5], "six-middle": [5.5, 1.0],
+    "six-far": [5.5, -5.0], "spot": [10.0, 2.0]},
+  "assign": {"near-post": "best:positioning", "far-post": "best:marking", "six-near": "best:heading",
+    "six-middle": "best:jumping", "six-far": "best:heading", "spot": "best:areaControl"},
+  "others_tree": {"act": "holdPosition"}
+}

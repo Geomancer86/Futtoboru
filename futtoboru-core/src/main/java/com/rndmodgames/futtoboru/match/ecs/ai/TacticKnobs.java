@@ -90,7 +90,10 @@ public final class TacticKnobs {
         SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral"),
         // TAC66-26 (appended likewise): fluid interchange (0.5 or more: the men swap places inside a zone when one
         // leaves his; AiContext#interchangeSlot, brains.json interchange)
-        INTERCHANGE("interchange");
+        INTERCHANGE("interchange"),
+        // TAC66-27 (appended likewise): the side's set-up defending a corner, a code picking its corner_against tree
+        // (0: the base tree; BtLeaves#CORNER_DEFENCES by index + 1: zonal, man for man)
+        CORNER_DEFENCE("cornerDefence");
 
         public final String id;
 
@@ -379,6 +382,17 @@ public final class TacticKnobs {
                         : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN.ordinal()
                                 ? Knob.THROW_ROUTINE : null;
         return k == null ? 0 : (int) Math.round(team[k.ordinal()]);
+    }
+
+    /**
+     * TAC66-27: the routine code of the tree a side plays when the other side has restart {@code restart} (a
+     * {@code RestartType} ordinal): its corner set-up (zonal, man for man), 0 elsewhere or by default.
+     */
+    public int defenceRoutine(int restart) {
+        if (neutral || restart != com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK.ordinal()) {
+            return 0;
+        }
+        return (int) Math.round(team[Knob.CORNER_DEFENCE.ordinal()]);
     }
 
     /**

@@ -159,7 +159,8 @@ final class SetPieceRole implements BtLeaves.Host {
         tc.restartTaker = pick;
         tc.takerForRestart = play.readyTick;
         assign(team, forTree, play.readyTick);
-        assign(1 - team, trees.find(play.restartType, BtTree.SIDE_AGAINST), play.readyTick);
+        // TAC66-27: the defending side's corner set-up picks its tree (none: the base tree, as before)
+        assign(1 - team, againstTree(1 - team), play.readyTick);
     }
 
     /**
@@ -400,7 +401,7 @@ final class SetPieceRole implements BtLeaves.Host {
         boolean ours = play.restartTeam == c.side[i];
         // TAC66-12: the restart side plays its routine's tree (the same pick as pickTaker)
         int t = ours ? trees.find(play.restartType, BtTree.SIDE_FOR, c.tactics[c.side[i]].knobs().routine(play.restartType))
-                : trees.find(play.restartType, BtTree.SIDE_AGAINST);
+                : againstTree(c.side[i]);
         if (t >= 0) {
             BtTree tree = trees.tree(t);
             int root = isTaker(i) ? tree.takerRoot : tree.othersRoot;
@@ -421,6 +422,14 @@ final class SetPieceRole implements BtLeaves.Host {
             }
         }
         builtIn(i, slot, tick);
+    }
+
+    /** TAC66-27: the tree side {@code team} plays against the other side's restart: its set-up's, else the base. */
+    private int againstTree(int team) {
+        PlayStateComponent play = c.play;
+        TeamTacticsComponent tc = c.tactics[team];
+        int routine = tc == null ? 0 : tc.knobs().defenceRoutine(play.restartType);
+        return trees.find(play.restartType, BtTree.SIDE_AGAINST, routine);
     }
 
     /** The routines before trees: the taker takes it, the keeper keeps goal, the rest take position. */
@@ -706,6 +715,11 @@ final class SetPieceRole implements BtLeaves.Host {
             case BtLeaves.A_HOLD_POSITION:
                 holdPosition(i);
                 return BtLeaves.RUNNING;
+            case BtLeaves.A_ATTACK_RUN: // TAC66-27: the planned run to his named position as the corner is struck
+                attackRun(i);
+                return BtLeaves.RUNNING;
+            case BtLeaves.A_MARK_MAN: // TAC66-27: man for man: an attacker in the goalmouth, goal-side
+                return markMan(i);
             case BtLeaves.A_HOLD_SHAPE:
                 if (curSlot == 0) {
                     keeper.keeperPosition(i);
@@ -840,6 +854,100 @@ final class SetPieceRole implements BtLeaves.Host {
             return;
         }
         position(i, curSlot, true);
+    }
+
+    /**
+     * TAC66-27: a named position with a planned run: he waits on the run's start spot, then sets off for his position
+     * so as to reach it at full speed as the restart becomes ready (the corner is struck then, and the ball is live
+     * once it is: the run is made before the kick). Without a run, or without a named position, as
+     * {@link #holdPosition}.
+     */
+    private void attackRun(int i) {
+        int q = c.brain[i].btSpot;
+        if (!curTree.hasRun(q) || curTree.side != BtTree.SIDE_FOR) {
+            holdPosition(i);
+            return;
+        }
+        BodyComponent b = c.body[i];
+        double top = c.athlete[i].topSpeed;
+        double sx = curSign * c.hl - curSign * curTree.runOut[q];
+        double sy = curTree.runAcross[q] * (c.play.restartY >= 0 ? 1 : -1);
+        spot(q, true, curSign);
+        double runS = AiGeometry.dist(sx, sy, spotX, spotY) / Math.max(1.0, RUN_SPEED_SHARE * top) + RUN_START_S;
+        if (curTick < c.play.readyTick - c.secondsToTicks(runS)) {
+            c.go(i, sx, sy, AiGeometry.dist(b.x, b.y, sx, sy) > 6 ? 0.8 * top : c.cruise(i));
+            return;
+        }
+        c.go(i, spotX, spotY, top);
+    }
+
+    /** TAC66-27 (placeholder D30): the planned run's pace, a share of the man's top speed, for its timing. */
+    static final double RUN_SPEED_SHARE = 0.85;
+    /** TAC66-27 (placeholder D30): the seconds a man takes to get going, added to the run's timing. */
+    static final double RUN_START_S = 0.4;
+    /** TAC66-27 (placeholder D30): man for man, an attacker is taken within this of the goal line, m. */
+    static final double MARK_BOX_OUT_M = 20;
+    /** TAC66-27 (placeholder D30): and within this across the goal's middle, m. */
+    static final double MARK_BOX_ACROSS_M = 22;
+    /** TAC66-27 (placeholder D30): the marker stands this far goal-side of his man, m. */
+    static final double MARK_GOAL_SIDE_M = 1.0;
+
+    /**
+     * TAC66-27 man for man at a corner: the defenders without a named position (in sheet order) take the attackers in
+     * the goalmouth (creation order, never the taker or the keeper), the first defender the first attacker and so
+     * on, each standing goal-side of his man as he believes him; a man with a named position, the keeper, or a
+     * defender with no attacker left for him holds his place ({@link #holdPosition}). Always RUNNING, so the pairing is
+     * read again at every think and a man who moves is followed.
+     */
+    private int markMan(int i) {
+        int side = c.side[i];
+        if (c.brain[i].btSpot >= 0 || curSlot == 0) {
+            holdPosition(i);
+            return BtLeaves.RUNNING;
+        }
+        TeamTacticsComponent tc = c.tactics[side];
+        int rank = 0;
+        for (int k = 0; k < 11; k++) {
+            int j = c.member[side][k];
+            if (j == i) {
+                break;
+            }
+            if (j >= 0 && c.onField(j) && c.brain[j].btSpot < 0 && tc.slotOf[k] != TeamTacticsComponent.NO_SLOT
+                    && !tc.keeperSlot(tc.slotOf[k])) {
+                rank++;
+            }
+        }
+        int other = 1 - side;
+        TeamTacticsComponent oc = c.tactics[other];
+        int s = curSign; // the defending side's sign: its goal is at -s * hl
+        double gx = -s * c.hl;
+        PerceptionComponent pc = c.perception[i];
+        int man = -1;
+        for (int k = 0; k < 11 && man < 0; k++) {
+            int j = c.member[other][k];
+            if (j < 0 || !c.onField(j) || oc.slotOf[k] == TeamTacticsComponent.NO_SLOT || oc.keeperSlot(oc.slotOf[k])
+                    || c.play.restartTeam == other && oc.restartTaker == k) {
+                continue;
+            }
+            double out = Math.abs(pc.x(j) - gx);
+            if (out > MARK_BOX_OUT_M || Math.abs(pc.y(j)) > MARK_BOX_ACROSS_M) {
+                continue;
+            }
+            if (rank-- == 0) {
+                man = j;
+            }
+        }
+        if (man < 0) {
+            holdPosition(i);
+            return BtLeaves.RUNNING;
+        }
+        double mx = pc.x(man);
+        double my = pc.y(man);
+        double ux = gx - mx;
+        double uy = -my;
+        double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
+        goRetreating(i, mx + ux / n * MARK_GOAL_SIDE_M, my + uy / n * MARK_GOAL_SIDE_M);
+        return BtLeaves.RUNNING;
     }
 
     /** 1891 law: at a penalty kick the keeper stands on his line, out at most six yards (B-13). */

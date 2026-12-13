@@ -36,6 +36,11 @@ public final class BtTree {
     public final double[] posOut, posAcross;
     /** Per position: the rating that picks the man ("best:heading" -> "heading"). */
     public final List<String> assign;
+    /**
+     * TAC66-27: per position, where the man's planned run starts ([out, across] as the positions; NaN: no run, he
+     * stands on his position).
+     */
+    public final double[] runOut, runAcross;
 
     // flattened nodes
     final int[] kind;
@@ -56,7 +61,8 @@ public final class BtTree {
     BtTree(String id, int restart, int side, String takerRating, List<String> takerPool, double takerNearM,
             List<String> positions, double[] posOut, double[] posAcross, List<String> assign, int[] kind,
             int[] parent, int[] firstChild, int[] childCount, int[] nth, int[] leaf, int[] arg, double[] num,
-            double[] num2, int[] children, int takerRoot, int othersRoot, int routine) {
+            double[] num2, int[] children, int takerRoot, int othersRoot, int routine, double[] runOut,
+            double[] runAcross) {
         this.id = id;
         this.restart = restart;
         this.side = side;
@@ -80,6 +86,13 @@ public final class BtTree {
         this.children = children;
         this.takerRoot = takerRoot;
         this.othersRoot = othersRoot;
+        this.runOut = runOut;
+        this.runAcross = runAcross;
+    }
+
+    /** TAC66-27: position {@code q} has a planned run. */
+    public boolean hasRun(int q) {
+        return q >= 0 && q < runOut.length && !Double.isNaN(runOut[q]);
     }
 
     /** Number of nodes (both roots). */
