@@ -216,7 +216,7 @@ class TransferMoneyTests extends BaseTest {
         SaveGame g = new SaveGame();
         Club boca = argentine(g, "boca");
         Club everton = english(g, "everton");
-        assertEquals(2748, TransferMoney.pence(everton, boca, 240), "£1 a week is $11.45 m$n (ECO-11 terms)");
+        assertEquals(2748, TransferMoney.pence(everton, boca, 240), "£1 a week is m$n 11.45 (ECO-11 terms)");
         assertEquals(240, TransferMoney.pence(boca, everton, 2748));
         assertEquals(229, TransferMoney.shillings(everton, boca, 20), "20s a week in pesos' shillings");
         assertEquals(240, TransferMoney.pence(everton, english(g, "spurs"), 240), "one money: the same number");
@@ -236,8 +236,8 @@ class TransferMoneyTests extends BaseTest {
         g.getApproaches().add(a);
         Poaching.move(g, everton, boca, p, new Registration(p.getId(), boca.getId(), 1965, now), now);
         com.rndmodgames.futtoboru.data.PlayerContract c = boca.getContractForPlayer(p.getId());
-        same(new BigDecimal("150"), c.getWeeklyWage(), "the offer ($150 m$n a week), in Boca's pesos");
-        same(new BigDecimal("22.90"), c.getSummerWage(), "£2 carried over as $22.90 m$n");
+        same(new BigDecimal("150"), c.getWeeklyWage(), "the offer (m$n 150 a week), in Boca's pesos");
+        same(new BigDecimal("22.90"), c.getSummerWage(), "£2 carried over as m$n 22.90");
         // his answer weighs Boca's offer in Everton's money: an offer worth exactly his wage is a match, not a raise
         Approach even = new Approach(boca.getId(), everton.getId(), p.getId(), 2748, now, now);
         assertEquals(Poaching.goes(even, 240, 240), Poaching.goes(even, TransferMoney.pence(boca, everton, 2748), 240));

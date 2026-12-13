@@ -100,9 +100,12 @@ public final class TrainerHiring {
     public static final String MSG_RIVAL = "TRAINER_RIVAL_NEWS";
     public static final String MSG_LEFT = "TRAINER_LEFT";
     /** TRN-02: the chance of notice after a poor season, for a weak man, for both (placeholders, D30). */
-    static final double POOR_SEASON_CHANCE = 0.4;
-    static final double WEAK_CHANCE = 0.3;
-    static final double POOR_AND_WEAK_CHANCE = 0.8;
+    // ARG67R-07: a third of the clubs gave notice each turn day (Nacional: 5 in 3 months); about one in eight now (placeholder, D30)
+    static final double POOR_SEASON_CHANCE = 0.15;
+    static final double WEAK_CHANCE = 0.08;
+    static final double POOR_AND_WEAK_CHANCE = 0.3;
+    /** ARG67R-07: the most rival-trainer letters one week puts in the tray; the rest are named in the week's digest only */
+    public static final int RIVAL_LETTERS_PER_WEEK = 2;
     /** TRN-02: a man of this many stars or fewer is weak in his committee's eyes (one or two, "a raw hand"). */
     static final int WEAK_STARS = 2;
     /** TRN-02: the chance an advert draws a capable man from a smaller club (placeholder, D30). */
@@ -487,6 +490,7 @@ public final class TrainerHiring {
             if (p != null && p != owner && p.getId() != null && p.getCurrentClubId() == null
                     && p.getPrimaryProfession() != null && post.getId().equals(p.getPrimaryProfession().getId())
                     && !hasDismissed(game, club, p.getId())
+                    && sameCountry(club, p) // ARG67R-07: an Argentine club's market is its own country's men
                     && !com.rndmodgames.futtoboru.engine.internationals.NationalStaff.employs(game, p.getId())) { // NAT-16
                 pool.add(p);
             }
@@ -512,6 +516,12 @@ public final class TrainerHiring {
             s.setPoached(man.getId(), from.getId());
         }
         s.setApplicantsIn(true);
+    }
+
+    /** ARG67R-07: true when the man is of the club's country (or either is unknown): no English trainer lands in Adrogué */
+    private static boolean sameCountry(Club club, Person man) {
+        return club.getCountry() == null || man.getCountry() == null
+                || java.util.Objects.equals(club.getCountry().getDataId(), man.getCountry().getDataId());
     }
 
     /** @return true when the wage (engine pence a week) is within the committee's band, the one the secretary may agree alone */
@@ -860,9 +870,22 @@ public final class TrainerHiring {
         LetterTokens.set(m, LanguageModLoader.format(key, args)); // LINK-ALL-03: callers mark the names
         m.setActionScreen(GameScreenId.TRAINING);
         game.getAllMessages().add(m);
-        if (!inPlayersLeague(game, rival)) {
+        if (!inPlayersLeague(game, rival) || rivalLettersThisWeek(game, m, now.toLocalDate()) >= RIVAL_LETTERS_PER_WEEK) {
             com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate());
         }
+    }
+
+    /** ARG67R-07: the rival-trainer letters (not {@code except}) of {@code today}'s week still in the tray */
+    private static int rivalLettersThisWeek(SaveGame game, Message except, java.time.LocalDate today) {
+        java.time.LocalDate from = com.rndmodgames.futtoboru.engine.messages.InboxBudget.weekStart(today);
+        int n = 0;
+        for (Message o : game.getAllMessages()) {
+            if (o != null && o != except && MSG_RIVAL.equals(o.getMessageType()) && o.getFoldedInto() == null
+                    && o.getMessageTime() != null && !o.getMessageTime().toLocalDate().isBefore(from)) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /** @return true when the club plays in the same league as the player's club */

@@ -282,8 +282,9 @@ public class ClubStaffManager {
     /** A person generated for a post: a name of the club's country (English without one), 28 to 57 years old. */
     private Person newCandidate(Club club, Profession profession, RandomSource rng) {
         Country country = club.getCountry();
-        if (country == null) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+        if (country == null) { // ARG67R-07: a club with no country takes the career's, never England's names by default
+            country = currentGame.getOwner() != null && currentGame.getOwner().getCountry() != null
+                    ? currentGame.getOwner().getCountry() : DatabaseLoader.getInstance().getCountryByDataId("england");
         }
         Person person = new Person();
         int nameYear = (currentGame.getGameDate() != null ? currentGame.getGameDate().getYear() : 1888) - 40;

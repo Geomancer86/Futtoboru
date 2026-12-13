@@ -71,11 +71,11 @@ class AmountFormatTests {
 
     @Test
     void pesosMonedaNacionalCarryTheirCode() {
-        assertEquals("$1,250.50 m$n", uk("1250.50", "ars-mn", Y1965));
-        assertEquals("-$12.05 m$n", uk("-12.05", "ars-mn", Y1965));
-        assertEquals("$ 1.250,50 m$n", Money.format(Amount.of(new BigDecimal("1250.5"), "ars-mn"), Y1965, table,
+        assertEquals("m$n 1,250.50", uk("1250.50", "ars-mn", Y1965));
+        assertEquals("-m$n 12.05", uk("-12.05", "ars-mn", Y1965));
+        assertEquals("m$n 1.250,50", Money.format(Amount.of(new BigDecimal("1250.5"), "ars-mn"), Y1965, table,
                 GameFormat.localeOf("sp_LA")));
-        assertEquals("$12.50 $a", uk("12.5", "ars-ley", LocalDate.of(1971, 1, 1)));
+        assertEquals("$a 12.50", uk("12.5", "ars-ley", LocalDate.of(1971, 1, 1)));
     }
 
     @Test

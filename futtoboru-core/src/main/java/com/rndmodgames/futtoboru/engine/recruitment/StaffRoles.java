@@ -309,6 +309,9 @@ public final class StaffRoles {
             String stream) {
         RandomSource rng = root.fork(stream);
         Country country = club.getCountry();
+        if (country == null && game.getOwner() != null) {
+            country = game.getOwner().getCountry(); // ARG67R-07: a club with no country takes the career's names
+        }
         // DC-06r (D80): a country with no names of its own takes the data's default country's
         // FIX-ARGREV-01: a country with a name pool of its own (Argentina) draws from it, never an English name
         String[] name = NameGenerator.generateDistinct(country, today.getYear() - 40, rng, menOf(game, club));
@@ -319,7 +322,7 @@ public final class StaffRoles {
         Person person = new Person();
         person.setName(name[0]);
         person.setLastname(name[1]);
-        person.setCountry(club.getCountry() != null ? club.getCountry() : country);
+        person.setCountry(country);
         person.setCurrentCountry(person.getCountry());
         int minAge = post.is(Profession.TRAINER) ? TRAINER_MIN_AGE : SECRETARY_MIN_AGE;
         person.setBirthDate(today.minusYears(minAge + rng.nextInt(AGE_SPAN)).minusDays(rng.nextInt(365)));

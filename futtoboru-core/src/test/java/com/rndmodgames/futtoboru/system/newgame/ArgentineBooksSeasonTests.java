@@ -153,7 +153,7 @@ class ArgentineBooksSeasonTests extends BaseTest {
             assertEquals(0, PESOS.compareTo(BookMoney.rate(c)), c.getName());
             assertEquals("ars-mn", BookMoney.ledgerMoney(c), c.getName());
         }
-        assertTrue(BookMoney.text(lomas, lomas.getClubBalance()).endsWith("m$n"), "the desk reads pesos");
+        assertTrue(BookMoney.text(lomas, lomas.getClubBalance()).startsWith("m$n"), "the desk reads pesos");
     }
 
     @Test

@@ -20,7 +20,7 @@ import com.rndmodgames.futtoboru.engine.finances.BookMoney;
 /**
  * FIX-WAGEBAND65 (D31): the committee's expectations letter printed its weekly wage band (already in the club's money,
  * m$n for Boca 1965) through the pound formatter, which turned it into m$n a second time: a week's band of
- * $22,470,540.96 m$n against a balance of $11,646,000. The line now reads the band in the club's money as it is.
+ * m$n 22,470,540.96 against a balance of $11,646,000. The line now reads the band in the club's money as it is.
  */
 @Tag("slow")
 class WageBand65Tests extends BaseTest {

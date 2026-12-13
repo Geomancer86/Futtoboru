@@ -312,7 +312,14 @@ class ScreenSweepTest {
 
     /** the club's next match with both sides known, not played (null: none) */
     private static com.rndmodgames.futtoboru.data.Match nextMatch(SaveGame game) {
-        for (com.rndmodgames.futtoboru.data.Match m : game.getCurrentClub().getScheduledMatches()) {
+        // ARG67R-13: a dismissed manager has no club; any club's next match stands in for the hub
+        Club mine = game.getCurrentClub() != null ? game.getCurrentClub()
+                : game.getAllClubs().stream().filter(c -> c != null && !c.getScheduledMatches().isEmpty()).findFirst()
+                        .orElse(null);
+        if (mine == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Match m : mine.getScheduledMatches()) {
             if (m != null && m.getHomeClubId() != null && m.getAwayClubId() != null
                     && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null) {
                 return m;
@@ -356,7 +363,8 @@ class ScreenSweepTest {
             game.getAllMessages().add(draw);
             break;
         case PLAYER_DETAIL:
-            menu.setSelectedPlayer(club.getPlayers().get(0));
+            menu.setSelectedPlayer((club != null ? club : game.getAllClubs().stream()
+                    .filter(c -> c != null && !c.getPlayers().isEmpty()).findFirst().orElseThrow()).getPlayers().get(0));
             break;
         case COUNTRY:
             // the country page opens from a nationality link, which sets the country (none set shows the person page)

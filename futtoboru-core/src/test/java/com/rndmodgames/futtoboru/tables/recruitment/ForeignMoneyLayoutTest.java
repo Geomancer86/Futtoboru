@@ -118,7 +118,7 @@ class ForeignMoneyLayoutTest extends ScreenHarness {
         Stage stage = stage();
         try {
             Label fee = new com.rndmodgames.futtoboru.ui.WrapLabel("Fee £20,000 0s 0d");
-            var cell = ForeignMoneyCell.of(fee, "$9,600,000.00 m$n", 60f);
+            var cell = ForeignMoneyCell.of(fee, "m$n 9,600,000.00", 60f);
             VisTable box = new VisTable();
             box.add(cell).left();
             place(stage, WINDOWS[0], box);
