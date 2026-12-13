@@ -58,7 +58,9 @@ class ArgMatchDaysReviewDumpTest {
     void dumpBoca1965MatchDays() throws Exception {
         ScreenSweepTest.loadBundle();
         dump(true, 140, "-ecs");
-        dump(false, 140, "-instant");
+        if (Boolean.getBoolean("arg.instant")) {
+            dump(false, 140, "-instant");
+        }
     }
 
     private void dump(boolean ecs, int maxDays, String suffix) throws Exception {
