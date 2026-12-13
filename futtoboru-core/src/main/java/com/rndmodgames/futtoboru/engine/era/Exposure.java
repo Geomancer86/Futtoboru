@@ -166,7 +166,7 @@ public final class Exposure {
         return v == null ? 0 : Double.parseDouble(v);
     }
 
-    private static void add(SaveGame game, String bodyId, String who, String channel, double delta) {
+    static void add(SaveGame game, String bodyId, String who, String channel, double delta) {
         double now = Math.max(0, on(game, bodyId, who, channel) + delta);
         String k = base(bodyId, who) + "/" + channel;
         if (now <= 0) {
@@ -354,7 +354,8 @@ public final class Exposure {
             String channel = v[1];
             double points = Double.parseDouble(v[2]);
             double chance = Math.min(data().lateCap(),
-                    data().lateBase() + data().latePerPoint() * on(game, bodyId, who, channel));
+                    data().lateBase() + data().latePerPoint() * on(game, bodyId, who, channel))
+                    * (1 - CleanTools.cover(game, bodyId, who, channel, today)); // ASM-24
             boolean lands = rng.fork("exp:" + channel + ":" + today.format(MONTH) + ":" + e.getKey()).nextDouble() < chance;
             PoliticsState.of(game).exposureDue().remove(e.getKey());
             if (lands) {
@@ -367,7 +368,8 @@ public final class Exposure {
             for (Map.Entry<String, String> e : new ArrayList<>(s.exposure().subMap(prefix, prefix + '￿').entrySet())) {
                 String channel = e.getKey().substring(prefix.length());
                 double points = Double.parseDouble(e.getValue());
-                double chance = Math.min(data().checkCap(), data().checkPerPoint() * points);
+                double chance = Math.min(data().checkCap(), data().checkPerPoint() * points)
+                        * (1 - CleanTools.cover(game, bodyId, who, channel, today)); // ASM-24
                 if (rng.fork("exp:" + channel + ":" + today.format(MONTH) + ":" + e.getKey()).nextDouble() < chance) {
                     sent.addAll(land(game, bodyId, bodyName, who, channel, null, CHECK, null, points, today, messages));
                     add(game, bodyId, who, channel, -points);
@@ -436,6 +438,9 @@ public final class Exposure {
                 sent.add(m);
             }
         }
+        Country cc = OfficeHolders.countryOf(data, body, today);
+        sent.addAll(CleanTools.daily(game, body.id(), body.name(), cc == null ? null : cc.getDataId(), who, today, rng,
+                messages)); // ASM-24
         if (game.getPolitics() != null) {
             sent.addAll(settle(game, body.id(), body.name(), who, today, rng, messages));
             if (!sent.isEmpty()) { // ASM-23: what came out today may bring something down

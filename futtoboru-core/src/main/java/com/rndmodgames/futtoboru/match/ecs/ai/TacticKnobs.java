@@ -88,6 +88,9 @@ public final class TacticKnobs {
         // the slot's anchor toward the goal attacked (a share of half the length) and to the left attacking (a share of
         // half the width), read by OffBallRole#anchor on every shape
         SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral"),
+        // TAC66-26 (appended likewise): fluid interchange (0.5 or more: the men swap places inside a zone when one
+        // leaves his; AiContext#interchangeSlot, brains.json interchange)
+        INTERCHANGE("interchange"),
         // TAC66-27 (appended likewise): the side's set-up defending a corner, a code picking its corner_against tree
         // (0: the base tree; BtLeaves#CORNER_DEFENCES by index + 1: zonal, man for man)
         CORNER_DEFENCE("cornerDefence");
@@ -398,6 +401,11 @@ public final class TacticKnobs {
      */
     public double trapStep() {
         return neutral ? 0 : team[Knob.TRAP_STEP.ordinal()];
+    }
+
+    /** TAC66-26: the side plays fluid interchange (the men swap places when one leaves his). */
+    public boolean interchange() {
+        return !neutral && team[Knob.INTERCHANGE.ordinal()] >= 0.5;
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

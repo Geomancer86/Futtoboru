@@ -138,7 +138,7 @@ class MatchEngineSeasonCalibrationContractTest extends BaseTest {
         }
     }
 
-    /** About 500 ECS matches a season (four seeds), about 2,000 over the four (3 h 16 min): tag `calibration`, out of every tier, by hand (BUILD.md). */
+    /** About 500 ECS matches a season (four seeds), about 2,000 over the four (3 h 16 min): tag `long` (SPD-01): out of every tier but -Plong (TOSHIBA). */
     /** Quick daily variant (CAL-DAILY): 40 pairings of 1889-90, one seed; a loose sanity band, the full bands are tag calibration. */
     @Test
     @Tag("slow")
@@ -153,33 +153,48 @@ class MatchEngineSeasonCalibrationContractTest extends BaseTest {
     }
 
     @Test
-    @Tag("calibration")
+    @Tag("long")
     void ecs1889to90LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1889-90");
     }
 
     @Test
-    @Tag("calibration")
+    @Tag("long")
     void ecs1890to91LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1890-91");
     }
 
     @Test
-    @Tag("calibration")
+    @Tag("long")
     void ecs1891to92LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1891-92");
     }
 
     @Test
-    @Tag("calibration")
+    @Tag("long")
     void ecs1892to93LandsInsideItsBands() throws Exception {
         assertInsideSeasonBands("1892-93_first");
     }
 
+    /** SPD-01: ECS matches per season: -Dfuttoboru.cal.matches=N, else 2,000 on Saturday and 500 Mon-Fri. */
+    static int matchesPerSeason() {
+        Integer set = Integer.getInteger("futtoboru.cal.matches");
+        if (set != null) {
+            return set;
+        }
+        return java.time.LocalDate.now().getDayOfWeek() == java.time.DayOfWeek.SATURDAY ? 2000 : 500;
+    }
+
     private static void assertInsideSeasonBands(String season) throws Exception {
         Recording engine = new Recording();
-        MatchEngineCalibration.Pooled p = MatchEngineCalibration.runSeeds(engine,
-                MatchEngineCalibrationContractTest.ECS_SEEDS, 1, EcsCalibrationHarness.readPairings(season));
+        long[] seeds = MatchEngineCalibrationContractTest.ECS_SEEDS;
+        List<EcsCalibrationHarness.Pairing> pairings = EcsCalibrationHarness.readPairings(season);
+        int wanted = matchesPerSeason();
+        int repeats = Math.max(1, wanted / Math.max(1, pairings.size() * seeds.length));
+        if (wanted < pairings.size() * seeds.length) {
+            pairings = pairings.subList(0, Math.max(1, wanted / seeds.length));
+        }
+        MatchEngineCalibration.Pooled p = MatchEngineCalibration.runSeeds(engine, seeds, repeats, pairings);
         MatchEngineCalibration.Report r = p.pooled();
         SeasonBand b = band(season);
         String line = String.format(Locale.ROOT,

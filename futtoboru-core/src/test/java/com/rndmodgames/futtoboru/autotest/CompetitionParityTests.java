@@ -56,7 +56,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * identical. A lane whose change rightly moves results re-pins with {@code -Dparity.update=true} (the fresh text is
  * also left in {@code target/parity/} on a mismatch).
  */
-@Tag("slow")
+@Tag("long")
 class CompetitionParityTests extends BaseTest {
 
     static final Path BASELINE = Paths.get("src", "test", "resources", "parity");

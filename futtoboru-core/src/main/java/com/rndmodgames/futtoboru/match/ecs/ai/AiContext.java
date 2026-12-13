@@ -103,6 +103,11 @@ final class AiContext {
     boolean[] believesOffside = new boolean[0];
     /** A forward's run beyond the line lasts until this tick. */
     long[] runUntil = new long[0];
+    /**
+     * TAC66-26: the last shape anchor built for each man (world frame; NaN before the first), the place he plays as the
+     * interchange reads it. Written by {@link OffBallRole#anchor}; read only for a side with interchange.
+     */
+    double[] placeX = new double[0], placeY = new double[0];
     /** B-08: each man's marking duty (AI player order of the opponent he takes), -1 none ({@link UnitDefence}). */
     int[] duty = new int[0];
     int[] index = new int[0];
@@ -309,6 +314,9 @@ final class AiContext {
             }
             builtFor[t] = tk;
             double drain = tk.neutral() ? 1 : Math.max(0.1, 1 + tk.value(TacticKnobs.Knob.FATIGUE_RATE));
+            if (tk.interchange()) {
+                drain *= 1 + p.brains.interchange().drainGain() * interchangeStrength(); // TAC66-26: more running
+            }
             for (int i = 0; i < cached; i++) {
                 if (side[i] == t) {
                     athlete[i].drainScale = drain; // TAC-03: effort, hustle and closing down tire the men
@@ -567,6 +575,197 @@ final class AiContext {
 
     /** TAC66-25 (placeholder D30): a half covers the overlapper only when no holding centre half can. */
     static final double COVER_HALF_PENALTY = 100;
+
+    /** TAC66-26: the season's interchange strength (brains.json {@code interchange} rows), read once. */
+    private double interchangeStrength = Double.NaN;
+    /** TAC66-26: per side, the tick the places were last worked out for. */
+    private final long[] interTick = {-1, -1};
+    /**
+     * TAC66-26: per side, [sheet slot] the shape place each man took the field in (his own), and the places as this
+     * rule last left them: when anything else moves the places (a change of shape, a substitution, a passenger) the
+     * places as they then stand become every man's own.
+     */
+    private int[][] interHome = new int[2][0], interSeen = new int[2][0];
+    /** TAC66-26: per side, [sheet slot] the tick of his last trade (he settles before the next). */
+    private long[][] interTradeTick = new long[2][0];
+    /** TAC66-26: per side, whether the rule is in force (to put the pass noise back once the order goes). */
+    private final boolean[] interOn = new boolean[2];
+    /** TAC66-26: trades of place, both sides, for the report and tests. */
+    long interSwaps;
+
+    /** TAC66-26: how fully a side can play fluid interchange this season (0: before the first row, nothing). */
+    double interchangeStrength() {
+        if (Double.isNaN(interchangeStrength)) {
+            interchangeStrength = p.brains.interchange().strength(world.params().rules.seasonStartYear());
+        }
+        return interchangeStrength;
+    }
+
+    /**
+     * TAC66-26: the shape slot player i plays this tick, after his side's trades of place ({@code own} unchanged for a
+     * side without the interchange setting, which plays bit for bit as before). No draws.
+     */
+    int interchangeSlot(int i, int own) {
+        int t = side[i];
+        interchange(t);
+        if (!interOn[t]) {
+            return own;
+        }
+        int k = body[i].slot;
+        TeamTacticsComponent tc = tactics[t];
+        return k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : own;
+    }
+
+    /**
+     * TAC66-26: works out side t's places once a tick: the rotation of total football. A man further than
+     * {@code leaveM} from his place has been drawn out of it; when he stands within {@code zoneM} x strength of a team-mate's place, of his own line or the
+     * next, and the two trading places cuts the ground both must cover to reach their places by more than
+     * {@code returnM}, they trade for good (the sheet's places, {@link TeamTacticsComponent#slotOf}, so everything the
+     * engine does by place follows): he stays and plays the team-mate's place, the team-mate (not on the ball, a chase
+     * or a run) fills the one he left. The best such trade each tick; a man who traded settles {@code swapS} first.
+     * A man in a place not his own passes less truly ({@link AthleteComponent#interchangeNoise}). Off for a side
+     * without the setting: nothing is touched.
+     */
+    private void interchange(int t) {
+        long now = world.tickCount();
+        if (interTick[t] == now) {
+            return;
+        }
+        interTick[t] = now;
+        TeamTacticsComponent tc = tactics[t];
+        boolean on = tc.knobs().interchange() && interchangeStrength() > 0;
+        if (!on) {
+            if (interOn[t]) {
+                interOn[t] = false; // the order went: no more trades, nobody pays for a place not his own
+                for (int q = 0; q < cached; q++) {
+                    if (side[q] == t) {
+                        athlete[q].interchangeNoise = 0;
+                    }
+                }
+            }
+            return;
+        }
+        int[] slotOf = tc.slotOf;
+        if (!interOn[t] || !java.util.Arrays.equals(slotOf, interSeen[t])) {
+            interOn[t] = true; // first tick, or the places moved by something else: they are now every man's own
+            interHome[t] = slotOf.clone();
+            interSeen[t] = slotOf.clone();
+            if (interTradeTick[t].length != slotOf.length) {
+                interTradeTick[t] = new long[slotOf.length];
+                java.util.Arrays.fill(interTradeTick[t], Long.MIN_VALUE / 2);
+            }
+        }
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.InterchangeKnobs k = p.brains.interchange();
+        double zone = k.zoneM() * interchangeStrength();
+        long settle = secondsToTicks(k.swapS());
+        long[] traded = interTradeTick[t];
+        int bestA = -1;
+        int bestB = -1;
+        double bestGain = k.returnM();
+        for (int a = 0; a < cached; a++) {
+            int placeA = interPlace(t, tc, a);
+            if (placeA < 0 || now - traded[body[a].slot] < settle || Double.isNaN(placeX[a])) {
+                continue;
+            }
+            double da = placeDist(a, a);
+            if (da <= k.leaveM()) {
+                continue; // at his place
+            }
+            int lineA = lineOf(t, placeA).ordinal();
+            for (int b = 0; b < cached; b++) {
+                int placeB = b == a ? -1 : interPlace(t, tc, b);
+                if (placeB < 0 || now - traded[body[b].slot] < settle || Double.isNaN(placeX[b]) || busy(b)) {
+                    continue;
+                }
+                if (Math.abs(lineOf(t, placeB).ordinal() - lineA) > 1) {
+                    continue; // his own line or the next: no back up to the front
+                }
+                double ab = placeDist(a, b);
+                if (ab > zone) {
+                    continue; // he has not been drawn into b's place
+                }
+                double gain = da + placeDist(b, b) - ab - placeDist(b, a);
+                if (gain > bestGain) {
+                    bestGain = gain;
+                    bestA = a;
+                    bestB = b;
+                }
+            }
+        }
+        if (bestA >= 0) {
+            int ka = body[bestA].slot;
+            int kb = body[bestB].slot;
+            int was = slotOf[ka];
+            slotOf[ka] = slotOf[kb];
+            slotOf[kb] = was;
+            interSeen[t][ka] = slotOf[ka];
+            interSeen[t][kb] = slotOf[kb];
+            traded[ka] = now;
+            traded[kb] = now;
+            interSwaps++;
+            double x = placeX[bestA]; // each now makes for the other's spot until his anchor is built again
+            double y = placeY[bestA];
+            placeX[bestA] = placeX[bestB];
+            placeY[bestA] = placeY[bestB];
+            placeX[bestB] = x;
+            placeY[bestB] = y;
+        }
+        // the cost in understanding: a man in another's place passes less truly
+        TeamUnderstanding u = tc.understanding();
+        int[] home = interHome[t];
+        for (int q = 0; q < cached; q++) {
+            if (side[q] != t) {
+                continue;
+            }
+            int kq = body[q].slot;
+            int plays = interPlace(t, tc, q);
+            if (plays < 0 || kq >= home.length || home[kq] == plays) {
+                athlete[q].interchangeNoise = 0;
+                continue;
+            }
+            int mate = -1; // the man whose own place it is
+            for (int j = 0; j < home.length; j++) {
+                if (home[j] == plays) {
+                    mate = j;
+                }
+            }
+            double know = 0.5 * (u.pair(kq, mate < 0 ? kq : mate) + u.kickOff());
+            athlete[q].interchangeNoise = k.cohesionCost() * Math.max(0, 1 - know);
+        }
+    }
+
+    /** TAC66-26: AI player q's shape place when he is an outfielder of side t on the field, else -1. */
+    private int interPlace(int t, TeamTacticsComponent tc, int q) {
+        if (side[q] != t || !onField(q) || athlete[q].isKeeper()) {
+            return -1;
+        }
+        int k = body[q].slot;
+        int s = k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : TeamTacticsComponent.NO_SLOT;
+        return s == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(s) ? -1 : s;
+    }
+
+    /** TAC66-26: AI player q is on a job a trade would break off (the ball, a chase, a run in behind). */
+    private boolean busy(int q) {
+        int r = brain[q].role;
+        return r == Role.ON_BALL.ordinal() || r == Role.FIRST_DEFENDER.ordinal() || r == Role.COVER.ordinal()
+                || r == Role.RECEIVE.ordinal() || onBall(q);
+    }
+
+    /** TAC66-26: whether AI player q has the ball at his feet (he touched it last, within {@link #MAN_ON_BALL_M}). */
+    private boolean onBall(int q) {
+        return poss != null && poss.lastTouchIndex == index[q]
+                && AiGeometry.dist(body[q].x, body[q].y, ball.x, ball.y) < MAN_ON_BALL_M;
+    }
+
+    /**
+     * TAC66-26: how far man q stands from the place man r plays, read as r's last shape anchor ({@link #placeX},
+     * {@link #placeY}, written by {@link OffBallRole#anchor} with r's own knobs, duty, line and the ball); 0 before r's
+     * first anchor (he is taken as at his place).
+     */
+    private double placeDist(int q, int r) {
+        double x = placeX[r];
+        return Double.isNaN(x) ? 0 : AiGeometry.dist(body[q].x, body[q].y, x, placeY[r]);
+    }
 
     /** TAC66-24: the season's man-marking strength (brains.json {@code manMarking} rows), read once. */
     private double markStrength = Double.NaN;
@@ -955,6 +1154,9 @@ final class AiContext {
         java.util.Arrays.fill(judgedSnapshot, -1);
         believesOffside = new boolean[n];
         runUntil = new long[n];
+        placeX = new double[n];
+        placeY = new double[n];
+        java.util.Arrays.fill(placeX, Double.NaN);
         index = new int[n];
         lying = new int[n];
         lyingCount = 0;

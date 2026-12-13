@@ -37,6 +37,11 @@ public final class AthleteComponent implements Component, HashedComponent {
      * default tactic. Set by the AI from the tactic in force, which is hashed on the side's tactics.
      */
     public double drainScale = 1;
+    /**
+     * TAC66-26: extra pass noise (a share) while he plays another man's place under fluid interchange, by how well he
+     * knows that place's man and the tactic; 0 otherwise. Set by the AI from hashed state (the side's tactics).
+     */
+    public double interchangeNoise;
 
     private AthleteComponent(Position position, double topSpeed, double accel, double decel, double turnStanding,
             double turnAtTop, double strength01, double balance01, double capacity, double recovery,

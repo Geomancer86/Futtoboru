@@ -1018,7 +1018,14 @@ SPECS = {
                     "withinYears": ("num", True), "chance": ("num", True), "months": ("int", False),
                     "mandateLoss": ("int", False), "cooldownYears": ("num", False), "country": ("ref:country", False),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                    "seizeShare": ("num", False), "creditEndsAtStep": ("int", False), "strikeCap": ("int", False),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-24 (D89): a clean tool of a president; no person either
+    "clean_tool": {"id": ("str", True), "kind": ("str", True), "channel": ("str", True), "costMandate": ("int", True),
+                   "exposureCut": ("num", False), "cover": ("num", True), "paybackMonths": ("int", True),
+                   "paybackMandate": ("int", True), "paybackTrust": ("num", False), "costPence": ("int", False), "country": ("ref:country", False),
+                   "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                   "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1589,6 +1596,7 @@ PACK_FILES = {
     "politics/advisors.json": ("advisor_rule", None),
     "politics/temptations.json": ("temptation", None),
     "politics/consequences.json": ("consequence", None),
+    "politics/clean_tools.json": ("clean_tool", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -1663,7 +1671,7 @@ def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
     if not isinstance(rec, dict):
         rep.error(where, f"expected an object, got {type(rec).__name__}")
         return
-    if spec_name in ("temptation", "consequence"):  # ASM-21/23: no person field, named in the message
+    if spec_name in ("temptation", "consequence", "clean_tool"):  # ASM-21/23: no person field, named in the message
         for k in rec:
             if k.lower() in TEMPTATION_PERSON_FIELDS:
                 rep.error(where, f"a {spec_name} names no person (`{k}`)")
@@ -5877,6 +5885,14 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
         rep.error(where, "`marker.clearMargin` must be a number")
 
 
+def _national_side_ids(pdir: Path):
+    try:
+        data = json.loads((pdir / "internationals" / "sides.json").read_text(encoding="utf-8"))
+        return {x["id"] for x in data}
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
     """TAC66-16 (D84 Q-6): tactics/modern_identities.json, dated sourced identities of famous sides (engine.team.AiModern)."""
     if not isinstance(data, dict):
@@ -5902,11 +5918,16 @@ def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
         return
     for i, c in enumerate(rows):
         w = f"{where}.rows[{i}]"
-        if not isinstance(c, dict) or not isinstance(c.get("club"), str):
-            rep.error(w, "a row needs a `club` id")
+        if not isinstance(c, dict) or (isinstance(c.get("club"), str) == isinstance(c.get("side"), str)):
+            rep.error(w, "a row needs exactly one of a `club` id or a national `side` id (NAT-IDENT)")
             continue
+        if isinstance(c.get("side"), str) and not c["side"].startswith("side-"):
+            rep.error(w, "`side` must be a side id of internationals/sides.json (side-...)")
+        side_ids = _national_side_ids(pdir)
+        if isinstance(c.get("side"), str) and side_ids is not None and c["side"] not in side_ids:
+            rep.error(w, f"`side` {c['side']} is not in internationals/sides.json")
         for k in c:
-            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source", "tags", "roles", "trait"):
+            if k not in ("club", "side", "from", "until", "shape", "settings", "markDanger", "source", "tags", "roles", "trait"):
                 rep.error(w, f"unknown field `{k}`")
         # TAC66-21: style words, role ids and the manager trait of those years (all optional)
         for k in ("tags", "roles"):
@@ -6768,17 +6789,24 @@ def check_engine_brains(data, where: str, rep: Report):
         rep.error(where, "`version` must be 1")
     for k in data:
         if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern",
-                     "markingSweeper", "overlap", "confidence", "sources", "notes"):
+                     "markingSweeper", "overlap", "interchange", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # TAC66-25: the overlapping full back's pattern (dated strength rows plus metres and a pass gain)
-    ov = data.get("overlap")
-    if ov is not None:
-        w = f"{where} overlap"
+    # TAC66-26: fluid interchange, same form (dated strength rows plus metres, seconds and costs)
+    dated_blocks = {
+        "overlap": {"aheadM": (0, 30), "outsideM": (0, 20), "wideM": (0, 30), "passGain": (0, 3),
+                    "coverDropM": (-10, 20)},
+        "interchange": {"leaveM": (0.1, 40), "zoneM": (0, 40), "returnM": (0.1, 40), "swapS": (0, 120),
+                        "drainGain": (0, 1), "cohesionCost": (0, 3)},
+    }
+    for block, ov_knobs in dated_blocks.items():
+        ov = data.get(block)
+        if ov is None:
+            continue
+        w = f"{where} {block}"
         if not isinstance(ov, dict):
             rep.error(w, "expected an object")
         else:
-            ov_knobs = {"aheadM": (0, 30), "outsideM": (0, 20), "wideM": (0, 30), "passGain": (0, 3),
-                        "coverDropM": (-10, 20)}
             for k in ov:
                 if k in ov_knobs:
                     num(ov[k], *ov_knobs[k], w, k)

@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| SPD-01 (nightly split: long tag + TOSHIBA -Plong, VM nightly under 3 h), ASM-23b (strike and bankruptcy steps take effect: matches/men, club finances), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/SPD-01`, `ws/ASM-23b`, `ws/FIX-DATA-1213`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
+| REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-REV3-SEASON (REV3-03/09 close season per country, friendly gate ceiling), FIX-REV3-ARG (REV3-04/05/06/12/14 dated body name, History default, Copa Argentina, dissolved bodies, 1965 shape gate), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66`, `ws/FIX-REV3-MONEY`, `ws/FIX-REV3-SEASON`, `ws/FIX-REV3-ARG`, `ws/TAC66-27` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -164,18 +164,17 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
 | NAT-D-CSUR (D88: Chile/Peru/Paraguay windows 1965-72 from printed dates, managers 1965-89, posts/windows for the five new CONMEBOL sides) | BOOK3PRO | `b3/NAT-D-CSUR` | 2026-12-11 |
 
-## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
+## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
 |---|---|---|
-| ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
+| REV3-10/11/13 | "Longest serving" counts 1964-65 for a new manager; Liverpool's last honour ignores 1963-64 + champions told "top 18"; generated names repeat (Antonio Antonio), Boca 1965 has no trainer | S (FIX-REV3-CAREER, next slot) |
+| TAC66-29, TAC66-31 | instant-result multipliers for the new tactics, then CAL-66 advisory | after TAC66-27 |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
 | Card | What | Model | Done when |
 |---|---|---|---|
-| SPD-01 | Nightly split: tag `long` on MatchEngineSeasonCalibrationContractTest (~150 min), CompetitionParityTests (~91 min), NewGame1967ArgentinaHeadlessTest (~15 min), ViewerTourTest (~12 min); `-Plong` run on TOSHIBA (`-Xmx3g`) beside the VM nightly; calibration ~500 matches Mon-Fri, 2,000 on Sat; the Windows full-tier nightly becomes weekly | sonnet | VM nightly verify under 3 h, green; Jenkinsfile + BUILD.md updated |
 | SPD-03 | Affected pins: `tools/test_level.py --affected` also picks tests that read a golden/seed file of a changed package; PM runs guards + the batch's affected tests once on the merged tree before pushing (CLAUDE.md step 4) | sonnet | a re-pin miss like ENG-FOGSTOP is caught before develop |
-| SPD-04 | Maven + lock: `.mvn/jvm.config` (`-XX:TieredStopAtLevel=1 -XX:+UseParallelGC`, Maven JVM only), compiler `useIncrementalCompilation=false` (recompile only stale files), `suite_lock` 3 slots on WS / 1 on B3; prune merged remote branches (758) and dead worktrees | sonnet | lane compile + guards measurably faster; branch count under 100 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
