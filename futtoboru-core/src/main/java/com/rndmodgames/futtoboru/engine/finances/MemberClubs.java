@@ -234,9 +234,22 @@ public final class MemberClubs {
         m.setElection(risk.points(), risk.whyKey());
     }
 
-    /** @return the socios the club's stature draws: the row's base at stature 50, a quarter at 0, 1.75 times at 100 */
+    /**
+     * @return the socios the club's stature draws: the row's base at stature 50, a quarter at 0, 1.75 times at 100.
+     *         FIX-ARG67R-14: a club whose pack states its socios draws those, moved only by the stature's change since
+     *         they were first read (before, its 8,500 drifted to the Primera A row's 25,000 and the wage budget rose 60%)
+     */
     public static int target(Club club, Row r) {
         double stature = ClubStature.points(club);
+        ClubMembership m = club != null ? club.getMembership() : null;
+        if (m != null && m.getSociosStated() > 0) {
+            if (m.getStatedStature() <= 0 && stature > 0) {
+                m.setStatedStature(stature);
+            }
+            double base = m.getStatedStature() > 0 ? m.getStatedStature() : stature;
+            double ratio = (0.25 + 1.5 * stature / 100.0) / (0.25 + 1.5 * base / 100.0);
+            return Math.max(MIN_SOCIOS, (int) Math.round(m.getSociosStated() * ratio));
+        }
         return Math.max(MIN_SOCIOS, (int) Math.round(r.baseSocios() * (0.25 + 1.5 * stature / 100.0)));
     }
 

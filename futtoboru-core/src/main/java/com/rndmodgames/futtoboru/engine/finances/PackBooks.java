@@ -68,6 +68,8 @@ public final class PackBooks {
                 ClubMembership m = club.getMembership() != null ? club.getMembership() : new ClubMembership();
                 m.setSocios(r.socios());
                 m.setSociosBefore(r.socios());
+                m.setSociosStated(r.socios());
+                m.setStatedStature(0);
                 club.setMembership(m);
             }
             seatPresident(game, club, root, people != null && r.president() != null ? people.apply(r.president()) : null);
