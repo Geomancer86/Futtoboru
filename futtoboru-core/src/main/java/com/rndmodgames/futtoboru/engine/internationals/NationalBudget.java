@@ -132,7 +132,7 @@ public final class NationalBudget {
 
     /** @return the weeks a wage runs from {@code day} to the year's end (1 to 52) */
     public static int weeksLeft(LocalDate day) {
-        long days = java.time.temporal.ChronoUnit.DAYS.between(day, LocalDate.of(day.getYear(), 12, 31)) + 1;
+        long days = java.time.temporal.ChronoUnit.DAYS.between(day, LocalDate.of(day.getYear(), 12, 31)) + 1; // SEASON-WINDOW-OK: the national budget runs to the calendar year end
         return (int) Math.max(1, Math.min(NationalStaff.WEEKS, (days + 6) / 7));
     }
 

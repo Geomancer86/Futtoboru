@@ -218,8 +218,8 @@ public final class MoneyEvents {
             BigDecimal left = loan.getOwed();
             for (int year = Math.max(today.getYear(), taken.getYear() + 1); year <= end.getYear() && left.signum() > 0;
                     year++) {
-                LocalDate due = taken.getMonthValue() == 2 && taken.getDayOfMonth() == 29 && !java.time.Year.isLeap(year)
-                        ? LocalDate.of(year, 2, 28) : LocalDate.of(year, taken.getMonth(), taken.getDayOfMonth());
+                LocalDate due = taken.getMonthValue() == 2 && taken.getDayOfMonth() == 29 && !java.time.Year.isLeap(year) // SEASON-WINDOW-OK: a loan due on its calendar anniversary
+                        ? LocalDate.of(year, 2, 28) : LocalDate.of(year, taken.getMonth(), taken.getDayOfMonth()); // SEASON-WINDOW-OK: a loan due on its calendar anniversary
                 if (due.isAfter(today) && !due.isAfter(end)) {
                     BigDecimal pay = loan.getPerSeason().min(left);
                     if (pay.signum() > 0) {

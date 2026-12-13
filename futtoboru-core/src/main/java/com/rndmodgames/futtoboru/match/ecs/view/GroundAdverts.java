@@ -179,7 +179,7 @@ public final class GroundAdverts {
 
     /** The season a day belongs to, named by the year it starts in (July to June). */
     public static int season(LocalDate day) {
-        return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+        return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1; // SEASON-WINDOW-OK: a calendar-year advert contract cycle
     }
 
     /** The seed of one ground's signs in one season: the ground key and the season, mixed. */

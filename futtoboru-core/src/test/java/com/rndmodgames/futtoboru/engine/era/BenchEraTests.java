@@ -138,7 +138,8 @@ class BenchEraTests {
         TeamSheet aiFrozen = TeamSheets.kickOff(match(9, AFTER), ai, true, null, null);
         assertEquals(Bench.pick(aiFrozen, ai, 2, PostwarRules.SubstituteReason.INJURY), aiFrozen.getBench(),
                 "the AI pick: utility men first, the reserve keeper last");
-        assertEquals(List.of(112L, 113L), aiFrozen.getBench());
+        // the 1965 AI shape is 4-2-4: the spare full-back (112) starts, the inside-left (109) is the utility reserve
+        assertEquals(List.of(109L, 113L), aiFrozen.getBench());
 
         EraRules.testLoaded = null;
         Match old = match(8, BEFORE);

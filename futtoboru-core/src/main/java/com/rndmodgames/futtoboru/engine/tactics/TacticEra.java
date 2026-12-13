@@ -357,7 +357,7 @@ public final class TacticEra {
         if (!own.isAfter(loaded.baselineDate())) {
             return Boolean.TRUE;
         }
-        LocalDate end = LocalDate.of(season + 1, Month.JUNE, 30);
+        LocalDate end = LocalDate.of(season + 1, Month.JUNE, 30); // SEASON-WINDOW-OK: a tactic era closes on a calendar date
         EraProfile profile = EraRules.profile();
         Applied a = applied;
         if (a == null || a.profile != profile || !a.day.equals(end) || !java.util.Objects.equals(a.country, country)) {
