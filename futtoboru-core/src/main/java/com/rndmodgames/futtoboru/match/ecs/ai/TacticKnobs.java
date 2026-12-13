@@ -87,7 +87,10 @@ public final class TacticKnobs {
         // REV65-11 (appended likewise): per slot only, the disc moved off its spot on the tactics board: the offset of
         // the slot's anchor toward the goal attacked (a share of half the length) and to the left attacking (a share of
         // half the width), read by OffBallRole#anchor on every shape
-        SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral");
+        SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral"),
+        // TAC66-26 (appended likewise): fluid interchange (0.5 or more: the men swap places inside a zone when one
+        // leaves his; AiContext#interchangeSlot, brains.json interchange)
+        INTERCHANGE("interchange");
 
         public final String id;
 
@@ -384,6 +387,11 @@ public final class TacticKnobs {
      */
     public double trapStep() {
         return neutral ? 0 : team[Knob.TRAP_STEP.ordinal()];
+    }
+
+    /** TAC66-26: the side plays fluid interchange (the men swap places when one leaves his). */
+    public boolean interchange() {
+        return !neutral && team[Knob.INTERCHANGE.ordinal()] >= 0.5;
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

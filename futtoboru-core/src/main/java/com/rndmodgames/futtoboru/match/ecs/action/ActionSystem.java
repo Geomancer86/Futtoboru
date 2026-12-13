@@ -770,6 +770,10 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 }
             } else if (intent == ActionIntent.PASS || intent == ActionIntent.CROSS) {
                 factor *= understandingFactor(i, cmd.targetX, cmd.targetY); // TAC-08: men new to each other
+                if (athlete[i].interchangeNoise != 0) {
+                    factor *= 1 + athlete[i].interchangeNoise; // TAC66-26: a man in another's place
+                }
+                factor *= 1 + interchangeTargetNoise(i, cmd.targetX, cmd.targetY); // TAC66-26: or to one
             }
             double planMass = ball.startMassKg > 0 ? ball.startMassKg : ball.massKg;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
@@ -1288,6 +1292,31 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             return 1 + a.understandingPassGain * deficit * (combination[t] ? 1 : a.understandingOtherShare);
         }
         return 1 - a.understandingPassLift * u.cohesionSurplus(c);
+    }
+
+    /**
+     * TAC66-26: the pass noise share of the team-mate nearest the target when he plays a place not his own under fluid
+     * interchange (the passer does not know where that man will be); 0 for him at his own place, and for every side
+     * without the setting. No draws.
+     */
+    private double interchangeTargetNoise(int i, double tx, double ty) {
+        BodyComponent b = body[i];
+        int best = -1;
+        double bd = Double.MAX_VALUE;
+        for (int j = 0; j < cached; j++) {
+            BodyComponent o = body[j];
+            if (j == i || o.team != b.team || injury[j] != null && injury[j].isOff()) {
+                continue;
+            }
+            double dx = o.x - tx;
+            double dy = o.y - ty;
+            double d2 = dx * dx + dy * dy;
+            if (d2 < bd) {
+                bd = d2;
+                best = j;
+            }
+        }
+        return best < 0 ? 0 : athlete[best].interchangeNoise;
     }
 
     /** Lace strike and cut on a header (BKP §1.5; rare, anecdotal): draws on the {@code action:lace} fork. */

@@ -347,6 +347,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             mv.stop();
             return;
         }
+        if (!tc.keeperSlot(slot)) {
+            slot = c.interchangeSlot(i, slot); // TAC66-26: the place he plays now (his own without interchange)
+        }
         PerceptionComponent pc = c.perception[i];
         if (pc.seenTick < 0 || b.lungeTicks > 0) {
             return; // B-04: committed to a tackle's lunge
