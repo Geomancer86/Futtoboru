@@ -49,7 +49,12 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
 @Tag("slow")
 class NewRolesEcsTest {
 
-    private static final int SEEDS = 3;
+    /**
+     * FIX-ECS65-RED: 12 seeds, was 3 (three 40-minute matches let the winger's shots (0-4) and the playmaker's share
+     * flip on unrelated engine changes; at 12, ecs-0.73: playmaker share 0.105 v 0.064, the winger 22 shots v 13,
+     * carrying inside 0.22 v -0.42 m/s).
+     */
+    private static final int SEEDS = 12;
     private static final int HALF = 20;
     private static final int SEASON = 1966;
     private static final int BALL_WINNER = 5;
