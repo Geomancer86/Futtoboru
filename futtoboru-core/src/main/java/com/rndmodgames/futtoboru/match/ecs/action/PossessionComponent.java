@@ -59,6 +59,19 @@ public final class PossessionComponent implements Component, HashedComponent {
         touches++;
     }
 
+    /**
+     * ARGMD-01: the man credited with a goal for {@code scoringTeam} (ordinal): the last toucher, except that a shot or
+     * header blocked by a body (a bare touch of the other side) and diverted in is the shooter's goal, not an own goal.
+     */
+    public int scorerIndex(int scoringTeam) {
+        if (lastTouchTeam >= 0 && lastTouchTeam != scoringTeam && lastTouchIntent == ActionIntent.NONE.ordinal()
+                && prevTouchTeam == scoringTeam && prevTouchIndex >= 0
+                && (prevTouchIntent == ActionIntent.SHOT.ordinal() || prevTouchIntent == ActionIntent.HEADER.ordinal())) {
+            return prevTouchIndex;
+        }
+        return lastTouchIndex;
+    }
+
     public void hold(int keeperIndex, double x, double y) {
         held = true;
         holderIndex = keeperIndex;

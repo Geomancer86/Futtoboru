@@ -827,7 +827,7 @@ public final class EcsMatchEngine {
             }
             Team scoring = play.homeGoals != home ? Team.HOME : Team.AWAY;
             PossessionComponent poss = s.ballEntity().getComponent(PossessionComponent.class);
-            int index = poss != null ? poss.lastTouchIndex : -1;
+            int index = poss != null ? poss.scorerIndex(scoring.ordinal()) : -1;
             int team = index >= 0 && index < s.teamOf().length ? s.teamOf()[index] : -1;
             int slot = team >= 0 ? s.slotOf()[index] : -1;
             goals.add(new EcsMatchResult.Goal(scoring, team < 0 ? null : Team.values()[team], slot,
