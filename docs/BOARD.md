@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ASM-23b (strike and bankruptcy steps take effect: matches/men, club finances), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC-UI-AUDIT (tactics screen v the D90 TB cards, TB-R mock and TAC66 sheet: every feature reachable; small gaps fixed, big ones carded), TAC66-26 (fluid interchange, from b3/TAC66-26), SPD-02 (data pytest under 20 min) | WS (PM, resumed 13 Dec after the credit reset) | `ws/ASM-23b`, `ws/FIX-DATA-1213`, `ws/TAC-UI-AUDIT`, `ws/TAC66-26`, `ws/SPD-02` | 2026-12-13 |
+| ASM-23b (strike and bankruptcy steps take effect: matches/men, club finances), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC-UI-AUDIT (tactics screen v the D90 TB cards, TB-R mock and TAC66 sheet: every feature reachable; small gaps fixed, big ones carded), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/ASM-23b`, `ws/FIX-DATA-1213`, `ws/TAC-UI-AUDIT`, `ws/TAC66-26` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -174,7 +174,6 @@ Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (
 | Card | What | Model | Done when |
 |---|---|---|---|
 | SPD-01 | Nightly split: tag `long` on MatchEngineSeasonCalibrationContractTest (~150 min), CompetitionParityTests (~91 min), NewGame1967ArgentinaHeadlessTest (~15 min), ViewerTourTest (~12 min); `-Plong` run on TOSHIBA (`-Xmx3g`) beside the VM nightly; calibration ~500 matches Mon-Fri, 2,000 on Sat; the Windows full-tier nightly becomes weekly | sonnet | VM nightly verify under 3 h, green; Jenkinsfile + BUILD.md updated |
-| SPD-02 | Data pytest: session-scoped fixture caches `validate.validate(ROOT)` (11 calls; 17 s each on B3); mutation tests copy only the files they edit (24 files `copytree` the 44 MB pack) | sonnet | `python -m pytest tools/data` same pass count, under 20 min on B3 (was 1h56m) |
 | SPD-03 | Affected pins: `tools/test_level.py --affected` also picks tests that read a golden/seed file of a changed package; PM runs guards + the batch's affected tests once on the merged tree before pushing (CLAUDE.md step 4) | sonnet | a re-pin miss like ENG-FOGSTOP is caught before develop |
 | SPD-04 | Maven + lock: `.mvn/jvm.config` (`-XX:TieredStopAtLevel=1 -XX:+UseParallelGC`, Maven JVM only), compiler `useIncrementalCompilation=false` (recompile only stale files), `suite_lock` 3 slots on WS / 1 on B3; prune merged remote branches (758) and dead worktrees | sonnet | lane compile + guards measurably faster; branch count under 100 |
 
