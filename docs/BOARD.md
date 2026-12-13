@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NAC67-B (NAC67-03/04/11: Racing plays no Libertadores, Nacional missing from Competitions, Racing 20th of 22), FIX-NAC67-A (NAC67-01 English re-election replaces the Reclasificatorio/Promocional, Primera grows to 26; NAC67-02 champion/prize sent before the semis and final; NAC67-08 dates), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-B`, `ws/FIX-NAC67-A`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-NAC67-C (Libertadores holder Peñarol resolves by name to penarol-san-juan (SaveHistory.byName has no country); test_arg67_regional_members second-run red on develop), FIX-NAC67-A (NAC67-01 English re-election replaces the Reclasificatorio/Promocional, Primera grows to 26; NAC67-02 champion/prize sent before the semis and final; NAC67-08 dates), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-C`, `ws/FIX-NAC67-A`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
