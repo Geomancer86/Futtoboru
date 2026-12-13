@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
@@ -134,6 +135,18 @@ public final class HistoryProvider {
                 if (isBeforeStart(ReferenceResults.startDate(data, season), gameStart)
                         && seasonOver(season, today != null ? today : gameStart)) {
                     out.addAll(ReferenceResults.entries(data, season));
+                }
+            }
+            // REV3-11: sourced honours before the start (winner only), where no season of real results covers them
+            if (gameStart != null) {
+                for (HistoryEntry h : SeasonHonours.entries(data, SeasonCalendar.defaultStartYearOf(gameStart.toLocalDate()))) {
+                    boolean covered = false;
+                    for (HistoryEntry e : out) {
+                        covered |= e.season.equals(h.season) && e.cup == h.cup && e.competition.equalsIgnoreCase(h.competition);
+                    }
+                    if (!covered) {
+                        out.add(h);
+                    }
                 }
             }
         }

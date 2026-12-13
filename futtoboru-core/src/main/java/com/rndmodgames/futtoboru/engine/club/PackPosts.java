@@ -70,6 +70,11 @@ public final class PackPosts {
                 && game.getAllPersons().contains(man);
     }
 
+    private static boolean sharesName(CommitteeMember a, CommitteeMember b) {
+        String ga = a.getName() == null ? "" : a.getName().split(" ")[0], gb = b.getName() == null ? "" : b.getName().split(" ")[0];
+        return ga.equalsIgnoreCase(gb) || (a.getLastname() != null && a.getLastname().equalsIgnoreCase(b.getLastname()));
+    }
+
     /** @return how many committees took the squad's president as their chairman */
     public static int chairmen(SaveGame game) {
         if (game == null || game.getAllClubs() == null) {
@@ -91,6 +96,24 @@ public final class PackPosts {
                 president.setBirthYear(chairman.getBirthDate().getYear());
             }
             named++;
+            // REV3-13: a generated man who now shares the sourced chairman's given name or surname is made again
+            for (CommitteeMember other : club.getCommittee().getMembers()) {
+                if (other != president && sharesName(other, president)) {
+                    java.util.List<String[]> kept = new java.util.ArrayList<>();
+                    for (CommitteeMember m : club.getCommittee().getMembers()) {
+                        if (m != other) {
+                            kept.add(new String[] { m.getName(), m.getLastname() });
+                        }
+                    }
+                    String[] name = com.rndmodgames.futtoboru.system.generators.NameGenerator.generateDistinct(
+                            club.getCountry(), (other.getBirthYear() == null ? 1915 : other.getBirthYear()),
+                            com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(
+                                    game.getSeed() == null ? 0L : game.getSeed()).fork("chairman-distinct:" + club.getDataId()
+                                            + ":" + other.getName() + " " + other.getLastname()), kept);
+                    other.setName(name[0]);
+                    other.setLastname(name[1]);
+                }
+            }
         }
         return named;
     }

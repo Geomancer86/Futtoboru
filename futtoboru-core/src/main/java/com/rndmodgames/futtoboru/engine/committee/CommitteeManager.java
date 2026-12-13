@@ -386,7 +386,11 @@ public final class CommitteeManager {
         int men = 4 + rng.nextInt(3); // president, treasurer, 2-4 committee men
         for (int i = 0; i < men; i++) {
             CommitteeMember m = new CommitteeMember();
-            String[] name = NameGenerator.generateForCountry(country, thisYear - 50, rng);
+            java.util.List<String[]> seated = new java.util.ArrayList<>(); // REV3-13: no two men of a body share a given name
+            for (CommitteeMember other : c.getMembers()) {
+                seated.add(new String[] { other.getName(), other.getLastname() });
+            }
+            String[] name = NameGenerator.generateDistinct(country, thisYear - 50, rng, seated);
             m.setName(name[0]);
             m.setLastname(name[1]);
             m.setRole(i == 0 ? CommitteeMember.PRESIDENT : i == 1 ? CommitteeMember.TREASURER : CommitteeMember.MEMBER);
@@ -441,7 +445,14 @@ public final class CommitteeManager {
             int sizeRank = sizeRank(club, members);
             Integer last = lastPosition(league, club, year - 1);
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
-            c.setTargetPosition(target(game, club, league, n, base, sizeRank));
+            int asked = target(game, club, league, n, base, sizeRank);
+            if (last == null) { // REV3-11: recent champions aim high from day one
+                int ago = championAgo(club, year);
+                if (ago > 0) {
+                    asked = Math.min(asked, Math.min(n, ago == 1 ? CHAMPION_TARGET : CHAMPION_TARGET + 2));
+                }
+            }
+            c.setTargetPosition(asked);
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
             // FIX-ARGREV-07: no cup tie asked in a season with no cup of the club's country (Copa Argentina 1965-68)
@@ -648,6 +659,25 @@ public final class CommitteeManager {
         int capacity = club.getStadium() != null && club.getStadium().getCapacity() != null
                 ? club.getStadium().getCapacity() : 0;
         return capacity + 20.0 * com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue();
+    }
+
+    /** REV3-11: the place asked of last season's champions when no played table is there to read (placeholder, D30) */
+    static final int CHAMPION_TARGET = 3;
+
+    /** @return 1 when the sourced history (data) has the club as its country's champion of last season, 2 of the one before, else 0 */
+    static int championAgo(Club club, int year) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (club == null || club.getDataId() == null || db == null || db.getGameData() == null) {
+            return 0;
+        }
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(club);
+        for (int ago = 1; ago <= 2; ago++) {
+            if (com.rndmodgames.futtoboru.history.SeasonHonours.champion(db.getGameData(), club.getDataId(), country,
+                    year - ago)) {
+                return ago;
+            }
+        }
+        return 0;
     }
 
     static Integer lastPosition(League league, Club club, int year) {

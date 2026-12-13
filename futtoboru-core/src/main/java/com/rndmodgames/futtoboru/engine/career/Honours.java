@@ -144,7 +144,12 @@ public final class Honours {
                 ClubCommittee c = club == null ? null : club.getCommittee();
                 if (c != null && man.getId() != null && man.getId().equals(c.getSecretaryId())
                         && c.getSecretarySince() != null) {
-                    from = Math.min(from, CommitteeManager.footballYear(c.getSecretarySince())); // real engagement date
+                    // REV3-10: count from the first season actually served: a close-season hire starts in the season
+                    // being prepared, not the football year before (the spell's August turn)
+                    LocalDateTime since = c.getSecretarySince();
+                    LocalDateTime start = game.getGameStartDate();
+                    from = start != null && since.isBefore(start) ? Math.min(from, CommitteeManager.footballYear(since))
+                            : CommitteeManager.seasonOf(game, since);
                 }
                 seasons = Math.max(1, now - from + 1);
             } else {

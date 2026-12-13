@@ -256,6 +256,25 @@ public final class StaffRoles {
         return made;
     }
 
+    /** REV3-13: the club's committee men and staff, as {first, last}: a man made for it shares no given name with them */
+    private static List<String[]> menOf(SaveGame game, Club club) {
+        List<String[]> out = new ArrayList<>();
+        if (club.getCommittee() != null) {
+            for (com.rndmodgames.futtoboru.data.CommitteeMember m : club.getCommittee().getMembers()) {
+                out.add(new String[] { m.getName(), m.getLastname() });
+            }
+        }
+        for (Long id : club.getStaff().values()) {
+            for (Person p : game.getAllPersons()) {
+                if (p != null && id != null && id.equals(p.getId())) {
+                    out.add(new String[] { p.getName(), p.getLastname() });
+                    break;
+                }
+            }
+        }
+        return out;
+    }
+
     private static Person holder(SaveGame game, Club club, Profession post) {
         if (game == null || club == null || post == null || post.getId() == null) {
             return null;
@@ -292,7 +311,7 @@ public final class StaffRoles {
         Country country = club.getCountry();
         // DC-06r (D80): a country with no names of its own takes the data's default country's
         // FIX-ARGREV-01: a country with a name pool of its own (Argentina) draws from it, never an English name
-        String[] name = NameGenerator.generateForCountry(country, today.getYear() - 40, rng);
+        String[] name = NameGenerator.generateDistinct(country, today.getYear() - 40, rng, menOf(game, club));
         if (country == null) {
             country = DatabaseLoader.getInstance().getCountryByDataId(
                     com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());

@@ -209,7 +209,7 @@ public final class NamePool {
         Decade d = decades.get(decadeFor(birthYear));
         String first = Decade.pick(d.first, d.firstTotals, rng);
         String last = Decade.pick(d.last, d.lastTotals, rng);
-        for (int k = 1; k <= MAX_REDRAWS && isBarred(first, last); k++) {
+        for (int k = 1; k <= MAX_REDRAWS && (isBarred(first, last) || first.equalsIgnoreCase(last)); k++) { // REV3-13: never "Antonio Antonio"
             RandomSource again = rng.fork("name-barred:" + k + ":" + first + " " + last);
             first = Decade.pick(d.first, d.firstTotals, again);
             last = Decade.pick(d.last, d.lastTotals, again);
