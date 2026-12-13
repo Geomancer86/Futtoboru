@@ -252,6 +252,11 @@ public final class AiLeanings {
         return any ? new Identity(shape, settings, mark, tags, roleIds, trait) : null;
     }
 
+    /** TAC66-30: the data ids of every club with a row, file order */
+    public List<String> clubIds() {
+        return List.copyOf(rows.keySet());
+    }
+
     /** @return every row of the club, file order */
     public List<Row> rows(String clubDataId) {
         List<Row> list = clubDataId == null ? null : rows.get(clubDataId);
