@@ -192,15 +192,212 @@
     "notes": "ENG65-AGENTS: fictional paper of the 1960s pool regions (NP-04), the regional paper a 1965 club reads instead of the fallback. Tone, look and phrases are placeholder (D30): not yet researched."
   },
   {
-    "id": "scottish-saturday-sports-post",
-    "country": "england",
-    "name": "The Scottish Saturday Sports Post",
-    "tagline": "Football from the Clyde to the Moray Firth",
+    "id": "glasgow-herald",
+    "country": "scotland",
+    "name": "The Glasgow Herald",
+    "tagline": "The Glasgow daily",
     "regions": [
-      "west-scotland-65",
-      "east-scotland-65",
+      "west-scotland-65"
+    ],
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 2,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} won well against {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1}-{3}."
+    ],
+    "founded": 1783,
+    "from": 1783,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Herald_(Glasgow)"
+    ],
+    "notes": "SCO65-02 (FIX-SCO65-C): a real Scottish paper of the period, so a Scottish career reads its own country's press, not England's. Founded 1783 as The Glasgow Advertiser, named The Glasgow Herald from 1805 and The Herald from 1992; the 1965 name is The Glasgow Herald. One read of the page, so confidence low. Tone, look and match phrases are placeholders (D30)."
+  },
+  {
+    "id": "the-scotsman",
+    "country": "scotland",
+    "name": "The Scotsman",
+    "tagline": "The Edinburgh daily",
+    "regions": [
+      "east-scotland-65"
+    ],
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "title",
+    "mastheadAlign": "left",
+    "columns": 2,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} won well against {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1}-{3}."
+    ],
+    "founded": 1817,
+    "from": 1817,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Scotsman"
+    ],
+    "notes": "SCO65-02 (FIX-SCO65-C): a real Scottish paper of the period, so a Scottish career reads its own country's press, not England's. Founded 1817 in Edinburgh as a weekly, a daily from 1855. One read of the page, so confidence low. Tone, look and match phrases are placeholders (D30)."
+  },
+  {
+    "id": "sunday-post",
+    "country": "scotland",
+    "name": "The Sunday Post",
+    "tagline": "Scotland's Sunday paper",
+    "regions": [
       "north-scotland-65"
     ],
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 2,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} won well against {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1}-{3}."
+    ],
+    "founded": 1914,
+    "from": 1914,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sunday_Post"
+    ],
+    "notes": "SCO65-02 (FIX-SCO65-C): a real Scottish paper of the period, so a Scottish career reads its own country's press, not England's. Founded 1914 in Dundee by D. C. Thomson, a Sunday paper, so its news is the week's, read on the Sunday. One read of the page, so confidence low. Tone, look and match phrases are placeholders (D30)."
+  },
+  {
+    "id": "daily-record",
+    "country": "scotland",
+    "name": "Daily Record",
+    "tagline": "The Glasgow tabloid",
+    "regions": [],
+    "tone": "sensational",
+    "palette": "rose",
+    "rule": "heavy",
+    "mastheadScale": "display",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 2,
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} won well against {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1}-{3}."
+    ],
+    "founded": 1895,
+    "from": 1895,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daily_Record_(Scotland)"
+    ],
+    "notes": "SCO65-02 (FIX-SCO65-C): a real Scottish paper of the period, so a Scottish career reads its own country's press, not England's. Founded 1895 in Glasgow; the fallback paper of a Scottish club outside the regions above. One read of the page, so confidence low. Tone, look and match phrases are placeholders (D30)."
+  },
+  {
+    "id": "evening-times",
+    "country": "scotland",
+    "name": "Evening Times",
+    "tagline": "The Glasgow evening paper",
+    "regions": [],
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "double",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 2,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} won well against {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1}-{3}."
+    ],
+    "founded": 1876,
+    "from": 1876,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evening_Times"
+    ],
+    "notes": "SCO65-02 (FIX-SCO65-C): a real Scottish paper of the period, so a Scottish career reads its own country's press, not England's. Founded 1876 in Glasgow as an evening paper (the Glasgow Evening Times), with a Saturday football edition. One read of the page, so confidence low. Tone, look and match phrases are placeholders (D30)."
+  },
+  {
+    "id": "scottish-saturday-sports-post",
+    "country": "scotland",
+    "name": "The Scottish Saturday Sports Post",
+    "tagline": "Football from the Clyde to the Moray Firth",
+    "regions": [],
     "tone": "partisan",
     "palette": "newsprint",
     "rule": "heavy",
@@ -228,7 +425,7 @@
     ],
     "confidence": "placeholder",
     "sources": [],
-    "notes": "ENG65-AGENTS: fictional paper of the 1960s pool regions (NP-04), the regional paper a 1965 club reads instead of the fallback. Tone, look and phrases are placeholder (D30): not yet researched."
+    "notes": "ENG65-AGENTS: fictional paper of the 1960s pool regions (NP-04), the regional paper a 1965 club reads instead of the fallback. Tone, look and phrases are placeholder (D30): not yet researched. FIX-SCO65-C: now a paper of Scotland's own press (country scotland), after the real papers."
   },
   {
     "id": "ulster-football-sun",
