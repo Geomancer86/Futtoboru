@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| SPD-01 (nightly split: long tag + TOSHIBA -Plong, VM nightly under 3 h), ASM-23b (strike and bankruptcy steps take effect: matches/men, club finances), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC-UI-AUDIT (tactics screen v the D90 TB cards, TB-R mock and TAC66 sheet: every feature reachable; small gaps fixed, big ones carded), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/SPD-01`, `ws/ASM-23b`, `ws/FIX-DATA-1213`, `ws/TAC-UI-AUDIT`, `ws/TAC66-26` | 2026-12-13 |
+| SPD-01 (nightly split: long tag + TOSHIBA -Plong, VM nightly under 3 h), ASM-23b (strike and bankruptcy steps take effect: matches/men, club finances), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/SPD-01`, `ws/ASM-23b`, `ws/FIX-DATA-1213`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
