@@ -86,7 +86,18 @@ public final class SeasonForecast {
     public record Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance,
             BigDecimal ticketPrice, BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues,
             BigDecimal weeklyRunning, BigDecimal feesOut, int feesOutCount, BigDecimal feesIn, int feesInCount,
-            int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount) {
+            int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount,
+            BigDecimal avgTakings) {
+
+        /** the inputs without the average takings: the gate is then the average crowd at the price */
+        public Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance,
+                BigDecimal ticketPrice, BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues,
+                BigDecimal weeklyRunning, BigDecimal feesOut, int feesOutCount, BigDecimal feesIn, int feesInCount,
+                int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount) {
+            this(balance, weeksLeft, homeLeft, avgAttendance, ticketPrice, guessPerMatch, weeklyWages, weeklyDues,
+                    weeklyRunning, feesOut, feesOutCount, feesIn, feesInCount, cupTies, cupGate, rateBasis,
+                    paidSoFar, paidCount, null);
+        }
 
         public Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance, BigDecimal ticketPrice,
                 BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues, BigDecimal weeklyRunning,
@@ -121,10 +132,15 @@ public final class SeasonForecast {
         int weeks = Math.max(0, in.weeksLeft());
         if (in.homeLeft() > 0) {
             if (in.avgAttendance() != null && in.ticketPrice() != null) {
-                BigDecimal perMatch = in.avgAttendance().multiply(in.ticketPrice());
-                lines.add(new Line(GATE, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true,
-                        List.of(GameFormat.integer(in.homeLeft()), GameFormat.integer(in.avgAttendance().intValue()),
-                                fmt.apply(in.ticketPrice())), basisOf(in)));
+                // FIX-REV88-09b: the gate is what the books took per match (gross; season tickets were paid beforehand,
+                // so heads x price does not multiply out to it), the crowd and the price are shown beside it
+                BigDecimal perMatch = in.avgTakings() != null ? in.avgTakings()
+                        : in.avgAttendance().multiply(in.ticketPrice());
+                List<String> args = new ArrayList<>(List.of(GameFormat.integer(in.homeLeft()),
+                        GameFormat.integer(in.avgAttendance().intValue()), fmt.apply(in.ticketPrice())));
+                args.add(fmt.apply(perMatch));
+                lines.add(new Line(GATE, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true, args,
+                        basisOf(in)));
             } else {
                 BigDecimal perMatch = nz(in.guessPerMatch());
                 lines.add(new Line(GATE_GUESS, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true,
@@ -359,7 +375,7 @@ public final class SeasonForecast {
 
         Inputs in = new Inputs(club.getClubBalance(), weeks, home.size(), attendance, attendance != null ? price : null,
                 guess, ContractTerms.wageBill(club, false), dues, running, feesOut, outCount, feesIn, inCount,
-                cupTies, cupGate, basis, paidSoFar, paidCount);
+                cupTies, cupGate, basis, paidSoFar, paidCount, revenue);
         return compute(in, fmt, MoneyEvents.ahead(club, MoneyEvents.rows(), today, end.toLocalDate()));
     }
 }

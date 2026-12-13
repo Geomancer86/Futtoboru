@@ -10,9 +10,9 @@ import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
-import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
@@ -372,7 +372,8 @@ public final class MatchEventDetector {
 
     private void goal(LawRecord r, long now, boolean disputed) {
         PossessionComponent poss = possession();
-        int index = poss != null ? poss.scorerIndex(r.scoringTeam) : -1;
+        int index = com.rndmodgames.futtoboru.match.ecs.action.GoalCredit.creditedIndex(poss, r.scoringTeam, now,
+                world.tickSeconds()); // FIX-REV88-D: a keeper's touch or a deflection on a shot is the shooter's
         int team = team(index);
         boolean own = team >= 0 && team != r.scoringTeam;
         log.add(now, MatchEventType.GOAL, r.scoringTeam, ref(index), -1, r.x, r.y,

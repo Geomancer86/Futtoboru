@@ -7,6 +7,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.StartingTerms;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * MGR65-DESK: the board's wage budget against the wage bill, one weekly pair in the club's own money. The budget is
@@ -27,6 +28,41 @@ public record WageBudget(BigDecimal budget, BigDecimal bill, StartingTerms.Means
     /** @return true when the bill is over the budget */
     public boolean over() {
         return budget != null && bill.compareTo(budget) > 0;
+    }
+
+    /** FIX-REV88-09b: what the bill is over the budget by a week, zero when within or with no budget */
+    public BigDecimal overBy() {
+        return over() ? bill.subtract(budget) : BigDecimal.ZERO;
+    }
+
+    /** FIX-REV88-09b (D46): how the bill stands against the budget, 1 (far beyond) to 5 (within): budget over bill */
+    static final String[] KEEPING_KEYS = { "wage_keeping_1", "wage_keeping_2", "wage_keeping_3", "wage_keeping_4",
+            "wage_keeping_5" };
+    static final double[] KEEPING_CUTS = { 0.4, 0.67, 0.9, 1.0 };
+
+    /** the stars and word band (1..5) of how well the bill keeps to the budget */
+    public int keeping() {
+        if (budget == null || bill == null || bill.signum() <= 0) {
+            return 5;
+        }
+        double ratio = budget.doubleValue() / bill.doubleValue();
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(ratio, KEEPING_CUTS);
+    }
+
+    /**
+     * FIX-REV88-09b (D46): the one sentence on the bill against the budget, with words and stars: "over the
+     * committee's budget by 12 pounds a week: well over (2 stars)", or that it is within. Null with no budget.
+     */
+    public String keepingLine(Club club) {
+        if (budget == null) {
+            return null;
+        }
+        int band = keeping();
+        String word = LanguageModLoader.getValue(KEEPING_KEYS[band - 1]);
+        String rated = com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(word,
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(band));
+        return over() ? LanguageModLoader.format("wage_over_by", BookMoney.text(club, overBy()), rated)
+                : LanguageModLoader.format("wage_within", rated);
     }
 
     /**

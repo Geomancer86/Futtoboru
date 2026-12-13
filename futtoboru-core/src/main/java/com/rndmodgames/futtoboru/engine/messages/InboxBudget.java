@@ -153,6 +153,7 @@ public final class InboxBudget {
             folded++;
         }
         if (digest != null) {
+            redate(game, digest);
             LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
             digest.setIsRead(false); // new names on it: it comes back to the top of the tray
         }
@@ -168,6 +169,7 @@ public final class InboxBudget {
         m.setFoldedInto(digest.getId());
         m.setIsFiled(true);
         m.setIsRead(true);
+        redate(game, digest);
         LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
     }
@@ -190,6 +192,16 @@ public final class InboxBudget {
         digest.setIsDeleted(false);
         game.getAllMessages().add(digest);
         return digest;
+    }
+
+    /** REV88-12: the digest is dated at its last item, never before the days it lists. */
+    static void redate(SaveGame game, Message digest) {
+        for (Message m : foldedInto(game, digest)) {
+            if (m.getMessageTime() != null && (digest.getMessageTime() == null
+                    || m.getMessageTime().isAfter(digest.getMessageTime()))) {
+                digest.setMessageTime(m.getMessageTime());
+            }
+        }
     }
 
     /** "Also this week: …" with one line per folded letter, oldest first. */
@@ -262,6 +274,7 @@ public final class InboxBudget {
         }
         digest.setIsPushing(true);
         digest.setActionScreen(GameScreenId.MAIN_SQUAD);
+        redate(game, digest);
         LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
         return digest;
@@ -291,6 +304,7 @@ public final class InboxBudget {
             return null;
         }
         Message digest = digestOf(game, weekStart(today), today);
+        redate(game, digest);
         LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
         return digest;

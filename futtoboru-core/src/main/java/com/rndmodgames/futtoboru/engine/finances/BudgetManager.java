@@ -237,6 +237,13 @@ public class BudgetManager {
         // ECO-06: the wage bill is contract terms (engine pounds), the budget is books (the club's money)
         BigDecimal season35 = ContractTerms.wageBill(club, false);
         BigDecimal summer = ContractTerms.wageBill(club, true);
+        // FIX-REV88-09b: the wage row is the committee's own weekly wage budget (WageBudget.of, the figure its letter
+        // and the Finances line name), not the bill the club happens to have engaged; the bill is judged against it
+        WageBudget committee = WageBudget.of(game != null ? game.get() : null, club);
+        if (committee != null) {
+            season35 = committee.budget();
+            summer = summer.min(committee.budget());
+        }
         // FIX-ECO: the close season's running costs are lower than a playing week's; a budget planned in the close
         // season prices its playing weeks on a sampled October week (ARG-PLAY-2: the league's second month, May 1893)
         ClubExpenses playingWeek = week;
