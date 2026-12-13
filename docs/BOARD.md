@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ARG67R-C (ARG67R-08 New Game card words + Regional entrant line; date-gated history in the builder-built 1965/1967 packs), FIX-ECS65-RED (D31: AiShape1965EcsTest + NewRolesEcsTest red on develop after FIX-FOULS65), FIX-ARG67R-A (ARG67R-03/05/06/09/10/12: Liga dates, English era events, Authorities order/AFA name, start labels, Metropolitano end, Laws letter), FIX-ARG67R-B (ARG67R-02/04/07/11/13: wage budget check, @argentina@manager words, trainer news flood + names, m$n symbol, NPEs with no club),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG67R-C`, `ws/FIX-ECS65-RED`, `ws/FIX-ARG67R-A`, `ws/FIX-ARG67R-B`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-ECS65-RED (D31: AiShape1965EcsTest + NewRolesEcsTest red on develop after FIX-FOULS65), FIX-ARG67R-A (ARG67R-03/05/06/09/10/12: Liga dates, English era events, Authorities order/AFA name, start labels, Metropolitano end, Laws letter), FIX-ARG67R-B (ARG67R-02/04/07/11/13: wage budget check, @argentina@manager words, trainer news flood + names, m$n symbol, NPEs with no club),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ECS65-RED`, `ws/FIX-ARG67R-A`, `ws/FIX-ARG67R-B`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
