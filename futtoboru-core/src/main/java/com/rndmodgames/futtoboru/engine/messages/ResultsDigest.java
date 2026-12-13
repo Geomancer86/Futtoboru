@@ -26,6 +26,9 @@ public final class ResultsDigest {
 
     public static final String MSG_TYPE = "RESULTS_DIGEST";
 
+    /** The key suffix of a week's second sheet (the other countries' results) */
+    static final String ELSEWHERE = "|elsewhere";
+
     private ResultsDigest() {
     }
 
@@ -57,7 +60,7 @@ public final class ResultsDigest {
         LocalDateTime when = match.getMatchDateTime() != null ? match.getMatchDateTime()
                 : game.getGameDate() != null ? game.getGameDate() : LocalDateTime.of(1888, 9, 8, 15, 0);
         LocalDate day = when.toLocalDate();
-        Message digest = digestOf(game, InboxBudget.weekStart(day), when);
+        Message digest = digestOf(game, InboxBudget.weekStart(day), when, elsewhere(game, match));
         String header = GameFormat.longDate(day);
         String old = digest.getPlainTextMessage() != null ? digest.getPlainTextMessage() : "";
         // LINK-ALL-01: the line names its competition and clubs as tokens; the digest keeps the spans of earlier lines
@@ -109,7 +112,15 @@ public final class ResultsDigest {
 
     /** The week's digest, the one whose Monday is {@code monday}; made when the week has none yet. */
     public static Message digestOf(SaveGame game, LocalDate monday, LocalDateTime when) {
-        String key = monday.toString();
+        return digestOf(game, monday, when, false);
+    }
+
+    /**
+     * FIX-SCO65-B (SCO65-07): the career's own country's results are the week's first sheet; the other countries'
+     * leagues and cups go to a second sheet ("elsewhere") that follows it, as the press-abroad section does.
+     */
+    public static Message digestOf(SaveGame game, LocalDate monday, LocalDateTime when, boolean elsewhere) {
+        String key = elsewhere ? monday + ELSEWHERE : monday.toString();
         for (Message m : game.getAllMessages()) {
             if (m != null && MSG_TYPE.equals(m.getMessageType()) && key.equals(m.getActionData())) {
                 return m;
@@ -120,8 +131,13 @@ public final class ResultsDigest {
         digest.setCategory(MessageCategory.MATCH);
         digest.setMessageType(MSG_TYPE);
         digest.setPriority(MessagePriority.LOW);
-        digest.setTitle(LanguageModLoader.format("results_digest_title", GameFormat.mediumDate(monday)));
-        digest.setPlainTextMessage(LanguageModLoader.getValue("results_digest_intro"));
+        if (elsewhere) {
+            digest.setTitle(LanguageModLoader.format("results_digest_title_elsewhere", GameFormat.mediumDate(monday)));
+            digest.setPlainTextMessage(LanguageModLoader.getValue("results_digest_intro_elsewhere"));
+        } else {
+            digest.setTitle(LanguageModLoader.format("results_digest_title", GameFormat.mediumDate(monday)));
+            digest.setPlainTextMessage(LanguageModLoader.getValue("results_digest_intro"));
+        }
         digest.setActionData(key);
         digest.setMessageTime(when);
         digest.setIsRead(false);
@@ -133,6 +149,27 @@ public final class ResultsDigest {
     /** True for a weekly results digest. */
     public static boolean isDigest(Message m) {
         return m != null && MSG_TYPE.equals(m.getMessageType());
+    }
+
+    /** True when the match's competition belongs to another country than the career's own (SCO65-07). */
+    public static boolean elsewhere(SaveGame game, Match match) {
+        if (game == null || match == null || match.getCompetitionId() == null) {
+            return false;
+        }
+        Long cid = match.getCompetitionId();
+        String country = null;
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues
+                .ofMatchCompetition(game, cid);
+        if (league != null) {
+            country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(league);
+        } else {
+            for (Competition c : orEmpty(game.getAllCups())) {
+                if (c != null && cid.equals(c.getId())) {
+                    country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(c);
+                }
+            }
+        }
+        return country != null && !country.equals(com.rndmodgames.futtoboru.engine.country.CountryContext.home(game));
     }
 
     private static String competitionName(SaveGame game, Match match) {

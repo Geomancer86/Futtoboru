@@ -842,10 +842,19 @@ public class ScriptsManager {
                 // AuthorityManager on the calendar's draw day, which then sends the mandatory draw message
                 java.time.LocalDate drawDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(gameDate)
                         .withCup(cup.getDataId()).cupFirstDraw();
-                creationMsg.setPlainTextMessage(com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_text",
-                        edition.getName(), edition.getParticipantClubsIds().size(),
-                        com.rndmodgames.futtoboru.engine.messages.MessageManager.formatDay(drawDay.getDayOfMonth(),
-                                drawDay.getMonthValue(), drawDay.getYear())));
+                // FIX-SCO65-B (SCO65-01/06): a sectional cup opens with its sections, not qualifying rounds, and the
+                // count of clubs agrees with the sections they are drawn into
+                com.rndmodgames.futtoboru.engine.cup.CupStructure.Stage sectional = com.rndmodgames.futtoboru.engine.cup.CupGroupStage
+                        .stageOf(currentGame, cup, edition);
+                String drawText = com.rndmodgames.futtoboru.engine.messages.MessageManager.formatDay(drawDay.getDayOfMonth(),
+                        drawDay.getMonthValue(), drawDay.getYear());
+                creationMsg.setPlainTextMessage(sectional != null
+                        ? com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_sections_text",
+                                edition.getName(), edition.getParticipantClubsIds().size(),
+                                com.rndmodgames.futtoboru.engine.cup.CupGroups
+                                        .sections(sectional, edition.getParticipantClubsIds()).size(), drawText)
+                        : com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_text",
+                                edition.getName(), edition.getParticipantClubsIds().size(), drawText));
                 creationMsg.setScheduledDate(gameDate);
                 creationMsg.setIsMandatory(false);
                 messageManager.deliverMessage(creationMsg);
