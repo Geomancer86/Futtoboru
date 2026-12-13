@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ARG67R-14 (Talleres 1967 wage budget +61% by June: cause + why line), FIX-ARG67R-D (ARG67R-01 gameplay half: interior clubs' season income beyond 8 league games (friendlies, visits of Buenos Aires clubs, local cups), AI too; accented AFA name), REV-NATARG (D88+D85 review: Argentina national side 1965-67, 1966 World Cup + 1967 Sudamericano, from dumps; bugs as cards), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength), FIX-SCO65-B (SCO65-01/06/07: Scottish League Cup sections and dates, wording, back-numbers digest),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG67R-14`, `ws/FIX-ARG67R-D`, `ws/REV-NATARG`, `ws/FIX-SCO65-A`, `ws/FIX-SCO65-B`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-ARG67R-14 (Talleres 1967 wage budget +61% by June: cause + why line), FIX-ARG67R-D (ARG67R-01 gameplay half: interior clubs' season income beyond 8 league games (friendlies, visits of Buenos Aires clubs, local cups), AI too; accented AFA name), REV-NATARG (D88+D85 review: Argentina national side 1965-67, 1966 World Cup + 1967 Sudamericano, from dumps; bugs as cards), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength), FIX-SCO65-C (SCO65-02/04: Scottish press as data, Scottish friendly pools + trainer-news filter),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG67R-14`, `ws/FIX-ARG67R-D`, `ws/REV-NATARG`, `ws/FIX-SCO65-A`, `ws/FIX-SCO65-C`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,8 +168,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
-| SCO65-02/04 | Scottish press as data (Glasgow Herald, Daily Record, Sunday Post...; no English regional papers, no "Abroad" Colombian results in a Scottish inbox) + Scottish friendly pools and trainer-news filter (no Dorking/Belper) | M, next WS slot |
-| SCO65-02/04 | Scottish press as data (Glasgow Herald, Daily Record, Sunday Post...; no English regional papers or "Abroad" Colombian results in a Scottish inbox) + Scottish friendly pools and trainer-news filter (no Dorking/Belper) | M, next WS slot |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
