@@ -251,10 +251,10 @@
       "league": {
         "opens": {
           "onOrAfter": "03-03",
-          "weekday": "friday",
+          "weekday": "sunday",
           "confidence": "unverified",
           "source": "https://www.rsssf.org/tablesa/arg67.html",
-          "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). Weekday is the calendar day of that date, not a printed rule."
+          "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). NAC67-08: the game's first League day is the Metropolitano's first round, the first Sunday on or after the printed day (SplitYear: 5 March 1967), so the New Game card, the welcome letter and the fixtures name one day."
         },
         "closes": {
           "onOrBefore": "12-17",

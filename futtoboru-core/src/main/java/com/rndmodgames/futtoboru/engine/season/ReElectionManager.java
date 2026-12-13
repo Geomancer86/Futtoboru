@@ -197,6 +197,9 @@ public class ReElectionManager {
                 || league.isLapsed()) {
             return false;
         }
+        if (Pyramids.movesByTable(Pyramids.ofDivision(dataIdOf(league)))) {
+            return false; // NAC67-01 (D80): the pyramid's data moves its clubs by the tables (PyramidRollCall), no vote
+        }
         // W-10: a club that folded (club-collapse hazard) leaves the League's table; its place opens below
         List<Club> folded = Hazards.takeFolds(save(), league);
         if (!folded.isEmpty()) {
