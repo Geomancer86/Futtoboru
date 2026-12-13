@@ -124,7 +124,7 @@ public final class GroundExtension {
         LocalDateTime now = game.getGameDate();
         GroundWork w = begin(club, data, now);
         if (messages != null && TeamSheets.isManaged(club, game)) {
-            messages.deliverMessage(w != null ? startLetter(club, w, now) : refusedLetter(club, now));
+            messages.deliverMessage(w != null ? startLetter(game, club, w, now) : refusedLetter(game, club, now));
         }
     }
 
@@ -206,20 +206,20 @@ public final class GroundExtension {
         return g != null && g.getName() != null ? g.getName() : club.getName();
     }
 
-    static Message startLetter(Club club, GroundWork w, LocalDateTime now) {
+    static Message startLetter(SaveGame game, Club club, GroundWork w, LocalDateTime now) {
         Message m = letter(MSG_START, MessageCategory.AUTHORITY, now);
         m.setSender(GroundWorks.SENDER);
         m.setTitle(LanguageModLoader.format("gp09c_start_title", where(club)));
-        m.setPlainTextMessage(LanguageModLoader.format("gp09c_start_body", where(club), GameFormat.integer(w.getPlaces()),
+        m.setPlainTextMessage(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, "gp09c_start_body"), where(club), GameFormat.integer(w.getPlaces()),
                 GameFormat.mediumDate(w.getReadyOn().toLocalDate()), GameFormat.integer(w.getDipped())));
         return m;
     }
 
-    static Message refusedLetter(Club club, LocalDateTime now) {
+    static Message refusedLetter(SaveGame game, Club club, LocalDateTime now) {
         Message m = letter(MSG_START, MessageCategory.AUTHORITY, now);
         m.setSender(GroundWorks.SENDER);
         m.setTitle(LanguageModLoader.format("gp09c_nowork_title", where(club)));
-        m.setPlainTextMessage(LanguageModLoader.format("gp09c_nowork_body", where(club)));
+        m.setPlainTextMessage(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, "gp09c_nowork_body"), where(club)));
         return m;
     }
 
