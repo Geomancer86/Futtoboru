@@ -322,6 +322,35 @@ public final class StartingTerms {
             c.setWeeklyWage(wage);
             c.setSummerWage(cutSummer(c.getSummerWage(), share, wage));
         }
+        trimToMeans(club, means);
+    }
+
+    /**
+     * FIX-REV88-09c (D31): the cut rounds each wage to the nearest shilling, so the bill could end a few shillings over
+     * the means it was cut to, and seven of the twelve 1888 League clubs (Preston: 20.65 on 20.61) opened "over the
+     * committee's budget". Takes a shilling at a time off the best-paid professional above the least wage (ties: the
+     * first in the club's list) until the bill is within. Draw-free; the player's club and the AI's alike.
+     */
+    static void trimToMeans(Club club, BigDecimal means) {
+        int min = MIN_WAGE_SHILLINGS;
+        for (int guard = 0; guard < 2000 && ContractTerms.wageBill(club, false).compareTo(means) > 0; guard++) {
+            PlayerContract top = null;
+            for (PlayerContract c : club.getPlayerContracts()) {
+                if (c != null && !c.isAmateur() && c.getWeeklyWage() != null
+                        && ContractBand.shillings(c.getWeeklyWage()) > min
+                        && (top == null || c.getWeeklyWage().compareTo(top.getWeeklyWage()) > 0)) {
+                    top = c;
+                }
+            }
+            if (top == null) {
+                return; // every man on the least wage: the bill stands
+            }
+            BigDecimal wage = ContractBand.ofShillings(ContractBand.shillings(top.getWeeklyWage()) - 1);
+            top.setWeeklyWage(wage);
+            if (top.getSummerWage() != null && top.getSummerWage().compareTo(wage) >= 0) {
+                top.setSummerWage(ContractBand.ofShillings(Math.max(1, ContractBand.shillings(wage) - 1)));
+            }
+        }
     }
 
     /** A wage times {@code share}, never below {@link #MIN_WAGE_SHILLINGS}. */
