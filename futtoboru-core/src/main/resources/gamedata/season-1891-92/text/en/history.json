@@ -6,16 +6,25 @@
         "Broxburn Shamrock were founded in 1891 and leased Shamrock Park on Pyothall Road, a narrow pitch. They wore green and white and were nicknamed the Greens and the Miners.",
         "They lost 5-4 to Hearts in the Scottish Cup on 19 December 1891 and reached the semi-final in 1892-93, beaten 4-2 by Queen's Park at Hampden Park. After professionalism came in 1893 the best players left, and the club was gone by 1898."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1898-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C.",
         "https://londonhearts.com/scores/games/189112191.html"
-      ]
+      ],
+      "hookFrom": "1893-12-31"
     },
     "burton-swifts": {
       "hook": "A Staffordshire brewing town's club, fifth in the Alliance.",
       "history": [
         "Burton Swifts were formed in 1871, played at Peel Croft and were founder members of the Combination in 1890.",
         "They switched to the Football Alliance after one season and finished fifth in 1891-92 with 26 points. In 1892 they were founder members of the League's Second Division."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
@@ -28,6 +37,10 @@
         "Bury were formed on 24 April 1885 from two church teams and leased a plot on Gigg Lane from the Earl of Derby. They were professional from the beginning.",
         "Officials of the club were the prime movers of the Lancashire League of 1889. Bury were second in the first season and champions in 1890-91 (33 points from 20) and 1891-92 (40 from 22, losing twice). They won the Lancashire Cup in 1891-92 and joined the Football League in 1894."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1894-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Bury_F.C.",
         "https://www.rsssf.org/tablese/englancashirehist.html"
@@ -38,6 +51,10 @@
       "history": [
         "Clyde were founded in 1877 at Barrowfield, Glasgow, as a members' club with rowing and other sports. They declined the 1890 invitation to join the League.",
         "They joined for 1891-92 and opened with a 10-3 win over Vale of Leven on 15 August 1891, finishing eighth."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Clyde_F.C.",
@@ -50,6 +67,9 @@
       "history": [
         "Falkirk were formed in 1876 and joined the Scottish FA in 1878. They moved through Hope Street, Randyford Park and Blinkbonny Park before settling at Brockville Park in the mid-1880s, and won the first Stirlingshire Cup in 1883. Their navy and white colours date from 1882. Jock Drummond played for Scotland against Ireland in March 1892 as a Falkirk man."
       ],
+      "historyFrom": [
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Falkirk_F.C."
       ]
@@ -59,6 +79,10 @@
       "history": [
         "The 1st Battalion Lancashire Fusiliers started a football team in 1889 in Glasgow and moved to Belfast in April 1891.",
         "They took Clarence's place in the League for 1891-92 and finished second with 24 points before withdrawing."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Lancashire_Fusiliers_F.C.",
@@ -71,6 +95,10 @@
         "Ligoniel were formed in 1881 in the village of Ligoniel on the edge of Belfast and wore red.",
         "They were in the Irish League in 1891-92, finishing eighth with seven points."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Ligoniel_F.C.",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
@@ -82,6 +110,10 @@
         "Luton Town began paying certain players in 1890 and the next year became the first club in southern England to be fully professional. Their first ground was Dallow Lane, the former ground of Luton Excelsior.",
         "A non-League qualifier for the 1893-94 FA Cup proper, they were founder members of the Southern League in 1894-95 and joined the Football League in 1897."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1897-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Luton_Town_F.C."
       ]
@@ -91,6 +123,10 @@
       "history": [
         "Middlesbrough began in 1876 and moved to Linthorpe Road in 1882, sharing it with the cricket club. They turned professional in 1889 and in the Northern League they came sixth, then second twice behind Ironopolis.",
         "In 1892 they gave up professionalism and returned to the amateur game."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
@@ -103,6 +139,10 @@
         "Milltown were founded in 1886 and were in the Irish League in 1891-92 only, finishing seventh with eight points.",
         "They lost 0-16 to Ulster in the Irish Cup that season and were left out when the League shrank to six clubs."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Milltown_F.C.",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
@@ -114,6 +154,10 @@
         "Newcastle East End turned professional in 1889 and took over the lease of St James' Park in May 1892 after Newcastle West End was dissolved. Invited into the Football League's Second Division, they declined, saying gate money would not cover the travelling, and stayed in the Northern League.",
         "The name Newcastle United was decided on 9 December 1892 and accepted by the FA on 22 December. Refused entry to the First Division again in 1893, they joined the Second Division that summer."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1893-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
       ]
@@ -123,6 +167,10 @@
       "history": [
         "Northwich Victoria were founded in 1874 and played at the Drill Field in the middle of the town. In 1892 they joined the Football League's Second Division and turned professional; on 19 November 1892 they beat Liverpool 2-1 in the third qualifying round of the FA Cup, the first side to knock Liverpool out of the competition.",
         "They finished 7th in 1892-93 and bottom the year after, when they beat Newcastle United 5-3 at the Drill Field. The board did not seek re-election and the club returned to strictly amateur football in The Combination."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1893-06-30"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
