@@ -7,6 +7,12 @@
     "lateral": 0.20,
     "notes": "REV65-11: how far the player may drag a disc off its slot's spot on the tactics board, as shares of half the pitch length (toward either goal) and half its width; the ECS anchor of the slot moves by the offset. Placeholder (D30)."
   },
+  "namedMarker": {
+    "fromSeason": 1958,
+    "attack": 0.995,
+    "defence": 1.01,
+    "note": "TAC66-24/29 (INST-PAR): a named man-marker on the sheet (SetPieceTakers marker + target, both in the eleven) follows his man: the side is a little surer at the back and a little less free going forward (ManMarkingEcsEffectTest: the marked man loses touches, the space he leaves costs). Placeholder (D30)."
+  },
   "roles": [
     {
       "id": "stay-back",
@@ -22,7 +28,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "STAY"
+      "duty": "STAY",
+      "instant": {
+        "attack": 0.995,
+        "defence": 1.005
+      }
     },
     {
       "id": "push-on",
@@ -77,7 +87,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "MARK"
+      "duty": "MARK",
+      "instant": {
+        "attack": 0.995,
+        "defence": 1.01
+      }
     },
     {
       "id": "cover",
@@ -92,7 +106,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "HOLD"
+      "duty": "HOLD",
+      "instant": {
+        "attack": 0.998,
+        "defence": 1.005
+      }
     },
     {
       "id": "sweeper",
@@ -109,8 +127,8 @@
       },
       "duty": "SWEEP",
       "instant": {
-        "attack": 0.995,
-        "defence": 1.005
+        "attack": 0.99,
+        "defence": 1.015
       }
     },
     {
@@ -149,7 +167,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "HOLD"
+      "duty": "HOLD",
+      "instant": {
+        "attack": 0.995,
+        "defence": 1.005
+      }
     },
     {
       "id": "link",
@@ -165,7 +187,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "LINK"
+      "duty": "LINK",
+      "instant": {
+        "attack": 1.004,
+        "defence": 0.998
+      }
     },
     {
       "id": "playmaker",

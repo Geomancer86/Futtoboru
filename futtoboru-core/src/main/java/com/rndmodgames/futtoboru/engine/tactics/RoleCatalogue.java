@@ -64,6 +64,17 @@ public final class RoleCatalogue {
     /** REV65-11: how far a disc may move off its spot on the tactics board (shares of half the length / width). */
     private final double offsetDepth;
     private final double offsetLateral;
+    /** TAC66-29: the instant factors of a named man-marker (null: the file has none). */
+    private NamedMarker namedMarker;
+
+    /** TAC66-29: a named man-marker's instant factors for his side from {@code fromSeason} (placeholder, D30). */
+    public record NamedMarker(int fromSeason, double attack, double defence) {
+    }
+
+    /** @return the named man-marker's instant factors, or null when the file has none */
+    public NamedMarker namedMarker() {
+        return namedMarker;
+    }
 
     /** REV65-11: the bounds when the file names none (placeholder, D30). */
     static final double OFFSET_DEPTH_DEFAULT = 0.10, OFFSET_LATERAL_DEFAULT = 0.20;
@@ -163,8 +174,15 @@ public final class RoleCatalogue {
             }
         }
         JsonValue off = root.get("discOffset");
-        return new RoleCatalogue(out, off == null ? OFFSET_DEPTH_DEFAULT : off.getDouble("depth", OFFSET_DEPTH_DEFAULT),
+        RoleCatalogue c = new RoleCatalogue(out,
+                off == null ? OFFSET_DEPTH_DEFAULT : off.getDouble("depth", OFFSET_DEPTH_DEFAULT),
                 off == null ? OFFSET_LATERAL_DEFAULT : off.getDouble("lateral", OFFSET_LATERAL_DEFAULT));
+        JsonValue nm = root.get("namedMarker");
+        if (nm != null) {
+            c.namedMarker = new NamedMarker(nm.getInt("fromSeason", 0), nm.getDouble("attack", 1.0),
+                    nm.getDouble("defence", 1.0));
+        }
+        return c;
     }
 
     /** TAC66-10: a role's instant multiplier ({@code instant.attack} / {@code instant.defence}); 1 when absent. */

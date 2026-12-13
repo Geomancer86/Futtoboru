@@ -76,10 +76,10 @@ class TacticRolesTest {
         assertNull(e.roleOf(4)); // no role: the shape's own duty
         assertEquals(1, e.fallbacks().size());
         assertEquals("role:5", e.fallbacks().get(0).setting());
-        // TAC66-10/11: the instant reads the kept roles' multipliers (overlap 1.01/0.99, target man attack 1.005); team knobs unchanged
+        // TAC66-10/11: the instant reads the kept roles' multipliers (overlap 1.01/0.99, stopper 0.995/1.01, cover 0.998/1.005 (TAC66-29), target man attack 1.005); team knobs unchanged
         TacticEffect plain = compile(new Tactic("t", null, TeamShape.FOUR_TWO_FOUR, null), 1965);
-        assertEquals(plain.attack() * 1.01 * 1.005, e.attack(), 1e-12);
-        assertEquals(plain.defence() * 0.99, e.defence(), 1e-12);
+        assertEquals(plain.attack() * 1.01 * 0.995 * 0.998 * 1.005, e.attack(), 1e-12);
+        assertEquals(plain.defence() * 0.99 * 1.01 * 1.005, e.defence(), 1e-12);
         assertEquals(plain.ecsKnobs(), e.ecsKnobs());
     }
 

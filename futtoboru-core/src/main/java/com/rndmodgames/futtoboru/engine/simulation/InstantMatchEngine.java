@@ -438,6 +438,8 @@ public final class InstantMatchEngine implements MatchEngine {
         final double spirits;
         /** TAC66-12 (INST-PAR): the named dead-ball men's attack factor (exactly 1 with none named). */
         final double setPieces;
+        /** TAC66-29: a named man-marker's (attack, defence) factors (exactly 1, 1 with none named). */
+        final double[] marker;
         /** TAC-02: the side's compiled tactic (TAC-08: with its familiarity and cohesion readings). */
         final TacticEffect tactic;
         /** SUB-03: the side's substitutions in minute order (empty: none), and the sheet and strength after each. */
@@ -466,6 +468,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.spirits = Spirits.sideFactor(onField);
             this.setPieces = SetPieceSkill.factor(sheet, TeamSheets.squadById(club));
             TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism).withCountryOf(club); // TAC65-04
+            this.marker = MarkerSkill.factors(sheet, context.season(), anachronism);
             // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
             this.tactic = TacticCompiler.compile(sheet.getTactic(),
                     understanding != null ? understanding.context(context) : context);
@@ -483,6 +486,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.condition = first.condition;
             this.spirits = first.spirits;
             this.setPieces = first.setPieces;
+            this.marker = first.marker;
             this.tactic = first.tactic;
             this.form = first.form;
             this.subs = subs;
@@ -686,10 +690,10 @@ public final class InstantMatchEngine implements MatchEngine {
         double awayFactor = away.form * away.hurtFactor(fixture.injuryRules(), from, to)
                 * away.condition * away.spirits;
         // TAC66-12: the named takers' skill (times exactly 1 with none named)
-        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack() * home.setPieces;
-        double homeDefence = home.defence(from, to) * homeFactor * homeTactic.defence();
-        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack() * away.setPieces;
-        double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence();
+        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack() * home.setPieces * home.marker[0];
+        double homeDefence = home.defence(from, to) * homeFactor * homeTactic.defence() * home.marker[1];
+        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack() * away.setPieces * away.marker[0];
+        double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence() * away.marker[1];
 
         // CAL65-FIX: the post-war strength exponent (CAL-00's before 1946)
         double exponent = EraScoring.strengthExponent(fixture, STRENGTH_EXPONENT);

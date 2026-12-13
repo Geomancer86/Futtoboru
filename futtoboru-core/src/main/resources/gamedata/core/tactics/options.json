@@ -310,11 +310,11 @@
             "italy": 1960
           },
           "gateKey": "tac_why_liberoline",
-          "note": "TAC66-22: neutral until TAC66-29 (the instant multipliers of the new shapes); ECS spots and duties placeholder (D30).",
+          "note": "TAC66-22/29: a sweeper behind three markers: fewer clean chances conceded, less going forward (SweeperEcsEffectTest direction; placeholder D30); ECS spots and duties placeholder (D30).",
           "instant": {
-            "attack": 1.0,
-            "defence": 1.0,
-            "variance": 0.0
+            "attack": 0.98,
+            "defence": 1.04,
+            "variance": -0.01
           },
           "ecs": {
             "knobs": {}
@@ -2130,11 +2130,17 @@
           },
           "fromSeason": 1958,
           "gateKey": "tac_why_interchange_fluid",
-          "note": "TAC66-26: placeholder (D30); ECS knob interchange (AiContext#interchangeSlot, brains.json interchange rows: partial from 1958, full from 1970). Instant: a little more going forward, a little less sure at the back, a wider day (placeholder until TAC66-29).",
+          "note": "TAC66-26: placeholder (D30); ECS knob interchange (AiContext#interchangeSlot, brains.json interchange rows: partial from 1958, full from 1970). Instant: a little more going forward, a little less sure at the back, a wider day, and the side tires: a little less in the second half (TAC66-29, InterchangeEcsEffectTest direction; placeholder D30).",
           "instant": {
             "attack": 1.01,
             "defence": 0.99,
-            "variance": 0.02
+            "variance": 0.02,
+            "conditions": {
+              "secondHalf": {
+                "attack": 0.99,
+                "defence": 0.99
+              }
+            }
           },
           "ecs": {
             "knobs": {
