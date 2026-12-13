@@ -29,6 +29,8 @@ import java.util.TreeMap;
  * = {@code acceptDay|channel|exposure} (an accepted favour waiting to return); {@code exposed}: {@code body/who/day/channel}
  * = {@code kindId|late or check|acceptDay} (what came out, the hook of ASM-23); {@code advisorMoods}: {@code side/body/portfolio}
  * = the man's mood (null in older saves)</li>
+ * <li>ASM-23 {@code consequences}: {@code body/who/day/ruleId} = {@code kind|untilDay|detail} (what the exposure brought
+ * down: a removal, a suspension, a strike, a club's bankruptcy step, a case that ended a career; null in older saves)</li>
  * </ul>
  */
 public final class PoliticsState implements Serializable {
@@ -67,6 +69,8 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> exposureDue = new TreeMap<>();
     private TreeMap<String, String> exposed = new TreeMap<>();
     private TreeMap<String, String> advisorMoods = new TreeMap<>();
+    /** ASM-23: what the exposure brought down; null in an older save (the accessor makes it) */
+    private TreeMap<String, String> consequences = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -177,5 +181,10 @@ public final class PoliticsState implements Serializable {
     /** ASM-22: the advisors' moods, {@code side/body/portfolio} = a whole number (0 when absent) */
     public TreeMap<String, String> advisorMoods() {
         return advisorMoods = safe(advisorMoods);
+    }
+
+    /** ASM-23: the consequences, {@code body/who/day/ruleId} = {@code kind|untilDay|detail} (until and detail may be empty) */
+    public TreeMap<String, String> consequences() {
+        return consequences = safe(consequences);
     }
 }

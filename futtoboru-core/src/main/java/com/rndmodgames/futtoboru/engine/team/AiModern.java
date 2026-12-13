@@ -39,7 +39,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * </ol>
  * All numbers are placeholders (D30).
  */
-public final class AiModern {
+final class AiModern {
 
     /** the root of every draw here (a fixed number: a pick depends on club, season and setting only) */
     static final long SEED = 0x7AC6616L;
@@ -151,7 +151,7 @@ public final class AiModern {
     }
 
     /** The mean of the named attributes (3-23; a missing one counts as the sheet's default). */
-    public static double skill(Player p, List<String> skills) {
+    static double skill(Player p, List<String> skills) {
         double sum = 0;
         for (String s : skills) {
             sum += TeamRatings.v(attribute(p, s));

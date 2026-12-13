@@ -173,6 +173,22 @@ public final class OfficeHolders {
         return h;
     }
 
+    /**
+     * ASM-23: a generated man takes the office on {@code today} for a full term, whoever sat in it (a board removed by
+     * the world body's committee). Returns him, or null when the office has no term to give.
+     */
+    static Holder replace(SaveGame game, LivingHistoryData data, Body body, Office office, LocalDate today,
+            RandomSource rng) {
+        Term term = office.termOn(today);
+        if (game == null || term == null || term.years() <= 0 || office.seats() > 1) {
+            return null;
+        }
+        Holder h = crown(game, data, body, generated(data, body, office, today, 9, rng), today,
+                today.plusYears(term.years()));
+        game.getOfficeHolders().put(key(body, office), h.encode());
+        return h;
+    }
+
     /** The start of the term of {@code term} that holds on {@code day} (terms repeat every {@code years} from the row's start). */
     static LocalDate termStart(Term term, LocalDate day) {
         LocalDate start = term.from();

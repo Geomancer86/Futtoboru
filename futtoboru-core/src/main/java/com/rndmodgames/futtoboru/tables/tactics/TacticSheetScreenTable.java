@@ -237,9 +237,6 @@ public class TacticSheetScreenTable extends VisTable {
         add(TacticActionCard.of(save, club, menu, dirty, this::save, boardEdit().opposition())).left().colspan(2).growX()
                 .padBottom(UiTheme.space("xs")).row();
         add(libraryBar(t)).left().colspan(2).row();
-        if (modern() && save != null) { // TAC66-30: "Play like..." the famous sides of the date and country
-            add(playLike(t)).left().colspan(2).growX().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
-        }
         // TB-01 (D90): the eleven on a pitch in the shape being edited (read-only), above the controls
         add(CompetitionUi.dim(LanguageModLoader.getValue("tac_board_title"))).left().colspan(2).row();
         // TB-05: the gauges and the captain's comment right above the pitch, rebuilt after every board move
@@ -420,41 +417,6 @@ public class TacticSheetScreenTable extends VisTable {
         three.add(button(LEDGER, "ledger_open", "tip_ledger_open", this::openLedger));
         bar.add(UiFit.fit(three)).left();
         return bar;
-    }
-
-    /** TAC66-30: the id of the "Play like..." entry shown */
-    private String likeId;
-
-    private VisTable playLike(Tactic t) {
-        String country = country();
-        java.util.List<com.rndmodgames.futtoboru.engine.tactics.PlayLike.Entry> entries =
-                com.rndmodgames.futtoboru.engine.tactics.PlayLike.entries(
-                        com.rndmodgames.futtoboru.engine.tactics.AiLeanings.loadDefault(), today().toLocalDate(),
-                        country, id -> {
-                            for (Club c : save.getAllClubs()) {
-                                if (c != null && id.equals(c.getDataId())) {
-                                    return new com.rndmodgames.futtoboru.engine.tactics.PlayLike.ClubInfo(c.getName(),
-                                            c.getCountry() == null ? null : c.getCountry().getDataId());
-                                }
-                            }
-                            return null;
-                        });
-        return new PlayLikePanel(club, sheet(), t, catalogue, entries, likeId, season(), country, picked -> {
-            likeId = picked;
-            rebuild();
-        }, this::playLike);
-    }
-
-    /** TAC66-30: puts a famous side's shape, instructions and roles on the tactic being edited (still editable) */
-    void playLike(com.rndmodgames.futtoboru.engine.tactics.PlayLike.Entry entry) {
-        Tactic t = editing();
-        com.rndmodgames.futtoboru.engine.tactics.PlayLike.Applied done = com.rndmodgames.futtoboru.engine.tactics.PlayLike
-                .apply(t, entry.identity(), sheet(), com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(club),
-                        season(), country(), catalogue);
-        dirty = !t.equals(TacticLibrary.find(club, selectedId));
-        status = LanguageModLoader.format("tac_like_applied", PlayLikePanel.label(entry),
-                String.valueOf(done.steps() + (done.shape() ? 1 : 0)), String.valueOf(done.roleSlots().size()));
-        rebuild();
     }
 
     private VisTextButton button(String name, String labelKey, String tipKey, Runnable action) {
