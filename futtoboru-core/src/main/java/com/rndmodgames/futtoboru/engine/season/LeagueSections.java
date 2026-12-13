@@ -299,6 +299,32 @@ public final class LeagueSections {
         return null;
     }
 
+    /**
+     * REV-NAC67: the club's place and the table's size when the final order {@code ordered} (zones one after the other)
+     * belongs to an edition in sections: the place within its own section and the section's size; else the order's own.
+     */
+    public static int[] placeInSection(CompetitionEdition e, List<Long> ordered, Long clubId) {
+        int overall = ordered.indexOf(clubId) + 1;
+        if (e == null || clubId == null || e.getSections() == null || e.getSections().size() < 2 || overall <= 0) {
+            return new int[] { overall, ordered.size() };
+        }
+        for (CupSection s : e.getSections()) {
+            if (s.getClubIds().contains(clubId)) {
+                int place = 0;
+                for (Long id : ordered) {
+                    if (s.getClubIds().contains(id)) {
+                        place++;
+                    }
+                    if (clubId.equals(id)) {
+                        break;
+                    }
+                }
+                return new int[] { place, s.getClubIds().size() };
+            }
+        }
+        return new int[] { overall, ordered.size() };
+    }
+
     /** A section's printed name, else "Zone A", "Zone B" by its number. */
     public static String nameOf(CupSection s) {
         return s.getName() != null ? s.getName()
