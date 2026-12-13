@@ -46,7 +46,7 @@ public final class FamousFriendlies {
             day = day.plusDays(1);
         }
         for (int week = 0; week < WEEKS_LOOKED_AT; week++, day = day.plusDays(7)) {
-            if (ContractCalendar.isCloseSeason(day) || busy(club, day)) {
+            if (ContractCalendar.isCloseSeason(club, day) || busy(club, day)) {
                 continue;
             }
             Club best = null;

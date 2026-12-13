@@ -674,6 +674,19 @@ public class MatchSimulator {
         return (int) (capacity * (0.6 + draw * 0.3) * leagueFactor * groundFactor);
     }
 
+    /** REV3-09 (placeholder, D30): a friendly draws this share of the crowd a league match of the same pairing draws */
+    public static final double FRIENDLY_SHARE = 0.5;
+
+    /**
+     * REV3-09: the gate of a match of {@code type}: a friendly (any non-competitive match) draws {@link #FRIENDLY_SHARE}
+     * of the league gate of the same draw; no gate is ever above the ground's capacity.
+     */
+    public static int gateFor(int capacity, double draw, double leagueFactor, double groundFactor, Match match) {
+        double share = match != null && match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH
+                ? FRIENDLY_SHARE : 1.0;
+        return Math.max(0, Math.min(capacity, (int) (gateFor(capacity, draw, leagueFactor, groundFactor) * share)));
+    }
+
     /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
      * middle draw (75%); 0 when the ground has no capacity.
@@ -685,7 +698,7 @@ public class MatchSimulator {
         }
         return gateFor(ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
-                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match));
+                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match), match);
     }
 
     /**
@@ -699,7 +712,7 @@ public class MatchSimulator {
         if (ground != null && ground.getCapacity() != null) {
             return gateFor(ground.getCapacity(), gate.nextDouble(),
                     com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, p.match), // ALL-01e
-                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match)); // WEATHER-01
+                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match), p.match); // WEATHER-01
         }
         return 1000 + gate.nextInt(4000); // default attendance if no stadium data
     }

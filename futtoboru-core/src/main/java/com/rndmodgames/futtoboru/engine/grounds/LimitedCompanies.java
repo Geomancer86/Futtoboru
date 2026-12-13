@@ -135,7 +135,7 @@ public final class LimitedCompanies {
         if (isCompany(club)) {
             return "company_already";
         }
-        if (closeSeasonOnly && !GroundWorks.closeSeason(now)) {
+        if (closeSeasonOnly && !GroundWorks.closeSeason(club, now)) {
             return "company_season"; // proposed at the annual meeting, in the close season
         }
         LimitedCompany co = c.getCompany();
