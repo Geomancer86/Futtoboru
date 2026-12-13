@@ -179,6 +179,18 @@ class GroundAdvertsTest {
     }
 
     @Test
+    void theSeasonIsTheCalendarYearOnACalendarYearCareer() {
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useCalendarYear(java.time.Month.MARCH,
+                java.time.Month.NOVEMBER);
+        try {
+            assertEquals(1936, GroundAdverts.season(LocalDate.of(1936, 2, 1)));
+            assertEquals(1935, GroundAdverts.season(LocalDate.of(1935, 12, 31)));
+        } finally {
+            com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useEngland();
+        }
+    }
+
+    @Test
     void textIsDrawnAtTheBiggestWholeSizeThatFits() {
         int w = PixelFont.width("HARTWELL PALE ALE");
         assertEquals(0, GroundAdverts.fitScale(w, w - 3, 40), "too narrow: bare colour board");
