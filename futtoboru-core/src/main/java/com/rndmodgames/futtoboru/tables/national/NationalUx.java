@@ -84,4 +84,11 @@ public final class NationalUx {
         });
         return b;
     }
+
+    /** REV-NAT66: a competition's name from the data (never its raw id, "british-home-championship"); the id when unknown */
+    public static String competitionName(String id) {
+        com.rndmodgames.futtoboru.system.data.NationalData.Competition c = id == null ? null
+                : com.rndmodgames.futtoboru.engine.internationals.CallUps.national().competition(id);
+        return c == null || c.name() == null || c.name().isBlank() ? id : c.name();
+    }
 }

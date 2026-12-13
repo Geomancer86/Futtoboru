@@ -356,6 +356,13 @@ public class PersonDetailsScreenTable extends VisTable {
         Person p = d.person;
         VisTable card = Cards.card("pd_post");
         pair(card, "current_job", PersonDisplay.postName(p, owner, save));
+        if (!d.hasClub() && p == owner && save != null
+                && com.rndmodgames.futtoboru.engine.internationals.NationalJob.holds(save)) {
+            // REV-NAT66: his post is a national side, not "no club yet"
+            pair(card, "current_club", com.rndmodgames.futtoboru.engine.internationals.CallUps
+                    .countryName(com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(save)));
+            return card;
+        }
         if (!d.hasClub()) {
             pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
             Cards.paragraph(card, LanguageModLoader.getValue("pd_no_club_note"), paragraph()).colspan(2);

@@ -71,6 +71,7 @@
         "size": 11
       }
     ],
+    "quota": [1, 4, 4, 3],
     "amateurBonus": 0.05,
     "person": "Alf Ramsey",
     "matchFee": 60,

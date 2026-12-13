@@ -67,7 +67,7 @@ public final class AiLeanings {
             String trait) {
         public Row {
             settings = Collections.unmodifiableMap(new TreeMap<>(settings));
-            tags = List.copyOf(tags);
+            tags = List.copyOf(new java.util.LinkedHashSet<>(tags)); // REV-NAT66: "narrow, wingless" and "wingless" are one word once
             roles = List.copyOf(roles);
         }
 
