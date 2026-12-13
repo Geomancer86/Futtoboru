@@ -59,7 +59,11 @@ class ReferenceDataGuardTest {
                 // ARG65-07b: the AI Argentine pyramid's new affiliates (clubs the season's sourced edition lists that no league
                 // holds) join from the edition's participants: membership only, never matches or results (D17); it reads
                 // no results.json / "result" records (the READS guard above still covers this file)
-                "com/rndmodgames/futtoboru/engine/season/PyramidRollCall.java"));
+                "com/rndmodgames/futtoboru/engine/season/PyramidRollCall.java",
+                // ARG67-04: regional divisions read the edition's participants for names-only tables, route checks and
+                // the load-time join of a division no league holds yet: membership only, never matches or results (D17);
+                // a division whose league exists (the player's included) is skipped, never re-seeded from history
+                "com/rndmodgames/futtoboru/engine/season/RegionalLeagues.java"));
         assertTrue(hits.isEmpty(), "a season's real members, entries and AGM outcomes are start state of the start"
                 + " season (DatabaseLoader) or reference (history/), never read by play (D17, LOAD-02):\n"
                 + String.join("\n", hits));
