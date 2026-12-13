@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), REV65-R3 (fresh review of the 1965 England + 1967 Argentina careers from screen dumps: bugs and QoL as cards), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66`, `ws/REV65-R3`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
+| REV-NAT66 (review of a national-side career through the 1966 World Cup from screen dumps: bugs and QoL as cards), REV65-R3 (fresh review of the 1965 England + 1967 Argentina careers from screen dumps: bugs and QoL as cards), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66`, `ws/REV65-R3`, `ws/TAC66-27` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
