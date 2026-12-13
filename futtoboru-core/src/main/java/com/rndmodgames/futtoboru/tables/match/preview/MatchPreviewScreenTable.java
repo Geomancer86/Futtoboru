@@ -1521,6 +1521,8 @@ public class MatchPreviewScreenTable extends VisTable {
         card.add(PerceptionCard.verdict(word, MatchPreviewData.sideStars(view), figure, false)).left()
                 .padRight(UiTheme.space("md"));
         VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")
+                : "preview_place_unplayed".equals(MatchPreviewData.placeKey(place))
+                ? LanguageModLoader.format("preview_place_unplayed", place.league()) // REV88-06
                 : LanguageModLoader.format("preview_place", GameFormat.integer(place.position()),
                         GameFormat.integer(place.clubs()), place.league()));
         card.add(where).left();

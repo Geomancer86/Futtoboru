@@ -88,6 +88,39 @@ def names_only_clubs(season_rec: dict, comps: dict, root: Path, carried: dict) -
     return regional - other
 
 
+# FIX-ARG67R-C (REV88-02 rule): a club's history paragraph and hook show from the latest year the text mentions, so a
+# 1965/1967 career reads no later history. A season ("1989-90", "1923-26") counts from 30 June of its end year, a plain
+# year from 31 December; text with no year is always shown (1888-01-01). Hand-dated future text without a year:
+HAND_DATES = {"inverness-caledonian": "1994-12-31"}  # the hook's "one half of today's Caledonian Thistle"
+_YEAR_RE = re.compile(r"\b(1[89]\d\d|20\d\d)(?:[-/](\d{4}|\d{2}))?\b")
+
+
+def text_date(text: str) -> str:
+    """The date a piece of club history may first be shown: the latest year it mentions (see HAND_DATES above)."""
+    best = ""
+    for m in _YEAR_RE.finditer(text):
+        y, tail = int(m.group(1)), m.group(2)
+        d = f"{y:04d}-12-31"
+        if tail:
+            end = int(tail) if len(tail) == 4 else (y // 100) * 100 + int(tail)
+            if end < y:
+                end += 100
+            if end > y:
+                d = f"{end:04d}-06-30"
+        best = max(best, d)
+    return best or "1888-01-01"
+
+
+def date_history(rid: str, entry: dict) -> dict:
+    """A club entry with historyFrom (per paragraph) and hookFrom filled in where it has none."""
+    if not isinstance(entry, dict) or "history" not in entry or entry.get("historyFrom"):
+        return entry
+    out = dict(entry)
+    out["historyFrom"] = [text_date(p) for p in entry["history"]]
+    out["hookFrom"] = HAND_DATES.get(rid) or text_date(entry.get("hook", ""))
+    return out
+
+
 def _read(path: Path):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -1604,7 +1637,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for lang in langs:
         own = {}
         for kind in ("club", "person"):
-            entries = {r["id"]: texts[lang][kind][r["id"]] for r in added[kind]
+            entries = {r["id"]: (date_history(r["id"], texts[lang][kind][r["id"]]) if kind == "club"
+                                 else texts[lang][kind][r["id"]]) for r in added[kind]
                        if all(r["id"] in texts[x].get(kind, {}) for x in langs)}
             if entries:
                 own[kind] = entries

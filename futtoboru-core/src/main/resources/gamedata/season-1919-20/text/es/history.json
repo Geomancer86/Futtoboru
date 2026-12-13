@@ -6,6 +6,10 @@
         "El 1. FC Nürnberg se fundó el 4 de mayo de 1900 por 18 jóvenes que se reunieron en la taberna Burenhütte y querían jugar al fútbol en vez de al rugby. Su primer campo fue el Zabo, en el barrio de Zerzabelshof.",
         "No llegó a ninguna final del campeonato alemán antes de la guerra; su primer título nacional llegó en 1920."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/1._FC_N%C3%BCrnberg"
       ]
@@ -15,6 +19,10 @@
       "history": [
         "El Ayr United se formó en 1910 cuando el Ayr FC (fundado en 1879) y el Ayr Parkhouse (1886), ambos de la Segunda División, se fusionaron al terminar 1909-10. Heredó Somerset Park, donde el Ayr FC jugaba desde 1888, y la camiseta roja y dorada del Ayr con pantalones y medias azul marino; las franjas blancas y negras llegaron en 1914.",
         "El nuevo club, apodado The Honest Men por un verso del Tam o' Shanter de Burns, fue segundo de la Segunda División tras el Dumbarton en 1910-11 y la ganó en 1911-12 y 1912-13."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Ayr_United_F.C.",
@@ -28,15 +36,25 @@
         "Tras los disturbios del Boxing Day en Windsor Park en diciembre de 1948, en los que Jimmy Jones sufrió una pierna rota, el club dejó la liga: el último partido fue una victoria 4-3 sobre el Cliftonville el 21 de abril de 1949, y en mayo y junio hubo una gira de diez partidos por Estados Unidos y Canadá.",
         "No volvió a jugar ningún partido oficial; un amistoso contra el Celtic de Glasgow el 17 de mayo de 1952 se disputó con exjugadores como «Newry F.C.», y el último partido fue un homenaje en Coleraine el 24 de junio de 1960. Celtic Park pasó a ser un canódromo y se demolió en 1985."
       ],
+      "historyFrom": [
+        "1948-06-30",
+        "1949-12-31",
+        "1985-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
-      ]
+      ],
+      "hookFrom": "1949-12-31"
     },
     "cardiff-city": {
       "hook": "Un equipo invernal de un club de críquet que fue el primer club galés de la Liga de Fútbol.",
       "history": [
         "El Cardiff City nació en 1899 como Riverside AFC, formado en la casa de Cardiff del litógrafo Bartley Wilson para mantener unidos en invierno a los jugadores del Riverside Cricket Club. Jugó en Sophia Gardens y en la Cardiff & District League desde 1900, adoptó el nombre de Cardiff City en 1908 y, al hacerse profesional en 1910, inauguró Ninian Park el 1 de septiembre con un amistoso contra el Aston Villa.",
         "El jugador-entrenador Davy McDougall y, desde 1911, Fred Stewart llevaron al club por la Southern League: campeón de la Segunda División en 1912-13 y ganador de la Copa de Gales en 1912 y 1920. En 1920 fue el único club de la Southern League que solicitó el ingreso en la Football League y entró en la Segunda División; venció al Stockport County por 5-2 el 28 de agosto de 1920 y ascendió en 1920-21."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1921-06-30"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
@@ -48,6 +66,10 @@
       "history": [
         "El club nació en 1892 como la Nationale de Saint-Mandé, una sociedad de gimnasia y preparación militar. Su sección de fútbol, creada en 1896, disputó el campeonato de la USFSA de 1897 en el campo de Belle-Gabrielle, en el Bosque de Vincennes. Fue Football Club de Paris desde 1903 y Cercle athlétique de Paris desde 1905, tras fusionarse con la Union sportive du XIIe y el Paris Athlétic Club bajo la presidencia de Michel Fontaine; desde 1905 jugó en Charentonneau, en Maisons-Alfort.",
         "El CA Paris perdió las finales nacionales de 1906 (4-1 en Tourcoing, ante el Roubaix) y de 1909 (3-2 en Colombes, ante el Stade helvétique), y ganó la Coupe Dewar en 1908 y 1910. El 27 de agosto de 1910 abandonó la USFSA y cofundó la Ligue de football association con el Red Star, la Union sportive suisse de Paris y el Paris Star. Ganó el campeonato de la LFA en 1911 y 1913 y el Trophée de France en 1911 (1-0 a la Étoile des Deux Lacs) y 1913 (2-1 al VGA Médoc en Mérignac). Louis Mesnier y Joseph Verlet fueron algunos de sus internacionales."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris",
@@ -61,6 +83,10 @@
         "El Coventry City empezó como Singers FC el 13 de agosto de 1883, fundado por William Stanley y siete compañeros de la fábrica de bicicletas Singer en la taberna Lord Aylesford, en Hillfields. Se hizo profesional en 1892, adoptó el nombre de Coventry City en 1898 y se mudó en 1899 al nuevo Highfield Road.",
         "Se convirtió en sociedad anónima en julio de 1907 y fue elegido para la Primera División de la Southern League en 1908. En su segunda temporada llegó a cuartos de final de la FA Cup; la Football League lo admitió en 1919."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
         "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
@@ -71,6 +97,10 @@
       "history": [
         "El Croydon Common nació en 1897 como equipo parroquial aficionado, se hizo profesional en 1907 y entró en la Segunda División de la Southern League, donde fue tercero. En 1908 se trasladó a The Nest, en Selhurst.",
         "Ganó la Segunda División en 1908-09 con 10 victorias en 12 partidos y 67 goles a favor y 14 en contra, y subió, pero acabó 21.º de 22 en 1909-10 y bajó de inmediato. El club se disolvió en 1917 y no volvió tras la guerra."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Croydon_Common_F.C.",
@@ -83,6 +113,10 @@
         "El Darlington se formó en una reunión de julio de 1883 en el Grammar School, con el ingeniero Charles Craven como secretario, y jugaba en Feethams. Ganó la Durham Challenge Cup en 1885.",
         "Craven fue uno de los principales impulsores de la Northern League en 1889. El Darlington acabó quinto en las dos primeras temporadas y último en 1891-92."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Darlington_F.C.",
         "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
@@ -93,6 +127,10 @@
       "history": [
         "El Exeter City se formó en 1904 al fusionarse el Exeter United y el St Sidwell's United, y heredó el campo del primero, St James Park. Su primer partido oficial, el 10 de septiembre de 1904, fue una victoria 2-1 sobre la 110.ª Batería de Artillería Real ante 600 personas.",
         "En 1908 el club se hizo sociedad anónima, se profesionalizó del todo y fue elegido para la Southern League en lugar del Tottenham Hotspur, que subía a la Football League. El 3 de octubre de 1908 ganó 14-0 al Weymouth en la FA Cup, todavía su mayor victoria. En noviembre de 1910 cambió el verde y blanco por las rayas rojas y blancas."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Exeter_City_F.C.",
@@ -105,6 +143,10 @@
         "El Hamilton Academical se formó a finales de 1874 por el rector y los alumnos de la Hamilton Academy. Se mudó a Douglas Park, inaugurado el 30 de mayo de 1888 con un partido contra la Universidad de Glasgow, y entró en la Liga escocesa en noviembre de 1897 cuando dimitió el Renton.",
         "Ganó la Segunda División en 1903-04 y subió a Primera en 1906. En 1911 llegó a la final de la Copa de Escocia: empató 0-0 con el Celtic en Ibrox y perdió la repeticion 2-0."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C."
       ]
@@ -114,6 +156,10 @@
       "history": [
         "El Internazionale se fundó en Milán el 9 de marzo de 1908 por socios que dejaron el Milan porque querían aceptar jugadores extranjeros; Giorgio Muggiani dijo la noche fundacional que eran «hermanos del mundo». Giovanni Paramithiotti fue su primer presidente.",
         "En 1909-10 el Inter terminó igualado a 25 puntos con el Pro Vercelli y ganó el desempate por 10-3 en Vercelli el 24 de abril de 1910, después de que los piamonteses protestaran por la fecha y alinearan a niños. Virgilio Fossati fue el capitán y el primer jugador-entrenador, de 1909 a 1915."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Inter_Milan",
@@ -127,6 +173,10 @@
         "Le Havre Athletic Club nació en 1884 como Le Havre Athlétique, un club deportivo de residentes británicos que practicaban la «combination», mezcla de rugby y fútbol asociación; el fútbol propiamente dicho llegó en 1894. Los fundadores eligieron el azul cielo y el azul marino por Oxford y Cambridge. Durante mucho tiempo el club afirmó haber nacido en 1872, algo que su propia página de historia descarta hoy.",
         "En 1899 la USFSA abrió su campeonato a las provincias y el Havre, campeón de Normandía, fue el primer club ajeno a París en ganar el título, por incomparecencia: el partido contra el Club français nunca se jugó. En 1900 volvieron a enfrentarse en Courbevoie y el Havre ganó 1-0 sobre el campo. En 1901 perdió la final ante el Standard AC, por 6-1 en el partido de repetición jugado en Sanvic, cerca del Havre."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Le_Havre_AC",
         "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
@@ -138,16 +188,25 @@
         "Los London Caledonians, los Caleys, se formaron a mediados de la década de 1880 (1885 o 1886, según la página) para jugadores escoceses en Londres y jugaban en Caledonian Park, en Holloway, de blanco y negro. Eran el único club «exiliado» que quedaba en la capital tras el declive del United London Scottish hacia 1888.",
         "Socios fundadores de la Liga Isthmian en 1905, ganaron su primer título y cinco más (hasta 1924-25), la FA Amateur Cup de 1922-23 y cinco Copas Senior de Middlesex. Jugaron su última temporada de liga en 1938-39 y se disolvieron en 1939."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1939-06-30"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/London_Caledonians_F.C.",
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
-      ]
+      ],
+      "hookFrom": "1923-12-31"
     },
     "merthyr-town": {
       "hook": "Un club de Merthyr que subió de la Southern League a la Football League y volvió a caer.",
       "history": [
         "El Merthyr Town se fundó en 1908 y jugó siempre en Penydarren Park. Entró en la Segunda División de la Southern League en 1909, fue campeón de la Segunda División en 1912-13 (la página del club dice también tercero y ascendido) y jugó un año en Primera en 1912-13; descendió en 1913-14.",
         "Tras la guerra fue admitido en 1920 en la nueva Tercera División de la Football League pese a acabar penúltimo de la Southern League, y fue octavo en 1920-21. Los votos de 1930 lo echaron de la Liga, con el Thames en su lugar, y el club cerró en 1934 con deudas de 3.000 libras."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1934-12-31"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Merthyr_Town_F.C.",
@@ -159,6 +218,10 @@
       "history": [
         "El MTK se fundó el 16 de noviembre de 1888 como Magyar Testgyakorlók Köre por miembros de la clase media judía asimilada de Budapest, que querían promover lo que llamaban el hungarismo universal y el atletismo moderno. Entró en la liga nacional en 1903, ganó su primer título en 1904 e inauguró su propio campo de Hungária körút el 31 de marzo de 1912 con una victoria por 1-0 sobre el Ferencváros.",
         "De 1916-17 a 1924-25 ganó todos los campeonatos húngaros, nueve seguidos, y volvió a ganar en 1928-29 con el nombre de Hungária. En la Copa Mitropa el MTK perdió en 1927 una semifinal que había empatado por alinear a un jugador no autorizado, y en 1928 cayó en el desempate de cuartos ante el Rapid."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1929-06-30"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/MTK_Budapest_FC",
@@ -172,6 +235,10 @@
         "El Newport County se fundó en 1912 como Newport & Monmouthshire County Association Football Club, apodado The Ironsides por la fábrica Lysaght's Orb Works. Admitido en la Southern League en abril de 1912, jugó en Somerton Park desde el principio y fue décimo de la Segunda División en 1912-13.",
         "El club se reformó en 1919, cuando Somerton Park, a punto de venderse para viviendas, lo compró un comité de empleados de Lysaght's. Fue elegido por primera vez para la Football League en 1920 y acabó decimoquinto de la Tercera División en 1920-21."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1921-06-30"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
         "https://en.wikipedia.org/wiki/Somerton_Park"
@@ -182,6 +249,10 @@
       "history": [
         "El Rapid nació en 1897 como el Erster Wiener Arbeiter-Fußball-Club, un equipo de fútbol de trabajadores, y el 8 de enero de 1899 adoptó el nombre de Sportklub Rapid, a imitación del Rapide de Berlín. Sus primeros colores fueron el rojo y el azul; desde 1904 jugó de verde y blanco.",
         "En la Challenge Cup el joven club fue goleado por los Cricketers, 11-0 en 1899 y 5-0 en 1905. Cuando Austria abrió su primera liga nacional en 1911-12, el Rapid la ganó por un solo punto sobre el Wiener Sportclub, y en 1912-13 pasó toda la temporada invicto con 33 puntos en 18 partidos. En 1913-14 terminó igualado en puntos con el Wiener AF, pero perdió el título por victorias. Los delanteros Richard Kuthan y Edi Bauer, fichados en 1911, marcaron entre los dos más de 250 goles para el club."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/SK_Rapid_Wien",
@@ -196,6 +267,10 @@
         "El Southend United se fundó el 19 de mayo de 1906 en el hotel Blue Boar, en una reunión convocada por el dueño Oliver Trigg, con Bob Jack como jugador, entrenador y secretario. Alquiló por siete años Roots Hall Field, en Prittlewell, y fue elegido para la Segunda División de la Southern League.",
         "Ganó la Segunda División en 1906-07 y otra vez en 1907-08, y ascendió a Primera en 1908. Jack se marchó en 1910; la Football League los aceptó en 1920."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Southend_United_F.C.",
         "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League"
@@ -206,6 +281,10 @@
       "history": [
         "El SpVgg Fürth nació el 23 de septiembre de 1903 como sección de fútbol del Turnverein 1860 Fürth y fue un club independiente desde noviembre de 1906. En 1910 construyó el Sportpark Ronhof, entonces el mayor estadio de Alemania.",
         "Con el entrenador inglés William Townley ganó el campeonato del Sur y después el campeonato alemán, el 31 de mayo de 1914, al vencer 3-2 al VfB Leipzig en la prórroga, en Magdeburgo, con dos goles de Karl Franz y uno de Frigyes Weicz. Julius Hirsch era el capitán."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/SpVgg_Greuther_F%C3%BCrth",
@@ -218,6 +297,10 @@
         "El Swansea Town se fundó en 1912 como el primer club profesional de la ciudad, con el abogado John William Thorpe de presidente y el portero Walter Whittaker como primer jugador-entrenador. Entró en la Segunda División de la Southern League y jugó su primer partido de liga en el Vetch Field el 7 de septiembre de 1912, un empate 1-1 con el Cardiff City.",
         "En 1912-13 acabó tercero en la Southern League, ganó la Welsh League y, tras un partido de desempate, venció al Pontypridd en la Copa de Gales. Perdió la final de 1915 ante el Wrexham y, acabada la guerra, entró en la Tercera División de la Football League en 1920 (quinto en 1920-21). Fue Swansea Town hasta 1970."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1970-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
         "https://en.wikipedia.org/wiki/Vetch_Field"
@@ -229,9 +312,14 @@
         "El Workington A.F.C. actual data de 1921 y entró en la Football League en 1951 en lugar del New Brighton. Los Reds juegan en Borough Park desde 1937 y llegaron a la cuarta ronda de la FA Cup en 1933-34.",
         "El club dejó la Liga en 1977 tras acabar último, sustituido por el Wimbledon, y más tarde ganó la North West Counties Division One en 1998-99 y los play-offs de la Northern Premier League en 2004-05."
       ],
+      "historyFrom": [
+        "1951-12-31",
+        "2005-06-30"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Workington_A.F.C."
-      ]
+      ],
+      "hookFrom": "1977-12-31"
     }
   },
   "person": {

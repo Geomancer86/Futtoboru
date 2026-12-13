@@ -519,7 +519,7 @@ SPECS = {
     "club_name": {"name": ("str", True), "from": ("int", True), "to": ("int", False), "rename": ("bool", False), "sources": ("strs", True)},
     # text/<lang>/history.json: prose keyed by data id, per kind (the structured facts stay in the records)
     "history_club": {"hook": ("str", True), "history": ("strs", True), "seasons": ("seasontexts", False),
-                     "sources": ("strs", True)},
+                     "historyFrom": ("strs", False), "hookFrom": ("date", False), "sources": ("strs", True)},
     "history_person": {"bio": ("str", True), "sources": ("strs", True)},
     "ground": {"id": ("str", True), "name": ("str", True), "opened": ("int", False),
                "capacity": ("int", False), "value": ("num", False), "description": ("str", False),

@@ -6,6 +6,10 @@
         "Aberdare Athletic was founded in 1893 and played at the Athletic Ground. It was the Welsh League's first champion in 1904-05, lost the Welsh Cup finals of 1904 and 1905, and joined the Welsh Section of the Southern League in 1920-21, finishing second.",
         "Elected to the Football League Third Division South with 38 votes in 1921, it finished eighth in 1921-22. After merging with Aberaman Athletic in 1926 it came last in 1926-27 and lost the re-election vote to Torquay United after a 21-21 tie and a second ballot of 19-26. The club was dissolved in 1928."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1928-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
       ]
@@ -15,6 +19,10 @@
       "history": [
         "The club formed in the autumn of 1899 as Boscombe out of the older Boscombe St. John's Institute side. It played at Castlemain Avenue in Pokesdown and then at King's Park, and settled at Dean Court in 1910. It became Bournemouth & Boscombe Athletic in 1923, the year it was elected to the Third Division South, and AFC Bournemouth in 1971.",
         "Third Division champions in 1986-87, it rose through League Two in 2009-10 and League One in 2012-13, won the Championship in 2014-15 and reached the Premier League for the first time. It plays at Dean Court, capacity 12,357."
+      ],
+      "historyFrom": [
+        "1971-12-31",
+        "2015-06-30"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
@@ -26,6 +34,10 @@
         "Bologna Football Club was founded on 3 October 1909; the Austrian Emilio Arnstein organised it, the Swiss Louis Rauch was president and Carlo Sandoni its sponsor and general manager. It played its first match on 20 March 1910 and beat Virtus 9-1.",
         "It won the regional league and then spent four seasons in the Veneto-Emilia group, never finishing lower than fifth, before entering the Northern League."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Bologna_F.C._1909"
       ]
@@ -35,6 +47,10 @@
       "history": [
         "After the earlier Chesterfield Town club left the Football League in 1909, a council-formed club, Chesterfield Municipal, started in April 1919 and took the name Chesterfield in December 1920. It was a founder member of the Third Division North in 1921-22 and won that division in 1930-31 and 1935-36.",
         "Saltergate was the home from 1872 until 2010, when the club moved to a new stadium (now the SMH Group Stadium, capacity 10,600). Its best moment in the cup was the 1996-97 FA Cup semi-final, lost in a replay to Middlesbrough; it won League Two in 2010-11 and 2013-14 and the National League in 2023-24."
+      ],
+      "historyFrom": [
+        "1936-06-30",
+        "2024-06-30"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Chesterfield_F.C."
@@ -46,17 +62,26 @@
         "Ferencvárosi TC was founded on 3 May 1899 by citizens of Budapest's Ninth District, with Ferenc Springer among them, and plays in green and white; the nine stripes of the badge stand for the district. Its Üllői út ground was begun in the autumn of 1910 and opened on 12 February 1911 with a win over MTK, for about 40,000 spectators.",
         "Hungarian football became professional in 1926, and Ferencváros won the first three professional championships, 1925-26 to 1927-28, then again in 1931-32 and 1933-34. In 1928 it won the Mitropa Cup, beating Rapid Wien 7-1 at home and 3-5 away, 10-6 on aggregate; in 1935 it lost the final to Sparta Prague."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1935-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC",
         "https://en.wikipedia.org/wiki/1928_Mitropa_Cup",
         "https://en.wikipedia.org/wiki/1935_Mitropa_Cup"
-      ]
+      ],
+      "hookFrom": "1928-12-31"
     },
     "fk-austria-wien": {
       "hook": "Vienna's amateur club of 1911, born from the Cricketers and later renamed Austria Wien.",
       "history": [
         "The club traces its roots to Wiener Cricketer, founded in Vienna on 20 October 1910, and became the Wiener Amateur-SV in December 1910; the Wikipedia infobox gives 15 March 1911 as its founding date. It entered the new national league as SV Amateure and finished eighth in 1911-12, fourth in 1912-13 and fifth in 1913-14.",
         "It took the name Fußballklub Austria Wien on 28 November 1926."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/FK_Austria_Wien",
@@ -69,6 +94,10 @@
         "Grasshopper Club Zurich was founded on 1 September 1886 by the English student Tom E. Griffith. It was among the founding members of the Swiss football association in 1895 and won the first Swiss championship in 1897-98.",
         "In 1893 it became the first Swiss team to play in Germany."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich",
         "https://en.wikipedia.org/wiki/Swiss_Football_Association"
@@ -80,6 +109,10 @@
         "BFC Hertha 92 was formed in 1892 by four young men and named after a steamship on which one of them had taken a day trip with his father. It played on the Exer on the Schönhauser Allee in Prenzlauer Berg until 1904, then at the Schebera-Sportplatz in Gesundbrunnen.",
         "It won the first Berlin championship final in 1905 and entered the 1906 German championship. In 1920 it merged with Berliner Sport-Club to form Hertha BSC; the Stadion am Gesundbrunnen, \"Die Plumpe\", was built only in 1923."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Hertha_BSC"
       ]
@@ -89,6 +122,10 @@
       "history": [
         "Juventus began in late 1897 as Sport-Club Juventus, founded by students of Turin's Massimo d'Azeglio Lyceum, among them Eugenio and Enrico Canfari. The first meetings took place in the back room of the Canfari brothers' bicycle workshop at 42 Corso Re Umberto, and the name was renamed Foot-Ball Club Juventus in 1899.",
         "The first shirts were pink and black; from 1901-02 the club wore black and white stripes, taken from Notts County. Juventus played its first league match in 1900 and lost it 1-0 to Torinese. In 1904 Marco Ajmone-Marsan steadied the finances and the team moved to the Velodromo Umberto I, where it won its first championship in 1905. In 1906 president Alfred Dick left with several players and founded Torino."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Juventus_FC",
@@ -101,6 +138,10 @@
         "The club began in 1892 as the Football Club de Marseille, founded by René Dufaure de Montmirail as an omnisport club, and took the name Olympique de Marseille in 1899 (the infobox gives 31 August 1899). Rugby was its chief team sport at first, which gave it the motto 'Droit au but'. It joined the USFSA in 1898 and began football only in 1902.",
         "In 1904 it won the first Championnat du Littoral, the regional competition of Marseille and its suburbs, and reached the final rounds of the French championship. From 1904 it played at the Stade de l'Huveaune, which it owned and which held about 15,000. It won no national title before 1914; the first major one, the Coupe de France, came in 1924."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
         "https://fr.wikipedia.org/wiki/Stade_de_l%27Huveaune"
@@ -112,6 +153,10 @@
         "Rotherham County and Rotherham Town merged in 1925 to form Rotherham United, which was re-elected to the Football League under the new name days later. The page traces the roots to Thornhill FC of 1877. The club played at Millmoor until 2008, at the Don Valley Stadium in Sheffield until 2012 and since then at the New York Stadium, capacity 12,021.",
         "Rotherham won the Third Division North in 1950-51, the Third Division in 1980-81 and the Fourth Division in 1988-89, and were the first runners-up in the League Cup, in 1961. They won the Football League Trophy in 1995-96 and 2021-22, and reached the Championship in 2012-13 and 2014."
       ],
+      "historyFrom": [
+        "2012-12-31",
+        "2022-06-30"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
       ]
@@ -121,6 +166,10 @@
       "history": [
         "Sparta was founded on 16 November 1893 as Athletic Club Královské Vinohrady by a group of young men around the brothers Václav, Bohumil and Rudolf Rudl, and became AC Sparta in 1894. Early shirts were black with a large S, then black and white striped; in 1906 president Dr Petřík brought a set of red shirts from Woolwich Arsenal, and red has been the colour since.",
         "Sparta won the Bohemian part of the 1903-04 Challenge Cup (a 4-4 draw and a 4-0 replay against ČAFC), but the final tournament was never played, and it withdrew before the 1904-05 semi-final. Its forward Josef Bělka scored twice for Bohemia at Roubaix in 1911."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/AC_Sparta_Prague",

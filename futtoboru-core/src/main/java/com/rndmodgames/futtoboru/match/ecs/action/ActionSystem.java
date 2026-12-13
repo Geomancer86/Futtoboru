@@ -480,6 +480,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 // B-11 the aerial duel: won by reach at the meeting tick, not by who stands nearest: each metre of
                 // jump above the ball's height counts as aerialReachWeight metres nearer (body contact: ContactSystem)
                 d -= a.aerialReachWeight * Math.max(0, jumpTop(i) - ball.z);
+                d -= cmd.edgeM; // TAC66-27b: a corner set-up man attacking the ball (0 in open play)
             }
             int at = c++;
             while (at > 0 && candDist[at - 1] > d) {
@@ -576,7 +577,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             double dy = ball.y - b.y;
             double d = Math.sqrt(dx * dx + dy * dy);
             double top = a.headMaxZ + (jumpTop(j) - a.headMaxZ) * f + a.duelReachM;
-            if (d <= b.radius + a.headReachM * f + a.duelReachM && ball.z >= a.headMinZ - a.duelReachM
+            // TAC66-27b: a corner set-up man attacking the ball reaches further into the duel (0 in open play)
+            if (d <= b.radius + a.headReachM * f + a.duelReachM + Math.max(0, cmd.edgeM) && ball.z >= a.headMinZ - a.duelReachM
                     && ball.z <= top && d < bestD) {
                 best = j;
                 bestD = d;
@@ -593,6 +595,13 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private boolean outjumps(int j, int i, BallComponent ball) {
         double sj = duelScore(j, ball);
         double si = duelScore(i, ball);
+        // TAC66-27b: a man running in from a planned run takes a zonal man's set jump at the rim of his zone (none in
+        // open play)
+        if (command[i].edgeZone && command[j].runIn || command[j].edgeZone && command[i].runIn) {
+            double t = command[i].edgeZone ? setUpEdge(i) : -setUpEdge(j);
+            si = Math.max(0.1 * a.duelBase, si - t);
+            sj = Math.max(0.1 * a.duelBase, sj + t);
+        }
         return duel.nextDouble() * (si + sj) < sj;
     }
 
@@ -610,8 +619,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         double gap = Math.max(0, Math.sqrt(dx * dx + dy * dy) - b.radius);
         double v = a.duelBase + a.duelJumpW * sk.jumping + a.duelHeadingW * sk.heading * pp.rules.headingReadiness()
                 + a.duelStrengthW * athlete[i].strength01 + a.duelCourageW * sk.courage
-                + a.aerialReachWeight * (Math.max(0, jumpTop(i) - ball.z) - gap);
+                + a.aerialReachWeight * (Math.max(0, jumpTop(i) - ball.z) - gap)
+                + (a.aerialReachWeight + a.setUpDuelW) * command[i].edgeM; // TAC66-27b: 0 in open play
         return Math.max(0.1 * a.duelBase, v);
+    }
+
+    /** TAC66-27b: the duel score a set-up man's edge gives him. */
+    private double setUpEdge(int i) {
+        return (a.aerialReachWeight + a.setUpDuelW) * command[i].edgeM;
     }
 
     /** Horizontal distance to the ball if player {@code i} can do {@code intent} now, else NOT_IN_REACH or ILLEGAL. */
@@ -660,7 +675,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                     return NOT_IN_REACH;
                 }
                 double top = a.headMaxZ + (jumpTop(i) - a.headMaxZ) * f;
-                return d <= b.radius + a.headReachM * f && ball.z >= a.headMinZ && ball.z <= top ? d : NOT_IN_REACH;
+                // TAC66-27b: a corner set-up man attacking the ball meets it further out (0 in open play)
+                return d <= b.radius + a.headReachM * f + Math.max(0, command[i].edgeM) && ball.z >= a.headMinZ && ball.z <= top
+                        ? d : NOT_IN_REACH;
             case TACKLE: // B-04: only while lunging, with the longer foot
                 if (poss.held || b.lungeTicks <= 0) {
                     return NOT_IN_REACH;

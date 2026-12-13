@@ -16,8 +16,14 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class StartClubWords {
 
-    /** the band cuts of the share (0-100) of the other clubs a club beats */
+    /** the band cuts of the share (0-100) of the other clubs a club beats (kept for the stature words) */
     static final double[] CUTS = { 20, 40, 60, 80 };
+    /**
+     * FIX-ARG67R-C: the cuts of a figure against the largest one among the peers: halving steps, so a 100,000 ground
+     * is great, 50,000 large, 25,000 fair, 12,000 small and below that modest. A league full of big clubs no longer
+     * reads "great" for all of them (the rank among the peers saturated), a figure scale follows the data.
+     */
+    static final double[] SCALE = { 1.0 / 16, 1.0 / 8, 1.0 / 4, 1.0 / 2 };
 
     /** the four judgements as bands 1..5 */
     public record Card(int standing, int ground, int money, int expects) {
@@ -53,9 +59,9 @@ public final class StartClubWords {
     /** @return the card of {@code club} among {@code peers} (the clubs the list offers, the club included) */
     public static Card of(Club club, List<Club> peers) {
         int ground = band(club, peers, StartClubWords::capacity);
-        int fans = band(club, peers, ClubStature::fanTier);
-        int standing = club.getStature() != null ? ClubStature.of(club) : (ground + fans + 1) / 2;
         int money = band(club, peers, c -> BookMoney.balancePounds(c).doubleValue());
+        // the fans' regard is the same tier for most clubs of a start, so it cannot tell them apart: ground and money do
+        int standing = club.getStature() != null ? ClubStature.of(club) : (ground + money + 1) / 2;
         if (BookMoney.balancePounds(club).signum() < 0) {
             money = 1; // in the red is the lowest word whatever the others hold
         }
@@ -66,19 +72,27 @@ public final class StartClubWords {
         return c.getStadium() != null && c.getStadium().getCapacity() != null ? c.getStadium().getCapacity() : 0;
     }
 
-    /** the band of the club's value among the peers: the share of the others it beats (ties count half) */
+    /** the band of the club's value against the largest value among the peers (halving steps, {@link #SCALE}) */
     static int band(Club club, List<Club> peers, ToDoubleFunction<Club> value) {
-        double mine = value.applyAsDouble(club);
-        double beaten = 0;
+        double top = 0;
         int others = 0;
         for (Club other : peers) {
-            if (other == null || other == club) {
-                continue;
+            if (other != null) {
+                top = Math.max(top, value.applyAsDouble(other));
+                others += other == club ? 0 : 1;
             }
-            others++;
-            double v = value.applyAsDouble(other);
-            beaten += mine > v ? 1 : mine == v ? 0.5 : 0;
         }
-        return others == 0 ? 3 : PerceptionStars.band(100.0 * beaten / others, CUTS);
+        double mine = value.applyAsDouble(club);
+        if (others == 0 || top <= 0) {
+            return 3;
+        }
+        double share = Math.max(0, mine) / top;
+        int band = 1;
+        for (double cut : SCALE) {
+            if (share >= cut) {
+                band++;
+            }
+        }
+        return band;
     }
 }

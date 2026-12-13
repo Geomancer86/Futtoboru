@@ -3,8 +3,9 @@
   "name": "1967 (Argentina)",
   "description": "The 1967 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
   "start": "1967-01-01T04:00:00",
+  "startAt": "opening",
   "sources": [
-    "https://www.rsssf.org/tablesc/chile67.html"
+    "https://www.rsssf.org/tablesa/arg67.html"
   ],
   "countries": [
     "argentina"

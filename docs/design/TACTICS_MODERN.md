@@ -301,7 +301,7 @@ Build order; each under 45 min; Sonnet default, Opus for engine cards.
 A headless tool, not a game screen. It answers: what is the best tactic for this club in this season, and is any tactic
 dominant enough to be a balance bug (D31).
 
-**Harness.** A test-scoped main (`futtoboru-core/src/test/java/.../lab/TacticsLab`) plus a thin launcher in `tools/`.
+**Harness.** Test code (`futtoboru-core/src/test/java/.../lab/TacticsLab`), entered by `TacticsLabJob` (see "How to run").
 Fully seeded and deterministic: same seed, club, season and catalogue give the same output byte for byte (the
 determinism guards cover it). It never touches a save and never uses results history to decide a match (D17).
 
@@ -340,3 +340,20 @@ Until then the output is labelled `uncalibrated`.
 | Card | What | Model | Depends |
 |---|---|---|---|
 | TAC-LAB-01 | Harness: seeded candidate generator, league runner (instant and ECS), ranking with noise band, `TacticFiles` output plus readme, `dominant.txt`, Jenkins job and parameters, one smoke test (one club, one season, same seed twice = same bytes). Split into harness, then Jenkins job and report, if over 45 min | Sonnet (engine runner glue: Opus) | TAC66-12, 20, 22 |
+
+**How to run** (TAC-LAB-01/01a). The harness is test code in `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/lab/`
+(`TacticsLab`, `TacticCandidates`; entry `TacticsLabJob`, skipped unless `lab.out` is set). Jenkins job "Futtoboru Tactics
+Lab" (`Jenkinsfile.tacticslab`, `BUILD_NODE=TOSHIBA`) passes the parameters; by hand on a Jenkins node only:
+
+    mvnw -B -ntp test -pl futtoboru-core -Dtest=TacticsLabJob -Dsurefire.failIfNoSpecifiedTests=false
+      -Dlab.out=tactics -Dlab.season=1965-66 -Dlab.club=Everton -Dlab.clubs=ALL -Dlab.field=8
+      -Dlab.candidates=24 -Dlab.rounds=10 -Dlab.engine=instant -Dlab.seed=86 "-DargLine=-Xmx4g"
+
+`lab.season`: a season id or a date (the latest season starting on or before it); `lab.club`: the club by name (blank: the
+first with players); `lab.clubs`: the field by name, comma list (`ALL`: the first `lab.field`); `lab.rounds`: seeded rounds
+(each plays the field home and away; round r uses the same seeds for every tactic, so differences are paired);
+`lab.engine`: `instant`, `ecs` or `both`. Output in `lab.out`: the best tactic per style as `*.tactic.json` plus
+`.readme.txt`, `summary.csv` (mean points, spread, paired delta and band against the club's own AI tactic) and
+`dominant.txt` (a tactic out-pointing every field side beyond the band: a balance bug, D31). A run is `uncalibrated`
+unless the baseline's goals, home and draw shares sit in the CAL-66 band (`src/test/resources/cal66/bands.json`).
+The smoke test (`TacticsLabSmokeTest`, slow) runs one club, one tiny 1888-89 run twice and compares the bytes.

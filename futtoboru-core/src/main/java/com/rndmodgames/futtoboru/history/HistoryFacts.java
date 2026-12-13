@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.history;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
@@ -94,8 +95,16 @@ public final class HistoryFacts {
         }
     }
 
-    /** @return the history of a club by data id (never null) */
+    /** @return the history of a club by data id (never null), all of it, whatever the date */
     public ClubHistory club(String clubDataId) {
+        return club(clubDataId, null);
+    }
+
+    /**
+     * REV88-02: the history of a club as it stood on a game date: a paragraph, the hook, a season narrative (over at
+     * 30 June of its end year), a nickname or a name shows only once its date has passed. A null date shows all.
+     */
+    public ClubHistory club(String clubDataId, LocalDate asOf) {
         DataRecord rec = data == null || clubDataId == null ? null : data.get(GameData.CLUB, clubDataId);
         if (rec == null) {
             return new ClubHistory(null, null, Collections.<String>emptyList(), Collections.<String, String>emptyMap(),
@@ -110,10 +119,50 @@ public final class HistoryFacts {
                 rivals.add(canonical);
             }
         }
-        return new ClubHistory(rec.str("origin"), t == null ? null : t.getHook(),
-                t == null ? Collections.<String>emptyList() : t.getHistory(),
-                t == null ? Collections.<String, String>emptyMap() : t.getSeasons(),
-                data.nicknames(rec), rivals, data.nameHistory(rec));
+        List<String> paragraphs = new ArrayList<>();
+        Map<String, String> seasons = new java.util.LinkedHashMap<>();
+        String hook = t == null ? null : t.getHook();
+        if (t != null) {
+            for (int i = 0; i < t.getHistory().size(); i++) {
+                if (reached(asOf, t.historyFrom(i))) {
+                    paragraphs.add(t.getHistory().get(i));
+                }
+            }
+            for (Map.Entry<String, String> s : t.getSeasons().entrySet()) {
+                if (reached(asOf, seasonEnd(s.getKey()))) {
+                    seasons.put(s.getKey(), s.getValue());
+                }
+            }
+            if (!reached(asOf, t.getHookFrom())) {
+                hook = null;
+            }
+        }
+        int year = asOf == null ? 0 : asOf.getYear();
+        return new ClubHistory(rec.str("origin"), hook, paragraphs, seasons,
+                started(data.nicknames(rec), year), rivals, started(data.nameHistory(rec), year));
+    }
+
+    private static boolean reached(LocalDate asOf, LocalDate from) {
+        return asOf == null || from == null || !asOf.isBefore(from);
+    }
+
+    /** @return 30 June of a season id's end year ({@code 1888-89} gives 1889-06-30), null when it does not parse */
+    static LocalDate seasonEnd(String season) {
+        try {
+            return LocalDate.of(Integer.parseInt(season.substring(0, 4)) + 1, 6, 30);
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
+    private static List<HistoryName> started(List<HistoryName> names, int year) {
+        List<HistoryName> out = new ArrayList<>();
+        for (HistoryName n : names) {
+            if (year == 0 || n.getFrom() == 0 || n.getFrom() <= year) {
+                out.add(n);
+            }
+        }
+        return out;
     }
 
     /** @return the history of a person by data id (never null); {@code clubDataId} picks the squad for the fan tier */

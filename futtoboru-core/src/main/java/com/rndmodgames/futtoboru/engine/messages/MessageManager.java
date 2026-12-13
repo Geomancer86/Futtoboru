@@ -760,6 +760,13 @@ public class MessageManager {
             content.append(LanguageModLoader.format("msg_match_guarantee", awayClub.getName(),
                     Money.format(match.getGuarantee())));
             content.append("\n");
+            // FIX-REV88-B (REV88-04): a guarantee above the gross is the home club's loss, paid from its own funds
+            java.math.BigDecimal gross = match.getMatchRevenue() != null ? match.getMatchRevenue() : java.math.BigDecimal.ZERO;
+            if (match.getGuarantee().compareTo(gross) > 0) {
+                content.append(LanguageModLoader.format("msg_match_guarantee_loss", homeClub.getName(),
+                        Money.format(match.getGuarantee().subtract(gross))));
+                content.append("\n");
+            }
         }
 
         // Match type

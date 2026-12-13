@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.system.data;
 
+import java.time.LocalDate;
 import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -16,8 +17,17 @@ public final class HistoryText {
     private final Map<String, String> seasons;
     private final String bio;
     private final List<String> sources;
+    private final List<LocalDate> historyFrom;
+    private final LocalDate hookFrom;
 
     HistoryText(String hook, List<String> history, Map<String, String> seasons, String bio, List<String> sources) {
+        this(hook, history, seasons, bio, sources, Collections.<LocalDate>emptyList(), null);
+    }
+
+    HistoryText(String hook, List<String> history, Map<String, String> seasons, String bio, List<String> sources,
+            List<LocalDate> historyFrom, LocalDate hookFrom) {
+        this.historyFrom = Collections.unmodifiableList(historyFrom);
+        this.hookFrom = hookFrom;
         this.hook = hook;
         this.history = Collections.unmodifiableList(history);
         this.seasons = Collections.unmodifiableMap(new LinkedHashMap<>(seasons));
@@ -33,6 +43,16 @@ public final class HistoryText {
     /** @return the paragraphs of a club's history (empty for a person) */
     public List<String> getHistory() {
         return history;
+    }
+
+    /** @return REV88-02: the date a paragraph may first be shown (parallel to {@link #getHistory()}), null = always */
+    public LocalDate historyFrom(int index) {
+        return index >= 0 && index < historyFrom.size() ? historyFrom.get(index) : null;
+    }
+
+    /** @return REV88-02: the date the hook may first be shown, null = always */
+    public LocalDate getHookFrom() {
+        return hookFrom;
     }
 
     /** @return the narrative of a club's season ({@code 1888-89}), or null when there is none */

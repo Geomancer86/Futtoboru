@@ -292,11 +292,6 @@ public final class AiModern {
     /** TAC66-27 (placeholder D30): the chance an AI club leaves a set-piece setting to the taker or as usual. */
     static final double SET_PIECE_PLAIN = 0.25;
     /**
-     * TAC66-27: the same for the corner set-up: 1 (always as usual) until the zonal and man-for-man set-ups are tuned
-     * to let in fewer shots than as usual (their steps are gated off meanwhile).
-     */
-    static final double SET_UP_PLAIN = 1.0;
-    /**
      * TAC66-27: the corner routines an AI club weighs and the men's skills each wants of its best man (the catalogue's
      * step ids of {@code corners}): the near-post flick wants a header, the far post a header who jumps, the edge of
      * the box a shot, the short corner a passer who dribbles.
@@ -348,7 +343,7 @@ public final class AiModern {
             }
         }
         if (open(catalogue, played, "cornerDefence")
-                && draw(club, season, "cornerDefence") >= SET_UP_PLAIN) {
+                && draw(club, season, "cornerDefence") >= SET_PIECE_PLAIN) {
             double marking = 0;
             double heading = 0;
             for (Player p : men) {

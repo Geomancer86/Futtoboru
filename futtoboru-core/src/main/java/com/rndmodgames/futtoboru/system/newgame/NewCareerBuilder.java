@@ -561,6 +561,72 @@ public final class NewCareerBuilder {
                         nameOf(road.target()), road.way()) + road.tail();
     }
 
+    /**
+     * FIX-ARG67R-C (ARG67R-08): for the club card, whether a club outside a split year's top league is itself an
+     * entrant of the qualifier the rows of the year print by name ("Entrant of the Torneo Regional 1967."), or not, and
+     * then the places its region held ("In 1967 the two Cordoba places ... went to Racing and Instituto. Talleres is
+     * not among them."). Null for a split league's own club, or when no row prints entrants. No competition id or year
+     * is named here: the rows and their history lines decide.
+     */
+    public String entrantLine(Club club, int year) {
+        if (club == null || club.getDataId() == null || club.getId() == null || club.getCountry() == null) {
+            return null;
+        }
+        List<Competition> owns = new ArrayList<>();
+        for (Competition c : competitionsOf(Collections.singletonList(club.getCountry()))) {
+            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && participants(c).contains(club.getId())) {
+                if (ForeignLeagues.split(c.getDataId(), year) != null) {
+                    return null;
+                }
+                owns.add(c);
+            }
+        }
+        for (Qualification.Rule r : Qualification.rulesAt(year)) {
+            if (!r.closed() || r.to() == null) {
+                continue;
+            }
+            boolean printed = false;
+            for (Qualification.Edge e : r.edges()) {
+                if (Qualification.INVITATION.equals(e.source()) && e.stage() != null && e.clubs() != null) {
+                    printed = true;
+                    if (e.clubs().contains(club.getDataId())) {
+                        return LanguageModLoader.format("fix_arg67rc_entrant", nameOf(r.to()), year);
+                    }
+                }
+            }
+            if (!printed) {
+                continue;
+            }
+            if (!owns.isEmpty() && owns.stream().noneMatch(NewCareerBuilder::isRegional)) {
+                return null; // a club of a national or metropolitan league has another road than this qualifier
+            }
+            for (Qualification.Edge e : r.edges()) { // the places of the club's own region, when a row tells them
+                if (e.story() == null || e.storyClubs() == null) {
+                    continue;
+                }
+                for (String told : e.storyClubs()) {
+                    if (sameLeague(told, owns)) {
+                        return LanguageModLoader.format("fix_arg67rc_region", LanguageModLoader.format(e.story()),
+                                club.getName());
+                    }
+                }
+            }
+            return LanguageModLoader.format("fix_arg67rc_not_entrant", club.getName(), nameOf(r.to()), year);
+        }
+        return null;
+    }
+
+    /** true when the club of this data id plays in one of these leagues */
+    private boolean sameLeague(String clubDataId, List<Competition> leagues) {
+        Club other = database().getClubByDataId(clubDataId);
+        for (Competition c : leagues) {
+            if (other != null && other.getId() != null && participants(c).contains(other.getId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** ARG67-09: true when the league belongs to a regional body's pyramid (kind regional in the data) */
     private static boolean isRegional(Competition league) {
         String pyramid = com.rndmodgames.futtoboru.engine.season.Pyramids.ofDivision(league.getDataId());
@@ -1366,6 +1432,8 @@ public final class NewCareerBuilder {
         if (app.getScriptsManager() != null) {
             app.getScriptsManager().checkGameScripts();
         }
+        // FIX-REV3-MONEY (REV3-08): a pack's wage bill scaled to a small league's few home games, before the bands
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitSmallLeagues(currentGame);
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // GP-09a: every club's chairman and AI manager get their trait (named draws)

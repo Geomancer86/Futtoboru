@@ -59,7 +59,11 @@ public final class PackBooks {
             if (club.getCommittee() != null) {
                 setStart(club.getCommittee(), r.balance());
             }
-            scaleWages(club, r.wageBill(), plainBand(game, club));
+            // FIX-REV3-MONEY (REV3-08): a bill drawn up for a full league year, at a small league's share of it
+            double share = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.seasonShare(game, club);
+            scaleWages(club, r.wageBill() == null || share >= 1.0 ? r.wageBill()
+                    : r.wageBill().multiply(BigDecimal.valueOf(share)).setScale(0, RoundingMode.HALF_UP),
+                    plainBand(game, club));
             if (r.socios() > 0) {
                 ClubMembership m = club.getMembership() != null ? club.getMembership() : new ClubMembership();
                 m.setSocios(r.socios());

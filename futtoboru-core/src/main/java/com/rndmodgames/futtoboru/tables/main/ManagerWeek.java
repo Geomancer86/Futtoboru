@@ -111,7 +111,7 @@ public final class ManagerWeek {
         if (board != null && board.getOpenAsk() != null) {
             String by = board.getAskReplyBy() != null
                     ? com.rndmodgames.localization.GameFormat.mediumDate(board.getAskReplyBy()) : "?";
-            out.add(new Line("chairman", LanguageModLoader.format("gp09b_week_ask", club.getName(), by), GameScreenId.INBOX,
+            out.add(new Line("chairman", LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, club, "gp09b_week_ask"), club.getName(), by), GameScreenId.INBOX,
                     board.getAskReplyBy() != null && !board.getAskReplyBy().isAfter(today)));
         }
         return out;
