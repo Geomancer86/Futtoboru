@@ -101,7 +101,7 @@ public final class InjuryManager {
                     i.setDaysOut(Treatments.recordDays(t));
                 }
             }
-            lines.add(line(p, i, days, day));
+            lines.add(line(p, i, days, day, replaced(match, club, p, kind)));
         }
         if (messages != null && human && !lines.isEmpty()) {
             Message letter = injuryLetter(game, match, club, lines, day);
@@ -117,9 +117,23 @@ public final class InjuryManager {
         }
     }
 
-    private static String line(Player p, MatchInjury i, int days, LocalDateTime day) {
+    /** FIX-MATCHREV: true when a substitute came on for this passenger (he did not play on to the whistle) */
+    static boolean replaced(Match match, Club club, Player p, InjuryKind kind) {
+        if (kind != InjuryKind.PASSENGER || match == null || club == null || p == null || p.getId() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.Substitution s : match.getSubstitutions()) {
+            if (s != null && club.getId().equals(s.getClubId()) && p.getId().equals(s.getOffId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static String line(Player p, MatchInjury i, int days, LocalDateTime day, boolean replaced) {
         String name = nameOf(p);
-        String kind = LanguageModLoader.getValue(i.getKindEnum().labelKey());
+        String kind = LanguageModLoader.getValue(replaced ? "injury_kind_passenger_replaced"
+                : i.getKindEnum().labelKey());
         if (days <= 0) {
             return LanguageModLoader.format("msg_injury_line_fit", LetterTokens.player(p, name), kind, i.getMinute());
         }

@@ -51,14 +51,20 @@ public final class OfficialsCard {
         Club home = save.getClubById(match.getHomeClubId());
         Club away = save.getClubById(match.getAwayClubId());
         addRow(card, LanguageModLoader.getValue("official_referee"), crew.referee(), mine, seen, season);
-        addRow(card, umpireLabel(home, crew.linesmen()), crew.homeUmpire(), mine, seen, season);
-        addRow(card, umpireLabel(away, crew.linesmen()), crew.awayUmpire(), mine, seen, season);
+        addRow(card, umpireLabel(home, crew, 1), crew.homeUmpire(), mine, seen, season);
+        addRow(card, umpireLabel(away, crew, 2), crew.awayUmpire(), mine, seen, season);
         return card;
     }
 
     /** "Preston North End's umpire" */
     public static String umpireLabel(Club club) {
         return umpireLabel(club, false);
+    }
+
+    /** FIX-MATCHREV: as below, or "First linesman" / "Second linesman" when the crew's linesmen are neutral (1965) */
+    public static String umpireLabel(Club club, MatchOfficials.Crew crew, int which) {
+        return crew.neutral() ? LanguageModLoader.getValue(which == 1 ? "official_linesman_neutral_1" : "official_linesman_neutral_2")
+                : umpireLabel(club, crew.linesmen());
     }
 
     /** "Preston North End's umpire", or "Preston North End's linesman" from 1891-92 (ERA-1891-VIEW) */

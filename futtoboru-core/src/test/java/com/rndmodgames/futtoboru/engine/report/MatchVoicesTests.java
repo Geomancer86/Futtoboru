@@ -7,9 +7,6 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -39,11 +36,7 @@ class MatchVoicesTests {
     @BeforeAll
     static void loadBundles() throws IOException {
         for (String name : BUNDLES) {
-            Properties p = new Properties();
-            try (InputStream in = MatchVoicesTests.class.getResourceAsStream("/mods/language/" + name + ".properties")) {
-                assertNotNull(in, name);
-                p.load(new InputStreamReader(in, StandardCharsets.UTF_8));
-            }
+            Properties p = com.rndmodgames.localization.BundleFragments.builtIn(name.substring("BaseBundle_".length())); // fragments count (FIX-MATCHREV)
             bundles.put(name, p);
         }
     }
