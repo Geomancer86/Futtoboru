@@ -195,7 +195,7 @@ class Argentina1965BooksTests extends BaseTest {
         assertNotNull(dues, "the 1st of February books the socios' dues");
         assertEquals(LocalDate.of(1965, 2, 1), dues.getDay().toLocalDate());
         int band = MemberClubs.duesBand(boca);
-        BigDecimal expected = BigDecimal.valueOf(100 * MemberClubs.DUES_BAND_SHARES[band])
+        BigDecimal expected = BigDecimal.valueOf(25 * MemberClubs.DUES_BAND_SHARES[band])
                 .multiply(BigDecimal.valueOf(dues.getSocios())).setScale(2, RoundingMode.HALF_UP);
         assertEquals(0, expected.compareTo(dues.getAmount()), "socios x the band's due in m$n: " + dues.getAmount());
         BigDecimal paid = BigDecimal.ZERO;
@@ -257,7 +257,7 @@ class Argentina1965BooksTests extends BaseTest {
         assertEquals(0, ar93.duesTop(), "1891/1893 dues stay in 1888 pence at the price level");
         assertEquals(24, ar93.duesPence());
         assertEquals(0, MemberClubs.row("argentina", LocalDate.of(1960, 1, 1)).duesTop());
-        assertEquals(100, MemberClubs.row("argentina", LocalDate.of(1965, 1, 1)).duesTop());
+        assertEquals(25, MemberClubs.row("argentina", LocalDate.of(1965, 1, 1)).duesTop());
         assertTrue(MemberClubs.row("england", LocalDate.of(1965, 8, 1)) == null, "England has no member row");
     }
 }

@@ -108,7 +108,7 @@
   },
   {
     "id": "argentinos-del-norte-salta-1965",
-    "name": "Argentinos del Norte",
+    "name": "Argentinos del Norte (Salta)",
     "country": "argentina",
     "origin": "other",
     "sources": [
@@ -118,7 +118,7 @@
   },
   {
     "id": "argentinos-del-norte-tucuman",
-    "name": "Argentinos del Norte",
+    "name": "Argentinos del Norte (Tucumán)",
     "country": "argentina",
     "origin": "other",
     "sources": [
@@ -2225,7 +2225,7 @@
   },
   {
     "id": "racing-cordoba-1965",
-    "name": "Racing",
+    "name": "Racing (Córdoba)",
     "country": "argentina",
     "origin": "other",
     "sources": [
@@ -2333,7 +2333,7 @@
   },
   {
     "id": "rosario-puerto-belgrano-punta-alta",
-    "name": "Rosario Puerto Belgrano",
+    "name": "Rosario Puerto Belgrano (Punta Alta)",
     "country": "argentina",
     "origin": "other",
     "sources": [
@@ -2382,7 +2382,7 @@
   },
   {
     "id": "san-lorenzo-mar-del-plata-1965",
-    "name": "San Lorenzo",
+    "name": "San Lorenzo (Mar del Plata)",
     "country": "argentina",
     "origin": "other",
     "sources": [

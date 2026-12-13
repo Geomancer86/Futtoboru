@@ -288,7 +288,8 @@ public class ClubStaffManager {
         }
         Person person = new Person();
         int nameYear = (currentGame.getGameDate() != null ? currentGame.getGameDate().getYear() : 1888) - 40;
-        String[] name = NameGenerator.generateForCountry(country, nameYear, rng); // FIX-ARGREV-01: the club's own pool
+        String[] name = NameGenerator.generateInWorld(country, nameYear, rng, currentGame.getAllPersons(),
+                profession.getId(), null); // FIX-ARGREV-01: the club's own pool; NAC67-07: unique in the world
         person.setName(name[0]);
         person.setLastname(name[1]);
         person.setCountry(country);

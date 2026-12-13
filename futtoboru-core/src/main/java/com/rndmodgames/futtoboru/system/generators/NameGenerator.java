@@ -147,6 +147,42 @@ public class NameGenerator {
 
     static final int MAX_DISTINCT = 24;
 
+    /**
+     * NAC67-07: a name for a man made for a post, unique in the world: never the full name of anyone already in
+     * {@code everyone} (a sourced man's name included), never the surname of a man of the same profession (so a
+     * generated "Juan Zubeldia" does not stand beside the real coach), and distinct from {@code taken} as in
+     * {@link #generateDistinct}. The draw is kept as is when it is free; else redrawn from named forks of {@code rng}.
+     */
+    public static String [] generateInWorld(Country country, int birthYear, RandomSource rng,
+            java.util.Collection<com.rndmodgames.futtoboru.data.Person> everyone, Long professionId,
+            java.util.Collection<String[]> taken) {
+        java.util.Set<String> full = new java.util.HashSet<>();
+        java.util.Set<String> sameTradeSurnames = new java.util.HashSet<>();
+        if (everyone != null) {
+            for (com.rndmodgames.futtoboru.data.Person p : everyone) {
+                if (p == null || p.getLastname() == null) {
+                    continue;
+                }
+                full.add(fullKey(p.getName(), p.getLastname()));
+                if (professionId != null && p.getPrimaryProfession() != null
+                        && professionId.equals(p.getPrimaryProfession().getId())) {
+                    sameTradeSurnames.add(p.getLastname().toLowerCase(java.util.Locale.ROOT));
+                }
+            }
+        }
+        String[] name = generateForCountry(country, birthYear, rng);
+        for (int k = 1; k <= MAX_DISTINCT && (full.contains(fullKey(name[0], name[1]))
+                || sameTradeSurnames.contains(name[1].toLowerCase(java.util.Locale.ROOT)) || clashes(name, taken)); k++) {
+            name = generateForCountry(country, birthYear, rng.fork("name-world:" + k + ":" + name[0] + " " + name[1]));
+        }
+        return name;
+    }
+
+    private static String fullKey(String first, String last) {
+        return ((first == null ? "" : first.trim()) + " " + (last == null ? "" : last.trim()))
+                .toLowerCase(java.util.Locale.ROOT);
+    }
+
     private static String head(String given) {
         String g = given == null ? "" : given.trim();
         int space = g.indexOf(' ');

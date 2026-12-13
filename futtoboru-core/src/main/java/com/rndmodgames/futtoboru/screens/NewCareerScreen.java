@@ -1896,9 +1896,16 @@ public class NewCareerScreen implements Screen {
         List<Profession> professions = builder.professions();
         if (professions.size() == 1) {
             // D36-9a: one role, no choice to make: the player is the club secretary
-            Label role = new WrapLabel(backgroundName(professions.get(0)), skin.smallDimStyle);
+            // NAC67-10: the role line follows the rung of the chosen club's post (a director tecnico is no secretary)
+            com.rndmodgames.futtoboru.engine.club.StartPost.Card post = builder.startPost(choices);
+            Label role = new WrapLabel(post != null ? post.title() : backgroundName(professions.get(0)),
+                    skin.smallDimStyle);
+            role.setName("start-role-name");
             content.add(role).left().padBottom(UiTheme.space("xs")).row();
-            Label only = new WrapLabel(LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
+            Label only = new WrapLabel(post != null && !com.rndmodgames.futtoboru.engine.club.ClubRoles.BASE
+                    .equals(post.rung()) ? LanguageModLoader.format("new_game_role_post_only", post.title())
+                            : LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
+            only.setName("start-role-line");
             only.setWrap(true);
             shareWidth(content.add(only), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
             professions = java.util.Collections.emptyList();

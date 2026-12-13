@@ -314,7 +314,8 @@ public final class StaffRoles {
         }
         // DC-06r (D80): a country with no names of its own takes the data's default country's
         // FIX-ARGREV-01: a country with a name pool of its own (Argentina) draws from it, never an English name
-        String[] name = NameGenerator.generateDistinct(country, today.getYear() - 40, rng, menOf(game, club));
+        String[] name = NameGenerator.generateInWorld(country, today.getYear() - 40, rng, game.getAllPersons(),
+                post.getId(), menOf(game, club)); // NAC67-07: unique in the world
         if (country == null) {
             country = DatabaseLoader.getInstance().getCountryByDataId(
                     com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
