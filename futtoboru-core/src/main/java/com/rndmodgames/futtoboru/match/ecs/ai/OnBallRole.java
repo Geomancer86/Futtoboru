@@ -474,6 +474,18 @@ final class OnBallRole {
      * true when a meeting point was found. Beliefs only, no draws, no allocation.
      */
     private boolean aerial(int i, boolean headOnly) {
+        return aerial(i, headOnly, 0, 0, -1);
+    }
+
+    /**
+     * TAC66-27b: {@link #aerial} head only, for a meeting point within {@code r} of ({@code zx, zy}) (a zonal man's zone,
+     * the ground around a marker's man); true when he found one (he runs there, the header armed in time).
+     */
+    boolean aerialNear(int i, double zx, double zy, double r) {
+        return p.aerial && aerial(i, true, zx, zy, r);
+    }
+
+    private boolean aerial(int i, boolean headOnly, double zx, double zy, double zr) {
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
         double g = c.world.params().gravity;
@@ -494,6 +506,9 @@ final class OnBallRole {
             double py = pc.ballY + pc.ballVy * t;
             if (Math.abs(px) > c.hl || Math.abs(py) > c.hw) {
                 return false; // over a line first
+            }
+            if (zr > 0 && AiGeometry.dist(px, py, zx, zy) > zr) {
+                continue; // TAC66-27b: not in his zone
             }
             double vzt = pc.ballVz - g * t;
             int kind;
@@ -620,6 +635,24 @@ final class OnBallRole {
                 c.act[i].set(ActionIntent.HEADER, c.clampX(b.x + s * 15), b.y, 0, 0.6, c.armTicks);
             }
         }
+        if (fromRun(i)) {
+            c.act[i].runIn = true; // TAC66-27b: he attacks the corner from his planned run
+        }
+    }
+
+    /**
+     * TAC66-27b: he made a planned run at this corner ({@code BrainComponent#runRestart}) and the ball has not been
+     * touched since his side's kick.
+     */
+    boolean fromRun(int i) {
+        BrainComponent br = c.brain[i];
+        if (br.runRestart < 0 || br.runRestart != c.play.readyTick
+                || c.play.restartType() != com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK) {
+            return false;
+        }
+        int k = c.tactics[c.side[i]].restartTaker;
+        int j = k >= 0 && k < 11 ? c.member[c.side[i]][k] : -1;
+        return j >= 0 && c.poss.lastTouchIndex == c.index[j];
     }
 
     /** The ball is (nearly) at his feet: pick and arm the best action, run onto the ball. */

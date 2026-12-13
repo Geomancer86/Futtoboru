@@ -50,6 +50,24 @@ public final class ActionCommand implements Component, HashedComponent {
      * (which clears it).
      */
     public boolean through;
+    /**
+     * TAC66-27b: a corner set-up man's edge at this header (m): a zonal man attacking the ball in his zone, or a
+     * marker goal-side of his man, reaches this much further for it, meets it as if this much nearer and adds as much
+     * (times {@code ActionParams#setUpDuelW} plus the reach weight) to his aerial duel score; negative (a marker his
+     * man got across) only the last two, against him. 0 in open play. Set by the AI after {@link #set} (which clears
+     * it); hashed only when set.
+     */
+    public double edgeM;
+    /**
+     * TAC66-27b: the edge is a zonal man's set jump at the rim of his zone (the seam with the next): an attacker
+     * coming in from a planned run ({@link #runIn}) takes it from him in the aerial duel.
+     */
+    public boolean edgeZone;
+    /**
+     * TAC66-27b: this header is an attacker's at the end of his planned corner run (he attacks the ball from his run).
+     * Set by the AI after {@link #set} (which clears it); hashed only when set.
+     */
+    public boolean runIn;
 
     /** Arms an action for {@code armTicks} ticks (use {@code ActionParams.armTicks} for the default). */
     public ActionCommand set(ActionIntent intent, double targetX, double targetY, double targetZ, double power,
@@ -68,6 +86,9 @@ public final class ActionCommand implements Component, HashedComponent {
         this.handChecked = false;
         this.setPiece = -1;
         this.through = false;
+        this.edgeM = 0;
+        this.edgeZone = false;
+        this.runIn = false;
         return this;
     }
 
@@ -99,5 +120,12 @@ public final class ActionCommand implements Component, HashedComponent {
         h.mix("act.resultTick", resultTick);
         h.mix("act.handChecked", handChecked ? 1 : 0);
         h.mix("act.setPiece", setPiece);
+        if (edgeM != 0) { // TAC66-27b: only a corner set-up's header (old matches hash as before)
+            h.mix("act.edgeM", edgeM);
+            h.mix("act.edgeZone", edgeZone ? 1 : 0);
+        }
+        if (runIn) {
+            h.mix("act.runIn", 1);
+        }
     }
 }

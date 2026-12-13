@@ -51,6 +51,11 @@ public final class ActionParams {
      */
     public double duelReachM = 1.0, duelBase = 0.5, duelJumpW = 1.0, duelHeadingW = 1.0, duelStrengthW = 0.6,
             duelCourageW = 0.6;
+    /**
+     * TAC66-27b (placeholder D30): each metre of a corner set-up man's edge ({@code ActionCommand#edgeM}) adds this
+     * to his aerial duel score (the reach term counts it once more as metres nearer).
+     */
+    public double setUpDuelW = 1.0;
     /** Reach multiplier while stumbling (D). */
     public double stumbleReachFactor = 0.6;
 
@@ -278,7 +283,7 @@ public final class ActionParams {
         req(jumpMaxM >= jumpMinM && jumpMinM >= 0 && handReachM > 0 && handMaxZ > 0, "jump/hands");
         req(chestMaxZ >= footMaxZ && chestMaxZ <= headMaxZ && chestReachM >= 0 && aerialReachWeight >= 0, "chest/duel");
         req(duelReachM >= 0 && duelBase > 0 && duelJumpW >= 0 && duelHeadingW >= 0 && duelStrengthW >= 0
-                && duelCourageW >= 0, "aerial duel");
+                && duelCourageW >= 0 && setUpDuelW >= 0, "aerial duel");
         req(keeperJumpMaxM >= keeperJumpMinM && keeperJumpMinM >= 0, "keeper jump");
         req(stumbleReachFactor > 0 && stumbleReachFactor <= 1, "stumble reach");
         req(controlSpeedMax >= controlSpeedMin && controlSpeedMin > 0, "control");

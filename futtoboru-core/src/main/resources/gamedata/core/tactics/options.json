@@ -1876,7 +1876,7 @@
       "group": "goalmouth",
       "labelKey": "tac_set_cornerdefence",
       "default": "asUsual",
-      "fromSeason": 2100,
+      "fromSeason": 1958,
       "steps": [
         {
           "id": "asUsual",
@@ -1906,9 +1906,9 @@
             "tag": "M",
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
-          "fromSeason": 2100,
+          "fromSeason": 1958,
           "gateKey": "tac_why_cornerdefence_zonal",
-          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_zonal); effect: PlannedSetPiecesTest. Gated off (fromSeason 2100) until tuned: in seeded corners it did not yet let in fewer shots than as usual (TAC66-27 PM review, 13 Dec).",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_zonal); effect: PlannedSetPiecesTest. TAC66-27b: its men attack the ball in their zones (a set jump: further reach, aerial duel edge, headed clear); a planned run into the seam between zones takes the edge (weak against the near-post run).",
           "instant": {
             "attack": 1.0,
             "defence": 1.01,
@@ -1929,9 +1929,9 @@
             "tag": "M",
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
-          "fromSeason": 2100,
+          "fromSeason": 1958,
           "gateKey": "tac_why_cornerdefence_man",
-          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_man); effect: PlannedSetPiecesTest. Gated off (fromSeason 2100) until tuned: in seeded corners it did not yet let in fewer shots than as usual (TAC66-27 PM review, 13 Dec).",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_man); effect: PlannedSetPiecesTest. TAC66-27b: each marker stays goal-side of his man and contests his header (body position: aerial duel edge); a man darting in from a planned run to the near post gets across him (weak against the near-post run).",
           "instant": {
             "attack": 1.0,
             "defence": 1.01,

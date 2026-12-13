@@ -402,6 +402,7 @@ final class SetPieceRole implements BtLeaves.Host {
         // TAC66-12: the restart side plays its routine's tree (the same pick as pickTaker)
         int t = ours ? trees.find(play.restartType, BtTree.SIDE_FOR, c.tactics[c.side[i]].knobs().routine(play.restartType))
                 : againstTree(c.side[i]);
+        c.brain[i].dutyEnd(); // TAC66-27b: a set-up's leaves give him his corner duty again at each think
         if (t >= 0) {
             BtTree tree = trees.tree(t);
             int root = isTaker(i) ? tree.takerRoot : tree.othersRoot;
@@ -847,6 +848,9 @@ final class SetPieceRole implements BtLeaves.Host {
         if (q >= 0 && q < curTree.positions.size()) {
             spot(q, curTree.side == BtTree.SIDE_FOR, curSign);
             goRetreating(i, spotX, spotY);
+            if (setUp()) { // TAC66-27b: a set-up's named man attacks the ball in his zone once it is struck
+                duty(i, BrainComponent.DUTY_ZONE, spotX, spotY, -1);
+            }
             return;
         }
         if (curSlot == 0) {
@@ -874,6 +878,7 @@ final class SetPieceRole implements BtLeaves.Host {
         double sy = curTree.runAcross[q] * (c.play.restartY >= 0 ? 1 : -1);
         spot(q, true, curSign);
         double runS = AiGeometry.dist(sx, sy, spotX, spotY) / Math.max(1.0, RUN_SPEED_SHARE * top) + RUN_START_S;
+        c.brain[i].runRestart = c.play.readyTick; // TAC66-27b: he will attack the ball from his run
         if (curTick < c.play.readyTick - c.secondsToTicks(runS)) {
             c.go(i, sx, sy, AiGeometry.dist(b.x, b.y, sx, sy) > 6 ? 0.8 * top : c.cruise(i));
             return;
@@ -941,6 +946,7 @@ final class SetPieceRole implements BtLeaves.Host {
             holdPosition(i);
             return BtLeaves.RUNNING;
         }
+        duty(i, BrainComponent.DUTY_MAN, 0, 0, man); // TAC66-27b: he stays with him once the corner is struck
         double mx = pc.x(man);
         double my = pc.y(man);
         double ux = gx - mx;
@@ -948,6 +954,23 @@ final class SetPieceRole implements BtLeaves.Host {
         double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
         goRetreating(i, mx + ux / n * MARK_GOAL_SIDE_M, my + uy / n * MARK_GOAL_SIDE_M);
         return BtLeaves.RUNNING;
+    }
+
+    /** TAC66-27b: the current tree is a defending corner set-up (zonal, man for man), not the base tree. */
+    private boolean setUp() {
+        return curTree.side == BtTree.SIDE_AGAINST && curTree.routine > 0
+                && c.play.restartType() == RestartType.CORNER_KICK;
+    }
+
+    /** TAC66-27b: man {@code i}'s corner duty for this corner ({@link CornerSetUp} plays it). */
+    private void duty(int i, int kind, double x, double y, int man) {
+        BrainComponent br = c.brain[i];
+        br.cornerDuty = kind;
+        br.dutyX = x;
+        br.dutyY = y;
+        br.dutyMan = man;
+        br.dutyRestart = c.play.readyTick;
+        br.dutyLive = -1;
     }
 
     /** 1891 law: at a penalty kick the keeper stands on his line, out at most six yards (B-13). */
