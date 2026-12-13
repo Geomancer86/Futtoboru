@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -161,7 +162,23 @@ public final class NationalMatchDay {
                 return s.tactic().copy();
             }
         }
-        return NationalManagers.tactic(post, f.date().atStartOfDay());
+        Tactic known = country.equals(NationalJob.country(game)) ? null : identityTactic(country, f.date());
+        return known != null ? known : NationalManagers.tactic(post, f.date().atStartOfDay());
+    }
+
+    /** NAT-IDENT: an AI side's famous identity of the day (modern_identities.json, a {@code side} row), or null. */
+    static Tactic identityTactic(String country, LocalDate day) {
+        NationalData.Side side = CallUps.national().side(country);
+        com.rndmodgames.futtoboru.engine.tactics.AiLeanings.Identity id = side == null ? null
+                : com.rndmodgames.futtoboru.engine.tactics.AiLeanings.loadDefault().identity(side.id(), day);
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(day.atStartOfDay());
+        if (id == null || !com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            return null;
+        }
+        Tactic t = new Tactic(null, side.id(), null, day.atStartOfDay());
+        com.rndmodgames.futtoboru.engine.tactics.PlayLike.apply(t, id, null, null, season, country,
+                TacticCatalogue.loadDefault());
+        return t;
     }
 
     /** The match made ready: stand-in clubs and fixture, to watch; the caller vanishes the stand-ins after. */

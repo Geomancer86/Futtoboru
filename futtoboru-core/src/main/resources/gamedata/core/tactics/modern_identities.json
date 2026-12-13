@@ -196,6 +196,26 @@
       "settings": {},
       "tags": ["attacking"],
       "source": {"tag": "L", "ref": "placeholder (D30), to be sourced: docs/design/TACTICS_MODERN.md 10.1 and 10.2 (Benfica, European Cup sides: 4-2-4)"}
+    },
+    {
+      "side": "side-england",
+      "from": "1966-07-01",
+      "until": "1966-12-31",
+      "shape": "FOUR_FOUR_TWO",
+      "settings": {"wings": "centre"},
+      "tags": ["wingless", "narrow", "midfield workers"],
+      "roles": ["holding"],
+      "source": {"tag": "M", "ref": "en.wikipedia Alf Ramsey: 'In a distinct break with common practice of the day, he used a narrow formation that led to his England side being dubbed \"The Wingless Wonders\"'; knockout rounds 4-3-1-2 with Nobby Stiles and Bobby Charlton in the centre (NAT-IDENT; nearest catalogue shape 4-4-2, the reading into steps is a placeholder, D30)"}
+    },
+    {
+      "side": "side-west-germany",
+      "from": "1972-01-01",
+      "until": "1974-12-31",
+      "shape": "ONE_THREE_THREE_THREE",
+      "settings": {},
+      "tags": ["sweeper", "playmaker midfield"],
+      "roles": ["sweeper", "playmaker"],
+      "source": {"tag": "M", "ref": "en.wikipedia Helmut Schon: 'allowing Franz Beckenbauer to play his preferred role as a sweeper' and 'building the midfield around Gunter Netzer and switching the team's formation to better accommodate his skills' (Euro 1972 and World Cup 1974 sides; NAT-IDENT)"}
     }
   ]
 }

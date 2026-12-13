@@ -5878,6 +5878,14 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
         rep.error(where, "`marker.clearMargin` must be a number")
 
 
+def _national_side_ids(pdir: Path):
+    try:
+        data = json.loads((pdir / "internationals" / "sides.json").read_text(encoding="utf-8"))
+        return {x["id"] for x in data}
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
     """TAC66-16 (D84 Q-6): tactics/modern_identities.json, dated sourced identities of famous sides (engine.team.AiModern)."""
     if not isinstance(data, dict):
@@ -5903,11 +5911,16 @@ def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
         return
     for i, c in enumerate(rows):
         w = f"{where}.rows[{i}]"
-        if not isinstance(c, dict) or not isinstance(c.get("club"), str):
-            rep.error(w, "a row needs a `club` id")
+        if not isinstance(c, dict) or (isinstance(c.get("club"), str) == isinstance(c.get("side"), str)):
+            rep.error(w, "a row needs exactly one of a `club` id or a national `side` id (NAT-IDENT)")
             continue
+        if isinstance(c.get("side"), str) and not c["side"].startswith("side-"):
+            rep.error(w, "`side` must be a side id of internationals/sides.json (side-...)")
+        side_ids = _national_side_ids(pdir)
+        if isinstance(c.get("side"), str) and side_ids is not None and c["side"] not in side_ids:
+            rep.error(w, f"`side` {c['side']} is not in internationals/sides.json")
         for k in c:
-            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source", "tags", "roles", "trait"):
+            if k not in ("club", "side", "from", "until", "shape", "settings", "markDanger", "source", "tags", "roles", "trait"):
                 rep.error(w, f"unknown field `{k}`")
         # TAC66-21: style words, role ids and the manager trait of those years (all optional)
         for k in ("tags", "roles"):

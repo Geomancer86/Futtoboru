@@ -80,7 +80,7 @@ public final class CallUps {
     private static NationalData national;
 
     /** NAT-03: the selection rows of the loaded game data (null when nothing is loaded). */
-    static synchronized NationalData national() {
+    public static synchronized NationalData national() {
         GameData data = DatabaseLoader.getInstance().getGameData();
         if (data == null) {
             return null;

@@ -427,10 +427,23 @@ public class TacticSheetScreenTable extends VisTable {
 
     private VisTable playLike(Tactic t) {
         String country = country();
+        boolean national = club != null && com.rndmodgames.futtoboru.engine.internationals.NationalStandIn
+                .isStandIn(club.getId()); // NAT-IDENT: the national desk offers the national sides
         java.util.List<com.rndmodgames.futtoboru.engine.tactics.PlayLike.Entry> entries =
                 com.rndmodgames.futtoboru.engine.tactics.PlayLike.entries(
                         com.rndmodgames.futtoboru.engine.tactics.AiLeanings.loadDefault(), today().toLocalDate(),
                         country, id -> {
+                            if (national) {
+                                for (com.rndmodgames.futtoboru.system.data.NationalData.Side s
+                                        : com.rndmodgames.futtoboru.engine.internationals.CallUps.national().sides()) {
+                                    if (s.id().equals(id)) {
+                                        return new com.rndmodgames.futtoboru.engine.tactics.PlayLike.ClubInfo(
+                                                com.rndmodgames.futtoboru.engine.internationals.CallUps
+                                                        .countryName(s.country()), s.country());
+                                    }
+                                }
+                                return null;
+                            }
                             for (Club c : save.getAllClubs()) {
                                 if (c != null && id.equals(c.getDataId())) {
                                     return new com.rndmodgames.futtoboru.engine.tactics.PlayLike.ClubInfo(c.getName(),
@@ -438,7 +451,7 @@ public class TacticSheetScreenTable extends VisTable {
                                 }
                             }
                             return null;
-                        });
+                        }, national);
         return new PlayLikePanel(club, sheet(), t, catalogue, entries, likeId, season(), country, picked -> {
             likeId = picked;
             rebuild();
