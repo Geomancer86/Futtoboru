@@ -9,7 +9,8 @@
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club"
     ],
-    "notes": "Railway company side (Buenos Aires and Rosario Railway A.C.); 1891 league third, 1893 fifth (retired from the third round), withdrew early in 1894. Merged with St. Lawrence Club on 17 August 1896 to form Belgrano Athletic. Founding year not sourced."
+    "notes": "Railway company side (Buenos Aires and Rosario Railway A.C.); 1891 league third, 1893 fifth (retired from the third round), withdrew early in 1894. Merged with St. Lawrence Club on 17 August 1896 to form Belgrano Athletic. Founding year not sourced.",
+    "province": "ciudad-de-buenos-aires"
   },
   {
     "id": "buenos-aires-english-high-school",
@@ -44,7 +45,8 @@
           "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
         ]
       }
-    ]
+    ],
+    "province": "ciudad-de-buenos-aires"
   },
   {
     "id": "flores-athletic",
@@ -62,7 +64,8 @@
       "https://es.wikipedia.org/wiki/Flores_Athletic_Club",
       "https://www.rsssf.org/tablesa/arg1903.html"
     ],
-    "notes": "R-42 (es Wikipedia): founded 1892-93 as a cricket and polo club, later football and rugby; white and black; Primera 1893-1897 and 1903 (promoted by the AAFL, scored in few matches, forfeited points three times; debut lost 5-1 to Quilmes on 26 Apr, last match 10-1 to Lomas on 9 Aug; relegated two categories); dissolved about 1907 after selling part of the facilities to Ferro Carril Oeste for 700 pesos. The 1903 XI of the Alumni title clincher (5 Jul 1903, 0-10) is staged in seasons/1903."
+    "notes": "R-42 (es Wikipedia): founded 1892-93 as a cricket and polo club, later football and rugby; white and black; Primera 1893-1897 and 1903 (promoted by the AAFL, scored in few matches, forfeited points three times; debut lost 5-1 to Quilmes on 26 Apr, last match 10-1 to Lomas on 9 Aug; relegated two categories); dissolved about 1907 after selling part of the facilities to Ferro Carril Oeste for 700 pesos. The 1903 XI of the Alumni title clincher (5 Jul 1903, 0-10) is staged in seasons/1903.",
+    "province": "ciudad-de-buenos-aires"
   },
   {
     "id": "lomas-athletic",
@@ -88,7 +91,8 @@
       "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Colours: blue and white jersey in the first league years, then green, gold and red (adopted 1897 per en footnote). Ground: two fields in 1891 (cricket and tennis; rugby), a field two blocks from the station in 1892, land at Arenales and Alberti from 1897 (en article). | R-51 grounds: ground id lomas-athletic-field; the es page names only the later calle Arenales headquarters and a Longchamps field, nothing for 1891-1914."
+    "notes": "Colours: blue and white jersey in the first league years, then green, gold and red (adopted 1897 per en footnote). Ground: two fields in 1891 (cricket and tennis; rugby), a field two blocks from the station in 1892, land at Arenales and Alberti from 1897 (en article). | R-51 grounds: ground id lomas-athletic-field; the es page names only the later calle Arenales headquarters and a Longchamps field, nothing for 1891-1914.",
+    "province": "buenos-aires"
   },
   {
     "id": "quilmes-club",
@@ -100,6 +104,7 @@
     "sources": [
       "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
     ],
-    "notes": "Formed Sep 1892 by the merger of Rover's Polo Club and Quilmes Athletic Club (CIHF bulletin 41); colours dark blue and orange; secretary A. M. Hudson; member of the 1893 league (third); wound up in July 1894 (liquidators Pembroke Jones, Bailey and Mac Kill). Staged ground not known: a new field by the railway station from Oct 1893."
+    "notes": "Formed Sep 1892 by the merger of Rover's Polo Club and Quilmes Athletic Club (CIHF bulletin 41); colours dark blue and orange; secretary A. M. Hudson; member of the 1893 league (third); wound up in July 1894 (liquidators Pembroke Jones, Bailey and Mac Kill). Staged ground not known: a new field by the railway station from Oct 1893.",
+    "province": "buenos-aires"
   }
 ]
