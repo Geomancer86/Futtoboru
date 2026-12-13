@@ -83,6 +83,12 @@ public class TeamSheet implements Serializable {
      * has touched it and the selector picks again for every match; any change by hand makes it the player's pick.
      */
     private String autoPickKey;
+    /**
+     * SHEET-ECS (D31): the way of playing as the club's selector last gave it: the tactic (shape, settings, roles), the
+     * captain's book and the named set-piece men ({@link #tacticKey()}); null = never given by the selector. While the
+     * sheet still matches it the player has not touched how his side plays, and the trainer sets it as an AI club's.
+     */
+    private String autoTacticKey;
 
     public TeamSheet() {
     }
@@ -122,6 +128,7 @@ public class TeamSheet implements Serializable {
         c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
         c.bench = bench != null ? new ArrayList<>(bench) : null;
         c.autoPickKey = autoPickKey;
+        c.autoTacticKey = autoTacticKey;
         return c;
     }
 
@@ -539,6 +546,63 @@ public class TeamSheet implements Serializable {
      */
     public boolean isSelectorPick() {
         return autoPickKey != null && autoPickKey.equals(pickKey());
+    }
+
+    /** SHEET-ECS: the selector set the way of playing as it stands now (tactic, captain's book, set-piece men). */
+    public void markSelectorTactic() {
+        this.autoTacticKey = tacticKey();
+    }
+
+    /**
+     * SHEET-ECS (D31): true while the way of playing is still the selector's: the key it left matches, or (a sheet
+     * from before SHEET-ECS) the selector still picks the eleven and nothing beyond the plain tactic of its shape was
+     * ever chosen. False once the player changed the tactic, a role, the book or a set-piece man.
+     */
+    public boolean isSelectorTactic() {
+        if (autoTacticKey != null) {
+            return autoTacticKey.equals(tacticKey());
+        }
+        return isSelectorPick() && legacyTactic() && captainsBook == null && standingOrder == null
+                && setPieceTakers == null;
+    }
+
+    /** SHEET-ECS: the sheet plays the plain tactic of its shape and style ({@link Tactic#fromLegacy}), nothing chosen. */
+    private boolean legacyTactic() {
+        if (tactic == null) {
+            return true;
+        }
+        if (tactic.getId() != null && !Tactic.DEFAULT_ID.equals(tactic.getId())) {
+            return false;
+        }
+        Tactic legacy = Tactic.fromLegacy(tactic.getId(), tactic.getShape(), getStyle(), tactic.getCreated());
+        legacy.setName(tactic.getName());
+        return tactic.equals(legacy);
+    }
+
+    /**
+     * SHEET-ECS: takes the selector's whole pick {@code pick} (eleven, captain, tactic, captain's book, set-piece and
+     * penalty men); what only the player sets (selection mode, orders, murk order, shoot-out list, bench) stays.
+     */
+    public void adoptSelectorPick(TeamSheet pick) {
+        applyTactic(pick.getTactic());
+        List<Long> ids = slotsList();
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            ids.set(s, pick.getPlayerId(s));
+        }
+        captainId = pick.captainId;
+        captainsBook = pick.captainsBook != null ? pick.captainsBook.copy() : null;
+        setPieceTakers = pick.setPieceTakers != null ? pick.setPieceTakers.copy() : null;
+        penaltyTakerId = pick.penaltyTakerId;
+        if (bench != null) {
+            bench.removeIf(this::isSelected);
+        }
+    }
+
+    /** SHEET-ECS: the tactic, the captain's book and the set-piece men, as one string. */
+    private String tacticKey() {
+        return getTactic().getShape() + "|" + getTactic().hashCode() + "|" + getTactic().getRoles() + "|"
+                + java.util.Objects.hashCode(captainsBook) + "|" + standingOrder + "|"
+                + java.util.Objects.hashCode(setPieceTakers);
     }
 
     /** FIX-SHEET-AUTO: the shape, the man in each place and the captain, as one string. */

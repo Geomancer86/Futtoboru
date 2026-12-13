@@ -105,6 +105,7 @@ public final class TeamSheets {
         if (sheet == null) {
             sheet = committeeSheet(club, available(club), null, null);
             sheet.markSelectorPick(); // FIX-SHEET-AUTO: the selector's pick until the player changes it
+            sheet.markSelectorTactic(); // SHEET-ECS: and the way of playing the selector's
             club.setTeamSheet(sheet);
             return sheet;
         }
@@ -233,18 +234,37 @@ public final class TeamSheets {
      * over its shape, from the fit first-team men, with the same seeded day's form an AI selector sees. The pick
      * becomes the standing sheet (still the selector's). A sheet the player changed or kept is never touched.
      */
-    public static void selectorPick(Match match, Club club, SaveGame game, RandomSource root) {
+    public static AiTactics.Choice selectorPick(Match match, Club club, SaveGame game, RandomSource root) {
         if (match == null || club == null || club.getTeamSheet() == null || !club.getTeamSheet().isSelectorPick()) {
-            return;
+            return null;
         }
         TeamSheet sheet = standing(club);
         LocalDateTime on = dayOf(match, game);
         List<Player> fit = SecondEleven.firstTeamCandidates(club, on != null ? on.toLocalDate() : null);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
-        SelectionModes.fill(sheet, fit, sheet.getSelectionMode(), SelectionModes::condition,
-                aiForm(club, fit, rng, match, game));
+        Map<Long, Double> form = aiForm(club, fit, rng, match, game);
+        // SHEET-ECS (D31): while the player has set neither the way of playing nor a selection mode, the trainer sets
+        // the side as the club's AI self would (TAC-11 identity, shape for the men, roles, set pieces, book, marker)
+        AiTactics.Choice choice = null;
+        if (sheet.isSelectorTactic() && sheet.getSelectionMode() == com.rndmodgames.futtoboru.data.SelectionMode.BEST_XI
+                && !fit.isEmpty()) {
+            if (AiTactics.identity(club) == null) {
+                AiTactics.ensure(club, game != null && game.getGameDate() != null ? game.getGameDate() : on,
+                        com.rndmodgames.futtoboru.engine.tactics.ClubIdentities.loadDefault());
+            }
+            choice = AiTactics.choose(game, match, club, fit, form, rng);
+        }
+        if (choice != null) {
+            sheet.adoptSelectorPick(choice.sheet());
+        } else {
+            SelectionModes.fill(sheet, fit, sheet.getSelectionMode(), SelectionModes::condition, form);
+        }
         com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(sheet, club, game, match);
         sheet.markSelectorPick();
+        if (choice != null) {
+            sheet.markSelectorTactic();
+        }
+        return choice;
     }
 
     /**
@@ -390,7 +410,11 @@ public final class TeamSheets {
     private static TeamSheet beforeCommittee(Match match, Club club, SaveGame game, RandomSource root, boolean store) {
         TeamSheet frozen;
         if (playerPicks(club, game, dayOf(match, game))) {
-            selectorPick(match, club, game, root); // FIX-SHEET-AUTO: an untouched sheet is picked for this match
+            // FIX-SHEET-AUTO: an untouched sheet is picked for this match
+            AiTactics.Choice trainer = selectorPick(match, club, game, root);
+            if (store && trainer != null) {
+                AiTactics.commit(club, trainer, dayOf(match, game)); // SHEET-ECS: as an AI club's (TAC-11)
+            }
             frozen = standing(club).copy();
             // RES-01: the men on the player's second-eleven sheet that day are not the first eleven's
             LocalDateTime on = match.getMatchDateTime() != null ? match.getMatchDateTime()
@@ -419,6 +443,7 @@ public final class TeamSheets {
                         : game != null ? game.getGameDate() : null);
                 TeamSheet kept = frozen.copy();
                 kept.markSelectorPick(); // FIX-SHEET-AUTO: a man who takes the club over finds the selector's pick
+                kept.markSelectorTactic(); // SHEET-ECS: and its way of playing
                 club.setTeamSheet(kept);
             }
         }

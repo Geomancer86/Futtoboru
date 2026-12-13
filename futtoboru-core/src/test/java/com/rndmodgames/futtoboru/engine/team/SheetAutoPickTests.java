@@ -111,6 +111,33 @@ class SheetAutoPickTests extends BaseTest {
     }
 
     @Test
+    void anUntouchedSheetPlaysTheClubsAiWayAndATacticThePlayerSetStays() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club preston = game.getCurrentClub();
+        assertTrue(TeamSheets.standing(preston).isSelectorTactic(), "a new career's way of playing is the selector's");
+        Club other = league(game).get(3);
+        TeamSheet frozen = TeamSheets.kickOff(friendly(995_200L, preston, other, 0), preston, true, game,
+                application.random());
+        // SHEET-ECS (D31): the trainer sets the side as the club's AI self (its TAC-11 identity, roles, book...)
+        assertTrue(AiTactics.identity(preston) != null, "the club keeps an identity as an AI club does");
+        assertTrue(frozen.getTactic().getId().startsWith(AiTactics.IDENTITY_ID), frozen.getTactic().toString());
+        assertTrue(TeamSheets.standing(preston).isSelectorTactic(), "still the selector's after the match");
+        // the player sets his own passing game: it is his, and every later match plays it
+        com.rndmodgames.futtoboru.data.Tactic mine = TeamSheets.standing(preston).getTactic().copy();
+        String passing = "dribbling".equals(mine.getStep(com.rndmodgames.futtoboru.data.Tactic.PASSING)) ? "longRushes"
+                : "dribbling";
+        mine.setStep(com.rndmodgames.futtoboru.data.Tactic.PASSING, passing);
+        TeamSheets.standing(preston).applyTactic(mine);
+        assertFalse(TeamSheets.standing(preston).isSelectorTactic(), "a tactic he set is his");
+        for (int week = 1; week < 3; week++) {
+            TeamSheet next = TeamSheets.kickOff(friendly(995_200L + week, preston, other, week), preston, true, game,
+                    application.random());
+            assertEquals(passing, next.getTactic().getStep(com.rndmodgames.futtoboru.data.Tactic.PASSING),
+                    "his passing game is never overwritten");
+        }
+    }
+
+    @Test
     void theUntouchedPlayersClubFinishesNearTheSameClubAsAi() {
         int asPlayer = place(false);
         int asAi = place(true);
@@ -125,6 +152,7 @@ class SheetAutoPickTests extends BaseTest {
         Club preston = game.getCurrentClub();
         if (ai) {
             game.setCommitteeInCharge(true);
+            AiTactics.ensureAll(game); // SHEET-ECS: its identity, as a new game gives every AI club
         }
         List<Club> clubs = league(game);
         assertTrue(clubs.contains(preston));

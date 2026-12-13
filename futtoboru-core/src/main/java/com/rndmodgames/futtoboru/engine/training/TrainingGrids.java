@@ -127,6 +127,7 @@ public final class TrainingGrids {
         TrainingGrid g = grid.copy();
         ClubTraining t = Training.of(club);
         t.setSettled(true); // playtest 4 Dec, bug 5: a grid set this week or every week answers the pre-season letter
+        t.setTrainerWeek(false); // SHEET-ECS: his grid
         if (everyWeek) {
             Training.setPlan(club, g.getAm(), g.getIntensity());
             t.setGrid(g.hasExtras() ? g : null);

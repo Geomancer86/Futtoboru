@@ -134,6 +134,7 @@ public final class Training {
         t.setIntensity(intensity);
         t.setChosen(true);
         t.setSettled(true);
+        t.setTrainerWeek(false); // SHEET-ECS: a week the secretary sets is his
         t.setTemplate(null);
         t.setGrid(null); // TR-2: a plan of single sessions; the grid adds its afternoons after (TrainingGrids.setGrid)
         t.setWeekGrid(null, null);
@@ -196,6 +197,7 @@ public final class Training {
         ClubTraining t = of(club);
         t.setChosen(false);
         t.setSettled(true); // handing the week to the trainer settles it too (playtest 4 Dec, bug 5)
+        t.setTrainerWeek(false); // SHEET-ECS: his choice
         t.setDays(null);
         t.setIntensity(null);
         t.setGrid(null);
@@ -453,12 +455,17 @@ public final class Training {
                 continue;
             }
             ClubTraining t = of(club);
-            if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
+            boolean trainerSets = untouchedMine(game, club, t); // SHEET-ECS (D31)
+            if ((club != game.getCurrentClub() || trainerSets) && (!t.isChosen() || t.getTemplate() != null)
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 TrainingProfiles.refresh(game, club); // TR-6a: a profile from the trainer and the committee
                 String tpl = aiTemplate(club, today.toLocalDate(), rules);
                 applyTemplate(club, tpl, rules);
                 TrainingGrids.aiGrid(club, tpl, today.toLocalDate(), rules); // TR-2: the profile's afternoons
+                if (trainerSets) {
+                    t.setTrainerWeek(true); // still the trainer's: the secretary has not set a week
+                    t.setSettled(false); // the pre-season letter still waits for his word
+                }
             }
             // TRAIN-AUTO: the player's club, when he has handed training to the trainer, follows the same weekly rule,
             // so a deep squad is not manual weekly clicking. No draw; nothing changes for AI clubs (handled above).
@@ -485,6 +492,19 @@ public final class Training {
             train(game, club, t, today, root, rules, messages);
         }
         RivalTrainingNews.deliver(game, root, today, messages); // TR-7a: a line on a rival's training, rate-limited
+    }
+
+    /**
+     * SHEET-ECS (D31): true when {@code club} is the player's and he never set its training (no plan, template, grid
+     * or era week of his, not handed to the trainer by the inbox): its trainer then sets the week by the AI clubs' rule
+     * (pre-season, cup week, recovery when the men are worn), so an untouched club trains like its AI self.
+     */
+    static boolean untouchedMine(SaveGame game, Club club, ClubTraining t) {
+        if (club != game.getCurrentClub() || com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(game,
+                club)) {
+            return false;
+        }
+        return t.isTrainerWeek() || (!t.isChosen() && !t.isSettled());
     }
 
     public static LocalDateTime weekStartOf(LocalDateTime day) {
