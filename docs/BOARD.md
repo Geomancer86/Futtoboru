@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-1888-B (regression review of 1888-89 league match days Sep-Dec after today's engine/officials/money changes; bugs as cards), FIX-ARG67R-D (ARG67R-01 gameplay half: interior clubs' season income beyond 8 league games (friendlies, visits of Buenos Aires clubs, local cups), AI too; accented AFA name), REV-NATARG (D88+D85 review: Argentina national side 1965-67, 1966 World Cup + 1967 Sudamericano, from dumps; bugs as cards), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength), FIX-SCO65-C (SCO65-02/04: Scottish press as data, Scottish friendly pools + trainer-news filter),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-1888-B`, `ws/FIX-ARG67R-D`, `ws/REV-NATARG`, `ws/FIX-SCO65-A`, `ws/FIX-SCO65-C`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-NATARG-A (NATARG-01: national call-ups from club men, capped rows link to them, no duplicates), FIX-NATARG-B (NATARG-02/03/04/05/07/08/09: Herald + Newspaper tab, sender, national ledger, one period-name resolver, plural, SA friendlies, male proposers), FIX-REV88-D (REV88-08/13: own goals 11%, 1888 blowouts + early dismissal), FIX-ARG67R-D (ARG67R-01 gameplay half: interior clubs' season income beyond 8 league games (friendlies, visits of Buenos Aires clubs, local cups), AI too; accented AFA name), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NATARG-A`, `ws/FIX-NATARG-B`, `ws/FIX-REV88-D`, `ws/FIX-ARG67R-D`, `ws/FIX-SCO65-A`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -168,6 +168,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
+| REV88-09..12 | 1888 Finances: wage budget v season budget v wage bill disagree, expenditure v budget actual, revenue letter maths; home friendlies counted but no gate; Committee "Lately" repeats, weather v reporter; Also-this-week dated Monday with later items | S/M, next WS slot |
+| NATARG-06 | 1967 Campeonato Sudamericano real fixtures/table/venues (Montevideo) as data; windows 18 Jan-2 Feb | research B3 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
