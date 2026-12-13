@@ -507,9 +507,7 @@ public class FriendlyArranger {
             return fixed;
         }
         LocalDate day = today.plusDays(AI_NOTICE_DAYS);
-        if (com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCloseSeason(day)) {
-            return fixed;
-        }
+        boolean careerClose = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCloseSeason(day);
         Club player = g.getCurrentClub();
         // DELEG-EXT (playtest 2026-12-03): when the player hands friendlies to the committee, his club seeks a friendly
         // into its fixture gaps on the same path the AI clubs do (settled at once, no inbox), instead of being invited
@@ -518,6 +516,7 @@ public class FriendlyArranger {
         List<Club> seekers = new ArrayList<>();
         for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(g)) {
             if (club.getId() == null
+                    || com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCloseSeason(club, day) // REV3-03: its own country's
                     || (player != null && club.getId().equals(player.getId()) && !playerDelegates)
                     || club.getStadium() == null || club.getStadium().getCapacity() == null
                     || club.getPlayers() == null || club.getPlayers().size() < 11
@@ -529,6 +528,9 @@ public class FriendlyArranger {
             if (random.nextDouble() < chance) {
                 seekers.add(club);
             }
+        }
+        if (careerClose && seekers.isEmpty()) {
+            return fixed;
         }
         java.util.Collections.shuffle(seekers, random.asRandom());
         if (!playerDelegates) {

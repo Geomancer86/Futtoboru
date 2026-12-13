@@ -156,6 +156,12 @@ public final class GroundWorks {
         return now != null && SeasonWindow.isCloseSeason(now.toLocalDate()); // ARG-PLAY-2
     }
 
+    /** REV3-03: the close season of the club's own country (its season window), not the career's */
+    public static boolean closeSeason(Club club, LocalDateTime now) {
+        return now != null && (club == null ? closeSeason(now)
+                : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCloseSeason(club, now.toLocalDate()));
+    }
+
     /** @return the work under way at the club, or null */
     public static GroundWork underWay(Club club) {
         ClubCommittee c = club != null ? club.getCommittee() : null;
@@ -172,7 +178,7 @@ public final class GroundWorks {
         if (FLOODLIGHTS.equals(kind) && !Floodlights.allowed(club, now != null ? now.toLocalDate() : null)) {
             return "motion_ground_dark"; // ECO-14: no matches under lights in this era yet
         }
-        if (!closeSeason(now)) {
+        if (!closeSeason(club, now)) {
             return "motion_ground_season";
         }
         if (underWay(club) != null) {
@@ -499,12 +505,12 @@ public final class GroundWorks {
      * @return the works put (carried or lost)
      */
     public static int aiMonthly(SaveGame game, LocalDateTime now, RandomSource root) {
-        if (game == null || now == null || root == null || now.getDayOfMonth() != Motions.AI_DAY || !closeSeason(now)) {
+        if (game == null || now == null || root == null || now.getDayOfMonth() != Motions.AI_DAY) {
             return 0;
         }
         int put = 0;
         for (Club club : ContractManager.uniqueClubs(game)) {
-            if (club.getCommittee() == null || TeamSheets.isManaged(club, game)) {
+            if (club.getCommittee() == null || TeamSheets.isManaged(club, game) || !closeSeason(club, now)) {
                 continue;
             }
             RandomSource rng = root.fork("committee-ground:" + (club.getDataId() != null ? club.getDataId() : String.valueOf(club.getId())) + ":" + now.getYear() + "-"

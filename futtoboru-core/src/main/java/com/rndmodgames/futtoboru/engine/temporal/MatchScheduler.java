@@ -340,6 +340,8 @@ public class MatchScheduler {
                         randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
                     }
                 }
+                // REV3-09: the days' sales never take the gate past the ground's capacity
+                randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
                 scheduled.setAttendance(scheduled.getAttendance() + randomTickets);
                 
                 // Get ticket price based on match type (v1.0)
