@@ -35,10 +35,10 @@ def test_banding_monotone_in_percentile_and_deterministic():
     assert gen_fill.tier_of(0.0) == 1 and gen_fill.tier_of(1.0) == 5
 
 
-def test_banded_tier_follows_the_club():
-    hi = [gen_fill.rating_for(f"p{i}", S, 0.95)["tier"] for i in range(30)]
-    lo = [gen_fill.rating_for(f"p{i}", S, 0.05)["tier"] for i in range(30)]
-    assert sum(hi) / 30 > sum(lo) / 30 + 2
+def test_banded_r_follows_the_club():
+    hi = [gen_fill.rating_for(f"p{i}", S, 0.95)["R"] for i in range(30)]
+    lo = [gen_fill.rating_for(f"p{i}", S, 0.05)["R"] for i in range(30)]
+    assert sum(hi) / 30 > sum(lo) / 30 + 0.4
     assert gen_fill.rating_for("p1", S, 0.5)["source"].startswith(gen_fill.GENERATED)
 
 
@@ -76,3 +76,14 @@ def test_profiles_on_fixture(tmp_path):
     order = {"none": 0, "L1": 1, "L2": 2, "L3": 3}
     assert order[ai["level"]] >= order[t1["level"]]
     assert "[AI]" in pack_gate.render(ai, "L1")[0]
+
+
+def test_fill_r_stores_r_capped_below_08_without_a_flat_top():
+    """FILL-R: no tier is stored (a hand tier would win over R); the cap is below 0.8 and the order survives above 0.6."""
+    r = gen_fill.rating_for("p1", S, 0.9)
+    assert "tier" not in r and 0 <= r["R"] <= gen_fill.GEN_MAX_R < 0.8
+    mean = lambda p: sum(gen_fill.rating_for(f"q{i}", S, p)["R"] for i in range(200)) / 200
+    assert mean(0.75) < mean(0.85) < mean(0.95)
+    assert max(gen_fill.rating_for(f"q{i}", S, 1.0)["R"] for i in range(200)) <= gen_fill.GEN_MAX_R
+    row = {"ratings": {"a": {"tier": 4, "source": "sourced"}, "b": gen_fill.rating_for("b", S, 0.2)}}
+    assert gen_fill.reband(row, S, 0.9) == 1 and row["ratings"]["a"] == {"tier": 4, "source": "sourced"}

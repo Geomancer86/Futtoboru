@@ -56,6 +56,11 @@ BAND_SOURCE = "generated START65-02: banded by club strength percentile (RP-14)"
 # H-02a (FUT-05 G3): a generated man is never a star: tier 5 (R 0.9) is left to sourced men, whose caps and honours lift
 # them there (evidence_rules). Placeholder (D30); a strong club's fillers stop at tier 4.
 GEN_MAX_TIER = 4
+# FILL-R (D30 placeholder): the banded R is stored (not just its tier), so the club strength order survives above tier 4:
+# R up to GEN_SOFT_FROM is the band itself, above it the band is squeezed so the strongest club's men reach GEN_MAX_R
+# (below 0.8, tier 4) without a flat top: Celtic and Rangers fillers sit above a mid club's.
+GEN_MAX_R = 0.79
+GEN_SOFT_FROM = 0.6
 
 
 def load_strength(path) -> dict:
@@ -87,11 +92,33 @@ def tier_of(r: float) -> int:
 
 def rating_for(pid: str, season: str, percentile: float | None = None) -> dict:
     """A generated rating. Without a percentile: band 2-3, the tier the game gives an unrated League man (unchanged).
-    With one (START65-02): the tier of the banded R, so a strong club's generated man is better than a weak club's."""
+    With one (START65-02, FILL-R): the banded R itself (no tier), so a strong club's generated man is better than a weak club's."""
     if percentile is None:
         rng = random.Random(f"gen_rating|{pid}|{season}")
         return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
-    return {"tier": min(GEN_MAX_TIER, tier_of(band_r(pid, season, percentile))), "roles": [], "source": BAND_SOURCE}
+    return {"R": banded_r(pid, season, percentile), "roles": [], "source": BAND_SOURCE}
+
+
+def banded_r(pid: str, season: str, percentile: float) -> float:
+    """FILL-R: the R stored for a generated or band-filled man: his band_r, squeezed above GEN_SOFT_FROM into
+    [GEN_SOFT_FROM, GEN_MAX_R] (monotone, never a star)."""
+    r = band_r(pid, season, percentile)
+    if r > GEN_SOFT_FROM:
+        r = GEN_SOFT_FROM + (r - GEN_SOFT_FROM) * (GEN_MAX_R - GEN_SOFT_FROM) / (1.0 - GEN_SOFT_FROM)
+    return round(r, 3)
+
+
+def reband(row: dict, season: str, percentile) -> int:
+    """FILL-R: re-band every banded filler of a squad row (a rating whose source is BAND_SOURCE) to the club's current
+    strength, so a rebuilt rating rule reaches the men already made. Sourced ratings are never touched. Returns the count."""
+    if percentile is None:
+        return 0
+    n = 0
+    for m, r in (row.get("ratings") or {}).items():
+        if isinstance(r, dict) and r.get("source") == BAND_SOURCE:
+            row["ratings"][m] = rating_for(m, season, percentile)
+            n += 1
+    return n
 
 
 def squad_target(manifest: dict | None) -> int:
