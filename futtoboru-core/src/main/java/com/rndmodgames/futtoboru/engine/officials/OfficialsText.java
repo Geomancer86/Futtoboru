@@ -63,7 +63,8 @@ public final class OfficialsText {
         }
         MatchVoices.Picker picker = new MatchVoices.Picker(facts.matchKey(), text);
         out.add(new MatchVoices.Line(0, MatchVoices.Voice.REFEREE, MatchVoices.Side.NONE,
-                picker.pick(crew.linesmen() ? "referee_kickoff_lm" : "referee_kickoff", 0, crew.referee().surname(), crew.referee().town(),
+                picker.pick(crew.linesmen() ? "referee_kickoff_lm" : "referee_kickoff", 0, crew.referee().surname(),
+                        crew.referee().town() != null ? crew.referee().town() : text.apply("referee_town_none"), // REV65-R3: never "of null"
                         crew.homeUmpire().surname(), facts.home(), crew.awayUmpire().surname(), facts.away())));
         if (facts.play() != null) {
             for (MatchFacts.Incident i : facts.play().incidents()) {
