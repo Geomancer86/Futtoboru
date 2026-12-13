@@ -1217,7 +1217,7 @@ SPECS = {
 # specs as GameData.java; data only, the game reads none of it yet.
 SEASON_KEY_RE = re.compile(r"^(\d{4})(-(\d{2}|\d{4}))?$")  # 1888-89, 1899-1900, 1891 (a calendar-year season)
 PYRAMID_MOVES = {"auto", "testMatches", "playoff", "promocion", "round", "reElection", "election", "averages",
-                 "assign", "closed", "expand"}
+                 "assign", "closed", "expand", "reclassification"}
 TIE_RULES = {"EXTRA_TIME", "AWAY_GOALS", "AGGREGATE", "REPLAY:SWAP", "REPLAY:SAME", "REPLAY:NEUTRAL", "REPLAY:SWAP*",
              "REPLAY:SAME*", "REPLAY:NEUTRAL*", "PLAYOFF_NEUTRAL", "COIN_TOSS", "LOTS", "PENALTIES", "UPPER_STAYS",
              "SHARED", "CORNERS"}
@@ -1290,7 +1290,7 @@ SPECS.update({
                      "seasons": ("int", False), "minSeasons": ("int", False), "by": ("enum:assign_by", False),
                      "body": ("str", False), "chairs": ("int", False), "targetSize": ("int", False),
                      "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), "blocking": ("bool", False),
-                     "held": ("bool", False), **_GRADE},
+                     "held": ("bool", False), "competition": ("ref:competition", False), **_GRADE},
     # §2.2-2.4: dated blocks of a competition record (D73 Q2)
     "competition_format": {**_DATED, "entry": ("obj:competition_entry", False),
                            "qualificationDay": ("monthday", False), "venue": ("enum:venue_kind", False),
@@ -1903,7 +1903,9 @@ def season_start(v) -> int | None:
 MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "playoff": [("places",)],
               "promocion": [("upperPlaces",), ("lowerPlaces",)], "round": [("groupSize",), ("count",)],
               "reElection": [("count",), ("body",)], "election": [("body",)], "averages": [("seasons",)],
-              "assign": [("by",)], "closed": [], "expand": [("targetSize",)]}
+              "assign": [("by",)], "closed": [], "expand": [("targetSize",)],
+              # FIX-NAC67-E: a reclassification stage (the AFA's Reclasificatorio)
+              "reclassification": [("competition",), ("count",), ("upperPlaces",), ("lowerPlaces",)]}
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
                          "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",

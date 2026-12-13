@@ -242,11 +242,37 @@ class SplitYearCareerTests extends BaseTest {
         return found;
     }
 
+    /** FIX-NAC67-E: each year's Reclasificatorio matches (1967, 1968), played by hand */
+    static final Map<Integer, List<Match>> reclass = new LinkedHashMap<>();
+    /** FIX-NAC67-E: the Primera's and Primera B's clubs of each year before its roll */
+    static final Map<Integer, Set<Long>> primeraOf = new LinkedHashMap<>();
+    static final Map<Integer, Set<Long>> primeraBOf = new LinkedHashMap<>();
+
     private static void rollInto(int year) {
+        primeraOf.put(year - 1, new HashSet<>(ids(Leagues.byDataId(game, ForeignLeagues.ARGENTINA).getLeagueClubs())));
+        primeraBOf.put(year - 1, new HashSet<>(ids(Leagues.byDataId(game, "argentine-primera-b").getLeagueClubs())));
+        if (year - 1 == 1967 || year - 1 == 1968) {
+            // FIX-NAC67-E: the Reclasificatorio opens once every final table is in and is played before the roll
+            game.setGameDate(LocalDateTime.of(year - 1, 12, 20, 0, 0));
+            app.getGameEngine().getAuthorityManager().checkCompetitionsSchedule();
+            List<Match> stage = playUntil(LocalDate.of(year, 12, 31), ReclassificationStage.PATH);
+            reclass.put(year - 1, stage);
+            if (!stage.isEmpty()) {
+                day(lastOf(stage));
+            }
+        }
         game.setGameDate(LocalDateTime.of(year, 1, 2, 0, 0));
         for (int i = 0; i < 3; i++) {
             app.getGameEngine().getAuthorityManager().checkCompetitionsSchedule();
         }
+    }
+
+    private static List<Long> ids(List<Club> clubs) {
+        List<Long> out = new ArrayList<>();
+        for (Club c : clubs) {
+            out.add(c.getId());
+        }
+        return out;
     }
 
     private static void day(LocalDate d) {
@@ -436,7 +462,7 @@ class SplitYearCareerTests extends BaseTest {
                 for (Long id : sec.getClubIds()) {
                     Club c = game.getClubById(id);
                     for (Match m : c.getPlayedMatches()) {
-                        if (m.getBracketPath() != null && m.getCompetitionEditionId().equals(nac.getId())
+                        if (m.getBracketPath() != null && nac.getId().equals(m.getCompetitionEditionId())
                                 && (m.getBracketPath().startsWith(SplitYear.NAC_SEMI)
                                         || m.getBracketPath().equals(SplitYear.NAC_FINAL))) {
                             ko.put(m.getBracketPath(), m);
@@ -644,29 +670,83 @@ class SplitYearCareerTests extends BaseTest {
         }
     }
 
-    /** ER66-06c: after the 1967 Metropolitano two go down and two come up (es Wikipedia; the Reclasificatorio unplayed) */
+    /**
+     * FIX-NAC67-E (D85, RSSSF arg67/arg68): after the 1967 and 1968 Metropolitano the 9th to 11th of each zone and
+     * Primera B's first four play the Reclasificatorio, one table home and away; its first six play the Primera next
+     * year, the other four Primera B, from the game's own results
+     */
     @Test
-    void the1967MetropolitanosBottomTwoGoDownAndPrimeraBsTopTwoComeUp() {
-        List<LeagueStandingRow> rows = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967).getFinalStandings();
-        Set<Long> now = new HashSet<>(); // the 1968 Metropolitano's clubs (the league itself has moved on to 1972)
-        for (CupSection z : SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1968).getSections()) {
-            now.addAll(z.getClubIds());
+    void theReclasificatorioOf1967And1968IsPlayedAndItsFirstSixPlayThePrimera() {
+        for (int year : List.of(1967, 1968)) {
+            CompetitionEdition metro = SplitYear.metropolitanoOf(game, ForeignLeagues.ARGENTINA, year);
+            CompetitionEdition stage = null;
+            for (com.rndmodgames.futtoboru.data.Competition c : game.getAllLeagues()) {
+                if ("argentine-reclasificatorio".equals(c.getDataId())) {
+                    for (CompetitionEdition e : c.getEditions()) {
+                        if (e.getName().endsWith(" " + year)) {
+                            stage = e;
+                        }
+                    }
+                }
+            }
+            assertNotNull(stage, year + ": the Reclasificatorio is played");
+            assertEquals(10, stage.getParticipantClubsIds().size(), year + ": ten clubs");
+            assertEquals(90, reclass.get(year).size(), year + ": home and away, 90 matches");
+            for (CupSection z : metro.getSections()) {
+                List<LeagueStandingRow> rows = new ArrayList<>(z.getRows());
+                rows.sort(java.util.Comparator.comparing(LeagueStandingRow::getPosition));
+                for (int place = 9; place <= 11; place++) {
+                    assertTrue(stage.getParticipantClubsIds().contains(rows.get(place - 1).getClubId()),
+                            year + ": the zone's " + place + "th plays it");
+                }
+                assertFalse(stage.getParticipantClubsIds().contains(rows.get(7).getClubId()), "the 8th does not");
+            }
+            assertEquals(10, stage.getFinalStandings().size(), year + ": its final table");
+            Set<Long> next = new HashSet<>();
+            for (CupSection z : SplitYear.metropolitanoOf(game, ForeignLeagues.ARGENTINA, year + 1).getSections()) {
+                next.addAll(z.getClubIds());
+            }
+            assertEquals(22, next.size(), year + 1 + ": 22 clubs");
+            int up = 0;
+            for (LeagueStandingRow r : stage.getFinalStandings()) {
+                boolean upper = primeraOf.get(year).contains(r.getClubId());
+                boolean lower = primeraBOf.get(year).contains(r.getClubId());
+                assertTrue(upper != lower, "an entrant of one level");
+                assertEquals(r.getPosition() <= 6, next.contains(r.getClubId()),
+                        year + ": place " + r.getPosition() + " of the Reclasificatorio decides the Primera");
+                up += r.getPosition() <= 6 && lower ? 1 : 0;
+            }
+            for (Long id : primeraOf.get(year)) {
+                assertTrue(next.contains(id) || stage.getParticipantClubsIds().contains(id),
+                        "a club not in the stage keeps its place");
+            }
+            for (Long id : next) {
+                assertTrue(primeraOf.get(year).contains(id) || primeraBOf.get(year).contains(id), "no club of C or D");
+            }
+            System.out.println("FIX-NAC67-E " + year + ": " + up + " up from Primera B through the Reclasificatorio");
         }
-        assertEquals(22, years.get(1968).clubs(), "22 in 1968");
-        assertTrue(!now.contains(rows.get(rows.size() - 1).getClubId()) && !now.contains(rows.get(rows.size() - 2).getClubId()),
-                "the 1967 bottom two are in Primera B");
-        assertTrue(now.contains(rows.get(rows.size() - 3).getClubId()), "the third from bottom stays");
     }
 
-    /** FIX-SQUADTARGET: the player's club that went down in 1967 reads the rule and its place in the letter (D46) */
+    /** FIX-SQUADTARGET, FIX-NAC67-E: the player's club sent down by the Reclasificatorio reads its place there (D46) */
     @Test
     void aRelegatedPlayerClubsLetterSaysWhyWithTheRuleAndThePlace() {
-        List<LeagueStandingRow> rows = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967).getFinalStandings();
+        CompetitionEdition stage = null;
+        for (com.rndmodgames.futtoboru.data.Competition c : game.getAllLeagues()) {
+            if ("argentine-reclasificatorio".equals(c.getDataId())) {
+                stage = c.getEditions().get(0);
+            }
+        }
+        assertNotNull(stage);
+        List<LeagueStandingRow> rows = new ArrayList<>(stage.getFinalStandings());
+        rows.sort(java.util.Comparator.comparing(LeagueStandingRow::getPosition));
         Long was = game.getOwner().getCurrentClubId();
-        // the bottom club, else the one above it when the bottom one is the player's own (its letter already went out
-        // at the roll call, so a second copy is a duplicate and is dropped)
-        Long bottom = rows.get(rows.size() - 1).getClubId();
-        Club down = game.getClubById(bottom.equals(was) ? rows.get(rows.size() - 2).getClubId() : bottom);
+        Club down = null;
+        for (LeagueStandingRow r : rows) {
+            if (r.getPosition() > 6 && primeraOf.get(1967).contains(r.getClubId()) && !r.getClubId().equals(was)) {
+                down = game.getClubById(r.getClubId());
+            }
+        }
+        org.junit.jupiter.api.Assumptions.assumeTrue(down != null, "a Primera club went down through the stage");
         League primera = Leagues.byDataId(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA);
         int before = game.getAllMessages().size();
         game.getOwner().setCurrentClubId(down.getId());
@@ -680,8 +760,8 @@ class SplitYearCareerTests extends BaseTest {
         assertEquals(1, sent.size(), "one letter, to the player's club");
         String text = sent.get(0).getPlainTextMessage();
         assertTrue(sent.get(0).getTitle().contains("relegated"), sent.get(0).getTitle());
-        assertTrue(text.contains(" send the bottom two down; you finished "), text);
-        assertTrue(text.contains(" of twenty-"), "the place of the table, in words: " + text);
+        assertTrue(text.contains("Reclasificatorio sends its first six to the "), text);
+        assertTrue(text.contains(" of ten"), "the place of the stage's table, in words: " + text);
         assertTrue(!text.contains("move_why") && !text.contains("{") && !text.contains("argentina-afa"), text);
     }
 

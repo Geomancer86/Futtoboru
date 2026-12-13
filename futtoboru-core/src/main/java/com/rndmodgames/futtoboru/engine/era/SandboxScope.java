@@ -329,7 +329,7 @@ public final class SandboxScope {
                     pairs ? Integer.valueOf(n) : m.pairs(), m.pairing(), m.legs(), m.tie(), m.places(),
                     m.upperPlaces(), m.format(), m.blocking(), null, m.body(), m.chairs(), m.targetSize(),
                     m.fillFrom(), m.held(), m.lowerPlaces(), m.groupSize(), m.qualify(), m.seasons(),
-                    m.minSeasons()));
+                    m.minSeasons(), m.competition()));
         }
         return List.copyOf(out);
     }

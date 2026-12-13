@@ -1673,6 +1673,48 @@ public final class SplitYear {
                 }
             }
         }
+        clearDays(game, made);
+    }
+
+    /** FIX-NAC67-E: why a club's own match was moved for a stage of the split year ({@link Match#getPostponedWhy()}) */
+    public static final String WHY_STAGE = "stage";
+
+    /**
+     * FIX-NAC67-E (D31): a stage match (a Torneo Regional group, the Nacional) dated on a day one of its clubs already
+     * plays another competitive match of another competition (the Liga Cordobesa's Sunday) moves that match to a free
+     * day by the rearranging rule ({@link com.rndmodgames.futtoboru.engine.temporal.Postponements#postponeFor}), so no
+     * club plays twice a day. A continental tie keeps its day (its own calendar re-fixes around it); friendlies are
+     * called off by the clash check.
+     */
+    static void clearDays(SaveGame game, List<Match> made) {
+        LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+        if (today == null) {
+            return;
+        }
+        java.util.Set<Long> stage = new java.util.HashSet<>();
+        for (Match m : made) {
+            stage.add(m.getId());
+        }
+        for (Match m : made) {
+            LocalDate day = m.getMatchDateTime().toLocalDate();
+            for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
+                Club c = game.getClubById(id);
+                for (Match other : c != null && c.getScheduledMatches() != null ? new ArrayList<>(c.getScheduledMatches())
+                        : List.<Match>of()) {
+                    if (other == null || stage.contains(other.getId()) || Boolean.TRUE.equals(other.getIsPlayed())
+                            || other.getMatchDateTime() == null || !day.equals(other.getMatchDateTime().toLocalDate())
+                            || other.getMatchType() == null || other.getMatchType() == Match.FRIENDLY_MATCH
+                            || other.isContinental()
+                            || (other.getCompetitionId() != null && other.getCompetitionId().equals(m.getCompetitionId()))) {
+                        continue;
+                    }
+                    LocalDate to = com.rndmodgames.futtoboru.engine.temporal.Postponements.postponeFor(game, other,
+                            day.isAfter(today) ? day : today, WHY_STAGE); // a later free day, as a match put off
+                    Log.info(Log.ENGINE_SCHEDULING, "SplitYear", "Match " + other.getId() + " of " + c.getName()
+                            + " moved from " + day + " to " + to + ": a stage match that day (" + m.getBracketPath() + ")");
+                }
+            }
+        }
     }
 
     /** the matches of the sections' clubs that pass {@code filter}, each once */
