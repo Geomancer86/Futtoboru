@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-REV88-E (REV88-09..12: 1888 Finances figures agree, home friendly gates, Committee/weather lines, digest date), FIX-NATARG-B (NATARG-02/03/04/05/07/08/09: Herald + Newspaper tab, sender, national ledger, one period-name resolver, plural, SA friendlies, male proposers), FIX-REV88-D (REV88-08/13: own goals 11%, 1888 blowouts + early dismissal), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REV88-E`, `ws/FIX-NATARG-B`, `ws/FIX-REV88-D`, `ws/FIX-SCO65-A`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-REV88-E (REV88-09..12: 1888 Finances figures agree, home friendly gates, Committee/weather lines, digest date), FIX-REV88-D (REV88-08/13: own goals 11%, 1888 blowouts + early dismissal), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REV88-E`, `ws/FIX-REV88-D`, `ws/FIX-SCO65-A`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
