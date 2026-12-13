@@ -2,7 +2,6 @@ package com.rndmodgames.futtoboru.system.save;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -32,9 +31,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 
 /**
- * NAT-ARG67 (save v19): a v18 save has no {@code cappedHolder} and loads as it was; the holding club of the sourced
- * capped men is made lazily the first day a side's pool needs it (never in an era with no sourced caps), and then
- * round-trips through the save.
+ * NAT-ARG67 (save v19): a v18 save has no {@code cappedHolder} and loads as it was; FIX-NATARG-A: no holding club of
+ * sourced capped men is ever made (call-ups are club men only), in any era.
  */
 @Tag("slow")
 class CappedHolderSaveTests {
@@ -77,15 +75,12 @@ class CappedHolderSaveTests {
         NationalCapped.uniqueClubs(back, LocalDate.of(1893, 6, 1));
         assertNull(back.getCappedHolder(), "an era with no sourced caps leaves the save as it was");
 
-        // 1967: the holder is made on the day it is needed, and keeps through a save
+        // FIX-NATARG-A: no era makes a holder any more: the call-ups are club men only
         NationalCapped.uniqueClubs(back, LocalDate.of(1967, 6, 1));
-        assertNotNull(back.getCappedHolder());
-        int men = back.getCappedHolder().getPlayers().size();
-        assertTrue(men > 0, "the sourced men of no club are in it");
+        assertNull(back.getCappedHolder(), "1967 makes no holding club of sourced stubs");
         LoadResult again = SaveCodec.decode(SaveCodec.encode(back, "NAT-ARG67", AT));
         assertTrue(again.isLoaded(), again.toString());
-        assertEquals(men, again.getGame().getCappedHolder().getPlayers().size());
-        assertTrue(NationalCapped.isHolder(again.getGame().getCappedHolder()));
+        assertNull(again.getGame().getCappedHolder());
     }
 
     private static String read() throws IOException {
