@@ -61,7 +61,7 @@ def test_afa_names_by_date():
     assert validate.body_name_on(afa, "1893-02-21") == "Argentine Association Football League"
     assert validate.body_name_on(afa, "1905-06-01") == "Argentine Football Association"
     assert validate.body_name_on(afa, "1934-11-02") == "Asociacion de Football Amateur y Profesionales"
-    assert validate.body_name_on(afa, "1965-04-01") == "Asociacion del Futbol Argentino"
+    assert validate.body_name_on(afa, "1965-04-01") == "Asociación del Fútbol Argentino"
 
 
 @pytest.mark.parametrize("names, text", [

@@ -523,8 +523,7 @@ public class FriendlyArranger {
                     || hasMatchOn(club, day, null) || hasProposalOn(club, day)) {
                 continue;
             }
-            double chance = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(g, club, day)
-                    .getFriendlyChance();
+            double chance = seekChance(g, club, day);
             if (random.nextDouble() < chance) {
                 seekers.add(club);
             }
@@ -558,6 +557,7 @@ public class FriendlyArranger {
             }
             Club opponent = seekers.remove(pick);
             boolean atHome = random.nextBoolean();
+            atHome = visitToTheInterior(own, opponent, atHome); // ARG67R-01: a Buenos Aires club's visit
             // E-05 S9 (D31): the host may hold the friendly under lamps; the roll is on its own fork
             Club host = atHome ? own : opponent;
             Club visitor = atHome ? opponent : own;
@@ -593,6 +593,46 @@ public class FriendlyArranger {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", fixed.size() + " AI friendlies fixed for " + day);
         }
         return fixed;
+    }
+
+    /** ARG67R-01: a club with no match within this many days of the day is "idle" (placeholder, D30). */
+    public static final int IDLE_DAYS = 6;
+
+    /**
+     * ARG67R-01 (D31, player's committee and AI clubs alike): the chance a club seeks a friendly on {@code day}: its
+     * standing's {@code friendlyChance}, raised to {@code idleFriendlyChance} (economy.json, dated data; 0 = off) when
+     * the club has no match within {@link #IDLE_DAYS} of the day, so an interior league's club with a fixture every
+     * fortnight fills its empty weeks with the visits real interior clubs had.
+     */
+    static double seekChance(SaveGame g, Club club, LocalDate day) {
+        com.rndmodgames.futtoboru.data.ClubEconomy economy = com.rndmodgames.futtoboru.engine.finances.ClubEconomies
+                .of(g, club, day);
+        double chance = economy.getFriendlyChance();
+        double idle = economy.getIdleFriendlyChance();
+        if (idle > chance && isIdle(club, day)) {
+            return idle;
+        }
+        return chance;
+    }
+
+    /** True when {@code club} has no unplayed match within {@link #IDLE_DAYS} of {@code day} */
+    static boolean isIdle(Club club, LocalDate day) {
+        for (int d = -IDLE_DAYS; d <= IDLE_DAYS; d++) {
+            if (d != 0 && hasMatchOn(club, day.plusDays(d), null)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /**
+     * ARG67R-01: when one club plays in a regional pyramid (an interior league) and the other does not (a metropolitan
+     * club), the interior club hosts: the visit of a Buenos Aires side is the draw. Otherwise the coin stands.
+     */
+    private static boolean visitToTheInterior(Club first, Club second, boolean coin) {
+        boolean a = FriendlyReach.regionOf(first) != null;
+        boolean b = FriendlyReach.regionOf(second) != null;
+        return a == b ? coin : a;
     }
 
     /**
@@ -762,8 +802,7 @@ public class FriendlyArranger {
                 || hasProposalOn(player, day) || proposalToOn(player, day)) {
             return;
         }
-        double chance = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game(), player, day)
-                .getFriendlyChance();
+        double chance = seekChance(game(), player, day);
         if (random.nextDouble() >= chance) {
             return;
         }
@@ -778,7 +817,7 @@ public class FriendlyArranger {
             return;
         }
         seekers.remove(from);
-        boolean atHome = random.nextBoolean();
+        boolean atHome = visitToTheInterior(from, player, random.nextBoolean()); // ARG67R-01
         // E-05 S9 (D31): the AI host may invite the manager's club to a night under the lamps (it then plays at home)
         GameData data = DatabaseLoader.getInstance().getGameData();
         ExhibitionArranger.AiNight night = ExhibitionArranger.aiRoll(game(), data, Futtoboru.randomOf(app), from,

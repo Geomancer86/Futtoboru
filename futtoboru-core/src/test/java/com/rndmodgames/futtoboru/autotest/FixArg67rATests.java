@@ -79,7 +79,7 @@ class FixArg67rATests extends BaseTest {
             }
         }
         assertTrue(afa >= 0 && fa >= 0 && afa < fa, "the AFA (" + afa + ") before England's bodies (" + fa + ")");
-        assertEquals("Asociacion del Futbol Argentino", data.nameOn("aafl", day));
+        assertEquals("Asociación del Fútbol Argentino", data.nameOn("aafl", day));
     }
 
     @Test

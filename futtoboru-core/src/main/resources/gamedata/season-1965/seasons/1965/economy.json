@@ -10,6 +10,7 @@
     "subscriptions": 225.0,
     "overheads": 1.0,
     "friendlyChance": 0.7,
+    "idleFriendlyChance": 0.9,
     "friendlyGuarantee": 337.5,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
@@ -37,6 +38,7 @@
     "subscriptions": 337.5,
     "overheads": 0.25,
     "friendlyChance": 0.85,
+    "idleFriendlyChance": 0.9,
     "friendlyGuarantee": 112.5,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
@@ -63,6 +65,7 @@
     "subscriptions": 421.875,
     "overheads": 0.1,
     "friendlyChance": 0.7,
+    "idleFriendlyChance": 0.9,
     "friendlyGuarantee": 56.25,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
