@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * NAT-D-ED74 (D88): the World Cups 1974-86 and the Copa America 1975-89 as data: each edition loads with its host
  * and dates, the period names come from the data, and the formats the engine cannot play are declared in the data.
  */
+@Tag("long") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class NationalEditions1974Tests extends BaseTest {
 
     private static final GameData DATA = GameData.load(new GameData.ClasspathSource("gamedata"));

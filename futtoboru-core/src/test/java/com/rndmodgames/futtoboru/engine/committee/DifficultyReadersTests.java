@@ -11,6 +11,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
  * the data says; Normal is the identity; Custom rows apply; and an AI club, committee and secretary is identical at
  * every level.
  */
+@Tag("slow") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class DifficultyReadersTests extends BaseTest {
 
     private SaveGame game;

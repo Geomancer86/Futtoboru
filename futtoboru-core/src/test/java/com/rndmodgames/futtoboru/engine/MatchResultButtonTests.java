@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * V-01: on a match day the Match Result button plays the manager's match. The game clock stands at 04:00 and
  * kick-off is 15:00 (P2-11), so the match used to count as "in the future" and the result screen stayed empty.
  */
+@Tag("slow") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class MatchResultButtonTests extends BaseTest {
 
     @AfterAll

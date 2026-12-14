@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * NAT-11b (D88): a generated finals field is decided by its qualifying: the qualifiers, the hosts and the holders play
  * the finals, the draw is made on its dated day from the career's seed, and a save mid-qualifiers continues.
  */
+@Tag("long") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class TournamentDrawTests extends BaseTest {
 
     private static final String QUALIFYING = "world-cup-1970-qualifying";
