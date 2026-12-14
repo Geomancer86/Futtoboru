@@ -35,7 +35,7 @@ public class SetPieceTakersPanel extends VisTable {
     /** Actor names for the headless tests. */
     public static final String NAME = "tac-takers", CORNER = "tac-taker-corner", FREE_KICK = "tac-taker-freekick",
             LONG_THROW = "tac-taker-longthrow", PENALTY = "tac-taker-penalty", MARKER = "tac-taker-marker",
-            TARGET = "tac-taker-target";
+            TARGET = "tac-taker-target", WHY = "tac-taker-why";
 
     /** a man (null: nobody named) in a box */
     private record Pick(Long id, String label) {
@@ -66,6 +66,11 @@ public class SetPieceTakersPanel extends VisTable {
         VisLabel title = new WrapLabel(LanguageModLoader.getValue("tac_m_takers_title"));
         title.setColor(UiTheme.color("text.heading"));
         add(title).left().colspan(2).row();
+        VisLabel why = new WrapLabel(LanguageModLoader.getValue("tac_m_takers_why")); // TACUI-TASK: every group says why
+        why.setName(WHY);
+        why.setWrap(true);
+        why.setColor(UiTheme.color("text.secondary"));
+        add(why).left().colspan(2).width(UiTheme.size("col.label") + UiTheme.size("col.wide")).minWidth(WrapLabel.narrowest()).row();
         Array<Pick> ours = new Array<>();
         ours.add(new Pick(null, LanguageModLoader.getValue("tac_m_taker_best")));
         for (Long id : s.selectedIds()) {
