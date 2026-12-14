@@ -72,6 +72,7 @@ class TacticEcsEffectTest {
         double passes, lofted, headers, crosses, clears, crossField;
         double keeperPunts, keeperThrows, keeperReach;
         double lineSum, lineN, markSum, markN, widthSum, widthN, chSum, chN, wingSum, wingN;
+        double pressersOwn, pressOwnN, pressersHigh, pressHighN; // CAL-TAC66: by where the ball is
         double pressers, pressN, keeperCharges, rushTicks, fwdCharges, reserveEnd, matches;
         double restartsByBack, restarts;
 
@@ -97,6 +98,14 @@ class TacticEcsEffectTest {
 
         double press() {
             return pressers / pressN;
+        }
+
+        double pressOwnThird() {
+            return pressersOwn / Math.max(1, pressOwnN);
+        }
+
+        double pressUpfield() {
+            return pressersHigh / Math.max(1, pressHighN);
         }
 
         double puntShare() {
@@ -308,6 +317,11 @@ class TacticEcsEffectTest {
                 }
                 if (defending && Math.hypot(ball.x - b.x, ball.y - b.y) < 10) {
                     t.pressers++;
+                    if (s * ball.x < -OWN_THIRD_M) {
+                        t.pressersOwn++;
+                    } else {
+                        t.pressersHigh++;
+                    }
                 }
                 MoveCommand mv = e.getComponent(MoveCommand.class);
                 if (mv != null && mv.charge) {
@@ -325,6 +339,11 @@ class TacticEcsEffectTest {
             }
             if (defending) {
                 t.pressN++;
+                if (s * ball.x < -OWN_THIRD_M) {
+                    t.pressOwnN++;
+                } else {
+                    t.pressHighN++;
+                }
             }
         }
         double reserve = 0;
@@ -376,6 +395,23 @@ class TacticEcsEffectTest {
     @Test
     void combinedMarksTighter() {
         less("defence:combined marker gap (m)", play(tactic("defence:combined"), false).mark(), control.mark());
+    }
+
+    /** CAL-TAC66: the ball this far into a side's own half counts as in its own third (about a third of the pitch). */
+    private static final double OWN_THIRD_M = 17;
+
+    /**
+     * CAL-TAC66: closing down goes to the man up the pitch; in the side's own third its extra man holds his place (he
+     * used to stand as a free second cover man there, a gain without a cost).
+     */
+    @Test
+    void goToManClosesDownUpfieldNotInItsOwnThird() {
+        Tally t = play(tactic("closing:goToMan"), false);
+        double upfield = t.pressUpfield() - control.pressUpfield();
+        double own = t.pressOwnThird() - control.pressOwnThird();
+        System.out.println(String.format(Locale.ROOT, "CAL-TAC66 goToMan extra men near the ball: upfield %+.3f, own third %+.3f",
+                upfield, own));
+        assertTrue(upfield > own, "goToMan's extra man near the ball: upfield " + upfield + ", own third " + own);
     }
 
     @Test

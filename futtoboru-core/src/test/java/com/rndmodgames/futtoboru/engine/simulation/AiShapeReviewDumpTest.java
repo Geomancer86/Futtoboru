@@ -70,7 +70,8 @@ class AiShapeReviewDumpTest extends BaseTest {
     }
 
     private record Played(int hg, int ag, Map<String, String> home, Map<String, String> away, int subsH, int subsA,
-            int reds, int injuries, int cornersAgainstHome, int cornerGoalsAgainstHome) {
+            int reds, int injuries, int cornersAgainstHome, int cornerGoalsAgainstHome, int shotsH, int shotsA,
+            int foulsH, int foulsA) {
     }
 
     /**
@@ -117,6 +118,7 @@ class AiShapeReviewDumpTest extends BaseTest {
         w.playToEnd();
         MatchOutcome o = w.outcome();
         int sh = 0, sa = 0, reds = 0, injuries = 0, cornersAgainst = 0, cornerGoalsAgainst = 0;
+        int shotsH = 0, shotsA = 0, foulsH = 0, foulsA = 0;
         int lastAwayCorner = -10;
         MatchEventLog log = MatchEventLog.decode(o.eventLog());
         if (log != null) {
@@ -131,6 +133,20 @@ class AiShapeReviewDumpTest extends BaseTest {
                         }
                     }
                     case SENDING_OFF -> reds++;
+                    case SHOT -> {
+                        if (homeSide) {
+                            shotsH++;
+                        } else {
+                            shotsA++;
+                        }
+                    }
+                    case FOUL -> {
+                        if (homeSide) {
+                            foulsH++;
+                        } else {
+                            foulsA++;
+                        }
+                    }
                     case INJURY -> injuries++;
                     case CORNER -> {
                         if (!homeSide) {
@@ -149,7 +165,26 @@ class AiShapeReviewDumpTest extends BaseTest {
             }
         }
         return new Played(o.homeGoals(), o.awayGoals(), describe(hs), describe(as), sh, sa, reds, injuries,
-                cornersAgainst, cornerGoalsAgainst);
+                cornersAgainst, cornerGoalsAgainst, shotsH, shotsA, foulsH, foulsA);
+    }
+
+    private static double mean(double[] v) {
+        double s = 0;
+        for (double x : v) {
+            s += x;
+        }
+        return v.length == 0 ? 0 : s / v.length;
+    }
+
+    private static double se(double[] v) {
+        if (v.length < 2) {
+            return 0;
+        }
+        double m = mean(v), s = 0;
+        for (double x : v) {
+            s += (x - m) * (x - m);
+        }
+        return Math.sqrt(s / (v.length - 1) / v.length);
     }
 
     private static Map<String, String> describe(TeamSheet s) {
@@ -203,8 +238,10 @@ class AiShapeReviewDumpTest extends BaseTest {
         EcsMatchEngineAdapter ecs = new EcsMatchEngineAdapter();
         ExecutorService pool = Executors.newFixedThreadPool(Math.max(1, Runtime.getRuntime().availableProcessors() / 2));
         List<Future<Played>> fs = new ArrayList<>();
+        // CAL-TAC66: -Dtac66ai.cmpOnly=true skips the review slice (controlled comparisons only)
+        boolean cmpOnly = Boolean.getBoolean("tac66ai.cmpOnly");
         try {
-            for (int i = 0; i < sample.size(); i++) {
+            for (int i = 0; i < (cmpOnly ? 0 : sample.size()); i++) {
                 Cal65AdvisoryTest.Pairing p = sample.get(i);
                 final int idx = i;
                 fs.add(pool.submit((Callable<Played>) () -> play(ecs, root, clubs, p, idx, null, null)));
@@ -248,8 +285,11 @@ class AiShapeReviewDumpTest extends BaseTest {
             // TAC66AI-08: strength-controlled comparisons: the same home club, the same seeds, one setting forced
             b.append("\n== controlled comparisons (home side forced, same club, same seeds; ").append(CMP)
                     .append(" matches per arm) ==\n");
-            String[][] arms = { {"cornerDefence", "zonal"}, {"cornerDefence", "man"}, {"closing", "wait"},
-                    {"closing", "goToMan"} };
+            // CAL-TAC66: -Dtac66ai.arms=setting:step,... (the first arm of each setting is the paired base)
+            String[][] arms = java.util.Arrays.stream(System.getProperty("tac66ai.arms",
+                    "cornerDefence:zonal,cornerDefence:man,closing:wait,closing:goToMan,tempo:usual,tempo:patient")
+                    .split(",")).map(a -> a.split(":")).toArray(String[][]::new);
+            Map<String, List<Played>> base = new HashMap<>();
             for (String[] arm : arms) {
                 List<Future<Played>> cf = new ArrayList<>();
                 for (int i = 0; i < Math.min(CMP, sample.size()); i++) {
@@ -258,15 +298,33 @@ class AiShapeReviewDumpTest extends BaseTest {
                     cf.add(pool.submit((Callable<Played>) () -> play(ecs, root, clubs, p, idx, arm[0], arm[1])));
                 }
                 Tally t = new Tally();
-                int ca = 0, cga = 0;
+                int ca = 0, cga = 0, shf = 0, sha = 0, ff = 0, fa = 0;
+                List<Played> rows = new ArrayList<>();
                 for (Future<Played> f : cf) {
                     Played r = f.get();
+                    rows.add(r);
                     t.add(r.hg(), r.ag());
                     ca += r.cornersAgainstHome();
                     cga += r.cornerGoalsAgainstHome();
+                    shf += r.shotsH();
+                    sha += r.shotsA();
+                    ff += r.foulsH();
+                    fa += r.foulsA();
                 }
-                b.append(String.format(Locale.ROOT, "%-24s %s  corners against %.2f  goals <=1' after them %d%n",
-                        arm[0] + "=" + arm[1], t.show(), ca / (double) Math.max(1, t.n), cga));
+                double n = Math.max(1, t.n);
+                b.append(String.format(Locale.ROOT,
+                        "%-24s %s  shots %.1f-%.1f  fouls by %.1f against %.1f  corners against %.2f  goals <=1' after them %d%n",
+                        arm[0] + "=" + arm[1], t.show(), shf / n, sha / n, ff / n, fa / n, ca / n, cga));
+                List<Played> b0 = base.putIfAbsent(arm[0], rows);
+                if (b0 != null) { // paired difference to the setting's base arm (same fixtures, same seeds)
+                    double[] dF = new double[rows.size()], dA = new double[rows.size()];
+                    for (int k = 0; k < rows.size(); k++) {
+                        dF[k] = rows.get(k).hg() - b0.get(k).hg();
+                        dA[k] = rows.get(k).ag() - b0.get(k).ag();
+                    }
+                    b.append(String.format(Locale.ROOT, "%-24s paired vs base: GF %+.2f (se %.2f)  GA %+.2f (se %.2f)%n",
+                            "", mean(dF), se(dF), mean(dA), se(dA)));
+                }
             }
             Path out = Path.of("target/tac66-ai-review.txt");
             Files.createDirectories(out.getParent());

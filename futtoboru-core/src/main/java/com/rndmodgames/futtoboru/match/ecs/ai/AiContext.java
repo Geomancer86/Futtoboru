@@ -237,6 +237,32 @@ final class AiContext {
     }
 
     /**
+     * CAL-TAC66 (placeholder D30): closing down (goToMan) goes to the man up the pitch, not in the side's own third:
+     * there its extra chaser used to stand as a second cover man between the ball and goal, a defensive gain with no
+     * cost (same fixtures: ~0.3 goals a match fewer against and as many for). The share of the pitch from the side's
+     * own goal line where the tactic's extra chasers hold back.
+     */
+    static final double CLOSING_HOLD_SHARE = 1.0 / 3;
+
+    /**
+     * CAL-TAC66: the tactic's extra chasers player i holds back because the ball, as he reads it, is in his side's own
+     * third (0 without a closing tactic, and for a side with a press zone, which has its own rule).
+     */
+    int closingHeldBack(int i) {
+        TacticKnobs tk = tactics[side[i]].knobs();
+        if (tk.neutral() || tk.pressFromM() > 0) {
+            return 0;
+        }
+        int ph = phaseOf(i);
+        int ordered = teamChasers[side[i]][ph] - extraChasers[ph];
+        if (ordered <= 0) {
+            return 0;
+        }
+        double own = tactics[side[i]].attackSign * perception[i].ballX + hl; // metres from his own goal line
+        return own < 2 * hl * CLOSING_HOLD_SHARE ? ordered : 0;
+    }
+
+    /**
      * TAC66-05: side {@code team} is in its counter-attack window: its tactic orders the counter ({@code counterS},
      * the window {@link #COUNTER_WINDOW_S} x the knob), it won the ball in open play less than that ago and still has
      * it (an attacking phase). Always false for a side without the order.

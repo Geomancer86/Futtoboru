@@ -467,7 +467,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
                 + c.chasersOf(i) // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
-                + c.pressZoneOf(i); // TAC66-06: the press zone (0 without one)
+                + c.pressZoneOf(i) // TAC66-06: the press zone (0 without one)
+                - c.closingHeldBack(i); // CAL-TAC66: closing down holds back in the side's own third
         // TAC66-24: a man-marker stays with his man: a second man to the ball only near him, no run back home
         boolean manMarker = !ourBall && !passenger && c.manMarking(i) > 0;
         if (!ourBall && !passenger && (manMarker ? c.manOnBall(i) || c.rank < chasers && c.manNearBall(i)

@@ -133,6 +133,25 @@ class TempoCounterEcsTest {
                 patient[1]) + ", quick " + perQuick + " " + List.of(quick[0], quick[1]));
     }
 
+    /** Pooled over the matches, the corners the home side concedes. */
+    private static long cornersAgainst(TacticKnobs home) {
+        return IntStream.range(0, MATCHES).parallel().mapToLong(k -> play("tac66-05-" + k, 45, home, null, 1965L + k)
+                .events().events().stream().filter(e -> e.type() == MatchEventType.CORNER && e.side() == Team.AWAY)
+                .count()).sum();
+    }
+
+    /**
+     * CAL-TAC66: patience was the ball sideways and back in front of the side's own goal (a patient side conceded ~3.5
+     * times the corners and ~1.6 goals a match more on the same fixtures). A patient side now concedes about as many
+     * corners as a neutral one.
+     */
+    @Test
+    void aPatientSideDoesNotGiveTheBallAwayInFrontOfItsOwnGoal() {
+        long patient = cornersAgainst(PATIENT);
+        long neutral = cornersAgainst(null);
+        assertTrue(patient <= neutral * 1.5 + 3, "corners against: patient " + patient + ", neutral " + neutral);
+    }
+
     @Test
     void aCounterAttackingSideShootsMoreSoonAfterWinningTheBall() {
         long[] counter = pooled(COUNTER);

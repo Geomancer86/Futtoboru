@@ -92,7 +92,9 @@ class PressZoneEcsTest {
         System.out.println(String.format(Locale.ROOT,
                 "TAC66-06 balls won in their half: pressHigh %.0f, goToMan %.0f, wait %.0f", high, man, wait));
         assertTrue(high > wait, "pressHigh " + high + " vs wait " + wait);
-        assertTrue(high > man, "the zone goes in harder than go to the man: " + high + " vs " + man);
+        // CAL-TAC66: goToMan now pushes its line up 5 m and holds back only in its own third, so it wins about as many
+        // balls in their half as the zone (368 v 373 on these seeds); the zone must not win fewer beyond 3 %
+        assertTrue(high >= 0.97 * man, "the zone wins as many there as go to the man: " + high + " vs " + man);
     }
 
     private static EcsMatchEngine engine() {
