@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TEST-SPLITKO (unit tests for SplitYear.step knock-out days/grounds/tie from data (PACK-ARG67Z left untested); Primera B 1967 ends 5 Aug check), REV-ARG68-RE (re-run Arg68BaSeamTest (Huracán, Tigre) + the Jujuy turn after FIX-ARG68-A/B/C, ECO-ARG-MEANS, PACK-ARG68: count trainer notices a month, squad turnover, welcome/aims, paper tables; fix what is off), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TEST-SPLITKO`, `ws/REV-ARG68-RE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-ENG65-MONEY (England 1965-66 money after ECO-ARG-MEANS (means now priced at the dated admission table), FIX-ARG68-B means-capped asks, neutral cup gates: a big, a mid and a Fourth Division club half a season; signings, wage asks, balances; bugs as cards), REV-ARG68-RE (re-run Arg68BaSeamTest (Huracán, Tigre) + the Jujuy turn after FIX-ARG68-A/B/C, ECO-ARG-MEANS, PACK-ARG68: count trainer notices a month, squad turnover, welcome/aims, paper tables; fix what is off), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ENG65-MONEY`, `ws/REV-ARG68-RE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
