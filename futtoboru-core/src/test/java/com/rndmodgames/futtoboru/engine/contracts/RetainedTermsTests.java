@@ -61,7 +61,7 @@ public class RetainedTermsTests extends BaseTest {
     }
 
     private BigDecimal asking(Player p) {
-        return ContractTerms.askingWage(p, contracts.bandOf(mine, 1889), APRIL.toLocalDate());
+        return contracts.askingFor(mine, p); // the ask the draft reads: means band + askNear (ENG65MB/MC/C)
     }
 
     @Test

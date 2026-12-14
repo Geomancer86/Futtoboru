@@ -476,6 +476,20 @@ public class ContractManager {
     }
 
     /**
+     * What he asks for next season at this club: the one ask the draft, the answer and the list's word all read
+     * (means band of the club, then {@link StartingTerms#askNear}).
+     */
+    public BigDecimal askingFor(Club club, Player p) {
+        SaveGame g = game();
+        if (g == null || g.getGameDate() == null || p == null) {
+            return BigDecimal.ZERO;
+        }
+        int next = runningSeason(g, club) + 1;
+        LocalDate day = g.getGameDate().toLocalDate();
+        return StartingTerms.askNear(club, p, StartingTerms.meansBand(g, club, bandOf(club, next), next, day), day);
+    }
+
+    /**
      * RET-02d "Offer what he asks": retained at his asking wage for next season and the summer pay he has now (what
      * his answer weighs the offer against, so he wants nothing more), as a draft. An amateur is asked to stay on
      * expenses. Nothing changes once he accepted or while the terms are with him.
