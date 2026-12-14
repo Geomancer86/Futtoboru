@@ -41,6 +41,12 @@ public final class CupCeremony {
      */
     public static String stageText(String roundName, String cupName, Club mine, Club opponent, LocalDateTime date,
             Club homeClub) {
+        return stageText(roundName, cupName, mine, opponent, date, homeClub, null);
+    }
+
+    /** R88-01: {@code neutralGround} (a neutral tie's ground name) replaces the home club's ground, in the final too */
+    public static String stageText(String roundName, String cupName, Club mine, Club opponent, LocalDateTime date,
+            Club homeClub, String neutralGround) {
         boolean fin = isFinal(roundName);
         if (!fin && !isSemiFinal(roundName)) {
             return null;
@@ -51,7 +57,8 @@ public final class CupCeremony {
         if (date != null) {
             text.append(' ').append(LanguageModLoader.format("msg_cup_stage_date", GameFormat.mediumDate(date.toLocalDate())));
         }
-        String ground = !fin && homeClub != null && homeClub.getStadium() != null ? homeClub.getStadium().getName() : null;
+        String ground = neutralGround != null ? neutralGround
+                : !fin && homeClub != null && homeClub.getStadium() != null ? homeClub.getStadium().getName() : null;
         if (ground != null && !ground.isEmpty()) {
             text.append(' ').append(LanguageModLoader.format("msg_cup_stage_ground", ground));
         }

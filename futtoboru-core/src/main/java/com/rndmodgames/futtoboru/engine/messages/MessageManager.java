@@ -630,6 +630,11 @@ public class MessageManager {
      * Create a cup draw result message
      */
     public Message createCupDrawResultMessage(com.rndmodgames.futtoboru.data.Competition cup, Club club, Club opponent, LocalDateTime matchDate, String roundName) {
+        return createCupDrawResultMessage(cup, club, opponent, matchDate, roundName, null);
+    }
+
+    /** R88-01: {@code venue} is the data id of the neutral ground of the tie (null at a club's own ground) */
+    public Message createCupDrawResultMessage(com.rndmodgames.futtoboru.data.Competition cup, Club club, Club opponent, LocalDateTime matchDate, String roundName, String venue) {
         if (cup == null || club == null || opponent == null || clubless()) {
             return null; // NATREV-06: "Your club ..." goes only to a manager with a club
         }
@@ -661,10 +666,13 @@ public class MessageManager {
         }
         content.append("\n\n");
         // CUP65-08: the letter leads with the player's own tie: home or away, and who
-        content.append(LanguageModLoader.format(
-                mineAway && !mineHome ? "msg_cup_draw_result_you_away" : "msg_cup_draw_result_you_home",
+        com.rndmodgames.futtoboru.data.Stadium neutral = venue == null || venue.isBlank() ? null
+                : com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(venue);
+        content.append(LanguageModLoader.format(neutral != null ? "msg_cup_draw_result_you_neutral"
+                : mineAway && !mineHome ? "msg_cup_draw_result_you_away" : "msg_cup_draw_result_you_home",
                 com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club),
-                com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent)));
+                com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent),
+                neutral != null ? neutral.getName() : ""));
         content.append("\n\n");
 
         if (matchDate != null) {
@@ -675,7 +683,7 @@ public class MessageManager {
         
         // CUP65-08: a semi-final or final gets its own line (date, ground) and one press line
         String stage = com.rndmodgames.futtoboru.engine.cup.CupCeremony.stageText(roundName, cup.getName(), club,
-                opponent, matchDate, mineAway && !mineHome ? opponent : club);
+                opponent, matchDate, mineAway && !mineHome ? opponent : club, neutral != null ? neutral.getName() : null);
         if (stage != null) {
             content.append("\n\n").append(stage);
         }

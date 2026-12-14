@@ -72,6 +72,14 @@ class Eng88ReviewDumpTest {
         dump("1888-89", "england", "everton", 0, true, LocalDate.of(1889, 1, 2), 420, "-autumn");
     }
 
+    /** REV-88-1214: Preston (ECS) and Stoke (instant) from the start to 1 Apr 1889 (FA Cup final at the Oval 30 Mar). */
+    @Test
+    void dumpSpring1889() throws Exception {
+        ScreenSweepTest.loadBundle();
+        dump("1888-89", "england", "preston-north-end", 0, true, LocalDate.of(1889, 4, 1), 420, "-spring");
+        dump("1888-89", "england", "stoke", 0, false, LocalDate.of(1889, 4, 1), 420, "-spring");
+    }
+
     private void dump(String seasonId, String countryId, String clubId, int months, boolean ecs, LocalDate until,
             int maxDays, String suffix) throws Exception {
         DatabaseLoader.chooseStartSeason(null);
