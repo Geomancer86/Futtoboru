@@ -32,7 +32,13 @@ class CupGateFloorTests extends BaseTest {
         assertEquals(0, MatchSimulator.cupDailyFloor(world.game, tie, world.club(0), expected, 0), "nothing left to sell");
 
         Match league = world.leagueMatch(world.club(0), world.club(1));
-        assertEquals(0, MatchSimulator.cupDailyFloor(world.game, league, world.club(0), 0, 7), "a League match: its own sale");
+        // R88B-01: a League match sells to its recorded crowd over the days too
+        int leagueExpected = MatchSimulator.expectedGate(world.game, league, world.club(0));
+        int leagueSold = 0;
+        for (long days = 7; days >= 0; days--) {
+            leagueSold += MatchSimulator.cupDailyFloor(world.game, league, world.club(0), leagueSold, days);
+        }
+        assertTrue(leagueSold >= leagueExpected && leagueSold <= leagueExpected + 8, "league sold " + leagueSold + " of " + leagueExpected);
         tie.setCharity("hospital");
         assertEquals(0, MatchSimulator.cupDailyFloor(world.game, tie, world.club(0), 0, 7), "a charity tie: the charity's gate");
     }

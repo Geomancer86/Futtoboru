@@ -794,9 +794,21 @@ public class MessageManager {
         return out.length() == 0 ? null : out.toString();
     }
 
-    /**
-     * Create a match result message
-     */
+    /** R88B-02: the visitors' share the books hold for {@code club} on {@code match}, zero when the gate rule gave none */
+    static java.math.BigDecimal visitorsShareOf(Club club, com.rndmodgames.futtoboru.data.Match match) {
+        if (club == null || match == null || club.getMatchIncomes() == null) {
+            return java.math.BigDecimal.ZERO;
+        }
+        for (com.rndmodgames.futtoboru.data.MatchIncome in : club.getMatchIncomes()) {
+            if (in != null && in.getMatchId() != null && in.getMatchId().equals(match.getId())
+                    && in.getVisitorsShare() != null) {
+                return in.getVisitorsShare();
+            }
+        }
+        return java.math.BigDecimal.ZERO;
+    }
+
+    /** Create a match result message */
     public Message createMatchResultMessage(com.rndmodgames.futtoboru.data.Match match, Club homeClub, Club awayClub) {
         if (match == null || homeClub == null || awayClub == null) {
             return null;
@@ -847,7 +859,16 @@ public class MessageManager {
         }
 
         // Match revenue (v1.0)
-        if (match.getMatchRevenue() != null && match.getMatchRevenue().compareTo(java.math.BigDecimal.ZERO) > 0) {
+        // R88B-02 (D31): an away match books nothing to the visitors unless the season's gate rule gives them a share:
+        // then the letter shows that share, else no money line (the home club keeps the whole gate)
+        Club mine = reportGame != null ? reportGame.getCurrentClub() : null;
+        if (mine != null && mine.getId() != null && !mine.getId().equals(homeClub.getId())
+                && mine.getId().equals(awayClub.getId())) {
+            java.math.BigDecimal share = visitorsShareOf(mine, match);
+            if (share.signum() > 0) {
+                content.append(LanguageModLoader.format("msg_match_visitors_share", Money.format(share))).append("\n");
+            }
+        } else if (match.getMatchRevenue() != null && match.getMatchRevenue().compareTo(java.math.BigDecimal.ZERO) > 0) {
             content.append(LanguageModLoader.format("msg_match_revenue", Money.format(match.getMatchRevenue())));
             content.append("\n");
         }

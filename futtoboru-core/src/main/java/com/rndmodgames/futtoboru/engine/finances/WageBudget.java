@@ -93,8 +93,27 @@ public record WageBudget(BigDecimal budget, BigDecimal bill, StartingTerms.Means
             return null; // no ground or books to read a budget from
         }
         if (budget == null || budget.signum() <= 0) {
-            return null;
+            // R88B-04 (D31): a club in debt whose books leave nothing for wages is not a club with no budget: the
+            // committee holds every paid man to the least wage (placeholder, D30)
+            BigDecimal floor = bareFloor(club);
+            return floor == null ? null : new WageBudget(floor, ContractTerms.wageBill(club, false),
+                    StartingTerms.MeansBasis.BOOKS);
         }
         return new WageBudget(budget, ContractTerms.wageBill(club, false), basis);
+    }
+
+    /**
+     * R88B-04: the budget of an insolvent club (balance below zero) whose books carry no wages: the least wage
+     * ({@link StartingTerms#minWageShillings}) for each man on professional terms, at least one; null when the club is
+     * solvent. Any club, the player's and the AI's alike.
+     */
+    public static BigDecimal bareFloor(Club club) {
+        if (club == null || BudgetManager.debt(club).signum() <= 0) {
+            return null;
+        }
+        long pros = club.getPlayerContracts() == null ? 0 : club.getPlayerContracts().stream()
+                .filter(c -> c != null && !c.isAmateur() && c.getWeeklyWage() != null).count();
+        return com.rndmodgames.futtoboru.data.ContractBand.ofShillings(StartingTerms.minWageShillings(club))
+                .multiply(BigDecimal.valueOf(Math.max(1, pros)));
     }
 }

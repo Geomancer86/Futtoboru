@@ -69,11 +69,41 @@ public class BudgetManager {
             "finances_msg_debt3_body" };
 
     public static final String MESSAGE_DEBT = "FINANCE_DEBT_";
+    public static final String MESSAGE_WAGE_BARE = "FINANCE_WAGE_BARE";
     public static final String MESSAGE_SPEND = "FINANCE_BUDGET_SPEND";
     public static final String MESSAGE_GATES = "FINANCE_BUDGET_GATES";
     public static final String MESSAGE_GUARANTORS = "FINANCE_GUARANTORS";
     /** FIN-OD: the bank writes that the overdraft limit is near */
     public static final String MESSAGE_LIMIT_NEAR = "FINANCE_OVERDRAFT_NEAR";
+    /**
+     * R88B-04 (D31): once a season, a club in debt whose books carry no wages ({@link WageBudget#bareFloor}) hears from
+     * its committee what the wage budget is: the least wage a man (the player's club; every club has the budget)
+     */
+    private void warnWageBare(Club club, Budget b, LocalDateTime now) {
+        if (b.isWageBareWarned() || messages == null || !mine(club) || debt(club).signum() <= 0) {
+            return;
+        }
+        SaveGame g = game != null ? game.get() : null;
+        if (g == null || g.getGameDate() == null) {
+            return;
+        }
+        int season = WageBudget.budgetSeason(club, now.toLocalDate());
+        java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(g, club, season,
+                now.toLocalDate());
+        if (means != null && means.signum() > 0) {
+            return;
+        }
+        WageBudget wages = WageBudget.of(g, club);
+        if (wages == null) {
+            return;
+        }
+        b.setWageBareWarned(true);
+        Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
+                BookMoney.text(club, debt(club)), BookMoney.text(club, wages.budget()), BookMoney.text(club, wages.bill()) };
+        send(MESSAGE_WAGE_BARE, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_wage_bare_title", args),
+                LanguageModLoader.format("finances_msg_wage_bare_body", args), now);
+    }
+
     /** FIN-OD: the bank's rate changed while the club owes it */
     public static final String MESSAGE_BANK_RATE = "FINANCE_BANK_RATE";
 
@@ -179,6 +209,7 @@ public class BudgetManager {
         }
         warnLimitNear(club, budget, now);
         warnBankRate(club, now);
+        warnWageBare(club, budget, now);
         if (to != previous) {
             for (DebtListener l : listeners) {
                 l.onDebtLevel(club, previous, to);
@@ -288,6 +319,7 @@ public class BudgetManager {
                 : Overdraft.limit(club, standing, rules.get(), level(g, from)));
         if (last != null) {
             b.setNearWarned(last.isNearWarned());
+            b.setWageBareWarned(last.isWageBareWarned());
             b.setWarnedLevel(last.getWarnedLevel());
             b.setCommitteeConcern(last.isCommitteeConcern());
             b.setLastLevel(last.getLastLevel());

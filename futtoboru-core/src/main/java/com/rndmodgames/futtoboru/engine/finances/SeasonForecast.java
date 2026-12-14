@@ -116,6 +116,19 @@ public final class SeasonForecast {
         return v != null ? v : BigDecimal.ZERO;
     }
 
+    /**
+     * R88B-03 (D31): the two clauses of the gate line's why, built from the season's rules on {@code day}: whether a
+     * gate rule gives the visitors a share (else the home club keeps it all) and whether season tickets were sold.
+     */
+    public static List<String> gateBasis(Club club, java.time.LocalDate day) {
+        AdmissionTables.Share rule = AdmissionTables.shareOn(club, day);
+        boolean share = rule != null && rule.visitorsShare() != null && rule.visitorsShare().signum() > 0;
+        boolean holders = SeasonTickets.holdersFor(club, day) > 0;
+        return List.of(
+                com.rndmodgames.localization.LanguageModLoader.getValue(share ? "gate_basis_share" : "gate_basis_keeps_all"),
+                holders ? com.rndmodgames.localization.LanguageModLoader.getValue("gate_basis_holders") : "");
+    }
+
     /** the gate price's basis: the dated economy row's label, a placeholder unless it says otherwise */
     private static String basisOf(Inputs in) {
         return BASIS_SOURCED.equals(in.rateBasis()) ? BASIS_SOURCED : BASIS_PLACEHOLDER;

@@ -931,7 +931,12 @@ public class FinancesScreenTable extends VisTable {
             amount(card, l.amount(), !l.included() ? "text.secondary"
                     : l.amount().signum() < 0 ? "state.negative" : "state.positive");
             card.row();
-            VisLabel why = Cards.prose(LanguageModLoader.format(SEASON_KEYS.get(id)[1], l.args().toArray()),
+            java.util.List<String> whyArgs = new java.util.ArrayList<>(l.args());
+            if (id.equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.GATE)) { // R88B-03: the season's own rules
+                whyArgs.addAll(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.gateBasis(club,
+                        currentGame.getGameDate().toLocalDate()));
+            }
+            VisLabel why = Cards.prose(LanguageModLoader.format(SEASON_KEYS.get(id)[1], whyArgs.toArray()),
                     "text.secondary"); // wraps: the card narrows with the panel
             card.add(why).colspan(2).left().growX().minWidth(WrapLabel.narrowest()).row();
             if (l.basis() != null && !l.id().equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.PAID)) { // MON-65a: a quiet mark, how firm the rate is (D82)
