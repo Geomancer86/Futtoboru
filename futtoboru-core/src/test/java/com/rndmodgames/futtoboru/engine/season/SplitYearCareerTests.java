@@ -229,6 +229,15 @@ class SplitYearCareerTests extends BaseTest {
                 rows.add(LeagueStandingRow.of(i + 1, clubs.get(i).getId(), 30, 0, 0, 0, 0, 0, clubs.size() - i));
             }
             ed.setFinalStandings(rows);
+            // FIX-NAC67-H: a division in zones (Primera B 1967) keeps each zone's own table, as the real close does
+            for (CupSection zone : ed.getSections()) {
+                List<LeagueStandingRow> zoneRows = new ArrayList<>();
+                for (Long id : zone.getClubIds()) {
+                    zoneRows.add(LeagueStandingRow.of(zoneRows.size() + 1, id, 30, 0, 0, 0, 0, 0,
+                            zone.getClubIds().size() - zoneRows.size()));
+                }
+                zone.setRows(zoneRows);
+            }
         }
     }
 

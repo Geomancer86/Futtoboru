@@ -58,7 +58,8 @@ class ReclassificationStageTests {
             assertNotNull(m, year + ": the Primera and B exchange through the stage");
             assertEquals("argentine-reclasificatorio", m.competition());
             assertEquals(List.of(9, 10, 11), m.upperPlaces(), "the 9th to 11th of each zone");
-            assertEquals(List.of(1, 2, 3, 4), m.lowerPlaces(), "Primera B's first four");
+            assertEquals(year == 1967 ? List.of(1, 2) : List.of(1, 2, 3, 4), m.lowerPlaces(),
+                    year == 1967 ? "Primera B's first two of each zone" : "Primera B's first four");
             assertEquals(6, m.count(), "its first six play the Primera");
             assertTrue(m.playsMatches() && link(year).blocks(), "the next editions wait for it");
         }
@@ -87,8 +88,13 @@ class ReclassificationStageTests {
         metro.setFinalStandings(rows(100, 22)); // never read: the zones are
         CompetitionEdition b = new CompetitionEdition();
         b.setFinalStandings(rows(300, 21));
+        b.setSections(List.of(zone(1, 300, 10), zone(2, 400, 11))); // FIX-NAC67-H: 1967's Primera B is two zones
         List<Long> entrants = ReclassificationStage.entrants(metro, b, ReclassificationStage.of(link(1967)));
-        assertEquals(List.of(108L, 109L, 110L, 208L, 209L, 210L, 300L, 301L, 302L, 303L), entrants);
+        assertEquals(List.of(108L, 109L, 110L, 208L, 209L, 210L, 300L, 301L, 400L, 401L), entrants);
+        CompetitionEdition b68 = new CompetitionEdition();
+        b68.setFinalStandings(rows(300, 19));
+        assertEquals(List.of(108L, 109L, 110L, 208L, 209L, 210L, 300L, 301L, 302L, 303L),
+                ReclassificationStage.entrants(metro, b68, ReclassificationStage.of(link(1968))), "1968: one table");
     }
 
     @Test
