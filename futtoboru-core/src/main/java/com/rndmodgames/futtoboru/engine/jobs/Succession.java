@@ -113,6 +113,44 @@ public final class Succession {
         return old != null && old.getReputation() >= LEGACY_MIN_FAME ? Math.min(LEGACY_FAME_MAX, Math.max(1, excess / 5)) : 0;
     }
 
+    /** FIX-SUCC-FAME: true when the man's name is a player's: a player's or retired player's post, or a man on a club's books */
+    public static boolean knownAsPlayer(SaveGame game, Person man) {
+        if (man == null) {
+            return false;
+        }
+        Profession pro = man.getPrimaryProfession();
+        if (pro != null ? pro.is(Profession.PLAYER) || pro.is(Profession.RETIRED_PLAYER) : man.isRetired()) {
+            return true;
+        }
+        if (game != null && man.getId() != null) {
+            for (Club c : game.getAllClubs()) {
+                for (com.rndmodgames.futtoboru.data.Player pl : c.getPlayers()) {
+                    if (pl != null && pl.getPerson() != null && man.getId().equals(pl.getPerson().getId())) {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
+    }
+
+    /**
+     * FIX-SUCC-FAME: the man's fame as the secretary he would be (what a card shows and the take carries), never his
+     * playing name: a man known as a player starts as a new man of his background at the club's standing, at most his
+     * own name; any other man keeps his reputation.
+     */
+    public static int managerialFame(SaveGame game, Person man) {
+        int own = man.getReputation() == null ? 50 : man.getReputation();
+        if (!knownAsPlayer(game, man)) {
+            return own;
+        }
+        Person old = game == null ? null : game.getOwner();
+        Club club = old != null && old.getCurrentClubId() != null ? game.getClubById(old.getCurrentClubId()) : null;
+        int rank = club != null ? SecretaryMoves.rank(game, club) : 0;
+        return Math.min(own, Math.max(0, Math.min(100,
+                Backgrounds.startFame(Backgrounds.of(man)) + FAME_PER_RANK * rank)));
+    }
+
     /** SUCC-07: true when the pending offer is a hand-over before {@link #HANDOVER_FREE_AT}: the legacy pays a share */
     public static boolean earlyHandover(SaveGame game) {
         SuccessionOffer offer = game == null ? null : game.getSuccession();
@@ -410,6 +448,17 @@ public final class Succession {
         String fate = offer.getFate();
         boolean handover = SuccessionOffer.HANDOVER.equals(offer.getReason());
 
+        // FIX-SUCC-FAME: the background the card showed (the default's for a man with none) is his, so judgementOf
+        // draws no other and moves no fame the card did not show
+        if (man.getBackgroundId() == null) {
+            man.setBackgroundId(Backgrounds.of(man).id());
+        }
+        // FIX-SUCC-FAME: a man known as a player keeps that name apart and takes the desk with his standing in the role
+        if (knownAsPlayer(game, man) && man.getPlayingFame() == null) {
+            int asSecretary = managerialFame(game, man);
+            man.setPlayingFame(man.getReputation());
+            man.setReputation(asSecretary);
+        }
         enterWorld(game, root, man, old);
 
         // the old man: retired, out of the post, his record kept as a predecessor
