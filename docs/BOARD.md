@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-TAC66-B (closing=pressHigh is a free gain: GF +0.54, GA +0.10, 68% wins; running/line costs barely bite in the engine; measure the final tempo=patient code in a controlled run), FIX-AIBUY (rich AI clubs almost never complete a transfer: count which gate refuses (canLose, aiMayBuy, TransferBudget, canPay, affords) and fix the broken one; tickets sold run ~20% over the recorded crowd because MatchSimulator redraws the attendance), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-TAC66-B`, `ws/FIX-AIBUY`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-ENG65-C (measure after FIX-AIBUY + CAL-TAC66: AI bids/completions by gate, top-10 AI balances, crowd = tickets, gates per head, results/goals per match on ecs-0.79 for a 1965-66 half season; and 1888-89 crowds/gates after the crowd change; cards), CAL-TAC66-B (closing=pressHigh is a free gain: GF +0.54, GA +0.10, 68% wins; running/line costs barely bite in the engine; measure the final tempo=patient code in a controlled run), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ENG65-C`, `ws/CAL-TAC66-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
