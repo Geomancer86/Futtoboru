@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TACUI-HT (FUT-07 card 37, pulled forward by the tactics-screen priority: print which of the 24 settings the half-time grid offers and add the missing 1958-and-later ones the engine can change mid-match), RAT67-EVID (FUT-07 card 23: evidence ratings for the 806 real 1967 men from printed start counts in their notes, inside the club band; top 30 to a private page; promotion, no new research), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TACUI-HT`, `ws/RAT67-EVID`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| TACUI-DRAW (FUT-07 card 36, tactics-screen priority: corner defence (zonal or man for man) and the press line drawn on the board for the chosen step; attack corners show the target area), TACUI-HT (FUT-07 card 37, pulled forward by the tactics-screen priority: print which of the 24 settings the half-time grid offers and add the missing 1958-and-later ones the engine can change mid-match), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TACUI-DRAW`, `ws/TACUI-HT`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -192,7 +192,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | PAR-RESCUE | FUT-07 #33 lane A (Sonnet): The player's club in debt over its means gets the two tools the AI has, as letter choices with a cost: a members' appeal (costs member trust) and asking the men to take less (costs morale; a man may refuse). Same numbers and one code path for both sides; the letters sit under WK-02's six-ask cap. | WS next |
 | REV-SUCC | FUT-07 #34 lane B (Sonnet): Succession seen once: a test seam ages the manager so the choice fires in season one; the dump runs on TOSHIBA and its findings become fix cards. | WS next |
 | REV-READ | FUT-07 #35 lane A (Sonnet): Each review dump also writes twenty of its letters, as the player would read them, to one private page per start. | WS next |
-| TACUI-DRAW | FUT-07 #36 lane B (Sonnet): Corner defence (zonal or man for man) and the press line are drawn on the board for the chosen step; attack corners show the target area. | WS next |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
