@@ -88,4 +88,24 @@ class SuccessionCardTests extends JobGameTestBase {
                 || early.fans() < free.fans(), "the early hand-over costs the heir a share");
         assertEquals(free.fame() * Succession.legacyPercent(game) / 100, early.fame());
     }
+
+    /** FIX-SUCC-FAME: a captain protege shows and takes his fame as a secretary, his playing name apart */
+    @Test
+    void aCaptainProtegeCardShowsHisManagerialFameNotHisPlayingFame() {
+        age(70);
+        owner.setReputation(50);
+        com.rndmodgames.futtoboru.data.Club club = game.getCurrentClub();
+        com.rndmodgames.futtoboru.data.Player star = club.getPlayers().get(0);
+        star.getPerson().setReputation(96);
+        Person man = star.getPerson();
+        int shown = Succession.managerialFame(game, man);
+        assertTrue(shown < 70, "a captain's card reads low: " + shown);
+        assertTrue(Succession.knownAsPlayer(game, man));
+        Succession.offer(game, SuccessionOffer.RETIRED, false);
+        int legacy = Succession.preview(game, man, Inheritance.PROTEGE).fame();
+        Person taken = Succession.choose(game, root, man, Inheritance.PROTEGE, null);
+        assertNotNull(taken);
+        assertEquals(96, taken.getPlayingFame());
+        assertEquals(shown + legacy, taken.getReputation(), "the take carries the card's fame plus the legacy it shows");
+    }
 }
