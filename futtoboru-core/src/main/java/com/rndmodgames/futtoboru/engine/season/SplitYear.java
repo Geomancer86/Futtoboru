@@ -165,16 +165,10 @@ public final class SplitYear {
             return made;
         }
         List<Long> seeded = seededOrder(primera);
-        List<List<Long>> zones = new ArrayList<>();
         int zoneCount = zones(game, primera.getDataId(), year);
-        for (int z = 0; z < zoneCount; z++) {
-            zones.add(new ArrayList<>());
-        }
-        for (int i = 0; i < seeded.size(); i++) { // the snake: 1 A, 2 B, 3 B, 4 A, 5 A...
-            int round = i / zoneCount;
-            int at = i % zoneCount;
-            zones.get(round % 2 == 0 ? at : zoneCount - 1 - at).add(seeded.get(i));
-        }
+        // PACK-ARG68 (D85, D80): the year's zones stage lists its printed zones (members): each club in its printed
+        // zone, a club the game's own moves brought up to the smaller zone; no members: the snake by the table before
+        List<List<Long>> zones = zonesOf(game, split.first(year, ForeignLeagues.Split.ZONES), seeded, zoneCount);
         List<CupSection> sections = new ArrayList<>();
         LocalDate opening = split.firstOpening(year);
         LocalDate last = opening;
