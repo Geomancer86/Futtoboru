@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.ReviewDump;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -14,7 +15,6 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 
 import org.junit.jupiter.api.AfterAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -36,7 +36,7 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * TAC66AI review (D86): how AI clubs set up in a 1965-66 First Division ECS slice, and results by shape and by setting.
  * Dumps to target/tac66-ai-review.txt. Not an assertion test; ECS capped by -Dtac66ai.cap (default 300).
  */
-@Tag("slow")
+@ReviewDump
 class AiShapeReviewDumpTest extends BaseTest {
 
     private static final int CAP = Integer.getInteger("tac66ai.cap", 300);

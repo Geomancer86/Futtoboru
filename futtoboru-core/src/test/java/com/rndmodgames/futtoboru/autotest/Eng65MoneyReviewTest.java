@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.autotest;
 
+import com.rndmodgames.futtoboru.ReviewDump;
 import java.math.BigDecimal;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -12,7 +13,6 @@ import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
 
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -33,7 +33,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Signings;
  * writes target/eng65-money/{club}.txt: start means v bill, signing votes, asks v means, balances, gates per head.
  * Review dump, not an assertion test.
  */
-@Tag("long")
+@ReviewDump
 class Eng65MoneyReviewTest {
 
     /** ENG65C-01b: income and spend since {@code from} by ledger line; "other" is what no book line explains. */
