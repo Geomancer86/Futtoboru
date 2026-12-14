@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ARG68-C (ARG68-11 cleared 0-0 table in the paper; 12 1968 welcome + aims; 14 Reclasificatorio Cup Match label; 15 Primera B final table merges zones; 16 friendly v a recent league opponent; 17 AI trainer churn; 18 Pre-season plan in July), PACK-ARG68 (ARG68-13: 1968 Metropolitano with its sourced zones A/B (staging league_table_1968_*_RB3-ARG67R.csv) + Nacional 1968 as data, not one generated 22-club table), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG68-C`, `ws/PACK-ARG68`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| PACK-ARG67Z (sourced Metropolitano zones for the 1967 start and 1969 (staged RB3-ARG67R/69R) via stage_split_members; 1968 semis/final dates + venues from staging; Primera B 1968 21 v 19 sourced clubs, season window to 14 Jul), FIX-ARG68-C (ARG68-11 cleared 0-0 table in the paper; 12 1968 welcome + aims; 14 Reclasificatorio Cup Match label; 15 Primera B final table merges zones; 16 friendly v a recent league opponent; 17 AI trainer churn; 18 Pre-season plan in July), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/PACK-ARG67Z`, `ws/FIX-ARG68-C`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
