@@ -32,16 +32,83 @@ public final class LeagueGate {
         // FAN-02: the home crowd's mood scales every match's sale, in a modest band
         double mood = match != null && game != null && match.getHomeClubId() != null
                 ? Supporters.crowdFactor(game.getClubById(match.getHomeClubId())) : 1.0;
+        if (match != null && match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH
+                && !com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)) {
+            // ENG65C-02 (D31): a home cup tie draws the home club's own League crowd, lifted for the cup and scaled by
+            // the visitor; before it a cup tie sold the League model's share of the ground whatever the clubs
+            double members = membersShare(game, match);
+            return members > 0 ? mood * members * CUP_LIFT * visitorPull(game, match) : mood * visitorPull(game, match);
+        }
         if (match == null || match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH) {
             return mood;
         }
         double lift = nationalStageLift(game, match);
         double members = membersShare(game, match);
         if (members > 0) {
-            return mood * members * lift; // CAL-GATE65b: the club's own pull, not the ground's share
+            // CAL-GATE65b: the club's own pull, not the ground's share; ENG65C-03: and the visitor's
+            return mood * members * lift * visitorPull(game, match);
         }
         return mood * lift * (isOtherLeague(game, Leagues.ofMatchCompetition(game, match.getCompetitionId()))
                 ? ALLIANCE_CROWD : 1.0);
+    }
+
+    /** ENG65C-02 (placeholder, D30): a home cup tie draws this much more than the club's own League crowd */
+    public static final double CUP_LIFT = 1.15;
+    /** ENG65C-03 (placeholder, D30): the share of the gap between the visitor's own crowd and the home club's it adds */
+    public static final double VISITOR_PULL = 0.15;
+    /** ENG65C-03 (placeholder, D30): the visitor's pull is held between these factors */
+    public static final double PULL_MIN = 0.8;
+    public static final double PULL_MAX = 1.25;
+    /** ENG65C-02 (placeholder, D30): without crowd curves, each division the visitor sits below the host keeps this share */
+    public static final double PER_LEVEL_BELOW = 0.9;
+
+    /**
+     * ENG65C-02/03: the factor a visitor brings to the home club's own crowd: with both clubs on a crowd curve, a
+     * share {@link #VISITOR_PULL} of how far its own crowd is above or below the host's; else, for a visitor of a
+     * lower division of the host's country (or of none), {@link #PER_LEVEL_BELOW} a division; held between
+     * {@link #PULL_MIN} and {@link #PULL_MAX}. 1.0 when either club is unknown.
+     */
+    public static double visitorPull(SaveGame game, Match match) {
+        if (game == null || match == null || match.getHomeClubId() == null || match.getAwayClubId() == null
+                || match.getMatchDateTime() == null) {
+            return 1.0;
+        }
+        Club home = game.getClubById(match.getHomeClubId());
+        Club away = game.getClubById(match.getAwayClubId());
+        if (home == null || away == null) {
+            return 1.0;
+        }
+        java.time.LocalDate day = match.getMatchDateTime().toLocalDate();
+        double h = ownCrowd(game, home, day);
+        double a = ownCrowd(game, away, day);
+        if (h > 0 && a > 0) {
+            return pullOf(h, a);
+        }
+        League lh = Leagues.of(game, home);
+        String ch = com.rndmodgames.futtoboru.engine.country.CountryContext.of(home);
+        if (lh == null || ch == null || !ch.equals(com.rndmodgames.futtoboru.engine.country.CountryContext.of(away))) {
+            return 1.0;
+        }
+        League la = Leagues.of(game, away);
+        int below = la == null ? 2 : Leagues.effectiveLevelOf(game, la) - Leagues.effectiveLevelOf(game, lh);
+        return below <= 0 ? 1.0 : Math.max(PULL_MIN, Math.pow(PER_LEVEL_BELOW, below));
+    }
+
+    /** ENG65C-03: the pull of a visitor whose own crowd is {@code away} at a host whose own is {@code home} */
+    public static double pullOf(double home, double away) {
+        return Math.max(PULL_MIN, Math.min(PULL_MAX, 1 + VISITOR_PULL * (away / home - 1)));
+    }
+
+    /** ENG65C-03: the League crowd of {@code club}'s own curve at its own division (0 without a curve) */
+    static double ownCrowd(SaveGame game, Club club, java.time.LocalDate day) {
+        if (club.getSubscriptions() == null) {
+            return 0;
+        }
+        League own = Leagues.of(game, club);
+        if (own == null) {
+            return 0;
+        }
+        return ClubEconomies.of(game, club, day).leagueCrowd(club.getSubscriptions(), Leagues.effectiveLevelOf(game, own));
     }
 
     /** NAC67-31 (placeholder, D30): a national stage draws this much more than the club's own Regional crowd */

@@ -756,18 +756,45 @@ public class MatchSimulator {
 
     /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
-     * middle draw (75%); 0 when the ground has no capacity.
+     * middle draw (75%); 0 when the ground has no capacity. ENG65C-03: a League or cup match at the home ground shows
+     * the sale's aim ({@link #saleTarget}), the crowd the sale records.
      */
     public static int expectedGate(SaveGame currentGame, Match match, Club homeClub) {
         Stadium ground = groundOf(match, homeClub, NeutralVenues.isNeutral(match));
         if (ground == null || ground.getCapacity() == null) {
             return 0;
         }
+        if (onSaleModel(match)) {
+            return saleTarget(currentGame, match, ground.getCapacity(), 1.0);
+        }
         return neutralCupGate(match, ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, match, gateFor(ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
                 com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)
                 * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match))); // ARGMD-06, L4-07
+    }
+
+    /** ENG65C-03: an unsold League or cup match's drawn crowd runs from this share of the sale's aim to its mirror above */
+    static final double SALE_DRAW_LOW = 0.8;
+
+    /**
+     * ENG65C-03: a League or cup match at the home club's ground: its crowd is what the day's sale brings on average
+     * ({@code LeagueGate.expectedSale} times the crowd factors: on a crowd curve, the home club's own crowd and the
+     * visitor's pull), not 60-90% of the ground times a factor already scaled to that sale. Before it the sale was
+     * floored at 0.75 of the ground times the curve's share, 1.31 times the curve: Blackburn, Fulham and Villa drew
+     * 1.5-2 times their 1965-66 averages. Neutral grounds and friendlies keep their own models.
+     */
+    static boolean onSaleModel(Match match) {
+        return match != null && match.getMatchType() != null && !NeutralVenues.isNeutral(match)
+                && (match.getMatchType() == Match.LEAGUE_MATCH || match.getMatchType() == Match.CUP_MATCH);
+    }
+
+    /** ENG65C-03: the crowd the sale aims at on a ground of {@code capacity}, times {@code draw}; never above the ground */
+    static int saleTarget(SaveGame game, Match match, int capacity, double draw) {
+        double crowd = com.rndmodgames.futtoboru.engine.finances.LeagueGate.expectedSale(capacity)
+                * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(game, match)
+                * com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match) * draw;
+        return Math.max(0, Math.min(capacity, (int) crowd));
     }
 
     /**
@@ -793,6 +820,9 @@ public class MatchSimulator {
         Stadium ground = groundOf(p.match, p.homeClub, p.neutral);
         if (ground != null && ground.getCapacity() != null) {
             double draw = gate.nextDouble();
+            if (onSaleModel(p.match)) {
+                return saleTarget(currentGame, p.match, ground.getCapacity(), SALE_DRAW_LOW + draw * 2 * (1 - SALE_DRAW_LOW));
+            }
             return neutralCupGate(p.match, ground.getCapacity(), draw,
                     com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, p.match,
                     gateFor(ground.getCapacity(), draw,

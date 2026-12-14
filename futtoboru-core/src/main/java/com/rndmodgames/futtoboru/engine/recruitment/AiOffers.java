@@ -200,7 +200,9 @@ public final class AiOffers {
                     AiBidTally.hit("t2 seller cannot lose (squad shape)");
                     continue;
                 } else if (!AskingPrice.aiMayBuy(game, rival, own, p, day)) {
-                    AiBidTally.hit("t3 aiMayBuy (not for sale or buyer balance < ask)");
+                    // ENG65C-01: which half of the gate stopped it (a rich buyer must never fail on its balance)
+                    AiBidTally.hit(AiBidTally.on() && !AskingPrice.of(game, own, p, day).willSell()
+                            ? "t3a not for sale (key man / recent signing)" : "t3b buyer balance < ask");
                     continue;
                 }
                 double ability = judges.ability(p);
