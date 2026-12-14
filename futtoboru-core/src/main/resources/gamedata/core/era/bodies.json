@@ -208,8 +208,93 @@
           "seats": 0
         },
         {
+          "id": "executive",
+          "seats": 7,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.51
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "club:board",
+            "club:president"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced, modelled on the AFA's rows. The FA's executive: the member clubs vote in the four computed blocs (county and district associations had their own seats in the real Council and wait for research; no bloc stands for them yet), a one-year term, a club office allowed beside it. Holders are generated people, never named."
+        },
+        {
           "id": "president",
-          "seats": 1
+          "seats": 1,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.667
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "executive"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced. The FA's president is chosen by the same bloc vote on a two-thirds majority, a one-year term; he may also sit on the executive. Holders are generated people, never named."
         }
       ],
       "confidence": "unverified",
@@ -446,8 +531,93 @@
           "seats": 0
         },
         {
+          "id": "executive",
+          "seats": 7,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.51
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "club:board",
+            "club:president"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced, modelled on the AFA's rows. The SFA's executive: the member clubs vote in the four computed blocs (county and district associations had their own seats in the real Council and wait for research; no bloc stands for them yet), a one-year term, a club office allowed beside it. Holders are generated people, never named."
+        },
+        {
           "id": "president",
-          "seats": 1
+          "seats": 1,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.667
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "executive"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced. The SFA's president is chosen by the same bloc vote on a two-thirds majority, a one-year term; he may also sit on the executive. Holders are generated people, never named."
         }
       ],
       "founding": {
@@ -523,8 +693,93 @@
           "seats": 0
         },
         {
+          "id": "executive",
+          "seats": 7,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.51
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "club:board",
+            "club:president"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced, modelled on the AFA's rows. The FAW's executive: the member clubs vote in the four computed blocs (county and district associations had their own seats in the real Council and wait for research; no bloc stands for them yet), a one-year term, a club office allowed beside it. Holders are generated people, never named."
+        },
+        {
           "id": "president",
-          "seats": 1
+          "seats": 1,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.667
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "executive"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced. The FAW's president is chosen by the same bloc vote on a two-thirds majority, a one-year term; he may also sit on the executive. Holders are generated people, never named."
         }
       ],
       "founding": {
@@ -600,8 +855,93 @@
           "seats": 0
         },
         {
+          "id": "executive",
+          "seats": 7,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.51
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "club:board",
+            "club:president"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced, modelled on the AFA's rows. The IFA's executive: the member clubs vote in the four computed blocs (county and district associations had their own seats in the real Council and wait for research; no bloc stands for them yet), a one-year term, a club office allowed beside it. Holders are generated people, never named."
+        },
+        {
           "id": "president",
-          "seats": 1
+          "seats": 1,
+          "electorate": [
+            {
+              "from": "1888-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.667
+            }
+          ],
+          "terms": [
+            {
+              "from": "1888-01-01",
+              "years": 1
+            }
+          ],
+          "mayHoldWith": [
+            "executive"
+          ],
+          "generatedHolderFrom": "1888-01-01",
+          "placeholder": true,
+          "notes": "POL67-01 (D89, D30): placeholder, unsourced. The IFA's president is chosen by the same bloc vote on a two-thirds majority, a one-year term; he may also sit on the executive. Holders are generated people, never named."
         }
       ],
       "founding": {

@@ -226,6 +226,11 @@ public final class Advisors {
         return out;
     }
 
+    /** POL67-03: how much of the allowance this man's wage overshoots (0 when it fits) */
+    public static int shortfall(SaveGame game, String side, String bodyId, Candidate c) {
+        return Math.max(0, c.wage() - room(game, side, bodyId));
+    }
+
     /** why a side may not hire this man now, or null */
     public static String why(SaveGame game, String side, String bodyId, String portfolio, Candidate c) {
         if (!data().portfolios().containsKey(portfolio)) {
