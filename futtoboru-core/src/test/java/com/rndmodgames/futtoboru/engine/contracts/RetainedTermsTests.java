@@ -45,6 +45,7 @@ public class RetainedTermsTests extends BaseTest {
         world = new EngineTestWorld(application, 4);
         contracts = world.engine.getContractManager();
         mine = world.club(0);
+        mine.getStadium().setCapacity(40000); // ARG68-09: these tests read terms inside the band, not a small club's means
         FollowAdviceTests.squad(world, mine, 12);
         Person owner = new Person();
         owner.setId(world.game.getIdAllocator().nextId());

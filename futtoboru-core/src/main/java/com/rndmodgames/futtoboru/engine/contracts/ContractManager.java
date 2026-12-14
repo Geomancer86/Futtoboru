@@ -493,6 +493,9 @@ public class ContractManager {
         } else {
             Player p = playerOf(club, c);
             ContractBand band = bandOf(club, runningSeason(g, club) + 1);
+            if (g.getGameDate() != null) {
+                band = StartingTerms.meansBand(g, club, band, runningSeason(g, club) + 1, g.getGameDate().toLocalDate()); // ARG68-09
+            }
             BigDecimal asking = p != null && g.getGameDate() != null
                     ? ContractTerms.askingWage(p, band, g.getGameDate().toLocalDate()) : c.getWeeklyWage();
             c.setOfferedWage(asking);
@@ -541,7 +544,8 @@ public class ContractManager {
         if (p == null || g.getGameDate() == null) {
             return 0;
         }
-        BigDecimal asking = ContractTerms.askingWage(p, bandOf(club, runningSeason(g, club) + 1),
+        BigDecimal asking = ContractTerms.askingWage(p, StartingTerms.meansBand(g, club, bandOf(club,
+                runningSeason(g, club) + 1), runningSeason(g, club) + 1, g.getGameDate().toLocalDate()),
                 g.getGameDate().toLocalDate());
         int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
         if (more <= 0) {
@@ -641,7 +645,7 @@ public class ContractManager {
      * reload, never re-rolls him.
      */
     private void answer(Club club, Player p, PlayerContract c, int season, LocalDate today) {
-        ContractBand band = bandOf(club, season + 1);
+        ContractBand band = StartingTerms.meansBand(game(), club, bandOf(club, season + 1), season + 1, today);
         BigDecimal asking = ContractTerms.askingWage(p, band, today);
         // RET-02f: the one function the terms panel's word reads too (how he was treated moves it)
         ContractTerms.Odds odds = ContractTerms.odds(game(), club, p, c, asking, today);
@@ -882,6 +886,7 @@ public class ContractManager {
             }
 
             ContractBand band = bandOf(club, next);
+            ContractBand askBand = StartingTerms.meansBand(g, club, band, next, day); // ARG68-09
             for (PlayerContract c : ending) {
                 Player p = playerOf(club, c);
                 if (p == null) {
@@ -898,7 +903,7 @@ public class ContractManager {
                 // ARGD-07: under a statute (Ley 20.160) an engagement not registered by its day leaves him libre
                 boolean libre = !listed && Libre.libre(club, c, season, day);
                 boolean held = (heldByRetain(g, club, c, season) && !libre) || listed; // TRF-05: a listed man is held
-                dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
+                dressingRoom(g, club, p, c, askBand, day, byCommittee.contains(c));
                 if (c.getRetain() == PlayerContract.Retain.RETAINED && !libre
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next));
@@ -1901,7 +1906,7 @@ public class ContractManager {
         return com.rndmodgames.futtoboru.engine.season.Leagues.lists(com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid()), club);
     }
 
-    /** The game's clubs once each (a new game lists some twice, P2-12/P2-13), in id order */
+    /** The game's clubs once each (a new game lists some twice, P2-12/P2-13), in id order; an invented continental entrant (ARG68-03) is no employer or source in any market */
     public static List<Club> uniqueClubs(SaveGame g) {
         Set<Club> seen = Collections.newSetFromMap(new IdentityHashMap<>());
         List<Club> out = new ArrayList<>();
@@ -1909,7 +1914,8 @@ public class ContractManager {
             return out;
         }
         for (Club c : g.getAllClubs()) {
-            if (c != null && seen.add(c) && !com.rndmodgames.futtoboru.engine.era.ClubDissolution.dissolved(g, c)) {
+            if (c != null && !c.isPlaceholderEntrant() && seen.add(c)
+                    && !com.rndmodgames.futtoboru.engine.era.ClubDissolution.dissolved(g, c)) {
                 out.add(c); // ER66-08: a dissolved club signs and re-engages no one
             }
         }
