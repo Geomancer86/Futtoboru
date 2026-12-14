@@ -1774,6 +1774,9 @@ public class FuttoboruGameEngine {
         step("messages.deliver", () -> messageManager.deliverScheduledMessages(newDate));
         // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
         step("messages.paper", () -> messageManager.deliverWeeklyPaper(newDate));
+        // CUP65-05: two competitive matches within two days: a line in the inbox
+        step("messages.fixtureClash", () -> com.rndmodgames.futtoboru.engine.messages.FixtureClash.daily(
+                gameInstance.getCurrentGame(), messageManager, newDate));
         // BUG-01: the recruitment letters of the day get their "needs a reply" mark
         step("messages.replyMarks", () -> com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(
                 gameInstance.getCurrentGame()));

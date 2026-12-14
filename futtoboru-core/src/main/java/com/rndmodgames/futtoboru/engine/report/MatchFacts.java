@@ -212,7 +212,21 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
             String scorer = e.ownGoal() ? null : MatchEvents.surname(game, match, e.actor());
             goals.add(new Goal(e.minute(), home, scorer));
         }
-        return h == hg && a == ag;
+        if (h == hg && a == ag) {
+            return true;
+        }
+        // CUP65-04: extra time's goals (instant, after the ninety minutes) are the record's scorers and minutes, 91-120
+        if (h <= hg && a <= ag && com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.played(match)) {
+            Club homeClub = game.getClubById(match.getHomeClubId());
+            Club awayClub = game.getClubById(match.getAwayClubId());
+            for (com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.Goal g
+                    : com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.of(match, h, a)) {
+                goals.add(new Goal(g.minute(), g.home(), surname(game, g.scorerId(), g.home() ? homeClub : awayClub,
+                        g.home() ? awayClub : homeClub)));
+            }
+            return goals.size() == hg + ag;
+        }
+        return false;
     }
 
     /** E-17: weather, shots, saves and incidents from the events. */

@@ -750,6 +750,43 @@ public final class MatchWatchView {
                 match.getAwayGoals());
     }
 
+    /**
+     * CUP65-04: the extra time's scorers with their minutes ("Extra time: Smith 97', Jones 112'"), so the goals of
+     * extra time add up to the score after it; null when the match had none or no goal is known.
+     *
+     * @param nameOf a man's surname by person id (null: unknown)
+     */
+    public static String extraTimeScorersLine(Match match, int home90, int away90,
+            java.util.function.Function<Long, String> nameOf) {
+        java.util.List<com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.Goal> goals =
+                com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.of(match, home90, away90);
+        if (goals.isEmpty()) {
+            return null;
+        }
+        StringBuilder sb = new StringBuilder();
+        for (com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.Goal g : goals) {
+            String who = g.scorerId() != null ? nameOf.apply(g.scorerId()) : null;
+            sb.append(sb.length() > 0 ? ", " : "")
+                    .append(who != null ? who : LanguageModLoader.getValue("fix_cup65_et_own_goal")).append(' ')
+                    .append(g.minute()).append('\'');
+        }
+        return LanguageModLoader.format("fix_cup65_et_scorers", sb.toString());
+    }
+
+    /** CUP65-04: a man of either club by person id, his surname */
+    private String surnameOfPerson(Long personId) {
+        for (com.rndmodgames.futtoboru.data.Club c : new com.rndmodgames.futtoboru.data.Club[] { homeClub, awayClub }) {
+            for (com.rndmodgames.futtoboru.data.Player p : c != null && c.getPlayers() != null ? c.getPlayers()
+                    : java.util.List.<com.rndmodgames.futtoboru.data.Player>of()) {
+                if (p != null && p.getPerson() != null && personId.equals(p.getPerson().getId())) {
+                    String last = p.getPerson().getLastname();
+                    return last != null && !last.isBlank() ? last.trim() : p.getPerson().getName();
+                }
+            }
+        }
+        return null;
+    }
+
     /** ER66-09b: the running score and the last kick over the pitch while the kicks are shown. */
     private void layoutShootout() {
         boolean on = shootoutActive();
@@ -2533,6 +2570,13 @@ public final class MatchWatchView {
                 et.setColor(UiTheme.color("ticker.ink"));
                 et.setAlignment(Align.center);
                 statsContent.add(et).growX().center().padBottom(UiTheme.space("xs")).row();
+                String etScorers = extraTimeScorersLine(match, live.homeGoals(), live.awayGoals(), this::surnameOfPerson);
+                if (etScorers != null) { // CUP65-04: who scored in extra time, and when
+                    VisLabel ets = new WrapLabel(etScorers);
+                    ets.setColor(UiTheme.color("ticker.ink"));
+                    ets.setAlignment(Align.center);
+                    statsContent.add(ets).growX().center().padBottom(UiTheme.space("xs")).row();
+                }
             }
         } else {
             statsContent.add(score).center().padBottom(UiTheme.space("xs")).row();

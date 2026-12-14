@@ -2017,5 +2017,18 @@
         "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
       }
     ]
+  },
+  {
+    "id": "wembley",
+    "name": "Wembley Stadium",
+    "opened": 1923,
+    "capacity": 100000,
+    "description": "The national stadium in north-west London, opened in 1923 for the FA Cup final; the final has been played there every year since (bar the war years). A neutral ground, no club's home.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "CUP65-02: the venue of the 1966 FA Cup final (Everton 3-2 Sheffield Wednesday, 100,000 as printed on the 1965-66 FA Cup page). Capacity = that crowd, rounded; not a measured capacity (placeholder, D30). No value, land value or rent: no club rents it in the game."
   }
 ]

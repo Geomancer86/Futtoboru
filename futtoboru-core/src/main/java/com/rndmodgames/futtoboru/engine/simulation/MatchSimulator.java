@@ -232,6 +232,13 @@ public class MatchSimulator {
                             : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.decode(match.getOrders()));
         }
 
+        /** CUP65-04: the record's scorers are the ninety minutes' own, then any extra time's (appended after). */
+        private boolean startsWith(java.util.List<Long> record, java.util.List<Long> played) {
+            return com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.played(match)
+                    ? record.size() >= played.size() && record.subList(0, played.size()).equals(played)
+                    : played.equals(record);
+        }
+
         /** True when the rebuild plays to the saved score, scorers and events (same engine, same data). */
         public boolean matchesRecord() {
             if (!com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION.equals(match.getEngineVersion())) {
@@ -248,8 +255,8 @@ public class MatchSimulator {
                     : match.getHomeGoals() != null && match.getAwayGoals() != null
                             && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals();
             return scoreMatches
-                    && o.homeScorerIds().equals(match.getHomeScorerIds())
-                    && o.awayScorerIds().equals(match.getAwayScorerIds())
+                    && startsWith(match.getHomeScorerIds(), o.homeScorerIds())
+                    && startsWith(match.getAwayScorerIds(), o.awayScorerIds())
                     && java.util.Objects.equals(o.eventLog(), match.getEventLog());
         }
     }
