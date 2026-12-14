@@ -1,7 +1,7 @@
 {
   "version": 1,
   "confidence": "placeholder",
-  "notes": "TAC66-17: `book` is the captain's book an AI club writes on the modern sheet: behind from minute `chasing.from` it orders the `chasing` steps, ahead from `holding.from` the `holding` steps (STEP orders on both engines); a trait may carry its own `book` that replaces it; a step the club already plays or the era has not opened is left out. TAC66-16 (D84 Q-6, TACTICS_MODERN.md 3c): how an AI club on the modern sheet fills the settings its identity leaves at the default. `traits`: per manager trait (BoardTraits.MANAGER) a lean per setting: `weight` is the chance (0-1, drawn once per club and season) that the club takes that step, only where the step is open in the season and country (TacticEra) and the identity (modern_identities.json, then identities.json) has not set the setting. `markDanger` is the chance the club names a marker on the opponent's danger man. `roles`: a man gets a role only where his skills fit: the mean of `skills` (Player attributes, 3-23) must reach `min`; at most one man per role. `marker.clearMargin`: the danger man must rate this much above the next man on the 0-1 ability scale. Every number is a placeholder (D30).",
+  "notes": "TAC66-17: `book` is the captain's book an AI club writes on the modern sheet: behind from minute `chasing.from` it orders the `chasing` steps, ahead from `holding.from` the `holding` steps (STEP orders on both engines); a trait may carry its own `book` that replaces it; a step the club already plays or the era has not opened is left out. TAC66-16 (D84 Q-6, TACTICS_MODERN.md 3c): how an AI club on the modern sheet fills the settings its identity leaves at the default. `traits`: per manager trait (BoardTraits.MANAGER) a lean per setting: `weight` is the chance (0-1, drawn once per club and season) that the club takes that step, only where the step is open in the season and country (TacticEra) and the identity (modern_identities.json, then identities.json) has not set the setting. `markDanger` is the chance the club names a marker on the opponent's danger man. `roles`: a man gets a role only where his skills fit: the mean of `skills` (Player attributes, 3-23) must reach `min`; at most one man per role. `marker.clearMargin`: the danger man must rate this much above the next man on the 0-1 ability scale. TAC66AI-09: `book.shortHanded` (no minute) is what the captain orders when a man is off or a passenger and no substitute is left (ten men, or an injury with the substitute used or none allowed): the book's MAN_HURT situation, STEP orders on both engines. TAC66AI-03: a role rule may name the manager `traits` that ask for the role; under any other trait (or none) the bar is `offTraitMin` (only a man who plainly is one). TAC66AI-02: `reshape` is the situational shape of an AI side on the modern sheet, read per match: caution = `strength` x (opponent's eleven over ours - 1) / `strengthScale` + `away` (minus at home) + `form` x (0.5 - its points share of its last six League and cup matches) x 2 + `traitBias` of the manager; past `threshold` it moves one shape more defensive (fewer forwards, more backs, a sweeper where the era offers one) or, below minus it, one more attacking, with the chance (caution - threshold) / `span` (seeded per match), and never to a shape whose eleven is more than `maxCost` weaker than its best. Every number is a placeholder (D30).",
   "book": {
     "chasing": { "from": 60, "steps": [
       { "setting": "closing", "step": "pressHigh" },
@@ -11,7 +11,22 @@
     "holding": { "from": 70, "steps": [
       { "setting": "leadPlay", "step": "keepBall" },
       { "setting": "backs", "step": "stayHome" }
+    ] },
+    "shortHanded": { "steps": [
+      { "setting": "backs", "step": "stayHome" },
+      { "setting": "transition", "step": "counter" },
+      { "setting": "tempo", "step": "patient" }
     ] }
+  },
+  "reshape": {
+    "strengthScale": 0.08,
+    "strength": 1.0,
+    "away": 0.35,
+    "form": 0.6,
+    "traitBias": { "cautious": 0.35, "attacking": -0.35 },
+    "threshold": 0.6,
+    "span": 0.8,
+    "maxCost": 0.06
   },
   "traits": {
     "cautious": {
@@ -44,9 +59,9 @@
     }
   },
   "roles": [
-    { "role": "playmaker", "skills": ["passing", "footballIq"], "min": 14.0 },
-    { "role": "target-man", "skills": ["heading", "strength"], "min": 14.0 },
-    { "role": "ball-winner", "skills": ["tackling", "stamina"], "min": 14.0 }
+    { "role": "playmaker", "skills": ["passing", "footballIq"], "min": 14.0, "traits": ["attacking", "youth-minded"], "offTraitMin": 19.0 },
+    { "role": "target-man", "skills": ["heading", "strength"], "min": 14.0, "traits": ["cautious", "wheeler-dealer"], "offTraitMin": 19.0 },
+    { "role": "ball-winner", "skills": ["tackling", "stamina"], "min": 14.0, "traits": ["cautious"], "offTraitMin": 19.0 }
   ],
   "marker": { "clearMargin": 0.08 }
 }

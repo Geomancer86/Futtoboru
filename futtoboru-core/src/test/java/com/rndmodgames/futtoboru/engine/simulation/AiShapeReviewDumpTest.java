@@ -40,6 +40,8 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 class AiShapeReviewDumpTest extends BaseTest {
 
     private static final int CAP = Integer.getInteger("tac66ai.cap", 300);
+    /** FIX-TAC66AI-B (TAC66AI-08): matches per arm of each controlled comparison */
+    private static final int CMP = Integer.getInteger("tac66ai.cmp", 60);
 
     @AfterAll
     static void restore() {
@@ -68,7 +70,86 @@ class AiShapeReviewDumpTest extends BaseTest {
     }
 
     private record Played(int hg, int ag, Map<String, String> home, Map<String, String> away, int subsH, int subsA,
-            int reds) {
+            int reds, int injuries, int cornersAgainstHome, int cornerGoalsAgainstHome) {
+    }
+
+    /**
+     * FIX-TAC66AI-B: the AI sheet as a career makes it: the venue known (TAC66AI-02's situational reshape) and the bench
+     * the era names for the competition (TAC66AI-06: the harness named none, so no substitute could come on).
+     */
+    static TeamSheet aiSheet(Club club, Club opponent, boolean home, java.time.LocalDateTime kickOff, String competition,
+            RandomSource rng) {
+        List<Player> fit = com.rndmodgames.futtoboru.engine.team.TeamSheets.available(club);
+        AiTactics.Choice c = AiTactics.choose(null, club, opponent, home, kickOff, fit,
+                com.rndmodgames.futtoboru.engine.team.TeamSelector.form(fit, rng), rng);
+        TeamSheet sheet = c != null ? c.sheet()
+                : com.rndmodgames.futtoboru.engine.team.TeamSelector.bestSheet(club.getId(), fit, null);
+        var rules = com.rndmodgames.futtoboru.engine.era.EraRules.matchAt(kickOff.toLocalDate(), competition,
+                club.getCountry() != null ? club.getCountry().getDataId() : null);
+        int size = com.rndmodgames.futtoboru.engine.era.PostwarRules.substitutesNamed(rules);
+        sheet.setBench(size > 0 ? com.rndmodgames.futtoboru.engine.team.Bench.pick(sheet, club, size,
+                com.rndmodgames.futtoboru.engine.era.PostwarRules.substituteReason(rules)) : null);
+        return sheet;
+    }
+
+    /** One played match of the dump, the home sheet's tactic optionally forced to {@code setting=step}. */
+    private static Played play(EcsMatchEngineAdapter ecs, RandomSource root, Map<String, Club> clubs,
+            Cal65AdvisoryTest.Pairing p, int idx, String setting, String step) {
+        Club home = clubs.get(p.home());
+        Club away = clubs.get(p.away());
+        String key = "tac66ai:" + idx + ":" + p.date() + ":" + p.home() + "-" + p.away();
+        MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
+        InjuryRules rules = InjuryRules.current();
+        RandomSource hurt = root.fork("injuries:" + key);
+        java.time.LocalDateTime ko = p.date().atTime(15, 0);
+        TeamSheet hs = aiSheet(home, away, true, ko, p.competition(), root.fork("ai:h:" + key));
+        TeamSheet as = aiSheet(away, home, false, ko, p.competition(), root.fork("ai:a:" + key));
+        if (setting != null) {
+            com.rndmodgames.futtoboru.data.Tactic t = hs.getTactic().copy();
+            t.setStep(setting, step);
+            hs.applyTactic(t);
+        }
+        MatchFixture f = new MatchFixture(key, home, away, ko, weather, false, hs, as,
+                MatchInjuries.roll(InstantMatchEngine.onField(hs, home), rules, hurt.fork("home")),
+                MatchInjuries.roll(InstantMatchEngine.onField(as, away), rules, hurt.fork("away")), rules,
+                null, p.competition());
+        WatchedMatch w = ecs.watch(f, root.fork("match:" + key));
+        w.playToEnd();
+        MatchOutcome o = w.outcome();
+        int sh = 0, sa = 0, reds = 0, injuries = 0, cornersAgainst = 0, cornerGoalsAgainst = 0;
+        int lastAwayCorner = -10;
+        MatchEventLog log = MatchEventLog.decode(o.eventLog());
+        if (log != null) {
+            for (MatchEvent e : log.events()) {
+                boolean homeSide = e.side() == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME;
+                switch (e.type()) {
+                    case SUBSTITUTION -> {
+                        if (homeSide) {
+                            sh++;
+                        } else {
+                            sa++;
+                        }
+                    }
+                    case SENDING_OFF -> reds++;
+                    case INJURY -> injuries++;
+                    case CORNER -> {
+                        if (!homeSide) {
+                            cornersAgainst++;
+                            lastAwayCorner = e.minute();
+                        }
+                    }
+                    case GOAL -> {
+                        if (!homeSide && e.minute() - lastAwayCorner <= 1) {
+                            cornerGoalsAgainst++;
+                        }
+                    }
+                    default -> {
+                    }
+                }
+            }
+        }
+        return new Played(o.homeGoals(), o.awayGoals(), describe(hs), describe(as), sh, sa, reds, injuries,
+                cornersAgainst, cornerGoalsAgainst);
     }
 
     private static Map<String, String> describe(TeamSheet s) {
@@ -126,52 +207,18 @@ class AiShapeReviewDumpTest extends BaseTest {
             for (int i = 0; i < sample.size(); i++) {
                 Cal65AdvisoryTest.Pairing p = sample.get(i);
                 final int idx = i;
-                fs.add(pool.submit((Callable<Played>) () -> {
-                    Club home = clubs.get(p.home());
-                    Club away = clubs.get(p.away());
-                    String key = "tac66ai:" + idx + ":" + p.date() + ":" + p.home() + "-" + p.away();
-                    MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
-                    InjuryRules rules = InjuryRules.current();
-                    RandomSource hurt = root.fork("injuries:" + key);
-                    TeamSheet hs = Cal65AdvisoryTest.aiSheet(home, away, p.date().atTime(15, 0), root.fork("ai:h:" + key));
-                    TeamSheet as = Cal65AdvisoryTest.aiSheet(away, home, p.date().atTime(15, 0), root.fork("ai:a:" + key));
-                    MatchFixture f = new MatchFixture(key, home, away, p.date().atTime(15, 0), weather, false, hs, as,
-                            MatchInjuries.roll(InstantMatchEngine.onField(hs, home), rules, hurt.fork("home")),
-                            MatchInjuries.roll(InstantMatchEngine.onField(as, away), rules, hurt.fork("away")), rules,
-                            null, p.competition());
-                    WatchedMatch w = ecs.watch(f, root.fork("match:" + key));
-                    w.playToEnd();
-                    MatchOutcome o = w.outcome();
-                    int sh = 0, sa = 0, reds = 0;
-                    MatchEventLog log = MatchEventLog.decode(o.eventLog());
-                    if (log != null) {
-                        for (MatchEvent e : log.events()) {
-                            switch (e.type()) {
-                                case SUBSTITUTION -> {
-                                    if (e.side() == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME) {
-                                        sh++;
-                                    } else {
-                                        sa++;
-                                    }
-                                }
-                                case SENDING_OFF -> reds++;
-                                default -> {
-                                }
-                            }
-                        }
-                    }
-                    return new Played(o.homeGoals(), o.awayGoals(), describe(hs), describe(as), sh, sa, reds);
-                }));
+                fs.add(pool.submit((Callable<Played>) () -> play(ecs, root, clubs, p, idx, null, null)));
             }
             Map<String, Tally> byKey = new TreeMap<>();
             Tally all = new Tally();
-            int subs = 0, reds = 0, goals = 0;
+            int subs = 0, reds = 0, goals = 0, injuries = 0;
             Map<String, Map<String, Integer>> clubShapes = new TreeMap<>();
             for (int i = 0; i < fs.size(); i++) {
                 Played r = fs.get(i).get();
                 Cal65AdvisoryTest.Pairing p = sample.get(i);
                 subs += r.subsH() + r.subsA();
                 reds += r.reds();
+                injuries += r.injuries();
                 goals += r.hg() + r.ag();
                 for (int side = 0; side < 2; side++) {
                     Map<String, String> d = side == 0 ? r.home() : r.away();
@@ -191,12 +238,36 @@ class AiShapeReviewDumpTest extends BaseTest {
             StringBuilder b = new StringBuilder();
             b.append("TAC66AI review, 1965-66 First Division, ECS, ").append(sample.size()).append(" matches\n");
             b.append("all sides: ").append(all.show()).append("\n");
-            b.append(String.format(Locale.ROOT, "goals/match %.2f, subs/match %.2f, reds/match %.3f%n",
-                    goals / (double) sample.size(), subs / (double) sample.size(), reds / (double) sample.size()));
+            b.append(String.format(Locale.ROOT, "goals/match %.2f, subs/match %.2f, ECS injuries/match %.2f, reds/match %.3f%n",
+                    goals / (double) sample.size(), subs / (double) sample.size(), injuries / (double) sample.size(),
+                    reds / (double) sample.size()));
             b.append("\n== by setting (per side-match) ==\n");
             byKey.forEach((k, v) -> b.append(String.format("%-34s %s%n", k, v.show())));
             b.append("\n== club -> shapes drawn ==\n");
             clubShapes.forEach((k, v) -> b.append(String.format("%-28s %s%n", k, v)));
+            // TAC66AI-08: strength-controlled comparisons: the same home club, the same seeds, one setting forced
+            b.append("\n== controlled comparisons (home side forced, same club, same seeds; ").append(CMP)
+                    .append(" matches per arm) ==\n");
+            String[][] arms = { {"cornerDefence", "zonal"}, {"cornerDefence", "man"}, {"closing", "wait"},
+                    {"closing", "goToMan"} };
+            for (String[] arm : arms) {
+                List<Future<Played>> cf = new ArrayList<>();
+                for (int i = 0; i < Math.min(CMP, sample.size()); i++) {
+                    Cal65AdvisoryTest.Pairing p = sample.get(i);
+                    final int idx = i;
+                    cf.add(pool.submit((Callable<Played>) () -> play(ecs, root, clubs, p, idx, arm[0], arm[1])));
+                }
+                Tally t = new Tally();
+                int ca = 0, cga = 0;
+                for (Future<Played> f : cf) {
+                    Played r = f.get();
+                    t.add(r.hg(), r.ag());
+                    ca += r.cornersAgainstHome();
+                    cga += r.cornerGoalsAgainstHome();
+                }
+                b.append(String.format(Locale.ROOT, "%-24s %s  corners against %.2f  goals <=1' after them %d%n",
+                        arm[0] + "=" + arm[1], t.show(), ca / (double) Math.max(1, t.n), cga));
+            }
             Path out = Path.of("target/tac66-ai-review.txt");
             Files.createDirectories(out.getParent());
             Files.writeString(out, b.toString());

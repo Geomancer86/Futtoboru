@@ -108,9 +108,20 @@ public final class AiModern {
      */
     static void roles(Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season, String country,
             AiLeanings.Identity identity) {
+        roles(null, played, sheet, squad, season, country, identity);
+    }
+
+    /**
+     * As {@link #roles(Tactic, TeamSheet, Map, int, String, AiLeanings.Identity)} for {@code club}: TAC66AI-03, a rule
+     * that names the manager traits asking for its role holds the club's man to {@link AiLeanings.RoleRule#minFor} of
+     * the club's trait (a manager who does not ask for a ball-winner names one only in a man who plainly is one).
+     */
+    static void roles(Club club, Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season, String country,
+            AiLeanings.Identity identity) {
         if (!TacticEra.modernSheet(season, country)) {
             return;
         }
+        String trait = club != null ? traitOf(club, identity) : identity != null ? identity.trait() : null;
         RoleCatalogue roles = RoleCatalogue.loadDefault();
         TeamShape shape = played.getShape();
         List<AiLeanings.RoleRule> rules = new ArrayList<>();
@@ -139,7 +150,7 @@ public final class AiModern {
                     continue;
                 }
                 double score = skill(p, rule.skills());
-                if (score >= rule.min() && score > best + 1e-9) {
+                if (score >= rule.minFor(trait) && score > best + 1e-9) {
                     best = score;
                     bestSlot = slot;
                 }
@@ -249,6 +260,8 @@ public final class AiModern {
         CaptainsBook book = new CaptainsBook();
         addSteps(book, lean.chasing(), BookTrigger.When.BEHIND_AFTER, catalogue, played, season, country);
         addSteps(book, lean.holding(), BookTrigger.When.AHEAD_AFTER, catalogue, played, season, country);
+        // TAC66AI-09: a man off or a passenger with no substitute left: the side tightens (no minute)
+        addSteps(book, lean.shortHanded(), BookTrigger.When.MAN_HURT, catalogue, played, season, country);
         if (book.isEmpty()) {
             return false;
         }

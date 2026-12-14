@@ -33,6 +33,7 @@ class AiCaptainsBookTests {
     private static final LocalDateTime D1890 = LocalDateTime.of(1890, 10, 4, 15, 0);
     private static final Set<String> CHASING = Set.of("closing:pressHigh", "tempo:quick", "transition:buildUp");
     private static final Set<String> HOLDING = Set.of("leadPlay:keepBall", "backs:stayHome");
+    private static final Set<String> SHORT_HANDED = Set.of("backs:stayHome", "transition:counter", "tempo:patient");
 
     private static TeamSheet sheetOf(Club club, LocalDateTime day) {
         AiTactics.ensure(club, day, ClubIdentities.loadDefault());
@@ -74,6 +75,8 @@ class AiCaptainsBookTests {
                 if (t.getWhen() == BookTrigger.When.BEHIND_AFTER) {
                     assertEquals(60, t.getMinute());
                     assertTrue(CHASING.contains(ref), ref);
+                } else if (t.getWhen() == BookTrigger.When.MAN_HURT) {
+                    assertTrue(SHORT_HANDED.contains(ref), ref); // TAC66AI-09: a man down, no substitute left
                 } else {
                     assertEquals(BookTrigger.When.AHEAD_AFTER, t.getWhen());
                     assertEquals(70, t.getMinute());
