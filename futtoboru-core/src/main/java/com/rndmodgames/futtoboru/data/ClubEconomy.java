@@ -48,6 +48,12 @@ public class ClubEconomy {
     private double leagueCrowdPull;
     private double[] leagueCrowdLevels = {};
     /**
+     * CAL-GATE88-B: a season without its own crowd curve whose row carries the clubs' own crowds on ({@code economy.json}
+     * {@code leagueCrowdCarry}): a club's own League crowd ({@link Club#getLeagueCrowdAverage()}, moved by every season
+     * rollover) stands, as under a curve, so the gates do not fall back to the ground's share at a season's turn.
+     */
+    private boolean leagueCrowdCarry;
+    /**
      * ENG65M-03 (placeholder, D30): the share of a season's receipts a committee spends on its professionals' wages
      * ({@code economy.json} {@code wageShare}); 0 = the game's default ({@code StartingTerms.WAGE_SHARE}).
      */
@@ -100,6 +106,7 @@ public class ClubEconomy {
         e.leagueCrowdScale = leagueCrowdScale;
         e.leagueCrowdPull = leagueCrowdPull;
         e.leagueCrowdLevels = leagueCrowdLevels.clone();
+        e.leagueCrowdCarry = leagueCrowdCarry;
         e.wageShare = wageShare;
         return e;
     }
@@ -186,10 +193,38 @@ public class ClubEconomy {
      * curve at all), else the curve on its members' money.
      */
     public double leagueCrowdOf(Club club, int level) {
-        if (leagueCrowdScale > 0 && club != null && club.getLeagueCrowdAverage() != null && club.getLeagueCrowdAverage() > 0) {
-            return club.getLeagueCrowdAverage();
+        if (carriesCrowd() && club != null && club.getLeagueCrowdAverage() != null && club.getLeagueCrowdAverage() > 0) {
+            return carriedAt(club, level);
         }
         return leagueCrowd(club != null ? club.getSubscriptions() : null, level);
+    }
+
+    /**
+     * CAL-GATE88-B (placeholder, D30): a carried crowd keeps this share for each division a club stands below the one it
+     * was carried at (a relegated club's crowd falls by it; a promoted one's rises by its inverse).
+     */
+    public static final double CARRIED_LEVEL_STEP = 0.75;
+
+    /**
+     * CAL-GATE88-B: {@code club}'s own crowd at a division of {@code level}: its carried crowd, moved by {@link
+     * #CARRIED_LEVEL_STEP} for each level between the one it was carried at and {@code level}; 0 without one.
+     */
+    public static double carriedAt(Club club, int level) {
+        if (club == null || club.getLeagueCrowdAverage() == null || club.getLeagueCrowdAverage() <= 0) {
+            return 0;
+        }
+        Integer at = club.getLeagueCrowdLevel();
+        int below = at == null || level < 1 ? 0 : level - at;
+        return club.getLeagueCrowdAverage() * Math.pow(CARRIED_LEVEL_STEP, below);
+    }
+
+    /** CAL-GATE88-B: true when a club's own crowd stands in this row (a crowd curve, or {@code leagueCrowdCarry}) */
+    public boolean carriesCrowd() {
+        return leagueCrowdScale > 0 || leagueCrowdCarry;
+    }
+
+    public void setLeagueCrowdCarry(boolean carry) {
+        this.leagueCrowdCarry = carry;
     }
 
     /** ENG65M-03: the row's wage share of receipts, or {@code fallback} when the row gives none */

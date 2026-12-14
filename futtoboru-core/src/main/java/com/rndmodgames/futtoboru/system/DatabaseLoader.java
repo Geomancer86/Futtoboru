@@ -1523,6 +1523,9 @@ public class DatabaseLoader {
             if (r.has("wageShare")) { // ENG65M-03: the committee's wage share of receipts
                 e.setWageShare(r.decimal("wageShare").doubleValue());
             }
+            if (r.has("leagueCrowdCarry")) { // CAL-GATE88-B: the clubs' own crowds carried into a season without a curve
+                e.setLeagueCrowdCarry(r.bool("leagueCrowdCarry", false));
+            }
             if (r.has("leagueCrowdScale")) { // CAL-GATE65b: the League crowd curve on members' money
                 java.util.List<Double> levels = new ArrayList<>();
                 if (r.has("leagueCrowdLevels")) {

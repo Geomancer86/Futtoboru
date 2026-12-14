@@ -734,9 +734,11 @@ public class ContractManager {
             }
         }
         // D60 P6: every club's stature moves once, by the season that ended (before its money starts again)
-        for (com.rndmodgames.futtoboru.engine.club.ClubStature.Change c
-                : com.rndmodgames.futtoboru.engine.club.ClubStature.rollover(g,
-                        DatabaseLoader.getInstance().getGameData(), season)) {
+        List<com.rndmodgames.futtoboru.engine.club.ClubStature.Change> statureChanges =
+                com.rndmodgames.futtoboru.engine.club.ClubStature.rollover(g, DatabaseLoader.getInstance().getGameData(), season);
+        // CAL-GATE88-B: and every club's own League crowd, by the same season (no cliff at the season's turn)
+        com.rndmodgames.futtoboru.engine.finances.CarriedCrowd.rollover(g, season, statureChanges);
+        for (com.rndmodgames.futtoboru.engine.club.ClubStature.Change c : statureChanges) {
             if (mine != null && c.crossed() && mine.getId() != null && mine.getId().equals(c.club().getId())) {
                 boolean rose = c.after() > c.before();
                 String word = LanguageModLoader.getValue(
