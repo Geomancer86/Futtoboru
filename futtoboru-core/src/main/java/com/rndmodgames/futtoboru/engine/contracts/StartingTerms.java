@@ -894,11 +894,12 @@ public final class StartingTerms {
      */
     static double expectedCrowd(SaveGame g, Club club, ClubEconomy economy, int capacity) {
         double sale = saleCrowd(capacity);
-        if (economy == null || (club.getSubscriptions() == null && club.getLeagueCrowdAverage() == null)) {
+        if (economy == null) {
             return sale;
         }
         League own = com.rndmodgames.futtoboru.engine.season.Leagues.of(g, club);
-        double curve = economy.leagueCrowdOf(club,
+        // CAL-GATE88-B: the club's carried crowd (or a newcomer's) wherever the season's row carries crowds
+        double curve = com.rndmodgames.futtoboru.engine.finances.CarriedCrowd.of(g, club, economy,
                 com.rndmodgames.futtoboru.engine.season.Leagues.effectiveLevelOf(g, own));
         return curve > 0 ? Math.min(capacity, curve) : sale;
     }

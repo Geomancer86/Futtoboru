@@ -700,6 +700,8 @@ SPECS = {
                 "admissionSteps": ("nums", False),
                 # CAL-GATE65b: the League crowd curve on a club's own members' money (LeagueGate.membersShare)
                 "leagueCrowdScale": ("num", False), "leagueCrowdPull": ("num", False), "leagueCrowdLevels": ("nums", False),
+                # CAL-GATE88-B: the clubs' own League crowds carried into a season without a curve (CarriedCrowd)
+                "leagueCrowdCarry": ("bool", False),
                 # ENG65M-03: the committee's wage share of a season's receipts (StartingTerms.meansOf)
                 "wageShare": ("num", False),
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},

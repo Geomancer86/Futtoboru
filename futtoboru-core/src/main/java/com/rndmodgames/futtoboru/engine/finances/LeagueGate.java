@@ -101,14 +101,12 @@ public final class LeagueGate {
 
     /** ENG65C-03: the League crowd of {@code club}'s own curve at its own division (0 without a curve) */
     static double ownCrowd(SaveGame game, Club club, java.time.LocalDate day) {
-        if (club.getSubscriptions() == null && club.getLeagueCrowdAverage() == null) {
-            return 0;
-        }
         League own = Leagues.of(game, club);
         if (own == null) {
             return 0;
         }
-        return ClubEconomies.of(game, club, day).leagueCrowdOf(club, Leagues.effectiveLevelOf(game, own));
+        // CAL-GATE88-B: its carried crowd (or a newcomer's) in a season that carries crowds
+        return CarriedCrowd.of(game, club, ClubEconomies.of(game, club, day), Leagues.effectiveLevelOf(game, own));
     }
 
     /** NAC67-31 (placeholder, D30): a national stage draws this much more than the club's own Regional crowd */
@@ -146,14 +144,15 @@ public final class LeagueGate {
      */
     static double membersShare(SaveGame game, Match match) {
         Club home = game != null && match.getHomeClubId() != null ? game.getClubById(match.getHomeClubId()) : null;
-        if (home == null || (home.getSubscriptions() == null && home.getLeagueCrowdAverage() == null) || home.getStadium() == null
+        if (home == null || home.getStadium() == null
                 || home.getStadium().getCapacity() == null || home.getStadium().getCapacity() <= 0
                 || match.getMatchDateTime() == null) {
             return 0;
         }
         ClubEconomy economy = ClubEconomies.of(game, home, match.getMatchDateTime().toLocalDate());
         League league = Leagues.ofMatchCompetition(game, match.getCompetitionId());
-        double crowd = economy.leagueCrowdOf(home,
+        // CAL-GATE88-B: the club's carried crowd in every season whose row carries crowds, not only a curve's season
+        double crowd = CarriedCrowd.of(game, home, economy,
                 Leagues.effectiveLevelOf(game, league != null ? league : Leagues.of(game, home)));
         if (crowd <= 0) {
             return 0;

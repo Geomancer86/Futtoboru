@@ -18,6 +18,7 @@
       4,
       6
     ],
+    "leagueCrowdCarry": true,
     "confidence": "placeholder",
     "sources": [
       "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
@@ -44,6 +45,7 @@
       4,
       6
     ],
+    "leagueCrowdCarry": true,
     "confidence": "placeholder",
     "sources": [
       "docs/data/history/GROUNDS_1888-89.md: 2d-4d admission at the smaller grounds found (2d once fenced; Burnley 4d)",

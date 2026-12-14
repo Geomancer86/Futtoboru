@@ -714,7 +714,7 @@ public class GameData {
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
                 "idleFriendlyChance", "num", "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
-                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums", "wageShare", "num",
+                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums", "leagueCrowdCarry", "bool", "wageShare", "num",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");

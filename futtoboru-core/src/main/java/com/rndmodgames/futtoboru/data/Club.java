@@ -135,6 +135,13 @@ public class Club implements Serializable {
     private Integer leagueCrowdAverage;
 
     /**
+     * CAL-GATE88-B: the division level (effective, 1 = top) its {@link #leagueCrowdAverage} was carried at by the last
+     * season rollover ({@code engine.finances.CarriedCrowd}); null = the level it plays at (a start squad's figure).
+     * Optional in saves.
+     */
+    private Integer leagueCrowdLevel;
+
+    /**
      * ECO65-PH3: what this club pays a FOREIGN visiting side for a friendly at its ground, in shillings, scaled by its
      * division (squad {@code foreignGuarantee}); null = the visitors' standing figure ({@code friendlyGuarantee}).
      */
@@ -1086,5 +1093,14 @@ public class Club implements Serializable {
 
     public void setLeagueCrowdAverage(Integer leagueCrowdAverage) {
         this.leagueCrowdAverage = leagueCrowdAverage;
+    }
+
+    /** CAL-GATE88-B: the level its own crowd was carried at, or null for the level it plays at */
+    public Integer getLeagueCrowdLevel() {
+        return leagueCrowdLevel;
+    }
+
+    public void setLeagueCrowdLevel(Integer leagueCrowdLevel) {
+        this.leagueCrowdLevel = leagueCrowdLevel;
     }
 }
