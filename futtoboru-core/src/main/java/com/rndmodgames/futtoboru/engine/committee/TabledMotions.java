@@ -122,11 +122,17 @@ public final class TabledMotions {
     static List<String> eligible(SaveGame game, Club club, LocalDateTime now) {
         List<String> may = new ArrayList<>();
         for (String kind : KINDS) {
-            if (whyNot(game, club, kind, now) == null) {
+            if (whyNot(game, club, kind, now) == null && !aiOverspends(game, club, kind, now)) {
                 may.add(kind);
             }
         }
         return may;
+    }
+
+    /** ECO-INT: an AI committee puts a ground work only past the same purse guard as its own ground-works day */
+    static boolean aiOverspends(SaveGame game, Club club, String kind, LocalDateTime now) {
+        return GroundWorks.isKind(kind) && !TeamSheets.isManaged(club, game)
+                && !GroundWorks.aiCanAfford(club, kind, now);
     }
 
     /** @return the kind actually voted on: the amended form of a stand is banking */

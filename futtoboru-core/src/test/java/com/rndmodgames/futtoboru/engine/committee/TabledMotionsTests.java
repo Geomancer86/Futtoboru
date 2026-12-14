@@ -212,4 +212,26 @@ class TabledMotionsTests extends BaseTest {
         static final String STAND = com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND;
         static final String BANKING = com.rndmodgames.futtoboru.engine.grounds.GroundWorks.BANKING;
     }
+
+    /** ECO-INT: an AI committee's tabled stand needs the AI purse (5 x the cost), not just "the balance meets it" */
+    @Test
+    void anAiCommitteeTablesNoWorkThatTakesItsWholePurse() {
+        Club ai = null;
+        for (Club c : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+            if (c != club && c.getStadium() != null && c.getStadium().getCapacity() != null) {
+                ai = c;
+                break;
+            }
+        }
+        assertNotNull(ai);
+        CommitteeManager.ensure(game, ai, application.random());
+        LocalDateTime may = LocalDateTime.of(1889, 5, 15, 4, 0);
+        ai.setClubBalance(new BigDecimal("700")); // a stand costs 600: the balance meets it, a purse of five times does not
+        assertNull(Motions.whyNot(game, ai, com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND, may));
+        assertFalse(TabledMotions.eligible(game, ai, may).contains(com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND),
+                "no stand on a purse it would empty");
+        ai.setClubBalance(new BigDecimal("100000"));
+        assertTrue(TabledMotions.eligible(game, ai, may).contains(com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND),
+                "a full purse may");
+    }
 }
