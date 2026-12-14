@@ -714,7 +714,7 @@ public class GameData {
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
                 "idleFriendlyChance", "num", "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
-                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums",
+                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums", "wageShare", "num",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
@@ -3515,7 +3515,7 @@ public class GameData {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");
             }
         }
-        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "idleFriendlyChance", "friendlyGateShare", "domesticGuaranteeShare" }) {
+        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "idleFriendlyChance", "friendlyGateShare", "domesticGuaranteeShare", "wageShare" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && (v.asDouble() < 0 || v.asDouble() > 1)) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is outside 0-1");

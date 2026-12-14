@@ -727,6 +727,26 @@ public class MatchSimulator {
     }
 
     /**
+     * ENG65M-04 (D31): the least a domestic cup tie sells on each of its remaining sale days, so the money booked
+     * reaches the crowd the result records ({@link #expectedGate}, the middle draw of {@link #gate}): the rest of that
+     * crowd, less the {@code sold} so far, over the days left (the match day counted). Before it the sale ran on the
+     * League model (about 58% of the ground) and only on the days the tie was known, while the result recorded 60-90%
+     * of the ground: an FA Cup tie booked about 0.11 a head against a League gate's 0.15 at a dearer price, a replay
+     * drawn four days out 0.04 (Bournemouth v Brentford, 12,585 recorded and 520 booked). 0 for a League match, a
+     * friendly, a continental tie (its own gate) or a charity cup tie. Any club alike; the price is untouched.
+     *
+     * @param daysLeft whole days to the match (0 on the day)
+     */
+    public static int cupDailyFloor(SaveGame game, Match match, Club home, int sold, long daysLeft) {
+        if (match == null || home == null || match.getMatchType() == null || match.getMatchType() != Match.CUP_MATCH
+                || match.isContinental() || match.getCharity() != null || daysLeft < 0) {
+            return 0;
+        }
+        int rest = expectedGate(game, match, home) - Math.max(0, sold);
+        return rest <= 0 ? 0 : (int) Math.ceil(rest / (double) (daysLeft + 1));
+    }
+
+    /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
      * middle draw (75%); 0 when the ground has no capacity.
      */

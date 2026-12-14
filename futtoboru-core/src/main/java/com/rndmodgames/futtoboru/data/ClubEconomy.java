@@ -45,6 +45,11 @@ public class ClubEconomy {
     private double leagueCrowdScale;
     private double leagueCrowdPull;
     private double[] leagueCrowdLevels = {};
+    /**
+     * ENG65M-03 (placeholder, D30): the share of a season's receipts a committee spends on its professionals' wages
+     * ({@code economy.json} {@code wageShare}); 0 = the game's default ({@code StartingTerms.WAGE_SHARE}).
+     */
+    private double wageShare;
 
     /**
      * The built-in economy of a game without game data (unit tests that build their own clubs): the figures the game
@@ -92,6 +97,7 @@ public class ClubEconomy {
         e.leagueCrowdScale = leagueCrowdScale;
         e.leagueCrowdPull = leagueCrowdPull;
         e.leagueCrowdLevels = leagueCrowdLevels.clone();
+        e.wageShare = wageShare;
         return e;
     }
 
@@ -146,6 +152,15 @@ public class ClubEconomy {
         }
         double factor = level >= 1 && level <= leagueCrowdLevels.length ? leagueCrowdLevels[level - 1] : 1.0;
         return leagueCrowdScale * Math.pow(members.doubleValue(), leagueCrowdPull) * factor;
+    }
+
+    /** ENG65M-03: the row's wage share of receipts, or {@code fallback} when the row gives none */
+    public double wageShareOr(double fallback) {
+        return wageShare > 0 ? wageShare : fallback;
+    }
+
+    public void setWageShare(double wageShare) {
+        this.wageShare = wageShare;
     }
 
     public void setLeagueCrowd(double scale, double pull, double[] levels) {

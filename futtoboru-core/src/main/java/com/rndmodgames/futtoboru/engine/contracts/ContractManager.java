@@ -1823,6 +1823,7 @@ public class ContractManager {
         }
         // WAGE-NOCAP: a band the data gives no maximum ("none") reads the top of the club's own wage band instead
         // (before the legal cap below, which stays as it is)
+        boolean uncapped = band.isSeasonWageUncapped();
         if (band.isSeasonWageUncapped() || band.isSummerWageUncapped()) {
             band = UncappedWages.resolve(band, com.rndmodgames.futtoboru.engine.committee.CommitteeManager
                     .standingNow(g, club), ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate(), null);
@@ -1834,6 +1835,10 @@ public class ContractManager {
         // ECO-11 (D73): the club's terms are in its own money (an Argentine club's in pesos m$n), its band with them;
         // a country's own cap in that money (ECO-11: the Bundesliga's) cuts it there
         ContractBand own = com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, capped);
+        if (uncapped) { // ENG65M-01/02: a squad paid on its real wage bill reads the band at its own pay scale
+            own = UncappedWages.atClubScale(own, club, g != null && g.getGameDate() != null
+                    ? g.getGameDate().toLocalDate() : ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate());
+        }
         return WageCap.capped(own, WageCap.forCountryClub(club, ContractCalendar.nextSeasonStart(club, season - 1)
                 .toLocalDate()));
     }

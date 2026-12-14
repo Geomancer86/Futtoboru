@@ -194,14 +194,23 @@ public final class StartingTerms {
      * (before 1946), the ladder price as before. Any club alike.
      */
     static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames, LocalDate day) {
+        return weeklyMeans(club, capacity, economy, homeGames, day, saleCrowd(capacity));
+    }
+
+    /**
+     * ENG65M-03 (D31): {@link #weeklyMeans(Club, int, ClubEconomy, int, LocalDate)} on {@code crowd}, the League crowd
+     * the club expects a home game ({@link #expectedCrowd}).
+     */
+    static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames, LocalDate day,
+            double crowd) {
         double leak = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(club,
-                (int) Math.round(saleCrowd(capacity)));
+                (int) Math.round(crowd));
         // MEANS-01 rule 2: the club's own League price (GATE-02) and its stature (as its gates read it, D60 P6)
         double pence = day != null ? com.rndmodgames.futtoboru.engine.finances.GatePrice.leaguePence(club, economy, day)
                 : com.rndmodgames.futtoboru.engine.finances.GatePrice.pence(club, economy,
                         com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH);
         double stature = com.rndmodgames.futtoboru.engine.club.ClubStature.gateFactor(club);
-        BigDecimal perGame = BigDecimal.valueOf(saleCrowd(capacity) * (1.0 - leak) * pence * stature)
+        BigDecimal perGame = BigDecimal.valueOf(crowd * (1.0 - leak) * pence * stature)
                 .divide(PENCE_PER_POUND, 10, RoundingMode.HALF_UP);
         BigDecimal recent = WageRelief.recentHomeGate(club); // and its own recent crowds, once it has four
         return meansOf(recent != null ? recent : perGame, homeGames, economy, yearlyCharges(club));
@@ -216,7 +225,8 @@ public final class StartingTerms {
         BigDecimal receipts = perGame.multiply(BigDecimal.valueOf(homeGames))
                 .add(otherGates(perGame, homeGames, economy)).add(economy.getSubscriptions())
                 .subtract(charges).max(BigDecimal.ZERO);
-        return receipts.multiply(BigDecimal.valueOf(WAGE_SHARE))
+        // ENG65M-03: the season's economy row may name its own share (1965-66: placeholder, D30)
+        return receipts.multiply(BigDecimal.valueOf(economy.wageShareOr(WAGE_SHARE)))
                 .divide(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS), 2, RoundingMode.HALF_UP);
     }
 
@@ -702,9 +712,40 @@ public final class StartingTerms {
         if (homeGames <= 0) {
             return null;
         }
-        ClubEconomy economy = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.ofSeason(club, season,
+        LocalDate day = g.getGameDate() != null ? g.getGameDate().toLocalDate() : null;
+        // ENG65M-03 (D31): in the close season the wages are paid from the coming season's gates: its economy row
+        // and its opening day's price, not the closing season's (a 1965-66 start on 1 April read the row and price
+        // of an older season, no crowd curve and the cheap ladder)
+        int ecoSeason = season;
+        LocalDate opening = day == null ? null : com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(day,
+                club.getCountry() != null ? club.getCountry().getDataId() : null).leagueOpening();
+        if (opening != null && opening.isAfter(day)) {
+            ecoSeason = Math.max(season, ContractCalendar.seasonOf(club, opening));
+            day = opening;
+        }
+        ClubEconomy economy = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.ofSeason(club, ecoSeason,
                 ContractManager.standingOf(g, club, season)); // POL-02: the dated rows of the club's own calendar
-        return weeklyMeans(club, (int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames,
-                g.getGameDate() != null ? g.getGameDate().toLocalDate() : null);
+        int capacity = (int) Math.round(club.getStadium().getCapacity() * crowd);
+        return weeklyMeans(club, capacity, economy, homeGames, day, expectedCrowd(g, club, economy, capacity));
+    }
+
+    /**
+     * ENG65M-03 (D31): the League crowd a committee reckons a home game on. From a season whose economy row carries a
+     * League crowd curve (CAL-GATE65b: 1965-66 on) the sale draws the crowd of the club's members' money and its
+     * division ({@code ClubEconomy.leagueCrowd}, {@code LeagueGate.membersShare}), never above the ground; the means
+     * read that crowd too. Before it they read {@link #saleCrowd} of the ground, the older rule, while the gates took
+     * the curve's crowd: 60 of 297 clubs opened 1965-66 with a pack bill over means priced on a crowd they never drew
+     * (Lincoln: means 274 a week on a bill of 500) and no committee would sign a man until its own gates came in.
+     * Without a curve (every season before 1965-66) {@link #saleCrowd} of the ground as before. Any club alike.
+     */
+    static double expectedCrowd(SaveGame g, Club club, ClubEconomy economy, int capacity) {
+        double sale = saleCrowd(capacity);
+        if (economy == null || club.getSubscriptions() == null) {
+            return sale;
+        }
+        League own = com.rndmodgames.futtoboru.engine.season.Leagues.of(g, club);
+        double curve = economy.leagueCrowd(club.getSubscriptions(),
+                com.rndmodgames.futtoboru.engine.season.Leagues.effectiveLevelOf(g, own));
+        return curve > 0 ? Math.min(capacity, curve) : sale;
     }
 }
