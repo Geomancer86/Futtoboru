@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TACUI-DRAW (FUT-07 card 36, tactics-screen priority: corner defence (zonal or man for man) and the press line drawn on the board for the chosen step; attack corners show the target area), TACUI-HT (FUT-07 card 37, pulled forward by the tactics-screen priority: print which of the 24 settings the half-time grid offers and add the missing 1958-and-later ones the engine can change mid-match), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TACUI-DRAW`, `ws/TACUI-HT`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| TACUI-HT-B (from TACUI-HT, tactics-screen priority: shape and passing game at half-time: the panel sends a SHAPE order (applied at a dead ball) and a STYLE order; the instant half-time path gets a shape pick too), TACUI-DRAW (FUT-07 card 36, tactics-screen priority: corner defence (zonal or man for man) and the press line drawn on the board for the chosen step; attack corners show the target area), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TACUI-HT-B`, `ws/TACUI-DRAW`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
