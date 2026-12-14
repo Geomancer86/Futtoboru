@@ -171,7 +171,8 @@ public final class Motions {
                 return "motion_no_famous";
             }
             BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
-            return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
+            return FamousFriendlies.affordable(game, club, balance, Shortlists.pounds(costOf(game, club, kind, now)))
+                    ? null : "motion_no_money";
         }
         if (CommitteeMotion.WAGE_MEANS.equals(kind)) {
             return whyNotMeans(game, club, c, now); // MEANS-01

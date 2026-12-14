@@ -12,7 +12,8 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.season.GroundPlaces;
-import com.rndmodgames.futtoboru.engine.training.Fatigue;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
+
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -282,6 +283,12 @@ public final class Travel {
     /** @param costMul CAREER-11: the cost of a journey abroad without the language (1 = as it was) */
     public static Option atKickOff(TravelRules rules, Match match, boolean neutral, Club home, Club away,
             List<Player> men, RandomSource random, LocalDateTime now, double costMul) {
+        return atKickOff(rules, match, neutral, home, away, men, random, now, costMul, false);
+    }
+
+    /** @param aiMeans FIX-ARGMONEY: the away club is an AI club: the fare of its standing plan is cut to its means */
+    public static Option atKickOff(TravelRules rules, Match match, boolean neutral, Club home, Club away,
+            List<Player> men, RandomSource random, LocalDateTime now, double costMul, boolean aiMeans) {
         if (!awayTrip(match, neutral) || home == null || away == null || match.getAwayTravelPence() != null) {
             return null;
         }
@@ -296,6 +303,10 @@ public final class Travel {
         Option o = option(rules, j, planFor(rules, match, away, j));
         if (costMul != 1.0) {
             o = new Option(o.plan(), o.hours(), (int) Math.round(o.costPence() * costMul), o.fatigueAdd(), o.lateChance(), o.sea());
+        }
+        if (aiMeans && chosenByClub(match, away)) {
+            // FIX-ARGMONEY (BIG67-06): an AI club's party and lodging scale to its means, not only to the distance
+            o = new Option(o.plan(), o.hours(), affordable(o.costPence(), away), o.fatigueAdd(), o.lateChance(), o.sea());
         }
         double roll = random.nextDouble();
         int span = rules.whole("late-minutes-span");
@@ -316,6 +327,24 @@ public final class Travel {
         match.setAwayTravelPence(o.costPence());
         match.setAwayLateMinutes(late);
         return o;
+    }
+
+    /** FIX-ARGMONEY (BIG67-06): the most of its balance an AI club spends on one trip (placeholder, D30) */
+    static final double AI_TRIP_SHARE = 0.05;
+    /** FIX-ARGMONEY (BIG67-06): a trip never costs less than this share of its full cost: the smallest party (placeholder) */
+    static final double AI_TRIP_FLOOR = 0.25;
+
+    /** true when no plan was set by hand for this match or the club (so the standing AI rule made it) */
+    static boolean chosenByClub(Match match, Club away) {
+        return match.getAwayTravel() == null && (away.getTravelPolicy() == null || away.getTravelPolicy().isEmpty());
+    }
+
+    /** FIX-ARGMONEY (BIG67-06): {@code pence} cut to the club's means: a small party for a small balance, never below the floor */
+    static int affordable(int pence, Club club) {
+        long balance = BigDecimal.ZERO.max(com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club))
+                .multiply(BigDecimal.valueOf(240)).longValue();
+        double cap = Math.max(pence * AI_TRIP_FLOOR, balance * AI_TRIP_SHARE);
+        return (int) Math.round(Math.min(pence, cap));
     }
 
     /** Books the cost once: off the balance, into the season's and month's expenditure and the expense history. */

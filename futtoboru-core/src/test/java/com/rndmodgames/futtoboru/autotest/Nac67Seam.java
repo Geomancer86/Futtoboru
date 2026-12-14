@@ -110,6 +110,9 @@ public final class Nac67Seam {
         }
     }
 
+    /** FIX-ARGMONEY: the works letters answered so far, one line each (the seam dump appends it) */
+    public final StringBuilder worksEvents = new StringBuilder();
+
     /** FIX-ARG68-D: answers the open works letters and counts the member clubs' trainer changes (AI and not) */
     private void watch() {
         SaveGame game = run.game;
@@ -117,7 +120,15 @@ public final class Nac67Seam {
             for (Message m : new ArrayList<>(game.getAllMessages())) {
                 Club c = WorksProposals.ofLetter(game, m);
                 if (c != null && !WorksProposals.answered(game, m)) {
-                    WorksProposals.answer(c, WorksProposals.ACCEPT, game.getGameDate());
+                    java.math.BigDecimal offered = c.getMembership() != null ? c.getMembership().getWorksOffer() : null;
+                    java.math.BigDecimal before = c.getClubBalance();
+                    java.math.BigDecimal paid = WorksProposals.answer(c, WorksProposals.ACCEPT, game.getGameDate());
+                    // FIX-ARGMONEY (BIG67-05): one money-event line per works letter: offered, accepted, debited once
+                    worksEvents.append("WORKS ").append(game.getGameDate().toLocalDate()).append(' ').append(c.getName())
+                            .append(" offered ").append(offered).append(" accepted ").append(paid).append(" balance ")
+                            .append(before).append(" -> ").append(c.getClubBalance()).append(" debited ")
+                            .append(before == null || c.getClubBalance() == null ? null : before.subtract(c.getClubBalance()))
+                            .append('\n');
                 }
             }
         }
@@ -188,12 +199,16 @@ public final class Nac67Seam {
         for (int i = 0; i < Math.min(3, named.size()); i++) {
             Club c = (Club) named.get(i)[1];
             java.util.List<com.rndmodgames.futtoboru.data.ClubExpenses> hist = c.getExpensesHistory();
-            int n = Math.min(8, hist.size());
+            int n = 0;
             double wages = 0, total = 0, subs = 0;
-            for (int k = hist.size() - n; k < hist.size(); k++) {
+            for (int k = hist.size() - 1; k >= 0 && n < 8; k--) { // the last 8 weekly rows: ONE_OFF rows are not weekly outgo
+                if (com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(hist.get(k).getPeriodType())) {
+                    continue;
+                }
                 wages += hist.get(k).getPlayerWages().doubleValue();
                 total += hist.get(k).getTotalExpenses().doubleValue();
                 subs += hist.get(k).getSubscriptions().doubleValue();
+                n++;
             }
             n = Math.max(1, n);
             com.rndmodgames.futtoboru.data.DuesEntry dues = com.rndmodgames.futtoboru.engine.finances.MemberClubs.lastDues(c);
@@ -263,6 +278,8 @@ public final class Nac67Seam {
             return;
         }
         moneyLine(label, out);
+        out.append(worksEvents);
+        worksEvents.setLength(0);
         out.append("SNAP ").append(label).append(' ').append(today()).append(" balance ").append(me.getClubBalance())
                 .append(" wageBill/wk ").append(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(me, false))
                 .append(" reserve ").append(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(me, false)

@@ -344,7 +344,8 @@ public class MatchSimulator {
         boolean neutralTie = NeutralVenues.isNeutral(match);
         com.rndmodgames.futtoboru.engine.travel.Travel.atKickOff(travelRules, match, neutralTie, homeClub, awayClub,
                 InstantMatchEngine.onField(awaySheet, awayClub), root.fork("travel:" + matchKey),
-                match.getMatchDateTime(), com.rndmodgames.futtoboru.engine.career.CareerLanguages.tourFactor(currentGame, awayClub, homeClub)); // CAREER-11
+                match.getMatchDateTime(), com.rndmodgames.futtoboru.engine.career.CareerLanguages.tourFactor(currentGame, awayClub, homeClub),
+                awayClub != currentGame.getCurrentClub()); // CAREER-11; FIX-ARGMONEY: an AI club's fare is cut to its means
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
