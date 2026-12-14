@@ -174,17 +174,20 @@ public class ExpenseCalculator {
             otherCosts = other[1];
         }
         // ECO-SMALL: a club of its own money runs the non-wage lines no higher than its squad's bill allows
+        // FIX-ARGM-08: an AI member club in debt spends less beyond its wages (AiDebtRelief)
+        BigDecimal debtKeep = AiDebtRelief.spendFactor(game != null ? game.getCurrentGame() : null, club);
         BigDecimal keep = runningCostFactor(club, scaled(stadiumUpkeep, share).add(scaled(pitchUpkeep, share))
                 .add(scaled(equipment, share)).add(scaled(admin.setScale(2, RoundingMode.HALF_UP), share))
-                .add(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share)));
+                .add(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share))).multiply(debtKeep);
         expenses.setStadiumMaintenance(scaled(stadiumUpkeep, share).multiply(keep).setScale(2, RoundingMode.HALF_UP));
         expenses.setPitchMaintenance(scaled(pitchUpkeep, share).multiply(keep).setScale(2, RoundingMode.HALF_UP));
         expenses.setMaterialsEquipment(scaled(equipment, share).multiply(keep).setScale(2, RoundingMode.HALF_UP));
         expenses.setStaffWages(staffCap(game != null ? game.getCurrentGame() : null, club,
-                scaled(staffWages.setScale(2, RoundingMode.HALF_UP), share), agreedPence != null || postWageAgreed));
+                scaled(staffWages.setScale(2, RoundingMode.HALF_UP), share), agreedPence != null || postWageAgreed)
+                .multiply(debtKeep).setScale(2, RoundingMode.HALF_UP));
         // BUG-10: every club pays its secretary (the player at his own club), no draw (the month's draws stay put)
         expenses.setSecretaryWage(secretaryWage(game != null ? game.getCurrentGame() : null, club, share,
-                rules.get(FinanceRules.SECRETARY_WAGE)));
+                rules.get(FinanceRules.SECRETARY_WAGE)).multiply(debtKeep).setScale(2, RoundingMode.HALF_UP));
         expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share).multiply(keep)
                 .setScale(2, RoundingMode.HALF_UP));
         expenses.setStadiumRent(rent);
