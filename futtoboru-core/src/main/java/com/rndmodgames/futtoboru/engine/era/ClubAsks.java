@@ -71,9 +71,9 @@ public final class ClubAsks {
         }
         Club from = clubs.get(r.nextInt(clubs.size()));
         PoliticsState.of(game).sent().put(sentKey, today.toString());
-        String what = OfficeHolders.word("asm_need_", dim);
+        String what = OfficeHolders.needWord(dim, today);
         String why = LanguageModLoader.format("fixpol67_ask_why", OfficeHolders.word("asm_bloc_", bloc),
-                Needs.words(dim, needs.get(dim), Needs.knowledge(game, bloc, today)));
+                Needs.words(dim, needs.get(dim), Needs.knowledge(game, bloc, today), today));
         Message m = Presidency.letter(MSG_ASK, body.id(),
                 LanguageModLoader.format("fixpol67_ask_title", from.getName()),
                 LanguageModLoader.format("fixpol67_ask_text", from.getName(), Bodies.nameOf(data, body, today), what)

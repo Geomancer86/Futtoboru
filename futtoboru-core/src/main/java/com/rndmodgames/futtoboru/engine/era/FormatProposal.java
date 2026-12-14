@@ -244,7 +244,7 @@ public final class FormatProposal {
         text.append(' ').append(LanguageModLoader.getValue(how));
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(day, r, options));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
         Message letter = letter(body.id(), LanguageModLoader.format("fmt_result_title", Bodies.nameOf(body, day)), text.toString(),
                 minuteKey(p), day);

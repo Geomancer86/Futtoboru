@@ -233,7 +233,7 @@ public final class ClubBoardElection {
         StringBuilder text = new StringBuilder(won ? LanguageModLoader.format("asm_club_won", club.getName(), post, saved.winner())
                 : LanguageModLoader.format("asm_club_lost", club.getName(), post, saved.winner()));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
         Message m = new Message();
         m.setId(game.nextLetterId());

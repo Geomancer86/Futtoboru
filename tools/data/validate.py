@@ -1011,6 +1011,7 @@ SPECS = {
     # ASM-03 (D89): a bloc rule (type bloc: criterion, op, value) or a non-voting stakeholder (type stakeholder: disposition)
     "bloc_rule": {"id": ("str", True), "type": ("str", True), "bloc": ("str", True), "criterion": ("str", False),
                   "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
+                  "word": ("str", False),
                   "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # ASM-15 (D89): the advisors' portfolios (yearly base wage), alignment cells (price factor), skill range and the yearly budget

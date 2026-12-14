@@ -432,7 +432,8 @@ public final class Seat {
         }
         for (int i = 0; i < questions.size(); i++) {
             Question q = questions.get(i);
-            if (today.getMonthValue() == q.month() && today.getDayOfMonth() == q.day()) {
+            if (today.getMonthValue() == q.month() && today.getDayOfMonth() == q.day()
+                    && Blocs.questionOpen(bodyId, q.id(), today.getYear())) {
                 Message m = questionLetter(game, today, messages, data, i);
                 if (m != null) {
                     sent.add(m);
@@ -458,7 +459,7 @@ public final class Seat {
         }
         int season = Committee.season(today);
         Question q = questions.get(index);
-        if (asked(game, season, q.id())) {
+        if (asked(game, season, q.id()) || !Blocs.questionOpen(bodyId, q.id(), today.getYear())) {
             return null;
         }
         Club club = subject(game, data, season, index);

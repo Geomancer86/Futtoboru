@@ -337,7 +337,7 @@ public class AuthoritiesScreenTable extends VisTable {
                     GameFormat.mediumDate(last.day()), last.winner()));
             for (com.rndmodgames.futtoboru.engine.era.BlocVote.SavedGroup g : last.groups()) {
                 out.add("vote-" + office.id() + "-" + g.id() + "|"
-                        + com.rndmodgames.futtoboru.engine.era.BlocVote.whyText(g, last.winner()));
+                        + com.rndmodgames.futtoboru.engine.era.BlocVote.whyText(g, last.winner(), last.day()));
             }
         }
         return out;
@@ -361,7 +361,7 @@ public class AuthoritiesScreenTable extends VisTable {
                 out.add(bloc + "|" + (top == null ? LanguageModLoader.format("asm_bloc_line", name, n)
                         : LanguageModLoader.format("asm_bloc_line_needs", name, n,
                                 com.rndmodgames.futtoboru.engine.era.Needs.words(top, needs.get(top),
-                                        com.rndmodgames.futtoboru.engine.era.Needs.knowledge(save, bloc, day)))));
+                                        com.rndmodgames.futtoboru.engine.era.Needs.knowledge(save, bloc, day), day))));
             }
         }
         return out;

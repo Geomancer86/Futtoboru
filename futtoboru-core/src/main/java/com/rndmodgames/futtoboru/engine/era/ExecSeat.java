@@ -73,6 +73,10 @@ public final class ExecSeat {
             new Question("nationalside", 11, 10, List.of(
                     opt("yes", 0, 4, -3, 1, 2),
                     opt("no", 0, -2, 2, 0, -1),
+                    opt("abstain", 0, 0, 0, 0, -1))),
+            new Question("grants", 4, 18, List.of(
+                    opt("yes", 0, 1, -3, 3, 1),
+                    opt("no", 0, 0, 2, -2, 0),
                     opt("abstain", 0, 0, 0, 0, -1))));
 
     private ExecSeat() {
@@ -490,7 +494,7 @@ public final class ExecSeat {
         StringBuilder text = new StringBuilder(
                 LanguageModLoader.format(PREFIX + "_result_" + result.replace('-', '_'), Bodies.nameOf(body, day)));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
         return letter(MSG_RESULT, body.id(), LanguageModLoader.format("exec_result_title", Bodies.nameOf(body, day)),
                 text.toString(), day.toString(), day);

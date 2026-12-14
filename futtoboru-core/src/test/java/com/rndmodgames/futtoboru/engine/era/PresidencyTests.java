@@ -173,7 +173,7 @@ class PresidencyTests {
         Message agenda = sent.stream().filter(m -> Presidency.MSG_AGENDA.equals(m.getMessageType())).findFirst()
                 .orElse(null);
         assertNotNull(agenda, "the agenda letter comes a week before the meeting");
-        assertEquals(4, Presidency.pendingIds(g, "assoc", "executive", season).size());
+        assertEquals(5, Presidency.pendingIds(g, "assoc", "executive", season).size()); // FIX-POL88: + the grants question
         assertTrue(Presidency.pickAgenda(g, "assoc", "executive", season, 0, "referees"));
         assertTrue(Presidency.answered(g, agenda));
         Presidency.meeting(g, DATA, BODY, EXEC, meeting, RandomSource.seeded(4), null);

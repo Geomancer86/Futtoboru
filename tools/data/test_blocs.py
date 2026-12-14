@@ -34,8 +34,19 @@ def test_the_four_default_blocs_and_the_five_stakeholders_exist_and_name_no_coun
     assert {"big", "small-top", "lower", "regions"} <= blocs
     stakeholders = {r["bloc"] for r in rows if r["type"] == "stakeholder"}
     assert {"players-union", "fans", "media", "sponsors", "government"} <= stakeholders
-    assert all("country" not in r for r in rows)  # D80: the world decides, not a list
+    # D80: the world decides, not a list; only the era-dated "outside" row (POL88-01) names a country
+    assert all("country" not in r for r in rows if r["type"] != "outside")
     assert all(r["confidence"] == "placeholder" for r in rows if r["type"] == "stakeholder")
+
+
+def test_the_dated_rows_of_fix_pol88():
+    rows = shipped()
+    union = [r for r in rows if r["id"] == "stakeholder-players-union"][0]
+    assert union["from"] > 1888  # POL88-04: no union in an 1888 letter
+    assert all(r["from"] > 1888 for r in rows if r["bloc"] in ("sponsors", "government") and r["type"] == "stakeholder")
+    assert any(r["type"] == "question" and r["bloc"] == "tv" and r["from"] > 1888 for r in rows)  # POL88-03
+    assert any(r["type"] == "outside" and r["country"] == "england" for r in rows)  # POL88-01
+    assert {r["bloc"] for r in rows if r["type"] == "needword"} == {"wages", "tv"}  # POL88-05
 
 
 def test_a_bad_row_is_an_error():

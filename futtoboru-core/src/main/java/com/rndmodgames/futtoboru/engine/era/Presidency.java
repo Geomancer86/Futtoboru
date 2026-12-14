@@ -223,7 +223,7 @@ public final class Presidency {
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(day, mine, options));
         StringBuilder text = new StringBuilder(LanguageModLoader.format(PREFIX + "_result_" + result, Bodies.nameOf(body, day)));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
         return letter(MSG_RESULT, body.id(), LanguageModLoader.format("pres_result_title", Bodies.nameOf(body, day)),
                 text.toString(), day.toString(), day);
@@ -251,7 +251,8 @@ public final class Presidency {
         List<Question> out = new ArrayList<>();
         Map<String, String> motions = PoliticsState.read(game).motions();
         for (Question q : ExecSeat.QUESTIONS) {
-            if (!motions.containsKey(motionKey(bodyId, execId, season, q.id()))) {
+            if (!motions.containsKey(motionKey(bodyId, execId, season, q.id()))
+                    && Blocs.questionOpen(bodyId, q.id(), season + 1)) { // POL88-03: dated questions (the season's spring year)
                 out.add(q);
             }
         }
