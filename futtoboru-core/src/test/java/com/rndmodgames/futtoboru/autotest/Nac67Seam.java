@@ -144,6 +144,7 @@ public final class Nac67Seam {
     /** a line on the money of the member clubs against their first-seen balance: AI clubs' pile-up check */
     public void moneyLine(String label, StringBuilder out) {
         java.util.List<Double> ratios = new ArrayList<>();
+        java.util.List<Object[]> named = new ArrayList<>();
         for (Club c : ContractManager.uniqueClubs(run.game)) {
             if (c.getMembership() == null || c.getMembership().getSocios() <= 0 || c.getClubBalance() == null || c == dumped) {
                 continue;
@@ -152,6 +153,7 @@ public final class Nac67Seam {
             Integer open = openingBalance.putIfAbsent(c.getId(), now);
             if (open != null && open > 0) {
                 ratios.add((double) now / open);
+                named.add(new Object[] { (double) now / open, c, open, now });
             }
         }
         java.util.Collections.sort(ratios);
@@ -163,6 +165,19 @@ public final class Nac67Seam {
                     .append(" max ").append(String.format("%.2f", ratios.get(ratios.size() - 1)));
         }
         out.append('\n');
+        named.sort((a, b) -> Double.compare((Double) b[0], (Double) a[0]));
+        for (int i = 0; i < Math.min(3, named.size()); i++) {
+            Club c = (Club) named.get(i)[1];
+            java.math.BigDecimal reserve = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(c, false)
+                    .multiply(java.math.BigDecimal.valueOf(52)).multiply(com.rndmodgames.futtoboru.engine.finances.MemberClubs.WORKS_RESERVE_YEARS);
+            out.append("AIMONEY-TOP ").append(label).append(' ').append(c.getName()).append(" x")
+                    .append(String.format("%.2f", (Double) named.get(i)[0])).append(" opening ").append(named.get(i)[2])
+                    .append(" now ").append(named.get(i)[3]).append(" reserve ").append(reserve.intValue())
+                    .append(" socios ").append(c.getMembership().getSocios()).append(" ownMoney ")
+                    .append(com.rndmodgames.futtoboru.engine.finances.BookMoney.rate(c) != null).append(" base ")
+                    .append(c.getMembership().getDividendBase()).append(" league ")
+                    .append(c.getCurrentLeague() != null ? c.getCurrentLeague().getName() : null).append('\n');
+        }
     }
 
     /** the player's own Regional matches of today: 2-0 to his club, recorded the way a played match is */
