@@ -70,7 +70,7 @@ public final class BackNumbers {
         List<Press.Paper> out = new ArrayList<>();
         out.add(own);
         for (Press.Paper p : press.all()) {
-            if (!p.id().equals(own.id())) {
+            if (!p.id().equals(own.id()) && WeeklyPaper.keptAlongside(press, own, p)) { // ARG68-06
                 out.add(p);
             }
         }

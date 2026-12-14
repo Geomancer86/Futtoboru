@@ -169,6 +169,11 @@ public final class Press {
         return of(out, defaults);
     }
 
+    /** ARG68-06: true when the paper is of the default press (England's: the data's first country) */
+    public boolean isDefault(Paper p) {
+        return p != null && defaults.contains(p.id());
+    }
+
     /** @return every paper, in file order (never empty: the fallback when the data has none) */
     public List<Paper> all() {
         return papers.isEmpty() ? List.of(FALLBACK) : Collections.unmodifiableList(new ArrayList<>(papers.values()));

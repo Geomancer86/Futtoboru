@@ -466,6 +466,9 @@ public final class CommitteeManager {
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
                         club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
         c.setWageBandPence(wageBandPence(club, band, ContractManager.bandOf(game, club, year)));
+        if (c.getStageAim() != null && c.getStageAim().year < year) {
+            c.setStageAim(null); // ARG68-01: last year's stage verdict was given in its own letter; the new season starts clean
+        }
         RouteGoals.assign(game, club, c, year); // ARG67-10: the road to a higher competition, from the graph
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + ": top "
                 + c.getTargetPosition() + ", balance " + balance + ", cup " + c.getCupTiesExpected());
@@ -1257,7 +1260,8 @@ public final class CommitteeManager {
         }
         League league = club != null ? leagueOf(game, club) : null;
         if (c.getTargetPosition() == null) {
-            lines.add(LanguageModLoader.getValue("committee_exp_no_league"));
+            lines.add(LanguageModLoader.getValue(c.getRoute() != null ? "committee_exp_no_league_route" : "committee_exp_no_league")); // ARG68-01
+            lines.add(nextCompetitiveLine(game, club)); // ARG68-04: where and when the club's football resumes
         } else if (c.getLeagueSize() != null && c.getTargetPosition() >= c.getLeagueSize()) {
             lines.add(LanguageModLoader.getValue("committee_exp_league_any"));
         } else {
@@ -1284,6 +1288,33 @@ public final class CommitteeManager {
             }
         }
         return lines;
+    }
+
+    /**
+     * ARG68-04: for a club with no league, the first competitive match on its calendar (name and day) and a word that
+     * friendlies fill the gap before it; with none scheduled yet, the second sentence alone.
+     */
+    static String nextCompetitiveLine(SaveGame game, Club club) {
+        Match next = null;
+        String name = null;
+        LocalDateTime today = game != null ? game.getGameDate() : null;
+        if (club != null && club.getScheduledMatches() != null) {
+            for (Match m : club.getScheduledMatches()) {
+                if (m == null || m.getMatchDateTime() == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.isTestMatch()
+                        || (today != null && m.getMatchDateTime().isBefore(today))
+                        || (next != null && !m.getMatchDateTime().isBefore(next.getMatchDateTime()))) {
+                    continue;
+                }
+                String n = com.rndmodgames.futtoboru.engine.messages.MessageManager.competitionNameOf(game, m);
+                if (n != null) {
+                    next = m;
+                    name = n;
+                }
+            }
+        }
+        return next == null ? LanguageModLoader.getValue("committee_exp_next_none")
+                : LanguageModLoader.format("committee_exp_next_match", name,
+                        GameFormat.mediumDate(next.getMatchDateTime()));
     }
 
     static Message expectationsLetter(SaveGame game, Club club, ClubCommittee c, LocalDateTime today) {

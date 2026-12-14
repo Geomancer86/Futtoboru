@@ -810,7 +810,7 @@
     {
       "id": "liga-cordobesa-primera-1966",
       "competition": "liga-cordobesa-primera",
-      "name": "1966 Liga Cordobesa (Córdoba), names only",
+      "name": "1966 Liga Cordobesa (Córdoba)",
       "participants": [
         "racing-cordoba-1965",
         "instituto-atletico-central-cordoba",
@@ -826,7 +826,7 @@
     {
       "id": "federacion-tucumana-primera-1966",
       "competition": "federacion-tucumana-primera",
-      "name": "1966 Federación Tucumana (Tucumán), names only",
+      "name": "1966 Federación Tucumana (Tucumán)",
       "participants": [
         "club-atletico-tucuman",
         "sportivo-guzman-1965",
@@ -840,7 +840,7 @@
     {
       "id": "liga-del-sur-primera-1966",
       "competition": "liga-del-sur-primera",
-      "name": "1966 Liga del Sur (Bahía Blanca), names only",
+      "name": "1966 Liga del Sur (Bahía Blanca)",
       "participants": [
         "club-atletico-olimpo",
         "sporting-bahia-blanca-1965",
@@ -854,7 +854,7 @@
     {
       "id": "liga-saltena-primera-1966",
       "competition": "liga-saltena-primera",
-      "name": "1966 Liga Salteña (Salta), names only",
+      "name": "1966 Liga Salteña (Salta)",
       "participants": [
         "club-atletico-central-norte-salta",
         "argentinos-del-norte-salta-1965",
@@ -868,7 +868,7 @@
     {
       "id": "liga-sanjuanina-primera-1966",
       "competition": "liga-sanjuanina-primera",
-      "name": "1966 Liga Sanjuanina (San Juan), names only",
+      "name": "1966 Liga Sanjuanina (San Juan)",
       "participants": [
         "penarol-san-juan-1965",
         "club-sportivo-desamparados",

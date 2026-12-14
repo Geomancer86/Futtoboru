@@ -723,6 +723,12 @@ public final class SplitYear {
         }
     }
 
+    /** ARG68-01: true once the Regional's groups of {@code year} are drawn (its edition holds sections) */
+    public static boolean groupsDrawn(SaveGame game, String regional, int year) {
+        CompetitionEdition e = regionalOf(game, regional, year);
+        return e != null && e.getSections() != null && !e.getSections().isEmpty();
+    }
+
     /** @return the Torneo Regional's edition of {@code year}, or null */
     static CompetitionEdition regionalOf(SaveGame game, String regional, int year) {
         Competition record = regional != null ? competition(game, regional) : null;

@@ -202,7 +202,7 @@ public final class WeeklyPaper {
         order.add(own);
         Press local = pressOf(game.getCurrentClub(), press); // ARG-PLAY-5: only the papers of the club's country
         for (Press.Paper p : local.all()) {
-            if (!p.id().equals(own.id())) {
+            if (!p.id().equals(own.id()) && keptAlongside(local, own, p)) {
                 order.add(p);
             }
         }
@@ -214,6 +214,15 @@ public final class WeeklyPaper {
             out.add(m);
         }
         return out;
+    }
+
+    /**
+     * ARG68-06: a club of a country with a press of its own (not the default press) gets the one paper of its place each
+     * Monday (its province's or the national one); the country's other papers print nothing for it. The default press
+     * keeps its back numbers (NP-02).
+     */
+    public static boolean keptAlongside(Press press, Press.Paper own, Press.Paper other) {
+        return own == null || press == null || press.isDefault(own) || !press.all().contains(own) || !other.hasCountry();
     }
 
     private static boolean due(SaveGame game, LocalDate monday) {

@@ -3030,6 +3030,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         MessageManager messageManager = game.getGameEngine().getMessageManager();
         Message msg = new Message();
         msg.setCategory(MessageCategory.SYSTEM);
+        msg.setMessageType("NEW_SEASON"); // ARG68-05: a type of its own, never null
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(LanguageModLoader.format("msg_new_season_title", nextEdition.getName()));
         msg.setPlainTextMessage(LanguageModLoader.format("msg_new_season_text", nextEdition.getName()));
