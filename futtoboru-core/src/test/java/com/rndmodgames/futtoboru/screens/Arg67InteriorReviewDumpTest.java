@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -107,7 +108,7 @@ class Arg67InteriorReviewDumpTest {
         } catch (RuntimeException | AssertionError e) {
             card.append("NEWGAME ").append(e).append('\n');
         }
-        Files.writeString(dir0.resolve("_newgame_card.txt"), card, StandardCharsets.UTF_8);
+        DumpStamp.write(dir0.resolve("_newgame_card.txt"), card);
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
                 .countries(new ArrayList<>(List.of(home))).startingCountry(home)
                 .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId(clubId))
@@ -154,7 +155,7 @@ class Arg67InteriorReviewDumpTest {
                         .append(m.getTitle()).append(" | ").append(m.getPlainTextMessage()).append("\n---\n");
             }
         }
-        Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("inbox.txt"), inbox);
 
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);
@@ -173,8 +174,7 @@ class Arg67InteriorReviewDumpTest {
                     screen.render(1 / 60f);
                     StringBuilder sb = new StringBuilder();
                     collect(screen.stage().getRoot(), sb);
-                    Files.writeString(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb,
-                            StandardCharsets.UTF_8);
+                    DumpStamp.write(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb);
                 } catch (RuntimeException | AssertionError e) {
                     log.append("SCREEN ").append(t.name()).append(": ").append(e).append('\n');
                 }
@@ -183,7 +183,7 @@ class Arg67InteriorReviewDumpTest {
             screen.dispose();
         }
         }
-        Files.writeString(Path.of("target", "arg-review", "interior67-" + clubId, "_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(Path.of("target", "arg-review", "interior67-" + clubId, "_log.txt"), log);
     }
 
     private static void collect(Actor a, StringBuilder sb) {

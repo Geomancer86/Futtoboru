@@ -22,6 +22,7 @@ import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import com.rndmodgames.futtoboru.autotest.Career1965;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Tactic;
@@ -61,7 +62,7 @@ class TacticsShotReviewDumpTest extends ScreenHarness {
     @AfterAll
     static void report() throws IOException {
         Files.createDirectories(OUT);
-        Files.writeString(OUT.resolve("_failed.txt"), String.join("\n", failed), StandardCharsets.UTF_8);
+        DumpStamp.write(OUT.resolve("_failed.txt"), String.join("\n", failed));
         Career1965.finish();
     }
 
@@ -100,7 +101,7 @@ class TacticsShotReviewDumpTest extends ScreenHarness {
                 if (size == WINDOWS[0]) {
                     StringBuilder words = new StringBuilder();
                     words(stage.getRoot(), words);
-                    Files.writeString(OUT.resolve(name + ".txt"), words, StandardCharsets.UTF_8);
+                    DumpStamp.write(OUT.resolve(name + ".txt"), words);
                 }
             } catch (IOException | RuntimeException | AssertionError e) {
                 failed.add(name + " " + (int) size[0] + ": " + e);

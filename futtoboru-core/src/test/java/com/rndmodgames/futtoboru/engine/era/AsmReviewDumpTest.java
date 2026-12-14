@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.engine.era;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.charset.StandardCharsets;
@@ -139,7 +140,7 @@ class AsmReviewDumpTest extends BaseTest {
         } finally {
             Path p = Path.of("target", "asm-review");
             Files.createDirectories(p);
-            Files.writeString(p.resolve("asm-review.txt"), out, StandardCharsets.UTF_8);
+            DumpStamp.write(p.resolve("asm-review.txt"), out);
         }
         assertTrue(findings.isEmpty(), findings.toString());
     }

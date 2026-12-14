@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -107,7 +108,7 @@ class Arg67NacionalReviewDumpTest {
         } catch (RuntimeException | AssertionError e) {
             card.append("NEWGAME ").append(e).append('\n');
         }
-        Files.writeString(dir0.resolve("_newgame_card.txt"), card, StandardCharsets.UTF_8);
+        DumpStamp.write(dir0.resolve("_newgame_card.txt"), card);
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
                 .countries(new ArrayList<>(List.of(home))).startingCountry(home)
                 .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId(clubId))
@@ -154,7 +155,7 @@ class Arg67NacionalReviewDumpTest {
                         .append(m.getTitle()).append(" | ").append(m.getPlainTextMessage()).append("\n---\n");
             }
         }
-        Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("inbox.txt"), inbox);
         java.util.Map<com.rndmodgames.futtoboru.data.Match, Boolean> all = new java.util.IdentityHashMap<>();
         for (com.rndmodgames.futtoboru.data.Club c : game.getAllClubs()) {
             for (com.rndmodgames.futtoboru.data.Match m : c.getPlayedMatches()) {
@@ -201,7 +202,7 @@ class Arg67NacionalReviewDumpTest {
                 matches.append(com.rndmodgames.futtoboru.match.watch.TickerReplay.dump(game, m));
             }
         }
-        Files.writeString(dir.resolve("matches_ticker.txt"), matches, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("matches_ticker.txt"), matches);
         for (com.rndmodgames.futtoboru.data.League lg : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (lg.getName() != null && (lg.getName().contains("Nacional") || lg.getName().contains("Metropolitano")
                     || lg.getName().contains("Primera") || lg.getName().contains("Regional")
@@ -222,7 +223,7 @@ class Arg67NacionalReviewDumpTest {
             }
         }
 
-        Files.writeString(dir.resolve("_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("_log.txt"), log);
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);
         graphics.set(1920, 1080);
@@ -240,8 +241,7 @@ class Arg67NacionalReviewDumpTest {
                     screen.render(1 / 60f);
                     StringBuilder sb = new StringBuilder();
                     collect(screen.stage().getRoot(), sb);
-                    Files.writeString(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb,
-                            StandardCharsets.UTF_8);
+                    DumpStamp.write(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb);
                 } catch (RuntimeException | AssertionError e) {
                     log.append("SCREEN ").append(t.name()).append(": ").append(e).append('\n');
                 }
@@ -250,7 +250,7 @@ class Arg67NacionalReviewDumpTest {
             screen.dispose();
         }
         }
-        Files.writeString(Path.of("target", "arg-review", "nac67-" + clubId, "_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(Path.of("target", "arg-review", "nac67-" + clubId, "_log.txt"), log);
     }
 
     private static void collect(Actor a, StringBuilder sb) {

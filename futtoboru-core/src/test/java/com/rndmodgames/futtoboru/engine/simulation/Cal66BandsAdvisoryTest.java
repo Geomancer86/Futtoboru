@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -278,7 +279,12 @@ class Cal66BandsAdvisoryTest {
         txt.append("elapsed ms: ").append(System.currentTimeMillis() - t0).append(NL);
         System.out.println(txt);
         Files.createDirectories(OUT);
-        Files.writeString(OUT.resolve("cal66-bands.txt"), txt.toString(), StandardCharsets.UTF_8);
+        java.util.Map<String, Object> st = new java.util.TreeMap<>(DumpStamp.systemSettings());
+        st.put("seed", SEED);
+        st.put("pairs", PAIRS);
+        st.put("ecsPairs", ECS_PAIRS);
+        st.put("maxShapes", MAX_SHAPES);
+        DumpStamp.write(OUT.resolve("cal66-bands.txt"), "Cal66BandsAdvisoryTest", st, txt);
         Files.writeString(OUT.resolve("cal66-bands.json"), json.toString(), StandardCharsets.UTF_8);
     }
 }

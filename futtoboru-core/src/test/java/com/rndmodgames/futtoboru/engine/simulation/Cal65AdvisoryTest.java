@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 
 import java.io.IOException;
@@ -52,6 +53,14 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 class Cal65AdvisoryTest extends BaseTest {
 
     private static final long SEED = 1965L;
+
+    private static java.util.Map<String, Object> st65() {
+        java.util.Map<String, Object> m = new java.util.TreeMap<>(DumpStamp.systemSettings());
+        m.put("seed", SEED);
+        m.put("instantRepeats", INSTANT_REPEATS);
+        m.put("ecsCap", ECS_CAP);
+        return m;
+    }
     /** placeholder (CAL-65c): instant replays of every real fixture. */
     private static final int INSTANT_REPEATS = Integer.getInteger("cal65.instantRepeats", 4);
     /** placeholder (CAL-65c): ECS fixtures per league; {@code -Dcal65.ecsCap=0} skips the ECS side. */
@@ -146,7 +155,7 @@ class Cal65AdvisoryTest extends BaseTest {
         System.out.println(report);
         Path target = Path.of("target");
         Files.createDirectories(target);
-        Files.writeString(target.resolve("cal65-screen.txt"), report, StandardCharsets.UTF_8);
+        DumpStamp.write(target.resolve("cal65-screen.txt"), "Cal65AdvisoryTest", st65(), report);
     }
 
     private static void screenRow(StringBuilder b, String league, String run, int games, int mismatches,
@@ -197,7 +206,7 @@ class Cal65AdvisoryTest extends BaseTest {
         System.out.println(report);
         Path target = Path.of("target");
         Files.createDirectories(target);
-        Files.writeString(target.resolve("cal65.txt"), report, StandardCharsets.UTF_8);
+        DumpStamp.write(target.resolve("cal65.txt"), "Cal65AdvisoryTest", st65(), report);
     }
 
     /**

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.autotest;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import com.rndmodgames.futtoboru.ReviewDump;
 import java.math.BigDecimal;
 import java.nio.file.Files;
@@ -216,7 +217,7 @@ class Eng65MoneyReviewTest {
             o.append("PROBLEMS ").append(r.problems).append('\n');
             Path file = Path.of("target", "eng65-money", club + ".txt");
             Files.createDirectories(file.getParent());
-            Files.writeString(file, o);
+            DumpStamp.write(file, o);
         } finally {
             seam.finish();
         }

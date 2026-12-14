@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -138,7 +139,7 @@ class ArgMatchDaysReviewDumpTest {
                         .append(m.getTitle()).append(" | ").append(m.getPlainTextMessage()).append("\n---\n");
             }
         }
-        Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("inbox.txt"), inbox);
 
         // league-wide numbers: every played match of every club, once
         java.util.Map<com.rndmodgames.futtoboru.data.Match, Boolean> all = new java.util.IdentityHashMap<>();
@@ -192,7 +193,7 @@ class ArgMatchDaysReviewDumpTest {
                 }
             }
         }
-        Files.writeString(dir.resolve("matches_ticker.txt"), matches, StandardCharsets.UTF_8);
-        Files.writeString(dir.resolve("_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("matches_ticker.txt"), matches);
+        DumpStamp.write(dir.resolve("_log.txt"), log);
     }
 }

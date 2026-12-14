@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import com.rndmodgames.futtoboru.ReviewDump;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -478,7 +479,7 @@ class AiShapeReviewDumpTest extends BaseTest {
             }
             Path out = Path.of("target/tac66-ai-review.txt");
             Files.createDirectories(out.getParent());
-            Files.writeString(out, b.toString());
+            DumpStamp.write(out, b);
             System.out.println(b);
         } finally {
             pool.shutdown();
