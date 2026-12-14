@@ -121,6 +121,28 @@ public final class StartingTerms {
         return ContractTerms.wageBill(club, false);
     }
 
+    /** FIX-NAC67-I: the home games a club outside any league reckons on (the Nacional's interior clubs; placeholder, D30) */
+    static final int OUTSIDE_LEAGUE_HOME_GAMES = 11;
+
+    /**
+     * FIX-NAC67-I (NAC67-25, D31): a placeholder yearly bill (a band's median, not the club's own figure; PackBooks) is capped at
+     * what its ground takes, as {@link #fit} does for a club of 1888: {@link #WAGE_SHARE} of a season's receipts
+     * ({@link #weeklyMeans}) over the playing weeks. A small interior club no longer opens on the bill of a Primera B
+     * club it cannot pay (San Martin de Mendoza: m$n 9.5M a year against gates of 1.3k). A sourced bill is never
+     * passed here. Draw-free; the player's club and the AI's alike.
+     *
+     * @return the means' yearly share of the wage bill, in pounds (the engine's money; null when the club has no ground)
+     */
+    public static BigDecimal placeholderAllowance(Club club, ClubEconomy economy, int homeGames) {
+        if (club == null || economy == null || club.getStadium() == null || club.getStadium().getCapacity() == null) {
+            return null;
+        }
+        int home = homeGames > 0 ? homeGames : OUTSIDE_LEAGUE_HOME_GAMES;
+        BigDecimal allowed = weeklyMeans(club, club.getStadium().getCapacity(), economy, home)
+                .multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS));
+        return allowed.signum() > 0 ? allowed : null;
+    }
+
     /**
      * FIX-AIDEBT2 (D31): {@link #weeklyMeans(int, ClubEconomy, int)} on the gate the club counts, not the gate paid:
      * the share its ground and gatemen lose at a mean crowd ({@code GateLeakage.expectedShare}, GRD-02) is taken off
