@@ -57,7 +57,7 @@ public final class LeagueGate {
         if (home == null || match.getCompetitionId() == null) {
             return 1.0;
         }
-        League own = home.getCurrentLeague();
+        League own = home.getCurrentLeague() != null ? home.getCurrentLeague() : Leagues.of(game, home); // the league that lists it (an Alliance member is in a league)
         if (own != null && com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.regionOf(home) == null) {
             return 1.0; // a club of a national league: its own crowd stands
         }
