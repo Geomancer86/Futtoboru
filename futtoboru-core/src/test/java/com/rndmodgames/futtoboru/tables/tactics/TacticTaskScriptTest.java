@@ -35,6 +35,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
  * Export to a file under target/, a change, Import (the exported state returns). At each step the control exists, is
  * enabled, shows its why line and no raw key, "null" or brace.
  */
+@org.junit.jupiter.api.Tag("slow")
 class TacticTaskScriptTest extends ScreenHarness {
 
     private static final float[] SIZE = { 1920, 1080, 1.5f };
