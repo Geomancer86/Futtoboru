@@ -56,6 +56,7 @@ class Eng65MoneyReviewTest {
             for (Club c : sample) {
                 startBal.put(c, c.getClubBalance());
             }
+            com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.enable(true); // FIX-AIBUY: where AI bids stop
             LocalDate nextWeek = r.today();
             Map<String, Integer> letters = new TreeMap<>();
             Set<Long> seen = new HashSet<>();
@@ -84,6 +85,8 @@ class Eng65MoneyReviewTest {
                             .append(ContractTerms.wageBill(e.getKey(), false)).append(" men ")
                             .append(e.getKey().getPlayers() != null ? e.getKey().getPlayers().size() : 0).append(" richFactor ")
                             .append(com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(e.getKey())).append('\n'));
+            o.append("AIBIDGATES ").append(com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.counts()).append('\n');
+            com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.enable(false);
             o.append("LETTERS by type ").append(letters).append(" total ").append(seen.size()).append('\n');
             // gates per head, home sides, dedup
             Set<Long> ids = new HashSet<>();
