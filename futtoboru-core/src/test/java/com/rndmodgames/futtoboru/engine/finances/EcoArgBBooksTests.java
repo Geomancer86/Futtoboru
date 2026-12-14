@@ -200,4 +200,24 @@ class EcoArgBBooksTests extends BaseTest {
         MemberClubs.works(world.game, mine, m, day.plusMonths(1), null);
         assertEquals(null, m.getWorksOffer());
     }
+
+    @Test
+    void eachMonthsWorksLetterHasItsOwnTitleSoTheInboxKeepsEveryOne() {
+        // FIX-JUJ-B (JUJ-02): MessageManager drops a letter whose type and title repeat; only the first ever arrived
+        Club[] c = new Club[1];
+        EngineTestWorld world = argentine(c);
+        Club mine = c[0];
+        java.util.List<com.rndmodgames.futtoboru.data.Message> sent = new java.util.ArrayList<>();
+        com.rndmodgames.futtoboru.engine.messages.MessageManager inbox = new com.rndmodgames.futtoboru.engine.messages.MessageManager(null) {
+            @Override
+            public void deliverMessage(com.rndmodgames.futtoboru.data.Message message) {
+                sent.add(message);
+            }
+        };
+        mine.setMembership(new ClubMembership());
+        WorksProposals.propose(mine, new BigDecimal("1000"), LocalDate.of(1967, 2, 1).atStartOfDay(), inbox);
+        WorksProposals.propose(mine, new BigDecimal("1000"), LocalDate.of(1967, 3, 1).atStartOfDay(), inbox);
+        assertEquals(2, sent.size());
+        assertTrue(!sent.get(0).getTitle().equals(sent.get(1).getTitle()), sent.get(0).getTitle());
+    }
 }

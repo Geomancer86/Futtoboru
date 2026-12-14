@@ -55,6 +55,10 @@ class NamePoolTests {
         return out;
     }
 
+    private static String plain(String s) {
+        return java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD).replaceAll("\\p{M}+", "");
+    }
+
     @Test
     void argentineManOf1965GetsSpanishNames() {
         NamePool arg = POOLS.get("argentina");
@@ -62,14 +66,15 @@ class NamePoolTests {
         assertEquals(1940, arg.decadeFor(born));
         Set<String> firsts = names("argentina", 1940, "firstNames");
         Set<String> lasts = names("argentina", 1940, "lastNames");
-        Set<String> spanish = Set.of("González", "Rodríguez", "Gómez", "Fernández", "López", "Díaz", "Martínez",
-                "Pérez", "García", "Sánchez", "Romero", "Sosa", "Álvarez", "Torres", "Ruiz", "Ramírez", "Flores");
+        // the rebuilt pool holds the surnames without accents; compare accent-free (FIX-JUJ-B)
+        Set<String> spanish = Set.of("Gonzalez", "Rodriguez", "Gomez", "Fernandez", "Lopez", "Diaz", "Martinez",
+                "Perez", "Garcia", "Sanchez", "Romero", "Sosa", "Alvarez", "Torres", "Ruiz", "Ramirez", "Flores");
         int hits = 0;
         for (int i = 0; i < 200; i++) {
             String[] n = arg.draw(born, RandomSource.seeded(i));
             assertTrue(firsts.contains(n[0]), n[0]);
             assertTrue(lasts.contains(n[1]), n[1]);
-            hits += spanish.contains(n[1]) ? 1 : 0;
+            hits += spanish.contains(plain(n[1])) ? 1 : 0;
         }
         assertTrue(hits >= 10, "common Spanish surnames drawn " + hits + " times in 200");
     }

@@ -63,4 +63,18 @@ class FixArg68BTests extends BaseTest {
         }
         assertTrue(StartingTerms.meansBand(world.game, small, wide, 1889, null) == wide, "no day, same band");
     }
+
+    /** FIX-JUJ-B (JUJ-01): a squad whose every man asks the cap costs no more than the means (it was 2x: 1.2 times the receipts) */
+    @Test
+    void aSquadAllAskingTheCapCostsNoMoreThanTheMeans() {
+        ClubBooksTests.booked(small, 50, 0, 8, 1);
+        small.setClubBalance(BigDecimal.valueOf(50));
+        ContractBand wide = ContractBand.defaults().get(0);
+        BigDecimal means = StartingTerms.engagingMeans(world.game, small, 1889, MAY_DAY);
+        ContractBand mine = StartingTerms.meansBand(world.game, small, wide, 1889, MAY_DAY);
+        double squadAtCap = mine.getSeasonWageMax().doubleValue() * wide.getSquadSize();
+        double least = StartingTerms.minWageShillings(small) / 20.0 * wide.getSquadSize();
+        assertTrue(squadAtCap <= Math.max(means.doubleValue(), least) + 0.05 * wide.getSquadSize(),
+                "squad at cap " + squadAtCap + " against means " + means);
+    }
 }
