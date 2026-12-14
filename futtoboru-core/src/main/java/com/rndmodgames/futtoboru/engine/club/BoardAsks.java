@@ -123,7 +123,9 @@ public final class BoardAsks {
                 write(club, ask, now, replyDays, messages);
             } else {
                 b.setOpenAsk(ask);
-                answer(data, club, aiAnswer(b.getManagerTrait(), ask), now);
+                String reply = aiAnswer(b.getManagerTrait(), ask);
+                answer(data, club, reply, now);
+                com.rndmodgames.futtoboru.engine.finances.AiClubEvents.noteAsk(game, club, today, ask, reply); // PAR-LINE
                 com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.LETTER);
             }
             n++;

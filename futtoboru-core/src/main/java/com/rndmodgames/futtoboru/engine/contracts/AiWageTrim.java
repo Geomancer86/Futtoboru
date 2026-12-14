@@ -50,7 +50,19 @@ public final class AiWageTrim {
             return false;
         }
         BigDecimal floor = bill.multiply(BigDecimal.valueOf(1.0 - MONTHLY_CUT)).setScale(2, RoundingMode.HALF_UP);
+        java.util.Map<PlayerContract, BigDecimal> before = new java.util.IdentityHashMap<>();
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && c.getWeeklyWage() != null) {
+                before.put(c, c.getWeeklyWage());
+            }
+        }
         StartingTerms.cutToMeans(club, means.max(floor));
+        int men = 0;
+        for (var e : before.entrySet()) {
+            if (e.getKey().getWeeklyWage() != null && e.getKey().getWeeklyWage().compareTo(e.getValue()) < 0) {
+                men++;
+            }
+        }
         for (PlayerContract c : club.getPlayerContracts()) {
             if (c != null && !c.isAmateur() && c.getWeeklyWage() != null && c.getWeeklyWage().signum() > 0
                     && c.getSeason() != null) {
@@ -59,6 +71,9 @@ public final class AiWageTrim {
         }
         boolean cut = ContractTerms.wageBill(club, false).compareTo(bill) < 0;
         if (cut) {
+            // PAR-LINE: the world says so, with an estimate of the saving (at most one line a month per club)
+            com.rndmodgames.futtoboru.engine.finances.AiClubEvents.noteTrim(game, club, day, Math.max(1, men),
+                    bill.subtract(ContractTerms.wageBill(club, false)));
             com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.TRIM);
         }
         return cut;
