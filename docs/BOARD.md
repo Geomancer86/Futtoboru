@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ECO-SCO65 (Scottish League 1965-66 clubs read the generic "other" economy row: 24d price, no crowd curve; prices, crowds, means and asks for Scotland), REV-NAT66-B (a national side in 1965-66 after today's engine/cup/money merges: call-ups, friendlies, the 1966 World Cup as host/entrant, extra time, venues, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ECO-SCO65`, `ws/REV-NAT66-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-NAT66B (NAT66B-03 knock-out letters without extra time/replay/lots; 04 Home Championship has no champion; 07 no call-ups or squad letters for round-robin/World Cup matches; 09 missing previews; 10 no gate income in the national ledger), ECO-SCO65 (Scottish League 1965-66 clubs read the generic "other" economy row: 24d price, no crowd curve; prices, crowds, means and asks for Scotland), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAT66B`, `ws/ECO-SCO65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -173,6 +173,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | SHEET-SEASON | player club v AI self over a full season (Kilmarnock 1965 18th v 4.6th, Racing 1967 20th with the 2nd-best XI) not reproduced in 14-round mini-leagues; measure on Jenkins/TOSHIBA (season run, not in lanes) after SHEET-ECS (identity tactic + trainer week) | M, Jenkins |
 | NAC67-34 | 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
 | ARG68-04r | no Liga Jujeña (or other missing provincial leagues) in data: Jujuy idle Jan-May | research B3 |
+| NAT66B-11/14 | England 1965-66 real friendlies/tours and grounds (Scotland 10 Apr 1965, Dec 1965-Mar 1966 friendlies; venues are country names) | research B3 (with NATREV-02/03) |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
