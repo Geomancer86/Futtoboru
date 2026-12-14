@@ -401,11 +401,17 @@ public class CompetitionsScreenTable extends VisTable {
         VisTable card = null;
         int shown = 0;
         for (League league : leagues) {
-            if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()
-                    || shown >= LEADERS_MAX) {
+            if (league == null || shown >= LEADERS_MAX) {
                 continue;
             }
-            List<LeagueTableData.Row> table = LeagueTableData.rows(league, currentGame.getCurrentClub());
+            // FIX-NAC67-G (NAC67-19/21): a stage's own table (the Nacional decided, the Reclasificatorio)
+            List<LeagueTableData.Row> table = LeagueTableData.stageRows(currentGame, league, currentGame.getCurrentClub());
+            if (table == null && (league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty())) {
+                continue;
+            }
+            if (table == null) {
+                table = LeagueTableData.rows(league, currentGame.getCurrentClub());
+            }
             if (table.isEmpty()) {
                 continue;
             }

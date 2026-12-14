@@ -66,6 +66,21 @@ class ReclassificationStageTests {
     }
 
     @Test
+    void nac6720TheStagesSourcedDaysAreData() {
+        GameData data = GameData.loadDefault();
+        List<String> stageErrors = data.getReport().getErrors().stream()
+                .filter(e -> e.contains("argentine-reclasificatorio") || e.contains(".stages")).toList();
+        assertTrue(stageErrors.isEmpty(), "the stages blocks load clean: " + stageErrors);
+        ReclassificationStage.Window w67 = ReclassificationStage.window(data, "argentine-reclasificatorio", 1967);
+        assertEquals(java.time.LocalDate.of(1967, 8, 13), w67.opens(), "RSSSF arg67: round 1 on 13 August");
+        assertEquals(java.time.LocalDate.of(1967, 12, 23), w67.closes(), "round 18 on 23 December");
+        ReclassificationStage.Window w68 = ReclassificationStage.window(data, "argentine-reclasificatorio", 1968);
+        assertEquals(java.time.LocalDate.of(1968, 8, 2), w68.opens());
+        assertEquals(java.time.LocalDate.of(1968, 12, 7), w68.closes());
+        assertEquals(null, ReclassificationStage.window(data, "argentine-reclasificatorio", 1969).opens());
+    }
+
+    @Test
     void theEntrantsAreTheZonesNinthToEleventhAndTheLowerTablesFirstFour() {
         CompetitionEdition metro = new CompetitionEdition();
         metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));

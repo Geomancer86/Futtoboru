@@ -176,12 +176,14 @@
     "stages": [
       {
         "from": "1967",
-        "until": "1968",
+        "until": "1967",
         "kind": "groups",
         "groups": 1,
         "groupSize": 10,
         "legs": 2,
         "qualify": 6,
+        "opens": "08-13",
+        "closes": "12-23",
         "points": [
           2,
           1,
@@ -194,11 +196,37 @@
           "LOTS"
         ],
         "sources": [
-          "https://www.rsssf.org/tablesa/arg67.html",
+          "https://www.rsssf.org/tablesa/arg67.html"
+        ],
+        "confidence": "medium",
+        "notes": "One group of ten, home and away (18 matches a club, 90 in all, RSSSF arg67); the first six (qualify) play the Primera. NAC67-20: played 13 August to 23 December 1967, one round a week (RSSSF arg67, staged results_1967_argentina-reclasificacion: round 1 on 13 Aug, round 18 on 23 Dec); the game opens it on `opens` and plays a round a Sunday when the rounds fit by `closes`. Its inputs: the Metropolitano's zones ended in July (final 6 August), so the 9th to 11th are known by 13 August; the real Primera B played two zones of 10 and 11 whose last match was on 5 August (staged results_1967_argentina-b, RB3-ARG66B), so its first four were known by then, but the game's Primera B is one table of 21 to December, so its first four are known only then and the game's stage opens three days after (placeholder, D30), Sundays and Wednesdays, and the 1968 season waits for it."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 1,
+        "groupSize": 10,
+        "legs": 2,
+        "qualify": 6,
+        "opens": "08-02",
+        "closes": "12-07",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_DIFFERENCE",
+          "GOALS_SCORED",
+          "LOTS"
+        ],
+        "sources": [
           "https://www.rsssf.org/tablesa/arg68.html"
         ],
         "confidence": "medium",
-        "notes": "One group of ten, home and away (18 matches a club, 90 in all, RSSSF arg67/arg68); the first six (qualify) play the Primera."
+        "notes": "One group of ten, home and away (18 matches a club, 90 in all, RSSSF arg68); the first six (qualify) play the Primera. NAC67-20: played 2 August to 7 December 1968 (RSSSF arg68, staged results_1968_argentina-reclasificatorio: round 1 on 2 Aug, round 18 on 7 Dec); as in 1967 the game's Primera B (one table to December; the real 1968 one played its last match on 14 July, staged results_1968_argentina-b) holds it back past `opens` (placeholder, D30)."
       }
     ]
   },

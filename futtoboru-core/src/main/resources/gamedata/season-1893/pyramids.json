@@ -227,7 +227,7 @@
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
         ],
         "confidence": "medium",
-        "notes": "FIX-NAC67-E (D85, D80): after the 1967 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg67, staged league_table_1967_argentina-reclasificacion: Union and Deportivo Espanol down, Tigre and Los Andes up; Newell's, Atlanta, Chacarita and Argentinos stayed). The stage is played in the game (ReclassificationStage) once both final tables are in; its dates are the game's (placeholder, D30: the real one ran from August, beside the Nacional)."
+        "notes": "FIX-NAC67-E (D85, D80): after the 1967 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg67, staged league_table_1967_argentina-reclasificacion: Union and Deportivo Espanol down, Tigre and Los Andes up; Newell's, Atlanta, Chacarita and Argentinos stayed). The stage is played in the game (ReclassificationStage) once both final tables are in; its days are the competition's dated stages block (NAC67-20: opens/closes as sourced), held back while the game's Primera B (one table to December) is still playing (placeholder, D30)."
       },
       {
         "from": "1968",
@@ -263,7 +263,7 @@
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)"
         ],
         "confidence": "medium",
-        "notes": "FIX-NAC67-E (D85, D80): after the 1968 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg68, staged league_table_1968_argentina-reclasificatorio: Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). The stage is played in the game (ReclassificationStage) once both final tables are in; its dates are the game's (placeholder, D30: the real one ran from August, beside the Nacional)."
+        "notes": "FIX-NAC67-E (D85, D80): after the 1968 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg68, staged league_table_1968_argentina-reclasificatorio: Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). The stage is played in the game (ReclassificationStage) once both final tables are in; its days are the competition's dated stages block (NAC67-20: opens/closes as sourced), held back while the game's Primera B (one table to December) is still playing (placeholder, D30)."
       },
       {
         "from": "1969",
