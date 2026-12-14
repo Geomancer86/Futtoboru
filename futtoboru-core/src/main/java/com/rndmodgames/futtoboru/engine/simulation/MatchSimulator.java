@@ -728,7 +728,7 @@ public class MatchSimulator {
     }
 
     /**
-     * ENG65M-04 (D31): the least a domestic cup tie sells on each of its remaining sale days, so the money booked
+     * ENG65M-04 (D31): the least a domestic cup tie (R88B-01: and a League match) sells on each of its remaining sale days, so the money booked
      * reaches the crowd the result records ({@link #expectedGate}, the middle draw of {@link #gate}): the rest of that
      * crowd, less the {@code sold} so far, over the days left (the match day counted). Before it the sale ran on the
      * League model (about 58% of the ground) and only on the days the tie was known, while the result recorded 60-90%
@@ -739,11 +739,17 @@ public class MatchSimulator {
      * @param daysLeft whole days to the match (0 on the day)
      */
     public static int cupDailyFloor(SaveGame game, Match match, Club home, int sold, long daysLeft) {
-        if (match == null || home == null || match.getMatchType() == null || match.getMatchType() != Match.CUP_MATCH
+        // R88B-01 (D31): a home League match too: its sale reached 2-4d a head against the 5d asked and similar crowds
+        // booked 2-3x apart; the holders of season tickets come free on the day, so they are not sold
+        boolean league = match != null && match.getMatchType() != null && match.getMatchType() == Match.LEAGUE_MATCH
+                && match.getVenue() == null;
+        if (match == null || home == null || match.getMatchType() == null
+                || (match.getMatchType() != Match.CUP_MATCH && !league)
                 || match.isContinental() || match.getCharity() != null || daysLeft < 0) {
             return 0;
         }
-        int rest = expectedGate(game, match, home) - Math.max(0, sold);
+        int free = league ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(home, match) : 0;
+        int rest = expectedGate(game, match, home) - free - Math.max(0, sold);
         return rest <= 0 ? 0 : (int) Math.ceil(rest / (double) (daysLeft + 1));
     }
 

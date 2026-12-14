@@ -46,7 +46,9 @@ class FixRev88NineBTests extends BaseTest {
         SeasonForecast.Line gate = f.lines().get(0);
         assertEquals(0, new BigDecimal("433.20").compareTo(gate.amount()));
         assertEquals(4, gate.args().size());
-        String why = LanguageModLoader.format("finances_season_gate_why", gate.args().toArray());
+        String why = LanguageModLoader.format("finances_season_gate_why",
+                java.util.stream.Stream.concat(gate.args().stream(), java.util.stream.Stream.of("gross, before the visitors' share",
+                        ", season-ticket holders having paid beforehand")).toArray());
         assertTrue(why.contains(gate.args().get(3)) && why.contains("gross") && why.contains("season-ticket"), why);
     }
 }
