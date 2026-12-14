@@ -274,6 +274,20 @@ class AiModernTests {
     }
 
     /** A club with a full modern squad (rating 12 each, so nobody reaches a role minimum or stands out). */
+    /** CAL-DRIFT: an identity carrying the 1880s dribbling game plays the default passing game on the modern sheet. */
+    @Test
+    void theDribblingGameIsNoAiClubsGameOnTheModernSheet() {
+        Club modern = club(950, "unknown-dribblers", "england", null);
+        AiTactics.ensure(modern, D1966, ClubIdentities.loadDefault());
+        AiTactics.identity(modern).setStep(Tactic.PASSING, Tactic.DRIBBLING_STEP);
+        assertNull(played(modern, null, D1966).getStep(Tactic.PASSING), "1966: the default passing game");
+
+        Club old = club(951, "unknown-dribblers-1890", "england", null);
+        AiTactics.ensure(old, D1890, ClubIdentities.loadDefault());
+        AiTactics.identity(old).setStep(Tactic.PASSING, Tactic.DRIBBLING_STEP);
+        assertEquals(Tactic.DRIBBLING_STEP, played(old, null, D1890).getStep(Tactic.PASSING), "1890 keeps it");
+    }
+
     private static Club club(long id, String dataId, String country, String trait) {
         Club club = new Club("Club " + id);
         club.setId(id);
