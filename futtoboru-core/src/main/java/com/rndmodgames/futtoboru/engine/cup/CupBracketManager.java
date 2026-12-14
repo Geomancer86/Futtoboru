@@ -536,6 +536,10 @@ public class CupBracketManager {
         match.setHomeGoals((match.getHomeGoals() != null ? match.getHomeGoals() : 0) + home);
         match.setAwayGoals((match.getAwayGoals() != null ? match.getAwayGoals() : 0) + away);
         match.setExtraTime(Boolean.TRUE);
+        // CUP65-04: each extra-time goal gets a scorer and a minute (91-120), on a stream of its own
+        ExtraTimeScorers.credit(match, game != null ? game.getClubById(match.getHomeClubId()) : null,
+                game != null ? game.getClubById(match.getAwayClubId()) : null, home, away,
+                root.fork("extra-time-scorers:" + match.getId()));
         Log.info(Log.ENGINE_CUP, "CupBracketManager", match.getBracketPath() + " after extra time: "
                 + match.getHomeGoals() + "-" + match.getAwayGoals());
     }
@@ -692,10 +696,20 @@ public class CupBracketManager {
             for (Match m : editionMatches) {
                 lastRound = Math.max(lastRound, m.getRound() != null ? m.getRound() : 0);
             }
+            com.rndmodgames.futtoboru.engine.random.RandomSource rootRandom =
+                    com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance);
             if (!NeutralVenues.assign(currentGame, getCupForEdition(replayMatch.getCompetitionEditionId()), replayMatch,
-                    editionMatches, lastRound, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance))) {
-                Log.warn(Log.ENGINE_CUP, "CupBracketManager", "No neutral ground for the replay "
-                        + replayMatch.getBracketPath() + ": played at the same ground (placeholder)");
+                    editionMatches, lastRound, rootRandom)) {
+                // CUP65-03: a round with no neutral grounds of its own: a third club's ground (placeholder, D30)
+                String third = NeutralVenues.thirdClubGround(currentGame, replayMatch, editionMatches, rootRandom);
+                if (third != null) {
+                    replayMatch.setVenue(third);
+                    Log.info(Log.ENGINE_CUP, "CupBracketManager", "Replay " + replayMatch.getBracketPath()
+                            + " at a third club's ground, " + third + " (placeholder)");
+                } else {
+                    Log.info(Log.ENGINE_CUP, "CupBracketManager", "No neutral ground for the replay "
+                            + replayMatch.getBracketPath() + ": played at the same ground (placeholder)");
+                }
             }
         }
         replayMatch.setIsProposed(false);
