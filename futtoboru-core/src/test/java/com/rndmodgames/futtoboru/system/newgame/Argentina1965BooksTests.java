@@ -169,7 +169,14 @@ class Argentina1965BooksTests extends BaseTest {
     @Test
     void theWageBillIsThePacksAndTheSociosAreCounted() {
         BigDecimal week = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(boca, false);
-        BigDecimal expected = pack.wageBill().divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
+        // ECO-ARG-MEANS (D85, D31): Boca's pack bill (33.97M) is a band's placeholder median (squads.json "wageBillFit":
+        // "means", not a sourced bill), so the start cuts it down, never up, to what the ground (at the gate's own dated
+        // price) and the socios' dues carry (PackBooks.fitToMeans, FIX-NAC67-I): 27.38M a year, 526524.65 a week, pinned
+        // here (was the whole pack bill, 653211.54, before the means were reckoned at the real admission price)
+        assertTrue(pack.fitToMeans(), "Boca's bill is the generated placeholder: only that kind is cut to the means");
+        BigDecimal packWeek = pack.wageBill().divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
+        assertTrue(week.compareTo(packWeek) < 0, "cut down only, never above the pack's bill: " + week + " vs " + packWeek);
+        BigDecimal expected = new BigDecimal("526524.65");
         assertTrue(week.subtract(expected).abs().compareTo(expected.multiply(new BigDecimal("0.02"))) < 0,
                 "a playing week's pay is the wage bill over 52 weeks: " + week + " vs " + expected);
         assertEquals(58200, pack.socios());
