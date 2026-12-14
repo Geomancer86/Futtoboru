@@ -119,7 +119,11 @@ public final class RecordBook {
         // the record gate, at the club's own ground
         if (isHome && match.getAttendance() != null && match.getAttendance() > 0
                 && (r.getRecordGate() == null || match.getAttendance() > r.getRecordGate())) {
-            boolean had = r.getRecordGate() != null;
+            // NAC67-31: a letter only when the crowd it beat was drawn in the same competition (a Nacional night is not
+            // a Regional record); the figure itself is kept either way
+            boolean had = r.getRecordGate() != null && (r.getRecordGateCompetitionId() == null
+                    || java.util.Objects.equals(r.getRecordGateCompetitionId(), match.getCompetitionId()));
+            r.setRecordGateCompetitionId(match.getCompetitionId());
             r.setRecordGate(match.getAttendance());
             r.setRecordGateOpponentId(otherId);
             r.setRecordGateDate(when);

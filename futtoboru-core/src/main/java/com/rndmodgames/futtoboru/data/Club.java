@@ -135,6 +135,12 @@ public class Club implements Serializable {
     private java.math.BigDecimal foreignGuarantee;
 
     /**
+     * NAC67-30: true for an invented continental entrant ("Champions of Malta"): it lives in its own competition only,
+     * never in another club's rival news, digest or friendly pool. Optional in saves (false).
+     */
+    private boolean placeholderEntrant;
+
+    /**
      * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
      * 20/40/60/80). Moved once a season at the rollover. Null in an older save: derived on load
      * ({@code ClubStature.ensureAll}).
@@ -1045,6 +1051,14 @@ public class Club implements Serializable {
     /** ECO65-PH2: the club's own members' money, pounds a year, or null for its standing's figure */
     public java.math.BigDecimal getSubscriptions() {
         return subscriptions;
+    }
+
+    public boolean isPlaceholderEntrant() {
+        return placeholderEntrant;
+    }
+
+    public void setPlaceholderEntrant(boolean placeholderEntrant) {
+        this.placeholderEntrant = placeholderEntrant;
     }
 
     public java.math.BigDecimal getForeignGuarantee() {
