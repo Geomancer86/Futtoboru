@@ -69,6 +69,25 @@ public final class AiOffers {
 
     // ------------------------------------------------------------------------------------------------ the scan
 
+    /** ENG65MC-04: a club holding more than this many weeks of its wage bill is rich enough to bid more often (placeholder, D30) */
+    static final double RICH_WEEKS = 40;
+    /** ENG65MC-04: the most a rich club multiplies its weekly chance of a bid (placeholder, D30) */
+    static final double RICH_MAX = 4;
+
+    /**
+     * ENG65MC-04 (D31): the weekly chance of a bid grows with the club's means: the flat chance left a rich club's
+     * balance to double in nine months (Burnley 75k to 173k) while a poor club bid as often. One more times the chance
+     * for each {@link #RICH_WEEKS} weeks of the wage bill held over the first, to {@link #RICH_MAX}. 1 for any other club.
+     */
+    public static double richFactor(Club club) {
+        java.math.BigDecimal bill = ContractTerms.wageBill(club, false);
+        if (bill == null || bill.signum() <= 0) {
+            return 1.0;
+        }
+        double weeks = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue() / bill.doubleValue();
+        return weeks <= RICH_WEEKS ? 1.0 : Math.min(RICH_MAX, 1 + (weeks - RICH_WEEKS) / RICH_WEEKS);
+    }
+
     /** Mondays: each AI club, by its own draw, may bid for one man it needs. */
     static void weekly(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
@@ -78,7 +97,7 @@ public final class AiOffers {
                 continue;
             }
             RandomSource rng = root.fork("recruit:offer:" + CandidateSources.clubKey(rival) + ":" + day);
-            if (rng.nextDouble() >= OFFER_A_WEEK * TransferBudget.bidRate(game, rival, DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)) { // GP-09b: the manager's trait
+            if (rng.nextDouble() >= OFFER_A_WEEK * richFactor(rival) * TransferBudget.bidRate(game, rival, DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)) { // GP-09b: the manager's trait
                 continue;
             }
             bid(game, rival, now, rng, root);

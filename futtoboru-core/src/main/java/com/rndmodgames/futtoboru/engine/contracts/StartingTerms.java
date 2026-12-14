@@ -165,6 +165,30 @@ public final class StartingTerms {
                 : band.scaledTo(capPounds, floor); // BIG67-03: the spread stays
     }
 
+    /** ENG65MC-01: the least a man of unchanged standing asks, as a share of his own going wage (placeholder, D30) */
+    public static final double MIN_OWN_ASK = 0.85;
+    /** ENG65MC-01: below this share of his wage the band's ask says his standing fell (age, form): no floor then (placeholder, D30) */
+    public static final double FELL_BELOW = 0.3;
+
+    /**
+     * ENG65MC-01 (D31): what a man at this club asks when he renews: the band's ask, but a man of a pack-paid club whose
+     * ask sits near his wage (his standing is unchanged) never asks a third less than he has: the pay-scale shrink of
+     * {@link #meansBand} is for the squad as a whole, not a cut for its best-paid man. The band's ask for anyone else.
+     */
+    public static BigDecimal askNear(Club club, com.rndmodgames.futtoboru.data.Player p, ContractBand band, java.time.LocalDate day) {
+        BigDecimal ask = ContractTerms.askingWage(p, band, day);
+        PlayerContract c = club != null && p != null ? club.getContractForPlayer(p.getId()) : null;
+        if (c == null || !c.getIsActive() || c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0
+                || goingWage(club) == null) {
+            return ask;
+        }
+        double w = c.getWeeklyWage().doubleValue();
+        if (ask.doubleValue() >= w * FELL_BELOW && ask.doubleValue() < w * MIN_OWN_ASK) {
+            return ContractBand.ofShillings((int) Math.ceil(ContractBand.shillings(c.getWeeklyWage()) * MIN_OWN_ASK));
+        }
+        return ask;
+    }
+
     /** ENG65MB-02: the least a rich club's ask band shrinks to the pay scale, as a share of its best man's wage (placeholder, D30) */
     public static final double MIN_ASK_SCALE = 0.65;
 

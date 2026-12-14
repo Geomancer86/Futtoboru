@@ -201,7 +201,7 @@ public final class CommitteeView {
             if (i >= 11 && rng.nextDouble() < ContractManager.COMMITTEE_WHIM) {
                 release = Release.WHIM;
             }
-            BigDecimal asking = c.isAmateur() ? BigDecimal.ZERO : ContractTerms.askingWage(p, band, day);
+            BigDecimal asking = c.isAmateur() ? BigDecimal.ZERO : StartingTerms.askNear(club, p, band, day);
             BigDecimal wage = null;
             BigDecimal summer = null;
             if (release == null) {
