@@ -101,6 +101,7 @@ public final class AiLedger {
     public static synchronized String print(SaveGame game, Predicate<Club> skip) {
         StringBuilder o = new StringBuilder();
         Map<String, List<Club>> leagues = new TreeMap<>();
+        int offStage = 0;
         if (game != null) {
             for (Club c : ContractManager.uniqueClubs(game)) {
                 if (c == null || c.getId() == null || (skip != null && skip.test(c))) {
@@ -108,7 +109,9 @@ public final class AiLedger {
                 }
                 String l = com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.leagueOf(game, c);
                 if (l == null) {
-                    l = "(no league)";
+                    // A club in no league this season (another era's or country's record) never plays: count it, do not list it.
+                    offStage++;
+                    continue;
                 }
                 leagues.computeIfAbsent(l, k -> new ArrayList<>()).add(c);
             }
@@ -130,6 +133,7 @@ public final class AiLedger {
             }
             o.append('\n');
         }
+        o.append("AILEDGER clubs in no league this season (left out): ").append(offStage).append('\n');
         o.append("AILEDGER ZERO ROWS FIRST: ").append(zeros.size()).append(" clubs with a 0 in some kind\n");
         for (var z : zeros.entrySet()) {
             o.append("  ").append(z.getKey()).append(" 0: ").append(String.join(",", z.getValue())).append('\n');
