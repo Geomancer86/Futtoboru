@@ -36,13 +36,17 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * its home League matches (the way Gate65AdvisoryTest does for 1965: the full selling days, the day's sale drawn evenly
  * between its minimum and maximum, never above the ground; mean over the club's 11 home fixtures) against its sourced
  * gates ({@code docs/data/results_1888-89.csv}, the 11 home gates per club; test code only, D17). Writes
- * target/gate88check.txt for reading; asserts only that every club has both figures. Verdict band (placeholder, D30): +-25%.
+ * target/gate88check.txt for reading. Verdict band (placeholder, D30): +-25%. CAL-GATE88 (D31): asserts that at least
+ * {@link #MIN_CLOSE} of the twelve clubs are within the band and that the model follows club size (the correlation of
+ * model with sourced means across the clubs at least {@link #MIN_CORR}).
  */
 @ReviewDump(minutes = 10)
 class Gate88CheckReviewDumpTest extends BaseTest {
 
     static final Path REAL = Path.of("..", "docs", "data", "results_1888-89.csv");
     static final double BAND = 0.25;
+    static final int MIN_CLOSE = 10;
+    static final double MIN_CORR = 0.8;
 
     @AfterAll
     static void finish() {
@@ -109,6 +113,8 @@ class Gate88CheckReviewDumpTest extends BaseTest {
         lines.add(String.format(Locale.ROOT, "%-26s %5s %9s %9s %9s %6s  %s", "club", "n", "modelMean", "realMean",
                 "realMax", "ratio", "verdict"));
         int seen = 0;
+        int close = 0;
+        List<double[]> pairs = new ArrayList<>();
         for (String id : real.keySet()) {
             Club c = game.getAllClubs().stream().filter(x -> id.equals(x.getDataId())).findFirst().orElse(null);
             assertTrue(c != null && c.getStadium() != null && c.getStadium().getCapacity() != null, id + " has a ground");
@@ -126,13 +132,35 @@ class Gate88CheckReviewDumpTest extends BaseTest {
             int rx = gates.stream().mapToInt(Integer::intValue).max().orElse(0);
             double ratio = mm / rm;
             String verdict = ratio > 1 + BAND ? "high" : ratio < 1 - BAND ? "low" : "close";
+            if ("close".equals(verdict)) {
+                close++;
+            }
+            pairs.add(new double[] { mm, rm });
             lines.add(String.format(Locale.ROOT, "%-26s %2d/%2d %9.0f %9.0f %9d %6.2f  %s", id, model.size(), gates.size(),
                     mm, rm, rx, ratio, verdict));
             seen++;
         }
         assertEquals(12, seen);
+        double corr = correlation(pairs);
+        lines.add(String.format(Locale.ROOT, "close (+-%.0f%%): %d of %d; r(model, real) %.2f", BAND * 100, close, seen, corr));
         String text = String.join("\n", lines) + "\n";
         System.out.println(text);
         DumpStamp.write(Path.of("target", "gate88check.txt"), text);
+        assertTrue(close >= MIN_CLOSE, close + " of " + seen + " clubs within +-25% of their sourced mean gate");
+        assertTrue(corr >= MIN_CORR, "the model follows club size: r " + corr);
+    }
+
+    static double correlation(List<double[]> xy) {
+        double mx = xy.stream().mapToDouble(p -> p[0]).average().orElse(0);
+        double my = xy.stream().mapToDouble(p -> p[1]).average().orElse(0);
+        double sxy = 0;
+        double sxx = 0;
+        double syy = 0;
+        for (double[] p : xy) {
+            sxy += (p[0] - mx) * (p[1] - my);
+            sxx += (p[0] - mx) * (p[0] - mx);
+            syy += (p[1] - my) * (p[1] - my);
+        }
+        return sxx == 0 || syy == 0 ? 0 : sxy / Math.sqrt(sxx * syy);
     }
 }
