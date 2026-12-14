@@ -26,7 +26,7 @@ PACKS = [("season-1965-66", "1965-66", "england,scotland"), ("season-1965", "196
          ("season-1967", "1967", "argentina")]  # ARG67-08
 
 
-@pytest.mark.parametrize("pack,season,country", PACKS[:2])  # 1967 inherits its economy and contracts (nothing staged)
+@pytest.mark.parametrize("pack,season,country", PACKS)  # 1967: economy_arg67.py builds the staged files (ARG67-MONEY-A)
 def test_built_economy_and_contracts_are_the_staged_inputs(pack, season, country):
     for name in ("economy.json", "contracts.json"):
         built = (ROOT / pack / "seasons" / season / name).read_bytes()
