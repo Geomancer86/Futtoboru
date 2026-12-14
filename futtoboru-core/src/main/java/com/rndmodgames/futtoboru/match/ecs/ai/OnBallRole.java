@@ -75,7 +75,7 @@ final class OnBallRole {
     static final double CROSS_EARLY_M = 15;
     /**
      * TAC66-05 (placeholders D30): tempo ({@code tempo}, -1 patient .. 1 quick) per unit: the weight of progress in a
-     * pass, the through ball, the long ball and the short-pass length (m, minus for quick). Quick only: the risk taken
+     * pass, the through ball, the long ball and the short-pass length (m, minus for patient). Quick only: the risk taken
      * on a pass's lane (lane^(1 - this x tempo)) and the dribble given up (he lets it go sooner). Patient only: the
      * weight on a safe, open pass against a risky one (1 + this x patience x (2 x lane x open - 1)).
      */
@@ -87,7 +87,7 @@ final class OnBallRole {
      * its own goal: a patient side conceded ~1.6 goals a match more on the same fixtures). A ball back toward its own
      * goal is never made better by patience.
      */
-    static final double TEMPO_PATIENT_PROGRESS = 0.4;
+    static final double TEMPO_PATIENT_PROGRESS = 0.3;
     /**
      * TAC66-05 (placeholders D30): in the counter-attack window ({@link AiContext#counterWindow}) the weight of
      * progress, the through ball, the long ball, the dribble forward and the shot go up by these shares.
@@ -229,7 +229,7 @@ final class OnBallRole {
         boolean danger = c.hl + s * pc.ballX < p.dangerM; // within dangerM of his own goal line: he must go in
         long tick = c.world.tickCount();
         // TAC66-06: in his side's press zone he goes in at once (closing down, not jockeying)
-        if (pounce || danger || c.inPressZone(i)) {
+        if (pounce || danger || c.pressesInZone(i)) { // CAL-TAC66-B: a tired man jockeys
             brain.jockeyUntil = 0;
             return false;
         }
@@ -718,7 +718,8 @@ final class OnBallRole {
         double simple = p.sense ? (1 - c.senseEff) * p.senseSimplicity * p.eraSimplicity : 0;
 
         // TAC66-05: the counter-attack window (off for a side without the order)
-        boolean counter = !c.tacticOf(c.side[i]).neutral() && c.counterWindow(c.side[i]);
+        // CAL-TAC66-B: a side that played through the other's press is on the counter whatever its orders
+        boolean counter = c.pressBroken(c.side[i]) || !c.tacticOf(c.side[i]).neutral() && c.counterWindow(c.side[i]);
         // TAC66-08: a side ahead with "keep the ball" shoots less and keeps it safe (0 for the default, level or behind)
         double keep = LeadPlay.keepBall(c.tacticOf(c.side[i]), c.play, tc.team);
         // TAC66-11: the role of his slot, if the tactic gives it one (0 for every knob without roles)
@@ -770,9 +771,12 @@ final class OnBallRole {
         double switchGain = tactic ? tk.of(TacticKnobs.Knob.CROSS_FIELD_WEIGHT, at) : 0;
         // TAC66-05: tempo and the counter-attack window (both 0 / off for a side without the orders: exact as before)
         double tempo = tactic ? tk.of(TacticKnobs.Knob.TEMPO, at) : 0;
-        // CAL-TAC66: in his own third a patient side still picks the safe ball but does not give up the forward one
-        double patientShare = s * bx < -hl / 3 ? 0 : TEMPO_PATIENT_PROGRESS;
-        double progressGain = 1 + (tempo < 0 ? patientShare : TEMPO_PROGRESS) * tempo
+        if (tempo < 0 && s * bx < -hl / 3) {
+            // CAL-TAC66-B: in his own third a patient side plays its usual game (the safe ball round the back still lost
+            // it in front of goal: ~0.3 goals a match more against on the same fixtures, as many for)
+            tempo = 0;
+        }
+        double progressGain = 1 + (tempo < 0 ? TEMPO_PATIENT_PROGRESS : TEMPO_PROGRESS) * tempo
                 + (counter ? COUNTER_PROGRESS : 0);
         double laneExp = 1 - TEMPO_LANE * Math.max(0, tempo);
         double patience = Math.max(0, -tempo);
@@ -791,7 +795,9 @@ final class OnBallRole {
                 + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM()
                 + (tactic ? tk.of(TacticKnobs.Knob.SHORT_PASS_BIAS_M, at) : 0);
         if (tempo != 0) {
-            shortM -= TEMPO_SHORT_M * tempo; // TAC66-05: patient keeps it short, quick goes longer
+            // TAC66-05: patient keeps it short, quick goes longer (CAL-TAC66-B: the sign was the wrong way round, so a
+            // patient side played the longer ball and a quick one the shorter)
+            shortM += TEMPO_SHORT_M * tempo;
         }
         double boxTarget = 0;
         // TAC66-25: the man on the ball looks for the full back overlapping him (-1: no overlap on)

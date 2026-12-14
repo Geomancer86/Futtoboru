@@ -93,8 +93,47 @@ class PressZoneEcsTest {
                 "TAC66-06 balls won in their half: pressHigh %.0f, goToMan %.0f, wait %.0f", high, man, wait));
         assertTrue(high > wait, "pressHigh " + high + " vs wait " + wait);
         // CAL-TAC66: goToMan now pushes its line up 5 m and holds back only in its own third, so it wins about as many
-        // balls in their half as the zone (368 v 373 on these seeds); the zone must not win fewer beyond 3 %
-        assertTrue(high >= 0.97 * man, "the zone wins as many there as go to the man: " + high + " vs " + man);
+        // balls in their half as the zone (368 v 373 on these seeds). CAL-TAC66-B re-pin: the zone presses only with
+        // the legs for it (0.45 of the reserve) and its pressers are out of the play after a press played through, so
+        // it wins a little fewer there than going to the man everywhere (340 v 373); not fewer beyond 15 %
+        assertTrue(high >= 0.85 * man, "the zone wins about as many there as go to the man: " + high + " vs " + man);
+    }
+
+    /**
+     * CAL-TAC66-B: a press played through (the ball out of the zone toward the presser's goal, still the other
+     * side's) opens the beaten window on the pressing side's phase component; a side without a zone never sets it.
+     */
+    @Test
+    void aPressPlayedThroughOpensTheBeatenWindowOnlyForAZone() {
+        assertTrue(beatenTicks(knobs("pressHigh")) > 0, "pressHigh: the window opens");
+        assertEquals(0, beatenTicks(knobs("goToMan")), "no zone: never");
+    }
+
+    /** Ticks the home side's beaten-press window was open in one seeded match. */
+    private static int beatenTicks(List<TacticKnobs> knobs) {
+        String key = "cal-tac66-b";
+        EcsMatchInput.Side h = new EcsMatchInput.Side(TeamSheet.stub(Shape.FOUR_TWO_FOUR),
+                EcsMatchEngineAdapter.styleOf(ClubStyle.COMBINATION), List.of(), knobs);
+        EcsMatchInput.Side a = new EcsMatchInput.Side(TeamSheet.stub(Shape.FOUR_TWO_FOUR),
+                EcsMatchEngineAdapter.styleOf(ClubStyle.COMBINATION));
+        EcsMatchInput in = new EcsMatchInput(key, new UniformPitch(Surface.DRY, PitchConditions.DRY), 0.0, HALF, h, a);
+        EcsMatchEngine.Live live = engine().start(in, RandomSource.seeded(1965L).fork("match:" + key));
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent home = null;
+        for (Entity e : live.world().engine().getEntitiesFor(
+                Families.all(com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class))) {
+            var ph = e.getComponent(com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class);
+            if (ph.team == Team.HOME.ordinal()) {
+                home = ph;
+            }
+        }
+        int open = 0;
+        while (!live.finished()) {
+            live.tick();
+            if (home.pressBeatenUntil > live.world().tickCount()) {
+                open++;
+            }
+        }
+        return open;
     }
 
     private static EcsMatchEngine engine() {
