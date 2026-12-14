@@ -837,6 +837,7 @@ public class ScriptsManager {
                 // Creation Announcement
                 com.rndmodgames.futtoboru.data.Message creationMsg = new com.rndmodgames.futtoboru.data.Message();
                 creationMsg.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.CUP);
+                creationMsg.setMessageType("CUP_CREATED"); // R88-03
                 creationMsg.setPriority(com.rndmodgames.futtoboru.data.MessagePriority.URGENT);
                 creationMsg.setTitle(com.rndmodgames.localization.LanguageModLoader.format("msg_cup_created_title", cupName));
                 // P2-14: the cup opens on its calendar day (October); its first round is drawn later (January), by

@@ -299,12 +299,19 @@ public class MatchScheduler {
                     maxPerDay = 1;
                 }
                 
+                // R88-05: a neutral cup tie sells to the crowd the ground will hold, at the day's cup admission
+                int neutralFloor = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.neutralCupDailyFloor(scheduled,
+                        capacity);
+                if (neutralFloor > 0) {
+                    maxPerDay = Math.max(maxPerDay, neutralFloor);
+                }
                 // Cap it at max capacity just in case
                 if (maxPerDay > maxTickets) {
                     maxPerDay = maxTickets;
                 }
                 
                 int minPerDay = Math.max((int)(baseMinPerDay * attendanceMultiplier), 1); // At least 1 ticket
+                minPerDay = Math.max(minPerDay, Math.min(neutralFloor, maxPerDay));
                 
                 // Ensure minPerDay doesn't exceed maxPerDay
                 if (minPerDay > maxPerDay) {

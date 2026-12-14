@@ -189,7 +189,7 @@ public final class Training {
         boolean plainRecover = hasRecovery && (condition < pivot || fatigue >= Fatigue.aiRecover()); // TR-3a: worn men are rested like jaded ones
         String base = plainRecover ? RECOVERY : ERA_WEEK;
         return TrainingProfiles.template(profile, base, condition, fatigue, pivot, day, hasRecovery,
-                rules.template(CUP_WEEK) != null);
+                rules.template(CUP_WEEK) != null && nextCupTie(club, day, 7) != null); // R88-04: only with a tie in the week
     }
 
     /** The player hands the week back to the trainer's era plan. */

@@ -1973,7 +1973,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     if (homeClub != null && awayClub != null && !roundLetter) {
                         Message drawResultMessage = messageManager.createCupDrawResultMessage(
                             cup, homeClub, awayClub, match.getMatchDateTime(),
-                            com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches))
+                            com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)),
+                            match.getVenue()
                         );
                         if (drawResultMessage != null) {
                             messageManager.deliverMessage(drawResultMessage);
@@ -2059,7 +2060,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 Club away = currentGame.getClubById(match.getAwayClubId());
                 Message drawn = home != null && away != null && !roundLetter ? messageManager.createCupDrawResultMessage(cup, home,
                         away, match.getMatchDateTime(),
-                        com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 2, 2 * round2Ties)) : null;
+                        com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 2, 2 * round2Ties), match.getVenue()) : null;
                 if (drawn != null) {
                     messageManager.deliverMessage(drawn);
                 }
@@ -2341,6 +2342,14 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /**
      * Advance cup to next round
      */
+    private static int lastRoundOf(List<Match> matches, int atLeast) {
+        int last = atLeast;
+        for (Match m : matches) {
+            last = Math.max(last, m.getRound() != null ? m.getRound() : 0);
+        }
+        return last;
+    }
+
     private void advanceCupRound(Competition cup, CompetitionEdition edition, List<Club> winners) {
         if (winners.isEmpty()) {
             Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cannot advance round: no winners");
@@ -2395,6 +2404,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             match.setIsProposed(false);
             match.setIsAccepted(true);
             match.setIsPlayed(false);
+            // R88-01b: the neutral ground is known before the letter that names it
+            com.rndmodgames.futtoboru.engine.cup.NeutralVenues.assign(currentGame, cup, match, nextRoundMatches,
+                    lastRoundOf(editionMatches, nextRound), Futtoboru.randomOf(game));
             
             // Add to clubs' scheduled matches
             Club homeClub = currentGame.getClubById(match.getHomeClubId());
@@ -2416,7 +2428,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             // Create cup draw message (FIX-CUP-MEMBER: none for another association's cup)
             if (homeClub != null && awayClub != null && !foreignCup(cup, edition)) {
                 Message drawMessage = messageManager.createCupDrawResultMessage(
-                    cup, homeClub, awayClub, nextRoundDate, roundName
+                    cup, homeClub, awayClub, nextRoundDate, roundName, match.getVenue()
                 );
                 if (drawMessage != null) {
                     messageManager.deliverMessage(drawMessage);
@@ -3211,14 +3223,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         switch (entry.reasonFor(own)) {
         case EXEMPT:
-            text = LanguageModLoader.format("msg_cup_entry_exempt", LetterTokens.club(own),
-                    LetterTokens.cup(cup, edition.getName()),
-                    entry.qualifyingRounds(), entry.entrants().size());
+            text = LanguageModLoader.format("fix_r88_entry_exempt", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()), qualifyingPhrase(entry.qualifyingRounds()), entry.entrants().size());
             break;
         case QUALIFYING:
-            text = LanguageModLoader.format("msg_cup_entry_qualifying", LetterTokens.club(own),
-                    LetterTokens.cup(cup, edition.getName()),
-                    entry.qualifyingRounds(), entry.entrants().size() - entry.exempt().size(), entry.places());
+            text = LanguageModLoader.format("fix_r88_entry_qualifying", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()), qualifyingPhrase(entry.qualifyingRounds()), entry.entrants().size() - entry.exempt().size(), entry.places());
             break;
         case DIRECT:
             text = LanguageModLoader.format("msg_cup_entry_direct", LetterTokens.club(own),
@@ -3236,11 +3246,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         Message msg = new Message();
         msg.setCategory(MessageCategory.CUP);
+        msg.setMessageType("CUP_ENTRY"); // R88-03
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(LanguageModLoader.format("msg_cup_entry_title", edition.getName()));
         LetterTokens.set(msg, text);
         msg.setIsRead(false);
         msg.setIsDeleted(false);
         messageManager.deliverMessage(msg);
+    }
+
+    /** R88-03: "1 qualifying round" / "2 qualifying rounds" */
+    public static String qualifyingPhrase(int rounds) {
+        return LanguageModLoader.format(rounds == 1 ? "fix_r88_qualifying_one" : "fix_r88_qualifying_many", rounds);
     }
 }

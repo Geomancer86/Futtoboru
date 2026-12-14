@@ -711,6 +711,21 @@ public class MatchSimulator {
         return Math.max(gate, Math.min(capacity, lifted));
     }
 
+    /** R88-05: the days a ground's tickets are sold over (the day of the match and the 7 before) */
+    public static final int SELLING_DAYS = 8;
+
+    /**
+     * R88-05: the least a neutral cup tie sells a day, so the money booked from the sales matches the crowd
+     * {@link #neutralCupGate} records (before, the sale ran on the home club's ordinary model while the crowd was lifted
+     * to the floor, a semi-final of 21,630 booking the takings of a few hundred). 0 for any other match.
+     */
+    public static int neutralCupDailyFloor(Match match, int capacity) {
+        if (neutralCupGate(match, capacity, 0.0, 0) <= 0) {
+            return 0;
+        }
+        return (int) Math.ceil(capacity * NEUTRAL_CUP_FLOOR / SELLING_DAYS);
+    }
+
     /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
      * middle draw (75%); 0 when the ground has no capacity.
