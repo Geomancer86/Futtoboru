@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NAC67-G (NAC67-18..23: Nacional table page shows the Primera 22 not its 16, empty after the final; Reclasificatorio dates v sourced 13 Aug-23 Dec, 0 clubs on its rows, no result letter; one-line Nacional champion letter), CAL-DRAWS (ECS England 1965 First Division draws 28-32% v real 22%; Fourth Division home wins low; cup ties level after extra time), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-G`, `ws/CAL-DRAWS`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-NAC67-H (Primera B 1967-68 in its sourced format (two zones ending Aug 1967 / Jul 1968) so the Reclasificatorio plays on its sourced dates), CAL-DRAWS (ECS England 1965 First Division draws 28-32% v real 22%; Fourth Division home wins low; cup ties level after extra time), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-H`, `ws/CAL-DRAWS`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
