@@ -878,7 +878,7 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> set:
 SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json",
                         "club_setup_ARG67-17.json"],
                "1967": ["club_setup_ARG67-08.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json",
-                        "club_setup_ARG67-17.json"],  # ARG67-08, ARG67-17
+                        "club_setup_ARG67-17.json", "club_setup_ARG67-PRES.json"],  # ARG67-08, ARG67-17, ARG67-PRES-A (sourced presidents, last)
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "leagueCrowdAverage", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
@@ -1548,7 +1548,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             ms = row.get("managerSource")
             if isinstance(ms, dict) and ms.get("kind") == "sourced" and ms.get("note") == "ARG67-COACH":
                 sq["notes"] += (f" ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle "
-                                f"{ms.get('from')} to {ms.get('to')}, {ms.get('confidence')}); the president stays generated.")
+                                f"{ms.get('from')} to {ms.get('to')}, {ms.get('confidence')}); the president "
+                                f"{'is sourced (ARG67-PRES-A)' if (row.get('presidentSource') or {}).get('kind') == 'sourced' else 'stays generated'}.")
             continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "

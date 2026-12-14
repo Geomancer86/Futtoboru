@@ -292,8 +292,8 @@ class GameDataTests {
         assertError(data, "unknown field `kickOff`");
 
         // an unknown neutral ground is reported and left out of the round's list (the edition stays)
-        GameData ground = withSeason(base, seasonJson.replace("\"kennington-oval\"", "\"wembley\""));
-        assertError(ground, "unknown ground `wembley`");
+        GameData ground = withSeason(base, seasonJson.replace("\"kennington-oval\"", "\"no-such-ground\""));
+        assertError(ground, "unknown ground `no-such-ground`");
         assertTrue(ground.get(GameData.EDITION, "fa-cup-1888-89").refs("neutralVenues.rounds[1].grounds").isEmpty());
     }
 
