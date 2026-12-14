@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
 import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 import com.rndmodgames.futtoboru.engine.tactics.TacticWords;
 import com.rndmodgames.futtoboru.engine.tactics.TacticFiles;
@@ -64,7 +65,7 @@ public class TacticSheetScreenTable extends VisTable {
     private static final String TAG = "TacticSheet";
 
     /** Actor names for the headless tests. */
-    public static final String NAME = "tac-sheet", STEP = "tac-step-", LIBRARY = "tac-library",
+    public static final String NAME = "tac-sheet", TRAP = "tac-trap", STEP = "tac-step-", LIBRARY = "tac-library",
             FAMILIARITY = "tac-familiarity", FIT = "tac-fit", COMPLEXITY = "tac-complexity", CAPTAIN = "tac-captain",
             PLACE = "tac-place-", NOTE_LINE = "tac-note-", DETAIL = "tac-detail", STATUS = "tac-status",
             NAME_FIELD = "tac-name", SAVE = "tac-save", SAVE_AS = "tac-save-as", NEW = "tac-new", DELETE = "tac-delete",
@@ -531,6 +532,15 @@ public class TacticSheetScreenTable extends VisTable {
                 label.setWrap(true);
                 col.add(label).left().top().width(UiTheme.size("tactics.label.w"));
                 col.add(notches(t, s, season, maxRow)).left().row();
+                OffsideTrapNote.Note trap = OffsideTrapNote.of(s, t.getShape(), season, country(), anachronism);
+                if (trap != null) { // TACUI-TRAP: the trap named, with what it wins and risks, or why it is not offered
+                    VisLabel line = new WrapLabel(OffsideTrapNote.line(trap));
+                    line.setName(TRAP);
+                    line.setWrap(true);
+                    line.setColor(UiTheme.color(trap.offered() ? "text.secondary" : "text.muted"));
+                    col.add(line).left().colspan(2).width(UiTheme.size("tactics.label.w") + maxRow)
+                            .minWidth(WrapLabel.narrowest()).row();
+                }
             }
         }
         return UiFit.fit(col); // FIX-SPILL: the wrapped labels' column narrows at 960x540
