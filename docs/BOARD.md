@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-NAT66-ARG (Argentina national side 1965-66 as manager: South American qualifying, call-ups from Argentine clubs (peso money, AFA budget), the 1966 World Cup played not scripted, ECS international; cards), FIX-JUJ-B (JUJ-01 lower Argentine member clubs still wages over income: median 0.59x opening by Apr 1968; JUJ-02 seam still one works letter; NamePoolTests.argentineManOf1965GetsSpanishNames 9 in 200 (red on develop?)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66-ARG`, `ws/FIX-JUJ-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-NATARG (NATARG-13 overlapping call-up windows overwrite squads; 14 AI generator arranges the player side friendlies silently; 15 desk v Arrange card window contradiction; 16 semi-final wording and lots v replay; 17 travel/camp costs flat and tiny, no World Cup money; 18 headline order; 20 friendly guarantee log in pounds), FIX-JUJ-B (JUJ-01 lower Argentine member clubs still wages over income: median 0.59x opening by Apr 1968; JUJ-02 seam still one works letter; NamePoolTests.argentineManOf1965GetsSpanishNames 9 in 200 (red on develop?)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NATARG`, `ws/FIX-JUJ-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -176,6 +176,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT66B-11/14 | England 1965-66 real friendlies/tours and grounds (Scotland 10 Apr 1965, Dec 1965-Mar 1966 friendlies; venues are country names) | research B3 (with NATREV-02/03) |
 | NAT66C-01 | Scotland 1966 World Cup qualifying group (UEFA group: Poland, Italy, Finland, verify) as data; finals field from the played qualifiers (D17) | research B3 |
 | NAT66C-08 | Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
+| NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
