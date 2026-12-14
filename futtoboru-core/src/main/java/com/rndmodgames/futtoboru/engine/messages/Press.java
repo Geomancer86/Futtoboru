@@ -81,6 +81,9 @@ public final class Press {
             if (n.regionMatches(true, 0, "the ", 0, 4)) {
                 return "the " + n.substring(4);
             }
+            if (n.matches("(?i)(el|la|los|las) .+")) { // ARG68-02: a Spanish article is the name's own ("El Gráfico")
+                return n;
+            }
             return n.isEmpty() ? n : "the " + n;
         }
 

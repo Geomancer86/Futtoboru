@@ -79,4 +79,32 @@ class Nac67SeamTest {
             Files.writeString(dir.resolve("dump.txt"), out);
         }
     }
+
+    /** REV-ARG68-TURN: Jujuy through the 1967 Nacional and into 1968; writes target/arg68-turn/dump.txt */
+    @Test
+    void theTurnIntoNineteenSixtyEight() throws Exception {
+        Nac67Seam seam = Nac67Seam.start(Nac67Seam.INTERIOR_CLUB);
+        StringBuilder out = new StringBuilder();
+        try {
+            CompetitionEdition nac = seam.seatNacional(LocalDate.of(1967, 9, 30));
+            assertNotNull(nac);
+            Set<Long> seen = new HashSet<>();
+            seam.playTo(LocalDate.of(1967, 12, 20), seen, out);
+            seam.snapshot("DEC67", 1967, out);
+            seam.playTo(LocalDate.of(1968, 3, 10), seen, out);
+            seam.snapshot("MAR68", 1968, out);
+            for (com.rndmodgames.futtoboru.data.Match m : seam.run.game.getCurrentClub().getPlayedMatches()) {
+                if (m.getMatchDateTime() != null && m.getMatchDateTime().getYear() == 1968) {
+                    out.append("MATCH ").append(m.getMatchDateTime()).append(' ').append(m.getHomeClubId()).append(' ')
+                            .append(m.getHomeGoals()).append('-').append(m.getAwayGoals()).append(' ')
+                            .append(m.getAwayClubId()).append(" ed ").append(m.getCompetitionEditionId()).append('\n');
+                }
+            }
+        } finally {
+            seam.finish();
+            Path dir = Path.of("target", "arg68-turn");
+            Files.createDirectories(dir);
+            Files.writeString(dir.resolve("dump.txt"), out);
+        }
+    }
 }

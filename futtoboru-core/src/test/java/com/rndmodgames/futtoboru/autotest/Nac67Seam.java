@@ -114,6 +114,55 @@ public final class Nac67Seam {
         }
     }
 
+    /**
+     * REV-ARG68-TURN: presses Continue (nothing rigged) until {@code end}, appending each new letter and the player's
+     * played matches to {@code out}; the 1968 turn as the player sees it.
+     */
+    public void playTo(LocalDate end, java.util.Set<Long> seen, StringBuilder out) {
+        while (!today().isAfter(end)) {
+            day(false);
+            for (Message m : run.game.getAllMessages()) {
+                if (m != null && seen.add(m.getId())) {
+                    String t = m.getPlainTextMessage();
+                    out.append("MSG ").append(m.getMessageTime()).append(" [").append(m.getMessageType()).append("] ")
+                            .append(m.getTitle()).append(" :: ").append(t == null ? "" : t.replace('\n', ' ')).append('\n');
+                }
+            }
+        }
+    }
+
+    /** a dump of where the player's club stands: its editions of {@code year}, next matches, squad contracts, money */
+    public void snapshot(String label, int year, StringBuilder out) {
+        Club me = run.game.getCurrentClub();
+        out.append("SNAP ").append(label).append(' ').append(today()).append(" balance ").append(me.getClubBalance()).append('\n');
+        for (Competition c : run.game.getAllLeagues()) {
+            if (c == null || c.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : c.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year
+                        && e.getParticipantClubsIds() != null && e.getParticipantClubsIds().contains(me.getId())) {
+                    out.append("  EDITION ").append(c.getDataId()).append(' ').append(e.getStartDate()).append(" clubs ")
+                            .append(e.getParticipantClubsIds().size()).append('\n');
+                }
+            }
+        }
+        int n = 0;
+        List<Match> next = new ArrayList<>(me.getScheduledMatches());
+        next.sort(java.util.Comparator.comparing(Match::getMatchDateTime));
+        for (Match m : next) {
+            if (m != null && !Boolean.TRUE.equals(m.getIsPlayed()) && n++ < 8) {
+                out.append("  NEXT ").append(m.getMatchDateTime()).append(' ').append(m.getHomeClubId()).append(" v ")
+                        .append(m.getAwayClubId()).append(" ed ").append(m.getCompetitionEditionId()).append('\n');
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.Player p : me.getPlayers()) {
+            com.rndmodgames.futtoboru.data.PlayerContract k = me.getContractForPlayer(p.getId());
+            out.append("  CONTRACT ").append(p.getId()).append(' ').append(k == null ? "none"
+                    : k.getEndDate() + " wage " + k.getWeeklyWage()).append('\n');
+        }
+    }
+
     /** a convenience for tests: has the SplitYear Nacional of 1967 been opened by the game itself */
     public static boolean opened(CompetitionEdition nacional) {
         return nacional != null && !nacional.getParticipantClubsIds().isEmpty();
