@@ -917,6 +917,9 @@ public final class TrainerHiring {
 
     /** SCO65-04: true when both clubs are of one country (or either is unknown) */
     static boolean sameCountryClubs(Club a, Club b) {
+        if (b != null && b.isPlaceholderEntrant()) {
+            return false; // NAC67-30: "Champions of Malta" is no rival of any club
+        }
         return a.getCountry() == null || b == null || b.getCountry() == null
                 || java.util.Objects.equals(a.getCountry().getDataId(), b.getCountry().getDataId());
     }

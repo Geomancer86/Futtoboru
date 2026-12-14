@@ -222,6 +222,7 @@ public final class ContinentalCups {
             if (entrant == null) {
                 entrant = foreignClub(game, id, f.placeholderName().replace("{0}", countryName(gameData, s.country())),
                         date, random);
+                entrant.setPlaceholderEntrant(true); // NAC67-30: no rival news, digest or friendly for it
             }
             if (!clubs.contains(entrant.getId())) {
                 clubs.add(entrant.getId());

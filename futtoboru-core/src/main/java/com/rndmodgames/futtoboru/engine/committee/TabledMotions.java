@@ -97,7 +97,10 @@ public final class TabledMotions {
         case GroundWorks.STAND:
             return GroundWorks.whyNot(club, kind, now);
         case CommitteeMotion.SACK_TRAINER:
-            return TrainerHiring.canDismiss(game, club) ? null : "motion_no_trainer";
+            if (!TrainerHiring.canDismiss(game, club)) {
+                return "motion_no_trainer";
+            }
+            return sackedRecently(c, now) ? "tabled_sack_grace" : null; // NAC67-33
         case CommitteeMotion.FRIENDLY_ABROAD:
             // the month before the close season and its first month (England: April-May)
             LocalDate closeStart = com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.closeSeasonStart(now.getYear());
@@ -116,6 +119,20 @@ public final class TabledMotions {
         default:
             return "motion_no_committee";
         }
+    }
+
+    /** NAC67-33 (placeholder, D30): months a carried notice keeps the committee from tabling another, the new man's grace */
+    static final int SACK_GRACE_MONTHS = 8;
+
+    /** NAC67-33: true when a "give the trainer notice" motion carried within {@link #SACK_GRACE_MONTHS} of {@code now} */
+    static boolean sackedRecently(ClubCommittee c, LocalDateTime now) {
+        for (CommitteeMotion m : c.getMotions()) {
+            if (CommitteeMotion.SACK_TRAINER.equals(m.getKind()) && m.isPassed() && m.getPutOn() != null
+                    && m.getPutOn().plusMonths(SACK_GRACE_MONTHS).isAfter(now)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** @return the kinds the committee may table now, in {@link #KINDS} order */

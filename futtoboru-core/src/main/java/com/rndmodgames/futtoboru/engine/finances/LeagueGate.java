@@ -35,12 +35,37 @@ public final class LeagueGate {
         if (match == null || match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH) {
             return mood;
         }
+        double lift = nationalStageLift(game, match);
         double members = membersShare(game, match);
         if (members > 0) {
-            return mood * members; // CAL-GATE65b: the club's own pull, not the ground's share
+            return mood * members * lift; // CAL-GATE65b: the club's own pull, not the ground's share
         }
-        return mood * (isOtherLeague(game, Leagues.ofMatchCompetition(game, match.getCompetitionId()))
+        return mood * lift * (isOtherLeague(game, Leagues.ofMatchCompetition(game, match.getCompetitionId()))
                 ? ALLIANCE_CROWD : 1.0);
+    }
+
+    /** NAC67-31 (placeholder, D30): a national stage draws this much more than the club's own Regional crowd */
+    public static final double NATIONAL_STAGE_LIFT = 1.5;
+
+    /**
+     * NAC67-31: the lift on a home match of a competition that is not the club's own league, for a club whose own is a
+     * regional league or none (an interior club in the Nacional): the whole country comes to see it. 1.0 otherwise. The
+     * ground's capacity still caps the gate; no sourced gate passes through here.
+     */
+    static double nationalStageLift(SaveGame game, Match match) {
+        Club home = game != null && match.getHomeClubId() != null ? game.getClubById(match.getHomeClubId()) : null;
+        if (home == null || match.getCompetitionId() == null) {
+            return 1.0;
+        }
+        League own = home.getCurrentLeague();
+        if (own != null && com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.regionOf(home) == null) {
+            return 1.0; // a club of a national league: its own crowd stands
+        }
+        if (own != null && (match.getCompetitionId().equals(Leagues.competitionIdOf(game, own))
+                || match.getCompetitionId().equals(own.getId()))) {
+            return 1.0; // its own regional league
+        }
+        return NATIONAL_STAGE_LIFT;
     }
 
     /**

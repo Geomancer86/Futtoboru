@@ -84,6 +84,9 @@ public final class FriendlyReach {
      * record's {@code generated} flag (set by the builder that made the club), never its note text.
      */
     public static boolean isFiller(Club c) {
+        if (c != null && c.isPlaceholderEntrant()) {
+            return true; // NAC67-30: an invented continental entrant is no club to write to
+        }
         com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader
                 .loadedOrNull();
         if (c == null || c.getDataId() == null || db == null || db.getGameData() == null) {

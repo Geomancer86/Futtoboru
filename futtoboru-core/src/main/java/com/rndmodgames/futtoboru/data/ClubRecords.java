@@ -25,6 +25,8 @@ public class ClubRecords implements Serializable {
     private Integer recordGate;
     private Long recordGateOpponentId;
     private LocalDateTime recordGateDate;
+    /** NAC67-31: the competition the record gate was drawn in (null in an older save: compares with any) */
+    private Long recordGateCompetitionId;
 
     // the most goals in one season (league and cup), the season being counted now
     private Integer seasonYear;
@@ -101,6 +103,14 @@ public class ClubRecords implements Serializable {
 
     public LocalDateTime getRecordGateDate() {
         return recordGateDate;
+    }
+
+    public Long getRecordGateCompetitionId() {
+        return recordGateCompetitionId;
+    }
+
+    public void setRecordGateCompetitionId(Long recordGateCompetitionId) {
+        this.recordGateCompetitionId = recordGateCompetitionId;
     }
 
     public void setRecordGateDate(LocalDateTime recordGateDate) {

@@ -725,7 +725,8 @@ public class FriendlyArranger {
         Map<Club, Integer> target = new java.util.IdentityHashMap<>();
         Map<Club, Integer> count = new java.util.IdentityHashMap<>();
         for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(g)) {
-            if (club.getId() != null && club.getStadium() != null && club.getStadium().getCapacity() != null
+            if (club.getId() != null && !club.isPlaceholderEntrant() && club.getStadium() != null
+                    && club.getStadium().getCapacity() != null
                     && club.getPlayers() != null && club.getPlayers().size() >= 11) {
                 clubs.add(club);
                 target.put(club, random.nextInt(PRACTICE_MIN, PRACTICE_MAX + 1));
