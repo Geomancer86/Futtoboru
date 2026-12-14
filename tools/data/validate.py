@@ -643,7 +643,7 @@ SPECS = {
               "currency": ("ref:currency", False), "manager": ("ref:person", False), "president": ("ref:person", False),
               "managerPost": ("str", False),  # CLUB-NOMGR: "secretary" = a secretary-run club, no manager
               "managerPostUntil": ("str", False),  # CLUB-NOMGR-b: ISO day the board appoints a manager (ends the secretary run)
-              "wageBill": ("num", False), "wageBillFit": ("str", False), "subscriptions": ("num", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
+              "wageBill": ("num", False), "wageBillFit": ("str", False), "subscriptions": ("num", False), "leagueCrowdAverage": ("int", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
               "players": ("refs:person", True), "notes": ("str", False),
               # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
               "moves": ("list:squad_move", False),

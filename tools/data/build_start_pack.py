@@ -881,7 +881,7 @@ SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json", 
                         "club_setup_ARG67-17.json"],  # ARG67-08, ARG67-17
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
-SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
+SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "leagueCrowdAverage", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
 # ER66-06c: proposed files whose clubs join a start season's world in no league, with a squad (generated men) and a
 # ground: the Argentine Nacional's interior clubs of 1967-72 (ArgentineSplitYear.INTERIOR), money from the same rows
 WORLD_FILES = {"1965": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json", "club_setup_ARG67-17.json"],
