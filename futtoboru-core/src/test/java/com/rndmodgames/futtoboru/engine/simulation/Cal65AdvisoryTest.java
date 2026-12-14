@@ -476,7 +476,7 @@ class Cal65AdvisoryTest extends BaseTest {
     }
 
     /** The finished games of a results file; a blank date is spread over the 1965-66 season. */
-    private static List<Pairing> read(String file, String competition) throws IOException {
+    static List<Pairing> read(String file, String competition) throws IOException {
         Path csv = Path.of("../docs/data/" + file);
         if (!Files.exists(csv)) {
             csv = Path.of("docs/data/" + file);
