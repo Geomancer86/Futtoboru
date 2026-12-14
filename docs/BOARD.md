@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-RED-1214C (red on develop: AllianceMoneyTests.anAllianceGateSitsBetweenALeagueGateAndAFriendly crowd 1.5 (NATIONAL_STAGE_LIFT); Eco11ContractMoneySaveTests x2 amounts not in pesos; FA Cup neutral ties still 0.158/head < league), REV-NAT66-B (a national side in 1965-66 after today's engine/cup/money merges: call-ups, friendlies, the 1966 World Cup as host/entrant, extra time, venues, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-RED-1214C`, `ws/REV-NAT66-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-NAT66-B (a national side in 1965-66 after today's engine/cup/money merges: call-ups, friendlies, the 1966 World Cup as host/entrant, extra time, venues, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
