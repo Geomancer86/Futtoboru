@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| AI-LEDGER-1 (FUT-07 card 15: one slim AI ledger in code, off by default, not saved, no random draw; England 1965 and Nacional 1967 dumps print it, zero rows first), FH-LITE-ENG-b (FUT-07 card 12: first hour part two through the real widgets: play the first League Saturday from the hub, read the result, Continue to Monday; seconds, clicks, dead buttons; fix small bugs), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-LEDGER-1`, `ws/FH-LITE-ENG-b`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| WHO-RUNS (FUT-07 card 16 + D93 ask-once: home week card says who runs training, sheet and tactic when untouched, why + one-click take-back; ask once trainer or manager runs training), FH-LITE-ENG-b (FUT-07 card 12: first hour part two through the real widgets: play the first League Saturday from the hub, read the result, Continue to Monday; seconds, clicks, dead buttons; fix small bugs), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/WHO-RUNS`, `ws/FH-LITE-ENG-b`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -181,7 +181,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
-| WHO-RUNS | FUT-07 #16 lane B (Sonnet): The home week card says who runs training, the team sheet and the tactic when the manager has not touched them, each with a why and a one-click take-back. One line is reworded if the producer picks another trainer default. D93: plus the ask-once question (first week or New Career: trainer or manager runs training). | WS next |
 | TACUI-TRAP | FUT-07 #18 lane B (Sonnet): The offside trap is named where it is chosen: the backs step shows its back-four label and why line when the shape has four backs. | WS next |
 | PAR-LINE | FUT-07 #19 lane A (Sonnet): A wage trim or a members' appeal at a rival writes one paper line and a why on its club finances view, through the perceived-money doubt. | WS next |
 | GP-04 | FUT-07 #20 lane B (Sonnet): The substitute as an event: bench advice on the preview, 'hurt enough?' before the call, a paper line. Asked at FUT-05 and FUT-06. | WS next |
