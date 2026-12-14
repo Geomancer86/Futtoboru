@@ -454,6 +454,9 @@ public final class CommitteeManager {
                     asked = Math.min(asked, Math.min(n, ago == 1 ? CHAMPION_TARGET : CHAMPION_TARGET + 2));
                 }
             }
+            if (zone == null) {
+                asked = Math.min(asked, survivalPlace(game, league, n, year)); // ARG68-12: an aim that names the drop
+            }
             c.setTargetPosition(asked);
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
@@ -567,6 +570,24 @@ public final class CommitteeManager {
             target = Math.max(1, Math.min(n, target + bands * BAND_PLACES));
         }
         return target;
+    }
+
+    /**
+     * ARG68-12 (D31): the worst place that keeps a club of a division clear of the places that go down by the table
+     * (its pyramid link's automatic relegation), so a small club's aim is stated ("the top 20 of 22") and not "play the
+     * season through"; {@code n} when no club goes down by the table that season.
+     */
+    static int survivalPlace(SaveGame game, League league, int n, int year) {
+        String pyramid = league != null ? com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league) : null;
+        if (pyramid == null) {
+            return n;
+        }
+        int level = com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, league);
+        com.rndmodgames.futtoboru.engine.season.PyramidSeason.Link link =
+                com.rndmodgames.futtoboru.engine.season.PyramidSeason.autoLink(pyramid, level, level + 1, year);
+        com.rndmodgames.futtoboru.engine.season.PyramidSeason.Mechanism down = link != null ? link.down("auto") : null;
+        int k = down != null && down.count() != null ? down.count() : 0;
+        return k > 0 && n - k >= 1 ? n - k : n;
     }
 
     static int target(SaveGame game, League league, int n, int base, int sizeRank) {

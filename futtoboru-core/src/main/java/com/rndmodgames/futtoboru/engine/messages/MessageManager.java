@@ -524,6 +524,15 @@ public class MessageManager {
      * Sent to each club when they join a league
      */
     public Message createLeagueWelcomeMessage(League league, Club club, LocalDateTime seasonStart, LocalDateTime seasonEnd) {
+        return createLeagueWelcomeMessage(league, club, seasonStart, seasonEnd, null, null);
+    }
+
+    /**
+     * ARG68-12: the welcome of a season that rolled over, once its fixtures exist: also the club's first fixture
+     * (opponent and day) when given.
+     */
+    public Message createLeagueWelcomeMessage(League league, Club club, LocalDateTime seasonStart, LocalDateTime seasonEnd,
+            Club firstOpponent, LocalDateTime firstFixtureDay) {
         if (league == null || club == null) {
             return null;
         }
@@ -551,6 +560,12 @@ public class MessageManager {
 
         content.append(LanguageModLoader.format("msg_league_welcome_dates", formatDate(seasonStart), formatDate(seasonEnd)));
         content.append("\n\n");
+
+        if (firstOpponent != null && firstFixtureDay != null) { // ARG68-12
+            content.append(LanguageModLoader.format("fix_arg68c_welcome_first", firstOpponent.getName(),
+                    formatDate(firstFixtureDay)));
+            content.append("\n\n");
+        }
 
         content.append(LanguageModLoader.getValue("msg_good_luck"));
         
@@ -839,7 +854,7 @@ public class MessageManager {
         }
 
         // Match type
-        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
+        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(getCurrentGame(), match)));
         content.append("\n\n");
         // ARGMD-05: the rivalry, the scorers with their minutes and one line of the paper's verdict
         String rivalry = reportGame != null
@@ -929,7 +944,7 @@ public class MessageManager {
         }
 
         // Match type
-        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
+        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(getCurrentGame(), match)));
         
         com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
@@ -1113,8 +1128,30 @@ public class MessageManager {
         return null;
     }
 
+    /** ARG68-14: true when a cup-typed match belongs to a competition the game lists among its leagues */
+    static boolean isLeagueStage(SaveGame game, com.rndmodgames.futtoboru.data.Match match) {
+        if (game == null || match == null || match.getCompetitionId() == null || game.getAllLeagues() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition c : game.getAllLeagues()) {
+            if (c != null && match.getCompetitionId().equals(c.getId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** "League Match", "Cup Match" or "Friendly" in the current language. */
     static String matchTypeName(com.rndmodgames.futtoboru.data.Match match) {
+        return matchTypeName(null, match);
+    }
+
+    /**
+     * ARG68-14: a stage the game forms between two levels (the Reclasificatorio) is kept as a cup match for the
+     * engine's gates, but its letters call it a stage match: a match of a competition the game lists among its
+     * leagues, not among its cups.
+     */
+    static String matchTypeName(SaveGame game, com.rndmodgames.futtoboru.data.Match match) {
         if (match.isTestMatch()) {
             return LanguageModLoader.getValue("test_match_name"); // LG-1892f
         }
@@ -1122,7 +1159,8 @@ public class MessageManager {
             if (match.getMatchType() == com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH) {
                 return LanguageModLoader.getValue("msg_match_type_league");
             } else if (match.getMatchType() == com.rndmodgames.futtoboru.data.Match.CUP_MATCH) {
-                return LanguageModLoader.getValue("msg_match_type_cup");
+                return LanguageModLoader.getValue(isLeagueStage(game, match) ? "fix_arg68c_match_type_stage"
+                        : "msg_match_type_cup");
             }
         }
         return LanguageModLoader.getValue("msg_match_type_friendly");

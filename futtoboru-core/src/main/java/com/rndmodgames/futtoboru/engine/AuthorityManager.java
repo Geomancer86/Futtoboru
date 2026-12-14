@@ -429,7 +429,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         boolean playersLeague = com.rndmodgames.futtoboru.engine.season.Leagues.isPlayersLeague(currentGame, league);
         
         // 1. Standings Summary
-        Message completionMessage = createLeagueCompletionMessage(league, standings, seasonName);
+        Message completionMessage = createLeagueCompletionMessage(league, standings, seasonName, edition);
         if (completionMessage != null && com.rndmodgames.futtoboru.engine.season.Leagues.isNewsFor(currentGame, league)) {
             if (!playersLeague) {
                 completionMessage.setPriority(MessagePriority.NORMAL);
@@ -716,7 +716,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /**
      * Create league completion summary message
      */
-    private Message createLeagueCompletionMessage(League league, List<Club> standings, String seasonName) {
+    private Message createLeagueCompletionMessage(League league, List<Club> standings, String seasonName,
+            CompetitionEdition edition) {
         Message message = new Message();
         message.setCategory(MessageCategory.LEAGUE);
         message.setMessageType("LEAGUE_COMPLETE");
@@ -728,13 +729,21 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 LetterTokens.league(league, league.getName()))).append("\n\n");
         content.append(LanguageModLoader.getValue("msg_final_standings")).append("\n");
 
-        for (int i = 0; i < Math.min(5, standings.size()); i++) {
+        // ARG68-15: a division in zones: each zone's winner, its stage places and the reader's own zone place
+        int endYear = edition != null && edition.getStartDate() != null ? edition.getStartDate().getYear()
+                : currentGame.getGameDate().getYear();
+        List<String> zoned = com.rndmodgames.futtoboru.engine.season.ZoneSummary.lines(currentGame, league, edition,
+                currentGame.getCurrentClub(), endYear);
+        for (String line : zoned) {
+            content.append(line).append("\n");
+        }
+        for (int i = 0; i < Math.min(5, standings.size()) && zoned.isEmpty(); i++) {
             Club c = standings.get(i);
             content.append(LanguageModLoader.format("msg_standings_row", i + 1, LetterTokens.club(c), c.getPoints()))
                    .append("\n");
         }
 
-        if (standings.size() > 5) {
+        if (standings.size() > 5 && zoned.isEmpty()) {
             content.append(LanguageModLoader.format("msg_standings_more", standings.size() - 5)).append("\n");
         }
 
@@ -3037,6 +3046,49 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         msg.setIsRead(false);
         msg.setIsDeleted(false);
         messageManager.deliverMessage(msg);
+        welcomeToNewSeason(messageManager, league, nextEdition, fixtures);
+    }
+
+    /**
+     * ARG68-12 (D31): the league welcome of a rolled-over season, once its fixtures exist, to the player's club when it
+     * plays in the league: format, zone, dates and its first fixture (the season opened by the data did the same).
+     */
+    private void welcomeToNewSeason(MessageManager messageManager, League league, CompetitionEdition edition,
+            List<com.rndmodgames.futtoboru.data.Match> fixtures) {
+        Club mine = currentGame.getCurrentClub();
+        if (mine == null || mine.getId() == null || league.getLeagueClubs() == null || fixtures == null
+                || fixtures.isEmpty() || !league.getLeagueClubs().contains(mine)) {
+            return;
+        }
+        LocalDateTime first = null;
+        LocalDateTime last = null;
+        com.rndmodgames.futtoboru.data.Match firstOwn = null;
+        for (com.rndmodgames.futtoboru.data.Match m : fixtures) {
+            LocalDateTime at = m == null ? null : m.getMatchDateTime();
+            if (at == null) {
+                continue;
+            }
+            first = first == null || at.isBefore(first) ? at : first;
+            last = last == null || at.isAfter(last) ? at : last;
+            boolean own = mine.getId().equals(m.getHomeClubId()) || mine.getId().equals(m.getAwayClubId());
+            if (own && (firstOwn == null || at.isBefore(firstOwn.getMatchDateTime()))) {
+                firstOwn = m;
+            }
+        }
+        if (first == null) {
+            return;
+        }
+        last = ScriptsManager.splitSeasonEnd(league, first, last);
+        Club opponent = null;
+        if (firstOwn != null) {
+            Long other = mine.getId().equals(firstOwn.getHomeClubId()) ? firstOwn.getAwayClubId() : firstOwn.getHomeClubId();
+            opponent = other != null ? currentGame.getClubById(other) : null;
+        }
+        Message welcome = messageManager.createLeagueWelcomeMessage(league, mine, first, last, opponent,
+                firstOwn != null ? firstOwn.getMatchDateTime() : null);
+        if (welcome != null) {
+            messageManager.deliverMessage(welcome);
+        }
     }
 
     private boolean needsNextCupStaging(Competition cup, LocalDateTime currentDate) {

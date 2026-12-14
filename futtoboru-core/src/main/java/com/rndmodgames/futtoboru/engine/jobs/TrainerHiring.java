@@ -101,15 +101,19 @@ public final class TrainerHiring {
     public static final String MSG_LEFT = "TRAINER_LEFT";
     /** TRN-02: the chance of notice after a poor season, for a weak man, for both (placeholders, D30). */
     // ARG67R-07: a third of the clubs gave notice each turn day (Nacional: 5 in 3 months); about one in eight now (placeholder, D30)
-    static final double POOR_SEASON_CHANCE = 0.15;
-    static final double WEAK_CHANCE = 0.08;
-    static final double POOR_AND_WEAK_CHANCE = 0.3;
+    // ARG68-17: a third of the clubs changed trainer in a year (100 notices a month at the turn); the chances are halved and a
+    // club changes its man at most once in TURNOVER_DAYS, whether by notice or by being poached (placeholders, D30)
+    static final double POOR_SEASON_CHANCE = 0.08;
+    static final double WEAK_CHANCE = 0.04;
+    static final double POOR_AND_WEAK_CHANCE = 0.15;
+    /** ARG68-17: days a club keeps the man it has before another notice or a poaching (placeholder, D30) */
+    public static final int TURNOVER_DAYS = 365;
     /** ARG67R-07: the most rival-trainer letters one week puts in the tray; the rest are named in the week's digest only */
     public static final int RIVAL_LETTERS_PER_WEEK = 2;
     /** TRN-02: a man of this many stars or fewer is weak in his committee's eyes (one or two, "a raw hand"). */
     static final int WEAK_STARS = 2;
     /** TRN-02: the chance an advert draws a capable man from a smaller club (placeholder, D30). */
-    static final double POACH_CHANCE = 0.35;
+    static final double POACH_CHANCE = 0.15; // ARG68-17: was 0.35, which chained
     /** TRN-02: the least skill of a man worth drawing from another club (a capable trainer, four stars). */
     static final int POACH_MIN_SKILL = 14;
     /** TRN-02: what he asks over his usual wage to leave his club (placeholder, D30). */
@@ -409,6 +413,7 @@ public final class TrainerHiring {
             if (s != null) {
                 step(game, club, s, today, root);
             } else if (club != mine && reviewed < REVIEWS_PER_DAY && isReviewDue(club, today.toLocalDate())
+                    && !changedRecently(game, club, today)
                     && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {
@@ -418,6 +423,24 @@ public final class TrainerHiring {
                 }
             }
         }
+    }
+
+    /**
+     * ARG68-17: true when the club's trainer post changed hands, or was put to a search that let a man go, within
+     * {@link #TURNOVER_DAYS} days before {@code today}: a committee that has just changed its man keeps the next one.
+     */
+    static boolean changedRecently(SaveGame game, Club club, LocalDateTime today) {
+        if (game == null || club == null || club.getId() == null || today == null) {
+            return false;
+        }
+        for (TrainerSearch t : game.getTrainerSearches()) {
+            if (t != null && club.getId().equals(t.getClub()) && (t.getPost() == null || Profession.TRAINER.equals(t.getPost()))
+                    && (t.getOutgoing() != null || t.getDismissedId() != null) && t.getOpened() != null
+                    && t.getOpened().isAfter(today.minusDays(TURNOVER_DAYS)) && !t.getOpened().isAfter(today)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** CUP65-12: the most notices the AI committees give in one day, whatever the calendar (placeholder, D30) */
@@ -577,7 +600,9 @@ public final class TrainerHiring {
             s.getAsks().add(askOf(club, man, s.getPost()));
         }
         ensureModestMan(game, club, s, post, today, root, stream);
-        Club from = Profession.TRAINER.equals(s.getPost()) ? poachTarget(game, club, s) : null; // TRN-02: trainers
+        // TRN-02: trainers; ARG68-17: a club searching because its man was poached does not poach in turn (no chain)
+        Club from = Profession.TRAINER.equals(s.getPost()) && !TrainerSearch.REASON_LEFT.equals(s.getReason())
+                ? poachTarget(game, club, s, today) : null;
         if (from != null && root.fork("trn:poach:" + keyOf(club) + ":" + today.toLocalDate()).nextDouble() < POACH_CHANCE) {
             Person man = StaffRoles.trainerOf(game, from);
             s.getApplicants().add(man.getId());
@@ -647,13 +672,17 @@ public final class TrainerHiring {
      * club's advert: the best such man (ties by id), or null.
      */
     static Club poachTarget(SaveGame game, Club club, TrainerSearch s) {
+        return poachTarget(game, club, s, null);
+    }
+
+    static Club poachTarget(SaveGame game, Club club, TrainerSearch s, LocalDateTime today) {
         BigDecimal band = Committee.bandWeekly(club);
         Club best = null;
         int bestSkill = -1;
         long bestId = Long.MAX_VALUE;
         for (Club other : ContractManager.uniqueClubs(game)) {
             if (other == club || other.getId() == null || Committee.bandWeekly(other).compareTo(band) >= 0
-                    || searchOf(game, other) != null) {
+                    || searchOf(game, other) != null || changedRecently(game, other, today)) { // ARG68-17
                 continue;
             }
             Person man = StaffRoles.trainerOf(game, other);

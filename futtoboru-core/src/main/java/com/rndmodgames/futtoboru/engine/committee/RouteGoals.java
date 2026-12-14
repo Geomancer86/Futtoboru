@@ -442,6 +442,15 @@ public final class RouteGoals {
      * top half of the table (placeholder, D30), the AI clubs the same as the player's (D31).
      */
     public static void stageOpened(SaveGame game, String stageId, int year, List<Long> clubs, LocalDateTime on) {
+        stageOpened(game, stageId, year, clubs, on, Math.max(1, clubs == null ? 1 : clubs.size() / 2));
+    }
+
+    /**
+     * ARG68-12: the same with the worst place the board accepts given by the stage's own rule (a Reclasificatorio's
+     * seats: a place among them keeps the club up or takes it up).
+     */
+    public static void stageOpened(SaveGame game, String stageId, int year, List<Long> clubs, LocalDateTime on,
+            int aimPlace) {
         if (game == null || stageId == null || clubs == null || on == null) {
             return;
         }
@@ -460,9 +469,21 @@ public final class RouteGoals {
             a.stage = stageId;
             a.year = year;
             a.size = clubs.size();
-            a.place = Math.max(1, clubs.size() / 2);
+            a.place = Math.max(1, Math.min(aimPlace, clubs.size()));
             c.setStageAim(a);
         }
+    }
+
+    /**
+     * ARG68-12: the verdict line of the club's judged stage aim ("... disappointed, 8th of 10"), or "" when the club
+     * holds no judged aim for that stage and year.
+     */
+    public static String stageVerdictLine(Club club, String stageId, int year) {
+        StageAimState a = club != null && club.getCommittee() != null ? club.getCommittee().getStageAim() : null;
+        if (a == null || a.result == null || a.year != year || !a.stage.equals(stageId)) {
+            return "";
+        }
+        return LanguageModLoader.format("fix_arg68c_stage_verdict", a.place, a.size, stageResultText(a));
     }
 
     /**
