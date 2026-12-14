@@ -96,4 +96,21 @@ class FixNat66BTests extends BaseTest {
         String b = NationalMatchDay.dated("Paper: England v West Germany", LocalDate.of(1966, 7, 30));
         assertTrue(!a.equals(b), a + " / " + b);
     }
+
+    @Test
+    void theSquadLetterNamesTheFirstManWithoutALeakedLinkMark() {
+        com.rndmodgames.futtoboru.data.Person person = new com.rndmodgames.futtoboru.data.Person();
+        person.setName("Ian");
+        person.setLastname("St John");
+        com.rndmodgames.futtoboru.data.Player man = new com.rndmodgames.futtoboru.data.Player();
+        man.setId(861570L);
+        man.setPerson(person);
+        com.rndmodgames.futtoboru.data.Club club = new com.rndmodgames.futtoboru.data.Club();
+        club.setId(7L);
+        club.setName("Liverpool");
+        CallUps.Fixture f = new CallUps.Fixture("t-2", LocalDate.of(1966, 4, 2), "scotland", "england", "Hampden Park", HC);
+        Message m = CallUps.squadLetter(f, "scotland", List.of(new CallUps.Pick(man, club, f, "scotland")), CallUps::countryName);
+        assertTrue(m.getPlainTextMessage().contains("\nIan St John (Liverpool)"), m.getPlainTextMessage());
+        assertTrue(!m.getPlainTextMessage().contains("P:861570"), m.getPlainTextMessage());
+    }
 }
