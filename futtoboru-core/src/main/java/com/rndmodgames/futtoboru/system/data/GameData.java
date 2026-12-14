@@ -865,8 +865,8 @@ public class GameData {
                 "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ASM-03 (D89): a bloc rule (a club falls in the bloc when every row of that bloc holds) or a non-voting stakeholder
         spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
-                "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "disposition", "num", "word", "str", "body", "str", "country", "ref:country", "from", "int!", "to", "int",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ASM-15 (D89): the advisors' portfolios, alignment cells, skill range and budget (placeholder numbers, D30)
         spec("advisor_rule", "id", "str!", "type", "str!", "key", "str!", "law", "str", "ethic", "str", "wage", "num",
                 "factor", "num", "lo", "int", "hi", "int", "from", "int!", "to", "int", "confidence",
@@ -3660,8 +3660,12 @@ public class GameData {
                 if (!v.has("disposition")) {
                     report.error(where, "a stakeholder row needs a disposition");
                 }
-            } else {
-                report.error(where, "type is bloc or stakeholder");
+            } else if ("needword".equals(v.getString("type", ""))) { // FIX-POL88: a dated word (language key) for a need
+                if (!v.has("word")) {
+                    report.error(where, "a needword row needs a word");
+                }
+            } else if (!"question".equals(v.getString("type", "")) && !"outside".equals(v.getString("type", ""))) {
+                report.error(where, "type is bloc, stakeholder, needword, question or outside");
             }
             return;
         case "vice_tuning":

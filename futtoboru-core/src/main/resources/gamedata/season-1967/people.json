@@ -1470,6 +1470,18 @@
     "notes": "RB3-ARG67SQR: printed \"Alfredo Domingo TRIMARCHI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club platense, printed pages 37, 39, 41, 43, 58, 60 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Alfredo Trimarchi\" in other line-ups of the club (one man, alfredo-trimarchi-platense-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder alfredo-domingo-trimarchi-platense-1967."
   },
   {
+    "id": "alfredo-escuti-1920",
+    "firstName": "Alfredo",
+    "lastName": "Escuti",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "President of the comision directiva of club-atletico-belgrano in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano ('Alfredo Escuti', 1965 to 1967); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Interior Nacional entrant 1968+. Previous row printed \"Salvador Martínez (1924-1965)\" as is."
+  },
+  {
     "id": "alfredo-ferreira-1942",
     "firstName": "Alfredo",
     "lastName": "Ferreira",
@@ -2390,6 +2402,18 @@
     "notes": "RB3-ARG67SQR: printed \"Ángel Clemente ROJAS\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 14, 16, 19, 20, 22, 24 ...; 16 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder angel-clemente-rojas-boca-juniors-1967."
   },
   {
+    "id": "angel-colacino-1912",
+    "firstName": "Ángel",
+    "lastName": "Colacino",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "President of the comision directiva of san-lorenzo-de-almagro in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro ('Ángel Colacino', 1966 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1913: placeholder (D30)."
+  },
+  {
     "id": "angel-cueto-1945",
     "firstName": "Ángel",
     "lastName": "Cueto",
@@ -2413,19 +2437,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated president of the comision directiva of lujan-sport-club-mendoza 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "angel-de-zorzi-1922",
-    "firstName": "Ángel",
-    "lastName": "de Zorzi",
-    "born": "1922",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of san-lorenzo-de-almagro 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -2517,6 +2528,18 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for pirana-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
+  },
+  {
+    "id": "angel-guillermo-alegre-1920",
+    "firstName": "Ángel Guillermo",
+    "lastName": "Alegre",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "President of the comision directiva of club-atletico-central-cordoba-santiago-del-estero in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero) ('Ángel Guillermo Alegre', 1963 to 1971); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Also printed 1974-1976."
   },
   {
     "id": "angel-horacio-paz-ferro-carril-oeste-1967",
@@ -3471,6 +3494,18 @@
     "notes": "RB3-ARG67SQR: printed \"Antonio Ubaldo RATTIN\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 4, 19, 20, 22, 28, 30 ...; 20 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-ubaldo-rattin-boca-juniors-1967."
   },
   {
+    "id": "antonio-vazquez-1920",
+    "firstName": "Antonio",
+    "lastName": "Vázquez",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ],
+    "notes": "President of the comision directiva of quilmes-cricket-club in 1967 as printed by https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club ('Antonio Vázquez', 1967 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
     "id": "antonio-zingoni-1942",
     "firstName": "Antonio",
     "lastName": "Zingoni",
@@ -3520,19 +3555,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated president of the comision directiva of juventud-unida-san-miguel-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "aristobulo-rodriguez-1914",
-    "firstName": "Aristóbulo",
-    "lastName": "Rodríguez",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of deportivo-espanol-buenos-aires 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -4049,19 +4071,6 @@
     "notes": "Generated filler for la-paternal-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
   },
   {
-    "id": "bartolome-pelegrina-1918",
-    "firstName": "Bartolomé",
-    "lastName": "Pelegrina",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-union-santa-fe 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "benicio-arias-1941",
     "firstName": "Benicio",
     "lastName": "Arias",
@@ -4086,19 +4095,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for 9-de-julio-merlo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "benicio-laferrara-1914",
-    "firstName": "Benicio",
-    "lastName": "Laferrara",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-lanus 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "benicio-pellegrini-1946",
@@ -5285,6 +5281,18 @@
     "notes": "Generated filler for juventud-unida-san-miguel-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
   },
   {
+    "id": "carlos-radrizzani-1900",
+    "firstName": "Carlos",
+    "lastName": "Radrizzani",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
+    ],
+    "notes": "President of the comision directiva of club-atletico-independiente in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente ('Carlos Radrizzani', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1901: placeholder (D30)."
+  },
+  {
     "id": "carlos-rafael-caballero-velez-sarsfield-1967",
     "firstName": "Carlos Rafael",
     "lastName": "Caballero",
@@ -5626,19 +5634,6 @@
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "carmelo-cabillon-1916",
-    "firstName": "Carmelo",
-    "lastName": "Cabillón",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of boca-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "carmelo-etchegaray-1939",
     "firstName": "Carmelo",
     "lastName": "Etchegaray",
@@ -5800,19 +5795,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99"
     ],
     "notes": "RB3-ARG67SQR: printed \"Claudio Miguel Enriori\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club banfield-athletic-club, printed pages 17, 19, 23, 25, 27, 29 ...; 11 bench GK (A.S.); 3 substitute; 6 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Claudio Enriori\" in other line-ups of the club (one man, claudio-enriori-banfield-athletic-club-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder claudio-miguel-enriori-banfield-athletic-club-1967."
-  },
-  {
-    "id": "claudio-tossoni-1912",
-    "firstName": "Claudio",
-    "lastName": "Tossoni",
-    "born": "1912",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of banfield-athletic-club 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "claudio-villano-1941",
@@ -6469,6 +6451,18 @@
     "notes": "Generated filler for porteno-ac-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
   },
   {
+    "id": "domingo-deker-1902",
+    "firstName": "Domingo",
+    "lastName": "Deker",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+    ],
+    "notes": "President of the comision directiva of argentinos-juniors in 1967 as printed by https://en.wikipedia.org/wiki/Argentinos_Juniors ('Domingo Deker', 1966 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1903: placeholder (D30)."
+  },
+  {
     "id": "domingo-gimenez-1939",
     "firstName": "Domingo",
     "lastName": "Giménez",
@@ -6492,6 +6486,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6"
     ],
     "notes": "RB3-ARG67SQR: printed \"Domingo Héctor LEJONA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 6, 8, 10, 12, 14, 16 ...; 18 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder domingo-hector-lejona-velez-sarsfield-1967."
+  },
+  {
+    "id": "domingo-lucente-1921",
+    "firstName": "Domingo",
+    "lastName": "Lucente",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys"
+    ],
+    "notes": "President of the comision directiva of newells-old-boys in 1967 as printed by https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys ('Domingo Lucente', 1965 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1922: placeholder (D30). Source note: Previous row: Julio Cabanellas 1963-1965 (1965 boundary open, PR01C)."
   },
   {
     "id": "domingo-marchesi-1939",
@@ -7909,6 +7915,18 @@
     "generated": true
   },
   {
+    "id": "enrique-nader-1909",
+    "firstName": "Enrique",
+    "lastName": "Nader",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+    ],
+    "notes": "President of the comision directiva of chacarita-juniors in 1967 as printed by https://en.wikipedia.org/wiki/Chacarita_Juniors ('Enrique Nader', 1967 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
     "id": "enrique-nieva-1939",
     "firstName": "Enrique",
     "lastName": "Nieva",
@@ -8563,19 +8581,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for general-san-martin-avellaneda-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "eusebio-de-la-mata-1916",
-    "firstName": "Eusebio",
-    "lastName": "de la Mata",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of rosario-central 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "evaristo-bello-1917",
@@ -13736,19 +13741,6 @@
     "notes": "Generated filler for club-atletico-belgrano 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "jose-deambrossi-1912",
-    "firstName": "José",
-    "lastName": "Deambrossi",
-    "born": "1912",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of chacarita-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jose-demetrio-solorzano-velez-sarsfield-1967",
     "firstName": "José Demetrio",
     "lastName": "Solorzano",
@@ -14663,6 +14655,18 @@
     "notes": "Generated filler for andes-talleres-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "jose-rodriguez-vazquez-1921",
+    "firstName": "José",
+    "lastName": "Rodríguez Vázquez",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina)"
+    ],
+    "notes": "President of the comision directiva of deportivo-espanol-buenos-aires in 1967 as printed by https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina) ('José Rodríguez Vázquez', 1966 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
     "id": "jose-santoro-1941",
     "firstName": "José",
     "lastName": "Santoro",
@@ -14750,19 +14754,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for 9-de-julio-merlo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "jose-varallo-1917",
-    "firstName": "José",
-    "lastName": "Varallo",
-    "born": "1917",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of colon-santa-fe 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "jose-veira-1945",
@@ -15745,19 +15736,6 @@
     "notes": "RB3-ARG67SQR: printed \"Juan de la Cruz KAIRUZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-atlanta, printed pages 10, 12, 15, 16, 18, 20 ...; 37 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-de-la-cruz-kairuz-club-atletico-atlanta-1967."
   },
   {
-    "id": "juan-diaz-1906",
-    "firstName": "Juan",
-    "lastName": "Díaz",
-    "born": "1906",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of ferro-carril-oeste 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "juan-diaz-sportivo-guzman-1965-1967",
     "firstName": "Juan",
     "lastName": "Diaz",
@@ -16494,19 +16472,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for general-san-martin-avellaneda-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "juan-peucelle-1907",
-    "firstName": "Juan",
-    "lastName": "Peucelle",
-    "born": "1907",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of quilmes-cricket-club 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "juan-pianetti-1941",
@@ -18330,19 +18295,6 @@
     "notes": "RB3-ARG67SQR: printed \"Luis José FORTUNATO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-tigre, printed pages 77, 78, 79, 80, 81, 82 ...; 18 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luis-jose-fortunato-club-atletico-tigre-1967."
   },
   {
-    "id": "luis-laferrara-1912",
-    "firstName": "Luis",
-    "lastName": "Laferrara",
-    "born": "1912",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of argentinos-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "luis-leonardo-recupero-velez-sarsfield-1967",
     "firstName": "Luis Leonardo",
     "lastName": "Recupero",
@@ -18771,19 +18723,6 @@
     "notes": "Generated filler for defensores-de-almagro-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "luis-soriva-1925",
-    "firstName": "Luis",
-    "lastName": "Soriva",
-    "born": "1925",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of newells-old-boys 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "luis-stanich-1941",
     "firstName": "Luis",
     "lastName": "Stanich",
@@ -18871,6 +18810,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=7"
     ],
     "notes": "RB3-ARG67SQR: printed \"Luque\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club rosario-central, printed pages 7; 1 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luque-rosario-central-1967."
+  },
+  {
+    "id": "manuel-a-felices-1917",
+    "firstName": "Manuel A.",
+    "lastName": "Felices",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "President of the comision directiva of instituto-atletico-central-cordoba in 1967 as printed by https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba ('Manuel A. Felices', 1965-12-23 to 1969-06-19); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1918: placeholder (D30)."
   },
   {
     "id": "manuel-chiesa-1909",
@@ -19024,6 +18975,18 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-tucuman 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "marcelo-casabianca-1913",
+    "firstName": "Marcelo",
+    "lastName": "Casabianca",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n"
+    ],
+    "notes": "President of the comision directiva of club-atletico-union-santa-fe in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n ('Marcelo Casabianca', 1964 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1914: placeholder (D30)."
   },
   {
     "id": "marcelo-dufour-1943",
@@ -19712,19 +19675,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for talleres-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "mario-sastre-1921",
-    "firstName": "Mario",
-    "lastName": "Sastre",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-atlanta 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "mario-silva-1941",
@@ -22057,19 +22007,6 @@
     "notes": "RB3-ARG67SQR: printed \"Nicolás FRAU\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club sportivo-guzman-1965, printed pages 101, 102, 103, 104, 105, 106 ...; 11 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder nicolas-frau-sportivo-guzman-1965-1967."
   },
   {
-    "id": "nicolas-gimenez-1901",
-    "firstName": "Nicolas",
-    "lastName": "Giménez",
-    "born": "1901",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-independiente 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "nicolas-horster-1939",
     "firstName": "Nicolás",
     "lastName": "Horster",
@@ -22996,19 +22933,6 @@
     "notes": "Generated filler for club-atletico-belgrano 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "oscar-cabillon-1913",
-    "firstName": "Oscar",
-    "lastName": "Cabillón",
-    "born": "1913",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of river-plate-buenos-aires 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "oscar-casas-1942",
     "firstName": "Oscar",
     "lastName": "Casas",
@@ -23442,19 +23366,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for deportivo-paraguayo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "oscar-ogando-1920",
-    "firstName": "Óscar",
-    "lastName": "Ogando",
-    "born": "1920",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-huracan 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "oscar-orlando-pallares-club-atletico-los-andes-1967",
@@ -26234,19 +26145,6 @@
     "notes": "Generated filler for club-atletico-sarmiento-junin 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
   },
   {
-    "id": "raul-tossoni-1913",
-    "firstName": "Raúl",
-    "lastName": "Tossoni",
-    "born": "1913",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of velez-sarsfield 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "raul-traverso-1940",
     "firstName": "Raúl",
     "lastName": "Traverso",
@@ -27676,6 +27574,18 @@
     "notes": "RB3-ARG67SQR: printed \"Roberto Leandro AVALOS\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-lanus, printed pages 4, 6, 8, 11, 12, 14 ...; 28 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Roberto Avalos\" in other line-ups of the club (one man, roberto-avalos-club-atletico-lanus-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-leandro-avalos-club-atletico-lanus-1967."
   },
   {
+    "id": "roberto-llauro-1920",
+    "firstName": "Roberto",
+    "lastName": "Llauró",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
+    ],
+    "notes": "President of the comision directiva of river-plate-buenos-aires in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate ('Roberto Llauró', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
     "id": "roberto-loose-1942",
     "firstName": "Roberto",
     "lastName": "Loose",
@@ -28596,6 +28506,18 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for villa-dalmine 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
+  },
+  {
+    "id": "rodolfo-berardo-1923",
+    "firstName": "Rodolfo",
+    "lastName": "Berardo",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "President of the comision directiva of talleres-cordoba in 1967 as printed by https://en.wikipedia.org/wiki/Talleres_de_Córdoba ('Rodolfo Berardo', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1924: placeholder (D30)."
   },
   {
     "id": "rodolfo-carballo-racing-cordoba-1965-1967",
@@ -30282,19 +30204,6 @@
     "generated": true
   },
   {
-    "id": "sabino-torres-1917",
-    "firstName": "Sabino",
-    "lastName": "Torres",
-    "born": "1917",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of gimnasia-y-esgrima-la-plata 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "salvador-erasmo-scoppa-newells-old-boys-1967",
     "firstName": "Salvador Erasmo",
     "lastName": "Scoppa",
@@ -30544,19 +30453,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated director tecnico of club-el-porvenir 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "santiago-rial-1921",
-    "firstName": "Santiago",
-    "lastName": "Rial",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of estudiantes-la-plata 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -31300,19 +31196,6 @@
     "notes": "Generated filler for penarol-san-juan-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "tomas-belloni-1919",
-    "firstName": "Tomás",
-    "lastName": "Belloni",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of racing-club-avellaneda 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "tomas-dopacio-1939",
     "firstName": "Tomás",
     "lastName": "Dopacio",
@@ -31491,6 +31374,18 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for villa-dalmine 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
+  },
+  {
+    "id": "valentin-suarez-1905",
+    "firstName": "Valentín",
+    "lastName": "Suárez",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "President of the comision directiva of banfield-athletic-club in 1967 as printed by https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield ('Valentín Suárez', 1966 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1906: placeholder (D30)."
   },
   {
     "id": "vicente-acosta-1914",
@@ -31723,19 +31618,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for 9-de-julio-merlo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "victor-cabillon-1913",
-    "firstName": "Víctor",
-    "lastName": "Cabillón",
-    "born": "1913",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of platense 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "victor-etchegaray-1943",

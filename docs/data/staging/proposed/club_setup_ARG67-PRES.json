@@ -1,0 +1,342 @@
+[
+  {
+    "club": "argentinos-juniors",
+    "president": "domingo-deker-1902",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1966",
+      "to": "1970",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "banfield-athletic-club",
+    "president": "valentin-suarez-1905",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1966",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "boca-juniors",
+    "president": "alberto-j-armando-1899",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1980",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Boca_Juniors"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "chacarita-juniors",
+    "president": "enrique-nader-1909",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1967",
+      "to": "1970",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "president": "leon-kolbowski-1900",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1968",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "president": "alfredo-escuti-1920",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1967",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-central-cordoba-santiago-del-estero",
+    "president": "angel-guillermo-alegre-1920",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1971",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-huracan",
+    "president": "carmelo-jose-marotta-1914",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
+      "sources": [
+        "https://primeradivision.com.ar/club-atletico-huracan/"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-independiente",
+    "president": "carlos-radrizzani-1900",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1967",
+      "to": "1968",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-lanus",
+    "president": "antonio-rotili-1920",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lan%C3%BAs"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "president": "marcelo-casabianca-1913",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1969",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "colon-santa-fe",
+    "president": "italo-pedro-gimenez-1903",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1970",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "deportivo-espanol-buenos-aires",
+    "president": "jose-rodriguez-vazquez-1921",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1966",
+      "to": "1970",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina)"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "president": "mariano-mangano-1900",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1970",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata",
+        "https://es.wikipedia.org/wiki/Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "president": "santiago-leyden-1920",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1993",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "president": "laureano-duran-1914",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1957",
+      "to": "1967",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "president": "manuel-a-felices-1917",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1965-12-23",
+      "to": "1969-06-19",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+      ],
+      "confidence": "unverified"
+    }
+  },
+  {
+    "club": "newells-old-boys",
+    "president": "domingo-lucente-1921",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1968",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "platense",
+    "president": "luis-julio-brennan-1909",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1967",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Platense"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "president": "antonio-vazquez-1920",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1967",
+      "to": "1969",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "president": "santiago-saccol-1899",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "president": "roberto-llauro-1920",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1967",
+      "to": "1968",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "rosario-central",
+    "president": "adolfo-boerio-1915",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1968",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Rosario_Central",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rosario_Central"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "president": "angel-colacino-1912",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1966",
+      "to": "1969",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source"
+    }
+  },
+  {
+    "club": "talleres-cordoba",
+    "president": "rodolfo-berardo-1923",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1967",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+      ],
+      "confidence": "unverified"
+    }
+  },
+  {
+    "club": "velez-sarsfield",
+    "president": "jose-amalfitani-1909",
+    "presidentSource": {
+      "kind": "sourced",
+      "from": "1941",
+      "to": "1969",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield"
+      ],
+      "confidence": "single-source"
+    }
+  }
+]

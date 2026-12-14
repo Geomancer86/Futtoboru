@@ -84,4 +84,29 @@ class Argentina1967PackLoadTests {
         assertEquals(173, data.records("squad", "1965").size()); // ARG67-17: 123 + the 43 Regional entrants; ARG67-27: + 7
         assertEquals(5, data.records("squad", "1893").size());
     }
+
+    /** ARG67-PRES-A (D85, D89): the printed presidents of the 1967 season are real, sourced men, never generated (so never
+     *  tied to corruption: only a generated office holder is tempted); 26 clubs have one, the rest keep a generated man. */
+    @Test
+    void theSourcedPresidentsOfBocaRiverAndRacingAreRealMenAndNotTemptable() {
+        GameData data = GameData.loadDefault();
+        assertFalse(data.getReport().hasErrors(), data.getReport().errorsText());
+        java.util.Map<String, DataRecord> byClub = new java.util.HashMap<>();
+        int sourced = 0;
+        for (DataRecord sq : data.records("squad", SEASON)) {
+            byClub.put(sq.str("club"), sq);
+            DataRecord man = data.get("person", sq.str("president"));
+            sourced += man.bool("generated", false) ? 0 : 1;
+        }
+        assertEquals(26, sourced, "26 sourced presidents (RP-PR67, RB3-ARG-CLUBGOV), 158 generated");
+        String[][] want = { { "boca-juniors", "Armando" }, { "river-plate-buenos-aires", "Llaur" },
+                { "racing-club-avellaneda", "Saccol" } };
+        for (String[] w : want) {
+            DataRecord man = data.get("person", byClub.get(w[0]).str("president"));
+            assertTrue(man.str("lastName").startsWith(w[1]), w[0] + " president is " + man.str("lastName"));
+            assertFalse(man.bool("generated", false), w[0] + ": a sourced man is never offered a corrupt option");
+            assertFalse(man.str("id").contains("cabillon"), "not the generated placeholder");
+            assertTrue(man.strs("sources").size() > 0, "a source per man");
+        }
+    }
 }

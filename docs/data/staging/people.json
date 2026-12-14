@@ -977143,5 +977143,341 @@
     ],
     "notes": "Generated director tecnico of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "domingo-deker-1903",
+    "firstName": "Domingo",
+    "lastName": "Deker",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+    ],
+    "notes": "President of the comision directiva of argentinos-juniors in 1967 as printed by https://en.wikipedia.org/wiki/Argentinos_Juniors ('Domingo Deker', 1966 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1903: placeholder (D30)."
+  },
+  {
+    "id": "valentin-suarez-1906",
+    "firstName": "Valentín",
+    "lastName": "Suárez",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "President of the comision directiva of banfield-athletic-club in 1967 as printed by https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield ('Valentín Suárez', 1966 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1906: placeholder (D30)."
+  },
+  {
+    "id": "enrique-nader-1910",
+    "firstName": "Enrique",
+    "lastName": "Nader",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+    ],
+    "notes": "President of the comision directiva of chacarita-juniors in 1967 as printed by https://en.wikipedia.org/wiki/Chacarita_Juniors ('Enrique Nader', 1967 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "alfredo-escuti-1921",
+    "firstName": "Alfredo",
+    "lastName": "Escuti",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "President of the comision directiva of club-atletico-belgrano in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano ('Alfredo Escuti', 1965 to 1967); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Interior Nacional entrant 1968+. Previous row printed \"Salvador Martínez (1924-1965)\" as is."
+  },
+  {
+    "id": "angel-guillermo-alegre-1921",
+    "firstName": "Ángel Guillermo",
+    "lastName": "Alegre",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "President of the comision directiva of club-atletico-central-cordoba-santiago-del-estero in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero) ('Ángel Guillermo Alegre', 1963 to 1971); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Also printed 1974-1976."
+  },
+  {
+    "id": "carlos-radrizzani-1901",
+    "firstName": "Carlos",
+    "lastName": "Radrizzani",
+    "born": "1901",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
+    ],
+    "notes": "President of the comision directiva of club-atletico-independiente in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente ('Carlos Radrizzani', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1901: placeholder (D30)."
+  },
+  {
+    "id": "marcelo-casabianca-1914",
+    "firstName": "Marcelo",
+    "lastName": "Casabianca",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n"
+    ],
+    "notes": "President of the comision directiva of club-atletico-union-santa-fe in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n ('Marcelo Casabianca', 1964 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "jose-rodriguez-vazquez-1922",
+    "firstName": "José",
+    "lastName": "Rodríguez Vázquez",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina)"
+    ],
+    "notes": "President of the comision directiva of deportivo-espanol-buenos-aires in 1967 as printed by https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina) ('José Rodríguez Vázquez', 1966 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "manuel-a-felices-1918",
+    "firstName": "Manuel A.",
+    "lastName": "Felices",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "President of the comision directiva of instituto-atletico-central-cordoba in 1967 as printed by https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba ('Manuel A. Felices', 1965-12-23 to 1969-06-19); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1918: placeholder (D30)."
+  },
+  {
+    "id": "domingo-lucente-1922",
+    "firstName": "Domingo",
+    "lastName": "Lucente",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys"
+    ],
+    "notes": "President of the comision directiva of newells-old-boys in 1967 as printed by https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys ('Domingo Lucente', 1965 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1922: placeholder (D30). Source note: Previous row: Julio Cabanellas 1963-1965 (1965 boundary open, PR01C)."
+  },
+  {
+    "id": "antonio-vazquez-1921",
+    "firstName": "Antonio",
+    "lastName": "Vázquez",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ],
+    "notes": "President of the comision directiva of quilmes-cricket-club in 1967 as printed by https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club ('Antonio Vázquez', 1967 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "roberto-llauro-1921",
+    "firstName": "Roberto",
+    "lastName": "Llauró",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
+    ],
+    "notes": "President of the comision directiva of river-plate-buenos-aires in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate ('Roberto Llauró', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "angel-colacino-1913",
+    "firstName": "Ángel",
+    "lastName": "Colacino",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "President of the comision directiva of san-lorenzo-de-almagro in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro ('Ángel Colacino', 1966 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1913: placeholder (D30)."
+  },
+  {
+    "id": "rodolfo-berardo-1924",
+    "firstName": "Rodolfo",
+    "lastName": "Berardo",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "President of the comision directiva of talleres-cordoba in 1967 as printed by https://en.wikipedia.org/wiki/Talleres_de_Córdoba ('Rodolfo Berardo', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "domingo-deker-1902",
+    "firstName": "Domingo",
+    "lastName": "Deker",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+    ],
+    "notes": "President of the comision directiva of argentinos-juniors in 1967 as printed by https://en.wikipedia.org/wiki/Argentinos_Juniors ('Domingo Deker', 1966 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1903: placeholder (D30)."
+  },
+  {
+    "id": "valentin-suarez-1905",
+    "firstName": "Valentín",
+    "lastName": "Suárez",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "President of the comision directiva of banfield-athletic-club in 1967 as printed by https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield ('Valentín Suárez', 1966 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1906: placeholder (D30)."
+  },
+  {
+    "id": "enrique-nader-1909",
+    "firstName": "Enrique",
+    "lastName": "Nader",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+    ],
+    "notes": "President of the comision directiva of chacarita-juniors in 1967 as printed by https://en.wikipedia.org/wiki/Chacarita_Juniors ('Enrique Nader', 1967 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "alfredo-escuti-1920",
+    "firstName": "Alfredo",
+    "lastName": "Escuti",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "President of the comision directiva of club-atletico-belgrano in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano ('Alfredo Escuti', 1965 to 1967); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Interior Nacional entrant 1968+. Previous row printed \"Salvador Martínez (1924-1965)\" as is."
+  },
+  {
+    "id": "angel-guillermo-alegre-1920",
+    "firstName": "Ángel Guillermo",
+    "lastName": "Alegre",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "President of the comision directiva of club-atletico-central-cordoba-santiago-del-estero in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero) ('Ángel Guillermo Alegre', 1963 to 1971); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Also printed 1974-1976."
+  },
+  {
+    "id": "carlos-radrizzani-1900",
+    "firstName": "Carlos",
+    "lastName": "Radrizzani",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente"
+    ],
+    "notes": "President of the comision directiva of club-atletico-independiente in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_Independiente ('Carlos Radrizzani', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1901: placeholder (D30)."
+  },
+  {
+    "id": "marcelo-casabianca-1913",
+    "firstName": "Marcelo",
+    "lastName": "Casabianca",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n"
+    ],
+    "notes": "President of the comision directiva of club-atletico-union-santa-fe in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n ('Marcelo Casabianca', 1964 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "jose-rodriguez-vazquez-1921",
+    "firstName": "José",
+    "lastName": "Rodríguez Vázquez",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina)"
+    ],
+    "notes": "President of the comision directiva of deportivo-espanol-buenos-aires in 1967 as printed by https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Argentina) ('José Rodríguez Vázquez', 1966 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "manuel-a-felices-1917",
+    "firstName": "Manuel A.",
+    "lastName": "Felices",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba"
+    ],
+    "notes": "President of the comision directiva of instituto-atletico-central-cordoba in 1967 as printed by https://es.wikipedia.org/wiki/Instituto_Atlético_Central_Córdoba ('Manuel A. Felices', 1965-12-23 to 1969-06-19); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1918: placeholder (D30)."
+  },
+  {
+    "id": "domingo-lucente-1921",
+    "firstName": "Domingo",
+    "lastName": "Lucente",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys"
+    ],
+    "notes": "President of the comision directiva of newells-old-boys in 1967 as printed by https://es.wikipedia.org/wiki/Presidentes_del_Club_Atl%C3%A9tico_Newell's_Old_Boys ('Domingo Lucente', 1965 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1922: placeholder (D30). Source note: Previous row: Julio Cabanellas 1963-1965 (1965 boundary open, PR01C)."
+  },
+  {
+    "id": "antonio-vazquez-1920",
+    "firstName": "Antonio",
+    "lastName": "Vázquez",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ],
+    "notes": "President of the comision directiva of quilmes-cricket-club in 1967 as printed by https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club ('Antonio Vázquez', 1967 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "roberto-llauro-1920",
+    "firstName": "Roberto",
+    "lastName": "Llauró",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate"
+    ],
+    "notes": "President of the comision directiva of river-plate-buenos-aires in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_River_Plate ('Roberto Llauró', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "angel-colacino-1912",
+    "firstName": "Ángel",
+    "lastName": "Colacino",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "President of the comision directiva of san-lorenzo-de-almagro in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro ('Ángel Colacino', 1966 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1913: placeholder (D30)."
+  },
+  {
+    "id": "rodolfo-berardo-1923",
+    "firstName": "Rodolfo",
+    "lastName": "Berardo",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
+    ],
+    "notes": "President of the comision directiva of talleres-cordoba in 1967 as printed by https://en.wikipedia.org/wiki/Talleres_de_Córdoba ('Rodolfo Berardo', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1924: placeholder (D30)."
   }
 ]
