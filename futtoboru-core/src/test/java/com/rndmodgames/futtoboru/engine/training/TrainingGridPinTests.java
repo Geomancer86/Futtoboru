@@ -56,6 +56,20 @@ class TrainingGridPinTests extends BaseTest {
         application.setSeed(1888L);
         SaveGame game = NewGameFixture.newGame(application);
         hardAfternoons(hardAfternoons, aiIndividual); // after the new game, which resets what was installed
+        // FIX-R88 (R88-04): a cup week is only a week with a tie in it, so every club gets two ties in the 70 days
+        long tieId = 9_000_000L;
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            for (int days : new int[] { 10, 40 }) {
+                com.rndmodgames.futtoboru.data.Match tie = new com.rndmodgames.futtoboru.data.Match();
+                tie.setId(tieId++);
+                tie.setMatchType(com.rndmodgames.futtoboru.data.Match.CUP_MATCH);
+                tie.setHomeClubId(club.getId());
+                tie.setAwayClubId(club.getId() + 1_000_000L);
+                tie.setMatchDateTime(game.getGameDate().plusDays(days));
+                tie.setIsPlayed(false);
+                club.getScheduledMatches().add(tie);
+            }
+        }
         TrainingGrids.legacy = legacy;
         IndividualTraining.off = individualOff;
         try {

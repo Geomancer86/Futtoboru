@@ -192,8 +192,8 @@ class GroundHistoryTests extends BaseTest {
         assertTrue(dates.contains("is before the works or record gate"), dates);
 
         String missing = errors(shippedWithGrounds(t -> t.replace(DEEPDALE, DEEPDALE
-                + " \"closed\": {\"date\": \"1940\", \"successor\": \"wembley\", \"confidence\": \"placeholder\"},")));
-        assertTrue(missing.contains("unknown ground `wembley`"), missing);
+                + " \"closed\": {\"date\": \"1940\", \"successor\": \"no-such-ground\", \"confidence\": \"placeholder\"},")));
+        assertTrue(missing.contains("unknown ground `no-such-ground`"), missing);
 
         String self = errors(shippedWithGrounds(t -> t.replace(DEEPDALE, DEEPDALE
                 + " \"closed\": {\"date\": \"1940\", \"successor\": \"deepdale\", \"confidence\": \"placeholder\"},")));

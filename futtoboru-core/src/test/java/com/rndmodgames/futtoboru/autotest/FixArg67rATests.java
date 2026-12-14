@@ -87,7 +87,7 @@ class FixArg67rATests extends BaseTest {
         LocalDateTime seasonStart = LocalDateTime.of(1967, 1, 1, 4, 0);
         String opening = StartDate.OPENING.why(seasonStart, "argentina");
         String desk = StartDate.APRIL.why(seasonStart, "argentina");
-        assertTrue(opening.contains("1967") && opening.contains("3"), opening);
+        assertTrue(opening.contains("1967") && opening.contains("Mar 5"), opening); // NAC67-08: the first League day is Sunday 5 March, the Metropolitano's first round after the printed 3 March
         assertFalse(opening.contains("Saturday"), opening);
         assertFalse(opening.contains("{"), opening);
         assertFalse(desk.contains("April"), "a calendar-year season does not start in April: " + desk);
@@ -114,8 +114,9 @@ class FixArg67rATests extends BaseTest {
     void aLeagueOpensOnItsSourcedDayAndPlaysOnItsMatchDay() { // ARG67R-03
         SeasonCalendar cal = SeasonCalendar.forSeason(1967, "argentina");
         List<LocalDateTime> days = cal.leagueMatchDays(16, null);
-        assertEquals(DayOfWeek.FRIDAY, days.get(0).getDayOfWeek(), "the sourced opening, 3 March 1967");
-        assertEquals(LocalDate.of(1967, 3, 3), days.get(0).toLocalDate());
+        // FIX-NAC67-A: the game's first League day is the first Sunday on or after the printed 3 March (5 March): one day for card, letter and fixtures
+        assertEquals(DayOfWeek.SUNDAY, days.get(0).getDayOfWeek(), "the opening, first Sunday on or after 3 March 1967");
+        assertEquals(LocalDate.of(1967, 3, 5), days.get(0).toLocalDate());
         for (LocalDateTime d : days.subList(1, days.size())) {
             assertEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "mostly Sundays (the calendar's matchDay): " + d);
         }

@@ -159,6 +159,7 @@ class LinkAllRecruitmentLettersTests extends BaseTest {
             kinds.add(m.getPlainTextMessage().substring(sp.start(), sp.end()) + (sp.target().cup() != null ? "/cup" : "/club"));
         }
         assertTrue(kinds.contains("The Cup/cup"), kinds.toString());
-        assertTrue(kinds.contains(mine.getName() + "/club") && kinds.contains(other.getName() + "/club"), kinds.toString());
+        // FIX-CUP65-C (CUP65-08): the letter says "You are drawn at home to {1}": the cup and the opponent are linked, the own club is "You"
+        assertTrue(kinds.contains(other.getName() + "/club"), kinds.toString());
     }
 }
