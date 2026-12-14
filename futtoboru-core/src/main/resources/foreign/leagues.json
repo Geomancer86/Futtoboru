@@ -109,7 +109,11 @@
               {
                 "kind": "zones",
                 "zones": 2,
-                "qualify": 2
+                "qualify": 2,
+                "members": [
+                  ["san-lorenzo-de-almagro", "estudiantes-la-plata", "club-atletico-lanus", "racing-club-avellaneda", "boca-juniors", "colon-santa-fe", "newells-old-boys", "banfield-athletic-club", "club-atletico-atlanta", "ferro-carril-oeste", "platense"],
+                  ["velez-sarsfield", "river-plate-buenos-aires", "rosario-central", "club-atletico-huracan", "club-atletico-independiente", "club-atletico-los-andes", "chacarita-juniors", "argentinos-juniors", "quilmes-cricket-club", "gimnasia-y-esgrima-la-plata", "club-atletico-tigre"]
+                ]
               },
               {
                 "kind": "semi-finals"
