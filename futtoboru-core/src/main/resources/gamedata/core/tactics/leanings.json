@@ -20,7 +20,8 @@
         { "setting": "backs", "step": "stayHome", "weight": 0.6 },
         { "setting": "transition", "step": "counter", "weight": 0.6 },
         { "setting": "leadPlay", "step": "keepBall", "weight": 0.5 },
-        { "setting": "tempo", "step": "patient", "weight": 0.4 }
+        { "setting": "tempo", "step": "patient", "weight": 0.4 },
+        { "setting": "defence", "step": "mixed", "weight": 0.4 }
       ]
     },
     "attacking": {

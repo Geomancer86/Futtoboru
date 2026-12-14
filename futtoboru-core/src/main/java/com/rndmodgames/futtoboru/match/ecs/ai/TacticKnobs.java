@@ -93,7 +93,10 @@ public final class TacticKnobs {
         INTERCHANGE("interchange"),
         // TAC66-27 (appended likewise): the side's set-up defending a corner, a code picking its corner_against tree
         // (0: the base tree; BtLeaves#CORNER_DEFENCES by index + 1: zonal, man for man)
-        CORNER_DEFENCE("cornerDefence");
+        CORNER_DEFENCE("cornerDefence"),
+        // TAC-NE (appended likewise): mixed marking (per unit: a back holds the line and steps across to the man who
+        // comes into his zone, goal-side of him when he is behind the line; OffBallRole#defend)
+        ZONE_PICK_UP("zonePickUp");
 
         public final String id;
 

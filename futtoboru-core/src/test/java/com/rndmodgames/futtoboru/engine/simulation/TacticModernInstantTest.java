@@ -160,7 +160,7 @@ class TacticModernInstantTest {
     }
 
     @Test
-    void plannedCornersAttackOnlyAndDefendingSetUpsAreGatedOff() {
+    void plannedCornersAttackAndDefendingSetUpsAreOpenFrom1958() {
         int[] asTaker = play(TeamShape.FOUR_TWO_FOUR, t -> {
         });
         int[] near = play(TeamShape.FOUR_TWO_FOUR, t -> t.setStep("corners", "nearPost"));
@@ -168,7 +168,8 @@ class TacticModernInstantTest {
         Tactic zonal = Tactic.fromLegacy("t", TeamShape.FOUR_TWO_FOUR, ClubStyle.COMBINATION, KICK_OFF);
         zonal.setStep("cornerDefence", "zonal");
         TacticEffect e = compile(zonal);
-        assertEquals("asUsual", e.step("cornerDefence"), "the defending set-up plays as usual (gated off)");
+        // TAC66-27b reopened the corner set-ups from 1958 (they play on both engines): a 1967 side keeps zonal
+        assertEquals("zonal", e.step("cornerDefence"), "the defending set-up is open in 1967 (TAC66-27b)");
     }
 
     @Test
