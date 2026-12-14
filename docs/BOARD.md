@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ENG65MC (star asks 0.65x his wage after the MIN_ASK_SCALE shrink; verify Lincoln Jan drift and the AI Jan approval count; European ties price below league; rich AI clubs (Burnley, Spurs, Forest, Celtic) double their balance: do AI ground works and transfer buying fire for them?), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ENG65MC`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-TAC66-AI (1965-66 AI tactics in play: shapes/orders/roles by club and era, variety, the player-facing why on the match and opponent screens, ECS ecs-0.78; cards), FIX-ENG65MC (star asks 0.65x his wage after the MIN_ASK_SCALE shrink; verify Lincoln Jan drift and the AI Jan approval count; European ties price below league; rich AI clubs (Burnley, Spurs, Forest, Celtic) double their balance: do AI ground works and transfer buying fire for them?), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-TAC66-AI`, `ws/FIX-ENG65MC`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
