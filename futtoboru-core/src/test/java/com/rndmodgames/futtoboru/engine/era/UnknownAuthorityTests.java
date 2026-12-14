@@ -28,6 +28,9 @@ class UnknownAuthorityTests extends BaseTest {
         EraProfile.Event gate = event(era, "trial-1889-gate");
         assertEquals("unknown", gate.authority());
         assertEquals("unknown", event(era, "fee-1946-instalments").authority());
+        // R88B: these two carry developer notes as their text, so they are never sent as news
+        assertTrue(gate.silent());
+        assertTrue(event(era, "fee-1946-instalments").silent());
         assertFalse(era.at(LocalDate.of(1888, 9, 1)).getBoolean("league.trialGate"));
         assertTrue(era.at(LocalDate.of(1889, 9, 1)).getBoolean("league.trialGate"));
 
