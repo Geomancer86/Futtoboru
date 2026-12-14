@@ -1,0 +1,9 @@
+year,competition,field,value,source,quote,confidence
+1965-1972,primera-metropolitano-nacional,visitorsShare,unknown,no source found,,none
+1965-1972,primera-metropolitano-nacional,levy,unknown,no source found,,none
+1965-1972,primera-metropolitano-nacional,other_deductions,unknown,no source found,,none
+1967-1972,nacional,visitor_rule_for_interior_clubs,unknown,no source found,,none
+1965,primera,club_debt_context,receipts did not cover club debts,https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm,"Los millones de pesos recaudados cada domingo no son sino analgesicos",low
+1965,primera,club_withholding_role,clubs withheld players' income tax (reditos) and some did not deposit it,https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm,"descuentan los aportes de reditos que deben hacer los jugadores pero no los depositan",low
+1965-1972,primera,printed_gate_figure,AFA Cronicas y Estadisticas print only a per-match gross RECAUDACION; no split shown,https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf,"RECAUDACION: $ n",low
+2018-2025,primera,modern_visitor_share_NOT_1960s,0.20 of net generales when visitors admitted,https://www.iprofesional.com/negocios/298448-Publico-visitante-en-el-futbol-argentino-una-costumbre-que-no-es-rentable,"el 20% de la recaudacion sea destinada a ese equipo",low
