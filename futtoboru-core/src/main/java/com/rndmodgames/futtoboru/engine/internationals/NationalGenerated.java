@@ -99,7 +99,7 @@ public final class NationalGenerated {
         Person person = new Person();
         person.setId(id);
         String[] name = c == null ? null : name(c, day, rng);
-        person.setName(name != null ? name[0] : "Player");
+        person.setName(name != null ? name[0] : "Player"); // a man always has a given name and a surname
         person.setLastname(name != null ? name[1] : "No. " + (n + 1));
         person.setCountry(c);
         int age = 22 + rng.nextInt(10);
@@ -120,7 +120,7 @@ public final class NationalGenerated {
     private static String[] name(Country c, LocalDate day, RandomSource rng) {
         try {
             String[] n = NameGenerator.generateName(c, day.getYear() - 26, rng);
-            return n != null && n.length >= 2 ? n : null;
+            return n != null && n.length >= 2 && n[0] != null && !n[0].isBlank() && n[1] != null && !n[1].isBlank() ? n : null; // full names only
         } catch (RuntimeException e) {
             return null; // no name data for the country: a numbered man
         }

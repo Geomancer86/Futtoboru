@@ -63,6 +63,13 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
         return next == null || open.isBefore(next.date()) ? open : null;
     }
 
+    /** NAT66C-06: the desk's words for a window found by {@link #windowBeforeFixtures} (open today, or opening on its day). */
+    public static String windowLine(LocalDate window, LocalDate day) {
+        return window.equals(day) ? com.rndmodgames.localization.LanguageModLoader.getValue("nat66c_window_open_now")
+                : com.rndmodgames.localization.LanguageModLoader.format("nat66c_no_fixture_window",
+                        com.rndmodgames.localization.GameFormat.mediumDate(window));
+    }
+
     /** @return the desk of the player's side on {@code day}, or null when he holds no national post */
     public static NationalDesk of(SaveGame game, LocalDate day) {
         return of(game, day, day == null ? List.of() : CallUps.withAi(game, day, CallUps.current()));
