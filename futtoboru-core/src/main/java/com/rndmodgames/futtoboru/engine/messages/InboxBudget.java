@@ -68,6 +68,7 @@ public final class InboxBudget {
         if (game == null || today == null || game.getAllMessages() == null) {
             return;
         }
+        WeekAsks.daily(game, today); // WK-02: at most six asks; the five newer kinds go to Also this week
         quietWeek(game, today);
         applyCap(game, today);
         reservesPushing(game, today);
@@ -116,7 +117,8 @@ public final class InboxBudget {
 
     /** True when the letter counts against the week's cap (an informational letter in the tray or filed by hand). */
     public static boolean isInformational(Message m) {
-        return m != null && !Boolean.TRUE.equals(m.getIsDeleted()) && !isOwnOrPaper(m) && !isProtected(m);
+        return m != null && !Boolean.TRUE.equals(m.getIsDeleted()) && !isOwnOrPaper(m) && !isProtected(m)
+                && !WeekAsks.isAlsoKind(m.getMessageType()); // WK-02: those go to the digest on their own
     }
 
     /**
@@ -217,6 +219,10 @@ public final class InboxBudget {
             String title = m.getTitle() != null ? m.getTitle() : LanguageModLoader.getValue("inbox_no_title");
             body.append('\n').append(LanguageModLoader.format("inbox_digest_line",
                     GameFormat.mediumDate(m.getMessageTime()), title));
+            if (m.getHeldBack() != null) { // WK-02: why it is here and not asking
+                body.append(' ').append(LanguageModLoader.getValue(WeekAsks.HELD_CAP.equals(m.getHeldBack())
+                        ? "inbox_held_cap" : "inbox_held_kind"));
+            }
         }
         if (rivals > 0) {
             body.append('\n').append(LanguageModLoader.format("inbox_digest_rivals", rivals));
