@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NAC67-J (NAC67-26/27/29/32 Nacional letters), FIX-NAC67-K (NAC67-30/31/33 foreign placeholders, interior gates, repeat motion), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAC67-J`, `ws/FIX-NAC67-K`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-CUP65 (England 1965-66 cup weeks after ecs-0.77 extra time: FA Cup + League Cup ties, replays, second replays, neutral grounds, letters; bugs as cards), FIX-NAC67-J (NAC67-26/27/29/32 Nacional letters), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-CUP65`, `ws/FIX-NAC67-J`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -172,7 +172,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-10 | capped.json links for 1965-66 Argentina point to "-1966" ids that do not exist (pack records are birth-year ids like luis-artime-1938): re-link each capped row to its pack record by sourced identity (source per link, never name+year guessing); restores the sourced-cap selection bonus | research+data B3 |
 | SHEET-SEASON | player club v AI self over a full season (Kilmarnock 1965 18th v 4.6th, Racing 1967 20th with the 2nd-best XI) not reproduced in 14-round mini-leagues; measure on Jenkins/TOSHIBA (season run, not in lanes) after SHEET-ECS (identity tactic + trainer week) | M, Jenkins |
 | NAC67-26/27/29/32 | Nacional letters (REV-NAC67-IN): no opening letter, board's "Reach the Nacional" aim never done; result letters titled like friendlies; no final-place/verdict letter or next-season route at the end; Metropolitano final "beat ... 0-0" | FIX-NAC67-J |
-| NAC67-30/31/33 | invented foreign placeholder clubs ("Champions of Malta") in an Argentine inbox and friendlies; interior home gates 2.6-4k ("record" news); "Give the trainer notice" carried twice in 2 months | FIX-NAC67-K |
+| NAC67-34 | 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
