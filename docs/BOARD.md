@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-CUP65-C (CUP65-08 cup ceremony letters/press/honours; 09 board review before the cup finals, trophy line; 12 rival trainer notices bunched 15 Mar), FIX-RED-1214 (jenkins/fast #583: 9 reds + fast tier over 150 min: NationalEditions1974Tests 18 min, TournamentDrawTests 12, TournamentGenTests 11), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-CUP65-C`, `ws/FIX-RED-1214`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-ARG68-TURN (Nac67Seam carried through the 1967->1968 turn as an interior club: 1968 route (Regional / Metropolitano / Nacional), promotion, contracts, aims, letters; bugs as cards), FIX-CUP65-C (CUP65-08 cup ceremony letters/press/honours; 09 board review before the cup finals, trophy line; 12 rival trainer notices bunched 15 Mar), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG68-TURN`, `ws/FIX-CUP65-C`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
