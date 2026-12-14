@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-FRGATE (friendly takings ~m$n 30 a head on an m$n 80 admission in a 1967 Argentina career: share/guarantee explained or fixed; 1967 admission row missing from the dated table), REV-CUP65 (England 1965-66 cup weeks after ecs-0.77 extra time: FA Cup + League Cup ties, replays, second replays, neutral grounds, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FRGATE`, `ws/REV-CUP65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-TACUI (tactics screen v every designed feature: D90 TB-01..12, TAC66 round 1-2 instructions/roles/shapes/orders; gaps as cards, small fixes in lane), REV-CUP65 (England 1965-66 cup weeks after ecs-0.77 extra time: FA Cup + League Cup ties, replays, second replays, neutral grounds, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-TACUI`, `ws/REV-CUP65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
