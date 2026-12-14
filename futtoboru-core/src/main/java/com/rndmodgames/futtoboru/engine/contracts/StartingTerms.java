@@ -64,6 +64,34 @@ public final class StartingTerms {
     private StartingTerms() {
     }
 
+    /** ARG68-09: the most a man asks at a club, as a multiple of its means shared over a squad (placeholder, D30) */
+    public static final double MEANS_ASK_MULTIPLE = 2.0;
+
+    /**
+     * ARG68-09 (D31): the band as a man of this club reads it when he names his price. A small club (an interior
+     * club on a few gates) sat in the League band of its competition, so its men asked what a big club pays and
+     * the committee, cutting the offers to its means, drew refusals from two men in five at the turn. A man knows
+     * what the club can carry: his ask stops at {@link #MEANS_ASK_MULTIPLE} times the club's means over a squad
+     * (never below the least wage). The same band for a club whose means are unknown, bare (amateur terms) or
+     * already above the band's top. Any club, the player's and the AI's alike.
+     *
+     * @param season the season he would be engaged for
+     */
+    public static ContractBand meansBand(SaveGame g, Club club, ContractBand band, int season,
+            java.time.LocalDate day) {
+        if (g == null || club == null || band == null || day == null || band.getSquadSize() <= 0) {
+            return band;
+        }
+        BigDecimal means = engagingMeans(g, club, season, day);
+        if (means == null || means.signum() <= 0 || booksBare(club, season, day)) {
+            return band;
+        }
+        double cap = means.doubleValue() / band.getSquadSize() * MEANS_ASK_MULTIPLE;
+        int shillings = Math.max(minWageShillings(club), (int) Math.floor(cap * 20));
+        BigDecimal capPounds = ContractBand.ofShillings(shillings);
+        return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band : band.cappedAt(capPounds);
+    }
+
     /**
      * Fits a loaded club's engagements to its means: reserves beyond the band's squad size go on amateur terms, then
      * a League club's professional wages are cut to what its gates carry.

@@ -430,7 +430,9 @@ public class RetainedListScreenTable extends VisTable {
     /** RET-01: the weekly wage he asks for next season (his asking wage in next season's band) */
     private BigDecimal asking(ContractManager manager, Player p) {
         SaveGame save = game.getSession().getGame();
-        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save, currentClub) + 1);
+        ContractBand band = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.meansBand(save, currentClub,
+                manager.bandOf(currentClub, manager.runningSeason(save, currentClub) + 1),
+                manager.runningSeason(save, currentClub) + 1, save.getGameDate().toLocalDate()); // ARG68-09
         return ContractTerms.askingWage(p, band, save.getGameDate().toLocalDate());
     }
 

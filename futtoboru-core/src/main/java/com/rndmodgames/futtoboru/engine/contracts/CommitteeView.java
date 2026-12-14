@@ -173,7 +173,7 @@ public final class CommitteeView {
      */
     public static CommitteeView of(SaveGame g, RandomSource root, Club club, List<PlayerContract> ending, int season,
             LocalDate day) {
-        ContractBand band = ContractManager.bandOf(g, club, season + 1);
+        ContractBand band = StartingTerms.meansBand(g, club, ContractManager.bandOf(g, club, season + 1), season + 1, day);
         List<Player> ranked = new ArrayList<>();
         for (PlayerContract c : ending) {
             Player p = ContractManager.playerOf(club, c);
