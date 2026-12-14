@@ -1722,6 +1722,10 @@ public class MatchResultScreenTable extends VisTable {
                     .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
             facts.add(fillLabel).left().padTop(UiTheme.space("xxs")).row();
         }
+        String stepWhy = home ? com.rndmodgames.futtoboru.engine.finances.GateNote.priceWhy(homeClub, match) : "";
+        if (!stepWhy.isEmpty()) {
+            addFact(facts, LanguageModLoader.getValue("pmg_price_label"), stepWhy); // NAC67-35: the price tier, said
+        }
         com.rndmodgames.futtoboru.engine.finances.GateNote.Note note = home
                 ? com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match) : null;
         if (note != null) {

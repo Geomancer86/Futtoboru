@@ -433,8 +433,15 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (completionMessage != null && com.rndmodgames.futtoboru.engine.season.Leagues.isNewsFor(currentGame, league)) {
             if (!playersLeague) {
                 completionMessage.setPriority(MessagePriority.NORMAL);
+                // NAC67-39: another league's final table is a line of the week's digest, never a letter of its own
+                completionMessage.setTitle(LanguageModLoader.format("msg_league_complete_other_title", seasonName,
+                        league.getName()));
             }
             messageManager.deliverMessage(completionMessage);
+            if (!playersLeague && completionMessage.getId() != null) {
+                com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(currentGame, completionMessage,
+                        currentGame.getGameDate().toLocalDate());
+            }
         }
         
         // 2. Champion Announcement
