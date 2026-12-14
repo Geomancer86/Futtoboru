@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-SIGN-RED (red on develop: SigningE2ETests.argentina1967TheManagerBuysAManFromAnotherClub CANNOT_PAY; SigningViewTests.theStepAndTheDraftSurviveASaveAndALoad 22 v 24), REV-ARG68-BA (ARG68-10: a Buenos Aires club from the Metropolitano 1967 end through the 1968 Metropolitano start and Primera B; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-SIGN-RED`, `ws/REV-ARG68-BA`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ECO-ARG-MEANS (Argentina 1965/1967 clubs open with wage bills 2-4x their means (Boca 653k/week v 351k): committees refuse every new wage, the player and AI cannot sign anyone), REV-ARG68-BA (ARG68-10: a Buenos Aires club from the Metropolitano 1967 end through the 1968 Metropolitano start and Primera B; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ECO-ARG-MEANS`, `ws/REV-ARG68-BA`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
