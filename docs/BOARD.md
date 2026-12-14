@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FH-LITE-ARG (FUT-07 card 28: the first-hour script for Racing 1967, opening day 5 March), GATE88-CHECK (FUT-07 card 25: test-side table of each 1888 League club modelled home crowd v its 11 sourced gates, D17 test code only), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FH-LITE-ARG`, `ws/GATE88-CHECK`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| CAL-GATE88 (D31 from GATE88-CHECK: the 1888 gate model is ~1.8x the sourced gates and flat (WBA/Villa 11.5k v 3.9k/5.2k; Stoke 2.6k v 3.9k): find the cause and fit it to the sourced means per club through data, D17 test-side only), FH-LITE-ARG (FUT-07 card 28: the first-hour script for Racing 1967, opening day 5 March), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-GATE88`, `ws/FH-LITE-ARG`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
