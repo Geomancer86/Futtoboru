@@ -37,7 +37,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.ui.UiScale;
 
 /**
- * REV-NAC67 (D85): dumps the text of every main screen and the inbox of an Argentine career (Boca 1965, Talleres 1967) a few
+ * REV-NAC67-C (D85): dumps the text of every main screen and the inbox of an Argentine career (Boca 1965, Talleres 1967) a few
  * months in, to target/arg-review/*.txt, for a human review of words, era and money. Not an assertion test.
  */
 @Tag("long")
@@ -55,9 +55,9 @@ class Arg67NacionalReviewDumpTest {
     }
 
     @Test
-    void dumpRacing1967ThroughTheNacional() throws Exception {
+    void dumpSanMartinMendoza1967ThroughTheNacional() throws Exception {
         ScreenSweepTest.loadBundle();
-        dump("1967", "racing-club-avellaneda");
+        dump("1967", System.getProperty("nac67.club", "club-atletico-san-martin-mendoza"));
     }
 
     private void dump(String seasonId, String clubId) throws Exception {
@@ -116,7 +116,7 @@ class Arg67NacionalReviewDumpTest {
         StringBuilder log = new StringBuilder();
         FuttoboruGameEngine engine = app.getGameEngine();
         int days = 0;
-        for (String cp : new String[] { "1967-10-01", "1967-12-18" }) {
+        for (String cp : new String[] { "1967-09-07", "1967-10-15", "1967-12-18", "1968-03-10" }) {
         LocalDate stop = LocalDate.parse(cp);
         Path dir = Path.of("target", "arg-review", "nac67-" + clubId, cp);
         Files.createDirectories(dir);
@@ -204,10 +204,15 @@ class Arg67NacionalReviewDumpTest {
         Files.writeString(dir.resolve("matches_ticker.txt"), matches, StandardCharsets.UTF_8);
         for (com.rndmodgames.futtoboru.data.League lg : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (lg.getName() != null && (lg.getName().contains("Nacional") || lg.getName().contains("Metropolitano")
-                    || lg.getName().contains("Primera"))) {
+                    || lg.getName().contains("Primera") || lg.getName().contains("Regional")
+                    || lg.getName().contains("Reclasif"))) {
                 log.append("LEAGUE ").append(lg.getName()).append(" clubs=").append(lg.getLeagueClubs().size()).append(" at ")
                         .append(cp).append('\n');
-                if (lg.getName().contains("Nacional")) {
+                for (com.rndmodgames.futtoboru.data.Club c : lg.getLeagueClubs()) {
+                    log.append("    member ").append(c.getName()).append('\n');
+                }
+                if (lg.getName().contains("Nacional") || lg.getName().contains("Regional")
+                        || lg.getName().contains("Reclasif")) {
                     for (com.rndmodgames.futtoboru.data.Club c : new com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager()
                             .calculateStandings(lg)) {
                         log.append("  ").append(c.getName()).append(' ').append(c.getPoints()).append(" pts, p")
