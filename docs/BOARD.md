@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-CAL88 (red, D31: MatchEngineCalibrationContractTest#ecsAdapterLandsInsideTheBands 4.96 goals/game v 4.45 +/-0.25 on develop ecs-0.81 (4.43 at ENG-SIDE 4 Dec); 5+ margin 14%, an 11-0: bisect the engine versions and fix), FIX-ENG65C (ENG65C-02 Liverpool home cup ties draw 7.5k v 41k league (crowd = tickets after FIX-AIBUY); 03 away crowds 1.5-2x the home club average; 04 Liverpool league crowd 11% low; 05 renewal asks 2-4.6x wage outliers; 01 rich AI clubs still double; 06 Wealdstone -3.2k; 08 1888 ticker labels and 12-18k away crowds), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-CAL88`, `ws/FIX-ENG65C`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-ENG65C (ENG65C-02 Liverpool home cup ties draw 7.5k v 41k league (crowd = tickets after FIX-AIBUY); 03 away crowds 1.5-2x the home club average; 04 Liverpool league crowd 11% low; 05 renewal asks 2-4.6x wage outliers; 01 rich AI clubs still double; 06 Wealdstone -3.2k; 08 1888 ticker labels and 12-18k away crowds), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-GOALS65`, `ws/FIX-ENG65C`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -180,7 +180,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
-| CAL-GOALS65 | League-wide 1965-66 goals per match on ecs-0.79 after CAL-TAC66 (Liverpool sample 3.88 v ~2.8 real): measure before any calibration | WS after FIX-ENG65C |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
