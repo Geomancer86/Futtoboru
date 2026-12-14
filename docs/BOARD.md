@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-ENG65-MONEY-B (England 1965-66 money re-check after the 14 Dec cap/means/gate/trim changes: Liverpool, Hull, Lincoln, Celtic; insolvency letter path; cards), FIX-ARGM-08 (static calendar leaks between tests: MidSeasonReleaseTests fails after FixArgRev07bTests in one JVM; lowest clubs non-wage outgo 24k/wk over wages (Juventud Unida 84.7k v 60.8k); old debt never recovers), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ENG65-MONEY-B`, `ws/FIX-ARGM-08`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-POL67 (D89 authority politics in a 1967 Argentina career: AFA elections, blocs, lobbying, vision aims, advisors, the clean path v corruption fiction, no living names; letters and screens; cards), REV-ENG65-MONEY-B (England 1965-66 money re-check after the 14 Dec cap/means/gate/trim changes: Liverpool, Hull, Lincoln, Celtic; insolvency letter path; cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-POL67`, `ws/REV-ENG65-MONEY-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
