@@ -93,6 +93,12 @@ public final class GateNote {
      * ordinary day or before the sale charged a price.
      */
     public static String priceWhy(Club home, Match match) {
+        if (home != null && match != null && match.getAdmissionCharged() != null
+                && com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.isFriendly(match)) {
+            // FIX-FRGATE: a friendly has its own price tier and the visitors' guarantee or share comes off its gate
+            return LanguageModLoader.format("pmg_price_friendly",
+                    BookMoney.text(home, BookMoney.toBooks(home, match.getAdmissionCharged())));
+        }
         if (home == null || match == null || match.getAdmissionCharged() == null || !GatePrice.isOccasion(match)
                 || !GatePrice.occasionStep(home)) {
             return "";
