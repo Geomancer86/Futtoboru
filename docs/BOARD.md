@@ -24,7 +24,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | RB3-ENG66-75-GOALS | Research (D91, from WS CAL-INSTANT-ARG 14 Dec): sourced Football League goals a game, home/draw/away shares for 1966-67 to 1974-75 (First Division at least), so the England 1966-70 and 1971-75 scoring bands and dated era/scoring.json rows stop being placeholders (instant engine reads ~3.2 against unsourced 2.6-3.1 / 2.35-2.85). | B3 next |
-| RB3-ARG67-GATE | Research (D91, from WS FIX-FH-ARG 14 Dec): source the 1967 AFA gate rule for Primera matches (Metropolitano and Nacional): does the visitor get any share of the gross gate, the AFA levy, and does the rule differ for the Nacional? Update gate_shares.json argentina (from 1946) with sources; now placeholder visitorsShare 0, levy 10%. | B3 next |
 | 1 | UI polish (producer 10 Dec: keep going until every screen is done) (M) | Per-screen UXP passes still to do: Staff, Committee, Personal details, Inbox letters, Cup detail, Statistics; ticker result at 1440p (66%); a 4K check; cross-border signing test once a world has clubs abroad | Sonnet | RES-04c, FIX-FONT-LEAK merge lines |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers (UXP-04 merged), Club (UXP-05 merged), League (UXP-06 merged), Fixtures (UXP-07 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
@@ -166,7 +165,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
 | NAT-D-CSUR (D88: Chile/Peru/Paraguay windows 1965-72 from printed dates, managers 1965-89, posts/windows for the five new CONMEBOL sides) | BOOK3PRO | `b3/NAT-D-CSUR` | 2026-12-11 |
 | RB3-ENG66-75-GOALS (D91 research: Football League goals a game + home/draw/away shares 1966-67 to 1974-75) | BOOK3PRO | `b3/RB3-ENG66-75-GOALS` | 2026-12-14 |
-| RB3-ARG67-GATE (D91 research: 1967 AFA gate rule, visitor share, levy, Metropolitano v Nacional) | BOOK3PRO | `b3/RB3-ARG67-GATE` | 2026-12-14 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
