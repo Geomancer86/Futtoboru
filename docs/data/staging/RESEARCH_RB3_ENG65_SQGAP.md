@@ -1,0 +1,13 @@
+# RB3-ENG65-SQGAP: First Division 1965-66 squad gaps (staging)
+
+CSV: `eng65_squad_gaps_RB3-ENG65-SQGAP.csv`. Method: pack `season-1965-66` squads vs the StatsCrew 1965-66 league tables (15 clubs were built from them, so re-read against Wikipedia too) and the en Wikipedia season pages (Liverpool, Man Utd, Stoke, West Ham, Northampton, Arsenal and Everton via StatsCrew). All 22 clubs compared; the exceptions are the men below.
+- Clean (pack = every man with a league app): Leeds, Burnley, West Brom, Leicester, Spurs, Sheffield United, Blackpool, Man Utd (20), Stoke (24), West Ham (24), Arsenal (22), Liverpool (14 with apps).
+- POS-65B's five: O'Grady (Leeds) and Bill Brown (Spurs) ARE in their pack squads (only the name match failed). Baker is in Arsenal's squad (moved to Forest). Kirkup (West Ham to Chelsea) and McCalliog (Chelsea to Wednesday) were deliberately kept at the earlier club (FOLD65).
+- Missing from a club's squad (kind missing_*): Everton: Mike Trebilcock (7 apps 2 goals); Northampton: George Hudson (11/6); Fulham: Allan Clarke (8/1); Forest: Joe Baker (14/5); Aston Villa: David Roberts (1/0, no person in the pack); Blackburn: Martin Britt (8/0, low: Wikipedia puts the move in 1966-67).
+- Mid-season moves (all sourced two ways except Britt): Trebilcock Plymouth to Everton 31 Dec 1965; Hudson Coventry to Northampton Mar 1966 (1 Mar); Clarke Walsall to Fulham Mar 1966; Baker Arsenal to Forest about 26 Feb-1 Mar 1966 (debut 8 Mar); Kirkup West Ham to Chelsea Mar 1966; McCalliog Chelsea to Wednesday Oct 1965; Kettleborough Sheffield United to Newcastle Jan 1966; Neil Martin Hibernian to Sunderland Oct 1965.
+- Men in the pack with no league app (rows `in_pack_no_league_app`, low): Liverpool 6 (Chisnall, Lowry, Wallace, Molyneux, Stobart, Venables); Northampton 5 (Barron, J. Clarke, Linnell with 0 apps in the Wikipedia squad; Etheridge and Walton in neither table); Everton 1 (Graham Muir).
+
+Counts per club (missing / no-app): Everton 1/1, Northampton 1/5, Fulham 1/0, Forest 1/0, Villa 1/0, Blackburn 1 (conflict)/0, Liverpool 0/6, rest 0/0.
+
+Code lane: add the five movers (Trebilcock, Hudson, Clarke, Baker, and Kirkup/McCalliog/Kettleborough/Martin as already folded) as DATED TRANSFERS, never start-squad members; Baker, Clarke, Hudson and Trebilcock stay in their earlier club's squad (Arsenal, Walsall, Coventry, Plymouth) at the start. Add David Roberts (Villa) as a new person. Leave Britt at West Ham until a third source. The no-app men are squad-list fillers: keep unless the producer wants strict league-appearance squads.
+Limits: StatsCrew page totals are per club; Wikipedia pages for Arsenal, Villa, Everton print no league apps, so those clubs rest on StatsCrew plus 11v11/national-football-teams snippets.
