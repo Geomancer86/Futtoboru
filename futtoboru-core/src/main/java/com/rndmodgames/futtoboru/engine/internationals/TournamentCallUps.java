@@ -13,7 +13,9 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -117,6 +119,9 @@ public final class TournamentCallUps {
             for (int i = 0; i < side.size(); i++) {
                 side.get(i).setWorldCup(country, i < cup.rules().players());
             }
+            if (messages != null && country.equals(NationalJob.country(game))) {
+                messages.deliverMessage(squadLetter(game, cup, country, pool, side, countryName)); // NAT66B-07
+            }
         }
         Club mineClub = game.getCurrentClub();
         if (mineClub == null || messages == null) {
@@ -137,6 +142,37 @@ public final class TournamentCallUps {
             messages.deliverMessage(letter(LanguageModLoader.format("msg_wc_callup_title", mine.size()),
                     LanguageModLoader.format("msg_wc_callup_text", cup.opens().toString()) + names));
         }
+    }
+
+    /** NAT66B-07: the manager's own letter naming the squad the selectors chose for the finals (as for a match of the calendar). */
+    static Message squadLetter(SaveGame game, Tournament.Result cup, String country, List<Club> pool, List<Player> side,
+            Function<String, String> countryName) {
+        StringBuilder men = new StringBuilder();
+        for (Player p : side) {
+            Club club = null;
+            for (Club c : pool) {
+                if (c.getPlayers() != null && c.getPlayers().contains(p)) {
+                    club = c;
+                    break;
+                }
+            }
+            men.append(LanguageModLoader.format("nat_squad_letter_man", LetterTokens.player(p, full(p)),
+                    club == null || club.getName() == null ? "" : LetterTokens.club(club))).append('\n');
+        }
+        if (men.length() == 0) {
+            men.append(LanguageModLoader.getValue("nat_squad_letter_none")).append('\n');
+        }
+        String name = cup.name(cup.opens());
+        Message m = new Message();
+        m.setCategory(MessageCategory.AUTHORITY);
+        m.setMessageType(NationalJob.MSG_SQUAD);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("nat66fb_wc_squad_title", countryName.apply(country), name));
+        LetterTokens.set(m, LanguageModLoader.format("nat66fb_wc_squad_text", CallUps.linked(country, countryName), name,
+                GameFormat.mediumDate(cup.opens())) + "\n\n" + men.toString().trim());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
     }
 
     /** The squad of {@code country} by {@link NationalSelection}: the row's size, cap and quota, else the competition's. */

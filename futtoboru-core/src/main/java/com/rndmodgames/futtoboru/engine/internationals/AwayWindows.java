@@ -110,7 +110,9 @@ public final class AwayWindows {
             add(list, r, kinds, KIND_CHAMPIONSHIP);
         }
         for (DataRecord r : data.records("tournament_fixture", null)) {
-            add(list, r, kinds, KIND_FINALS);
+            NationalData.Competition meta = r.str("competition") == null ? null : Tournament.meta(data, r.str("competition"));
+            // NAT66B-07: a round-robin (the Home Championship) is a championship match, as its sibling rows are
+            add(list, r, kinds, meta != null && "round-robin".equals(meta.kind()) ? KIND_CHAMPIONSHIP : KIND_FINALS);
         }
         return new AwayWindows(NationalData.of(data), bodies, Collections.unmodifiableList(list));
     }

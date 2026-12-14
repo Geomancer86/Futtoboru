@@ -146,6 +146,7 @@ final class NationalBudgetCard {
                     LanguageModLoader.getValue(roleKey(e.detail())));
             case NationalBudget.GRANT -> LanguageModLoader.getValue("nat17_grant");
             case NationalBudget.TRAVEL -> LanguageModLoader.format("nat17_travel", CallUps.countryName(e.detail()));
+            case NationalBudget.GATE -> LanguageModLoader.format("nat66fb_gate", CallUps.countryName(e.detail()));
             case NationalBudget.CAMP -> LanguageModLoader.format("nat17_camp", CallUps.countryName(e.detail()));
             default -> LanguageModLoader.format("nat17_fee", CallUps.countryName(e.detail()));
             };

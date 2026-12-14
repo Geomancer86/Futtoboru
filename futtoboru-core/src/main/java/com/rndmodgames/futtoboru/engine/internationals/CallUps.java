@@ -122,8 +122,35 @@ public final class CallUps {
             out.add(new Fixture(r.str("id"),LocalDate.parse(date), r.str("home"), r.str("away"), r.str("venue", ""),
                     r.str("competition", "")));
         }
+        // NAT66B-07: one fixture set: the round-robins of the tournament files (the Home Championship) are internationals too,
+        // so their men are called up, the manager gets his squad letter and the match day finds them
+        Set<String> known = new HashSet<>();
+        for (Fixture f : out) {
+            known.add(f.id());
+        }
+        for (String competition : Tournament.competitions(data)) {
+            NationalData.Competition meta = Tournament.meta(data, competition);
+            if (meta == null || !"round-robin".equals(meta.kind())) {
+                continue;
+            }
+            for (Tournament.Fixture t : Tournament.sourced(data, competition)) { // the sourced editions only
+                if (t.home() != null && t.away() != null && t.id() != null && known.add(t.id())) {
+                    out.add(new Fixture(t.id(), t.date(), t.home(), t.away(), t.venue() == null ? "" : t.venue(),
+                            t.competition()));
+                }
+            }
+        }
         out.sort(Comparator.comparing(Fixture::date));
         return out;
+    }
+
+    /** NAT66B-07: the name a letter gives a fixture's competition: a tournament's period name, else the data's text. */
+    static String competitionName(Fixture f) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db == null ? null : db.getGameData();
+        NationalData.Competition meta = data == null || f.competition() == null ? null
+                : Tournament.meta(data, f.competition());
+        return meta == null ? f.competition() : meta.nameOn(f.date());
     }
 
     /**
@@ -362,15 +389,15 @@ public final class CallUps {
         if (person != null && !person.isBlank()) {
             String mr = LanguageModLoader.getValue("form_of_address_title") + " " + person.substring(person.lastIndexOf(' ') + 1);
             if ("manager".equals(mode)) {
-                return LanguageModLoader.format("msg_callup_text_manager", country, pick.fixture().competition(), man,
+                return LanguageModLoader.format("msg_callup_text_manager", country, competitionName(pick.fixture()), man,
                         date, mr);
             }
             if ("committee-manager".equals(mode)) {
-                return LanguageModLoader.format("msg_callup_text_both", country, pick.fixture().competition(), man,
+                return LanguageModLoader.format("msg_callup_text_both", country, competitionName(pick.fixture()), man,
                         date, mr);
             }
         }
-        return LanguageModLoader.format("msg_callup_text_committee", country, pick.fixture().competition(), man, date);
+        return LanguageModLoader.format("msg_callup_text_committee", country, competitionName(pick.fixture()), man, date);
     }
 
     /** The why line: "Ross is wanted for Scotland against England at Kennington Oval, London." */

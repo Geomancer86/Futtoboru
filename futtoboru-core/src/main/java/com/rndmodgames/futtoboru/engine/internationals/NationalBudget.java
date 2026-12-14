@@ -25,8 +25,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * ledger past it; a match already played and the fee of its XI are always booked, so a year can end in the red and the
  * body then refuses everything until 1 January. A row with no budget caps nothing and the ledger still records.
  * AI sides follow the same rule for their hires; the friendlies they arrange come from the dated windows, not from the
- * ledger, and are not charged. The year is the calendar year (placeholder). Gate shares have no data yet and are not
- * booked.
+ * ledger, and are not charged. The year is the calendar year (placeholder). A home international and a hosted tournament match book a placeholder gate share as income (NAT66B-10, D30).
  */
 public final class NationalBudget {
 
@@ -35,6 +34,8 @@ public final class NationalBudget {
     public static final String FEE = "fee";
     /** NATARG-04: the camp of a match (the squad's days together), booked for every international played */
     public static final String CAMP = "camp";
+    /** NAT66B-10: the authority's share of the gate of a home international or a hosted tournament match (income) */
+    public static final String GATE = "gate";
 
     /** years of ledger kept (this one and the last) */
     private static final int KEEP_YEARS = 2;
@@ -161,7 +162,7 @@ public final class NationalBudget {
         double granted = 0;
         for (Entry e : ledger(game, country, day.getYear())) {
             double v = convert(e.amount(), e.currency(), cur, day);
-            if (GRANT.equals(e.kind())) {
+            if (GRANT.equals(e.kind()) || GATE.equals(e.kind())) { // income raises what is left
                 granted += v;
             } else {
                 spent += v;

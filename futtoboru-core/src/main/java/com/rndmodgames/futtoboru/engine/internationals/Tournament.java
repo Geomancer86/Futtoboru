@@ -695,9 +695,15 @@ public final class Tournament {
         }
         String[] champions = winners.containsKey("final") ? new String[] { winners.get("final"), losers.get("final") }
                 : groupChampions(fixtures, tables);
+        Result seeded = new Result(tables, played, champions[0], champions[1], host, competition, meta,
+                List.copyOf(fixtures));
+        if (champions[0] == null) {
+            champions = roundRobinChampions(seeded); // NAT66B-04
+            seeded = new Result(tables, played, champions[0], champions[1], host, competition, meta,
+                    List.copyOf(fixtures));
+        }
         // the host is the side of the opening match's first named country (the data's first fixture)
-        return withShown(data, new Result(tables, played, champions[0], champions[1], host, competition,
-                meta, List.copyOf(fixtures)));
+        return withShown(data, seeded);
     }
 
     /**
@@ -804,8 +810,32 @@ public final class Tournament {
                 runnerUp = c[1];
             }
         }
-        return withShown(data, new Result(tables, played, winner, runnerUp, hostOf(data, competition, fixtures),
-                competition, meta, List.copyOf(fixtures)));
+        Result out = new Result(tables, played, winner, runnerUp, hostOf(data, competition, fixtures), competition, meta,
+                List.copyOf(fixtures));
+        if (winner == null && state != null) {
+            String[] c = roundRobinChampions(out); // NAT66B-04: a finished round-robin is won on its table
+            if (c[0] != null) {
+                out = new Result(tables, played, c[0], c[1], out.host(), competition, meta, List.copyOf(fixtures));
+            }
+        }
+        return withShown(data, out);
+    }
+
+    /**
+     * NAT66B-04: the champions and runners-up of a finished round-robin (the data's {@code kind}, e.g. the Home
+     * Championship) by its dated rules ({@link RoundRobinTable}): a title the rules share has no single winner
+     * ({null, null}; {@link RoundRobinTable#champions()} names the holders); {null, null} until every match is played.
+     */
+    static String[] roundRobinChampions(Result r) {
+        if (r.meta() == null || !"round-robin".equals(r.meta().kind()) || r.schedule().isEmpty()
+                || r.matches().size() < r.schedule().size()) {
+            return new String[] { null, null };
+        }
+        RoundRobinTable t = RoundRobinTable.of(r, r.closes().plusDays(1));
+        if (t.champions().size() != 1 || t.lines().size() < 2) {
+            return new String[] { null, null };
+        }
+        return new String[] { t.champions().get(0), t.lines().get(1).row().country() };
     }
 
     /** The competitions the data holds fixtures for, in the data's order. */

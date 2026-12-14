@@ -105,6 +105,7 @@ public final class TournamentPlay {
         NationalData national = NationalData.of(data);
         NationalData.Competition meta = Tournament.meta(data, competition);
         boolean finalReplay = meta != null && meta.rules().finalReplay();
+        boolean calledUp = meta != null && "round-robin".equals(meta.kind()); // NAT66B-07: the men CallUps named
         Map<String, Double> strength = strengths(national);
         List<Club> clubs = null;
         Tournament.Result now = Tournament.fromState(data, competition, state, seed);
@@ -133,7 +134,7 @@ public final class TournamentPlay {
                 continue; // NAT-FMT-COPA: a play-off is played only when the legs left the tie level
             }
             TournamentState.Match m = play(game, root, f, home, away, now.host(), strength, finalReplay, clubs,
-                    state);
+                    state, calledUp);
             state.getPlayed().add(m);
             out.add(m);
             now = Tournament.fromState(data, competition, state, seed);
@@ -143,12 +144,13 @@ public final class TournamentPlay {
     /** One fixture: 90 minutes, then extra time, a replay of the final and lots for a level knock-out tie. */
     private static TournamentState.Match play(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
             String away, String host, Map<String, Double> strength, boolean finalReplay, List<Club> clubs,
-            TournamentState state) {
+            TournamentState state, boolean calledUp) {
         // NAT66B-05: a side short of men is made up with generated men (as in the friendlies), so its games have scorers
-        NationalSelection.Squad hs = NationalPool.order(game, home,
-                NationalGenerated.topUp(game, home, f.date(), squad(clubs, home, f.date())));
-        NationalSelection.Squad as = NationalPool.order(game, away,
-                NationalGenerated.topUp(game, away, f.date(), squad(clubs, away, f.date())));
+        CallUps.Fixture cf = call(f, home, away);
+        NationalSelection.Squad hs = NationalPool.order(game, home, NationalGenerated.topUp(game, home, f.date(),
+                calledUp ? InternationalPlay.squad(clubs, cf, home) : squad(clubs, home, f.date())));
+        NationalSelection.Squad as = NationalPool.order(game, away, NationalGenerated.topUp(game, away, f.date(),
+                calledUp ? InternationalPlay.squad(clubs, cf, away) : squad(clubs, away, f.date())));
         boolean neutral = f.playoff() || host != null && !home.equals(host);
         Score s = match(game, root, root.fork("tour:" + f.competition() + ":" + f.id()), f, f.id(), home, away, hs, as,
                 neutral, host, strength);
@@ -315,6 +317,28 @@ public final class TournamentPlay {
         return null;
     }
 
+    /** NAT66B-07: true when {@code f} is a fixture of a round-robin edition (its men are called up match by match). */
+    static boolean calledUp(CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        NationalData.Competition meta = db == null || db.getGameData() == null || f == null || f.competition() == null
+                ? null : Tournament.meta(db.getGameData(), f.competition());
+        return meta != null && "round-robin".equals(meta.kind());
+    }
+
+    /**
+     * NAT66B-10: whose Association keeps the gate of {@code f}: the host of a live tournament that has one, else the
+     * home side of the match.
+     */
+    static String gateHolder(SaveGame game, CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        Tournament.Result now = db == null || f == null || f.competition() == null ? null
+                : live(game, db.getGameData(), f.competition());
+        if (now != null && now.host() != null) {
+            return now.host();
+        }
+        return f == null ? null : f.home();
+    }
+
     /** NAT-21: true when the match is played on neutral ground (a side that is not the edition's host). */
     static boolean neutral(SaveGame game, CallUps.Fixture f) {
         DatabaseLoader db = DatabaseLoader.loadedOrNull();
@@ -383,6 +407,7 @@ public final class TournamentPlay {
         }
         if (!NationalRecord.has(game, key)) {
             game.getNationalRecord().add(e);
+            InternationalPlay.matchGate(game, CallUps.national(), call(f, home, away), host != null ? host : f.home()); // NAT66B-10
         }
         return score;
     }

@@ -122,7 +122,7 @@ class CallUpsTests extends BaseTest {
         GameData data = GameData.loadDefault();
         assertTrue(data.getReport().getErrors().isEmpty(), data.getReport().getErrors().toString());
         List<CallUps.Fixture> fixtures = CallUps.from(data);
-        assertEquals(135, fixtures.size()); // NAT-D-ARG (63) + NAT-D-ROI (38) + NAT-D-BR-URU (10 Sudamericano 1967) join the 24 Home Championship days
+        assertEquals(141, fixtures.size()); // NAT66B-07: + the 6 Home Championship 1965-66 days of the tournament file; NAT-D-ARG (63) + NAT-D-ROI (38) + NAT-D-BR-URU (10 Sudamericano 1967) join the 24 Home Championship days
         assertEquals(LocalDate.of(1889, 2, 23), fixtures.get(0).date(), "England v Wales at Stoke opens 1888-89");
         assertEquals(LocalDate.of(1892, 4, 2), fixtures.get(23).date());
         assertTrue(fixtures.stream().anyMatch(f -> f.date().equals(OVAL) && f.home().equals("england")
