@@ -450,7 +450,7 @@ public final class OfficeHolders {
         return tally;
     }
 
-    private static Message newsLine(Body body, Office office, LocalDate day, String winner, String old, boolean kept,
+    static Message newsLine(Body body, Office office, LocalDate day, String winner, String old, boolean kept,
             int years) {
         String post = word("gbh_office_", office.id());
         Message m = new Message();
@@ -459,8 +459,8 @@ public final class OfficeHolders {
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("asm_election_title", Bodies.nameOf(body, day), post));
-        m.setPlainTextMessage(kept ? LanguageModLoader.format("asm_election_kept", winner, post, Bodies.nameOf(body, day), years, old)
-                : LanguageModLoader.format("asm_election_new", winner, post, Bodies.nameOf(body, day), years, old));
+        m.setPlainTextMessage(kept ? LanguageModLoader.format(years == 1 ? "asm_election_kept_one" : "asm_election_kept", winner, post, Bodies.nameOf(body, day), years, old)
+                : LanguageModLoader.format(years == 1 ? "asm_election_new_one" : "asm_election_new", winner, post, Bodies.nameOf(body, day), years, old));
         m.setMessageTime(day.atStartOfDay());
         m.setActionData(body.id() + "|" + day);
         m.setIsRead(false);
