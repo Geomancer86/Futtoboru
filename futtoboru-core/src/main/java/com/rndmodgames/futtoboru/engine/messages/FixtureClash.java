@@ -84,12 +84,25 @@ public final class FixtureClash {
         String a = describe(game, own, first);
         String b = describe(game, own, second);
         m.setTitle(LanguageModLoader.format("fix_cup65_clash_title", a, b));
-        m.setPlainTextMessage(LanguageModLoader.format("fix_cup65_clash_body", a, b, own.getName(),
+        String bodyKey = substitutes(game, first) ? "fix_cup65_clash_body" : "fix_r88_clash_body_rest"; // R88-02
+        m.setPlainTextMessage(LanguageModLoader.format(bodyKey, a, b, own.getName(),
                 String.valueOf(ChronoUnit.DAYS.between(first.getMatchDateTime().toLocalDate(),
                         second.getMatchDateTime().toLocalDate()))));
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
+    }
+
+    /** R88-02: true where the rules of the day allow substitutes (rotation is then a plan), else the men are rested */
+    public static boolean substitutes(SaveGame game, Match match) {
+        if (match.getMatchDateTime() == null) {
+            return true;
+        }
+        return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes
+                .rule(match.getMatchDateTime().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.homeCountryOf(game, match))
+                .allows();
     }
 
     private static String describe(SaveGame game, Club own, Match match) {

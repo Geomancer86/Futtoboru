@@ -1101,6 +1101,15 @@ public final class CommitteeManager {
     static final int TROPHY_WON_DELTA = 6;
     static final int TROPHY_FINAL_DELTA = 3;
 
+    /** R88-06: the review line of the League aim; an aim as big as the league has no threshold to word */
+    static String leagueReviewLine(int place, int zoneSize, int target) {
+        if (target >= zoneSize) {
+            return LanguageModLoader.format("fix_r88_review_league_any", place, zoneSize);
+        }
+        return LanguageModLoader.format(place <= target ? "committee_review_league_met" : "committee_review_league_missed",
+                place, zoneSize, target);
+    }
+
     /** The season's expectations judged: confidence moves, the player's club gets the review. */
     static void review(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
             MessageManager messages) {
@@ -1124,11 +1133,17 @@ public final class CommitteeManager {
                     place = inZone[0];
                     zoneSize = inZone[1];
                 }
+                if (c.getTargetPosition() >= zoneSize) {
+                    // R88-06: an aim as big as the league asks only for the season played through: no threshold to meet
+                    delta += 3;
+                    lines.append(leagueReviewLine(place, zoneSize, c.getTargetPosition())).append('\n');
+                } else {
                 boolean met = place <= c.getTargetPosition();
                 delta += met ? 8 : -Math.min(16, 6 + 2 * (place - c.getTargetPosition()));
                 lines.append(LanguageModLoader.format(met ? "committee_review_league_met" : "committee_review_league_missed",
                         place, zoneSize, c.getTargetPosition()))
                         .append('\n');
+                }
             }
         }
         BigDecimal balance = balance(club);
