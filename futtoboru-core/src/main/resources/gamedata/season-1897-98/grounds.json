@@ -53,6 +53,15 @@
         "https://en.wikipedia.org/wiki/Villa_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Aston Villa v Derby County, FA Cup 6th round. Quote: \"76,588 (Aston Villa vs Derby County, 2 March 1946)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 48100,
+        "landValue": 19600,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   }
 ]
