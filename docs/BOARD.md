@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-88-1214B (1888-89 regression check after the 14 Dec wide changes: cup ticket floor, means/asks caps, inbox dedupe, travel cap, works; Preston + a weak club to spring 1889; cards), FIX-BIG67 (BIG67-01 River 1967 squad has 7-8 men twice (short and long names); 02 zone place judged against a whole-league aim; 03 flat renewal offers 45,689.25; 07 committee warning with no real trigger; 08 raw stars phrase in draw letter; 09 carried trainer-notice motion has no effect), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-88-1214B`, `ws/FIX-BIG67`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ARGM-07 (lowest Argentine member clubs pay wages over dues+gates; plus FixArgRev07bTests.anUnsectionedLeagueKeepsItsOneTable red (Primera B 1967 Group A zone); 1968-82 staging has ~60 short/long name pairs), REV-88-1214B (1888-89 regression check after the 14 Dec wide changes: cup ticket floor, means/asks caps, inbox dedupe, travel cap, works; Preston + a weak club to spring 1889; cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARGM-07`, `ws/REV-88-1214B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -178,7 +178,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT66C-08 | Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
 | NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
-| ARGM-07 | Lowest Argentine member clubs pay wages above dues+gates (Juventud Unida 59k/wk v 57k income, -1.9x opening): wages v means rule, after FIX-BIG67 | WS next |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
