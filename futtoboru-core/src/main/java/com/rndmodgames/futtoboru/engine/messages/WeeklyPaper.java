@@ -402,6 +402,11 @@ public final class WeeklyPaper {
         for (int i = 0; i < facts.size() && i < MAX_RESULTS; i++) {
             out.append(resultLine(facts.get(i))).append('\n');
         }
+        for (Match m : week) { // GP-04: a substitute who came on for the secretary's club
+            for (String line : com.rndmodgames.futtoboru.engine.report.SubstituteWords.paperLines(game, m, own, text)) {
+                out.append(line).append('\n');
+            }
+        }
         house(out, week, facts);
         derbyHeadline(out, own, week, facts);
         table(out, league, own);

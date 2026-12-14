@@ -544,6 +544,10 @@ public class MatchResultScreenTable extends VisTable {
         };
     }
 
+    /** GP-04: names of the trainer's read of the hurt man and the law line (tests) */
+    public static final String HURT_READ_NAME = "hurt-read";
+    public static final String HURT_LAW_NAME = "hurt-law";
+
     /** MATCH-03: the call on the hurt man the panel shows chosen (the trainer's advice until another is pressed). */
     public com.rndmodgames.futtoboru.data.HurtCall hurtCall() {
         return hurtCall;
@@ -594,6 +598,26 @@ public class MatchResultScreenTable extends VisTable {
                 LanguageModLoader.format(adviceKey(hurtCall), name)));
         advice.setWrap(true);
         intervalPanel.add(advice).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        // GP-04: "hurt enough?": the trainer's read of the injury in words and stars, and what the law allows
+        if (man != null) {
+            com.rndmodgames.futtoboru.engine.injuries.HurtRead.Read r = com.rndmodgames.futtoboru.engine.injuries
+                    .HurtRead.of(com.rndmodgames.futtoboru.engine.training.Training.conditionOf(man,
+                            com.rndmodgames.futtoboru.engine.training.TrainingRules.of(
+                                    com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance())));
+            VisLabel readLine = new WrapLabel(LanguageModLoader.format("hurt_read_line", name,
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                            LanguageModLoader.getValue(r.key()), r.stars())));
+            readLine.setName(HURT_READ_NAME);
+            readLine.setWrap(true);
+            intervalPanel.add(readLine).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        }
+        String lawKey = com.rndmodgames.futtoboru.engine.injuries.HurtRead.lawKey(bench);
+        if (lawKey != null) {
+            VisLabel law = CompetitionUi.dim(LanguageModLoader.format(lawKey, bench.left()));
+            law.setName(HURT_LAW_NAME);
+            law.setWrap(true);
+            intervalPanel.add(law).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        }
         String whyNot = bench.whyNotKey(hurtMan.getPersonId());
         if (whyNot != null) {
             VisLabel why = CompetitionUi.dim(LanguageModLoader.getValue(whyNot));
