@@ -458,7 +458,7 @@ public final class CallUps {
         m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(country),
                 countryName.apply(opponent), GameFormat.mediumDate(f.date())));
         LetterTokens.set(m, LanguageModLoader.format("nat_squad_letter_text", linked(country, countryName),
-                linked(opponent, countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().trim());
+                linked(opponent, countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().stripTrailing());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

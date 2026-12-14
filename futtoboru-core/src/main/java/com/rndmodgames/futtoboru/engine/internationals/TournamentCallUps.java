@@ -169,7 +169,7 @@ public final class TournamentCallUps {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("nat66fb_wc_squad_title", countryName.apply(country), name));
         LetterTokens.set(m, LanguageModLoader.format("nat66fb_wc_squad_text", CallUps.linked(country, countryName), name,
-                GameFormat.mediumDate(cup.opens())) + "\n\n" + men.toString().trim());
+                GameFormat.mediumDate(cup.opens())) + "\n\n" + men.toString().stripTrailing());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
