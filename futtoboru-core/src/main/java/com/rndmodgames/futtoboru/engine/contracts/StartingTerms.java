@@ -137,6 +137,12 @@ public final class StartingTerms {
         double cap = means.doubleValue() / band.getSquadSize() * MEANS_ASK_MULTIPLE;
         int shillings = Math.max(minWageShillings(club), (int) Math.floor(cap * 20));
         BigDecimal capPounds = ContractBand.ofShillings(shillings);
+        // FIX-JUJ-C: a club whose bill already sits within its means never asks its best-paid man for less than he has:
+        // the cap was the means over a squad, an average, and pulled every renewal ask of a pack-paid club down with it
+        BigDecimal top = goingWage(club);
+        if (top != null && ContractTerms.wageBill(club, false).compareTo(means) <= 0) {
+            capPounds = capPounds.max(top);
+        }
         return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band : band.cappedAt(capPounds);
     }
 
@@ -261,7 +267,11 @@ public final class StartingTerms {
         BigDecimal perGame = BigDecimal.valueOf(crowd * (1.0 - leak) * pence * stature)
                 .divide(PENCE_PER_POUND, 10, RoundingMode.HALF_UP);
         BigDecimal recent = WageRelief.recentHomeGate(club); // and its own recent crowds, once it has four
-        return meansOf(recent != null ? recent : perGame, homeGames, economy, yearlyCharges(club));
+        BigDecimal means = meansOf(recent != null ? recent : perGame, homeGames, economy, yearlyCharges(club));
+        // FIX-JUJ-C: a club whose men draw the playing wage all year (ContractTerms.yearRoundPay, 52 weeks) pays its
+        // wage share over a year, not over the playing season: the same share of receipts is a weekly bill of 35/52
+        return ContractTerms.yearRoundPay(club) ? means.multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
+                .divide(BigDecimal.valueOf(BILL_WEEKS), 2, RoundingMode.HALF_UP) : means;
     }
 
     /**

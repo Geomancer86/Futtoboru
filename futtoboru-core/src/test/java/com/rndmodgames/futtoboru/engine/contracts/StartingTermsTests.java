@@ -120,6 +120,19 @@ class StartingTermsTests extends BaseTest {
         }
     }
 
+    /** FIX-JUJ-C: a club paying its men all year (52 weeks) has a weekly wage means of 35/52 of a summer-pay club's */
+    @Test
+    void aYearRoundPayerPlansItsWagesOverAYear() {
+        ClubEconomy economy = fourPence();
+        Club seasonal = club(18, 5000, 40);
+        Club yearRound = club(18, 5000, 40);
+        yearRound.setWageScale(BigDecimal.ONE);
+        BigDecimal a = StartingTerms.weeklyMeans(seasonal, 5000, economy, 11);
+        BigDecimal b = StartingTerms.weeklyMeans(yearRound, 5000, economy, 11);
+        double ratio = b.doubleValue() / a.doubleValue();
+        assertEquals(35.0 / 52.0, ratio, 0.01, "year-round " + b + " v seasonal " + a);
+    }
+
     /** FIX-AIDEBT2: the means are what the gate counts after GRD-02's leakage, not what was paid; worse gatemen, less */
     @Test
     void meansPlanOnTheCountedGate() {

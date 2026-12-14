@@ -107,4 +107,29 @@ class FixEng65MoneyTest {
         assertTrue(n > 50, "pack clubs read: " + n);
         assertTrue(over.size() <= n / 20, over.size() + " of " + n + " over means: " + over);
     }
+
+    /** FIX-JUJ-C: with the ask cap at 1.0 of the means (was 2.0) a renewal ask does not fall far below the wage the man has */
+    @Test
+    void renewalAsksDoNotFallFarBelowCurrentWages() {
+        LocalDate day = run.today();
+        int season = ContractCalendar.seasonOf(day);
+        for (String id : List.of("liverpool", "lincoln-city")) {
+            Club c = club(id);
+            ContractBand mb = StartingTerms.meansBand(run.game, c, ContractManager.bandOf(run.game, c, season + 1),
+                    season + 1, day);
+            List<Double> ratios = new ArrayList<>();
+            List<Double> raw = new ArrayList<>();
+            ContractBand plain = ContractManager.bandOf(run.game, c, season + 1);
+            for (Player p : c.getPlayers()) {
+                PlayerContract k = c.getContractForPlayer(p.getId());
+                if (k != null && !k.isAmateur() && k.getWeeklyWage() != null && k.getWeeklyWage().signum() > 0) {
+                    raw.add(ContractTerms.askingWage(p, plain, day).doubleValue() / k.getWeeklyWage().doubleValue());
+                    ratios.add(ContractTerms.askingWage(p, mb, day).doubleValue() / k.getWeeklyWage().doubleValue());
+                }
+            }
+            raw.sort(null);
+            ratios.sort(null);
+            assertTrue(ratios.get(ratios.size() / 2) >= 0.75, id + " median ask/wage " + ratios);
+        }
+    }
 }
