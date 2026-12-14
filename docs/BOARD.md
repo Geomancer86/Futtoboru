@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ARG67-PRES-A (FUT-07 card 1, D31/D85: 1967 Primera A presidents from the folded batches RP-PR67 + RB3-ARG-CLUBGOV into the season-1967 pack; all 184 are generated today), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ARG67-PRES-A`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ARG67-MONEY-A (FUT-07 card 2, D31: the 1967 economy rows still carry 1888 English rows (4d, Burnley/Bolton sources); rebuild them by the 1965 method at the dated 1967 m$n rate, anchored on printed receipts already folded), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ARG67-MONEY-A`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -180,7 +180,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
-| ARG67-MONEY-A | FUT-07 #2 lane B (Sonnet): Rebuild the three 1967 economy rows by the 1965 method at the dated 1967 m$n rate, anchored on the printed receipts of RES-ARG-GATE65, marked estimated. Re-pin what moves. | WS next |
 | POL-BAR | FUT-07 #3 lane A (Sonnet): Extend the barred-surname list to every real club president and AFA office-holder in staged data and apply it to generated officials (D89: no real name near corruption). | WS next |
 | TACUI-BLANK | FUT-07 #4 lane B (Sonnet): Tactics opened without a current club shows an empty state with a why line, never a blank pane or a silent jump to Home (the 9 Dec report). | WS next |
 | V-CONST | FUT-07 #5 lane A (Sonnet): Read the engine version through a method so javac cannot copy a stale literal into other classes. No behaviour change, no version bump. | WS next |
