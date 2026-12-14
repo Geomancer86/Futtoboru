@@ -19,6 +19,8 @@ public class ClubEconomy {
     private static final BigDecimal PENCE_PER_POUND = BigDecimal.valueOf(240);
 
     private String standing;
+    /** ECO-SCO65: the country (data id) whose clubs alone read this row, null = every club of the standing */
+    private String country;
     private BigDecimal startingBalance = BigDecimal.ZERO;
     private double leagueAdmissionPence;
     private double cupAdmissionPence;
@@ -78,6 +80,7 @@ public class ClubEconomy {
         }
         ClubEconomy e = new ClubEconomy();
         e.standing = standing;
+        e.country = country;
         e.startingBalance = startingBalance;
         e.leagueAdmissionPence = leagueAdmissionPence;
         e.cupAdmissionPence = cupAdmissionPence;
@@ -103,9 +106,25 @@ public class ClubEconomy {
 
     /** The economy of {@code standing} in {@code economies}, else the built-in one */
     public static ClubEconomy forStanding(List<ClubEconomy> economies, String standing) {
+        return forStanding(economies, standing, null);
+    }
+
+    /**
+     * ECO-SCO65: like {@link #forStanding(List, String)}, but a club of {@code country} first reads the row of its
+     * standing that carries that country, when the season's data gives one; a row carrying a country is never read by a
+     * club of another country (D80: which countries have their own economy is data).
+     */
+    public static ClubEconomy forStanding(List<ClubEconomy> economies, String standing, String country) {
         if (economies != null) {
+            if (country != null) {
+                for (ClubEconomy e : economies) {
+                    if (e != null && country.equals(e.country) && e.standing != null && e.standing.equals(standing)) {
+                        return e;
+                    }
+                }
+            }
             for (ClubEconomy e : economies) {
-                if (e != null && e.standing != null && e.standing.equals(standing)) {
+                if (e != null && e.country == null && e.standing != null && e.standing.equals(standing)) {
                     return e;
                 }
             }
@@ -113,9 +132,17 @@ public class ClubEconomy {
         if (ContractBand.ALLIANCE.equals(standing)) {
             // ALL-01e: an Alliance club keeps the economy of a club outside the League (subscriptions, overheads,
             // friendlies) until a data season gives the Alliance its own; its league gate is LeagueGate's share
-            return forStanding(economies, ContractBand.OTHER);
+            return forStanding(economies, ContractBand.OTHER, country);
         }
         return defaults(standing);
+    }
+
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
     }
 
     /** The admission for a match of {@code matchType} ({@link Match#LEAGUE_MATCH}, ...), in pounds */

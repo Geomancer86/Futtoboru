@@ -197,4 +197,20 @@ class Eng65MoneyReviewTest {
     void lincoln() throws Exception {
         play("lincoln-city");
     }
+
+    /** ECO-SCO65: the same dump for a Scottish First and Second Division club (writes target/eng65-money/{club}.txt) */
+    @Test
+    void celtic() throws Exception {
+        play("celtic");
+    }
+
+    @Test
+    void brechinCity() throws Exception {
+        play("brechin-city");
+    }
+
+    @Test
+    void hibernian() throws Exception {
+        play("hibernian");
+    }
 }

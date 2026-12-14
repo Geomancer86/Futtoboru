@@ -689,7 +689,7 @@ SPECS = {
                       "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # G-12a: a club standing's money outside its players' wages (seasons/<id>/economy.json): starting balance and
     # subscriptions in pounds, admission in pence, shares 0-1 (docs/DATA_MODEL.md)
-    "economy": {"standing": ("enum:club_standing", True), "startingBalance": ("num", True),
+    "economy": {"standing": ("enum:club_standing", True), "country": ("str", False), "startingBalance": ("num", True),
                 "leagueAdmissionPence": ("num", True), "cupAdmissionPence": ("num", True),
                 "friendlyAdmissionPence": ("num", True), "friendlyCrowd": ("num", True),
                 "friendlyCrowdMax": ("int", True),
@@ -4013,7 +4013,7 @@ def check_economies(data: list, where: str, rep: Report):
         if not isinstance(e, dict):
             continue
         rw = f"{where}[{i}]"
-        seen[e.get("standing")] += 1
+        seen[(e.get("standing"), e.get("country"))] += 1
         for f in ("startingBalance", "leagueAdmissionPence", "cupAdmissionPence", "friendlyAdmissionPence",
                   "subscriptions", "friendlyCrowdMax", "friendlyGuarantee", "leagueCrowdScale", "leagueCrowdPull"):
             v = e.get(f)
@@ -4029,9 +4029,9 @@ def check_economies(data: list, where: str, rep: Report):
             for v in steps:
                 if isinstance(v, (int, float)) and not isinstance(v, bool) and v <= 0:
                     rep.error(rw, f"`admissionSteps` has {v}, not above 0")
-    for standing, n in seen.items():
+    for (standing, country), n in seen.items():
         if n > 1:
-            rep.error(where, f"standing `{standing}` has {n} economies")
+            rep.error(where, f"standing `{standing}`{' of ' + country if country else ''} has {n} economies")
 
 
 def check_contract_bands(data: list, where: str, rep: Report):

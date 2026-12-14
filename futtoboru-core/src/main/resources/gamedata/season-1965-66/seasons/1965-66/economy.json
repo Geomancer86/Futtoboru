@@ -47,6 +47,44 @@
   },
   {
     "standing": "other",
+    "startingBalance": 20000,
+    "leagueAdmissionPence": 42,
+    "cupAdmissionPence": 48,
+    "friendlyAdmissionPence": 30,
+    "friendlyCrowd": 0.3,
+    "friendlyCrowdMax": 20000,
+    "subscriptions": 500,
+    "overheads": 1.0,
+    "friendlyChance": 0.7,
+    "idleFriendlyChance": 0.9,
+    "friendlyGuarantee": 500,
+    "domesticGuaranteeShare": 0.1,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      24,
+      30,
+      36,
+      42,
+      48
+    ],
+    "wageShare": 0.6,
+    "leagueCrowdScale": 3.23,
+    "leagueCrowdPull": 0.857,
+    "leagueCrowdLevels": [
+      1.0,
+      1.0
+    ],
+    "confidence": "placeholder",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hibernian_F.C._season",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Kilmarnock_F.C._season",
+      "https://therangersarchives.co.uk/season-summary-1965-66/"
+    ],
+    "notes": "ECO-SCO65 (D80, placeholder D30): the Scottish League's own row (standing other, country scotland), keyed as the Scottish band of contracts.json. Before it a Scottish club read the generic `other` row (24d admission, crowd scale 2.5 on two levels, 12-club-sized economy), a non-Scottish basis. Every Scottish League club is a full professional club (contracts.json: professionalShare 1.0), so the money fields are the England League row's (overheads, friendlies, guarantee shares, same members' money anchors via squads.json subscriptions), except wageShare 0.6 (the game's default, not England's 0.8). Differences: admission 42d (3s 6d) League, 48d (4s) Cup, 30d friendly, steps 2s to 4s: a step below England's 4s terrace; nothing printed for Scotland in the repo, so all unverified placeholders. Crowd curve: pull kept at England's 0.857; scale 3.23 is the median of the three sourced Scottish League home averages of docs/data/attendance_1965-66.csv (Rangers 25,507, Hibernian 11,955, Kilmarnock 8,706) over their members' money ^ 0.857 (4.17, 3.23, 1.51); both divisions at level 1.0 (no Second Division average is printed). A game estimate, not a printed figure. wageShare 0.6 (placeholder): with the Scottish crowd and the 3s 6d price the means reckon about 1.5x the pack's wage bill at 0.8 (Celtic, Hibernian) and the committee's asks ran 1.5-1.9x the wages; at 0.6 the start bill sits at 0.8-0.9 of the means."
+  },
+  {
+    "standing": "other",
     "startingBalance": 2000,
     "leagueAdmissionPence": 24,
     "cupAdmissionPence": 24,

@@ -710,7 +710,7 @@ public class GameData {
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         // G-12a: a club standing's money outside its players' wages: starting balance and subscriptions in pounds,
         // admission in pence, shares 0-1 (DATA_MODEL.md)
-        spec("economy", "standing", "enum:club_standing!", "startingBalance", "num!", "leagueAdmissionPence", "num!",
+        spec("economy", "standing", "enum:club_standing!", "country", "str", "startingBalance", "num!", "leagueAdmissionPence", "num!",
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
                 "idleFriendlyChance", "num", "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",

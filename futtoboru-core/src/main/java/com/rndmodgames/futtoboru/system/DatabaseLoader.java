@@ -1489,6 +1489,9 @@ public class DatabaseLoader {
         for (DataRecord r : data.records("economy", season)) {
             com.rndmodgames.futtoboru.data.ClubEconomy e = new com.rndmodgames.futtoboru.data.ClubEconomy();
             e.setStanding(r.str("standing"));
+            if (r.has("country")) { // ECO-SCO65: a country's own row of its standing
+                e.setCountry(r.str("country"));
+            }
             e.setStartingBalance(r.decimal("startingBalance"));
             e.setLeagueAdmissionPence(r.decimal("leagueAdmissionPence").doubleValue());
             e.setCupAdmissionPence(r.decimal("cupAdmissionPence").doubleValue());
