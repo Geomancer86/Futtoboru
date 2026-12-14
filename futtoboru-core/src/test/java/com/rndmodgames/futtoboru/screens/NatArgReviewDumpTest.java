@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ReviewDump;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -14,7 +15,6 @@ import java.util.regex.Pattern;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -50,7 +50,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * result) to target/natarg-review/*.txt for a human review, and asserts the small things a reviewer would mock: no raw
  * keys on the national screens, nobody called up who is injured or retired, no impossible dates.
  */
-@Tag("long")
+@ReviewDump
 class NatArgReviewDumpTest {
 
     private static final long SEED = 1965L;

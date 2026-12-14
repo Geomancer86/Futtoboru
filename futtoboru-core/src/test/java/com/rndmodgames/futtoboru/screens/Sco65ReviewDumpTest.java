@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ReviewDump;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -9,7 +10,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * REV-SCO65: dumps the text of every main screen and the inbox of two Scotland 1965-66 careers (Celtic, Kilmarnock)
  * months in, to target/sco65-review/*.txt, for a human review. Not an assertion test.
  */
-@Tag("slow")
+@ReviewDump
 class Sco65ReviewDumpTest {
 
     private static final long SEED = 1965L;

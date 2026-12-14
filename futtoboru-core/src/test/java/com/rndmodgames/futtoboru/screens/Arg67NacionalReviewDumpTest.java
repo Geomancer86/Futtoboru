@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ReviewDump;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -9,7 +10,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * REV-NAC67-C (D85): dumps the text of every main screen and the inbox of an Argentine career (Boca 1965, Talleres 1967) a few
  * months in, to target/arg-review/*.txt, for a human review of words, era and money. Not an assertion test.
  */
-@Tag("long")
+@ReviewDump
 class Arg67NacionalReviewDumpTest {
 
     private static final long SEED = 1967L;

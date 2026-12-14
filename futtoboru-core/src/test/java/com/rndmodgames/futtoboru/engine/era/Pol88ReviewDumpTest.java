@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.era;
 
+import com.rndmodgames.futtoboru.ReviewDump;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.charset.StandardCharsets;
@@ -14,7 +15,6 @@ import java.util.Set;
 import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.AfterAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,7 +39,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldMode;
  * AFA executive seat, AFA presidency, driving the ASM seams (campaign, lobby, promise, stand, vision quiz, advisor,
  * temptation, clean tool). Writes target/asm-review/asm-review.txt and collects findings. No matches are played.
  */
-@Tag("long")
+@ReviewDump
 class Pol88ReviewDumpTest extends BaseTest {
 
     private static final String BODY = "fa";
