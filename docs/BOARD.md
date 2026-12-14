@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-JUJ-B (JUJ-01 lower Argentine member clubs still wages over income: median 0.59x opening by Apr 1968; JUJ-02 seam still one works letter; NamePoolTests.argentineManOf1965GetsSpanishNames 9 in 200 (red on develop?)), TEST-NAT66C (tests for the untested FIX-NAT66C paths: named XI plays + swap letter, withdrawal replacement, desk window line; drop unused nat09_line/nat23_man/uxp30_hist keys; where Brodie came from), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-JUJ-B`, `ws/TEST-NAT66C`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-NAT66-ARG (Argentina national side 1965-66 as manager: South American qualifying, call-ups from Argentine clubs (peso money, AFA budget), the 1966 World Cup played not scripted, ECS international; cards), FIX-JUJ-B (JUJ-01 lower Argentine member clubs still wages over income: median 0.59x opening by Apr 1968; JUJ-02 seam still one works letter; NamePoolTests.argentineManOf1965GetsSpanishNames 9 in 200 (red on develop?)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66-ARG`, `ws/FIX-JUJ-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
