@@ -847,13 +847,22 @@ public class MessageManager {
             content.append(continental).append("\n\n");
         }
 
-        // Result summary
-        if (match.getHomeGoals() > match.getAwayGoals()) {
+        // Result summary (CUP65-01: "after extra time" where the score came after it, then the tie's own line)
+        if (Boolean.TRUE.equals(match.getExtraTime()) && !match.getHomeGoals().equals(match.getAwayGoals())) {
+            content.append(com.rndmodgames.futtoboru.engine.cup.FullTimeWords.resultLine(homeClub.getName(),
+                    awayClub.getName(), match.getHomeGoals(), match.getAwayGoals(), true));
+        } else if (match.getHomeGoals() > match.getAwayGoals()) {
             content.append(LanguageModLoader.format("msg_match_won", homeClub.getName()));
         } else if (match.getAwayGoals() > match.getHomeGoals()) {
             content.append(LanguageModLoader.format("msg_match_won", awayClub.getName()));
         } else {
             content.append(LanguageModLoader.getValue("msg_match_drawn"));
+        }
+        String tieLine = reportGame != null && match.getCompetitionEditionId() != null
+                ? com.rndmodgames.futtoboru.engine.cup.FullTimeWords.lineOf(reportGame, match,
+                        Futtoboru.randomOf(gameInstance)) : null;
+        if (tieLine != null) {
+            content.append("\n").append(tieLine);
         }
 
         message.setActionScreen(GameScreenId.MATCH_RESULT);
