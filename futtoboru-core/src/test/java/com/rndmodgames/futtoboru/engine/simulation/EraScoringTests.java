@@ -96,8 +96,9 @@ class EraScoringTests {
         assertEquals(0.0, england.drawPull());
         // FIX-FOULS65: the post-war cover man holds behind the first defender, chargers hold off a man's back sooner;
         // CAL-DRIFT (ecs-0.75): post-war keepers 0.40/0.62 and 0.22/0.45 to 0.15/0.35 (AI sheets back in the bands);
-        // CAL-DRAWS (ecs-0.76): away noise 0.6 to 0.7 (home wins 49-50 % to ~53 %, real 53.5)
-        assertEquals(Map.of("ai.coverBehindMinM", 2.8, "ai.coverHoldsBehindMate", 1.0, "ai.chargeBehindCos", 0.4,
+        // CAL-DRAWS (ecs-0.76): away noise 0.6 to 0.7 (home wins 49-50 % to ~53 %, real 53.5);
+        // FIX-CAL88 (ecs-0.82): closing down holds back in the own third from 1946 only
+        assertEquals(Map.of("ai.coverBehindMinM", 2.8, "ai.coverHoldsBehindMate", 1.0, "ai.closingHoldsBack", 1.0, "ai.chargeBehindCos", 0.4,
                 "action.diveReachMinM", 0.15, "action.diveReachMaxM", 0.35, "action.awayNoiseGain", 0.7),
                 england.ecs());
         EraScoring.Row second = t.at(d, "england", "football-league-second");
@@ -107,7 +108,7 @@ class EraScoringTests {
         assertEquals(0.5, second.drawPull());
         EraScoring.Row scotland = t.at(d, "scotland", null);
         assertEquals(0.75, scotland.goals());
-        assertEquals(Map.of("ai.coverBehindMinM", 3.5, "ai.coverHoldsBehindMate", 1.0, "ai.chargeBehindCos", 0.4,
+        assertEquals(Map.of("ai.coverBehindMinM", 3.5, "ai.coverHoldsBehindMate", 1.0, "ai.closingHoldsBack", 1.0, "ai.chargeBehindCos", 0.4,
                 "action.diveReachMinM", 0.15, "action.diveReachMaxM", 0.35, "action.awayNoiseGain", 0.4),
                 scotland.ecs());
         EraScoring.Row argentina = t.at(d, "argentina", "argentine-primera-division");

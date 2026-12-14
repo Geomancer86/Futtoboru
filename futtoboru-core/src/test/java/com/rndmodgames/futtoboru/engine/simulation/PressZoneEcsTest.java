@@ -139,7 +139,8 @@ class PressZoneEcsTest {
     private static EcsMatchEngine engine() {
         TickProfiles data = TickProfiles.loadDefault();
         PhysicsParams era = new PhysicsParams().withEra(EraProfile.loadDefault().at(LocalDate.of(1965, 10, 2)), SEASON);
-        return new EcsMatchEngine(data.apply(era, data.unwatched(null)));
+        // FIX-CAL88: the post-war row's closing-down hold-back (era/scoring.json ai.closingHoldsBack), as CAL-TAC66 measured
+        return new EcsMatchEngine(data.apply(era, data.unwatched(null)).withTuning(java.util.Map.of("ai.closingHoldsBack", 1.0)));
     }
 
     /** Times the home side took the ball from the away side's touch with the ball in the away half. */
