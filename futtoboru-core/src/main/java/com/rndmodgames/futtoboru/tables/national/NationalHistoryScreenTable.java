@@ -96,7 +96,7 @@ public class NationalHistoryScreenTable extends VisTable {
         }
         for (NationalHistory.Man m : page.capsLeaders()) {
             NationalUx.row(caps, EntityLink.toPlayer(menuManager, m.player(), m.name()), NationalUx.piece(
-                    LanguageModLoader.format(m.caps() == 1 ? "uxp30_hist_cap_one" : "uxp30_hist_caps", m.caps(), m.goals()),
+                    com.rndmodgames.futtoboru.engine.internationals.NationalWords.capsAndGoals(m.caps(), m.goals()),
                     "text.primary"));
         }
         flow.with(caps);
@@ -107,7 +107,7 @@ public class NationalHistoryScreenTable extends VisTable {
         }
         for (NationalHistory.Man m : page.scorers()) {
             NationalUx.row(scorers, EntityLink.toPlayer(menuManager, m.player(), m.name()), NationalUx.piece(
-                    LanguageModLoader.format("uxp30_hist_goals", m.goals(), m.caps()), "text.primary"));
+                    com.rndmodgames.futtoboru.engine.internationals.NationalWords.goalsInCaps(m.goals(), m.caps()), "text.primary"));
         }
         flow.with(scorers);
 

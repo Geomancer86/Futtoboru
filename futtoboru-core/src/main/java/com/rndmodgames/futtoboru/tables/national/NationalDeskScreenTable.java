@@ -160,6 +160,11 @@ public class NationalDeskScreenTable extends VisTable {
                     CallUps.countryName(f.home()), CallUps.countryName(f.away()), competition(f.competition(), f.date())),
                     "text.primary");
         }
+        LocalDate window = desk.windowBeforeFixtures(save, day); // NAT66C-06: the next open window, not only fixed matches
+        if (window != null) {
+            line(fixtures, window.equals(day) ? LanguageModLoader.getValue("nat66c_window_open_now")
+                    : LanguageModLoader.format("nat66c_no_fixture_window", GameFormat.mediumDate(window)), "text.secondary");
+        }
         flow.with(fixtures);
 
         if (desk.next() != null) {

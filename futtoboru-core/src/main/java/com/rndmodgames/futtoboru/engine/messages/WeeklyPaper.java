@@ -452,7 +452,7 @@ public final class WeeklyPaper {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(t("paper_title", paper.name(), dateLine(monday)));
         m.setActionData(paper.id()); // NP-04: the paper this number belongs to (NewspaperView draws it from its tokens)
-        m.setPlainTextMessage(body.trim());
+        m.setPlainTextMessage(LetterTokens.tidy(body));
         m.setMessageTime(monday.atStartOfDay());
         m.setIsRead(false);
         m.setIsDeleted(false);

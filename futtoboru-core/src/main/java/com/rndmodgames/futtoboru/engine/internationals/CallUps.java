@@ -236,6 +236,7 @@ public final class CallUps {
                 }
             }
         }
+        NationalWithdrawals.daily(game, today, messages, fixtures, clubs, w, countryName); // NAT66C-02
         List<Club> pool = null;
         for (Fixture f : fixtures) {
             AwayWindows.Span home = w.span(f, f.home());
@@ -364,11 +365,15 @@ public final class CallUps {
         return last != null && !last.isBlank() ? last : fullName(p);
     }
 
-    private static String fullName(Player p) {
+    static String fullName(Player p) {
         Person person = p.getPerson();
         if (person == null) {
             return String.valueOf(p.getId());
         }
+        return fullNameOf(person);
+    }
+
+    static String fullNameOf(Person person) {
         String first = person.getName() == null ? "" : person.getName();
         String last = person.getLastname() == null ? "" : person.getLastname();
         return (first + " " + last).trim();

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.team;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -637,7 +638,7 @@ public final class TeamSheets {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("team_sheet_unavailable_letter_title",
                 opponent != null ? opponent.getName() : "", day != null ? GameFormat.mediumDate(day.toLocalDate()) : ""));
-        m.setPlainTextMessage(text.toString().trim());
+        m.setPlainTextMessage(LetterTokens.tidy(text.toString()));
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

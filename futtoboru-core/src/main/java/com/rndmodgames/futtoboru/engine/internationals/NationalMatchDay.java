@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -106,7 +107,72 @@ public final class NationalMatchDay {
         if (!s.stopped().contains(key)) {
             s.stopped().add(key);
             messages.deliverMessage(preview(game, f));
+            Message swapped = swapLetter(game, f, sides(game, f)); // NAT66C-04: no silent change to the XI he named
+            if (swapped != null) {
+                messages.deliverMessage(swapped);
+            }
         }
+    }
+
+    /**
+     * NAT66C-04: when a man of the XI the player named does not play (hurt, or not fit and free), the letter that says
+     * who is out and why, and who takes his place. Null when the XI is as he named it (or he named none).
+     */
+    public static Message swapLetter(SaveGame game, CallUps.Fixture f, Sides s) {
+        String own = NationalJob.country(game);
+        if (s == null || own == null) {
+            return null;
+        }
+        List<Long> named = NationalPool.namedXi(game, own);
+        if (named.isEmpty()) {
+            return null;
+        }
+        NationalSelection.Squad squad = own.equals(f.home()) ? s.home() : s.away();
+        List<Player> played = new java.util.ArrayList<>();
+        for (NationalSelection.Chosen c : squad.xi(CallUps.SIDE)) {
+            played.add(c.player());
+        }
+        java.util.Set<Long> playedIds = new java.util.HashSet<>();
+        for (Player p : played) {
+            playedIds.add(p.getId());
+        }
+        List<Player> instead = new java.util.ArrayList<>();
+        for (Player p : played) {
+            if (!named.contains(p.getId())) {
+                instead.add(p);
+            }
+        }
+        StringBuilder lines = new StringBuilder();
+        int k = 0;
+        for (Long id : named) {
+            if (playedIds.contains(id)) {
+                continue;
+            }
+            Player out = findMan(game, id);
+            if (out == null) {
+                continue;
+            }
+            String why = LanguageModLoader.getValue(out.getInjury() != null ? "nat66c_swapped_hurt" : "nat66c_swapped_not_called");
+            String name = LetterTokens.player(out, CallUps.fullName(out));
+            Player in = k < instead.size() ? instead.get(k) : null;
+            k++;
+            lines.append(in == null ? LanguageModLoader.format("nat66c_swapped_line_none", name, why)
+                    : LanguageModLoader.format("nat66c_swapped_line", name, why, LetterTokens.player(in, CallUps.fullName(in))))
+                    .append('\n');
+        }
+        if (lines.length() == 0) {
+            return null;
+        }
+        Message m = letter(MSG_PREVIEW, game);
+        m.setTitle(dated(LanguageModLoader.format("nat66c_swapped_title", CallUps.countryName(
+                own.equals(f.home()) ? f.away() : f.home())), f.date()));
+        LetterTokens.set(m, LanguageModLoader.format("nat66c_swapped_text", GameFormat.mediumDate(f.date())) + "\n\n"
+                + LetterTokens.tidy(lines.toString()));
+        return m;
+    }
+
+    private static Player findMan(SaveGame game, Long id) {
+        return com.rndmodgames.futtoboru.engine.recruitment.Registrations.findMan(game, id);
     }
 
     /** The squads and tactics {@code f} is played with, or null when a side cannot field a team. */
@@ -120,9 +186,11 @@ public final class NationalMatchDay {
         NationalManagers.Post am = NationalManagers.ensure(game, nat, f.away(), f.date());
         // NAT-21 (Q-NAT-4 A): a side short of men is made up with generated men, so the player's match is always played
         NationalSelection.Squad home = NationalPool.order(game, f.home(), NationalGenerated.topUp(game, f.home(), f.date(),
-                InternationalPlay.squad(clubs, f, f.home(), NationalManagers.nudge(hm, f.home()))));
+                NationalPool.withNamed(game, f.home(), f.date(),
+                        InternationalPlay.squad(clubs, f, f.home(), NationalManagers.nudge(hm, f.home())))));
         NationalSelection.Squad away = NationalPool.order(game, f.away(), NationalGenerated.topUp(game, f.away(), f.date(),
-                InternationalPlay.squad(clubs, f, f.away(), NationalManagers.nudge(am, f.away()))));
+                NationalPool.withNamed(game, f.away(), f.date(),
+                        InternationalPlay.squad(clubs, f, f.away(), NationalManagers.nudge(am, f.away())))));
         if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
             return null;
         }
@@ -154,7 +222,8 @@ public final class NationalMatchDay {
         if (squad.men().size() < CallUps.SIDE && country.equals(NationalJob.country(game))) {
             squad = new NationalSelection.Squad(NationalPool.eligible(game, country, day));
         }
-        return NationalPool.order(game, country, NationalGenerated.topUp(game, country, day, squad));
+        return NationalPool.order(game, country, NationalGenerated.topUp(game, country, day,
+                NationalPool.withNamed(game, country, day, squad)));
     }
 
     /** The player's own tactic for his side (NAT-19), else the manager's style, else null (the era's pick). */
