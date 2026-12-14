@@ -134,4 +134,22 @@ class FixCup65Tests extends BaseTest {
         assertEquals(1, FixtureClash.clashes(own, tue.toLocalDate()).size(), "three days apart is no clash");
         assertTrue(FixtureClash.clashes(own, LocalDate.of(1965, 9, 29)).isEmpty(), "the first is behind us");
     }
+
+    @Test
+    void otherClubsCupTiesSittingInHisListAreNoClash() { // CUP65-06
+        EngineTestWorld world = new EngineTestWorld(application, 3);
+        Club own = world.club(0);
+        LocalDateTime sat = LocalDateTime.of(1966, 3, 26, 15, 0);
+        Match mine = world.leagueMatch(own, world.club(1));
+        Match foreign1 = world.leagueMatch(world.club(1), world.club(2));
+        Match foreign2 = world.leagueMatch(world.club(2), world.club(1));
+        for (Match m : List.of(mine, foreign1, foreign2)) {
+            m.setMatchType(Match.CUP_MATCH);
+            m.setMatchDateTime(sat);
+            if (!own.getScheduledMatches().contains(m)) {
+                own.getScheduledMatches().add(m);
+            }
+        }
+        assertTrue(FixtureClash.clashes(own, sat.toLocalDate()).isEmpty());
+    }
 }
