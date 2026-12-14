@@ -137,6 +137,12 @@ class SigningE2ETests extends BaseTest {
                         || (seller.getPlayers().size() < 20 && men.indexOf(p) < 14)) { // his club's regulars it keeps
                     continue;
                 }
+                // a man the buyer's committee could pay (its means): a small club cannot meet a big club's wage
+                int wage = com.rndmodgames.futtoboru.data.ContractBand.shillings(seller.getContractForPlayer(p.getId()).getWeeklyWage());
+                int offered = TransferMoney.shillings(seller, buyer, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));
+                if (!Poaching.canPay(game, buyer, offered, day)) {
+                    continue;
+                }
                 AskingPrice.Ask ask = AskingPrice.answer(game, seller, p, day.atTime(10, 0));
                 if (ask.pence() != null && !ask.willNotSell() && ask.pence() < 240 * 30000) {
                     return p;
@@ -230,7 +236,9 @@ class SigningE2ETests extends BaseTest {
 
     @Test
     void argentina1967TheManagerBuysAManFromAnotherClub() {
-        start(1967L, "1967", "argentina", "boca-juniors", Profession.MANAGER, LocalDateTime.of(1930, 7, 14, 0, 0));
+        // a club whose books carry its wage bill: the big clubs start at 2x their means (bill 650k a week against
+        // means 350k), where the committee's FIX-AIMONEY vote refuses any new wage, so Boca cannot buy a man at start
+        start(1967L, "1967", "argentina", "flandria-1965", Profession.MANAGER, LocalDateTime.of(1930, 7, 14, 0, 0));
         bidAndSign(game.getCurrentClub());
     }
 
