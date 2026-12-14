@@ -137,6 +137,7 @@ class Eng65ReviewDumpTest {
             }
         }
         DumpStamp.write(dir.resolve("inbox.txt"), inbox);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "Eng65-" + dir.getFileName(), Path.of("target", "review-letters"));
 
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);

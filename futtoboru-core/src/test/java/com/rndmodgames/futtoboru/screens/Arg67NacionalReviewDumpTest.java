@@ -156,6 +156,7 @@ class Arg67NacionalReviewDumpTest {
             }
         }
         DumpStamp.write(dir.resolve("inbox.txt"), inbox);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "Arg67Nacional-" + dir.getFileName(), Path.of("target", "review-letters"));
         java.util.Map<com.rndmodgames.futtoboru.data.Match, Boolean> all = new java.util.IdentityHashMap<>();
         for (com.rndmodgames.futtoboru.data.Club c : game.getAllClubs()) {
             for (com.rndmodgames.futtoboru.data.Match m : c.getPlayedMatches()) {

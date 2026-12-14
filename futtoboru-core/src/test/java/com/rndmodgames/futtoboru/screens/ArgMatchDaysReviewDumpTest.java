@@ -140,6 +140,7 @@ class ArgMatchDaysReviewDumpTest {
             }
         }
         DumpStamp.write(dir.resolve("inbox.txt"), inbox);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "ArgMatchDays-" + dir.getFileName(), Path.of("target", "review-letters"));
 
         // league-wide numbers: every played match of every club, once
         java.util.Map<com.rndmodgames.futtoboru.data.Match, Boolean> all = new java.util.IdentityHashMap<>();

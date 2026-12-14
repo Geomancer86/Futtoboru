@@ -157,6 +157,7 @@ class Eng88ReviewDumpTest {
             }
         }
         DumpStamp.write(dir.resolve("inbox.txt"), inbox);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "Eng88-" + dir.getFileName(), Path.of("target", "review-letters"));
 
         if (ecs) {
             StringBuilder matches = new StringBuilder();
