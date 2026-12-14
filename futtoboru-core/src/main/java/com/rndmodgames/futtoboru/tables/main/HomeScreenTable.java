@@ -376,11 +376,19 @@ public class HomeScreenTable extends VisTable {
             return null;
         }
         HomeDashboard.Fixture next = dashboard.getNextFixture();
+        java.util.function.Consumer<GameScreenId> open = screen -> {
+            if (menuManager != null) {
+                menuManager.openMenuEntry(screen);
+            }
+        };
         return new ManagerWeekCard(ManagerWeek.of(save, club, dashboard.getDate().toLocalDate(),
-                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0), screen -> {
-                    if (menuManager != null) {
-                        menuManager.openMenuEntry(screen);
-                    }
+                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0),
+                com.rndmodgames.futtoboru.engine.inbox.WhoRuns.lines(save, club),
+                com.rndmodgames.futtoboru.engine.inbox.WhoRuns.askPending(save), open, line -> {
+                    open.accept(com.rndmodgames.futtoboru.engine.inbox.WhoRuns.takeBack(save, club, line));
+                }, trainer -> {
+                    com.rndmodgames.futtoboru.engine.inbox.WhoRuns.answer(save, club, trainer, dashboard.getDate());
+                    open.accept(GameScreenId.HOME);
                 });
     }
 

@@ -522,7 +522,7 @@ public final class Training {
      * or era week of his, not handed to the trainer by the inbox): its trainer then sets the week by the AI clubs' rule
      * (pre-season, cup week, recovery when the men are worn), so an untouched club trains like its AI self.
      */
-    static boolean untouchedMine(SaveGame game, Club club, ClubTraining t) {
+    public static boolean untouchedMine(SaveGame game, Club club, ClubTraining t) {
         if (club != game.getCurrentClub() || com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(game,
                 club)) {
             return false;
