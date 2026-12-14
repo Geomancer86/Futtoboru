@@ -67,6 +67,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.ui.LoadingOverlay;
+import com.rndmodgames.futtoboru.system.newgame.StartRun;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -2623,22 +2624,7 @@ public class NewCareerScreen implements Screen {
         if (choices.startDate() == StartDate.OPENING && !builder.opensAtOpening(choices.season())) {
             choices.startDate(StartDate.APRIL); // POL-14: a season picked after the dial was left alone
         }
-        if (choices.startDate() != StartDate.APRIL) {
-            startInAugust();
-            return;
-        }
-        try {
-            builder.start(choices);
-        } catch (RuntimeException e) {
-            // the window stays open; the log has the details
-            Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", e);
-            startGuard.finish();
-            footerError.setText(text("newcareer_start_failed"));
-            return;
-        }
-        leaving = true;
-        game.getSession().navigation().reset();
-        game.changeScreen(Futtoboru.GAME_SCREEN);
+        startInAugust(); // FIX-LOADING: every start builds off the render thread behind the loading view
     }
 
     /** FIX-START-REENTRY: one start at a time; released on failure (a success leaves the screen) */
@@ -2655,6 +2641,12 @@ public class NewCareerScreen implements Screen {
         return builder.startOptions(choices.season());
     }
 
+    /**
+     * FIX-LOADING: the whole career build (the world's setup, the close season's days, the desk) runs on a worker while the
+     * screen is held and the loading view draws the stage in words, a bar and "Days: 31 of 107"; the render thread only
+     * polls (the screen change and every GL call stay here). Was: the April start froze the render thread with nothing
+     * drawn, the others a footer line the player did not see.
+     */
     private void startInAugust() {
         if (starting) {
             return;
@@ -2664,9 +2656,16 @@ public class NewCareerScreen implements Screen {
         String working = workingLine(choices.startDate(),
                 choices.club() != null ? choices.club().getName() : null, workingTarget());
         footerError.setText(working);
-        choices.progress(new StartProgress() { // FIX-START-HOLIDAY: "Day 31 of 107: 31 Jan 1965" as the days run
+        StartRun run = new StartRun();
+        choices.progress(new StartProgress() {
+            @Override
+            public void stage(String key) {
+                run.stage(key);
+            }
+
             @Override
             public void day(int done, int total, java.time.LocalDate date) {
+                run.day(done, total, date);
                 String line = progressLine(working, done, total, date);
                 Gdx.app.postRunnable(() -> {
                     if (starting && !startCancelled) {
@@ -2677,32 +2676,61 @@ public class NewCareerScreen implements Screen {
 
             @Override
             public boolean cancelled() {
-                return startCancelled;
+                return startCancelled || run.cancelled();
             }
         });
-        Thread worker = new Thread(() -> {
-            RuntimeException failure = null;
+        if (Gdx.gl == null) { // no window (tests): the same build, run at once
+            RuntimeException failed = null;
             try {
                 builder.start(choices);
             } catch (RuntimeException e) {
-                failure = e;
+                failed = e;
             }
-            final RuntimeException failed = failure;
-            Gdx.app.postRunnable(() -> {
-                starting = false;
-                if (failed != null) {
-                    Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
-                    startGuard.finish();
-                    footerError.setText(text("newcareer_start_failed"));
-                    return;
-                }
-                leaving = true;
-                game.getSession().navigation().reset();
-                game.changeScreen(Futtoboru.GAME_SCREEN);
-            });
-        }, "august-start");
+            run.finish();
+            finishStart(failed);
+            return;
+        }
+        final java.util.concurrent.atomic.AtomicReference<RuntimeException> failure = new java.util.concurrent.atomic.AtomicReference<>();
+        Thread worker = new Thread(() -> {
+            try {
+                builder.start(choices);
+            } catch (RuntimeException e) {
+                failure.set(e);
+            } finally {
+                run.finish();
+            }
+        }, "career-start");
         worker.setDaemon(true);
         worker.start();
+        String why = choices.club() != null
+                ? LanguageModLoader.format("start_loading_why", choices.club().getName())
+                : LanguageModLoader.getValue("start_loading_why_world");
+        game.holdScreen(new SaveLoadingView("load_building_world", why, run, () -> {
+            if (!worker.isAlive()) {
+                finishStart(failure.get());
+            }
+        }, stage.getBatch()).onEscape(() -> {
+            startCancelled = true;
+            run.cancel();
+        }));
+    }
+
+    /** FIX-LOADING: the worker is over: back on the render thread, the screen returns and the career opens (or says why not) */
+    private void finishStart(RuntimeException failed) {
+        if (!starting) {
+            return;
+        }
+        starting = false;
+        game.releaseScreen();
+        if (failed != null) {
+            Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
+            startGuard.finish();
+            footerError.setText(text("newcareer_start_failed"));
+            return;
+        }
+        leaving = true;
+        game.getSession().navigation().reset();
+        game.changeScreen(Futtoboru.GAME_SCREEN);
     }
 
     /** FIX-START-HOLIDAY: set by Back/Esc while the start runs (read by the worker before each day) */

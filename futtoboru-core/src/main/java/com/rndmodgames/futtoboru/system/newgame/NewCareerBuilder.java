@@ -1246,6 +1246,7 @@ public final class NewCareerBuilder {
 
     public SaveGame start(NewCareerChoices choices) {
 
+        choices.progress().stage(StartRun.SETUP); // FIX-LOADING: the loading view names the stage
         applySeed(choices);
         Season startingSeason = choices.season();
         List<Country> selectedCountries = new ArrayList<>(choices.countries());
@@ -1492,6 +1493,7 @@ public final class NewCareerBuilder {
             }
         }
 
+        choices.progress().stage(StartRun.DESK);
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
         Club deskClub = currentGame.getCurrentClub();
         com.rndmodgames.futtoboru.engine.inbox.DeskPreset desk = choices.deskPresetFor(startRung);

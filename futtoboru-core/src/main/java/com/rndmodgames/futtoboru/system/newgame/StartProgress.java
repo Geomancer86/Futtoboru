@@ -16,6 +16,10 @@ public interface StartProgress {
     /** @param done days played so far, @param total days to the desk day, @param date the game's date now */
     void day(int done, int total, LocalDate date);
 
+    /** FIX-LOADING: the build enters a named stage (a language key: "start_stage_close_season") */
+    default void stage(String key) {
+    }
+
     /** true to stop before the next day (the career begins on the day reached) */
     default boolean cancelled() {
         return false;
