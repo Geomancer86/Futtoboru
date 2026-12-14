@@ -676,6 +676,59 @@ class IntervalPanelFlowTest extends BaseTest {
         }
     }
 
+    /**
+     * TACUI-HT: every setting the 1965 half-time grid offers (the shape group's centre half, wing halves and
+     * interchange included) has a drop-down, picking the other step is an order that reaches the engine, and the panel
+     * fits 960x540 and 1280x720.
+     */
+    @Test
+    @SuppressWarnings("unchecked")
+    void everyOfferedHalfTimeSettingHasADropDownAndItsPickIsAnOrder() {
+        for (int[] size : new int[][] { { 960, 540 }, { 1280, 720 } }) {
+            world();
+            java.time.LocalDateTime day = java.time.LocalDateTime.of(1965, 9, 4, 15, 0);
+            world.game.setGameDate(day);
+            match.setMatchDateTime(day);
+            Stage stage = stage(size[0], size[1]);
+            try {
+                MatchResultScreenTable screen = playToInterval(stage);
+                screen.advanceTicker(MinuteTicker.SECONDS);
+                settle(stage);
+                IntervalStepsPanel steps = screen.stepsPanel();
+                assertNotNull(steps);
+                com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue cat =
+                        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault();
+                List<Integer> expected = new ArrayList<>();
+                for (com.rndmodgames.futtoboru.engine.tactics.TacticSteps.Offer o
+                        : com.rndmodgames.futtoboru.engine.tactics.TacticSteps.offered(cat, 1965, null, false)) {
+                    com.kotcrab.vis.ui.widget.VisSelectBox<Object> box = steps.findActor(
+                            com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK + o.setting().id());
+                    assertNotNull(box, "a drop-down for " + o.setting().id());
+                    com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step other = o.steps().stream()
+                            .filter(st -> !st.id().equals(o.setting().defaultId())).findFirst().orElseThrow();
+                    String label = com.rndmodgames.futtoboru.engine.tactics.TacticWords.text(other.labelKey(), true);
+                    for (Object item : box.getItems()) {
+                        if (item.toString().equals(label)) {
+                            box.setSelected(item);
+                        }
+                    }
+                    expected.add(com.rndmodgames.futtoboru.engine.tactics.TacticSteps.code(other));
+                }
+                assertEquals(expected, steps.codes(), "one order per offered setting");
+                assertTrue(expected.size() >= 20, "the grid is the whole in-play sheet: " + expected.size());
+                settle(stage);
+                inside(stage, screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME));
+                ((VisTextButton) screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT"))
+                        .setChecked(true);
+                settle(stage);
+                assertNull(world.engine.matchAtInterval(), "the word with the steps ends the interval");
+                assertTrue(home.getPlayedMatches().contains(match));
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** TAC66-13b: 1888 has no modern book: no step section */
     @Test
     void anOldBookHasNoStepSection() {

@@ -18,8 +18,9 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
  * "setting:step" id, which never changes, so a saved order log replays whatever rows the catalogue gains). The classic
  * book keeps the seven {@code TeamInstruction} orders ({@link #modernOrders}).
  *
- * <p>Left out of the in-match list: the shape group (the SHAPE order changes the shape), the passing game (the STYLE
- * order) and the toss (decided before the kick-off). A step is offered when its era gate allows it in the match's
+ * <p>Left out of the in-match list: the shape itself (the SHAPE order changes the shape), the passing game (the STYLE
+ * order) and the toss (decided before the kick-off). TACUI-HT: the other settings of the shape group (centre half,
+ * wing halves, interchange) are knob steps like any other and are ordered in play. A step is offered when its era gate allows it in the match's
  * season and country ({@link TacticEra#checkStep}: a step still flagged {@code needsEngine} is not), the sheet of that
  * book shows it ({@link TacticWords#shown}), and its setting has another step to go to.
  */
@@ -69,7 +70,7 @@ public final class TacticSteps {
         boolean modern = modernOrders(season, country);
         List<Offer> out = new ArrayList<>();
         for (Setting s : catalogue.settings()) {
-            if (TacticCatalogue.SHAPE.equals(s.group()) || NOT_IN_PLAY.contains(s.id())
+            if (TacticCatalogue.SHAPE.equals(s.id()) || NOT_IN_PLAY.contains(s.id())
                     || !TacticWords.shown(s, season, anachronism, false)) {
                 continue;
             }
