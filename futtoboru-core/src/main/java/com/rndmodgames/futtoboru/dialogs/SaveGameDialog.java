@@ -300,6 +300,11 @@ public class SaveGameDialog extends VisDialog {
 
     /** @return the manager's name and the in-game date, e.g. "Test Manager 1888-05-30" */
     private String defaultName() {
+        return defaultNameFor(saveGame);
+    }
+
+    /** POL-13: the same name for the quick save */
+    public static String defaultNameFor(SaveGame saveGame) {
         StringBuilder sb = new StringBuilder();
         if (saveGame != null && saveGame.getOwner() != null) {
             if (saveGame.getOwner().getName() != null) {
