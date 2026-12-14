@@ -103,7 +103,11 @@ public final class TabledMotions {
             if (!TrainerHiring.canDismiss(game, club)) {
                 return "motion_no_trainer";
             }
-            return sackedRecently(c, now) ? "tabled_sack_grace" : null; // NAC67-33
+            if (sackedRecently(c, now) || TrainerHiring.changedRecently(game, club, now)
+                    || (!TeamSheets.isManaged(club, game) && !TrainerHiring.committeeHasGroundsToSack(game, club, now))) {
+                return "tabled_sack_grace"; // NAC67-33; REV-ARG68-RE: an AI committee needs grounds, a year's turnover guard
+            }
+            return null;
         case CommitteeMotion.FRIENDLY_ABROAD:
             // the month before the close season and its first month (England: April-May)
             LocalDate closeStart = com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.closeSeasonStart(now.getYear());

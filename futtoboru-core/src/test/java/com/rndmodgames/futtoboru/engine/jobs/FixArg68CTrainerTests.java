@@ -33,4 +33,12 @@ class FixArg68CTrainerTests {
         assertEquals(365, TrainerHiring.TURNOVER_DAYS);
         assertTrue(TrainerHiring.POOR_AND_WEAK_CHANCE <= 0.15 && TrainerHiring.POACH_CHANCE <= 0.15);
     }
+
+    @Test
+    void revArg68ReAnAiCommitteeWithoutAManHasNoGroundsToSack() {
+        SaveGame game = new SaveGame();
+        Club club = new Club();
+        club.setId(9L);
+        assertFalse(TrainerHiring.committeeHasGroundsToSack(game, club, LocalDateTime.of(1967, 9, 15, 9, 0)));
+    }
 }
