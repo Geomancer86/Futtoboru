@@ -40,7 +40,9 @@ public final class FixtureClash {
             if (m != null && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null && m.getMatchType() != null
                     && m.getMatchType() != Match.FRIENDLY_MATCH && !m.getMatchDateTime().toLocalDate().isBefore(from)
                     && !m.getMatchDateTime().toLocalDate().isAfter(from.plusDays(LOOKAHEAD_DAYS))
-                    && !upcoming.contains(m)) {
+                    && !upcoming.contains(m) && club.getId() != null
+                    && (club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))) {
+                // CUP65-06: a cup's future-round slots sit in every entrant's list until the draw: only his own ties count
                 upcoming.add(m);
             }
         }
