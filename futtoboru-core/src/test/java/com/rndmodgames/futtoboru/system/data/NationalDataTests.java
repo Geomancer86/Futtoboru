@@ -85,7 +85,7 @@ class NationalDataTests {
         assertFalse(n.selection("scotland", LocalDate.of(1890, 1, 1)).picksAbroad());
         assertEquals("selection-scotland-1954", n.selection("scotland", LocalDate.of(1954, 1, 1)).id());
         assertNull(n.selection("england", LocalDate.of(1880, 1, 1)), "before the first row");
-        assertNull(n.selection("chile", LocalDate.of(1966, 1, 1)), "no row: the caller's default");
+        assertNull(n.selection("el-salvador", LocalDate.of(1966, 1, 1)), "no row: the caller's default");
     }
 
     @Test

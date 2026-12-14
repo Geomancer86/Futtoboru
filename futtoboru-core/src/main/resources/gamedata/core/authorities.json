@@ -776,5 +776,37 @@
       "https://en.wikipedia.org/wiki/CONMEBOL"
     ],
     "notes": "NAT-FMT-COPA (D88): the authority row of era body `fvf` so the side has a body for its national posts and windows (a Copa America side from 1975). Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership year of countries.json (1 Jan, placeholder)."
+  },
+  {
+    "id": "ffch",
+    "name": "Federacion de Futbol de Chile",
+    "shortName": "FFCh",
+    "country": "chile",
+    "parent": "conmebol",
+    "parentFrom": "1916-07-09T00:00:00",
+    "level": 2,
+    "founded": "1895-06-19T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Federation_of_Chile",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-D-CSUR (D88): the authority row of era body `ffch` so the side has a body for its national posts and windows. Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership date of the era body."
+  },
+  {
+    "id": "fpf-peru",
+    "name": "Federacion Peruana de Futbol",
+    "shortName": "FPF",
+    "country": "peru",
+    "parent": "conmebol",
+    "parentFrom": "1925-01-01T00:00:00",
+    "level": 2,
+    "founded": "1922-08-23T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peruvian_Football_Federation",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-D-CSUR (D88): the authority row of era body `fpf-peru` so the side has a body for its national posts and windows. Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership date of the era body."
   }
 ]
