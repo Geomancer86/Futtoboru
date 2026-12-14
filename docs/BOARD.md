@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-PRESS-B (FUT-07 card 17 pulled forward, D101 balance fix within a day, Opus: pressHigh net +0.27 (se 0.14): the beaten-press window opens on any ball out of the zone and 78% end won back in ~5 s (GA +0.05); the reserve gate keeps the press on through 60; fix the cause, no new tunable), FH-LITE-ENG-a (FUT-07 card 10: first hour through the real widgets, part one: New Career, Liverpool 1965-66, answer what asks, pick the eleven; seconds and clicks to the first kick-off, headless), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-PRESS-B`, `ws/FH-LITE-ENG-a`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ENG65C-01b-B (FUT-07 card 11, D102 last money round: 1965-66 English/Scottish grounds have no value, so upkeep falls to the 5000 default; fill ground values from repo data only (capacity, stand data, 1965 setup) by the 1965 economy method, placeholder D30, else a research-B3 card), FH-LITE-ENG-a (FUT-07 card 10: first hour through the real widgets, part one: New Career, Liverpool 1965-66, answer what asks, pick the eleven; seconds and clicks to the first kick-off, headless), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ENG65C-01b-B`, `ws/FH-LITE-ENG-a`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -180,7 +180,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
-| ENG65C-01b-B | FUT-07 #11 lane A (Sonnet): ENG65C-01b found English 1965 grounds have no value (upkeep now defaults to 5000); D102 one more money round: ground values for 1965-66 grounds from repo data only, else a research-B3 card. | WS next |
 | FH-LITE-ENG-b | FUT-07 #12 lane B (Sonnet): First hour, part two: play the first League Saturday, read the result, Continue to Monday; print seconds to kick-off against VISION's 15 minutes. | WS next |
 | CAL-STEP-GOLD | FUT-07 #13 lane A (Opus): One seeded golden match per closing, tempo and marking step, for an 1888 side and a 1965 side that really use the step, so a leak across eras turns a quick test red. | WS next |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
