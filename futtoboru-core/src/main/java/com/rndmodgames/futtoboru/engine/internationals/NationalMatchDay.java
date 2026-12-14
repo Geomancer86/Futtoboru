@@ -212,16 +212,14 @@ public final class NationalMatchDay {
         if (messages != null) {
             Message m = report(game, f, e);
             if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
-                LetterTokens.append(m, " " + LanguageModLoader.getValue(
-                        tie.winner().equals(NationalJob.country(game)) ? "nat21_ko_through" : "nat21_ko_out"));
+                LetterTokens.append(m, " " + LanguageModLoader.getValue(koKey(game, f, tie)));
             }
             messages.deliverMessage(m);
             Press.Paper second = secondPaper(game);
             if (second != null) { // NATARG-02: the country's other paper (the English-language one) reports it too
                 Message other = report(game, f, e, second);
                 if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
-                    LetterTokens.append(other, " " + LanguageModLoader.getValue(
-                            tie.winner().equals(NationalJob.country(game)) ? "nat21_ko_through" : "nat21_ko_out"));
+                    LetterTokens.append(other, " " + LanguageModLoader.getValue(koKey(game, f, tie)));
                 }
                 messages.deliverMessage(other);
             }
@@ -229,11 +227,18 @@ public final class NationalMatchDay {
         return e;
     }
 
+    /** NAT66B-08: the closing line of a knock-out report: through, out, or (the final) the champions or the beaten finalists. */
+    public static String koKey(SaveGame game, CallUps.Fixture f, TournamentState.Match tie) {
+        boolean won = tie.winner().equals(NationalJob.country(game));
+        boolean last = "final".equals(TournamentPlay.stageOf(game, f));
+        return last ? (won ? "nat66b_ko_champions" : "nat66b_ko_runnersup") : won ? "nat21_ko_through" : "nat21_ko_out";
+    }
+
     /**
      * NATARG-02: a second paper of the player's country, read in the year: the last of its press that is not the own
      * paper (the data lists the English-language paper after the Spanish ones); null when the country has one paper.
      */
-    static Press.Paper secondPaper(SaveGame game) {
+    public static Press.Paper secondPaper(SaveGame game) {
         DatabaseLoader db = DatabaseLoader.getInstance();
         Press press = db == null ? Press.none() : db.getPress();
         LocalDate day = game.getGameDate() == null ? null : game.getGameDate().toLocalDate();
@@ -241,7 +246,8 @@ public final class NationalMatchDay {
                 .during(day == null ? null : day.getYear()).all();
         Press.Paper own = paper(game);
         for (int i = all.size() - 1; i >= 0; i--) {
-            if (!all.get(i).id().equals(own.id())) {
+            // NAT66B-06: a regional paper (the Ulster paper of England's pool) is not a national word on the side
+            if (!all.get(i).id().equals(own.id()) && all.get(i).regions().isEmpty()) {
                 return all.get(i);
             }
         }

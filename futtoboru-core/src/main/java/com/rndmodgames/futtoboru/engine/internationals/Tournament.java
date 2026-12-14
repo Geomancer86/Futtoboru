@@ -706,6 +706,11 @@ public final class Tournament {
      */
     static String hostOf(GameData data, String competition, List<Fixture> fixtures) {
         NationalData.Edition e = data == null ? null : NationalData.of(data).edition(competition);
+        NationalData.Competition m = data == null ? null : meta(data, competition);
+        // NAT66B-02: a round-robin or qualifying group is home and away (the Home Championship: England v Ireland at Wembley is no neutral match)
+        if (m != null && ("round-robin".equals(m.kind()) || "qualifying".equals(m.kind()))) {
+            return null;
+        }
         return e != null && e.hosts() != null && e.hosts().isEmpty() ? null : fixtures.get(0).home();
     }
 
