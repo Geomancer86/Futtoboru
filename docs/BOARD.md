@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NAT66B (NAT66B-03 knock-out letters without extra time/replay/lots; 04 Home Championship has no champion; 07 no call-ups or squad letters for round-robin/World Cup matches; 09 missing previews; 10 no gate income in the national ledger), ECO-SCO65 (Scottish League 1965-66 clubs read the generic "other" economy row: 24d price, no crowd curve; prices, crowds, means and asks for Scotland), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAT66B`, `ws/ECO-SCO65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-NAT66B (NAT66B-03 knock-out letters without extra time/replay/lots; 04 Home Championship has no champion; 07 no call-ups or squad letters for round-robin/World Cup matches; 09 missing previews; 10 no gate income in the national ledger), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NAT66B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
