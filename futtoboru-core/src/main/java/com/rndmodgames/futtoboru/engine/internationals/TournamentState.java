@@ -76,6 +76,27 @@ public final class TournamentState {
             return winner;
         }
 
+        /** Goals at the end of extra time (the 90 minutes' goals plus extra time's; equal to them without extra time). */
+        public int homeEt() {
+            return homeEt;
+        }
+
+        public int awayEt() {
+            return awayEt;
+        }
+
+        public boolean extraTime() {
+            return extraTime;
+        }
+
+        public boolean replay() {
+            return replay;
+        }
+
+        public boolean lots() {
+            return lots;
+        }
+
         public String engine() {
             return engine;
         }

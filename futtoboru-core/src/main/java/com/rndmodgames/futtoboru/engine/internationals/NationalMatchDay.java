@@ -137,8 +137,8 @@ public final class NationalMatchDay {
     static Sides tournamentSides(SaveGame game, CallUps.Fixture f) {
         List<Club> clubs = NationalCapped.uniqueClubs(game, f.date());
         NationalData nat = CallUps.national();
-        NationalSelection.Squad home = tournamentSquad(game, clubs, f.home(), f.date());
-        NationalSelection.Squad away = tournamentSquad(game, clubs, f.away(), f.date());
+        NationalSelection.Squad home = tournamentSquad(game, clubs, f, f.home());
+        NationalSelection.Squad away = tournamentSquad(game, clubs, f, f.away());
         if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
             return null;
         }
@@ -146,8 +146,11 @@ public final class NationalMatchDay {
                 tacticOf(game, f, f.away(), NationalManagers.ensure(game, nat, f.away(), f.date())));
     }
 
-    private static NationalSelection.Squad tournamentSquad(SaveGame game, List<Club> clubs, String country, LocalDate day) {
-        NationalSelection.Squad squad = TournamentPlay.squad(clubs, country, day);
+    private static NationalSelection.Squad tournamentSquad(SaveGame game, List<Club> clubs, CallUps.Fixture f, String country) {
+        LocalDate day = f.date();
+        // NAT66B-07: a round-robin's men are the ones CallUps named for the match, as for any international
+        NationalSelection.Squad squad = TournamentPlay.calledUp(f) ? InternationalPlay.squad(clubs, f, country)
+                : TournamentPlay.squad(clubs, country, day);
         if (squad.men().size() < CallUps.SIDE && country.equals(NationalJob.country(game))) {
             squad = new NationalSelection.Squad(NationalPool.eligible(game, country, day));
         }
@@ -212,19 +215,43 @@ public final class NationalMatchDay {
         if (messages != null) {
             Message m = report(game, f, e);
             if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
-                LetterTokens.append(m, " " + LanguageModLoader.getValue(koKey(game, f, tie)));
+                LetterTokens.append(m, " " + koLine(game, f, tie));
             }
             messages.deliverMessage(m);
             Press.Paper second = secondPaper(game);
             if (second != null) { // NATARG-02: the country's other paper (the English-language one) reports it too
                 Message other = report(game, f, e, second);
                 if (tie != null && TournamentPlay.knockout(game, f) && tie.winner() != null) {
-                    LetterTokens.append(other, " " + LanguageModLoader.getValue(koKey(game, f, tie)));
+                    LetterTokens.append(other, " " + koLine(game, f, tie));
                 }
                 messages.deliverMessage(other);
             }
         }
         return e;
+    }
+
+    /**
+     * NAT66B-03: the closing line of a knock-out report with how the tie was decided: the score after extra time,
+     * a replay, or the drawing of lots, then through/out/champions ({@link #koKey}).
+     */
+    public static String koLine(SaveGame game, CallUps.Fixture f, TournamentState.Match tie) {
+        return howDecided(tie) + LanguageModLoader.getValue(koKey(game, f, tie));
+    }
+
+    /** NAT66B-03: how a level knock-out tie went on (extra time and its score, a replay, lots), with a trailing space; "" for a plain win. */
+    public static String howDecided(TournamentState.Match tie) {
+        String how = "";
+        if (tie.replay()) {
+            how = LanguageModLoader.getValue("nat66fb_ko_replay") + " ";
+        } else if (tie.extraTime() && !tie.lots()) {
+            how = LanguageModLoader.format("nat66fb_ko_aet", tie.homeEt(), tie.awayEt()) + " ";
+        } else if (tie.extraTime()) {
+            how = LanguageModLoader.format("nat66fb_ko_aet_lots", tie.homeEt(), tie.awayEt()) + " ";
+        }
+        if (tie.lots()) {
+            how += LanguageModLoader.getValue("nat66fb_ko_lots") + " ";
+        }
+        return how;
     }
 
     /** NAT66B-08: the closing line of a knock-out report: through, out, or (the final) the champions or the beaten finalists. */
@@ -268,8 +295,8 @@ public final class NationalMatchDay {
         String other = own.equals(f.home()) ? f.away() : f.home();
         Press.Paper paper = paper(game);
         Message m = letter(MSG_PREVIEW, game);
-        m.setTitle(LanguageModLoader.format("nat19_preview_title", paper.name(), CallUps.countryName(own),
-                CallUps.countryName(other)));
+        m.setTitle(dated(LanguageModLoader.format("nat19_preview_title", paper.name(), CallUps.countryName(own),
+                CallUps.countryName(other)), f.date()));
         LetterTokens.set(m, LanguageModLoader.format(f.venue() == null || f.venue().isBlank() ? "nat19_preview_text_noground" : "nat19_preview_text",
                 paper.name(), CallUps.linked(own), CallUps.linked(other), f.venue() == null ? "" : f.venue(),
                 GameFormat.mediumDate(f.date())));
@@ -289,13 +316,21 @@ public final class NationalMatchDay {
         int theirs = home ? e.awayGoals() : e.homeGoals();
         String other = home ? e.away() : e.home();
         Message m = letter(MSG_REPORT, game);
-        m.setTitle(LanguageModLoader.format("nat19_report_title", paper.name(), CallUps.countryName(e.home()),
-                e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away())));
+        m.setTitle(dated(LanguageModLoader.format("nat19_report_title", paper.name(), CallUps.countryName(e.home()),
+                e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away())), f.date()));
         String verdict = LanguageModLoader.getValue(mine > theirs ? "nat19_report_won"
                 : mine < theirs ? "nat19_report_lost" : "nat19_report_drawn");
         LetterTokens.set(m, LanguageModLoader.format("nat19_report_text", paper.name(), CallUps.linked(own),
                 CallUps.linked(other), mine, theirs, verdict));
         return m;
+    }
+
+    /**
+     * NAT66B-09: a title with its day. The inbox drops a second letter of the same type and title, so the same two sides
+     * meeting again (a friendly, then the final) lost their preview and report.
+     */
+    static String dated(String title, LocalDate day) {
+        return LanguageModLoader.format("nat66fb_dated_title", title, GameFormat.mediumDate(day));
     }
 
     private static Message letter(String type, SaveGame game) {

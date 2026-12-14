@@ -104,6 +104,7 @@ public final class InternationalPlay {
         Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
         matchFees(game, CallUps.national(), f);
         matchCosts(game, CallUps.national(), f); // NATARG-04: the trip and the camp of the match
+        matchGate(game, CallUps.national(), f, TournamentPlay.gateHolder(game, f)); // NAT66B-10: the gate share
         // NAT-17: each Association pays its XI's match fees
         ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
         NationalManagers.result(game, CallUps.national(), e); // NAT-13: the run of results judges a generated manager
@@ -124,6 +125,29 @@ public final class InternationalPlay {
             String other = country.equals(f.home()) ? f.away() : f.home();
             NationalBudget.charge(game, row, country, f.date(), NationalBudget.FEE, other, each * CallUps.SIDE);
         }
+    }
+
+    /** NAT66B-10 placeholder (D30): pounds of gate an Association keeps from a match at home (its engine pounds, converted). */
+    static final double HOME_GATE_POUNDS = 6000;
+    /** NAT66B-10 placeholder (D30): pounds of gate the host's Association keeps from a match of a tournament it hosts. */
+    static final double HOST_GATE_POUNDS = 12000;
+
+    /**
+     * NAT66B-10: the gate share the Association of {@code holder} (the home side of a match at home, or the host of a
+     * tournament) keeps: booked to its ledger as income in the row's money; nothing without a row or a holder.
+     */
+    static void matchGate(SaveGame game, NationalData nat, CallUps.Fixture f, String holder) {
+        if (holder == null || f == null) {
+            return;
+        }
+        NationalData.Posts row = NationalBudget.row(holder, f.date());
+        if (row == null || row.currency() == null) {
+            return;
+        }
+        String other = holder.equals(f.home()) ? f.away() : f.home();
+        boolean hosted = TournamentPlay.isTournament(game, f) && !TournamentPlay.calledUp(f);
+        NationalBudget.charge(game, row, holder, f.date(), NationalBudget.GATE, other,
+                NationalBudget.fromPounds(row, hosted ? HOST_GATE_POUNDS : HOME_GATE_POUNDS, f.date()));
     }
 
     /** NATARG-04 placeholder (D30): a camp costs this share of the row's near-trip cost, for each match */
