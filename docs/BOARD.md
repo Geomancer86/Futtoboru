@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-SUCC-FAME (D31 vs SUCCESSION_V2.md: the protege has little fame, but a captain card shows his playing fame (96): show managerial fame on succession cards), FIX-ARG65BOOKS (D31 red on develop: Argentina1965BooksTests.theWageBillIsThePacksAndTheSociosAreCounted: a week pay 526524.65 v 653211.54), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-SUCC-FAME`, `ws/FIX-ARG65BOOKS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| AI-TAC66-ID (FUT-07 card 31: over the 300-match AI dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60; tagged long, run on TOSHIBA), FIX-ARG65BOOKS (D31 red on develop: Argentina1965BooksTests.theWageBillIsThePacksAndTheSociosAreCounted: a week pay 526524.65 v 653211.54), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-TAC66-ID`, `ws/FIX-ARG65BOOKS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
@@ -182,7 +182,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
-| AI-TAC66-ID | FUT-07 #31 lane A (Sonnet): Over the existing 300-match dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60. Tagged long, run on TOSHIBA. | WS next |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
