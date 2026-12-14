@@ -23,4 +23,34 @@ class FixCup65CReviewTests {
         }
         assertTrue(TrainerHiring.REVIEWS_PER_DAY >= 1);
     }
+
+    @Test
+    void clubsOverTheDailyLimitRollToTheNextFreeDay() {
+        java.util.List<Club> clubs = new java.util.ArrayList<>();
+        for (int i = 0; clubs.size() < 5; i++) { // five clubs that share one review day
+            Club c = new Club("c" + i);
+            c.setDataId("club-" + i);
+            if (TrainerHiring.reviewOffset(c) == 3) {
+                clubs.add(c);
+            }
+        }
+        LocalDate turn = null;
+        for (LocalDate d = LocalDate.of(1966, 1, 1); turn == null; d = d.plusDays(1)) {
+            if (com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.isTurnDay(d)) {
+                turn = d;
+            }
+        }
+        java.util.Set<Club> done = new java.util.HashSet<>();
+        for (int day = 3; day < 3 + TrainerHiring.REVIEW_ROLL_DAYS && done.size() < clubs.size(); day++) {
+            int today = 0;
+            for (Club c : clubs) {
+                if (!done.contains(c) && today < TrainerHiring.REVIEWS_PER_DAY
+                        && TrainerHiring.isReviewDue(c, turn.plusDays(day))) {
+                    done.add(c);
+                    today++;
+                }
+            }
+        }
+        assertTrue(done.size() == clubs.size(), "reviewed: " + done.size());
+    }
 }

@@ -408,7 +408,7 @@ public final class TrainerHiring {
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
                 step(game, club, s, today, root);
-            } else if (club != mine && reviewed < REVIEWS_PER_DAY && isReviewDay(club, today.toLocalDate())
+            } else if (club != mine && reviewed < REVIEWS_PER_DAY && isReviewDue(club, today.toLocalDate())
                     && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {
@@ -422,6 +422,19 @@ public final class TrainerHiring {
 
     /** CUP65-12: the most notices the AI committees give in one day, whatever the calendar (placeholder, D30) */
     public static final int REVIEWS_PER_DAY = 2;
+
+    /** CUP65-12: days a club whose day was full rolls on to (the review's draw is fixed per club and year, so a later day gives the same verdict) */
+    static final int REVIEW_ROLL_DAYS = 7;
+
+    /** CUP65-12: true on the club's review day and the {@value #REVIEW_ROLL_DAYS} - 1 days after it */
+    static boolean isReviewDue(Club club, java.time.LocalDate day) {
+        for (int k = 0; k < REVIEW_ROLL_DAYS; k++) {
+            if (isReviewDay(club, day.minusDays(k))) {
+                return true;
+            }
+        }
+        return false;
+    }
 
     /** NAC67-36: the days after the season's turn over which the clubs' committees review their trainers (placeholder, D30) */
     public static final int REVIEW_SPREAD_DAYS = 28;
