@@ -124,6 +124,7 @@ public final class BoardAsks {
             } else {
                 b.setOpenAsk(ask);
                 answer(data, club, aiAnswer(b.getManagerTrait(), ask), now);
+                com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.LETTER);
             }
             n++;
         }

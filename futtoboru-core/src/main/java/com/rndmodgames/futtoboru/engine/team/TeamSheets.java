@@ -315,6 +315,13 @@ public final class TeamSheets {
                 }
             }
         }
+        if (frozen != null) {
+            java.util.List<Long> eleven = new ArrayList<>();
+            for (int s = 0; s < com.rndmodgames.futtoboru.data.TeamShape.SLOTS; s++) {
+                eleven.add(frozen.getPlayerId(s));
+            }
+            com.rndmodgames.futtoboru.engine.report.AiLedger.eleven(club, eleven);
+        }
         if (home) {
             match.setHomeSheet(frozen);
             match.setHomeCommitteeChange(change);
