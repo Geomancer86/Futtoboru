@@ -8,6 +8,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.engine.tactics.MeasuredWhy;
 import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
@@ -81,7 +82,8 @@ public class TacticInstructionsStrip extends VisTable {
                         why.append(TacticWords.text(step.labelKey(), modern)).append(": ").append(era.reasonText(modern));
                     } else {
                         UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step",
-                                TacticWords.text(step.doesKey(), modern), TacticWords.text(step.counterKey(), modern)));
+                                TacticWords.text(step.doesKey(), modern), TacticWords.text(step.counterKey(), modern))
+                                + "\n" + MeasuredWhy.loadDefault().line(s.id(), step.id()));
                     }
                     b.addListener(new ChangeListener() {
                         @Override

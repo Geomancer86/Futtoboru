@@ -6756,6 +6756,86 @@ def check_tactics_eras(data, where: str, rep: Report, root: Path | None = None):
             rep.error(w, "a sourced row cannot cite a placeholder: set `confidence` placeholder")
 
 
+def check_tactics_measured_why(data, where: str, rep: Report, root: Path | None = None):
+    """TAC-WHY (FUT-07 card 27): tactics/measured_why.json, what the repo's measured paired comparisons say about a
+    tactic step. Each row: a unique kebab `id`, `setting` + `step` an existing step of options.json (one row per step),
+    optional `versus` (a step of the same setting), `engine` (ecs-x.y), `dump` (which dump), `figures` (the told
+    figures), optional `gf`/`ga` (goals a match, both or neither), `stars` 1-5 (optional) with a `starsBasis` text,
+    `confidence` (a measure is never `placeholder`; an unmeasured step has no row) and a source {tag H|M|L, ref}.
+    With gf/ga the stars must follow net = gf - ga: inside +-0.10 3, up to 0.25 4/2, beyond 5/1."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "rows"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    rows = data.get("rows")
+    if not isinstance(rows, list) or not rows:
+        rep.error(where, "`rows` must be a non-empty list")
+        return
+    steps = None
+    if root is not None:
+        of = root / "core" / "tactics" / "options.json"
+        if of.is_file():
+            try:
+                steps = {(st["id"], x["id"]) for st in json.loads(of.read_text(encoding="utf-8")).get("settings", [])
+                         for x in st.get("steps", [])}
+            except (ValueError, KeyError, AttributeError):
+                steps = None
+    seen, keys = set(), set()
+    for i, r in enumerate(rows):
+        w = f"{where}.rows[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a row must be an object")
+            continue
+        rid = r.get("id")
+        if not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", rid):
+            rep.error(w, "`id` must be lower-case kebab text")
+        elif rid in seen:
+            rep.error(w, f"duplicate row `{rid}`")
+        else:
+            seen.add(rid)
+            w = f"{w} `{rid}`"
+        for k in r:
+            if k not in ("id", "setting", "step", "versus", "engine", "dump", "gf", "ga", "figures", "stars",
+                         "starsBasis", "confidence", "source"):
+                rep.error(w, f"unknown field `{k}`")
+        st, step = r.get("setting"), r.get("step")
+        if steps is not None and (st, step) not in steps:
+            rep.error(w, f"`{st}` / `{step}` is not a step of options.json")
+        if (st, step) in keys:
+            rep.error(w, "a second row for the same step")
+        keys.add((st, step))
+        v = r.get("versus")
+        if v is not None and steps is not None and (st, v) not in steps:
+            rep.error(w, f"`versus` `{v}` is not a step of `{st}`")
+        for k in ("engine", "dump", "figures", "starsBasis"):
+            if not isinstance(r.get(k), str) or not r[k].strip():
+                rep.error(w, f"`{k}` must be text")
+        if isinstance(r.get("engine"), str) and not re.fullmatch(r"ecs-\d+\.\d+", r["engine"]):
+            rep.error(w, "`engine` must look like ecs-0.83")
+        gf, ga, stars = r.get("gf"), r.get("ga"), r.get("stars")
+        if (gf is None) != (ga is None):
+            rep.error(w, "`gf` and `ga` come together")
+        elif gf is not None and not all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (gf, ga)):
+            rep.error(w, "`gf`/`ga` must be numbers")
+        if stars is not None and (not is_int(stars) or not 1 <= stars <= 5):
+            rep.error(w, "`stars` must be 1 to 5")
+        elif stars is not None and gf is not None and isinstance(gf, (int, float)) and isinstance(ga, (int, float)):
+            net = round(gf - ga, 6)
+            want = 3 if abs(net) < 0.10 else (4 if net > 0 else 2) if abs(net) < 0.25 else (5 if net > 0 else 1)
+            if stars != want:
+                rep.error(w, f"`stars` {stars} does not follow net {net:+.2f} (expected {want})")
+        if r.get("confidence") not in DATA_CONFIDENCE or r.get("confidence") == "placeholder":
+            rep.error(w, "a measured row needs a `confidence` other than placeholder (an unmeasured step has no row)")
+        s = r.get("source")
+        if not isinstance(s, dict) or s.get("tag") not in TACTIC_SOURCE_TAGS or not isinstance(s.get("ref"), str) \
+                or not s["ref"].strip():
+            rep.error(w, "`source` must be {tag: H|M|L, ref: text}")
+
+
 def check_tactics_presets(data, where: str, rep: Report, options, root: Path | None = None):
     """TAC-09 (Tactics Core section 10): tactics/presets.json, the sourced period presets. Each preset has a unique id,
     a name and a description text key, a shape step of the catalogue's `shape` setting, steps naming real
@@ -7390,6 +7470,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_tactics_roles(data, where, rep, root)
                 elif f == "tactics/eras.json":
                     check_tactics_eras(data, where, rep, root)
+                elif f == "tactics/measured_why.json":
+                    check_tactics_measured_why(data, where, rep, root)
                 elif f == "tactics/identities.json":
                     options = pdir / "tactics" / "options.json"
                     opts = json.loads(options.read_text(encoding="utf-8")) if options.exists() else None
@@ -7409,7 +7491,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_tactics_modern_identities(data, where, rep, pdir)
                 else:
                     rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json, "
-                                     "leanings.json, modern_identities.json, eras.json)")
+                                     "leanings.json, modern_identities.json, eras.json, measured_why.json)")
                 continue
             if parts[0] == "ui":
                 if f == "ui/board_skins.json":

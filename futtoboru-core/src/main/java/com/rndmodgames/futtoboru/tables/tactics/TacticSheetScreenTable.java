@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
 import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.MeasuredWhy;
 import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 import com.rndmodgames.futtoboru.engine.tactics.TacticWords;
@@ -67,7 +68,7 @@ public class TacticSheetScreenTable extends VisTable {
     /** Actor names for the headless tests. */
     public static final String NAME = "tac-sheet", TRAP = "tac-trap", STEP = "tac-step-", LIBRARY = "tac-library",
             FAMILIARITY = "tac-familiarity", FIT = "tac-fit", COMPLEXITY = "tac-complexity", CAPTAIN = "tac-captain",
-            PLACE = "tac-place-", NOTE_LINE = "tac-note-", DETAIL = "tac-detail", STATUS = "tac-status",
+            PLACE = "tac-place-", NOTE_LINE = "tac-note-", DETAIL = "tac-detail", DETAIL_MEASURED = "tac-detail-measured", STATUS = "tac-status",
             NAME_FIELD = "tac-name", SAVE = "tac-save", SAVE_AS = "tac-save-as", NEW = "tac-new", DELETE = "tac-delete",
             RENAME = "tac-rename", SET_ACTIVE = "tac-set-active", PRESETS = "tac-presets", PRESET_LOAD = "tac-preset-load",
             EXPORT = "tac-export", IMPORT_LIST = "tac-import-list", IMPORT = "tac-import", SETTINGS = "tac-settings",
@@ -95,18 +96,21 @@ public class TacticSheetScreenTable extends VisTable {
     private final VisLabel detailDoes = new WrapLabel("");
     private final VisLabel detailCounter = new WrapLabel("");
     private final VisLabel detailSource = new WrapLabel("");
+    private final VisLabel detailMeasured = new WrapLabel(""); // TAC-WHY
 
     public TacticSheetScreenTable(Futtoboru game) {
         super(true);
         this.game = game;
         setName(NAME);
         // FIX-SPILL: the title wraps too ("Passing game: Dribbling and backing up" is wider than the side column)
-        for (VisLabel l : new VisLabel[] { detailTitle, detailDoes, detailCounter, detailSource }) {
+        for (VisLabel l : new VisLabel[] { detailTitle, detailDoes, detailCounter, detailMeasured, detailSource }) {
             l.setWrap(true);
         }
         detailTitle.setColor(UiTheme.color("text.heading"));
         detailCounter.setColor(UiTheme.color("state.warning"));
         detailSource.setColor(UiTheme.color("text.muted"));
+        detailMeasured.setName(DETAIL_MEASURED);
+        detailMeasured.setColor(UiTheme.color("text.secondary"));
     }
 
     public void setMenuManager(MainMenuManager menu) {
@@ -574,7 +578,8 @@ public class TacticSheetScreenTable extends VisTable {
                 UiTooltips.tipText(b, era.reasonText());
             } else {
                 UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step", TacticWords.text(step.doesKey(),
-                        modern), TacticWords.text(step.counterKey(), modern)));
+                        modern), TacticWords.text(step.counterKey(), modern)) + "\n"
+                        + MeasuredWhy.loadDefault().line(s.id(), step.id()));
             }
             b.addListener(new ClickListener() {
                 @Override
@@ -627,6 +632,7 @@ public class TacticSheetScreenTable extends VisTable {
         detailDoes.setText(TacticWords.text(step.doesKey(), modern));
         detailCounter.setText(LanguageModLoader.format("tac_sheet_beaten_by",
                 TacticWords.text(step.counterKey(), modern)));
+        detailMeasured.setText(MeasuredWhy.loadDefault().line(step.setting(), step.id()));
         detailSource.setText(step.source() != null ? LanguageModLoader.format("tac_sheet_source", step.source().tag(),
                 step.source().ref()) : "");
     }
@@ -646,6 +652,7 @@ public class TacticSheetScreenTable extends VisTable {
         detail.add(detailTitle).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailDoes).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailCounter).left().width(w - 2 * UiTheme.space("xs")).row();
+        detail.add(detailMeasured).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailSource).left().width(w - 2 * UiTheme.space("xs")).row();
         Setting focus = catalogue.setting(focusSetting);
         showDetail(focus != null ? TacticSheetView.stepOf(t, focus, catalogue) : null);
