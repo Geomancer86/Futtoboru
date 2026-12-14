@@ -25,6 +25,11 @@ class Arg68BaSeamTest {
         play("club-atletico-tigre", "tigre", LocalDate.of(1968, 4, 15));
     }
 
+    @Test
+    void bigClubRiverPlate() throws Exception {
+        play("river-plate-buenos-aires", "river", LocalDate.of(1968, 4, 15));
+    }
+
     /** a 1967 career as {@code club}: letters, snapshots (Jul/Dec 67, Apr 68) and the played matches, into the dump */
     static void play(String club, String name, LocalDate end) throws Exception {
         Nac67Seam seam = Nac67Seam.start(club);
@@ -43,7 +48,7 @@ class Arg68BaSeamTest {
             for (Match m : seam.club().getPlayedMatches()) {
                 out.append("MATCH ").append(m.getMatchDateTime()).append(' ').append(m.getHomeClubId()).append(' ')
                         .append(m.getHomeGoals()).append('-').append(m.getAwayGoals()).append(' ').append(m.getAwayClubId())
-                        .append(" ed ").append(m.getCompetitionEditionId()).append('\n');
+                        .append(" ed ").append(m.getCompetitionEditionId()).append(" att ").append(m.getAttendance()).append('\n');
             }
         } finally {
             seam.finish();
