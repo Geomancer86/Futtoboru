@@ -151,4 +151,27 @@ class FixArg68ATests extends BaseTest {
         assertEquals(1, List.of(body.split("\n")).stream().filter(l -> l.contains("trainers")).count(), body);
         assertFalse(body.contains("rival 3"), "no line per club");
     }
+
+    @Test
+    void aClubWithNoLeagueIsToldWhenItsCompetitiveFootballResumes() {
+        me.setScheduledMatches(new java.util.ArrayList<>());
+        assertTrue(CommitteeManager.nextCompetitiveLine(game, me).contains("No competitive match is fixed yet"));
+        for (int i = 0; i < 120 && CommitteeManager.leagueOf(game, me) == null; i++) {
+            game.setGameDate(game.getGameDate().plusDays(1));
+            application.getScriptsManager().checkGameScripts();
+        }
+        me.setScheduledMatches(new java.util.ArrayList<>());
+        com.rndmodgames.futtoboru.data.League league = CommitteeManager.leagueOf(game, me);
+        com.rndmodgames.futtoboru.data.Match friendly = new com.rndmodgames.futtoboru.data.Match();
+        friendly.setMatchType(com.rndmodgames.futtoboru.data.Match.FRIENDLY_MATCH);
+        friendly.setMatchDateTime(game.getGameDate().plusDays(2));
+        com.rndmodgames.futtoboru.data.Match comp = new com.rndmodgames.futtoboru.data.Match();
+        comp.setMatchType(com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH);
+        comp.setCompetitionId(league.getId());
+        comp.setMatchDateTime(game.getGameDate().plusDays(40));
+        me.getScheduledMatches().add(friendly);
+        me.getScheduledMatches().add(comp);
+        String line = CommitteeManager.nextCompetitiveLine(game, me);
+        assertTrue(line.contains(league.getName()) && line.contains("friendlies fill the gap"), line);
+    }
 }

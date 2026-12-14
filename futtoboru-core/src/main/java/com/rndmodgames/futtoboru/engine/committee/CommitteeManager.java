@@ -1246,6 +1246,7 @@ public final class CommitteeManager {
         League league = club != null ? leagueOf(game, club) : null;
         if (c.getTargetPosition() == null) {
             lines.add(LanguageModLoader.getValue(c.getRoute() != null ? "committee_exp_no_league_route" : "committee_exp_no_league")); // ARG68-01
+            lines.add(nextCompetitiveLine(game, club)); // ARG68-04: where and when the club's football resumes
         } else if (c.getLeagueSize() != null && c.getTargetPosition() >= c.getLeagueSize()) {
             lines.add(LanguageModLoader.getValue("committee_exp_league_any"));
         } else {
@@ -1272,6 +1273,33 @@ public final class CommitteeManager {
             }
         }
         return lines;
+    }
+
+    /**
+     * ARG68-04: for a club with no league, the first competitive match on its calendar (name and day) and a word that
+     * friendlies fill the gap before it; with none scheduled yet, the second sentence alone.
+     */
+    static String nextCompetitiveLine(SaveGame game, Club club) {
+        Match next = null;
+        String name = null;
+        LocalDateTime today = game != null ? game.getGameDate() : null;
+        if (club != null && club.getScheduledMatches() != null) {
+            for (Match m : club.getScheduledMatches()) {
+                if (m == null || m.getMatchDateTime() == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.isTestMatch()
+                        || (today != null && m.getMatchDateTime().isBefore(today))
+                        || (next != null && !m.getMatchDateTime().isBefore(next.getMatchDateTime()))) {
+                    continue;
+                }
+                String n = com.rndmodgames.futtoboru.engine.messages.MessageManager.competitionNameOf(game, m);
+                if (n != null) {
+                    next = m;
+                    name = n;
+                }
+            }
+        }
+        return next == null ? LanguageModLoader.getValue("committee_exp_next_none")
+                : LanguageModLoader.format("committee_exp_next_match", name,
+                        GameFormat.mediumDate(next.getMatchDateTime()));
     }
 
     static Message expectationsLetter(SaveGame game, Club club, ClubCommittee c, LocalDateTime today) {
