@@ -382,6 +382,9 @@ public final class TrainerHiring {
             starts = free.isAfter(starts) ? free : starts;
         }
         s.engage(personId, ask, starts);
+        if (Profession.TRAINER.equals(post)) {
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.TRAINER);
+        }
         man.setCurrentClubId(club.getId()); // he is taken: no other advert has him
         step(game, club, s, today, null);
         return new Outcome(Result.ENGAGED, vote);

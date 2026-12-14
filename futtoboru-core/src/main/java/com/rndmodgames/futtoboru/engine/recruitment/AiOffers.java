@@ -313,6 +313,8 @@ public final class AiOffers {
             a.setOffer(true);
             a.setWhy(why);
             OpenBid.register(game, a, rival, own, p, now);
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(rival, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.BID);
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(rival, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.DEAL);
             return a;
         }
         Approach a = new Approach(rival.getId(), own.getId(), p.getId(), offered * 12, now,
@@ -329,6 +331,7 @@ public final class AiOffers {
                         + LanguageModLoader.format(KEY + "answer_by", GameFormat.mediumDate(a.getDue().toLocalDate())),
                 p, rival);
         a.setLetter(m.getId());
+        com.rndmodgames.futtoboru.engine.report.AiLedger.hit(rival, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.BID);
         return a;
     }
 

@@ -313,6 +313,7 @@ public final class TabledMotions {
             return m;
         }
         resolve(game, club, aiStance(club, kind), now, null);
+        com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.LETTER);
         return m;
     }
 

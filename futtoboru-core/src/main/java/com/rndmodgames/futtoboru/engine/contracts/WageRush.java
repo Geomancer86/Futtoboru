@@ -202,6 +202,7 @@ public final class WageRush {
             w.setLetterId(letter.getId());
         } else {
             settle(game, w, now, root, messages); // D31: the AI club by its wealth, same function
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.LETTER);
         }
     }
 

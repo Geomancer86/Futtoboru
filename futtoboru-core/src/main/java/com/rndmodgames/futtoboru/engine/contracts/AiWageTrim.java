@@ -57,6 +57,10 @@ public final class AiWageTrim {
                 c.signAsk(c.getWeeklyWage());
             }
         }
-        return ContractTerms.wageBill(club, false).compareTo(bill) < 0;
+        boolean cut = ContractTerms.wageBill(club, false).compareTo(bill) < 0;
+        if (cut) {
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.TRIM);
+        }
+        return cut;
     }
 }

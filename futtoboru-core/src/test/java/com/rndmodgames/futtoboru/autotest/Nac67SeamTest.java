@@ -42,6 +42,7 @@ class Nac67SeamTest {
         try {
             CompetitionEdition nac = seam.seatNacional(LocalDate.of(1967, 9, 30));
             assertNotNull(nac);
+            com.rndmodgames.futtoboru.engine.report.AiLedger.enable(true); // AI-LEDGER-1
             com.rndmodgames.futtoboru.data.Club me = seam.run.game.getCurrentClub();
             out.append("EVE ").append(seam.today()).append(" balance ").append(me.getClubBalance()).append('\n');
             Set<Long> seen = new HashSet<>();
@@ -72,7 +73,9 @@ class Nac67SeamTest {
             for (com.rndmodgames.futtoboru.data.ClubMoneyEntry e : me.getMoneyEvents()) {
                 out.append("MONEY ").append(e).append('\n');
             }
+            out.append(com.rndmodgames.futtoboru.engine.report.AiLedger.print(seam.run.game, c -> c == me));
         } finally {
+            com.rndmodgames.futtoboru.engine.report.AiLedger.enable(false);
             seam.finish();
             Path dir = Path.of("target", "nac67-in");
             Files.createDirectories(dir);

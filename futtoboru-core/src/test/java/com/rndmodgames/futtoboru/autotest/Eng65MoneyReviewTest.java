@@ -119,6 +119,7 @@ class Eng65MoneyReviewTest {
                 startBal.put(c, c.getClubBalance());
             }
             com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.enable(true); // FIX-AIBUY: where AI bids stop
+            com.rndmodgames.futtoboru.engine.report.AiLedger.enable(true); // AI-LEDGER-1: what AI clubs do, per league
             LocalDate nextWeek = r.today();
             Map<String, Integer> letters = new TreeMap<>();
             Set<Long> seen = new HashSet<>();
@@ -158,6 +159,8 @@ class Eng65MoneyReviewTest {
             breakdown(o, "MYLINES", mine, t0, mineStart);
             o.append("AIBIDGATES ").append(com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.counts()).append('\n');
             com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.enable(false);
+            o.append(com.rndmodgames.futtoboru.engine.report.AiLedger.print(r.game, c -> c == mine));
+            com.rndmodgames.futtoboru.engine.report.AiLedger.enable(false);
             o.append("LETTERS by type ").append(letters).append(" total ").append(seen.size()).append('\n');
             // gates per head, home sides, dedup
             Set<Long> ids = new HashSet<>();
