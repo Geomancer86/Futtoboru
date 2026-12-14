@@ -7594,7 +7594,7 @@ DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
 SPLIT_STAGE_KINDS = {"zones", "semi-finals", "semi-final", "final", "round-robin", "mini-league", "playoff"}
-SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs", "members", "pairs", "tie", "venue"}
+SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs", "members", "pairs", "tie", "venue", "days", "grounds"}
 SPLIT_BLOCK_FIELDS = {"from", "until", "stages", "sources", "confidence", "notes"}
 
 
@@ -7647,6 +7647,10 @@ def check_split_stages(split, w: str, rep: Report):
                 tie_words = str(st.get("tie") or "table").split("+")  # FIX-KO-TIES: extra-time+penalties
                 if not all(w in ("table", "goals-for", "extra-time", "replay", "penalties") for w in tie_words):
                     rep.error(bw, "`tie` is `table`, `goals-for` or `extra-time`, `replay`, `penalties` joined by `+`")
+                for fld, pat in (("days", r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])"), ("grounds", r"[a-z0-9-]*")):
+                    if st.get(fld) is not None and (st["kind"] not in ("semi-finals", "semi-final", "final") or not all(
+                            isinstance(x, str) and re.fullmatch(pat, x) for x in st[fld])):
+                        rep.error(bw, f"`{fld}` of a knock-out stage: one {'MM-dd day' if fld == 'days' else 'club id or empty'} per tie")
                 if st.get("venue") not in (None, "neutral"):
                     rep.error(bw, "`venue` is `neutral`")
                 if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):

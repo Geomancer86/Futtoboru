@@ -364,11 +364,24 @@ public final class SplitYear {
             List<Long> a = top(metro.getSections().get(0), qualify);
             List<Long> b = top(metro.getSections().get(1), qualify);
             List<Match> made = new ArrayList<>();
+            ForeignLeagues.Split.Stage semiStage = split.first(year, ForeignLeagues.Split.SEMI_FINALS);
             LocalDate day = lastZoneDay.plusDays(3);
-            made.add(match(game, a.get(0), b.get(1), day, metroId, metro.getId(), SEMI + "1"));
-            made.add(match(game, b.get(0), a.get(1), day, metroId, metro.getId(), SEMI + "2"));
+            made.add(match(game, a.get(0), b.get(1), printedDay(semiStage, 0, year, lastZoneDay, day), metroId, metro.getId(), SEMI + "1"));
+            made.add(match(game, b.get(0), a.get(1), printedDay(semiStage, 1, year, lastZoneDay, day), metroId, metro.getId(), SEMI + "2"));
+            for (int i = 0; i < made.size(); i++) { // PACK-ARG67Z: a printed ground is the tie's neutral ground
+                String ground = semiStage.groundOf(i);
+                if (ground != null) {
+                    made.get(i).setVenue(neutralGround(game, merged, made.get(i).getHomeClubId(),
+                            made.get(i).getAwayClubId(), ground));
+                }
+            }
             schedule(game, made);
             return;
+        }
+        String semiTie = tieOf(split.first(year, ForeignLeagues.Split.SEMI_FINALS));
+        String finalTie = tieOf(split.first(year, ForeignLeagues.Split.FINAL));
+        for (Match sm : semis) { // PACK-ARG67Z: a level semi-final is played on as its stage's tie rule says
+            settle(game, sm, semiTie, random);
         }
         if (hasSemis && !allPlayed(semis)) {
             return;
@@ -378,31 +391,38 @@ public final class SplitYear {
             Long w2;
             LocalDate when;
             if (hasSemis) {
-                w1 = winner(semis.get(0), merged);
-                w2 = winner(semis.get(1), merged);
+                w1 = knockOutWinner(semis.get(0), merged, semiTie);
+                w2 = knockOutWinner(semis.get(1), merged, semiTie);
                 when = lastZoneDay.plusDays(7);
             } else { // no semi-finals: the zones' winners meet
                 w1 = top(metro.getSections().get(0), 1).get(0);
                 w2 = top(metro.getSections().get(1), 1).get(0);
                 when = lastZoneDay.plusDays(3);
             }
-            Match f = match(game, w1, w2, when, metroId, metro.getId(), FINAL);
-            f.setVenue(neutralGround(game, merged, w1, w2, split.finalGroundClub()));
+            ForeignLeagues.Split.Stage finalStage = split.first(year, ForeignLeagues.Split.FINAL);
+            LocalDate lastSemi = semis.isEmpty() ? lastZoneDay : lastDay(semis);
+            Match f = match(game, w1, w2, printedDay(finalStage, 0, year, lastSemi, when), metroId, metro.getId(), FINAL);
+            String finalGround = finalStage != null && finalStage.groundOf(0) != null ? finalStage.groundOf(0)
+                    : split.finalGroundClub();
+            f.setVenue(neutralGround(game, merged, w1, w2, finalGround));
             schedule(game, List.of(f));
             return;
         }
         if (hasFinal && !Boolean.TRUE.equals(fin.getIsPlayed())) {
             return;
         }
+        if (hasFinal && metro.getChampionsId() == null) {
+            settle(game, fin, finalTie, random);
+        }
         if (metro.getChampionsId() == null) {
-            Long champion = hasFinal ? winner(fin, merged) : merged.get(0).getClubId();
+            Long champion = hasFinal ? knockOutWinner(fin, merged, finalTie) : merged.get(0).getClubId();
             Long runnerUp = !hasFinal ? merged.get(1).getClubId()
                     : champion.equals(fin.getHomeClubId()) ? fin.getAwayClubId() : fin.getHomeClubId();
             metro.setChampionsId(champion);
             metro.setRunnersUpId(runnerUp);
             List<Long> first = new ArrayList<>(List.of(champion, runnerUp));
             for (Match s : semis) {
-                Long loser = winner(s, merged).equals(s.getHomeClubId()) ? s.getAwayClubId() : s.getHomeClubId();
+                Long loser = knockOutWinner(s, merged, semiTie).equals(s.getHomeClubId()) ? s.getAwayClubId() : s.getHomeClubId();
                 first.add(loser);
             }
             metro.setFinalStandings(reorder(merged, first));
@@ -1498,6 +1518,20 @@ public final class SplitYear {
             out.add(s.getRows() == null ? List.of() : top(s, s.getClubIds().size()));
         }
         return out;
+    }
+
+    /**
+     * PACK-ARG67Z: the printed day ({@code MM-dd}) of the {@code i}-th tie of a knock-out stage in {@code year}, when it
+     * falls after {@code after} (the career's own zone days may run later than the sourced ones); else {@code fallback}
+     */
+    private static LocalDate printedDay(ForeignLeagues.Split.Stage st, int i, int year, LocalDate after,
+            LocalDate fallback) {
+        String d = st != null ? st.dayOf(i) : null;
+        if (d == null) {
+            return fallback;
+        }
+        LocalDate day = LocalDate.of(year, Integer.parseInt(d.substring(0, 2)), Integer.parseInt(d.substring(3, 5)));
+        return day.isAfter(after) ? day : fallback;
     }
 
     /** ARG67-16: the tie rule a knock-out stage prints ({@code table} when none) */

@@ -548,9 +548,15 @@ class SplitYearCareerTests extends BaseTest {
 
     @Test
     void theZonesTopTwoPlaySemiFinalsThenANeutralFinalWithOneChampion() {
-        for (Year y : years.values()) {
+        for (Map.Entry<Integer, Year> e : years.entrySet()) {
+            Year y = e.getValue();
             assertEquals(2, y.semiDays().size());
-            assertEquals(y.lastZoneDay().plusDays(3), y.semiDays().get(0));
+            // PACK-ARG67Z: the semi-finals fall on their printed days (data) when those come after the zones, else 3 days on
+            ForeignLeagues.Split.Stage st = ForeignLeagues.split(ForeignLeagues.ARGENTINA, e.getKey())
+                    .first(e.getKey(), ForeignLeagues.Split.SEMI_FINALS);
+            LocalDate printed = LocalDate.of(e.getKey(), Integer.parseInt(st.dayOf(0).substring(0, 2)),
+                    Integer.parseInt(st.dayOf(0).substring(3)));
+            assertEquals(printed.isAfter(y.lastZoneDay()) ? printed : y.lastZoneDay().plusDays(3), y.semiDays().get(0));
             assertNotNull(y.finalDay());
             assertNotNull(y.finalVenue(), "the final is on a neutral ground");
             assertNotNull(y.metroChampion());
