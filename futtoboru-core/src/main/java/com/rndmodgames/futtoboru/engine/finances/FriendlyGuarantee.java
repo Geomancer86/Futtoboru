@@ -50,9 +50,14 @@ public final class FriendlyGuarantee {
         away.setMonthIncome(away.getMonthIncome().add(got));
         entryOf(match, home).setGuarantee(entryOf(match, home).getGuarantee().subtract(paid));
         entryOf(match, away).setGuarantee(entryOf(match, away).getGuarantee().add(got));
-        Log.info(Log.ENGINE_SCHEDULING, "FriendlyGuarantee", home.getName() + " pay " + away.getName() + " "
-                + Money.format(amount) + " for the friendly " + match.getId());
+        Log.info(Log.ENGINE_SCHEDULING, "FriendlyGuarantee", logLine(match, home, away, paid, got));
         return amount;
+    }
+
+    /** NATARG-20: the log line names each club's sum in its own money (never pounds for a peso club). */
+    static String logLine(Match match, Club home, Club away, BigDecimal paid, BigDecimal got) {
+        return home.getName() + " pay " + BookMoney.text(home, paid) + " to " + away.getName() + " (who book "
+                + BookMoney.text(away, got) + ") for the friendly " + match.getId();
     }
 
     /**

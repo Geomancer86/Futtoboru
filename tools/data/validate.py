@@ -1088,7 +1088,7 @@ SPECS = {
                                   # H-14d: period names by date; a tournament's call-up rules; the final replay
                                   "nameHistory": ("list:competition_name", False), "noticeDays": ("int", False),
                                   "squad": ("int", False), "players": ("int", False), "quota": ("nums", False),
-                                  "gain": ("nums", False), "finalReplay": ("bool", False),
+                                  "gain": ("nums", False), "finalReplay": ("bool", False), "knockoutReplay": ("bool", False),
                                   # NAT-02 (NATIONAL_SIDES 2.1): the selecting/organising body (authorities.json id) and
                                   # the dated format and entry blocks (one record covers every edition)
                                   "body": ("str", False), "format": ("list:tournament_format", False),

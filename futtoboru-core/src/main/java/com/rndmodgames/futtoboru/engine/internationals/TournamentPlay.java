@@ -104,7 +104,7 @@ public final class TournamentPlay {
             TournamentState state, Predicate<String> managed, long seed, List<TournamentState.Match> out) {
         NationalData national = NationalData.of(data);
         NationalData.Competition meta = Tournament.meta(data, competition);
-        boolean finalReplay = meta != null && meta.rules().finalReplay();
+        NationalData.Rules finalReplay = meta == null ? NationalData.Rules.DEFAULT : meta.rules();
         boolean calledUp = meta != null && "round-robin".equals(meta.kind()); // NAT66B-07: the men CallUps named
         Map<String, Double> strength = strengths(national);
         List<Club> clubs = null;
@@ -143,7 +143,7 @@ public final class TournamentPlay {
 
     /** One fixture: 90 minutes, then extra time, a replay of the final and lots for a level knock-out tie. */
     private static TournamentState.Match play(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
-            String away, String host, Map<String, Double> strength, boolean finalReplay, List<Club> clubs,
+            String away, String host, Map<String, Double> strength, NationalData.Rules finalReplay, List<Club> clubs,
             TournamentState state, boolean calledUp) {
         // NAT66B-05: a side short of men is made up with generated men (as in the friendlies), so its games have scorers
         CallUps.Fixture cf = call(f, home, away);
@@ -162,7 +162,7 @@ public final class TournamentPlay {
      * NAT-FMT-COPA: a first leg stands as played, a second leg decides the tie by its rules ({@link Tournament#decideTie}).
      */
     private static TournamentState.Match settle(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
-            String away, String host, Map<String, Double> strength, boolean finalReplay, NationalSelection.Squad hs,
+            String away, String host, Map<String, Double> strength, NationalData.Rules finalReplay, NationalSelection.Squad hs,
             NationalSelection.Squad as, boolean neutral, Score s, TournamentState state) {
         RandomSource own = root.fork("tour:" + f.competition() + ":" + f.id());
         int hEt = s.home;
@@ -209,7 +209,7 @@ public final class TournamentPlay {
             aEt += x[1];
             winner = hEt > aEt ? home : aEt > hEt ? away : null;
         }
-        if (knockout && winner == null && finalReplay && "final".equals(f.stage())) {
+        if (knockout && winner == null && finalReplay.replays(f.stage())) {
             replay = true; // the final alone is replayed; its result decides (lots only if level again)
             Score r = match(game, root, own.fork("replay"), f, f.id() + "-replay", home, away, hs, as, neutral, host,
                     strength);
@@ -317,6 +317,30 @@ public final class TournamentPlay {
         return null;
     }
 
+    /**
+     * NATARG-16: the stage of the match the winner of {@code f} goes on to in the live edition's draw ("final" after a
+     * semi-final), or null when no later fixture takes the winner (a final, a group match, no live edition).
+     */
+    public static String nextStageOf(SaveGame game, CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        Tournament.Result now = db == null || f == null ? null : live(game, db.getGameData(), f.competition());
+        if (now == null) {
+            return null;
+        }
+        String tie = null;
+        for (Tournament.Fixture x : now.schedule()) {
+            if (x.id().equals(f.id())) {
+                tie = x.leg() == null ? x.id() : Tournament.tieId(x);
+            }
+        }
+        for (Tournament.Fixture x : now.schedule()) {
+            if (tie != null && (("W:" + tie).equals(x.homeSlot()) || ("W:" + tie).equals(x.awaySlot()))) {
+                return x.stage();
+            }
+        }
+        return null;
+    }
+
     /** NAT66B-07: true when {@code f} is a fixture of a round-robin edition (its men are called up match by match). */
     static boolean calledUp(CallUps.Fixture f) {
         DatabaseLoader db = DatabaseLoader.loadedOrNull();
@@ -371,7 +395,7 @@ public final class TournamentPlay {
             return null;
         }
         NationalData.Competition meta = Tournament.meta(data, cf.competition());
-        boolean finalReplay = meta != null && meta.rules().finalReplay();
+        NationalData.Rules finalReplay = meta == null ? NationalData.Rules.DEFAULT : meta.rules();
         TournamentState.Match m = settle(game, root, f, cf.home(), cf.away(), now.host(),
                 strengths(NationalData.of(data)), finalReplay, sides.home(), sides.away(),
                 f.playoff() || now.host() != null && !cf.home().equals(now.host()),

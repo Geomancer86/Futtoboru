@@ -170,12 +170,11 @@ public final class InternationalPlay {
             boolean travels = neutral || country.equals(f.away());
             boolean paid = f.id() != null && f.id().startsWith("arr-") && NationalJob.holds(game, country);
             if (travels && !paid) {
-                boolean far = !String.valueOf(NationalFriendlies.continent(country))
-                        .equals(String.valueOf(NationalFriendlies.continent(other)));
                 NationalBudget.charge(game, row, country, f.date(), NationalBudget.TRAVEL, other,
-                        far ? row.travelFar() : row.travelNear());
+                        NationalBudget.tripCost(row, country, other, f)); // NATARG-17: by band, party and the dated rate
             }
-            NationalBudget.charge(game, row, country, f.date(), NationalBudget.CAMP, other, row.travelNear() * CAMP_SHARE);
+            NationalBudget.charge(game, row, country, f.date(), NationalBudget.CAMP, other,
+                    NationalBudget.campCost(row, country, f, CAMP_SHARE));
         }
     }
 
@@ -194,7 +193,7 @@ public final class InternationalPlay {
                 continue;
             }
             for (Player p : club.getPlayers()) {
-                if (p != null && f.id().equals(p.getCallUpMatch()) && country.equals(NationalSelection.nationality(p))) {
+                if (p != null && p.isCalledFor(f.id()) && country.equals(NationalSelection.nationality(p))) {
                     men.add(new NationalSelection.Chosen(p, club));
                 }
             }

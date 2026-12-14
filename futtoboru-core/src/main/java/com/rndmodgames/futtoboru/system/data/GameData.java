@@ -920,7 +920,7 @@ public class GameData {
         spec("international_competition", "id", "str!", "name", "str!", "kind", "str!", "from", "int!", "until", "int",
                 "sides", "int!", "groups", "int!", "pointsForWin", "int", "tieBreaks", "strs",
                 "nameHistory", "list:competition_name", "noticeDays", "int", "squad", "int", "players", "int",
-                "quota", "nums", "gain", "nums", "finalReplay", "bool",
+                "quota", "nums", "gain", "nums", "finalReplay", "bool", "knockoutReplay", "bool",
                 // NAT-02: the body (authorities.json id) and the dated format and entry blocks
                 "body", "str", "format", "list:tournament_format", "entry", "list:tournament_entry",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");

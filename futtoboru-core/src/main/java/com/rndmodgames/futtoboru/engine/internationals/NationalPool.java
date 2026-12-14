@@ -254,7 +254,7 @@ public final class NationalPool {
                 continue;
             }
             for (Player p : club.getPlayers()) {
-                if (p != null && f.id().equals(p.getCallUpMatch()) && country.equals(NationalSelection.nationality(p))) {
+                if (p != null && p.isCalledFor(f.id()) && country.equals(NationalSelection.nationality(p))) {
                     if (p.isCallUpActive()) {
                         return; // the men have met: too late to change
                     }
@@ -266,17 +266,13 @@ public final class NationalPool {
             return;
         }
         for (Player p : called) {
-            p.setCallUp(null, null);
-            p.setCallUpWindow(null, null);
+            p.dropCallUp(f.id()); // NATARG-13: his other matches stay
         }
         NationalData nat = CallUps.national();
         AwayWindows.Span span = AwayWindows.current().span(f, country);
-        boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
         List<Club> pool = CallUps.withMen(game, NationalCapped.uniqueClubs(game, day));
         for (CallUps.Pick pick : picks(game, pool, f, country, nat, CallUps.managerNudge(game, nat, f, country))) {
-            pick.player().setCallUp(f.date().atStartOfDay(), f.id());
-            pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
-                    matchDayOnly ? null : span.release().atStartOfDay());
+            CallUps.callUp(pick.player(), f, span);
         }
     }
 
