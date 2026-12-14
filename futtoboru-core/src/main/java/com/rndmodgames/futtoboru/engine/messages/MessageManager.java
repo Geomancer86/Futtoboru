@@ -761,8 +761,12 @@ public class MessageManager {
         message.setCategory(MessageCategory.MATCH);
         message.setMessageType("MATCH_RESULT");
         message.setPriority(MessagePriority.NORMAL);
-        message.setTitle(LanguageModLoader.format("msg_match_result_title", homeClub.getName(),
-                         match.getHomeGoals(), match.getAwayGoals(), awayClub.getName()));
+        String competition = competitionNameOf(getCurrentGame(), match);
+        message.setTitle(competition == null
+                ? LanguageModLoader.format("msg_match_result_title", homeClub.getName(),
+                        match.getHomeGoals(), match.getAwayGoals(), awayClub.getName())
+                : LanguageModLoader.format("msg_match_result_title_in", homeClub.getName(),
+                        match.getHomeGoals(), match.getAwayGoals(), awayClub.getName(), competition)); // FIX-NAC67-J (NAC67-27)
         
         StringBuilder content = new StringBuilder();
         // G-03: the report's headline over the score; the full report is one click away (actionData = match id)
@@ -1050,6 +1054,36 @@ public class MessageManager {
         case 11: return LanguageModLoader.getValue("msg_month_november");
         default: return LanguageModLoader.getValue("msg_month_december");
         }
+    }
+
+    /**
+     * NAC67-27: the name of the league, stage or cup a league or cup match belongs to (the title says where it was
+     * played, as a friendly's says it is one); null for a friendly, a test match or a competition the save lacks.
+     */
+    public static String competitionNameOf(SaveGame game, com.rndmodgames.futtoboru.data.Match match) {
+        if (game == null || match == null || match.isTestMatch() || match.getCompetitionId() == null
+                || match.getMatchType() == null || (match.getMatchType() != com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH
+                        && match.getMatchType() != com.rndmodgames.futtoboru.data.Match.CUP_MATCH)) {
+            return null;
+        }
+        java.util.List<java.util.List<com.rndmodgames.futtoboru.data.Competition>> all = java.util.List.of(
+                game.getAllLeagues() != null ? game.getAllLeagues() : java.util.List.of(),
+                game.getAllCups() != null ? game.getAllCups() : java.util.List.of());
+        for (java.util.List<com.rndmodgames.futtoboru.data.Competition> list : all) {
+            for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                if (c != null && match.getCompetitionId().equals(c.getId()) && c.getName() != null) {
+                    return c.getName();
+                }
+            }
+        }
+        if (game.getMainAuthority() != null) { // the pyramid's divisions
+            for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
+                if (l != null && match.getCompetitionId().equals(l.getId()) && l.getName() != null) {
+                    return l.getName();
+                }
+            }
+        }
+        return null;
     }
 
     /** "League Match", "Cup Match" or "Friendly" in the current language. */
