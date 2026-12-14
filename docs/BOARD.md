@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ARG68-A (ARG68-01 1967 stage verdict in the 1968 aims letter; 04 explain the gap to the Regional; 05 names-only edition names + null-type new-season letters; 06 ten papers every Monday; 07 rival trainer news folding; 08 two verdicts read as a contradiction), REV-88-1214 (1888-89 main start after the 13-14 Dec merges: cup letters, fixture clash, trainer reviews, gates, money, ECS; regressions as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG68-A`, `ws/REV-88-1214`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-R88 (R88-01b other draw-letter call sites; 02 clash wording in 1888; 03 null-type cup entry letters, "1 qualifying rounds"; 04 Cup week plan with no cup; 05 neutral-ground revenue per head; 06 "within the top 12" of 12), FIX-ARG68-A (ARG68-01 1967 stage verdict in the 1968 aims letter; 04 explain the gap to the Regional; 05 names-only edition names + null-type new-season letters; 06 ten papers every Monday; 07 rival trainer news folding; 08 two verdicts read as a contradiction), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-R88`, `ws/FIX-ARG68-A`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
