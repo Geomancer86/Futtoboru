@@ -20,6 +20,7 @@ import org.junit.jupiter.api.Test;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
@@ -58,7 +59,7 @@ class Cal66BandsAdvisoryTest {
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();
 
     record Band(String id, String country, int from, int to, double goalsLo, double goalsHi, double homeLo,
-            double homeHi, double drawLo, double drawHi, String confidence, String source) {
+            double homeHi, double drawLo, double drawHi, String confidence, String source, String competition) {
     }
 
     record Expect(String country, String shape, int from, String goals, String confidence) {
@@ -72,7 +73,8 @@ class Cal66BandsAdvisoryTest {
         for (JsonValue r = root().get("bands").child; r != null; r = r.next) {
             out.add(new Band(r.getString("id"), r.getString("country"), r.getInt("fromSeason"), r.getInt("toSeason"),
                     r.getDouble("goalsLo"), r.getDouble("goalsHi"), r.getDouble("homeLo"), r.getDouble("homeHi"),
-                    r.getDouble("drawLo"), r.getDouble("drawHi"), r.getString("confidence"), r.getString("source")));
+                    r.getDouble("drawLo"), r.getDouble("drawHi"), r.getString("confidence"), r.getString("source"),
+                    r.getString("competition", null)));
         }
         return out;
     }
@@ -126,23 +128,37 @@ class Cal66BandsAdvisoryTest {
         return t;
     }
 
-    private static int[][] league(Engine e, Tactic h, Tactic a, int pairs, long seedBase, LocalDateTime when) {
+    /**
+     * CAL-INSTANT-ARG: one band fixture between equal generated squads, both clubs of the band's country and the match
+     * in the band's league ({@code competition}), so both engines read that country's and league's rows of
+     * {@code era/scoring.json}. Before, the clubs had no country and the match no competition: every band read only
+     * the general post-war row (the instant result's "3.6 goals" smoke hint on Argentina, whose real row plays 2.3).
+     */
+    static MatchFixture fixture(Band b, long seed, int i, Tactic h, Tactic a, LocalDateTime when) {
+        float level = 11 + i % 5;
+        Club c1 = MatchEngineContractTests.club(1, 100, level);
+        Club c2 = MatchEngineContractTests.club(2, 200, level);
+        Country country = new Country();
+        country.setDataId(b.country());
+        c1.setCountry(country);
+        c2.setCountry(country);
+        TeamSheet hs = MatchEngineContractTests.sheet(c1);
+        hs.applyTactic(h);
+        TeamSheet as = MatchEngineContractTests.sheet(c2);
+        as.applyTactic(a);
+        return new MatchFixture("cal66b-" + seed, c1, c2, when, MatchWeather.DRY, false, hs, as, List.of(), List.of(),
+                InjuryRules.current(), null, b.competition());
+    }
+
+    private static int[][] league(Engine e, Band b, Tactic h, Tactic a, int pairs, long seedBase,
+            LocalDateTime when) {
         int[][] r = new int[pairs][];
         ThreadLocal<MatchEngine> mine = ThreadLocal.withInitial(e.make());
         ForkJoinPool pool = new ForkJoinPool(Math.max(1, Runtime.getRuntime().availableProcessors() / 2));
         try {
             pool.submit(() -> IntStream.range(0, pairs).parallel().forEach(i -> {
-                float level = 11 + i % 5;
-                Club c1 = MatchEngineContractTests.club(1, 100, level);
-                Club c2 = MatchEngineContractTests.club(2, 200, level);
-                TeamSheet hs = MatchEngineContractTests.sheet(c1);
-                hs.applyTactic(h);
-                TeamSheet as = MatchEngineContractTests.sheet(c2);
-                as.applyTactic(a);
-                String key = "cal66b-" + (seedBase + i);
-                MatchFixture f = new MatchFixture(key, c1, c2, when, MatchWeather.DRY, false, hs, as, List.of(),
-                        List.of(), InjuryRules.current());
-                MatchOutcome o = mine.get().play(f, RandomSource.seeded(seedBase + i).fork("match:" + key));
+                MatchFixture f = fixture(b, seedBase + i, i, h, a, when);
+                MatchOutcome o = mine.get().play(f, RandomSource.seeded(seedBase + i).fork("match:" + f.matchKey()));
                 r[i] = new int[] { o.homeGoals(), o.awayGoals() };
             })).get();
         } catch (Exception ex) {
@@ -153,9 +169,10 @@ class Cal66BandsAdvisoryTest {
         return r;
     }
 
-    private static Interval ppmDiff(Engine e, Tactic a, Tactic b, int pairs, long seedBase, LocalDateTime when) {
-        int[][] home = league(e, a, b, pairs, seedBase, when);
-        int[][] away = league(e, b, a, pairs, seedBase, when);
+    private static Interval ppmDiff(Engine e, Band band, Tactic a, Tactic b, int pairs, long seedBase,
+            LocalDateTime when) {
+        int[][] home = league(e, band, a, b, pairs, seedBase, when);
+        int[][] away = league(e, band, b, a, pairs, seedBase, when);
         double[] x = new double[pairs];
         for (int i = 0; i < pairs; i++) {
             double d = TacticSweepStats.points(home[i][0], home[i][1]) - TacticSweepStats.points(home[i][1], home[i][0])
@@ -214,13 +231,13 @@ class Cal66BandsAdvisoryTest {
             for (Engine e : engines()) {
                 int n = e.pairs() * 2;
                 Tactic plain = tactic(null, when);
-                double[] base = stats(league(e, plain, plain, n, SEED, when));
+                double[] base = stats(league(e, b, plain, plain, n, SEED, when));
                 List<Object[]> rows = new ArrayList<>();
                 rows.add(new Object[] { "(default)", base, null, "" });
                 for (TacticCatalogue.Step s : shapes) {
                     Tactic t = tactic(s, when);
-                    double[] ss = stats(league(e, t, t, n, SEED, when));
-                    Interval d = ppmDiff(e, t, plain, e.pairs(), SEED + 7000, when);
+                    double[] ss = stats(league(e, b, t, t, n, SEED, when));
+                    Interval d = ppmDiff(e, b, t, plain, e.pairs(), SEED + 7000, when);
                     rows.add(new Object[] { s.id(), ss, d, "" });
                 }
                 // round robin: is any shape better than every other shape (and the default)?
@@ -235,7 +252,7 @@ class Cal66BandsAdvisoryTest {
                     boolean winsAll = true;
                     for (int j = 0; j < all.size() && winsAll; j++) {
                         if (i != j) {
-                            Interval d = ppmDiff(e, all.get(i), all.get(j), Math.max(10, e.pairs() / 2),
+                            Interval d = ppmDiff(e, b, all.get(i), all.get(j), Math.max(10, e.pairs() / 2),
                                     SEED + 9000L + 100L * i + j, when);
                             winsAll = d.mean() > BAND && d.lo() > 0;
                         }

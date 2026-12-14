@@ -41,4 +41,25 @@ class Cal66BandsDataTest {
             assertTrue(Set.of("lower", "higher", "neutral").contains(e.goals()), e.shape());
         }
     }
+    /**
+     * CAL-INSTANT-ARG: a band's fixture reads its country's and league's scoring row (the Argentine band read the
+     * general post-war row before: the instant result's 3.6 goals smoke hint against Argentina's real 2.3).
+     */
+    @Test
+    void bandFixturesReadTheirCountrysScoringRow() {
+        for (Cal66BandsAdvisoryTest.Band b : Cal66BandsAdvisoryTest.bands()) {
+            assertFalse(b.competition() == null || b.competition().isBlank(), b.id());
+            java.time.LocalDateTime when = java.time.LocalDateTime.of(b.from(), 8, 21, 15, 0);
+            MatchFixture f = Cal66BandsAdvisoryTest.fixture(b, 1, 0, null, null, when);
+            EraScoring.Row row = EraScoring.table().at(when.toLocalDate(), b.country(), b.competition());
+            assertEquals(row.goals(), EraScoring.goals(f), 1e-9, b.id());
+            assertEquals(row.drawPull(), EraScoring.drawPull(f), 1e-9, b.id());
+        }
+        Cal66BandsAdvisoryTest.Band arg = Cal66BandsAdvisoryTest.bands().stream()
+                .filter(b -> b.country().equals("argentina")).findFirst().orElseThrow();
+        MatchFixture f = Cal66BandsAdvisoryTest.fixture(arg, 1, 0, null, null,
+                java.time.LocalDateTime.of(arg.from(), 8, 21, 15, 0));
+        assertTrue(EraScoring.goals(f) < EraScoring.table().at(f.kickOff().toLocalDate(), null).goals(),
+                "Argentina's row scores below the general post-war row");
+    }
 }
