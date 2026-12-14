@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| PAR-LINE (FUT-07 card 19: a wage trim or members appeal at a rival writes one paper line and a why on its club finances view, through the perceived-money doubt), FIX-FH-ENG (D31 from FH-LITE-ENG-b: match report says "in the fog" under a "Heavy rain" venue line; ~720 missing bundle key watch_cm_* lines on the ticker: real game or harness?), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/PAR-LINE`, `ws/FIX-FH-ENG`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ROUTELINE (D31: NewCareerStartRouteLineTest red on develop: the interior-club route line now names the Liga Mendocina and at 1280x720 falls below the window (y -42..39)), PAR-LINE (FUT-07 card 19: a wage trim or members appeal at a rival writes one paper line and a why on its club finances view, through the perceived-money doubt), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ROUTELINE`, `ws/PAR-LINE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
