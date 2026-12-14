@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-TAC66 (balance, D31/D86: closing=goToMan +0.3/+0.7 goals for at equal goals against in two controlled runs; tempo=patient 0.07 pts and 4.8 goals against a match (14 side-matches)), FIX-EURGATE (European ties book 0.153/head v league 0.201 at the same clubs though the price is floored: tickets sold short of the recorded crowd on the continental branch; Spurs/Everton still more than double their balance), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-TAC66`, `ws/FIX-EURGATE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-AIBUY (rich AI clubs almost never complete a transfer: count which gate refuses (canLose, aiMayBuy, TransferBudget, canPay, affords) and fix the broken one; tickets sold run ~20% over the recorded crowd because MatchSimulator redraws the attendance), CAL-TAC66 (balance, D31/D86: closing=goToMan +0.3/+0.7 goals for at equal goals against in two controlled runs; tempo=patient 0.07 pts and 4.8 goals against a match (14 side-matches)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-AIBUY`, `ws/CAL-TAC66`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
