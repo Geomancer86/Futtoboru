@@ -109,26 +109,17 @@ class SeasonPackLoadTests extends BaseTest {
         assertTrue(shipped.contains("\nargentine-primera-division:\n"), "the Argentine record is listed, with no edition");
         // ARG-PLAY-7: and the season-1891 pack's 1891 league record
         assertTrue(shipped.contains("\nargentine-first-league:\n"), "the 1891 record is listed, with no edition");
-        // C2-03 moved football-league-second into core (D68), so both games list it now
-        assertEquals(shipped.replace("\nargentine-primera-division:\n", "\n")
-                .replace("\nargentine-first-league:\n", "\n")
-                // PACK-94: the season-1894-95 pack's Southern League and test-match records (no edition in 1888-89)
-                .replace("\nsouthern-league:\n", "\n").replace("\nsouthern-league-second:\n", "\n")
-                .replace("\nfootball-league-test-matches:\n", "\n")
-                // C2-18c: the season-1893 pack's Argentine Primera B/C/D records (from 1965; no edition in 1888-89)
-                .replace("\nargentine-primera-b:\n", "\n").replace("\nargentine-primera-c:\n", "\n")
-                .replace("\nargentine-primera-d:\n", "\n")
-                // ER66-06: the season-1893 pack's two 1967 Primera tournament records (no edition in 1888-89)
-                .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n")
-                // ARG-RECON: the season-1893 pack's Torneo Regional record (no edition in 1888-89)
-                .replace("\nargentine-torneo-regional:\n", "\n")
-                // ARG67-08: the season-1893 pack's nine regional first-division records (from 1965; no edition in 1888-89)
-                .replace("\nasociacion-rosarina-primera:\n", "\n").replace("\nfederacion-tucumana-primera:\n", "\n")
-                .replace("\nliga-cordobesa-primera:\n", "\n").replace("\nliga-del-sur-primera:\n", "\n")
-                .replace("\nliga-marplatense-primera:\n", "\n").replace("\nliga-mendocina-primera:\n", "\n")
-                .replace("\nliga-saltena-primera:\n", "\n").replace("\nliga-sanjuanina-primera:\n", "\n")
-                .replace("\nliga-santafesina-primera:\n", "\n"), withPack,
+        // C2-03 moved football-league-second into core (D68), so both games list it now. FIX-RED-1214: every later
+        // pack's competition record (Southern League, Argentine tiers, regional leagues, Nacional...) is listed with
+        // no edition in a 1888-89 game, so records with no edition are left out of both by rule, not by a hand list
+        // that goes stale with each pack; what must match is every record that has an edition, and the clubs and squads
+        assertEquals(withoutEditionlessRecords(shipped), withoutEditionlessRecords(withPack),
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
+    }
+
+    /** A competition line with no edition ("id:" and nothing after) is a record a later pack brings: dropped */
+    private static String withoutEditionlessRecords(String career) {
+        return career.replaceAll("(?m)^[a-z0-9-]+:\\n", "");
     }
 
     /** A new 1888-89 career managing Preston on {@code data}: its clubs, squads and competitions. */
