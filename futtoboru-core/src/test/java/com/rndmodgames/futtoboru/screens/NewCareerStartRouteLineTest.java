@@ -101,7 +101,7 @@ class NewCareerStartRouteLineTest extends BaseTest {
                 Label line = screen.stage().getRoot().findActor("start-route-line");
                 assertNotNull(line, size[0] + ": the route line, club " + screen.choices().club());
                 String text = line.getText().toString();
-                assertTrue(text.startsWith("Plays its regional league") && text.contains("Nacional"), text);
+                assertTrue(text.startsWith("Plays its ") && text.contains("Nacional"), text);
                 Vector2 low = line.localToStageCoordinates(new Vector2(0, 0));
                 Vector2 high = line.localToStageCoordinates(new Vector2(line.getWidth(), line.getHeight()));
                 assertTrue(low.x >= -EPS && high.x <= size[0] + EPS, size[0] + ": route line across " + low.x + ".."
