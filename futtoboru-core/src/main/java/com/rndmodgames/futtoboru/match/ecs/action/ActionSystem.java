@@ -475,7 +475,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 continue;
             }
             if (cmd.intent == ActionIntent.TACKLE) {
-                d -= lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling); // B-04: the lunging foot
+                d -= tackleReach(i); // B-04: the lunging foot
             } else if (cmd.intent == ActionIntent.HEADER) {
                 // B-11 the aerial duel: won by reach at the meeting tick, not by who stands nearest: each metre of
                 // jump above the ball's height counts as aerialReachWeight metres nearer (body contact: ContactSystem)
@@ -682,7 +682,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 if (poss.held || b.lungeTicks <= 0) {
                     return NOT_IN_REACH;
                 }
-                double lunge = a.footReachM + lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling);
+                double lunge = a.footReachM + tackleReach(i);
                 return d <= b.radius + lunge * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
             default: // feet: kicks and touches
                 if (mine) {
@@ -787,6 +787,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 }
             } else if (intent == ActionIntent.PASS || intent == ActionIntent.CROSS) {
                 factor *= understandingFactor(i, cmd.targetX, cmd.targetY); // TAC-08: men new to each other
+                factor *= 1 + a.biteNoise * athlete[i].tired(bp); // FATIGUE-BITE: tired legs give the ball away
                 if (athlete[i].interchangeNoise != 0) {
                     factor *= 1 + athlete[i].interchangeNoise; // TAC66-26: a man in another's place
                 }
@@ -1232,6 +1233,12 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             return 1;
         }
         return 1 + a.heartGain * Math.min(steps, a.heartMaxSteps);
+    }
+
+    /** B-04: the lunging foot's extra reach by his tackling; FATIGUE-BITE: shorter as he tires. */
+    private double tackleReach(int i) {
+        return lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling)
+                * (1 - a.biteTackleReach * athlete[i].tired(bp));
     }
 
     /** fatigue x pressure x wet ball x awkward angle x stumble multiplier for player {@code i} aiming at (tx, ty). */

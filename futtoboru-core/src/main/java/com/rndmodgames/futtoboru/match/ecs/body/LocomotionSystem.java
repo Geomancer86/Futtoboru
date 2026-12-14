@@ -206,7 +206,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             if (b.stumbleTicks == 0 && wanted > 1e-9) {
                 double dx = cmd.targetVx / wanted;
                 double dy = cmd.targetVy / wanted;
-                double launch = lerp(p.lungeSpeedMin, p.lungeSpeedMax, a.agility01(p)) * ground.speedFactor * limit;
+                double launch = lerp(p.lungeSpeedMin, p.lungeSpeedMax, a.agility01(p)) * ground.speedFactor * limit
+                        * (1 - p.biteLunge * a.tired(p)); // FATIGUE-BITE: a tired man's lunge is slower
                 double along = b.vx * dx + b.vy * dy;
                 double vl = Math.max(launch, along);
                 b.vx = dx * vl;

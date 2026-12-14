@@ -138,6 +138,15 @@ public final class AthleteComponent implements Component, HashedComponent {
         return turnStanding + (turnAtTop - turnStanding) * s * s;
     }
 
+    /**
+     * FATIGUE-BITE: how tired he is, 0..1: 0 while his match reserve is at or above {@link BodyParams#biteFrom}, 1 at
+     * {@code biteFrom - biteSpan} and below (0 always with biteFrom 0).
+     */
+    public double tired(BodyParams p) {
+        double t = (p.biteFrom - reserve) / p.biteSpan;
+        return t <= 0 ? 0 : (t >= 1 ? 1 : t);
+    }
+
     /** Half-time: short-term stamina full, part of the used reserve back. */
     public void halfTime(BodyParams p) {
         stamina = 1;

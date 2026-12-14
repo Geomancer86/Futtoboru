@@ -68,6 +68,8 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * hashed on the ball), the captain's relay of phases, appeals heard by the officials, the crowd's noise field
  * (hashed on the crowd), home-umpire lean under pressure, the 1888 bench; all five matches move (dry m1 now 3-2,
  * gale 2-1, unwatched dry 2-2). No tuning.
+ * Re-pinned by FATIGUE-BITE (ecs-0.81): tiredness bites late (engine/ticks.json body.bite*, action.bite*); the two
+ * unwatched matches move, play-dry/rain/gale run the engine defaults (no bite) and keep theirs.
  * Re-pinned by CAL-25 (ecs-0.50): a side three or more down loses heart (input noise up); the gale (now 3-4) and the
  * unwatched rain match move, play-dry/rain and unwatched dry never see a three-goal deficit and keep theirs.
  * Re-pinned by TAC-CAL (CAL pass after Tactics Core TAC-08/TAC-11, ecs-0.43): dry roll drag 1.475 to 2.1 and dribble
@@ -99,8 +101,8 @@ class EcsPlayGoldenTest {
     static final long GOLDEN_PLAY_DRY = 0xafdc0155895a6ad3L;
     static final long GOLDEN_PLAY_RAIN = 0x0c4fe801bf2196daL;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0x89578d6e1eb8862bL;
-    static final long GOLDEN_UNWATCHED_RAIN = 0xae652358ee651072L; // CAL-25 (ecs-0.50)
+    static final long GOLDEN_UNWATCHED_DRY = 0x0402bd160b8e7904L; // FATIGUE-BITE (ecs-0.81)
+    static final long GOLDEN_UNWATCHED_RAIN = 0x750f1ec6e8028c37L; // FATIGUE-BITE (ecs-0.81)
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the
