@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ECO-INT (Argentina 1967 interior clubs still losing: Atlético Tucumán ~2.9M administrative-expenses line, Huracán Las Heras -3.7M and Atlético Argentino -3.3M on sourced bills), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ECO-INT`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R), ECO-INT (Argentina 1967 interior clubs still losing: Atlético Tucumán ~2.9M administrative-expenses line, Huracán Las Heras -3.7M and Atlético Argentino -3.3M on sourced bills), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FAMOUS-SCO`, `ws/ECO-INT`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
