@@ -172,6 +172,9 @@ public final class AiModern {
             case "dribbling" -> p.getDribbling();
             case "jumping" -> p.getJumping(); // TAC66-27
             case "longShots" -> p.getLongShots(); // TAC66-27
+            case "cornerKicks" -> p.getCornerKicks(); // TAC66AI-04
+            case "freeKicks" -> p.getFreeKicks(); // TAC66AI-04
+            case "throwIns" -> p.getThrowIns(); // TAC66AI-04
             default -> null;
         };
     }
@@ -277,7 +280,9 @@ public final class AiModern {
             if (p.getId() == null || p.getPosition() == Position.GOALKEEPER) {
                 continue;
             }
-            double v = judges != null ? judges.ability(p) : ContractTerms.ability(p);
+            // TAC66AI-07: a man the club's own eyes have not seen counts at one flat default there, so no star could ever
+            // stand out; the league's reputation of him (his public ability) stands in for the unseen (placeholder, D30)
+            double v = judges != null && judges.quality(p).seen() ? judges.ability(p) : ContractTerms.ability(p);
             if (v > topValue) {
                 second = topValue;
                 topValue = v;
@@ -307,7 +312,7 @@ public final class AiModern {
      * left out. @return the routine picked, or null
      */
     static String setPieces(Club club, Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season,
-            String country) {
+            String country, AiLeanings.Identity identity) {
         if (!TacticEra.modernSheet(season, country)) {
             return null;
         }
@@ -325,23 +330,12 @@ public final class AiModern {
         }
         String picked = null;
         if (open(catalogue, played, "corners") && draw(club, season, "corners") >= SET_PIECE_PLAIN) {
-            double best = -1;
-            for (String[] want : CORNER_WANTS) {
-                List<String> skills = List.of(want).subList(1, want.length);
-                double top = -1;
-                for (Player p : men) {
-                    top = Math.max(top, skill(p, skills));
-                }
-                if (top > best + 1e-9 && catalogue.setting("corners").step(want[0]) != null
-                        && catalogue.setting("corners").step(want[0]).allowedIn(season, country)) {
-                    best = top;
-                    picked = want[0];
-                }
-            }
+            picked = cornerRoutine(club, men, identity, season, country, catalogue);
             if (picked != null) {
                 played.setStep("corners", picked);
             }
         }
+        nameTakers(club, sheet, men, season);
         if (open(catalogue, played, "cornerDefence")
                 && draw(club, season, "cornerDefence") >= SET_PIECE_PLAIN) {
             double marking = 0;
@@ -357,6 +351,111 @@ public final class AiModern {
             }
         }
         return picked;
+    }
+
+    /** TAC66AI-05 (placeholder D30): how hard a man's edge over his own squad's norm counts in the routine pick. */
+    static final double FIT_POWER = 3.0;
+    /** TAC66AI-04 (placeholder D30): the share of AI clubs that name a long-throw man. */
+    static final double LONG_THROW_CHANCE = 0.15;
+
+    /**
+     * TAC66AI-05: the corner routine, a seeded weighted pick. Each routine's weight is the edge of the sheet's best man
+     * at its skills over the sheet's own norm for them (so a scale where headers simply rate higher does not make the
+     * near post everybody's choice), to a power, times the manager trait's taste and the identity's tags.
+     */
+    static String cornerRoutine(Club club, List<Player> men, AiLeanings.Identity identity, int season, String country,
+            TacticCatalogue catalogue) {
+        List<String> names = new ArrayList<>();
+        List<Double> weights = new ArrayList<>();
+        double total = 0;
+        String trait = traitOf(club, identity);
+        for (String[] want : CORNER_WANTS) {
+            TacticCatalogue.Step step = catalogue.setting("corners").step(want[0]);
+            if (step == null || !step.allowedIn(season, country)) {
+                continue;
+            }
+            List<String> skills = List.of(want).subList(1, want.length);
+            double top = -1, sum = 0;
+            for (Player p : men) {
+                double v = skill(p, skills);
+                top = Math.max(top, v);
+                sum += v;
+            }
+            double norm = sum / men.size();
+            double fit = norm > 0 ? Math.max(0.2, top / norm) : 1;
+            double w = Math.pow(fit, FIT_POWER) * cornerTaste(trait, identity, want[0]);
+            names.add(want[0]);
+            weights.add(w);
+            total += w;
+        }
+        if (names.isEmpty()) {
+            return null;
+        }
+        double at = draw(club, season, "cornerPick") * total;
+        for (int i = 0; i < names.size(); i++) {
+            at -= weights.get(i);
+            if (at < 0) {
+                return names.get(i);
+            }
+        }
+        return names.get(names.size() - 1);
+    }
+
+    /** TAC66AI-05 (placeholder D30): the trait's and the identity's taste for a routine (1 = none). */
+    private static double cornerTaste(String trait, AiLeanings.Identity identity, String routine) {
+        double f = 1;
+        if ("attacking".equals(trait)) {
+            f *= "short".equals(routine) || "edge".equals(routine) ? 1.5 : 1;
+        } else if ("cautious".equals(trait)) {
+            f *= "nearPost".equals(routine) || "farPost".equals(routine) ? 1.4 : "short".equals(routine) ? 0.6 : 1;
+        }
+        if (identity != null) {
+            boolean attack = identity.tags().contains("attacking") || identity.tags().contains("attack first")
+                    || identity.tags().contains("short passing");
+            boolean setPiece = identity.tags().contains("set pieces") || identity.tags().contains("direct");
+            if (attack && ("short".equals(routine) || "edge".equals(routine))) {
+                f *= 1.3;
+            }
+            if (setPiece && ("nearPost".equals(routine) || "farPost".equals(routine))) {
+                f *= 1.5;
+            }
+        }
+        return f;
+    }
+
+    /**
+     * TAC66AI-04: names the corner and the free-kick takers (the sheet's best by {@code cornerKicks} / {@code freeKicks}),
+     * each left to the engine's own pick on a seeded draw (club, season, setting), and for a few clubs a long-throw man
+     * (best at throw-ins, then strength). The marker is named later and kept.
+     */
+    static void nameTakers(Club club, TeamSheet sheet, List<Player> men, int season) {
+        SetPieceTakers named = sheet.getSetPieceTakers() != null ? sheet.getSetPieceTakers().copy()
+                : new SetPieceTakers();
+        if (draw(club, season, "cornerTaker") >= SET_PIECE_PLAIN) {
+            named.setCornerTakerId(bestAt(men, List.of("cornerKicks")));
+        }
+        if (draw(club, season, "freeKickTaker") >= SET_PIECE_PLAIN) {
+            named.setFreeKickTakerId(bestAt(men, List.of("freeKicks")));
+        }
+        if (draw(club, season, "longThrow") < LONG_THROW_CHANCE) {
+            named.setLongThrowTakerId(bestAt(men, List.of("throwIns", "strength")));
+        }
+        if (!named.none()) {
+            sheet.setSetPieceTakers(named);
+        }
+    }
+
+    private static Long bestAt(List<Player> men, List<String> skills) {
+        Long id = null;
+        double best = -1;
+        for (Player p : men) {
+            double v = skill(p, skills);
+            if (p.getId() != null && v > best + 1e-9) {
+                best = v;
+                id = p.getId();
+            }
+        }
+        return id;
     }
 
     /** TAC66-27: the setting exists and nobody has set it yet (each step's own gate is read when it is picked). */
