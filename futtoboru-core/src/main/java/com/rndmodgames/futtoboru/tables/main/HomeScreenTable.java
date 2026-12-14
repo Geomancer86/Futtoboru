@@ -138,6 +138,7 @@ public class HomeScreenTable extends VisTable {
         HomePrimary.Primary primary = HomePrimary.of(deskItems(dashboard));
         String label;
         String why;
+        boolean matchDay = false;
         DeskData.Item item = primary.item();
         switch (primary.action()) {
         case LETTER:
@@ -153,7 +154,10 @@ public class HomeScreenTable extends VisTable {
             label = text("uxp09_go_offer");
             break;
         default:
-            label = format("uxp09_go_continue", GameFormat.weekdayDate(HomePrimary.nextDay(today)));
+            // FH-LITE-ENG-a: the club's match is today: the button opens its hub, Continue would play it unseen
+            matchDay = menuManager != null && menuManager.getTopMenu() != null && menuManager.getTopMenu().isMatchDayNow();
+            label = matchDay ? text("fhlite_go_match")
+                    : format("uxp09_go_continue", GameFormat.weekdayDate(HomePrimary.nextDay(today)));
             break;
         }
         if (item != null) {
@@ -171,10 +175,13 @@ public class HomeScreenTable extends VisTable {
         }
         VisTextButton go = new VisTextButton(label, UiTheme.style("button.primary"));
         go.setName(PRIMARY);
+        final boolean opensMatch = matchDay;
         go.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                if (primary.action() == HomePrimary.Action.CONTINUE) {
+                if (opensMatch) {
+                    menuManager.getTopMenu().matchPreview();
+                } else if (primary.action() == HomePrimary.Action.CONTINUE) {
                     if (menuManager != null && menuManager.getTopMenu() != null) {
                         menuManager.getTopMenu().continueOneDay();
                     }
