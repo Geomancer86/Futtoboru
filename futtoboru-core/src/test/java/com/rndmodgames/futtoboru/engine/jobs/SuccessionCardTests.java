@@ -64,6 +64,9 @@ class SuccessionCardTests extends JobGameTestBase {
         Person taken = card.take(game, root, null);
         assertEquals(shown.committeeTrust(), taken.getLegacyTrust(), "the card said what he got");
         assertEquals(shown.fans(), taken.getLegacyFans());
+        for (String skill : CraftLearning.SKILLS) { // FIX-SUCC: the promised levels are the levels he has
+            assertEquals((int) Math.floor(shown.skill(skill).kept() + 1e-9), CraftLearning.level(taken, skill), skill);
+        }
     }
 
     @Test

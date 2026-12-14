@@ -381,8 +381,11 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
             Person p;
             if (l.member() != null) {
                 locals.remove(l);
-                p = madeUp(l.member().getName(), l.member().getLastname(),
-                        l.member().getBirthYear() != null ? l.member().getBirthYear() : day.getYear() - 45, "gentleman-amateur");
+                int birth = l.member().getBirthYear() != null ? l.member().getBirthYear() : day.getYear() - 45;
+                if (day.getYear() - birth > LOCAL_MAX_AGE) {
+                    return local(); // FIX-SUCC: the age cap holds for the committee too; he stays off the card
+                }
+                p = madeUp(l.member().getName(), l.member().getLastname(), birth, "gentleman-amateur");
                 mark(p, "succession_kind_why_committee", clubName);
                 return p;
             }

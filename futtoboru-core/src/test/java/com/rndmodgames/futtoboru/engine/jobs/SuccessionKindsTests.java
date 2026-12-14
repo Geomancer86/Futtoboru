@@ -171,4 +171,25 @@ class SuccessionKindsTests extends JobGameTestBase {
         }
         return out;
     }
+
+    @Test
+    void anOverAgeCommitteeManNeverBecomesALocalCard() {
+        Club club = game.getCurrentClub();
+        LocalDateTime day = LocalDateTime.of(1965, 9, 1, 0, 0);
+        game.setGameDate(day);
+        com.rndmodgames.futtoboru.data.CommitteeMember old = new com.rndmodgames.futtoboru.data.CommitteeMember();
+        old.setName("Ezra");
+        old.setLastname("Cooper");
+        old.setBirthYear(1900); // 65
+        club.getCommittee().getMembers().add(old);
+        for (int i = 0; i < 60; i++) {
+            for (SuccessionChoices.Choice c : offer(club, day, RandomSource.seeded(i))) {
+                if (Inheritance.LOCAL.equals(c.kind())) {
+                    assertFalse("Cooper".equals(c.man().getLastname()), "a 65-year-old committee man is not a local card");
+                    int age = day.getYear() - c.man().getBirthDate().getYear();
+                    assertTrue(age <= SuccessionKinds.LOCAL_MAX_AGE, "local age " + age);
+                }
+            }
+        }
+    }
 }
