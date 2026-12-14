@@ -95,9 +95,10 @@ class EraScoringTests {
         assertEquals(2.5, england.strengthExponent());
         assertEquals(0.0, england.drawPull());
         // FIX-FOULS65: the post-war cover man holds behind the first defender, chargers hold off a man's back sooner;
-        // CAL-DRIFT (ecs-0.75): post-war keepers 0.40/0.62 and 0.22/0.45 to 0.15/0.35 (AI sheets back in the bands)
+        // CAL-DRIFT (ecs-0.75): post-war keepers 0.40/0.62 and 0.22/0.45 to 0.15/0.35 (AI sheets back in the bands);
+        // CAL-DRAWS (ecs-0.76): away noise 0.6 to 0.7 (home wins 49-50 % to ~53 %, real 53.5)
         assertEquals(Map.of("ai.coverBehindMinM", 2.8, "ai.coverHoldsBehindMate", 1.0, "ai.chargeBehindCos", 0.4,
-                "action.diveReachMinM", 0.15, "action.diveReachMaxM", 0.35, "action.awayNoiseGain", 0.6),
+                "action.diveReachMinM", 0.15, "action.diveReachMaxM", 0.35, "action.awayNoiseGain", 0.7),
                 england.ecs());
         EraScoring.Row second = t.at(d, "england", "football-league-second");
         assertEquals(0.645, second.goals());
