@@ -277,7 +277,7 @@ public final class ClubArrivals {
         for (Club c : clubs) {
             lines.append("- ").append(line(c, now)).append('\n');
         }
-        return LanguageModLoader.format(key, lines.toString().trim());
+        return LanguageModLoader.format(key, lines.toString().strip());
     }
 
     /** "A new club, Liverpool, has been formed at Anfield." or, for an older club, "Royal Arsenal (founded 1886)...". */
