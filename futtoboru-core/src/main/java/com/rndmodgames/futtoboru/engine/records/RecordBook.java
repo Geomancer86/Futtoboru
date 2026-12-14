@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.records;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -187,7 +188,7 @@ public final class RecordBook {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("record_fell_title", club.getName(),
                 now != null ? GameFormat.mediumDate(now) : ""));
-        m.setPlainTextMessage(text.toString().trim());
+        m.setPlainTextMessage(LetterTokens.tidy(text.toString()));
         m.setActionData(club.getId());
         m.setIsRead(false);
         m.setIsDeleted(false);

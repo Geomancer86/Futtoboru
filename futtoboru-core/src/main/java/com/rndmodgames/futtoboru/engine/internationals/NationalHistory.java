@@ -174,7 +174,7 @@ public final class NationalHistory {
             }
             java.util.Set<String> inMatch = new java.util.HashSet<>();
             for (String name : home ? e.homeScorers() : e.awayScorers()) {
-                if (name != null && !name.isBlank() && !listed(men, name)) {
+                if (name != null && !name.isBlank() && !name.equals(InternationalPlay.ownGoal()) && !listed(men, name)) {
                     tally.computeIfAbsent(name, k -> new int[2])[0]++;
                     inMatch.add(name);
                 }

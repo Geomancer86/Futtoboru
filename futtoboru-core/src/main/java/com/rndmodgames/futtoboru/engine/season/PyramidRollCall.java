@@ -343,7 +343,8 @@ public final class PyramidRollCall {
         String upper = promoted ? dest.getName() : league.getName();
         String lower = promoted ? league.getName() : dest.getName();
         m.setTitle(LanguageModLoader.format(titleKey, own.getName(), season));
-        m.setPlainTextMessage(LanguageModLoader.format(textKey, own.getName(), upper, lower, why).trim());
+        m.setPlainTextMessage(com.rndmodgames.futtoboru.engine.messages.LetterTokens.tidy(
+                LanguageModLoader.format(textKey, own.getName(), upper, lower, why)));
         m.setIsRead(false);
         m.setIsDeleted(false);
         messages.deliverMessage(m);

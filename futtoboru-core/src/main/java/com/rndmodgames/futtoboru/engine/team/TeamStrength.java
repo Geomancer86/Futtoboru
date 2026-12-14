@@ -61,6 +61,9 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
         }
     }
 
+    /** NAT66C-05 placeholder (D30): a goalkeeper's share of a place's scoring weight, wherever the sheet put him. */
+    static final double KEEPER_SCORING = 0.001;
+
     /** Scoring weight per place position, placeholder: forwards most, the centre most of all, keeper almost never. */
     static double positionScoringWeight(Position slot) {
         switch (slot) {
@@ -164,7 +167,8 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
             Player p = player(sheet.getPlayerId(s), squad);
             if (p != null && p.getPerson() != null) {
                 w[s] = positionScoringWeight(sheet.position(s))
-                        * Math.max(0.3, TeamRatings.finishing(p) / TeamRatings.PIVOT);
+                        * Math.max(0.3, TeamRatings.finishing(p) / TeamRatings.PIVOT)
+                        * (p.getPosition() == Position.GOALKEEPER ? KEEPER_SCORING : 1); // NAT66C-05: a keeper never scores
                 total += w[s];
             }
         }

@@ -97,8 +97,9 @@ public final class InternationalPlay {
             NationalSelection.Squad home, NationalSelection.Squad away, InternationalMatch.Result r,
             MessageManager messages) {
         NationalRecord.Entry e = new NationalRecord.Entry(f.id(), f.date().toString(), f.competition(), f.venue(),
-                r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
-                names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
+                r.home(), r.away(), r.homeGoals(), r.awayGoals(),
+                withOwnGoals(names(home, r.homeScorerIds()), r.homeGoals()),
+                withOwnGoals(names(away, r.awayScorerIds()), r.awayGoals()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
         game.getNationalRecord().add(e);
         Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
         Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
@@ -215,6 +216,20 @@ public final class InternationalPlay {
         return out;
     }
 
+    /** NAT66C-05: the label of a goal no man of the side scored (the engine names no scorer for an own goal). */
+    public static String ownGoal() {
+        return com.rndmodgames.localization.LanguageModLoader.getValue("nat66c_own_goal");
+    }
+
+    /** NAT66C-05: a goal with no scorer is an own goal: the side's list always holds one name per goal. */
+    static List<String> withOwnGoals(List<String> names, int goals) {
+        List<String> out = new ArrayList<>(names);
+        while (out.size() < goals) {
+            out.add(ownGoal());
+        }
+        return out;
+    }
+
     static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
         List<String> out = new ArrayList<>();
         for (Long id : personIds) {
@@ -222,8 +237,7 @@ public final class InternationalPlay {
             for (NationalSelection.Chosen c : squad.men()) {
                 Person person = c.player().getPerson();
                 if (person != null && id.equals(person.getId())) {
-                    String last = person.getLastname();
-                    name = last != null && !last.isBlank() ? last : person.getName();
+                    name = CallUps.fullNameOf(person); // NAT66C-04: the full name, never the surname alone
                     break;
                 }
             }

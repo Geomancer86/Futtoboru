@@ -292,6 +292,44 @@ public final class NationalPool {
     }
 
     /**
+     * NAT66C-04: the player's named men who are fit and free on the match day but were not in the called-up squad
+     * (named after the letters went, or called by the selectors in their place) join it, so the XI he named is the XI
+     * that plays. Other sides, and a side with no named squad, are returned as they are.
+     */
+    static NationalSelection.Squad withNamed(SaveGame game, String country, LocalDate day, NationalSelection.Squad squad) {
+        NationalSideState state = country.equals(NationalJob.country(game)) ? NationalSideState.peek(game, country) : null;
+        if (state == null || !state.named()) {
+            return squad;
+        }
+        Set<Long> have = new HashSet<>();
+        for (NationalSelection.Chosen c : squad.men()) {
+            have.add(c.player().getId());
+        }
+        List<NationalSelection.Chosen> men = new ArrayList<>(squad.men());
+        List<NationalSelection.Chosen> able = null;
+        for (Long id : ordered(state)) {
+            if (have.contains(id)) {
+                continue;
+            }
+            able = able != null ? able : eligible(game, country, day);
+            for (NationalSelection.Chosen c : able) {
+                if (id.equals(c.player().getId())) {
+                    men.add(c);
+                    have.add(id);
+                    break;
+                }
+            }
+        }
+        return men.size() == squad.men().size() ? squad : new NationalSelection.Squad(men);
+    }
+
+    /** NAT66C-04: the named XI's ids, in the order named (empty with no named side). */
+    static List<Long> namedXi(SaveGame game, String country) {
+        NationalSideState state = NationalSideState.peek(game, country);
+        return state == null || !state.named() ? List.of() : new ArrayList<>(state.xi());
+    }
+
+    /**
      * The squad on the day of the match in the order the player named it: his XI first (those who came), then the
      * bench as the selectors ranked it. Other sides, and a side with no named squad, keep the selectors' order.
      */

@@ -1691,7 +1691,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(LanguageModLoader.format("msg_cup_round_drawn_title", name, roundName));
         LetterTokens.set(msg, LanguageModLoader.format("msg_cup_round_drawn_text",
-                LetterTokens.cup(cup, name), roundName, n) + "\n\n" + lines.toString().trim());
+                LetterTokens.cup(cup, name), roundName, n) + "\n\n" + LetterTokens.tidy(lines.toString()));
         msg.setIsRead(false);
         msg.setIsDeleted(false);
         messageManager.deliverMessage(msg);

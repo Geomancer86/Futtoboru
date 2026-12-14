@@ -29,6 +29,40 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
     public record Man(Player player, Club club) {
     }
 
+    /** NAT66C-06: days ahead the desk looks for the next open friendly window. */
+    public static final int WINDOW_LOOKAHEAD_DAYS = 400;
+
+    /**
+     * NAT66C-06: the first day from {@code day} on which a friendly or tour window of the player's body is open
+     * (dated {@code windows.json} rows), or null with no post, no data or no window within the lookahead.
+     */
+    public static LocalDate nextWindow(SaveGame game, LocalDate day) {
+        String mine = NationalJob.country(game);
+        AwayWindows w = AwayWindows.current();
+        if (mine == null || day == null || w.national() == null) {
+            return null;
+        }
+        for (int i = 0; i <= WINDOW_LOOKAHEAD_DAYS; i++) {
+            LocalDate d = day.plusDays(i);
+            if (NationalFriendlies.window(w, mine, d) != null) {
+                return d;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * NAT66C-06: the day a window opens when it opens before the first fixture the desk lists (or none is listed),
+     * else null: the desk then says "no fixture set yet; window opens ..." instead of showing only a far fixture.
+     */
+    public LocalDate windowBeforeFixtures(SaveGame game, LocalDate day) {
+        LocalDate open = nextWindow(game, day);
+        if (open == null) {
+            return null;
+        }
+        return next == null || open.isBefore(next.date()) ? open : null;
+    }
+
     /** @return the desk of the player's side on {@code day}, or null when he holds no national post */
     public static NationalDesk of(SaveGame game, LocalDate day) {
         return of(game, day, day == null ? List.of() : CallUps.withAi(game, day, CallUps.current()));

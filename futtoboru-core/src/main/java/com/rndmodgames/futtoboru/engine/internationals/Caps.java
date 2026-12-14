@@ -64,8 +64,8 @@ public final class Caps {
                 continue;
             }
             String first = r.getFirstDate() == null ? "" : r.getFirstDate().substring(0, 4);
-            out.add(LanguageModLoader.format(r.getCaps() == 1 ? "nat09_line_one" : "nat09_line", r.getCaps(),
-                    r.getGoals(), CallUps.countryName(r.getCountry()), first, CallUps.countryName(r.getFirstOpponent())));
+            out.add(LanguageModLoader.format("nat66c_line", NationalWords.capsAndGoals(r.getCaps(), r.getGoals()),
+                    CallUps.countryName(r.getCountry()), first, CallUps.countryName(r.getFirstOpponent()))); // NAT66C-07
         }
         return out;
     }
