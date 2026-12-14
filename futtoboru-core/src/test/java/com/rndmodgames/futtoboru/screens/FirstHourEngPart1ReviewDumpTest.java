@@ -13,7 +13,10 @@ import java.util.function.Supplier;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.MethodOrderer;
+import org.junit.jupiter.api.Order;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.TestMethodOrder;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Graphics;
@@ -41,6 +44,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.tables.inbox.InboxData;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
+import com.rndmodgames.futtoboru.tables.match.result.MatchResultScreenTable;
 import com.rndmodgames.futtoboru.tables.squad.SquadScreenTable;
 import com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor;
 import com.rndmodgames.futtoboru.ui.UiScale;
@@ -52,9 +56,11 @@ import com.rndmodgames.localization.LanguageModLoader;
  * the Squad and Team sheet (the trainer's eleven accepted), then the day-by-day Continue up to the match hub of the
  * first League match. Each step asserts a screen that is not blank, the expected next button present and enabled and no
  * error logged; the clicks and wall-clock seconds of each step are printed and written to
- * target/first-hour-eng/part1.txt. A finding fails the test with its list (each one is a D31 bug).
+ * target/first-hour-eng/part1.txt. FH-LITE-ENG-b adds {@link #firstHourPartTwo} in the same class (one world build):
+ * the match, its report, the way back to the desk and Continue to Monday, written to part2.txt. A finding fails the test with its list (each one is a D31 bug).
  */
 @ReviewDump
+@TestMethodOrder(MethodOrderer.OrderAnnotation.class)
 class FirstHourEngPart1ReviewDumpTest {
 
     private static final HeadlessGl.SizedGraphics graphics = new HeadlessGl.SizedGraphics();
@@ -126,11 +132,12 @@ class FirstHourEngPart1ReviewDumpTest {
     }
 
     @Test
+    @Order(1)
     void firstHourPartOne() throws Exception {
         try {
             run();
         } finally {
-            write();
+            write("part1.txt");
         }
         assertTrue(findings.isEmpty(), findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
     }
@@ -349,6 +356,262 @@ class FirstHourEngPart1ReviewDumpTest {
     }
 
 
+    // ------------------------------------------------------------------ part two (FH-LITE-ENG-b)
+
+    /** words that must never reach a player's eye: a literal null, an unfilled {0}, a bundle key or a data id */
+    private static final java.util.regex.Pattern RAW = java.util.regex.Pattern.compile(
+            "\\bnull\\b|\\{\\d\\}|\\b[a-z][a-z0-9]*(?:_[a-z0-9]+){2,}\\b|\\b(?:club|player|match|comp|msg):[a-z0-9_-]+\\b");
+
+    /**
+     * Part two: from the hub on the opening Saturday: Play match (what the hub offers first), skip the ticker to full
+     * time, the report (a score, a why line, no raw ids), back to the desk, Continue day by day to Monday.
+     */
+    @Test
+    @Order(2)
+    void firstHourPartTwo() throws Exception {
+        try {
+            runPartTwo();
+        } finally {
+            write("part2.txt");
+        }
+        assertTrue(findings.isEmpty(), findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+    }
+
+    private void rawIds(String what, String text) {
+        var m = RAW.matcher(text);
+        java.util.Set<String> seen = new java.util.LinkedHashSet<>();
+        while (m.find()) {
+            seen.add(m.group());
+        }
+        if (!seen.isEmpty()) {
+            finding(what + " shows raw text: " + seen);
+        }
+    }
+
+    private String screenText() throws Exception {
+        return onGdx(() -> {
+            List<Label> labels = new ArrayList<>();
+            collect(stage().getRoot(), Label.class, labels);
+            StringBuilder sb = new StringBuilder();
+            for (Label l : labels) {
+                if (visible(l) && !l.getText().toString().isBlank()) {
+                    sb.append(l.getText()).append('\n');
+                }
+            }
+            return sb.toString();
+        });
+    }
+
+    private void runPartTwo() throws Exception {
+        if (!(app.getScreen() instanceof MainGameScreen screen) || app.getSession() == null) {
+            finding("part two needs part one's career on the game screen");
+            return;
+        }
+        SaveGame game = app.getSession().getGame();
+        synchronized (errors) {
+            errors.clear();
+        }
+        begin("11 the hub: Play match");
+        if (!onGdx(() -> app.getSession().navigation().current() == GameScreenId.MATCH_PREVIEW)) {
+            onGdx(() -> {
+                screen.menuManager.openMenuEntry(GameScreenId.MATCH_PREVIEW);
+                return null;
+            });
+            settle();
+        }
+        screenNotBlank("match hub");
+        rawIds("the match hub", screenText());
+        int playedBefore = playedCount(game);
+        java.time.LocalDate matchDay = game.getGameDate().toLocalDate();
+        note("hub on " + matchDay + " (" + matchDay.getDayOfWeek() + ")");
+        Button play = null;
+        for (var mode : com.rndmodgames.futtoboru.system.GameOptions.FollowMode.values()) {
+            Button b = named(MatchPreviewScreenTable.FOLLOW_NAME + mode.name());
+            note("hub follow button " + mode + ": " + (b == null ? "absent" : (b.isDisabled() ? "disabled" : "enabled")
+                    + " \"" + textOf(b) + "\""));
+        }
+        // the first of the follow buttons is the primary one: what the hub offers by default
+        java.util.List<TextButton> all = new ArrayList<>();
+        onGdx(() -> {
+            collect(stage().getRoot(), TextButton.class, all);
+            return null;
+        });
+        for (TextButton b : all) {
+            if (b.getName() != null && b.getName().startsWith(MatchPreviewScreenTable.FOLLOW_NAME) && visible(b)
+                    && !b.isDisabled()) {
+                play = b;
+                break;
+            }
+        }
+        expectButton(play, "a follow-the-match button on the hub");
+        if (play == null) {
+            end();
+            return;
+        }
+        note("pressing " + play.getName() + " \"" + textOf(play) + "\"");
+        click(play);
+        end();
+
+        begin("12 the match: skip to full time");
+        long deadline = System.nanoTime() + 300_000_000_000L;
+        boolean report = false;
+        while (System.nanoTime() < deadline && !report) {
+            Thread.sleep(100);
+            Actor nextBtn = find(MatchResultScreenTable.NEXT_NAME);
+            report = nextBtn != null && onGdx(() -> visible(nextBtn));
+            if (!report && app.getScreen() instanceof MainGameScreen) {
+                TextButton skip = buttonWithText(LanguageModLoader.getValue("ticker_skip"));
+                if (skip != null && !skip.isDisabled()) {
+                    click(skip);
+                    settle();
+                }
+                // a stop asking for a word (ground call, interval, substitution): press its first enabled button
+                Button word = named(MatchResultScreenTable.INTERVAL_WORD_NAME + "KEEP");
+                if (word != null && !word.isDisabled()) {
+                    note("interval word pressed: " + describe(word));
+                    click(word);
+                    settle();
+                }
+            } else if (!report && !(app.getScreen() instanceof MainGameScreen)) {
+                note("a watch screen is up: " + app.getScreen().getClass().getSimpleName());
+                finding("the hub opened " + app.getScreen().getClass().getSimpleName()
+                        + " (a watched match): this script only skips the ticker");
+                return;
+            }
+        }
+        if (!report) {
+            finding("no full-time report within 300 s; screen " + onGdx(() -> app.getSession().navigation().current()));
+            note("screen text then: " + screenText().replace('\n', '|'));
+            return;
+        }
+        settle();
+        end();
+
+        begin("13 the result report");
+        screenNotBlank("result report");
+        String text = screenText();
+        rawIds("the result report", text);
+        if (playedCount(game) != playedBefore + 1) {
+            finding("Liverpool's played matches went " + playedBefore + " -> " + playedCount(game));
+        }
+        if (!java.util.regex.Pattern.compile("\\b\\d+\\s*[-\u2013:]\\s*\\d+\\b").matcher(text).find()
+                && find("result-scoreboard") == null) {
+            finding("the report shows no score");
+        }
+        Actor board = find("result-scoreboard");
+        note("scoreboard: " + textOf(board).replace('\n', ' '));
+        Actor why = find("result-why");
+        if (why == null || textOf(why).isBlank()) {
+            finding("the report has no why line (result-why)");
+        } else {
+            note("why: " + textOf(why));
+        }
+        note("REPORT TEXT: " + text.replace('\n', '|'));
+        expectButton(named(MatchResultScreenTable.NEXT_NAME), "Back to the desk on the report");
+        click(named(MatchResultScreenTable.NEXT_NAME));
+        settle();
+        end();
+
+        begin("14 back on the desk");
+        screenNotBlank("home after the match");
+        rawIds("home after the match", screenText());
+        if (app.getSession().navigation().current() != GameScreenId.HOME) {
+            finding("Back to the desk led to " + app.getSession().navigation().current());
+        }
+        expectPrimary(screen);
+        // what the player reads after the match: the inbox papers of the day
+        onGdx(() -> {
+            screen.menuManager.openMenuEntry(GameScreenId.INBOX);
+            return null;
+        });
+        settle();
+        screenNotBlank("inbox after the match");
+        List<Message> mine = onGdx(() -> new ArrayList<>(game.getAllMessages()));
+        for (Message m : mine) {
+            if (m.getMessageTime() != null && !m.getMessageTime().toLocalDate().isBefore(matchDay)) {
+                String body = m.getPlainTextMessage() == null ? "" : m.getPlainTextMessage();
+                note("LETTER " + m.getMessageTime().toLocalDate() + " " + m.getMessageType() + " \"" + m.getTitle() + "\": "
+                        + body.replace('\n', ' '));
+                rawIds("letter \"" + m.getTitle() + "\"", m.getTitle() + "\n" + body);
+            }
+        }
+        onGdx(() -> {
+            screen.menuManager.openMenuEntry(GameScreenId.HOME);
+            return null;
+        });
+        settle();
+        end();
+
+        begin("15 Continue to Monday");
+        for (int day = 0; day < 8 && game.getGameDate().getDayOfWeek() != java.time.DayOfWeek.MONDAY; day++) {
+            Button go = named("uxp09.primary");
+            if (go == null) {
+                finding("day " + day + ": the desk has no primary button (on "
+                        + onGdx(() -> app.getSession().navigation().current()) + ")");
+                break;
+            }
+            String label = textOf(go);
+            String whyText = textOf(find("uxp09.why"));
+            if (whyText.isBlank()) {
+                finding("day " + day + ": the primary button \"" + label + "\" has no why line");
+            }
+            rawIds("the desk on " + game.getGameDate().toLocalDate(), screenText());
+            if (label.startsWith(LanguageModLoader.getValue("uxp09_go_letter").replace("{0}", ""))) {
+                note("day " + day + ": desk asks \"" + label + "\" (" + whyText + ")");
+                int before = findings.size();
+                answerLetters(screen, game);
+                if (findings.size() > before) {
+                    break;
+                }
+                continue;
+            }
+            if (label.equals(LanguageModLoader.getValue("uxp09_go_sheet"))) {
+                note("day " + day + ": desk asks the team sheet (" + whyText + ")");
+                click(go);
+                settle();
+                nameTheEleven(screen);
+                onGdx(() -> {
+                    screen.menuManager.openMenuEntry(GameScreenId.HOME);
+                    return null;
+                });
+                settle();
+                continue;
+            }
+            if (!label.startsWith(LanguageModLoader.getValue("uxp09_go_continue").replace("{0}", ""))) {
+                finding("day " + day + ": the desk asks something this script does not answer: \"" + label + "\" ("
+                        + whyText + ")");
+                break;
+            }
+            java.time.LocalDateTime before = game.getGameDate();
+            click(go);
+            waitFor("the day to pass", 400, () -> !game.getGameDate().equals(before));
+            settle();
+            note("day " + day + ": \"" + label + "\" " + before.toLocalDate() + " -> " + game.getGameDate().toLocalDate()
+                    + ", screen " + app.getSession().navigation().current() + " (why: " + whyText + ")");
+            screenNotBlank("desk on " + game.getGameDate().toLocalDate());
+            if (app.getSession().navigation().current() != GameScreenId.HOME) {
+                onGdx(() -> {
+                    screen.menuManager.openMenuEntry(GameScreenId.HOME);
+                    return null;
+                });
+                settle();
+            }
+        }
+        if (game.getGameDate().getDayOfWeek() != java.time.DayOfWeek.MONDAY) {
+            finding("Monday not reached: stopped on " + game.getGameDate());
+        } else {
+            note("Monday reached: " + game.getGameDate().toLocalDate());
+        }
+        end();
+        synchronized (errors) {
+            for (String e : errors) {
+                finding("error logged: " + e);
+            }
+            errors.clear();
+        }
+    }
+
+
     /** Squad, Pick the side, the primary "Name the eleven" button, Accept; every step asserted */
     private void nameTheEleven(MainGameScreen screen) throws Exception {
         onGdx(() -> {
@@ -439,13 +702,8 @@ class FirstHourEngPart1ReviewDumpTest {
     }
 
     private static int playedCount(SaveGame game) {
-        int n = 0;
-        for (var m : game.getCurrentClub().getScheduledMatches()) {
-            if (m != null && Boolean.TRUE.equals(m.getIsPlayed())) {
-                n++;
-            }
-        }
-        return n;
+        var played = game.getCurrentClub().getPlayedMatches();
+        return played == null ? 0 : played.size();
     }
 
     private static String id(Message m) {
@@ -678,6 +936,14 @@ class FirstHourEngPart1ReviewDumpTest {
             }
         });
         if (!done.await(120, TimeUnit.SECONDS)) {
+            for (var e : Thread.getAllStackTraces().entrySet()) {
+                if (e.getKey().getName().contains("Headless")) {
+                    System.out.println("STUCK THREAD " + e.getKey().getName());
+                    for (StackTraceElement f : e.getValue()) {
+                        System.out.println("    at " + f);
+                    }
+                }
+            }
             throw new IllegalStateException("the render thread did not run the step in 120 s");
         }
         if (result[1] instanceof Exception e) {
@@ -711,7 +977,7 @@ class FirstHourEngPart1ReviewDumpTest {
         throw new IllegalStateException("stopped: " + what);
     }
 
-    private void write() throws Exception {
+    private void write(String fileName) throws Exception {
         StringBuilder out = new StringBuilder();
         out.append(String.format("%-48s %7s %9s%n", "step", "clicks", "seconds"));
         int total = 0;
@@ -731,7 +997,7 @@ class FirstHourEngPart1ReviewDumpTest {
             out.append("  ").append(f).append('\n');
         }
         System.out.println(out);
-        Path file = Path.of("target", "first-hour-eng", "part1.txt");
+        Path file = Path.of("target", "first-hour-eng", fileName);
         Files.createDirectories(file.getParent());
         Files.writeString(file, out.toString(), StandardCharsets.UTF_8);
     }
