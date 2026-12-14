@@ -110,7 +110,7 @@ public final class FriendlyReach {
      * limited by this ({@link #withinReach}).
      */
     public static boolean pairingAllowed(Club a, Club b, java.time.LocalDate day) {
-        if (!withinReach(a, b)) {
+        if (!withinReach(a, b) || metRecently(a, b, day)) {
             return false;
         }
         if (sameCountry(a, b) || countryOf(a) == null || countryOf(b) == null) {
@@ -135,5 +135,33 @@ public final class FriendlyReach {
 
     private static String countryOf(Club c) {
         return c == null || c.getCountry() == null ? null : c.getCountry().getDataId();
+    }
+
+    /** ARG68-16 (placeholder, D30): the days either side of a match between two clubs in which an AI friendly is not arranged */
+    public static final int REMATCH_DAYS = 14;
+
+    /**
+     * ARG68-16 (D31): true when the two clubs played (or are to play) each other, in any competition or friendly, within
+     * {@link #REMATCH_DAYS} days of {@code day}: the arranger does not book an opponent met a few days ago.
+     */
+    public static boolean metRecently(Club a, Club b, java.time.LocalDate day) {
+        if (a == null || b == null || a.getId() == null || b.getId() == null || day == null) {
+            return false;
+        }
+        for (java.util.List<com.rndmodgames.futtoboru.data.Match> list : java.util.Arrays.asList(a.getPlayedMatches(),
+                a.getScheduledMatches())) {
+            for (com.rndmodgames.futtoboru.data.Match m : list != null ? list : java.util.List.<com.rndmodgames.futtoboru.data.Match>of()) {
+                if (m == null || m.getMatchDateTime() == null) {
+                    continue;
+                }
+                boolean pair = (b.getId().equals(m.getHomeClubId()) && a.getId().equals(m.getAwayClubId()))
+                        || (a.getId().equals(m.getHomeClubId()) && b.getId().equals(m.getAwayClubId()));
+                if (pair && Math.abs(java.time.temporal.ChronoUnit.DAYS.between(m.getMatchDateTime().toLocalDate(), day))
+                        < REMATCH_DAYS) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 }

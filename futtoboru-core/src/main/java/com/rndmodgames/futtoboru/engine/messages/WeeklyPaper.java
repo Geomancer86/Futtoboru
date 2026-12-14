@@ -629,8 +629,42 @@ public final class WeeklyPaper {
         return t("paper_system_name", s.shape(), key != null ? t(key) : s.passing());
     }
 
+    /** one printed row of a table */
+    private record Line(Long clubId, String name, int played, int points, int goalDifference) {
+    }
+
+    /**
+     * ARG68-11: the rows of the table the league shows (best first): its stage table (the final table of a decided
+     * stage, the current stage once it has games) when the league plays one, else its own division's table. Never a
+     * table cleared back to zero after a stage ended.
+     */
+    List<Line> tableLines(League league) {
+        com.rndmodgames.futtoboru.engine.season.StageTables.View stage =
+                com.rndmodgames.futtoboru.engine.season.StageTables.of(game, league, monday);
+        if (stage != null) {
+            List<Line> out = new ArrayList<>();
+            for (com.rndmodgames.futtoboru.data.LeagueStandingRow r : stage.rows()) {
+                Club c = r.getClubId() != null ? game.getClubById(r.getClubId()) : null;
+                if (c != null) {
+                    int gf = r.getGoalsFor() != null ? r.getGoalsFor() : 0;
+                    int ga = r.getGoalsAgainst() != null ? r.getGoalsAgainst() : 0;
+                    out.add(new Line(c.getId(), c.getName(), r.getPlayed() != null ? r.getPlayed() : 0,
+                            r.getPoints() != null ? r.getPoints() : 0, gf - ga));
+                }
+            }
+            if (!out.isEmpty() && out.get(0).played() > 0) {
+                return out;
+            }
+        }
+        List<Line> out = new ArrayList<>();
+        for (Club c : new LeagueStandingsManager().calculateStandings(league)) {
+            out.add(new Line(c.getId(), c.getName(), c.getMatchesPlayed(), c.getPoints(), c.getGoalDifference()));
+        }
+        return out;
+    }
+
     private void table(StringBuilder out, League league, Club own) {
-        List<Club> standings = new LeagueStandingsManager().calculateStandings(league);
+        List<Line> standings = tableLines(league);
         if (standings.isEmpty()) {
             return;
         }
@@ -639,12 +673,17 @@ public final class WeeklyPaper {
         for (int i = 0; i < standings.size() && i < TABLE_TOP; i++) {
             out.append(tableRow(i + 1, standings.get(i))).append('\n');
         }
-        int at = standings.indexOf(own);
+        int at = -1;
+        for (int i = 0; i < standings.size(); i++) {
+            if (standings.get(i).clubId() != null && own != null && standings.get(i).clubId().equals(own.getId())) {
+                at = i;
+            }
+        }
         if (at >= TABLE_TOP) {
             if (at > TABLE_TOP) {
                 out.append(t("paper_table_gap")).append('\n');
             }
-            out.append(tableRow(at + 1, own)).append('\n');
+            out.append(tableRow(at + 1, standings.get(at))).append('\n');
         }
     }
 
@@ -812,8 +851,8 @@ public final class WeeklyPaper {
                 otherResults(out, other, from);
                 continue;
             }
-            List<Club> standings = new LeagueStandingsManager().calculateStandings(other);
-            if (standings.isEmpty() || standings.get(0).getMatchesPlayed() == 0) {
+            List<Line> standings = tableLines(other);
+            if (standings.isEmpty() || standings.get(0).played() == 0) {
                 continue;
             }
             out.append('\n');
@@ -852,9 +891,8 @@ public final class WeeklyPaper {
         }
     }
 
-    private String tableRow(int position, Club c) {
-        return t("paper_table_row", position, c.getName(), c.getMatchesPlayed(), c.getPoints(),
-                c.getGoalDifference());
+    private String tableRow(int position, Line c) {
+        return t("paper_table_row", position, c.name(), c.played(), c.points(), c.goalDifference());
     }
 
     private void leading(StringBuilder out, League league) {

@@ -544,7 +544,8 @@ public class FriendlyArranger {
             // a club of its own country first, else the first within reach (FIX-ARG-MATCHDAY); none: it sits out
             int pick = -1;
             for (int i = 0; i < seekers.size(); i++) {
-                if (FriendlyReach.sameCountry(own, seekers.get(i))) {
+                if (FriendlyReach.sameCountry(own, seekers.get(i))
+                        && !FriendlyReach.metRecently(own, seekers.get(i), day)) { // ARG68-16
                     pick = i;
                     break;
                 }

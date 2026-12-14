@@ -173,7 +173,7 @@ public final class Training {
      */
     public static String aiTemplate(Club club, LocalDate day, TrainingRules rules) {
         for (TrainingRules.Template tpl : rules.templates()) {
-            if (tpl.aiMonth(day.getMonthValue())) {
+            if (tpl.aiMonth(day.getMonthValue()) && !inSeason(club, day)) { // ARG68-18: not in the middle of its own season
                 return tpl.id();
             }
         }
@@ -190,6 +190,29 @@ public final class Training {
         String base = plainRecover ? RECOVERY : ERA_WEEK;
         return TrainingProfiles.template(profile, base, condition, fatigue, pivot, day, hasRecovery,
                 rules.template(CUP_WEEK) != null && nextCupTie(club, day, 7) != null); // R88-04: only with a tie in the week
+    }
+
+    /** ARG68-18 (placeholder, D30): days back in which a League match played means the club is in the middle of its season */
+    static final int IN_SEASON_DAYS = 21;
+
+    /**
+     * ARG68-18: true when the club played a League match in the {@value #IN_SEASON_DAYS} days before {@code day}: its
+     * season is running, whatever the northern calendar's months say (a southern club's July is mid-season).
+     */
+    static boolean inSeason(Club club, LocalDate day) {
+        if (club == null || day == null || club.getPlayedMatches() == null) {
+            return false;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchType() != null
+                    && m.getMatchType() == Match.LEAGUE_MATCH && !m.isTestMatch() && m.getMatchDateTime() != null) {
+                LocalDate d = m.getMatchDateTime().toLocalDate();
+                if (!d.isAfter(day) && d.isAfter(day.minusDays(IN_SEASON_DAYS))) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     /** The player hands the week back to the trainer's era plan. */
@@ -1085,7 +1108,7 @@ public final class Training {
                 : LanguageModLoader.getValue("trainer_note_the_trainer");
         StringBuilder out = new StringBuilder(LanguageModLoader.format("trainer_note_open", who,
                 LanguageModLoader.getValue(effectKey(report))));
-        if (report.getTemplate() != null) {
+        if (report.getTemplate() != null && report.getSpecial() == null) { // ARG68-18: a week away was not the plan
             out.append(' ').append(LanguageModLoader.format("training_template_note",
                     LanguageModLoader.getValue(TEMPLATE_NAME + report.getTemplate().replace('-', '_'))));
         }

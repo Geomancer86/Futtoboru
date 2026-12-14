@@ -51,7 +51,40 @@ public final class StageTables {
             return null;
         }
         View second = second(game, league, today);
-        return second != null ? second : stage(game, league);
+        if (second != null) {
+            return second;
+        }
+        View first = decidedFirst(game, league, today);
+        return first != null ? first : stage(game, league);
+    }
+
+    /**
+     * ARG68-11 (D31): a split year's first tournament once it is decided and until the second opens: its final table
+     * and champion (the division's own rows are back at zero by then, never a table of played 0).
+     */
+    static View decidedFirst(SaveGame game, League league, LocalDate today) {
+        String dataId = league.getDataId();
+        if (dataId == null) {
+            return null;
+        }
+        int year = today.getYear();
+        ForeignLeagues.Split split = ForeignLeagues.split(dataId, year);
+        CompetitionEdition metro = split == null ? null : SplitYear.metropolitanoOf(game, dataId, year);
+        if (metro == null || metro.getChampionsId() == null || metro.getFinalStandings().isEmpty()) {
+            return null;
+        }
+        CompetitionEdition nac = SplitYear.nacionalOf(game, dataId, year);
+        if (nac != null && nac.getStartDate() != null && !today.isBefore(nac.getStartDate().toLocalDate())
+                && !nac.getParticipantClubsIds().isEmpty()) {
+            return null; // the second tournament is under way
+        }
+        List<Long> clubs = new ArrayList<>();
+        for (LeagueStandingRow r : metro.getFinalStandings()) {
+            clubs.add(r.getClubId());
+        }
+        String name = nameOf(game, split.first());
+        return new View(name != null ? name : metro.getName(), clubs, new ArrayList<>(metro.getFinalStandings()),
+                metro.getChampionsId());
     }
 
     /** NAC67-18/19: the split year's second tournament from its opening to the next edition's first day */

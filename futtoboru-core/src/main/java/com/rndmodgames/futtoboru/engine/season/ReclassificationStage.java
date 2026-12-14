@@ -131,7 +131,9 @@ public final class ReclassificationStage {
         Outcome o = outcome(ed, lv, m);
         Log.info(Log.ENGINE_AUTHORITY, "ReclassificationStage", ed.getName() + " decided: up " + names(game, o.up())
                 + ", down " + names(game, o.down()));
-        closingLetter(game, ed, lv, m, o, messages);
+        com.rndmodgames.futtoboru.engine.committee.RouteGoals.stageEnded(game, m.competition(), year, rows,
+                game.getGameDate(), null, null); // judged here; the verdict line rides the closing letter
+        closingLetter(game, ed, lv, m, o, messages, m.competition(), year);
     }
 
     /** the two levels' leagues and editions of the season, both with their final tables; null otherwise */
@@ -245,6 +247,9 @@ public final class ReclassificationStage {
         }
         Log.info(Log.ENGINE_AUTHORITY, "ReclassificationStage", ed.getName() + ": " + entrants.size() + " clubs ("
                 + names(game, entrants) + "), " + made.size() + " matches from " + first);
+        // ARG68-12: every club of the stage holds the board's survival aim (a place among the seats); AI clubs too (D31)
+        com.rndmodgames.futtoboru.engine.committee.RouteGoals.stageOpened(game, m.competition(), year, entrants,
+                game.getGameDate(), m.count() != null && m.count() > 0 ? m.count() : entrants.size() / 2);
         if (messages != null) {
             letter(messages, LanguageModLoader.format("reclass_founded_title", record.getName(), entrants.size()),
                     foundingText(game, ed, lv, m, entrants, first, lastDay));
@@ -610,13 +615,19 @@ public final class ReclassificationStage {
      * {@code count} play in the upper level), and the player's club's own place when it played.
      */
     private static void closingLetter(SaveGame game, CompetitionEdition ed, Levels lv, PyramidSeason.Mechanism m,
-            Outcome o, MessageManager messages) {
+            Outcome o, MessageManager messages, String stageId, int year) {
         Club own = game.getCurrentClub();
         if (messages == null || own == null || !concerns(game, own, ed, lv)) {
             return;
         }
         letter(messages, LanguageModLoader.format("reclass_decided_title", ed.getName(), name(game, ed.getChampionsId())),
-                decidedText(game, ed, lv, m, o, own));
+                decidedText(game, ed, lv, m, o, own) + verdict(own, stageId, year));
+    }
+
+    /** ARG68-12: the board's verdict on the club's survival aim, a line after the letter; "" for a club with none */
+    private static String verdict(Club own, String stageId, int year) {
+        String line = com.rndmodgames.futtoboru.engine.committee.RouteGoals.stageVerdictLine(own, stageId, year);
+        return line.isEmpty() ? "" : "\n\n" + line;
     }
 
     /** the letter goes to a club in the stage or its levels, or of the upper level's country */
