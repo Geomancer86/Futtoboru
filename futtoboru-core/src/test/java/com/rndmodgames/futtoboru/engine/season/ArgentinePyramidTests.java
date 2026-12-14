@@ -222,8 +222,9 @@ class ArgentinePyramidTests {
         assertNull(PyramidRollCall.governing("argentina-afa", 1964));
         assertNull(PyramidRollCall.governing("england-fl", 1965), "England keeps its votes");
         // ER66-06c: Argentina's relegation links (1967 on) and the down-only 1969 link are moved here too
-        assertEquals(1, PyramidRollCall.governing("argentina-afa", 1967).size());
-        assertEquals(1, PyramidRollCall.governing("argentina-afa", 1969).size());
+        // PACK-ARG67Z added the B-C and C-D links of 1967-70: A-B (the Reclasificatorio, 1967) plus B-C and C-D, all moved here
+        assertEquals(3, PyramidRollCall.governing("argentina-afa", 1967).size());
+        assertEquals(3, PyramidRollCall.governing("argentina-afa", 1969).size());
         assertNull(PyramidRollCall.governing(null, 1965));
     }
 }
