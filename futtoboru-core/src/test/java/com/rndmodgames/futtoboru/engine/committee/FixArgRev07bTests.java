@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -32,6 +33,12 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
  * own zone's, not the merged table's; an unsectioned league (Primera C 1967; Primera B has sourced zones) keeps its one table.
  */
 class FixArgRev07bTests extends BaseTest {
+
+    /** FIX-ARGM-08: a 1967 career leaves the static contract calendar on the calendar year; give it back */
+    @AfterAll
+    static void restoreCalendar() {
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useEngland();
+    }
 
     private static SaveGame start(Futtoboru app, String club) {
         app.prepareNewGame(1967L, "1967");

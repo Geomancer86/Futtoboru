@@ -211,6 +211,7 @@ public final class Nac67Seam {
                 n++;
             }
             n = Math.max(1, n);
+            out.append("AIMONEY-LINES ").append(label).append(' ').append(c.getName()).append(' ').append(outgoLines(hist, n)).append('\n');
             com.rndmodgames.futtoboru.data.DuesEntry dues = com.rndmodgames.futtoboru.engine.finances.MemberClubs.lastDues(c);
             double duesWeek = dues == null ? 0 : dues.getAmount().doubleValue() * 12 / 52;
             out.append("AIMONEY-LOW ").append(label).append(' ').append(c.getName()).append(" x")
@@ -222,6 +223,36 @@ public final class Nac67Seam {
                     .append(" squad ").append(c.getPlayerContracts() == null ? 0 : c.getPlayerContracts().size())
                     .append(" socios ").append(c.getMembership().getSocios()).append('\n');
         }
+    }
+
+    /** FIX-ARGM-08: the last {@code n} weekly rows' non-wage outgo lines, largest first, as "name=weekly mean" */
+    private static String outgoLines(java.util.List<com.rndmodgames.futtoboru.data.ClubExpenses> hist, int n) {
+        java.util.Map<String, Double> sum = new java.util.TreeMap<>();
+        int seen = 0;
+        for (int k = hist.size() - 1; k >= 0 && seen < n; k--) {
+            com.rndmodgames.futtoboru.data.ClubExpenses e = hist.get(k);
+            if (com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())) {
+                continue;
+            }
+            seen++;
+            sum.merge("staff", e.getStaffWages().doubleValue(), Double::sum);
+            sum.merge("secretary", e.getSecretaryWage().doubleValue(), Double::sum);
+            sum.merge("stadium", e.getStadiumMaintenance().doubleValue(), Double::sum);
+            sum.merge("pitch", e.getPitchMaintenance().doubleValue(), Double::sum);
+            sum.merge("kit", e.getMaterialsEquipment().doubleValue(), Double::sum);
+            sum.merge("admin", e.getAdministrativeExpenses().doubleValue(), Double::sum);
+            sum.merge("rent", e.getStadiumRent().doubleValue(), Double::sum);
+            sum.merge("other", e.getOtherExpenses().doubleValue(), Double::sum);
+            sum.merge("interest", e.getInterestExpenses().doubleValue(), Double::sum);
+            sum.merge("men", e.getMenExpenses().doubleValue(), Double::sum);
+            sum.merge("travel", e.getTravelExpenses().doubleValue(), Double::sum);
+            sum.merge("matchday", e.getMatchdayExpenses().doubleValue(), Double::sum);
+        }
+        StringBuilder b = new StringBuilder();
+        double d = Math.max(1, seen);
+        sum.entrySet().stream().sorted((x, y) -> Double.compare(y.getValue(), x.getValue()))
+                .forEach(en -> b.append(en.getKey()).append('=').append((int) (en.getValue() / d)).append(' '));
+        return b.toString();
     }
 
     /** the player's own Regional matches of today: 2-0 to his club, recorded the way a played match is */

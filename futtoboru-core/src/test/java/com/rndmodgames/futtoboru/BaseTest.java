@@ -36,6 +36,9 @@ public class BaseTest {
         // POST-01: a forced seed, so a frozen or waterlogged ground never postpones a match at random (tests that sweep seeds call setSeed)
         application = new Futtoboru(1888L);
 
+        // FIX-ARGM-08: the contract calendar is a static; a class that started a 1967 career left it on the calendar year
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useEngland();
+
         // Initialize the Saved Game
         application.setCurrentGame(new SaveGame());
 
