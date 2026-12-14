@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-READ (FUT-07 card 35: each review dump also writes twenty of its letters as the player reads them, to one private page per start), FIX-ENG65MEANS (D31 red on develop: FixEng65MoneyTest.packBillClubsOpenWithinTheirMeans: 7 of 129 clubs open over their means (Workington, Kilmarnock, Newport County...)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-READ`, `ws/FIX-ENG65MEANS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-SUCC (FUT-07 card 34: succession seen once: a test seam ages the manager so the choice fires in season one; the dump runs on TOSHIBA, its findings become fix cards), FIX-ENG65MEANS (D31 red on develop: FixEng65MoneyTest.packBillClubsOpenWithinTheirMeans: 7 of 129 clubs open over their means (Workington, Kilmarnock, Newport County...)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-SUCC`, `ws/FIX-ENG65MEANS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -186,7 +186,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
 | AI-TAC66-ID | FUT-07 #31 lane A (Sonnet): Over the existing 300-match dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60. Tagged long, run on TOSHIBA. | WS next |
-| REV-SUCC | FUT-07 #34 lane B (Sonnet): Succession seen once: a test seam ages the manager so the choice fires in season one; the dump runs on TOSHIBA and its findings become fix cards. | WS next |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
