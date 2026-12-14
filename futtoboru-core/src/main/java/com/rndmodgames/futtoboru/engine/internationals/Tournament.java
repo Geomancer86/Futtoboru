@@ -601,7 +601,7 @@ public final class Tournament {
             return null;
         }
         NationalData.Competition meta = meta(data, competition);
-        boolean finalReplay = meta != null && meta.rules().finalReplay();
+        NationalData.Rules finalReplay = meta == null ? NationalData.Rules.DEFAULT : meta.rules();
         Map<String, Double> strength = new LinkedHashMap<>();
         for (NationalData.Side s : national.sides()) {
             strength.put(s.country(), s.strength());
@@ -964,7 +964,7 @@ public final class Tournament {
 
     /** 90 minutes, then 30 of extra time; a level final is replayed when the rules say so (1966), any other goes to the lots. */
     private static Played knockout(String host, Fixture f, String home, String away, Map<String, Double> strength, long seed,
-            boolean finalReplay) {
+            NationalData.Rules finalReplay) {
         int[] s = goals(host == null ? home : host, strength, home, away, MEAN_GOALS, seed, f.id());
         int hg = s[0];
         int ag = s[1];
@@ -981,7 +981,7 @@ public final class Tournament {
             aEt += x[1];
             winner = hEt > aEt ? home : aEt > hEt ? away : null;
         }
-        if (winner == null && finalReplay && "final".equals(f.stage())) {
+        if (winner == null && finalReplay.replays(f.stage())) {
             replay = true; // the final alone is replayed; the replay's result decides (lots only if level again)
             int[] r = goals(host, strength, home, away, MEAN_GOALS, seed, f.id() + ":replay");
             winner = r[0] > r[1] ? home : r[1] > r[0] ? away : null;

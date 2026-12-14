@@ -304,7 +304,10 @@ public final class NationalMatchDay {
      * a replay, or the drawing of lots, then through/out/champions ({@link #koKey}).
      */
     public static String koLine(SaveGame game, CallUps.Fixture f, TournamentState.Match tie) {
-        return howDecided(tie) + LanguageModLoader.getValue(koKey(game, f, tie));
+        String key = koKey(game, f, tie);
+        String next = "nat21_ko_through".equals(key) ? TournamentPlay.nextStageOf(game, f) : null;
+        return howDecided(tie) + (next == null ? LanguageModLoader.getValue(key)
+                : LanguageModLoader.format("nat16_ko_through_to", next)); // NATARG-16: name the round they go to
     }
 
     /** NAT66B-03: how a level knock-out tie went on (extra time and its score, a replay, lots), with a trailing space; "" for a plain win. */

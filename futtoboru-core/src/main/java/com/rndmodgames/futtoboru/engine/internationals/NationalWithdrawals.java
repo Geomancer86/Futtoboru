@@ -63,16 +63,12 @@ public final class NationalWithdrawals {
                     continue;
                 }
                 String country = NationalSelection.nationality(p);
-                p.setCallUp(null, null);
-                p.setCallUpWindow(null, null);
+                p.dropCallUp(f.id()); // NATARG-13: his other matches stay
                 pool = pool != null ? pool : CallUps.withMen(game, clubs);
                 CallUps.Pick in = replacement(game, pool, f, country);
                 if (in != null) {
                     AwayWindows.Span span = windows.span(f, country);
-                    boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
-                    in.player().setCallUp(f.date().atStartOfDay(), f.id());
-                    in.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
-                            matchDayOnly ? null : span.release().atStartOfDay());
+                    CallUps.callUp(in.player(), f, span);
                 }
                 Withdrawal w = new Withdrawal(p, club, f, country, in == null ? null : in.player(),
                         in == null ? null : in.club());

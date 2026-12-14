@@ -221,7 +221,7 @@ class TestNat66CTests extends BaseTest {
             AwayWindows.override(AwayWindows.of(data));
             LocalDate early = LocalDate.of(1889, 3, 20);
             assertEquals(LocalDate.of(1889, 4, 1), NationalDesk.nextWindow(g, early));
-            assertEquals(LocalDate.of(1889, 4, 5), NationalDesk.nextWindow(g, LocalDate.of(1889, 4, 5)), "open today");
+            assertEquals(LocalDate.of(1889, 4, 12), NationalDesk.nextWindow(g, LocalDate.of(1889, 4, 5)), "NATARG-15: the notice days count");
             assertNull(NationalDesk.nextWindow(new SaveGame(), early), "no post: no window");
 
             NationalDesk bare = NationalDesk.of(g, early, List.of());
@@ -259,6 +259,8 @@ class TestNat66CTests extends BaseTest {
         String src = "\"confidence\": \"placeholder\", \"sources\": []";
         Map<String, String> files = new HashMap<>();
         files.put("core/internationals/windows.json", "[{\"id\": \"win-sfa-april\", \"body\": \"scottish-fa\","
+                + " \"from\": \"1888-09-01\", \"kind\": \"friendly\", \"months\": [4], \"assembleDays\": 2,"
+                + " \"releaseDays\": 1, " + src + "}, {\"id\": \"win-wales-april\", \"body\": \"fa-wales\","
                 + " \"from\": \"1888-09-01\", \"kind\": \"friendly\", \"months\": [4], \"assembleDays\": 2,"
                 + " \"releaseDays\": 1, " + src + "}]");
         files.put("core/pack.json", base.read("core/pack.json").replace("\"internationals/sides.json\",",

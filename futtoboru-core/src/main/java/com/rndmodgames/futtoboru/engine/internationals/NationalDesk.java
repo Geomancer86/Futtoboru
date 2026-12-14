@@ -42,9 +42,9 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
         if (mine == null || day == null || w.national() == null) {
             return null;
         }
-        for (int i = 0; i <= WINDOW_LOOKAHEAD_DAYS; i++) {
+        for (int i = CallUps.NOTICE_DAYS; i <= WINDOW_LOOKAHEAD_DAYS; i++) { // NATARG-15: the Arrange card's rule
             LocalDate d = day.plusDays(i);
-            if (NationalFriendlies.window(w, mine, d) != null) {
+            if (NationalFriendlies.offerable(game, w, mine, d)) {
                 return d;
             }
         }
@@ -65,7 +65,7 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
 
     /** NAT66C-06: the desk's words for a window found by {@link #windowBeforeFixtures} (open today, or opening on its day). */
     public static String windowLine(LocalDate window, LocalDate day) {
-        return window.equals(day) ? com.rndmodgames.localization.LanguageModLoader.getValue("nat66c_window_open_now")
+        return !window.isAfter(day.plusDays(CallUps.NOTICE_DAYS)) ? com.rndmodgames.localization.LanguageModLoader.getValue("nat66c_window_open_now")
                 : com.rndmodgames.localization.LanguageModLoader.format("nat66c_no_fixture_window",
                         com.rndmodgames.localization.GameFormat.mediumDate(window));
     }
@@ -100,7 +100,7 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
                     continue;
                 }
                 for (Player p : club.getPlayers()) {
-                    if (p != null && next.id().equals(p.getCallUpMatch())
+                    if (p != null && p.isCalledFor(next.id())
                             && country.equals(NationalSelection.nationality(p))) {
                         squad.add(new Man(p, club));
                     }

@@ -98,6 +98,48 @@ public final class NationalBudget {
         }
     }
 
+    /** NATARG-17 placeholders (D30): the officials, doctors and trainers who travel with the squad. */
+    static final int OFFICIALS = 6;
+    /** NATARG-17 placeholder: the party the row's trip rate was written for (the rate is per this many travellers). */
+    static final int RATE_PARTY = 4;
+    /** NATARG-17 placeholder: a trip inside the continent but to another region costs this much more than a near one. */
+    static final double REGION_BAND = 1.5;
+
+    /**
+     * NATARG-17: what {@code country}'s trip to {@code other} costs on {@code f}'s day: the dated row's near or far rate
+     * (far when the continents differ), raised a band for another region of the same continent and scaled by the party
+     * (squad size plus {@link #OFFICIALS}) over {@link #RATE_PARTY}. Placeholder numbers (D30).
+     */
+    public static double tripCost(NationalData.Posts row, String country, String other, CallUps.Fixture f) {
+        if (row == null) {
+            return 0;
+        }
+        boolean far = !String.valueOf(NationalFriendlies.continent(country))
+                .equals(String.valueOf(NationalFriendlies.continent(other)));
+        double band = far ? 1 : sameRegion(country, other, f.date()) ? 1 : REGION_BAND;
+        return (far ? row.travelFar() : row.travelNear()) * band * party(country, f) / RATE_PARTY;
+    }
+
+    /** NATARG-17: what the camp of {@code f} costs {@code country}: a share of the near rate a day for the party. */
+    public static double campCost(NationalData.Posts row, String country, CallUps.Fixture f, double share) {
+        if (row == null) {
+            return 0;
+        }
+        AwayWindows.Span span = AwayWindows.current().span(f, country);
+        long days = Math.max(1, java.time.temporal.ChronoUnit.DAYS.between(span.assemble(), span.release()) + 1);
+        return row.travelNear() * share * days * party(country, f) / RATE_PARTY;
+    }
+
+    static int party(String country, CallUps.Fixture f) {
+        return NationalPool.squadSize(country, f, f.date()) + OFFICIALS;
+    }
+
+    private static boolean sameRegion(String a, String b, LocalDate day) {
+        String ra = AwayWindows.current().region(a, day);
+        String rb = AwayWindows.current().region(b, day);
+        return ra == null || rb == null || ra.equals(rb);
+    }
+
     /** @return the posts row of the side's body on the day, or null */
     public static NationalData.Posts row(String country, LocalDate day) {
         return NationalStaff.rowToday(country, day);

@@ -87,13 +87,21 @@ public final class NationalFriendlies {
         }
         for (int i = CallUps.NOTICE_DAYS; i <= HORIZON_DAYS; i++) {
             LocalDate d = today.plusDays(i);
-            NationalData.Window ours = window(w, mine, d);
-            NationalData.Posts rule = ours == null ? null : w.national().posts(ours.body(), d);
-            if (ours != null && (rule == null || !RULE_BODY.equals(rule.friendlyRule())) && !opponents(game, d).isEmpty()) {
+            if (offerable(game, w, mine, d)) {
                 out.add(d);
             }
         }
         return out;
+    }
+
+    /**
+     * NATARG-15: the one rule for "a window is open": the player's body has a window on {@code d}, does not arrange the
+     * friendlies itself, and a side exists to offer to. The Arrange card ({@link #days}) and the desk's line share it.
+     */
+    static boolean offerable(SaveGame game, AwayWindows w, String mine, LocalDate d) {
+        NationalData.Window ours = window(w, mine, d);
+        NationalData.Posts rule = ours == null ? null : w.national().posts(ours.body(), d);
+        return ours != null && (rule == null || !RULE_BODY.equals(rule.friendlyRule())) && !opponents(game, d).isEmpty();
     }
 
     /** The offer on the loaded data. */
@@ -162,7 +170,11 @@ public final class NationalFriendlies {
         boolean far = !String.valueOf(continent.apply(mine)).equals(String.valueOf(continent.apply(opponent)));
         boolean tour = AiWindows.KIND_TOUR.equals(ours.kind());
         NationalData.Posts budget = today == null ? null : national.posts(ours.body(), today);
-        double trip = budget == null || (home && !tour) ? 0 : (far || tour ? budget.travelFar() : budget.travelNear());
+        CallUps.Fixture planned = new CallUps.Fixture("arr-" + date + "-" + (home ? mine : opponent) + "-v-"
+                + (home ? opponent : mine), date, home ? mine : opponent, home ? opponent : mine, "", "");
+        double trip = budget == null || (home && !tour) ? 0
+                : tour && !far ? budget.travelFar() * NationalBudget.party(mine, planned) / NationalBudget.RATE_PARTY
+                        : NationalBudget.tripCost(budget, mine, opponent, planned); // NATARG-17: the cost matchCosts books
         if (trip > 0 && !NationalBudget.canAfford(game, budget, mine, today, trip)) {
             return no(R_BUDGET);
         }

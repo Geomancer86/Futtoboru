@@ -34,7 +34,18 @@ public final class NationalData {
      * (goal, back, half, forward), reputation gain on return by finish (winners, finalists, semi-finalists,
      * quarter-finalists, others), and whether a level final is replayed.
      */
-    public record Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay) {
+    public record Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay,
+            boolean knockoutReplay) {
+
+        /** the rules without a knock-out replay (NATARG-16: a level tie goes to lots unless the data says replay) */
+        public Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay) {
+            this(noticeDays, squad, players, quota, gain, finalReplay, false);
+        }
+
+        /** NATARG-16: true when a tie level after extra time at {@code stage} is played again before lots are drawn. */
+        public boolean replays(String stage) {
+            return knockoutReplay || finalReplay && "final".equals(stage);
+        }
 
         public static final Rules DEFAULT = new Rules(7, 22, 11, new int[] { 3, 7, 6, 6 }, new int[] { 8, 6, 4, 3, 2 },
                 false);
@@ -407,7 +418,7 @@ public final class NationalData {
         return new Rules(r.integer("noticeDays") == null ? d.noticeDays() : r.integer("noticeDays"),
                 r.integer("squad") == null ? d.squad() : r.integer("squad"),
                 r.integer("players") == null ? d.players() : r.integer("players"), ints(r, "quota", d.quota()),
-                ints(r, "gain", d.gain()), r.bool("finalReplay", false));
+                ints(r, "gain", d.gain()), r.bool("finalReplay", false), r.bool("knockoutReplay", false));
     }
 
     private static int[] ints(DataRecord r, String field, int[] fallback) {

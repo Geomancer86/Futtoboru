@@ -180,8 +180,21 @@ public final class CallUps {
 
     /** The day's step for every club, on the loaded data. */
     public static void daily(SaveGame game, LocalDateTime today, MessageManager messages) {
+        if (today != null) { // NATARG-14: the player's side's AI-arranged matches come as an offer letter, not silently
+            NationalInvites.daily(game, today.toLocalDate(), messages, aiRaw(game, today.toLocalDate(), current()));
+        }
         daily(game, today, messages, today == null ? current() : withAi(game, today.toLocalDate(), current()),
                 CallUps::countryName);
+    }
+
+    /** NAT-12: the AI windows' fixtures of the coming weeks, every side's, beside the sourced and arranged ones. */
+    static List<Fixture> aiRaw(SaveGame game, LocalDate day, List<Fixture> sourced) {
+        List<Fixture> base = sourced;
+        if (game != null && !game.getArrangedFriendlies().isEmpty()) {
+            base = new ArrayList<>(sourced);
+            base.addAll(game.getArrangedFriendlies());
+        }
+        return AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
     }
 
     /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
@@ -191,7 +204,7 @@ public final class CallUps {
             base = new ArrayList<>(sourced);
             base.addAll(game.getArrangedFriendlies());
         }
-        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
+        List<Fixture> ai = NationalInvites.withoutMine(game, AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base));
         if (ai.isEmpty()) {
             return base;
         }
@@ -228,12 +241,14 @@ public final class CallUps {
         Set<String> chosen = new HashSet<>();
         for (Club club : clubs) {
             for (Player p : squad(club)) {
+                if (p.getCallUpDate() != null && p.callUpMatches().size() > 1
+                        && p.getCallUpDate().toLocalDate().isBefore(day)) { // NATARG-13: his first match is played
+                    p.dropCallUp(p.getCallUpMatch());
+                }
                 if (p.getCallUpDate() != null && p.callUpAwayUntil().isBefore(day)) {
                     p.setCallUp(null, null);
                 }
-                if (p.getCallUpMatch() != null) {
-                    chosen.add(p.getCallUpMatch());
-                }
+                chosen.addAll(p.callUpMatches());
             }
         }
         NationalWithdrawals.daily(game, today, messages, fixtures, clubs, w, countryName); // NAT66C-02
@@ -250,11 +265,7 @@ public final class CallUps {
             List<Pick> picks = new ArrayList<>(NationalPool.picks(game, pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
             picks.addAll(NationalPool.picks(game, pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
-                pick.player().setCallUp(f.date().atStartOfDay(), f.id());
-                AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
-                boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
-                pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
-                        matchDayOnly ? null : span.release().atStartOfDay()); // NAT-05: null = the old one-day save
+                callUp(pick.player(), f, pick.country().equals(f.home()) ? home : away);
                 if (messages != null && pick.club() == game.getCurrentClub()) {
                     messages.deliverMessage(letter(pick, countryName));
                 }
@@ -279,6 +290,24 @@ public final class CallUps {
             }
         }
         return picked;
+    }
+
+    /**
+     * Calls {@code p} for {@code f} on its window (NAT-05: null window = the match day alone). NATARG-13: a man already
+     * called for another match keeps it and gains this one; his window grows to cover both.
+     */
+    static void callUp(Player p, Fixture f, AwayWindows.Span span) {
+        boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
+        if (p.getCallUpMatch() == null || p.getCallUpDate() == null || p.isCalledFor(f.id())) {
+            p.setCallUp(f.date().atStartOfDay(), f.id());
+            p.setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
+                    matchDayOnly ? null : span.release().atStartOfDay());
+            return;
+        }
+        LocalDate from = p.callUpAwayFrom().isBefore(span.assemble()) ? p.callUpAwayFrom() : span.assemble();
+        LocalDate until = p.callUpAwayUntil().isAfter(span.release()) ? p.callUpAwayUntil() : span.release();
+        p.addCallUp(f.date().atStartOfDay(), f.id());
+        p.setCallUpWindow(from.atStartOfDay(), until.atStartOfDay());
     }
 
     /**
@@ -443,7 +472,6 @@ public final class CallUps {
 
     /** NAT-14a: the player's side's squad for {@code f}, one letter to the national manager naming every man and club. */
     static Message squadLetter(Fixture f, String country, List<Pick> picks, Function<String, String> countryName) {
-        String opponent = country.equals(f.home()) ? f.away() : f.home();
         StringBuilder men = new StringBuilder();
         for (Pick pick : picks) {
             if (country.equals(pick.country())) {
@@ -460,10 +488,11 @@ public final class CallUps {
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(NationalJob.MSG_SQUAD);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(country),
-                countryName.apply(opponent), GameFormat.mediumDate(f.date())));
-        LetterTokens.set(m, LanguageModLoader.format("nat_squad_letter_text", linked(country, countryName),
-                linked(opponent, countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().stripTrailing());
+        // NATARG-18: home v away, whichever side the player manages
+        m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(f.home()),
+                countryName.apply(f.away()), GameFormat.mediumDate(f.date())));
+        LetterTokens.set(m, LanguageModLoader.format("nat_squad_letter_text", linked(f.home(), countryName),
+                linked(f.away(), countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().stripTrailing());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

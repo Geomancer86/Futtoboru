@@ -62,6 +62,8 @@ final class MessageView {
         case com.rndmodgames.futtoboru.engine.internationals.NationalJob.MSG_SQUAD:
         case com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP:
         case com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps.MSG:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalInvites.MSG_INVITE:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalInvites.MSG_ARRANGED:
         case com.rndmodgames.futtoboru.engine.internationals.NationalOffers.MSG_INVITED:
         case com.rndmodgames.futtoboru.engine.internationals.NationalOffers.MSG_NOT_CHOSEN:
             return "inbox_sender_authority";

@@ -343,6 +343,66 @@ public class Player implements Serializable {
         return capRecords;
     }
 
+    /** NATARG-13: the later matches he is also called for while the first is pending (id to day); optional in saves. */
+    private java.util.LinkedHashMap<String, java.time.LocalDateTime> callUpMore;
+
+    /** NATARG-13: true when he is called for the match {@code id}, as its first or as a later one. */
+    public boolean isCalledFor(String id) {
+        return id != null && (id.equals(callUpMatch) || callUpMore != null && callUpMore.containsKey(id));
+    }
+
+    /** NATARG-13: calls him for one more match without losing the ones he already has; the first call sets the marker. */
+    public void addCallUp(java.time.LocalDateTime date, String match) {
+        if (callUpMatch == null || callUpDate == null) {
+            setCallUp(date, match);
+        } else if (!match.equals(callUpMatch)) {
+            if (callUpMore == null) {
+                callUpMore = new java.util.LinkedHashMap<>();
+            }
+            callUpMore.put(match, date);
+        }
+    }
+
+    /** NATARG-13: every match he is called for, the first one first. */
+    public java.util.List<String> callUpMatches() {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        if (callUpMatch != null) {
+            out.add(callUpMatch);
+        }
+        if (callUpMore != null) {
+            out.addAll(callUpMore.keySet());
+        }
+        return out;
+    }
+
+    /**
+     * NATARG-13: drops his call for {@code match}; when it was the first marker the next one he holds takes its place
+     * (his window is kept), and with none left the call-up is cleared.
+     *
+     * @return true when he is still called for another match
+     */
+    public boolean dropCallUp(String match) {
+        if (callUpMore != null && callUpMore.remove(match) != null && callUpMore.isEmpty()) {
+            callUpMore = null;
+        }
+        if (match != null && match.equals(callUpMatch)) {
+            if (callUpMore == null) {
+                setCallUp(null, null);
+                setCallUpWindow(null, null);
+                return false;
+            }
+            java.util.Map.Entry<String, java.time.LocalDateTime> next = callUpMore.entrySet().iterator().next();
+            callUpMore.remove(next.getKey());
+            if (callUpMore.isEmpty()) {
+                callUpMore = null;
+            }
+            this.callUpDate = next.getValue();
+            this.callUpMatch = next.getKey();
+            this.spareAsk = null;
+        }
+        return callUpMatch != null;
+    }
+
     public java.time.LocalDateTime getCallUpDate() {
         return callUpDate;
     }
@@ -357,6 +417,7 @@ public class Player implements Serializable {
         this.callUpMatch = match;
         this.spareAsk = null; // NAT-22: every call-up starts with no ask (a granted man keeps his answer, see ClubLevers)
         if (date == null) {
+            this.callUpMore = null;
             this.callUpActive = null;
             this.callUpFrom = null;
             this.callUpUntil = null;

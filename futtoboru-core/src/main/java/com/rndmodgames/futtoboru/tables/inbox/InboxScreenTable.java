@@ -1075,6 +1075,11 @@ public class InboxScreenTable extends VisTable {
         if (spare != null) {
             replyBox.add(spare).left().pad(UiTheme.space("xs")).row();
         }
+        // NATARG-14: a friendly offered to the player's national side (Accept / Decline)
+        VisTable friendlyOffer = FriendlyInviteActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (friendlyOffer != null) {
+            replyBox.add(friendlyOffer).left().pad(UiTheme.space("xs")).row();
+        }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {
