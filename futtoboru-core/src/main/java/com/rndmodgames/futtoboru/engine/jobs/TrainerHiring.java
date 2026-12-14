@@ -316,6 +316,38 @@ public final class TrainerHiring {
         return engage(game, club, Profession.TRAINER, personId, today);
     }
 
+    /** ECO-INT: what an AI club's staff man is paid never exceeds this many of the club's average player wage (placeholder, D30) */
+    static final double STAFF_WAGE_PLAYERS = 1.0;
+
+    /**
+     * ECO-INT (D31): an AI club of a book money (m$n...) agrees no staff wage above its own players' average: the asks
+     * are pounds of the trainer band (Mendoza's Primera B sides paid five staff men m$n 2.2M a year on a squad bill
+     * of 2.3M). A club in pounds, the player's club and a club with no paid squad are untouched.
+     *
+     * @return the agreed engine pence a week
+     */
+    static int meansCap(SaveGame game, Club club, int askPence) {
+        if (game == null || club == null || club == game.getCurrentClub()
+                || com.rndmodgames.futtoboru.engine.finances.BookMoney.rate(club) == null) {
+            return askPence;
+        }
+        int paid = 0;
+        for (com.rndmodgames.futtoboru.data.PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && Boolean.TRUE.equals(c.getIsActive())) {
+                paid++;
+            }
+        }
+        BigDecimal bill = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false);
+        if (paid == 0 || bill.signum() <= 0) {
+            return askPence;
+        }
+        BigDecimal pounds = com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club,
+                bill.multiply(BigDecimal.valueOf(STAFF_WAGE_PLAYERS)).divide(BigDecimal.valueOf(paid), 4,
+                        java.math.RoundingMode.HALF_UP));
+        int cap = Math.max(SIXPENCE, pounds.multiply(BigDecimal.valueOf(240)).intValue() / SIXPENCE * SIXPENCE);
+        return Math.min(askPence, cap);
+    }
+
     /** MGR-09: {@link #engage} for any post: the same vote, or the top post alone where he holds {@code staff}. */
     public static Outcome engage(SaveGame game, Club club, String post, Long personId, LocalDateTime today) {
         TrainerSearch s = searchOf(game, club, post);
@@ -328,7 +360,7 @@ public final class TrainerHiring {
         if (man == null || (man.getCurrentClubId() != null && !poach) || s.getVoted().contains(personId)) {
             return new Outcome(Result.NOT_AVAILABLE, null);
         }
-        int ask = s.getAsks().get(s.getApplicants().indexOf(personId));
+        int ask = meansCap(game, club, s.getAsks().get(s.getApplicants().indexOf(personId)));
         // FIX-STOKE-2's means cap is the players' professional bill: a trainer is staff (paid as ExpenseCalculator's
         // staff wages are), so the vote is on the committee's band alone, not on the club's means
         // MGR-05: where the top post holds the staff power he engages the man alone, no vote (player and AI alike)

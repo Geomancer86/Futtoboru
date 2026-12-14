@@ -498,6 +498,24 @@ public final class GroundWorks {
     }
 
     /**
+     * ECO-INT (D31): the AI debt guard, one rule for every way an AI committee puts a work: it builds only with
+     * {@link #AI_PURSE_TIMES} times the cost in hand (GRD-01b: or a loan its home gates can clear within the year).
+     * The tabled-motion path had only "the balance meets the cost", so a small club's carried stand spent its whole
+     * opening purse (Atlético Tucumán 1967: m$n 2.63M of 2.82M on the 15th of January).
+     */
+    public static boolean aiCanAfford(Club club, String kind, LocalDateTime now) {
+        Work w = priced(kind);
+        if (w == null || club == null) {
+            return false;
+        }
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
+        boolean rich = balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
+                java.math.BigDecimal.valueOf(AI_PURSE_TIMES))) >= 0;
+        int loan = loanFor(club, kind);
+        return rich || (loan > 0 && gatesCanRepay(club, loan, now));
+    }
+
+    /**
      * D31: in the close season, on the day the AI secretaries meet (the 8th), each AI club with the cost
      * {@link #AI_PURSE_TIMES} times over in hand may put a work (chance {@link #AI_CHANCE}, the work drawn from those it
      * can pay), on the stream {@code committee-ground:<club>:<year-month>}. The vote is the same as the player's.
@@ -520,15 +538,10 @@ public final class GroundWorks {
             }
             List<String> may = new ArrayList<>();
             for (Work w : PRICES) {
-                java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
                 if (whyNot(club, w.kind(), now) != null || Motions.whyNot(game, club, w.kind(), now) != null) {
                     continue;
                 }
-                boolean rich = balance.compareTo(Shortlists.pounds(priced(w.kind()).costPence()).multiply(
-                        java.math.BigDecimal.valueOf(AI_PURSE_TIMES))) >= 0;
-                // GRD-01b: or a loan its home gates can clear within the year
-                int loan = loanFor(club, w.kind());
-                if (rich || (loan > 0 && gatesCanRepay(club, loan, now))) {
+                if (aiCanAfford(club, w.kind(), now)) {
                     may.add(w.kind());
                 }
             }
