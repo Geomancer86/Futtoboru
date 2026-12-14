@@ -3035,7 +3035,7 @@ public final class MatchWatchView {
         }
         java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         subBoardPop.setName(SUB_BOARD_NAME);
-        subBoardPop.setBackground(tinted("ticker.paper"));
+        subBoardPop.setBackground(tinted(SubstituteBoard.GROUND)); // the board inks are light: they sit on the board surface, not newsprint
         SubstituteBoard.pop(subBoardPop, new com.rndmodgames.futtoboru.ui.TacticBoardPanel(
                 new SubstituteBoard(club, sheet, day, subPanel::state, this::substitute), this::refreshSubstitute),
                 () -> subBoardPop.setVisible(false));
