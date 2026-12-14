@@ -82,6 +82,13 @@ final class OnBallRole {
     static final double TEMPO_PROGRESS = 0.8, TEMPO_THROUGH = 0.6, TEMPO_LOFT = 0.3, TEMPO_SHORT_M = 3,
             TEMPO_LANE = 0.5, TEMPO_DRIBBLE = 0.3, TEMPO_SAFE = 1.0;
     /**
+     * CAL-TAC66 (placeholder D30): the share of a forward pass's progress a patient side gives up per unit of patience
+     * (was {@link #TEMPO_PROGRESS}, 0.8: forward passes weighed a fifth, so the ball went round and back in front of
+     * its own goal: a patient side conceded ~1.6 goals a match more on the same fixtures). A ball back toward its own
+     * goal is never made better by patience.
+     */
+    static final double TEMPO_PATIENT_PROGRESS = 0.4;
+    /**
      * TAC66-05 (placeholders D30): in the counter-attack window ({@link AiContext#counterWindow}) the weight of
      * progress, the through ball, the long ball, the dribble forward and the shot go up by these shares.
      */
@@ -763,7 +770,10 @@ final class OnBallRole {
         double switchGain = tactic ? tk.of(TacticKnobs.Knob.CROSS_FIELD_WEIGHT, at) : 0;
         // TAC66-05: tempo and the counter-attack window (both 0 / off for a side without the orders: exact as before)
         double tempo = tactic ? tk.of(TacticKnobs.Knob.TEMPO, at) : 0;
-        double progressGain = 1 + TEMPO_PROGRESS * tempo + (counter ? COUNTER_PROGRESS : 0);
+        // CAL-TAC66: in his own third a patient side still picks the safe ball but does not give up the forward one
+        double patientShare = s * bx < -hl / 3 ? 0 : TEMPO_PATIENT_PROGRESS;
+        double progressGain = 1 + (tempo < 0 ? patientShare : TEMPO_PROGRESS) * tempo
+                + (counter ? COUNTER_PROGRESS : 0);
         double laneExp = 1 - TEMPO_LANE * Math.max(0, tempo);
         double patience = Math.max(0, -tempo);
         double mThrough = Math.max(0, 1 + TEMPO_THROUGH * tempo + (counter ? COUNTER_THROUGH : 0));
@@ -812,8 +822,10 @@ final class OnBallRole {
             }
             // progress: upfield, or in shooting range nearer the goal
             double gain = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - AiGeometry.dist(mx, my, gx, 0) : s * (mx - bx);
-            if (paced) {
-                gain *= progressGain; // TAC66-05: a quick side, or one on the counter, looks forward first
+            if (paced && (gain > 0 || progressGain > 1)) {
+                // TAC66-05: a quick side, or one on the counter, looks forward first; CAL-TAC66: patient weighs the
+                // forward ball less but never makes a ball back toward his own goal as good as one forward
+                gain *= progressGain;
             }
             double progress = AiGeometry.clamp(0.5 + gain / 30, 0.1, 1.5);
             if (keep > 0) {
