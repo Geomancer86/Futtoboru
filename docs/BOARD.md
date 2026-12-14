@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ENG65C-01b (FUT-07 AI table M1: print AI income and spend by line in the money dump AIBAL lines, find what lets Sunderland earn 238k v 81k spent, fix only that line; also: are Liverpool v Forest 11 Dec and v Plymouth 25 Dec home gates 6.9k/4.6k friendlies or league), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ENG65C-01b`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ARG67-PRES-A (FUT-07 card 1, D31/D85: 1967 Primera A presidents from the folded batches RP-PR67 + RB3-ARG-CLUBGOV into the season-1967 pack; all 184 are generated today), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ARG67-PRES-A`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -180,6 +180,41 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
+| ARG67-MONEY-A | FUT-07 #2 lane B (Sonnet): Rebuild the three 1967 economy rows by the 1965 method at the dated 1967 m$n rate, anchored on the printed receipts of RES-ARG-GATE65, marked estimated. Re-pin what moves. | WS next |
+| POL-BAR | FUT-07 #3 lane A (Sonnet): Extend the barred-surname list to every real club president and AFA office-holder in staged data and apply it to generated officials (D89: no real name near corruption). | WS next |
+| TACUI-BLANK | FUT-07 #4 lane B (Sonnet): Tactics opened without a current club shows an empty state with a why line, never a blank pane or a silent jump to Home (the 9 Dec report). | WS next |
+| V-CONST | FUT-07 #5 lane A (Sonnet): Read the engine version through a method so javac cannot copy a stale literal into other classes. No behaviour change, no version bump. | WS next |
+| V-DUMP | FUT-07 #6 lane B (Sonnet): A review dump is a report, not a unit test: one small base class or JUnit extension gives every ReviewDumpTest the long tag, a day or match bound from a system property, and a timeout equal to the brief's limit. | WS next |
+| TACUI-SHOT | FUT-07 #8 lane B (Sonnet): Contact sheet of the tactics screen: 1888 book, 1965 sheet, national sheet, orders pop-out and substitute board at 1920x1080, 2560x1440 and 3840x2160, with the commit id on the page. | WS next |
+| CAL-PRESS-A | FUT-07 #9 lane A (Opus): pressHigh against the usual closing at 300 paired matches, written as a long-tier test that prints why a beaten press still pays. The lane writes the test and runs a short smoke; the 300 pairs run on TOSHIBA. | WS next |
+| FH-LITE-ENG-a | FUT-07 #10 lane B (Sonnet): First hour through the real widgets, part one: New Career, Liverpool 1965-66, answer what asks, pick the eleven. Fails on a dead button or a wait with no progress; prints clicks and seconds. Tagged long, Jenkins only. | WS next |
+| ENG65C-01b-B | FUT-07 #11 lane A (Sonnet): ENG65C-01b found English 1965 grounds have no value (upkeep now defaults to 5000); D102 one more money round: ground values for 1965-66 grounds from repo data only, else a research-B3 card. | WS next |
+| FH-LITE-ENG-b | FUT-07 #12 lane B (Sonnet): First hour, part two: play the first League Saturday, read the result, Continue to Monday; print seconds to kick-off against VISION's 15 minutes. | WS next |
+| CAL-STEP-GOLD | FUT-07 #13 lane A (Opus): One seeded golden match per closing, tempo and marking step, for an 1888 side and a 1965 side that really use the step, so a leak across eras turns a quick test red. | WS next |
+| WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
+| AI-LEDGER-1 | FUT-07 #15 lane A (Sonnet): One slim AI ledger kept in the code (off by default, not saved, no random draw): elevens fielded, bids, deals done, reshapes, substitutions, wage trims, appeals, trainer changes. The England 1965 and Nacional 1967 dumps print it, zero rows first. | WS next |
+| WHO-RUNS | FUT-07 #16 lane B (Sonnet): The home week card says who runs training, the team sheet and the tactic when the manager has not touched them, each with a why and a one-click take-back. One line is reworded if the producer picks another trainer default. D93: plus the ask-once question (first week or New Career: trainer or manager runs training). | WS next |
+| CAL-PRESS-B | FUT-07 #17 lane A (Opus): Fix the cause CAL-PRESS-A names. Remove the fault; add no new tunable. Skipped if the 300 pairs read under 0.10 net. | WS next |
+| TACUI-TRAP | FUT-07 #18 lane B (Sonnet): The offside trap is named where it is chosen: the backs step shows its back-four label and why line when the shape has four backs. | WS next |
+| PAR-LINE | FUT-07 #19 lane A (Sonnet): A wage trim or a members' appeal at a rival writes one paper line and a why on its club finances view, through the perceived-money doubt. | WS next |
+| GP-04 | FUT-07 #20 lane B (Sonnet): The substitute as an event: bench advice on the preview, 'hurt enough?' before the call, a paper line. Asked at FUT-05 and FUT-06. | WS next |
+| CAL-STAMP | FUT-07 #21 lane A (Sonnet): Version and commit on the first line of every calibration report and review dump. | WS next |
+| POL-12a | FUT-07 #22 lane B (Sonnet): The error screen offers 'Back to the menu' and 'Load the last autosave' beside Quit. Open since FUT-05. | WS next |
+| RAT67-EVID | FUT-07 #23 lane A (Sonnet): Evidence ratings for the 806 real 1967 men from the printed start counts already in their notes, kept inside the club band; the top 30 printed to a private page. Promotion of folded data, no new research. | WS next |
+| TACUI-TASK | FUT-07 #24 lane B (Sonnet): A task script through the real widgets in place of a fifth presence audit: change tempo, closing, corners, corner defence, a role, a taker and a named marker; save; reload; export; import. | WS next |
+| GATE88-CHECK | FUT-07 #25 lane A (Sonnet): Test-side table: the modelled home crowd of each 1888 League club against its 11 sourced gates (mean and highest). Test code only (D17). | WS next |
+| WK-02 | FUT-07 #26 lane B (Sonnet): A League week asks at most six things: the five newer letter kinds (socios letter, trainer engaged, split stage, member clubs, politics consequences) land in 'Also this week' unless they expire that day. | WS next |
+| TAC-WHY | FUT-07 #27 lane A (Sonnet): Every 1965 option on the tactic sheet says what it does and what beats it, in words and stars taken from the measured comparisons. | WS next |
+| FH-LITE-ARG | FUT-07 #28 lane B (Sonnet): The same first-hour script for Racing 1967 (opening day 5 March). | WS next |
+| CAL-INSTANT-ARG | FUT-07 #29 lane A (Opus): The instant engine on generated Argentine squads against the 2.0-2.6 goals band (a smoke hint read 3.6). | WS next |
+| WK-04 | FUT-07 #30 lane B (Sonnet): A season-end card for the manager era: aims against outcome, money, three men of the year, the board's verdict with its why. | WS next |
+| AI-TAC66-ID | FUT-07 #31 lane A (Sonnet): Over the existing 300-match dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60. Tagged long, run on TOSHIBA. | WS next |
+| POL-13 | FUT-07 #32 lane B (Sonnet): Saving is one key from any game screen, with a short confirmation line. Uses the existing save path; the save format is not touched. | WS next |
+| PAR-RESCUE | FUT-07 #33 lane A (Sonnet): The player's club in debt over its means gets the two tools the AI has, as letter choices with a cost: a members' appeal (costs member trust) and asking the men to take less (costs morale; a man may refuse). Same numbers and one code path for both sides; the letters sit under WK-02's six-ask cap. | WS next |
+| REV-SUCC | FUT-07 #34 lane B (Sonnet): Succession seen once: a test seam ages the manager so the choice fires in season one; the dump runs on TOSHIBA and its findings become fix cards. | WS next |
+| REV-READ | FUT-07 #35 lane A (Sonnet): Each review dump also writes twenty of its letters, as the player would read them, to one private page per start. | WS next |
+| TACUI-DRAW | FUT-07 #36 lane B (Sonnet): Corner defence (zonal or man for man) and the press line are drawn on the board for the chosen step; attack corners show the target area. | WS next |
+| TACUI-HT | FUT-07 #37 lane A (Sonnet): Print which of the 24 settings the half-time grid offers and add the missing 1958-and-later ones the engine can change mid-match. | WS next |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
@@ -234,6 +269,8 @@ Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (
 | BOOK3PRO + WORKSTATION | Engine (ECS) and viewer | **6 Dec (producer): B3 fleshes out the ECS engine and graphics.** B3 owns `match/ecs/view/**` and new ECS work. WS keeps only what its open 1965 lanes touch: `match/ecs/body/Shape*`, `SubstitutionSystem`, `brains.json` anchors, `MatchWatchView`/`WatchMenTable` (TAC65-02/05/06/08/09/10); ask in the log before editing those until those lanes merge. |
 
 ## Blocked
+- **FIX-FAMOUS-SCO** (since 13 Dec 23:44): fix uncommitted in worktree agent-ad922a6b162497c57 (its commit was denied by a permission check); `jenkins/data` red on famous[scotland]. D92: stays as is until BOOK3PRO returns; nobody recreates, re-commits or reverts it.
+- **Defender java.exe exclusion**: needs the producer (admin PowerShell); gates D94 night lane 3.
 | Item | Blocker |
 |---|---|
 | (none) | E-06 done (ECS default, D53); season 2 ships as the 1889-90 start pack |

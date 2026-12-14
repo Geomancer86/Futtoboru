@@ -54,6 +54,16 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    ones finish; the WS PM still folds B3's research); B3 puts its slots on the research queue. WS continues planned and
    running work with the **tactics board (D90, TB-01..12) first** among new code lanes after bugs; the producer gets a
    playtest jar as soon as the board (TB-01..05) is on develop. This replaces D82's two Argentina research lanes on WS.
+15. **D92-D110 (Council FUT-07, producer 2026-12-14):** **1.0 is the 1965 game** (England/Scotland 1965-66, Argentina
+   1965/1967 on ECS; 1888-93 a later milestone, D104). **Depth first** (D105): no new system until one 1965 or 1967 season
+   is finished by hand; features inside existing systems keep landing. WS lanes **2 by day, 3 at night** (D94); WS takes
+   B3's unbuilt code cards, 48-hour owner rule (D96); D91 stands, WS only packs folded research (D97); credit full pace to
+   85 %, then reds and merges only (D98). Pictures (local HTML) instead of sittings until the producer asks (D95).
+   FIX-FAMOUS-SCO stays uncommitted and `jenkins/data` red until B3 returns (D92). Every ecs-0.x merge logs its 1888-89
+   and 1965-66 band line (D101); 1965 money gets one more round, then waits for a source or a played season (D102);
+   sound off until a listening sheet (D103). Untouched training: ask once (D93); national post pickable at New Career
+   (D100); politics opt-in by rung (D106); three featured starts (D109). **A decision gets its ROADMAP row within the
+   hour; a PM builds only from a row (D110).**
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

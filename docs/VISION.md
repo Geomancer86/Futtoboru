@@ -23,12 +23,12 @@ plan, no sales target. Marketing and business notes stay in the private reposito
    judged by their record (D59, `docs/design/TACTICS.md`).
 
 ## What 1.0 is
-**Playable seasons 1888-89 to 1892-93**: the 1891 laws (penalty kick, goal nets, the referee on the pitch), then the
-1892 annual meeting decided by the game's own vote (First Division of 16, a Second Division of 12) and its first
-two-division season with the April 1893 test matches (producer, D-1 amended to A', 2026-12-02; docs/design/LEAGUE_1892.md).
-After that the career plays on "beyond the packs".
-Later seasons ship as packs after 1.0 (Phase 5, "seasons as releases"). 1.0 is not a feature list; it is a game a
-person can start, play through four seasons and want to continue.
+**The 1965 game on ECS** (producer, D104, 2026-12-14): England and Scotland 1965-66, Argentina 1965 and 1967
+(the Metropolitano and the Nacional), each a start a person can play through a full season and want to continue.
+The 1888-89 to 1892-93 seasons (the 1891 laws, the 1892 annual meeting and the two-division season, D-1 A',
+docs/design/LEAGUE_1892.md) stay a featured start and become a later milestone. The four pillars and the Never list
+below are unchanged. Later seasons ship as packs after 1.0 (Phase 5, "seasons as releases"). 1.0 is not a feature
+list; it is a game a person can start, play through a season and want to continue.
 
 ## Pace targets (measured, not decreed: LP-01 and `docs/PLAYTEST.md`)
 - First kick-off within **15 minutes** of starting a new career.
@@ -45,7 +45,7 @@ person can start, play through four seasons and want to continue.
 
 **Done** for an item means: merged, the daily verdict green (D36-1), and played by hand with the play report saved in
 `docs/playtest/`. A bot season is not played (PlayerBot calls the engine; it cannot see a dead button).
-**Done for 1.0** means: all four seasons are packs with a source per record and the placeholder register
+**Done for 1.0** means: the 1.0 starts (D104) are packs with a source per record and the placeholder register
 (PH-01) printed; the hand-played script covers each season; the engine on screen is the engine that calibrated;
 the producer answers "would you start the next season?" with yes after each sitting set.
 
