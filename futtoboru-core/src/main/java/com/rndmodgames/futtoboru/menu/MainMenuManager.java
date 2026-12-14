@@ -986,10 +986,7 @@ public class MainMenuManager {
 
         case TACTICS:
             // TAC-04: the tactic sheet (from the team sheet's tactics card or the match hub's orders)
-            if (currentClub == null && nationalTacticClub == null) {
-                redirectTo(GameScreenId.HOME);
-                return;
-            }
+            // TACUI-BLANK: no club is no redirect: the screen says why it is empty
             tacticSheetScreenTable.setCurrentClub(nationalTacticClub != null ? nationalTacticClub : currentClub);
             tacticSheetScreenTable.updateDynamicComponents();
             parentTable.add(com.rndmodgames.futtoboru.ui.UiScroll.vertical(tacticSheetScreenTable)).grow();

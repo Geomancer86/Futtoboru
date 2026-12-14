@@ -136,7 +136,7 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     public void updateDynamicComponents() {
-        if (game != null) {
+        if (game != null && game.getSession() != null) {
             save = game.getSession().getGame();
         }
         rebuild();
@@ -219,15 +219,29 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     private void rebuild() {
+        TacticEmptyState.Reason none = TacticEmptyState.reasonFor(save, club);
+        if (none != null) { // TACUI-BLANK: nothing to edit says why, with a way out
+            clearChildren();
+            top().left();
+            add(TacticEmptyState.card(none, menu)).left().colspan(2).growX().row();
+            return;
+        }
+        try {
+            rebuildSheet();
+        } catch (RuntimeException e) { // TACUI-BLANK: a half-built sheet is worse than a line saying so
+            Log.error(Log.UI_MENU, TAG, "tactic sheet could not be built: " + e);
+            clearChildren();
+            top().left();
+            add(TacticEmptyState.card(TacticEmptyState.Reason.UNREADABLE, menu)).left().colspan(2).growX().row();
+        }
+    }
+
+    private void rebuildSheet() {
         // TB-10 (D31): read before clearChildren takes the board off the stage (after it, focus was always lost)
         boolean boardHadFocus = boardPanel != null && getStage() != null
                 && getStage().getKeyboardFocus() == boardPanel;
         clearChildren();
         top().left();
-        if (club == null) {
-            add(TacticActionCard.empty()).left().colspan(2).row(); // UXP-10: no club yet, says so
-            return;
-        }
         Tactic t = editing();
         VisLabel title = new WrapLabel(LanguageModLoader.format("tac_sheet_title", nameOf(t))
                 + (dirty ? " " + LanguageModLoader.getValue("tac_sheet_unsaved") : ""));
