@@ -429,7 +429,7 @@ public final class TrainerHiring {
      * ARG68-17: true when the club's trainer post changed hands, or was put to a search that let a man go, within
      * {@link #TURNOVER_DAYS} days before {@code today}: a committee that has just changed its man keeps the next one.
      */
-    static boolean changedRecently(SaveGame game, Club club, LocalDateTime today) {
+    public static boolean changedRecently(SaveGame game, Club club, LocalDateTime today) {
         if (game == null || club == null || club.getId() == null || today == null) {
             return false;
         }
@@ -441,6 +441,16 @@ public final class TrainerHiring {
             }
         }
         return false;
+    }
+
+    /**
+     * REV-ARG68-RE: true when an AI committee has a reason to table "give the trainer notice": the club's season is poor
+     * or he is judged a weak hand (the same two grounds as the yearly review), and the post did not change within
+     * {@link #TURNOVER_DAYS}. Without it every AI committee tabled the motion by a dice roll each month (135 clubs a year).
+     */
+    public static boolean committeeHasGroundsToSack(SaveGame game, Club club, LocalDateTime today) {
+        Person trainer = StaffRoles.trainerOf(game, club);
+        return trainer != null && !changedRecently(game, club, today) && (poorSeason(game, club) || judgedWeak(trainer));
     }
 
     /** CUP65-12: the most notices the AI committees give in one day, whatever the calendar (placeholder, D30) */
