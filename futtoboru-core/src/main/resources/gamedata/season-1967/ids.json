@@ -3,7 +3,7 @@
     710000,
     719999
   ],
-  "next": 715049,
+  "next": 715054,
   "ids": {
     "continent": {},
     "country": {},
@@ -5052,7 +5052,12 @@
       "carlos-bertoni-1945": 715045,
       "horacio-lemme-1944": 715046,
       "sergio-casas-1936": 715047,
-      "juan-tarchini-1946": 715048
+      "juan-tarchini-1946": 715048,
+      "jorge-galvan-1940": 715049,
+      "idalino-lendoiro-1943": 715050,
+      "daniel-raffo-1941": 715051,
+      "alfredo-funes-1935": 715052,
+      "ramon-herrera-1940": 715053
     },
     "region": {},
     "season": {

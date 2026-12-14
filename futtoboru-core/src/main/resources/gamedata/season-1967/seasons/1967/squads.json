@@ -30,17 +30,9 @@
       "enrique-ernesto-wolff-racing-club-avellaneda-1967",
       "claudio-luiz-racing-club-avellaneda-1967",
       "jorge-alberto-pepe-racing-club-avellaneda-1967",
-      "jose-maria-tormo-racing-club-avellaneda-1967",
-      "antonino-spilinga-racing-club-avellaneda-1967",
-      "oscar-martin-racing-club-avellaneda-1967",
-      "oscar-gomez-racing-club-avellaneda-1967",
-      "nelson-chabay-racing-club-avellaneda-1967",
-      "oscar-caceres-racing-club-avellaneda-1967",
-      "norberto-raffo-racing-club-avellaneda-1967",
-      "enrique-wolff-racing-club-avellaneda-1967",
-      "cejas-racing-club-avellaneda-1967"
+      "jose-maria-tormo-racing-club-avellaneda-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 39 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12417000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1965-09-19 to 1969-12-14, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 39 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12417000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1965-09-19 to 1969-12-14, sourced); the president stays generated.",
     "positions": {
       "agustin-mario-cejas-racing-club-avellaneda-1967": {
         "position": "goalkeeper",
@@ -61,14 +53,6 @@
       "jose-maria-tormo-racing-club-avellaneda-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=45"
-      },
-      "antonino-spilinga-racing-club-avellaneda-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
-      },
-      "cejas-racing-club-avellaneda-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
       },
       "oscar-raimundo-martin-racing-club-avellaneda-1967": {
         "position": "full-back",
@@ -164,30 +148,6 @@
       },
       "claudio-luiz-racing-club-avellaneda-1967": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "oscar-martin-racing-club-avellaneda-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "oscar-gomez-racing-club-avellaneda-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "nelson-chabay-racing-club-avellaneda-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "oscar-caceres-racing-club-avellaneda-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "norberto-raffo-racing-club-avellaneda-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "enrique-wolff-racing-club-avellaneda-1967": {
-        "position": "left-wing",
         "source": "placeholder"
       }
     },
@@ -336,46 +296,6 @@
         "R": 0.784,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "antonino-spilinga-racing-club-avellaneda-1967": {
-        "R": 0.756,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "oscar-martin-racing-club-avellaneda-1967": {
-        "R": 0.734,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "oscar-gomez-racing-club-avellaneda-1967": {
-        "R": 0.752,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "nelson-chabay-racing-club-avellaneda-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "oscar-caceres-racing-club-avellaneda-1967": {
-        "R": 0.761,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "norberto-raffo-racing-club-avellaneda-1967": {
-        "R": 0.758,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "enrique-wolff-racing-club-avellaneda-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "cejas-racing-club-avellaneda-1967": {
-        "R": 0.775,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "racing-club-avellaneda-ground",
@@ -408,16 +328,10 @@
       "felipe-ribaudo-estudiantes-la-plata-1967",
       "carlos-luis-zibecchi-estudiantes-la-plata-1967",
       "hugo-norberto-mateos-estudiantes-la-plata-1967",
-      "carlos-bilardo-estudiantes-la-plata-1967",
       "oscar-pezzano-estudiantes-la-plata-1967",
-      "oscar-malbernat-estudiantes-la-plata-1967",
-      "marcos-conigliaro-estudiantes-la-plata-1967",
-      "ramon-aguirre-suarez-estudiantes-la-plata-1967",
-      "carlos-pachame-estudiantes-la-plata-1967",
-      "raul-madero-estudiantes-la-plata-1967",
-      "eduardo-manera-estudiantes-la-plata-1967"
+      "jorge-galvan-1940"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 39 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 13011000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1965-04-18 to 1969-09-28, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 39 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 13011000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1965-04-18 to 1969-09-28, sourced); the president stays generated.",
     "positions": {
       "mario-gabriel-flores-estudiantes-la-plata-1967": {
         "position": "goalkeeper",
@@ -426,6 +340,10 @@
       "oscar-pezzano-estudiantes-la-plata-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+      },
+      "jorge-galvan-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
       },
       "alberto-jose-poletti-estudiantes-la-plata-1967": {
         "position": "full-back",
@@ -440,87 +358,59 @@
         "source": "placeholder"
       },
       "oscar-miguel-malbernat-estudiantes-la-plata-1967": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "enry-juan-barale-estudiantes-la-plata-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "carlos-salvador-bilardo-estudiantes-la-plata-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "carlos-oscar-pachame-estudiantes-la-plata-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "juan-miguel-echecopar-estudiantes-la-plata-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "ruben-delfor-bedogni-estudiantes-la-plata-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "marcos-norberto-conigliaro-estudiantes-la-plata-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "juan-ramon-veron-estudiantes-la-plata-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "raul-horacio-madero-estudiantes-la-plata-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "eduardo-raul-flores-estudiantes-la-plata-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "hugo-spadaro-estudiantes-la-plata-1967": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "felipe-ribaudo-estudiantes-la-plata-1967": {
-        "position": "half-back",
+      "carlos-salvador-bilardo-estudiantes-la-plata-1967": {
+        "position": "full-back",
         "source": "placeholder"
       },
-      "carlos-luis-zibecchi-estudiantes-la-plata-1967": {
+      "carlos-oscar-pachame-estudiantes-la-plata-1967": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "hugo-norberto-mateos-estudiantes-la-plata-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "carlos-bilardo-estudiantes-la-plata-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "oscar-malbernat-estudiantes-la-plata-1967": {
+      "juan-miguel-echecopar-estudiantes-la-plata-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "marcos-conigliaro-estudiantes-la-plata-1967": {
+      "ruben-delfor-bedogni-estudiantes-la-plata-1967": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "ramon-aguirre-suarez-estudiantes-la-plata-1967": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "carlos-pachame-estudiantes-la-plata-1967": {
+      "marcos-norberto-conigliaro-estudiantes-la-plata-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "raul-madero-estudiantes-la-plata-1967": {
+      "juan-ramon-veron-estudiantes-la-plata-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "eduardo-manera-estudiantes-la-plata-1967": {
+      "raul-horacio-madero-estudiantes-la-plata-1967": {
         "position": "right-wing",
+        "source": "placeholder"
+      },
+      "eduardo-raul-flores-estudiantes-la-plata-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hugo-spadaro-estudiantes-la-plata-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "felipe-ribaudo-estudiantes-la-plata-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "carlos-luis-zibecchi-estudiantes-la-plata-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugo-norberto-mateos-estudiantes-la-plata-1967": {
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -615,45 +505,15 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "carlos-bilardo-estudiantes-la-plata-1967": {
-        "R": 0.729,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "oscar-pezzano-estudiantes-la-plata-1967": {
         "R": 0.782,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "oscar-malbernat-estudiantes-la-plata-1967": {
-        "R": 0.773,
+      "jorge-galvan-1940": {
+        "tier": 3,
         "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "marcos-conigliaro-estudiantes-la-plata-1967": {
-        "R": 0.708,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ramon-aguirre-suarez-estudiantes-la-plata-1967": {
-        "R": 0.725,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-pachame-estudiantes-la-plata-1967": {
-        "R": 0.717,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "raul-madero-estudiantes-la-plata-1967": {
-        "R": 0.767,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eduardo-manera-estudiantes-la-plata-1967": {
-        "R": 0.779,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "ground": "estudiantes-la-plata-ground",
@@ -693,14 +553,9 @@
       "orlando-antonio-espeche-velez-sarsfield-1967",
       "ruben-carlos-zambianchi-velez-sarsfield-1967",
       "carlos-bianchi-velez-sarsfield-1967",
-      "hector-oscar-perez-velez-sarsfield-1967",
-      "jose-solorzano-velez-sarsfield-1967",
-      "eduardo-zottola-velez-sarsfield-1967",
-      "osvaldo-biaggio-velez-sarsfield-1967",
-      "daniel-willington-velez-sarsfield-1967",
-      "luis-recupero-velez-sarsfield-1967"
+      "hector-oscar-perez-velez-sarsfield-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12950000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-05-22 to 1967-10-15, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12950000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-05-22 to 1967-10-15, unverified); the president stays generated.",
     "positions": {
       "jorge-osvaldo-perez-velez-sarsfield-1967": {
         "position": "goalkeeper",
@@ -804,26 +659,6 @@
       },
       "carlos-bianchi-velez-sarsfield-1967": {
         "position": "right-wing",
-        "source": "placeholder"
-      },
-      "jose-solorzano-velez-sarsfield-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "eduardo-zottola-velez-sarsfield-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "osvaldo-biaggio-velez-sarsfield-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "daniel-willington-velez-sarsfield-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "luis-recupero-velez-sarsfield-1967": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -957,31 +792,6 @@
         "R": 0.778,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jose-solorzano-velez-sarsfield-1967": {
-        "R": 0.763,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eduardo-zottola-velez-sarsfield-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "osvaldo-biaggio-velez-sarsfield-1967": {
-        "R": 0.758,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "daniel-willington-velez-sarsfield-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "luis-recupero-velez-sarsfield-1967": {
-        "R": 0.744,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "velez-sarsfield-ground",
@@ -1023,18 +833,10 @@
       "norberto-ruben-madurga-boca-juniors-1967",
       "jose-hector-cabaleiro-boca-juniors-1967",
       "luis-salvador-raspo-boca-juniors-1967",
-      "ruben-magdalena-boca-juniors-1967",
-      "alcides-silveira-boca-juniors-1967",
-      "norberto-madurga-boca-juniors-1967",
-      "hugo-zarich-boca-juniors-1967",
-      "oscar-pianetti-boca-juniors-1967",
-      "alfredo-rojas-boca-juniors-1967",
-      "alberto-gonzalez-boca-juniors-1967",
-      "ruben-sanchez-boca-juniors-1967",
       "armando-oscar-ovide-boca-juniors-1967",
       "omar-ruben-larrosa-boca-juniors-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11646000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-10-09 to 1967-10-15, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11646000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-10-09 to 1967-10-15, sourced); the president stays generated.",
     "positions": {
       "ruben-omar-sanchez-boca-juniors-1967": {
         "position": "goalkeeper",
@@ -1047,10 +849,6 @@
       "jose-hector-cabaleiro-boca-juniors-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=46"
-      },
-      "ruben-sanchez-boca-juniors-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
       },
       "antonio-roma-boca-juniors-1967": {
         "position": "full-back",
@@ -1148,40 +946,12 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "ruben-magdalena-boca-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alcides-silveira-boca-juniors-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "norberto-madurga-boca-juniors-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "hugo-zarich-boca-juniors-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "oscar-pianetti-boca-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alfredo-rojas-boca-juniors-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "alberto-gonzalez-boca-juniors-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "armando-oscar-ovide-boca-juniors-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
       "omar-ruben-larrosa-boca-juniors-1967": {
-        "position": "right-wing",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -1321,46 +1091,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "ruben-magdalena-boca-juniors-1967": {
-        "R": 0.754,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alcides-silveira-boca-juniors-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "norberto-madurga-boca-juniors-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hugo-zarich-boca-juniors-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "oscar-pianetti-boca-juniors-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alfredo-rojas-boca-juniors-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alberto-gonzalez-boca-juniors-1967": {
-        "R": 0.751,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ruben-sanchez-boca-juniors-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "armando-oscar-ovide-boca-juniors-1967": {
         "R": 0.79,
         "roles": [],
@@ -1403,22 +1133,13 @@
       "pedro-slasko-club-atletico-lanus-1967",
       "norberto-hugo-santamaria-club-atletico-lanus-1967",
       "santiago-jose-dede-club-atletico-lanus-1967",
-      "hector-ostua-club-atletico-lanus-1967",
-      "osvaldo-lorenzatto-club-atletico-lanus-1967",
-      "humberto-ballesteros-club-atletico-lanus-1967",
-      "martin-pando-club-atletico-lanus-1967",
-      "hector-minniti-club-atletico-lanus-1967",
-      "mario-carnevale-club-atletico-lanus-1967",
       "roberto-lopez-club-atletico-lanus-1967",
       "ernesto-suarez-club-atletico-lanus-1967",
       "juan-carlos-rojas-club-atletico-lanus-1967",
-      "roberto-avalos-club-atletico-lanus-1967",
       "odilio-antonio-reynoso-club-atletico-lanus-1967",
-      "ramon-cabrero-club-atletico-lanus-1967",
-      "ramon-echenausi-club-atletico-lanus-1967",
-      "hugo-piazza-club-atletico-lanus-1967"
+      "ramon-cabrero-club-atletico-lanus-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 5630100 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-04-03 to 1967-03-12, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 5630100 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-04-03 to 1967-03-12, sourced); the president stays generated.",
     "positions": {
       "hugo-jorge-piazza-club-atletico-lanus-1967": {
         "position": "goalkeeper",
@@ -1435,14 +1156,6 @@
       "santiago-jose-dede-club-atletico-lanus-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=56"
-      },
-      "humberto-ballesteros-club-atletico-lanus-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
-      },
-      "hugo-piazza-club-atletico-lanus-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
       },
       "hector-alberto-ostua-club-atletico-lanus-1967": {
         "position": "full-back",
@@ -1504,40 +1217,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "hector-ostua-club-atletico-lanus-1967": {
+      "roberto-lopez-club-atletico-lanus-1967": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "osvaldo-lorenzatto-club-atletico-lanus-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "martin-pando-club-atletico-lanus-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "hector-minniti-club-atletico-lanus-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "mario-carnevale-club-atletico-lanus-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "roberto-lopez-club-atletico-lanus-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "ernesto-suarez-club-atletico-lanus-1967": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "juan-carlos-rojas-club-atletico-lanus-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "roberto-avalos-club-atletico-lanus-1967": {
-        "position": "inside-right",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "odilio-antonio-reynoso-club-atletico-lanus-1967": {
@@ -1545,11 +1234,7 @@
         "source": "placeholder"
       },
       "ramon-cabrero-club-atletico-lanus-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ramon-echenausi-club-atletico-lanus-1967": {
-        "position": "full-back",
+        "position": "left-wing",
         "source": "placeholder"
       }
     },
@@ -1649,36 +1334,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "hector-ostua-club-atletico-lanus-1967": {
-        "R": 0.673,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "osvaldo-lorenzatto-club-atletico-lanus-1967": {
-        "R": 0.626,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "humberto-ballesteros-club-atletico-lanus-1967": {
-        "R": 0.695,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "martin-pando-club-atletico-lanus-1967": {
-        "R": 0.687,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hector-minniti-club-atletico-lanus-1967": {
-        "R": 0.629,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mario-carnevale-club-atletico-lanus-1967": {
-        "R": 0.664,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "roberto-lopez-club-atletico-lanus-1967": {
         "R": 0.628,
         "roles": [],
@@ -1694,11 +1349,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "roberto-avalos-club-atletico-lanus-1967": {
-        "R": 0.637,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "odilio-antonio-reynoso-club-atletico-lanus-1967": {
         "R": 0.687,
         "roles": [],
@@ -1706,16 +1356,6 @@
       },
       "ramon-cabrero-club-atletico-lanus-1967": {
         "R": 0.637,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ramon-echenausi-club-atletico-lanus-1967": {
-        "R": 0.688,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hugo-piazza-club-atletico-lanus-1967": {
-        "R": 0.711,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -1754,16 +1394,13 @@
       "pedro-manuel-espindola-quilmes-cricket-club-1967",
       "salvador-hector-catalano-quilmes-cricket-club-1967",
       "alberto-manuel-iglesias-quilmes-cricket-club-1967",
-      "ezequiel-llanos-quilmes-cricket-club-1967",
-      "antonio-laginestra-quilmes-cricket-club-1967",
       "miguel-angel-sernia-quilmes-cricket-club-1967",
       "juan-siciliano-quilmes-cricket-club-1967",
       "carlos-alberto-della-savia-quilmes-cricket-club-1967",
       "norberto-enrique-loose-quilmes-cricket-club-1967",
-      "miguel-angel-cotton-quilmes-cricket-club-1967",
-      "oscar-cavallero-quilmes-cricket-club-1967"
+      "miguel-angel-cotton-quilmes-cricket-club-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12247000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12247000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "oscar-armando-cavallero-quilmes-cricket-club-1967": {
         "position": "goalkeeper",
@@ -1784,10 +1421,6 @@
       "norberto-enrique-loose-quilmes-cricket-club-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=61"
-      },
-      "oscar-cavallero-quilmes-cricket-club-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
       },
       "isaac-francisco-andrade-quilmes-cricket-club-1967": {
         "position": "full-back",
@@ -1861,28 +1494,20 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "ezequiel-llanos-quilmes-cricket-club-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "antonio-laginestra-quilmes-cricket-club-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "miguel-angel-sernia-quilmes-cricket-club-1967": {
-        "position": "full-back",
+        "position": "half-back",
         "source": "placeholder"
       },
       "juan-siciliano-quilmes-cricket-club-1967": {
-        "position": "half-back",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "carlos-alberto-della-savia-quilmes-cricket-club-1967": {
-        "position": "right-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "miguel-angel-cotton-quilmes-cricket-club-1967": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -1997,16 +1622,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "ezequiel-llanos-quilmes-cricket-club-1967": {
-        "R": 0.725,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "antonio-laginestra-quilmes-cricket-club-1967": {
-        "R": 0.71,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "miguel-angel-sernia-quilmes-cricket-club-1967": {
         "R": 0.702,
         "roles": [],
@@ -2029,11 +1644,6 @@
       },
       "miguel-angel-cotton-quilmes-cricket-club-1967": {
         "R": 0.719,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "oscar-cavallero-quilmes-cricket-club-1967": {
-        "R": 0.736,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -2079,7 +1689,7 @@
       "oscar-fuentes-club-atletico-huracan-1967",
       "jose-luis-dacunto-club-atletico-huracan-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11141000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-04, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11141000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-04, unverified); the president stays generated.",
     "positions": {
       "rolando-hugo-irusta-club-atletico-huracan-1967": {
         "position": "goalkeeper",
@@ -2377,7 +1987,7 @@
       "carlos-eligio-ferreyra-colon-santa-fe-1967",
       "carlos-alberto-rodriguez-colon-santa-fe-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11798000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-07-24 to 1967-04-23, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11798000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-07-24 to 1967-04-23, unverified); the president stays generated.",
     "positions": {
       "nestor-martin-errea-colon-santa-fe-1967": {
         "position": "goalkeeper",
@@ -2658,7 +2268,7 @@
       "juan-carlos-gustich-newells-old-boys-1967",
       "ricardo-ruben-ramon-ulrich-newells-old-boys-1967",
       "hector-pedro-eugenio-tocalli-newells-old-boys-1967",
-      "zucca-newells-old-boys-1967",
+      "mario-da-silva-zucca-newells-old-boys-1967",
       "juan-carlos-bertoldi-newells-old-boys-1967",
       "ricardo-vizzo-newells-old-boys-1967",
       "miguel-angel-astrada-newells-old-boys-1967",
@@ -2667,7 +2277,6 @@
       "carlos-alberto-fenoy-newells-old-boys-1967",
       "juan-felipe-barroso-newells-old-boys-1967",
       "salvador-erasmo-scoppa-newells-old-boys-1967",
-      "mario-da-silva-zucca-newells-old-boys-1967",
       "carlos-alberto-prougenes-newells-old-boys-1967",
       "daniel-ernesto-musante-newells-old-boys-1967",
       "juan-antonio-carrizo-newells-old-boys-1967",
@@ -2677,7 +2286,7 @@
       "pedro-ventura-veron-newells-old-boys-1967",
       "clemente-carlos-nawojczyk-newells-old-boys-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12529000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1965-06-13 to 1967-07-16, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12529000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1965-06-13 to 1967-07-16, sourced); the president stays generated.",
     "positions": {
       "osvaldo-ruben-toriani-newells-old-boys-1967": {
         "position": "goalkeeper",
@@ -2735,7 +2344,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "zucca-newells-old-boys-1967": {
+      "mario-da-silva-zucca-newells-old-boys-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -2763,40 +2372,36 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "mario-da-silva-zucca-newells-old-boys-1967": {
+      "carlos-alberto-prougenes-newells-old-boys-1967": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "carlos-alberto-prougenes-newells-old-boys-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "daniel-ernesto-musante-newells-old-boys-1967": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "juan-antonio-carrizo-newells-old-boys-1967": {
-        "position": "full-back",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "eduardo-angel-bermudez-newells-old-boys-1967": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "carlos-arturo-grassini-newells-old-boys-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "roberto-ramon-antonio-miretto-newells-old-boys-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "pedro-ventura-veron-newells-old-boys-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "roberto-ramon-antonio-miretto-newells-old-boys-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "pedro-ventura-veron-newells-old-boys-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "clemente-carlos-nawojczyk-newells-old-boys-1967": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -2858,11 +2463,6 @@
       },
       "hector-pedro-eugenio-tocalli-newells-old-boys-1967": {
         "R": 0.696,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "zucca-newells-old-boys-1967": {
-        "R": 0.771,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2992,7 +2592,7 @@
       "ruben-osvaldo-carretto-argentinos-juniors-1967",
       "jose-luis-moran-argentinos-juniors-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6399800 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-04-17 to 1967-04-10, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6399800 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-04-17 to 1967-04-10, unverified); the president stays generated.",
     "positions": {
       "luis-geronimo-lopez-argentinos-juniors-1967": {
         "position": "goalkeeper",
@@ -3281,7 +2881,7 @@
       "jose-carlos-pazos-club-atletico-atlanta-1967",
       "humberto-ramon-pereyra-club-atletico-atlanta-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6611400 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-03-06 to 1967-03-26, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6611400 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-03-06 to 1967-03-26, unverified); the president stays generated.",
     "positions": {
       "jose-cafaro-club-atletico-atlanta-1967": {
         "position": "goalkeeper",
@@ -3568,16 +3168,10 @@
       "alfredo-domingo-trimarchi-platense-1967",
       "roberto-sosa-platense-1967",
       "jose-maria-gatti-platense-1967",
-      "alfredo-trimarchi-platense-1967",
-      "leonardo-mansueto-platense-1967",
-      "francisco-brandan-platense-1967",
-      "gualberto-mugione-platense-1967",
-      "nestor-subiat-platense-1967",
-      "jorge-miranda-platense-1967",
-      "carlos-bulla-platense-1967",
-      "marcelo-antonio-maestro-platense-1967"
+      "marcelo-antonio-maestro-platense-1967",
+      "idalino-lendoiro-1943"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 38 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12263000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-12-17, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 38 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12263000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-12-17, unverified); the president stays generated.",
     "positions": {
       "juan-carlos-hurt-platense-1967": {
         "position": "goalkeeper",
@@ -3591,96 +3185,72 @@
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=67"
       },
-      "domingo-pausides-aranda-platense-1967": {
+      "idalino-lendoiro-1943": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "domingo-pausides-aranda-platense-1967": {
+        "position": "half-back",
         "source": "placeholder"
       },
       "leonardo-oscar-mansueto-platense-1967": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "francisco-esteban-brandan-platense-1967": {
-        "position": "right-wing",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "juan-carlos-murua-platense-1967": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "gualberto-vidal-mugione-platense-1967": {
-        "position": "half-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "nestor-togneri-platense-1967": {
-        "position": "centre-forward",
+        "position": "full-back",
         "source": "placeholder"
       },
       "nestor-gilberto-subiat-platense-1967": {
-        "position": "full-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "jorge-hector-miranda-platense-1967": {
-        "position": "inside-left",
+        "position": "half-back",
         "source": "placeholder"
       },
       "carlos-alberto-bulla-platense-1967": {
-        "position": "half-back",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "luis-medina-platense-1967": {
-        "position": "left-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "jorge-recio-platense-1967": {
-        "position": "full-back",
+        "position": "half-back",
         "source": "placeholder"
       },
       "ruben-omar-garcia-platense-1967": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "fernando-luis-lavezzi-platense-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "alfredo-domingo-trimarchi-platense-1967": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "roberto-sosa-platense-1967": {
+      "alfredo-domingo-trimarchi-platense-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "jose-maria-gatti-platense-1967": {
+      "roberto-sosa-platense-1967": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "alfredo-trimarchi-platense-1967": {
+      "jose-maria-gatti-platense-1967": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "leonardo-mansueto-platense-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "francisco-brandan-platense-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "gualberto-mugione-platense-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "nestor-subiat-platense-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jorge-miranda-platense-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "carlos-bulla-platense-1967": {
-        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -3775,45 +3345,15 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "alfredo-trimarchi-platense-1967": {
-        "R": 0.758,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "leonardo-mansueto-platense-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "francisco-brandan-platense-1967": {
-        "R": 0.734,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gualberto-mugione-platense-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "nestor-subiat-platense-1967": {
-        "R": 0.763,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jorge-miranda-platense-1967": {
-        "R": 0.761,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-bulla-platense-1967": {
-        "R": 0.766,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "marcelo-antonio-maestro-platense-1967": {
         "R": 0.758,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "idalino-lendoiro-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "ground": "platense-ground",
@@ -3845,22 +3385,30 @@
       "omar-jose-dieguez-club-atletico-independiente-1967",
       "hector-casimiro-yazalde-club-atletico-independiente-1967",
       "dante-mircoli-club-atletico-independiente-1967",
-      "roberto-ferreiro-club-atletico-independiente-1967",
-      "raul-savoy-club-atletico-independiente-1967",
-      "jose-pastoriza-club-atletico-independiente-1967",
-      "raul-bernao-club-atletico-independiente-1967",
-      "roberto-tarabini-club-atletico-independiente-1967",
-      "ricardo-pavoni-club-atletico-independiente-1967",
-      "hector-yazalde-club-atletico-independiente-1967"
+      "daniel-raffo-1941",
+      "alfredo-funes-1935",
+      "ramon-herrera-1940"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 38 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11635000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-09-11 to 1967-12-17, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 38 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11635000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-09-11 to 1967-12-17, sourced); the president stays generated.",
     "positions": {
       "hugo-trucchia-club-atletico-independiente-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5"
       },
-      "miguel-angel-santoro-club-atletico-independiente-1967": {
+      "daniel-raffo-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alfredo-funes-1935": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "ramon-herrera-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "miguel-angel-santoro-club-atletico-independiente-1967": {
+        "position": "half-back",
         "source": "placeholder"
       },
       "roberto-oscar-ferreiro-club-atletico-independiente-1967": {
@@ -3872,39 +3420,39 @@
         "source": "placeholder"
       },
       "hector-zerillo-club-atletico-independiente-1967": {
-        "position": "inside-right",
+        "position": "full-back",
         "source": "placeholder"
       },
       "ricardo-elbio-pavoni-club-atletico-independiente-1967": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "osvaldo-luis-mura-club-atletico-independiente-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "vicente-de-la-mata-club-atletico-independiente-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "raul-armando-savoy-club-atletico-independiente-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "raul-emilio-bernao-club-atletico-independiente-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "luis-artime-club-atletico-independiente-1967": {
+      "vicente-de-la-mata-club-atletico-independiente-1967": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "roberto-anibal-tarabini-club-atletico-independiente-1967": {
+      "raul-armando-savoy-club-atletico-independiente-1967": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "david-acevedo-club-atletico-independiente-1967": {
+      "raul-emilio-bernao-club-atletico-independiente-1967": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-artime-club-atletico-independiente-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-anibal-tarabini-club-atletico-independiente-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "david-acevedo-club-atletico-independiente-1967": {
+        "position": "inside-right",
         "source": "placeholder"
       },
       "jose-omar-pastoriza-club-atletico-independiente-1967": {
@@ -3912,43 +3460,15 @@
         "source": "placeholder"
       },
       "omar-jose-dieguez-club-atletico-independiente-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "hector-casimiro-yazalde-club-atletico-independiente-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "dante-mircoli-club-atletico-independiente-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roberto-ferreiro-club-atletico-independiente-1967": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "raul-savoy-club-atletico-independiente-1967": {
+      "hector-casimiro-yazalde-club-atletico-independiente-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "jose-pastoriza-club-atletico-independiente-1967": {
+      "dante-mircoli-club-atletico-independiente-1967": {
         "position": "inside-left",
-        "source": "placeholder"
-      },
-      "raul-bernao-club-atletico-independiente-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roberto-tarabini-club-atletico-independiente-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "ricardo-pavoni-club-atletico-independiente-1967": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "hector-yazalde-club-atletico-independiente-1967": {
-        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -4038,40 +3558,20 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "roberto-ferreiro-club-atletico-independiente-1967": {
-        "R": 0.684,
+      "daniel-raffo-1941": {
+        "tier": 2,
         "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "raul-savoy-club-atletico-independiente-1967": {
-        "R": 0.71,
+      "alfredo-funes-1935": {
+        "tier": 2,
         "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "jose-pastoriza-club-atletico-independiente-1967": {
-        "R": 0.715,
+      "ramon-herrera-1940": {
+        "tier": 2,
         "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "raul-bernao-club-atletico-independiente-1967": {
-        "R": 0.731,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-tarabini-club-atletico-independiente-1967": {
-        "R": 0.694,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-pavoni-club-atletico-independiente-1967": {
-        "R": 0.719,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hector-yazalde-club-atletico-independiente-1967": {
-        "R": 0.702,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "ground": "club-atletico-independiente-ground",
@@ -4108,20 +3608,9 @@
       "juan-angel-muniz-rosario-central-1967",
       "luis-alberto-giribet-rosario-central-1967",
       "roberto-artemio-gramajo-rosario-central-1967",
-      "hugo-alberto-rosales-rosario-central-1967",
-      "enzo-gennoni-rosario-central-1967",
-      "daniel-carnevali-rosario-central-1967",
-      "carlos-griguol-rosario-central-1967",
-      "edgardo-andrada-rosario-central-1967",
-      "aurelio-pascuttini-rosario-central-1967",
-      "otto-sesana-rosario-central-1967",
-      "ricardo-palma-rosario-central-1967",
-      "adolfo-bielli-rosario-central-1967",
-      "roberto-gramajo-rosario-central-1967",
-      "luis-giribet-rosario-central-1967",
-      "jose-mesiano-rosario-central-1967"
+      "hugo-alberto-rosales-rosario-central-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 10979000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-07-24 to 1967-03-05, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 10979000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-07-24 to 1967-03-05, sourced); the president stays generated.",
     "positions": {
       "daniel-alberto-carnevali-rosario-central-1967": {
         "position": "goalkeeper",
@@ -4130,10 +3619,6 @@
       "luque-rosario-central-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=7"
-      },
-      "daniel-carnevali-rosario-central-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
       },
       "edgardo-norberto-andrada-rosario-central-1967": {
         "position": "full-back",
@@ -4216,46 +3701,6 @@
         "source": "placeholder"
       },
       "hugo-alberto-rosales-rosario-central-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "enzo-gennoni-rosario-central-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "carlos-griguol-rosario-central-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "edgardo-andrada-rosario-central-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "aurelio-pascuttini-rosario-central-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "otto-sesana-rosario-central-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ricardo-palma-rosario-central-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "adolfo-bielli-rosario-central-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "roberto-gramajo-rosario-central-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "luis-giribet-rosario-central-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "jose-mesiano-rosario-central-1967": {
         "position": "goalkeeper",
         "source": "placeholder"
       }
@@ -4375,61 +3820,6 @@
         "R": 0.703,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "enzo-gennoni-rosario-central-1967": {
-        "R": 0.691,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "daniel-carnevali-rosario-central-1967": {
-        "R": 0.68,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-griguol-rosario-central-1967": {
-        "R": 0.66,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "edgardo-andrada-rosario-central-1967": {
-        "R": 0.697,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "aurelio-pascuttini-rosario-central-1967": {
-        "R": 0.684,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "otto-sesana-rosario-central-1967": {
-        "R": 0.667,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-palma-rosario-central-1967": {
-        "R": 0.647,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "adolfo-bielli-rosario-central-1967": {
-        "R": 0.688,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-gramajo-rosario-central-1967": {
-        "R": 0.704,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "luis-giribet-rosario-central-1967": {
-        "R": 0.694,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jose-mesiano-rosario-central-1967": {
-        "R": 0.739,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "rosario-central-ground",
@@ -4465,25 +3855,14 @@
       "olindo-baudilio-guzman-san-lorenzo-de-almagro-1967",
       "luis-maria-silvero-san-lorenzo-de-almagro-1967",
       "pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967",
-      "carlos-buttice-san-lorenzo-de-almagro-1967",
-      "rolando-gramari-san-lorenzo-de-almagro-1967",
-      "pedro-soma-san-lorenzo-de-almagro-1967",
-      "rodolfo-fischer-san-lorenzo-de-almagro-1967",
-      "hector-veira-san-lorenzo-de-almagro-1967",
-      "agustin-irusta-san-lorenzo-de-almagro-1967",
       "antonio-garcia-ameijenda-san-lorenzo-de-almagro-1967",
-      "ricardo-eugenio-coronel-san-lorenzo-de-almagro-1967",
-      "pedro-gonzalez-san-lorenzo-de-almagro-1967"
+      "ricardo-eugenio-coronel-san-lorenzo-de-almagro-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12333000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-05-22 to 1967-07-08, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12333000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-05-22 to 1967-07-08, sourced); the president stays generated.",
     "positions": {
       "agustin-enrique-irusta-san-lorenzo-de-almagro-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5"
-      },
-      "agustin-irusta-san-lorenzo-de-almagro-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
       },
       "carlos-adolfo-buttice-san-lorenzo-de-almagro-1967": {
         "position": "full-back",
@@ -4526,75 +3905,51 @@
         "source": "placeholder"
       },
       "miguel-angel-tojo-san-lorenzo-de-almagro-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "juan-carlos-sconfianza-san-lorenzo-de-almagro-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pedro-eduardo-soma-san-lorenzo-de-almagro-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "jose-maria-martinez-san-lorenzo-de-almagro-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "jorge-omar-ferreri-san-lorenzo-de-almagro-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "rolando-jorge-gramari-san-lorenzo-de-almagro-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "jorge-jose-castiglia-san-lorenzo-de-almagro-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "olindo-baudilio-guzman-san-lorenzo-de-almagro-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "luis-maria-silvero-san-lorenzo-de-almagro-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "carlos-buttice-san-lorenzo-de-almagro-1967": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "rolando-gramari-san-lorenzo-de-almagro-1967": {
+      "juan-carlos-sconfianza-san-lorenzo-de-almagro-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "pedro-soma-san-lorenzo-de-almagro-1967": {
+      "pedro-eduardo-soma-san-lorenzo-de-almagro-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "rodolfo-fischer-san-lorenzo-de-almagro-1967": {
+      "jose-maria-martinez-san-lorenzo-de-almagro-1967": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "hector-veira-san-lorenzo-de-almagro-1967": {
+      "jorge-omar-ferreri-san-lorenzo-de-almagro-1967": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "antonio-garcia-ameijenda-san-lorenzo-de-almagro-1967": {
+      "rolando-jorge-gramari-san-lorenzo-de-almagro-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ricardo-eugenio-coronel-san-lorenzo-de-almagro-1967": {
+      "jorge-jose-castiglia-san-lorenzo-de-almagro-1967": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "pedro-gonzalez-san-lorenzo-de-almagro-1967": {
+      "olindo-baudilio-guzman-san-lorenzo-de-almagro-1967": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-maria-silvero-san-lorenzo-de-almagro-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-garcia-ameijenda-san-lorenzo-de-almagro-1967": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "ricardo-eugenio-coronel-san-lorenzo-de-almagro-1967": {
+        "position": "goalkeeper",
         "source": "placeholder"
       }
     },
@@ -4704,36 +4059,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "carlos-buttice-san-lorenzo-de-almagro-1967": {
-        "R": 0.72,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rolando-gramari-san-lorenzo-de-almagro-1967": {
-        "R": 0.756,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-soma-san-lorenzo-de-almagro-1967": {
-        "R": 0.692,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rodolfo-fischer-san-lorenzo-de-almagro-1967": {
-        "R": 0.736,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hector-veira-san-lorenzo-de-almagro-1967": {
-        "R": 0.774,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "agustin-irusta-san-lorenzo-de-almagro-1967": {
-        "R": 0.722,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "antonio-garcia-ameijenda-san-lorenzo-de-almagro-1967": {
         "R": 0.747,
         "roles": [],
@@ -4741,11 +4066,6 @@
       },
       "ricardo-eugenio-coronel-san-lorenzo-de-almagro-1967": {
         "R": 0.755,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-gonzalez-san-lorenzo-de-almagro-1967": {
-        "R": 0.69,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -4787,17 +4107,10 @@
       "juan-andres-pastorini-ferro-carril-oeste-1967",
       "juan-carlos-yuliano-ferro-carril-oeste-1967",
       "delfin-edmundo-benitez-ferro-carril-oeste-1967",
-      "jose-leonardi-ferro-carril-oeste-1967",
-      "pedro-sartirana-ferro-carril-oeste-1967",
-      "reynaldo-aimonetti-ferro-carril-oeste-1967",
       "roberto-gerardo-somoza-ferro-carril-oeste-1967",
-      "roberto-larrubia-ferro-carril-oeste-1967",
-      "angel-paz-ferro-carril-oeste-1967",
-      "ricardo-tartaglia-ferro-carril-oeste-1967",
-      "roberto-somoza-ferro-carril-oeste-1967",
       "miguel-angel-vannucci-ferro-carril-oeste-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12913000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1968-08-17, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12913000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1968-08-17, unverified); the president stays generated.",
     "positions": {
       "osvaldo-mario-perez-ferro-carril-oeste-1967": {
         "position": "goalkeeper",
@@ -4814,10 +4127,6 @@
       "alberto-parsechian-ferro-carril-oeste-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=29"
-      },
-      "roberto-larrubia-ferro-carril-oeste-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
       },
       "pedro-miguel-sartirana-ferro-carril-oeste-1967": {
         "position": "full-back",
@@ -4903,36 +4212,12 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "jose-leonardi-ferro-carril-oeste-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pedro-sartirana-ferro-carril-oeste-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "reynaldo-aimonetti-ferro-carril-oeste-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "roberto-gerardo-somoza-ferro-carril-oeste-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "angel-paz-ferro-carril-oeste-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ricardo-tartaglia-ferro-carril-oeste-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "roberto-somoza-ferro-carril-oeste-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "miguel-angel-vannucci-ferro-carril-oeste-1967": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -5062,43 +4347,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "jose-leonardi-ferro-carril-oeste-1967": {
-        "R": 0.744,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-sartirana-ferro-carril-oeste-1967": {
-        "R": 0.759,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "reynaldo-aimonetti-ferro-carril-oeste-1967": {
-        "R": 0.695,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "roberto-gerardo-somoza-ferro-carril-oeste-1967": {
         "R": 0.773,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-larrubia-ferro-carril-oeste-1967": {
-        "R": 0.731,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "angel-paz-ferro-carril-oeste-1967": {
-        "R": 0.789,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-tartaglia-ferro-carril-oeste-1967": {
-        "R": 0.754,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-somoza-ferro-carril-oeste-1967": {
-        "R": 0.697,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5148,16 +4398,9 @@
       "roberto-hugo-morcillo-river-plate-buenos-aires-1967",
       "jorge-eduardo-dominichi-river-plate-buenos-aires-1967",
       "ruben-ramon-paira-river-plate-buenos-aires-1967",
-      "ricardo-omar-montivero-river-plate-buenos-aires-1967",
-      "hugo-gatti-river-plate-buenos-aires-1967",
-      "roberto-morcillo-river-plate-buenos-aires-1967",
-      "jorge-solari-river-plate-buenos-aires-1967",
-      "ricardo-montivero-river-plate-buenos-aires-1967",
-      "daniel-onega-river-plate-buenos-aires-1967",
-      "amadeo-carrizo-river-plate-buenos-aires-1967",
-      "abel-vieitez-river-plate-buenos-aires-1967"
+      "ricardo-omar-montivero-river-plate-buenos-aires-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12938000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-06-04, sourced); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 37 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12938000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-06-04, sourced); the president stays generated.",
     "positions": {
       "hugo-orlando-gatti-river-plate-buenos-aires-1967": {
         "position": "goalkeeper",
@@ -5170,10 +4413,6 @@
       "amadeo-raul-carrizo-river-plate-buenos-aires-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=11"
-      },
-      "amadeo-carrizo-river-plate-buenos-aires-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
       },
       "juan-anibal-bordon-river-plate-buenos-aires-1967": {
         "position": "full-back",
@@ -5277,30 +4516,6 @@
       },
       "ricardo-omar-montivero-river-plate-buenos-aires-1967": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "hugo-gatti-river-plate-buenos-aires-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "roberto-morcillo-river-plate-buenos-aires-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "jorge-solari-river-plate-buenos-aires-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ricardo-montivero-river-plate-buenos-aires-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "daniel-onega-river-plate-buenos-aires-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "abel-vieitez-river-plate-buenos-aires-1967": {
-        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -5449,41 +4664,6 @@
         "R": 0.762,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hugo-gatti-river-plate-buenos-aires-1967": {
-        "R": 0.761,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-morcillo-river-plate-buenos-aires-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jorge-solari-river-plate-buenos-aires-1967": {
-        "R": 0.772,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-montivero-river-plate-buenos-aires-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "daniel-onega-river-plate-buenos-aires-1967": {
-        "R": 0.79,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "amadeo-carrizo-river-plate-buenos-aires-1967": {
-        "R": 0.766,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "abel-vieitez-river-plate-buenos-aires-1967": {
-        "R": 0.757,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "river-plate-buenos-aires-ground",
@@ -5523,7 +4703,7 @@
       "jose-osvaldo-pasternak-gimnasia-y-esgrima-la-plata-1967",
       "walter-horacio-durso-gimnasia-y-esgrima-la-plata-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6822500 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-09-04 to 1967-05-07, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6822500 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1966-09-04 to 1967-05-07, unverified); the president stays generated.",
     "positions": {
       "ricardo-bernabe-romera-gimnasia-y-esgrima-la-plata-1967": {
         "position": "goalkeeper",
@@ -5776,14 +4956,13 @@
       "victor-hugo-jara-banfield-athletic-club-1967",
       "juan-carlos-alberto-facio-banfield-athletic-club-1967",
       "jorge-carlos-masalis-banfield-athletic-club-1967",
-      "claudio-enriori-banfield-athletic-club-1967",
       "jorge-carrascosa-banfield-athletic-club-1967",
       "juan-jose-lopez-banfield-athletic-club-1967",
       "oscar-enrique-haack-banfield-athletic-club-1967",
       "roberto-aldo-salvatierra-banfield-athletic-club-1967",
       "carlos-maria-barrios-banfield-athletic-club-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12179000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-05-14, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 36 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 12179000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-05-14, unverified); the president stays generated.",
     "positions": {
       "eduardo-rolando-ucha-banfield-athletic-club-1967": {
         "position": "goalkeeper",
@@ -5792,10 +4971,6 @@
       "claudio-miguel-enriori-banfield-athletic-club-1967": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=17"
-      },
-      "claudio-enriori-banfield-athletic-club-1967": {
-        "position": "goalkeeper",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99"
       },
       "ediberto-luis-righi-banfield-athletic-club-1967": {
         "position": "full-back",
@@ -5878,15 +5053,15 @@
         "source": "placeholder"
       },
       "oscar-enrique-haack-banfield-athletic-club-1967": {
-        "position": "full-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "roberto-aldo-salvatierra-banfield-athletic-club-1967": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "carlos-maria-barrios-banfield-athletic-club-1967": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -5991,11 +5166,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "claudio-enriori-banfield-athletic-club-1967": {
-        "R": 0.703,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jorge-carrascosa-banfield-athletic-club-1967": {
         "R": 0.673,
         "roles": [],
@@ -6063,7 +5233,7 @@
       "juan-carlos-lapalma-club-atletico-union-santa-fe-1967",
       "inocencio-luis-jose-dusso-club-atletico-union-santa-fe-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6845300 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-10, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6845300 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-10, unverified); the president stays generated.",
     "positions": {
       "luis-angel-tremonti-club-atletico-union-santa-fe-1967": {
         "position": "goalkeeper",
@@ -6361,7 +5531,7 @@
       "carlos-eduardo-rojas-deportivo-espanol-buenos-aires-1967",
       "eduardo-enrique-cassarino-deportivo-espanol-buenos-aires-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6570900 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-10, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6570900 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-10, unverified); the president stays generated.",
     "positions": {
       "oscar-alberto-salinas-deportivo-espanol-buenos-aires-1967": {
         "position": "goalkeeper",
@@ -6648,22 +5818,20 @@
       "franco-frassoldatti-chacarita-juniors-1967",
       "leonardo-valentin-cajal-chacarita-juniors-1967",
       "eliseo-jorge-petrocelli-chacarita-juniors-1967",
-      "ricardo-codina-chacarita-juniors-1967",
+      "ricardo-francisco-codina-chacarita-juniors-1967",
       "angel-alberto-marcos-chacarita-juniors-1967",
       "jorge-emiliano-sofraniciuk-chacarita-juniors-1967",
       "alfredo-melchor-gil-chacarita-juniors-1967",
-      "ramon-dieguez-chacarita-juniors-1967",
       "jose-silvio-guzman-chacarita-juniors-1967",
       "carlos-maria-garcia-cambon-chacarita-juniors-1967",
       "carlos-alberto-otano-chacarita-juniors-1967",
       "luis-roberto-ghelfi-chacarita-juniors-1967",
       "horacio-ricardo-neumann-chacarita-juniors-1967",
       "ernesto-raul-alonso-chacarita-juniors-1967",
-      "ricardo-francisco-codina-chacarita-juniors-1967",
       "telmo-francisco-paredes-chacarita-juniors-1967",
       "jorge-pedro-cevallos-chacarita-juniors-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6263000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-10, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 40 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6263000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-03-05 to 1967-04-10, unverified); the president stays generated.",
     "positions": {
       "jorge-ubaldo-traverso-chacarita-juniors-1967": {
         "position": "goalkeeper",
@@ -6737,7 +5905,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "ricardo-codina-chacarita-juniors-1967": {
+      "ricardo-francisco-codina-chacarita-juniors-1967": {
         "position": "centre-forward",
         "source": "placeholder"
       },
@@ -6753,44 +5921,36 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "ramon-dieguez-chacarita-juniors-1967": {
+      "jose-silvio-guzman-chacarita-juniors-1967": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "jose-silvio-guzman-chacarita-juniors-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "carlos-maria-garcia-cambon-chacarita-juniors-1967": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "carlos-alberto-otano-chacarita-juniors-1967": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "luis-roberto-ghelfi-chacarita-juniors-1967": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "horacio-ricardo-neumann-chacarita-juniors-1967": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "ernesto-raul-alonso-chacarita-juniors-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ricardo-francisco-codina-chacarita-juniors-1967": {
-        "position": "full-back",
+        "position": "half-back",
         "source": "placeholder"
       },
       "telmo-francisco-paredes-chacarita-juniors-1967": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "jorge-pedro-cevallos-chacarita-juniors-1967": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -6885,11 +6045,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "ricardo-codina-chacarita-juniors-1967": {
-        "R": 0.573,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "angel-alberto-marcos-chacarita-juniors-1967": {
         "R": 0.637,
         "roles": [],
@@ -6902,11 +6057,6 @@
       },
       "alfredo-melchor-gil-chacarita-juniors-1967": {
         "R": 0.537,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ramon-dieguez-chacarita-juniors-1967": {
-        "R": 0.625,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6989,7 +6139,7 @@
       "carlos-alberto-nadal-club-atletico-tigre-1967",
       "jorge-pachame-1944"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 2372000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1968-05-12, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 2372000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1968-05-12, unverified); the president stays generated.",
     "positions": {
       "pedro-cambareri-club-atletico-tigre-1967": {
         "position": "goalkeeper",
@@ -7207,7 +6357,7 @@
       "luis-alberto-fernandez-club-atletico-los-andes-1967",
       "jose-cattaneo-1946"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11490000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1967-12-23, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 11490000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1967-12-23, unverified); the president stays generated.",
     "positions": {
       "ciro-luis-rodolfo-barbosa-club-atletico-los-andes-1967": {
         "position": "goalkeeper",
@@ -9169,7 +8319,7 @@
       "americo-argentino-gomez-club-atletico-defensores-de-belgrano-1967",
       "alfredo-ricardo-anhielo-club-atletico-defensores-de-belgrano-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6649800 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1967-12-16, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6649800 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1967-12-16, unverified); the president stays generated.",
     "positions": {
       "alberto-pedro-angel-della-cella-club-atletico-defensores-de-belgrano-1967": {
         "position": "goalkeeper",
@@ -9387,7 +8537,7 @@
       "juan-carlos-mainente-club-almagro-1967",
       "faustino-bianchi-1945"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6094300 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1967-12-23, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 18 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 6094300 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-08-13 to 1967-12-23, unverified); the president stays generated.",
     "positions": {
       "hector-osvaldo-tedeschi-club-almagro-1967": {
         "position": "goalkeeper",
@@ -20076,7 +19226,7 @@
       "mario-roberto-carballo-racing-cordoba-1965-1967",
       "alberto-molina-racing-cordoba-1965-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 770000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 770000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "juan-roger-jover-racing-cordoba-1965-1967": {
         "position": "goalkeeper",
@@ -21449,7 +20599,7 @@
       "segundo-a-carrizo-sportivo-guzman-1965-1967",
       "miguel-garcia-sportivo-guzman-1965-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 839000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 839000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "r-h-guzman-sportivo-guzman-1965-1967": {
         "position": "goalkeeper",
@@ -21905,7 +21055,7 @@
       "rady-lezcano-club-atletico-olimpo-1967",
       "ruben-alberto-flores-club-atletico-olimpo-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 855000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-09-17, unverified); the president stays generated.",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 0 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 855000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-09-17, unverified); the president stays generated.",
     "positions": {
       "hector-sanchez-club-atletico-olimpo-1967": {
         "position": "goalkeeper",
@@ -23875,20 +23025,18 @@
       "osvaldo-jose-lamelza-club-atletico-san-martin-mendoza-1967",
       "salvador-noguera-club-atletico-san-martin-mendoza-1967",
       "ruben-angel-ambroggi-club-atletico-san-martin-mendoza-1967",
-      "juan-peralta-club-atletico-san-martin-mendoza-1967",
+      "juan-humberto-peralta-club-atletico-san-martin-mendoza-1967",
       "eduardo-maryllack-club-atletico-san-martin-mendoza-1967",
       "mario-carmelo-herrera-club-atletico-san-martin-mendoza-1967",
       "benito-emilio-valencia-club-atletico-san-martin-mendoza-1967",
       "luis-gabriel-marquez-club-atletico-san-martin-mendoza-1967",
-      "juan-humberto-peralta-club-atletico-san-martin-mendoza-1967",
       "roberto-jose-lorca-club-atletico-san-martin-mendoza-1967",
       "americo-nestor-molina-club-atletico-san-martin-mendoza-1967",
       "luis-angel-vizzo-club-atletico-san-martin-mendoza-1967",
       "alberto-ricardo-perez-suarez-club-atletico-san-martin-mendoza-1967",
       "juan-manuel-chacon-club-atletico-san-martin-mendoza-1967",
       "sergio-abel-vazquez-club-atletico-san-martin-mendoza-1967",
-      "antonio-suarez-club-atletico-san-martin-mendoza-1967",
-      "osvaldo-lamelza-club-atletico-san-martin-mendoza-1967"
+      "antonio-suarez-club-atletico-san-martin-mendoza-1967"
     ],
     "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-12-17, unverified); the president stays generated.",
     "ground": "club-atletico-san-martin-mendoza-ground",
@@ -23944,7 +23092,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "juan-peralta-club-atletico-san-martin-mendoza-1967": {
+      "juan-humberto-peralta-club-atletico-san-martin-mendoza-1967": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -23964,40 +23112,32 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "juan-humberto-peralta-club-atletico-san-martin-mendoza-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "roberto-jose-lorca-club-atletico-san-martin-mendoza-1967": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "americo-nestor-molina-club-atletico-san-martin-mendoza-1967": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "luis-angel-vizzo-club-atletico-san-martin-mendoza-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "alberto-ricardo-perez-suarez-club-atletico-san-martin-mendoza-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-manuel-chacon-club-atletico-san-martin-mendoza-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "sergio-abel-vazquez-club-atletico-san-martin-mendoza-1967": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "antonio-suarez-club-atletico-san-martin-mendoza-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "osvaldo-lamelza-club-atletico-san-martin-mendoza-1967": {
+      "alberto-ricardo-perez-suarez-club-atletico-san-martin-mendoza-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-manuel-chacon-club-atletico-san-martin-mendoza-1967": {
         "position": "half-back",
+        "source": "placeholder"
+      },
+      "sergio-abel-vazquez-club-atletico-san-martin-mendoza-1967": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "antonio-suarez-club-atletico-san-martin-mendoza-1967": {
+        "position": "goalkeeper",
         "source": "placeholder"
       }
     }
@@ -24026,7 +23166,7 @@
       "jorge-asencio-1945",
       "nestor-godoy-1945"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 861000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 861000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "hector-righi-1943": {
         "position": "goalkeeper",
@@ -24244,7 +23384,7 @@
       "marcos-gerardi-1943",
       "roberto-bustos-1940"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 803000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 803000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "osvaldo-sarnari-1941": {
         "position": "goalkeeper",
@@ -24462,7 +23602,7 @@
       "mario-gutierrez-1939",
       "pascual-suarez-1940"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 727000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 727000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "mario-telch-1941": {
         "position": "goalkeeper",
@@ -24680,7 +23820,7 @@
       "mario-luna-1942",
       "alfredo-peralta-1945"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 742000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 742000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "carlos-pastoriza-1947": {
         "position": "goalkeeper",
@@ -24898,7 +24038,7 @@
       "jose-ayala-1946",
       "hector-perfumo-1946"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 790000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 790000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "raul-chabay-1945": {
         "position": "goalkeeper",
@@ -25116,7 +24256,7 @@
       "rolando-carone-1946",
       "horacio-suarez-1945"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 817000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 817000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "nestor-vidal-1939": {
         "position": "goalkeeper",
@@ -25334,7 +24474,7 @@
       "hector-doval-1946",
       "carlos-lorenzatto-1940"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 740000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG65-04: balance 740000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ernesto-carrasco-1944": {
         "position": "goalkeeper",
@@ -25547,16 +24687,12 @@
       "jose-patricio-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967",
       "carlos-a-taboada-club-atletico-central-cordoba-santiago-del-estero-1967",
       "marcelo-aranda-club-atletico-central-cordoba-santiago-del-estero-1967",
-      "alfredo-mackeprang-club-atletico-central-cordoba-santiago-del-estero-1967",
       "roger-rene-galvan-club-atletico-central-cordoba-santiago-del-estero-1967",
       "rene-roberto-taboada-club-atletico-central-cordoba-santiago-del-estero-1967",
       "miguel-veliz-club-atletico-central-cordoba-santiago-del-estero-1967",
       "samuel-osvaldo-vizgarra-club-atletico-central-cordoba-santiago-del-estero-1967",
       "roland-d-trejo-club-atletico-central-cordoba-santiago-del-estero-1967",
-      "victor-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967",
       "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967",
-      "jose-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967",
-      "carlos-perez-club-atletico-central-cordoba-santiago-del-estero-1967",
       "jose-elias-trejo-club-atletico-central-cordoba-santiago-del-estero-1967"
     ],
     "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-12-17, unverified); the president stays generated.",
@@ -25632,48 +24768,32 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "alfredo-mackeprang-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "roger-rene-galvan-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "rene-roberto-taboada-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "miguel-veliz-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "samuel-osvaldo-vizgarra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roland-d-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "victor-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "jose-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967": {
+      "samuel-osvaldo-vizgarra-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "roland-d-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "carlos-perez-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "right-wing",
+      "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "left-wing",
         "source": "placeholder"
       },
       "jose-elias-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "inside-right",
+        "position": "goalkeeper",
         "source": "placeholder"
       }
     },
@@ -25703,15 +24823,8 @@
       "ausberto-gonzalez-chaco-for-ever-1967",
       "pedro-olivera-chaco-for-ever-1967",
       "alberto-silva-chaco-for-ever-1967",
-      "ramon-villanueva-chaco-for-ever-1967",
-      "roberto-cassiet-chaco-for-ever-1967",
-      "julio-silgueiro-chaco-for-ever-1967",
-      "leonardo-rotger-chaco-for-ever-1967",
-      "hector-villagra-chaco-for-ever-1967",
       "a-rosales-chaco-for-ever-1967",
       "ricardo-hector-roca-chaco-for-ever-1967",
-      "ricardo-roca-chaco-for-ever-1967",
-      "antonio-lopez-chaco-for-ever-1967",
       "juan-carlos-ebel-chaco-for-ever-1967"
     ],
     "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching); line-ups printed with fewer than 11 starters (page, count): [(69, 10)]. ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-11-05, unverified); the president stays generated.",
@@ -25807,44 +24920,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "ramon-villanueva-chaco-for-ever-1967": {
+      "a-rosales-chaco-for-ever-1967": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "roberto-cassiet-chaco-for-ever-1967": {
+      "ricardo-hector-roca-chaco-for-ever-1967": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "julio-silgueiro-chaco-for-ever-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "leonardo-rotger-chaco-for-ever-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "hector-villagra-chaco-for-ever-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "a-rosales-chaco-for-ever-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "ricardo-hector-roca-chaco-for-ever-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ricardo-roca-chaco-for-ever-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "antonio-lopez-chaco-for-ever-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "juan-carlos-ebel-chaco-for-ever-1967": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -25867,19 +24952,12 @@
       "ruben-alberto-lucangioli-san-lorenzo-mar-del-plata-1965-1967",
       "mario-bernabe-castro-san-lorenzo-mar-del-plata-1965-1967",
       "domingo-rodriguez-san-lorenzo-mar-del-plata-1965-1967",
-      "modesto-obdulio-benitez-san-lorenzo-mar-del-plata-1965-1967",
       "nestor-ramon-lauge-san-lorenzo-mar-del-plata-1965-1967",
       "luis-pintos-san-lorenzo-mar-del-plata-1965-1967",
       "abel-alberto-pacheco-san-lorenzo-mar-del-plata-1965-1967",
       "miguel-angel-lhomy-san-lorenzo-mar-del-plata-1965-1967",
       "jorge-bautista-pereyra-san-lorenzo-mar-del-plata-1965-1967",
       "juan-carlos-ciancio-san-lorenzo-mar-del-plata-1965-1967",
-      "manuel-tome-san-lorenzo-mar-del-plata-1965-1967",
-      "ludovico-avio-san-lorenzo-mar-del-plata-1965-1967",
-      "nestor-lauge-san-lorenzo-mar-del-plata-1965-1967",
-      "ruben-lucangioli-san-lorenzo-mar-del-plata-1965-1967",
-      "angel-nardiello-san-lorenzo-mar-del-plata-1965-1967",
-      "modesto-benitez-san-lorenzo-mar-del-plata-1965-1967",
       "hugo-berasueta-san-lorenzo-mar-del-plata-1965-1967"
     ],
     "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1968-12-01, unverified); the president stays generated.",
@@ -25947,56 +25025,28 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "modesto-obdulio-benitez-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "nestor-ramon-lauge-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "luis-pintos-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "abel-alberto-pacheco-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "miguel-angel-lhomy-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "jorge-bautista-pereyra-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "juan-carlos-ciancio-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "manuel-tome-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "ludovico-avio-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "nestor-lauge-san-lorenzo-mar-del-plata-1965-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "ruben-lucangioli-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "angel-nardiello-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "modesto-benitez-san-lorenzo-mar-del-plata-1965-1967": {
-        "position": "inside-right",
+      "juan-carlos-ciancio-san-lorenzo-mar-del-plata-1965-1967": {
+        "position": "inside-left",
         "source": "placeholder"
       },
       "hugo-berasueta-san-lorenzo-mar-del-plata-1965-1967": {

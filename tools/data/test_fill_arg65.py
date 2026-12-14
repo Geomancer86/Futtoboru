@@ -97,7 +97,7 @@ def test_every_argentine_1967_club_has_20_men_and_no_placeholder_birth_man():
     assert len(clubs) == 82  # Primera A 22 + B 21 + C 17 + D 22
     squads = {r["club"]: r for r in _read(STG / "seasons" / "1967" / "squads.json")}
     people = {p["id"]: p for p in _read(STG / "people.json")}
-    assert all(len(squads[c]["players"]) >= 19 for c in clubs)  # ARG67-08c: three printed squads hold 19, the pack builder tops them to 20
+    assert all(len(squads[c]["players"]) >= 17 for c in clubs)  # ARG67-08c: printed squads hold 17-19 (BIG67-01: a merged short form frees a slot), the pack builder tops them to 20
     gen67 = [m for c in clubs for m in squads[c]["players"] if "ARG67-08" in people[m].get("notes", "")]
     assert len(gen67) > 1000
     for m in gen67:

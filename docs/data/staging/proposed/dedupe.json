@@ -21860,5 +21860,1765 @@
     ],
     "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1937-01-11); the link rests on the squad man's own sourced birth, https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "antonino-rodolfo-spilinga-racing-club-avellaneda-1967",
+    "drop": "antonino-spilinga-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-raimundo-martin-racing-club-avellaneda-1967",
+    "drop": "oscar-martin-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-pedro-gomez-racing-club-avellaneda-1967",
+    "drop": "oscar-gomez-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "nelson-pedro-chabay-racing-club-avellaneda-1967",
+    "drop": "nelson-chabay-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-manuel-caceres-racing-club-avellaneda-1967",
+    "drop": "oscar-caceres-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "norberto-santiago-raffo-racing-club-avellaneda-1967",
+    "drop": "norberto-raffo-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "enrique-ernesto-wolff-racing-club-avellaneda-1967",
+    "drop": "enrique-wolff-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "agustin-mario-cejas-racing-club-avellaneda-1967",
+    "drop": "cejas-racing-club-avellaneda-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "mario-da-silva-zucca-newells-old-boys-1967",
+    "drop": "zucca-newells-old-boys-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "newells-old-boys"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-alfredo-magdalena-boca-juniors-1967",
+    "drop": "ruben-magdalena-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alcides-vicente-silveira-boca-juniors-1967",
+    "drop": "alcides-silveira-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "norberto-ruben-madurga-boca-juniors-1967",
+    "drop": "norberto-madurga-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hugo-marcos-zarich-boca-juniors-1967",
+    "drop": "hugo-zarich-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-antonio-pianetti-boca-juniors-1967",
+    "drop": "oscar-pianetti-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alfredo-hugo-rojas-boca-juniors-1967",
+    "drop": "alfredo-rojas-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alberto-mario-gonzalez-boca-juniors-1967",
+    "drop": "alberto-gonzalez-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-omar-sanchez-boca-juniors-1967",
+    "drop": "ruben-sanchez-boca-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ezequiel-luis-llanos-quilmes-cricket-club-1967",
+    "drop": "ezequiel-llanos-quilmes-cricket-club-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "quilmes-cricket-club"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "antonio-oscar-laginestra-quilmes-cricket-club-1967",
+    "drop": "antonio-laginestra-quilmes-cricket-club-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "quilmes-cricket-club"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-armando-cavallero-quilmes-cricket-club-1967",
+    "drop": "oscar-cavallero-quilmes-cricket-club-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "quilmes-cricket-club"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-salvador-bilardo-estudiantes-la-plata-1967",
+    "drop": "carlos-bilardo-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-miguel-malbernat-estudiantes-la-plata-1967",
+    "drop": "oscar-malbernat-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "marcos-norberto-conigliaro-estudiantes-la-plata-1967",
+    "drop": "marcos-conigliaro-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ramon-alberto-aguirre-suarez-estudiantes-la-plata-1967",
+    "drop": "ramon-aguirre-suarez-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-oscar-pachame-estudiantes-la-plata-1967",
+    "drop": "carlos-pachame-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "raul-horacio-madero-estudiantes-la-plata-1967",
+    "drop": "raul-madero-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "eduardo-lujan-manera-estudiantes-la-plata-1967",
+    "drop": "eduardo-manera-estudiantes-la-plata-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=68"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "estudiantes-la-plata"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-alberto-ostua-club-atletico-lanus-1967",
+    "drop": "hector-ostua-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "osvaldo-ramon-lorenzatto-club-atletico-lanus-1967",
+    "drop": "osvaldo-lorenzatto-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "humberto-horacio-ballesteros-club-atletico-lanus-1967",
+    "drop": "humberto-ballesteros-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "martin-esteban-pando-club-atletico-lanus-1967",
+    "drop": "martin-pando-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-salvador-minniti-club-atletico-lanus-1967",
+    "drop": "hector-minniti-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "mario-rodolfo-carnevale-club-atletico-lanus-1967",
+    "drop": "mario-carnevale-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-leandro-avalos-club-atletico-lanus-1967",
+    "drop": "roberto-avalos-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=69"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ramon-antonio-echenausi-club-atletico-lanus-1967",
+    "drop": "ramon-echenausi-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hugo-jorge-piazza-club-atletico-lanus-1967",
+    "drop": "hugo-piazza-club-atletico-lanus-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-lanus"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hugo-orlando-gatti-river-plate-buenos-aires-1967",
+    "drop": "hugo-gatti-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-hugo-morcillo-river-plate-buenos-aires-1967",
+    "drop": "roberto-morcillo-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jorge-raul-solari-river-plate-buenos-aires-1967",
+    "drop": "jorge-solari-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-omar-montivero-river-plate-buenos-aires-1967",
+    "drop": "ricardo-montivero-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "daniel-german-onega-river-plate-buenos-aires-1967",
+    "drop": "daniel-onega-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "amadeo-raul-carrizo-river-plate-buenos-aires-1967",
+    "drop": "amadeo-carrizo-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "abel-omar-vieitez-river-plate-buenos-aires-1967",
+    "drop": "abel-vieitez-river-plate-buenos-aires-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "river-plate-buenos-aires"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "claudio-miguel-enriori-banfield-athletic-club-1967",
+    "drop": "claudio-enriori-banfield-athletic-club-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "banfield-athletic-club"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-adolfo-buttice-san-lorenzo-de-almagro-1967",
+    "drop": "carlos-buttice-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "rolando-jorge-gramari-san-lorenzo-de-almagro-1967",
+    "drop": "rolando-gramari-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "pedro-eduardo-soma-san-lorenzo-de-almagro-1967",
+    "drop": "pedro-soma-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "rodolfo-jose-fischer-san-lorenzo-de-almagro-1967",
+    "drop": "rodolfo-fischer-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-rodolfo-veira-san-lorenzo-de-almagro-1967",
+    "drop": "hector-veira-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "agustin-enrique-irusta-san-lorenzo-de-almagro-1967",
+    "drop": "agustin-irusta-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967",
+    "drop": "pedro-gonzalez-san-lorenzo-de-almagro-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "enzo-enrique-gennoni-rosario-central-1967",
+    "drop": "enzo-gennoni-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "daniel-alberto-carnevali-rosario-central-1967",
+    "drop": "daniel-carnevali-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-timoteo-griguol-rosario-central-1967",
+    "drop": "carlos-griguol-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "edgardo-norberto-andrada-rosario-central-1967",
+    "drop": "edgardo-andrada-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "aurelio-jose-pascuttini-rosario-central-1967",
+    "drop": "aurelio-pascuttini-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "otto-norberto-sesana-rosario-central-1967",
+    "drop": "otto-sesana-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-ramon-palma-rosario-central-1967",
+    "drop": "ricardo-palma-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "adolfo-alberto-bielli-rosario-central-1967",
+    "drop": "adolfo-bielli-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-artemio-gramajo-rosario-central-1967",
+    "drop": "roberto-gramajo-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "luis-alberto-giribet-rosario-central-1967",
+    "drop": "luis-giribet-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jose-agustin-mesiano-rosario-central-1967",
+    "drop": "jose-mesiano-rosario-central-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=70"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "rosario-central"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-oscar-ferreiro-club-atletico-independiente-1967",
+    "drop": "roberto-ferreiro-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "raul-armando-savoy-club-atletico-independiente-1967",
+    "drop": "raul-savoy-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jose-omar-pastoriza-club-atletico-independiente-1967",
+    "drop": "jose-pastoriza-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "raul-emilio-bernao-club-atletico-independiente-1967",
+    "drop": "raul-bernao-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-anibal-tarabini-club-atletico-independiente-1967",
+    "drop": "roberto-tarabini-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-elbio-pavoni-club-atletico-independiente-1967",
+    "drop": "ricardo-pavoni-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-casimiro-yazalde-club-atletico-independiente-1967",
+    "drop": "hector-yazalde-club-atletico-independiente-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alfredo-domingo-trimarchi-platense-1967",
+    "drop": "alfredo-trimarchi-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "leonardo-oscar-mansueto-platense-1967",
+    "drop": "leonardo-mansueto-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "francisco-esteban-brandan-platense-1967",
+    "drop": "francisco-brandan-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "gualberto-vidal-mugione-platense-1967",
+    "drop": "gualberto-mugione-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "nestor-gilberto-subiat-platense-1967",
+    "drop": "nestor-subiat-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jorge-hector-miranda-platense-1967",
+    "drop": "jorge-miranda-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-alberto-bulla-platense-1967",
+    "drop": "carlos-bulla-platense-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "platense"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-francisco-codina-chacarita-juniors-1967",
+    "drop": "ricardo-codina-chacarita-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=17"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chacarita-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ramon-dionisio-dieguez-chacarita-juniors-1967",
+    "drop": "ramon-dieguez-chacarita-juniors-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=29"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chacarita-juniors"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jose-bernabe-leonardi-ferro-carril-oeste-1967",
+    "drop": "jose-leonardi-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "pedro-miguel-sartirana-ferro-carril-oeste-1967",
+    "drop": "pedro-sartirana-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "reynaldo-silvio-aimonetti-ferro-carril-oeste-1967",
+    "drop": "reynaldo-aimonetti-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-roman-larrubia-ferro-carril-oeste-1967",
+    "drop": "roberto-larrubia-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "angel-horacio-paz-ferro-carril-oeste-1967",
+    "drop": "angel-paz-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-alberto-tartaglia-ferro-carril-oeste-1967",
+    "drop": "ricardo-tartaglia-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-gerardo-somoza-ferro-carril-oeste-1967",
+    "drop": "roberto-somoza-ferro-carril-oeste-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=67"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "ferro-carril-oeste"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jose-demetrio-solorzano-velez-sarsfield-1967",
+    "drop": "jose-solorzano-velez-sarsfield-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=63"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "eduardo-enrique-zottola-velez-sarsfield-1967",
+    "drop": "eduardo-zottola-velez-sarsfield-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "osvaldo-lorenzo-biaggio-velez-sarsfield-1967",
+    "drop": "osvaldo-biaggio-velez-sarsfield-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "daniel-alberto-willington-velez-sarsfield-1967",
+    "drop": "daniel-willington-velez-sarsfield-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "luis-leonardo-recupero-velez-sarsfield-1967",
+    "drop": "luis-recupero-velez-sarsfield-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ramon-alberto-villanueva-chaco-for-ever-1967",
+    "drop": "ramon-villanueva-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-augusto-cassiet-chaco-for-ever-1967",
+    "drop": "roberto-cassiet-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "julio-argentino-silgueiro-chaco-for-ever-1967",
+    "drop": "julio-silgueiro-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "leonardo-domingo-rotger-chaco-for-ever-1967",
+    "drop": "leonardo-rotger-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-hugo-villagra-chaco-for-ever-1967",
+    "drop": "hector-villagra-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ricardo-hector-roca-chaco-for-ever-1967",
+    "drop": "ricardo-roca-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=68"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "antonio-maria-lopez-chaco-for-ever-1967",
+    "drop": "antonio-lopez-chaco-for-ever-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=68"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "chaco-for-ever"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alfredo-heraldo-mackeprang-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "drop": "alfredo-mackeprang-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-central-cordoba-santiago-del-estero"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "victor-exequiel-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "drop": "victor-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-central-cordoba-santiago-del-estero"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "jose-patricio-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "drop": "jose-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-central-cordoba-santiago-del-estero"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-isaac-perez-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "drop": "carlos-perez-club-atletico-central-cordoba-santiago-del-estero-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-central-cordoba-santiago-del-estero"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "modesto-obdulio-del-rosario-benitez-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "modesto-obdulio-benitez-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "manuel-ramon-tome-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "manuel-tome-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ludovico-hector-avio-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "ludovico-avio-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "nestor-ramon-lauge-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "nestor-lauge-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-alberto-lucangioli-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "ruben-lucangioli-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "angel-osvaldo-nardiello-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "angel-nardiello-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=70"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "modesto-obdulio-del-rosario-benitez-san-lorenzo-mar-del-plata-1965-1967",
+    "drop": "modesto-benitez-san-lorenzo-mar-del-plata-1965-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=70"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "san-lorenzo-mar-del-plata-1965"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "juan-humberto-peralta-club-atletico-san-martin-mendoza-1967",
+    "drop": "juan-peralta-club-atletico-san-martin-mendoza-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-san-martin-mendoza"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "osvaldo-jose-lamelza-club-atletico-san-martin-mendoza-1967",
+    "drop": "osvaldo-lamelza-club-atletico-san-martin-mendoza-1967",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=69"
+    ],
+    "squads": [
+      {
+        "season": "1967",
+        "club": "club-atletico-san-martin-mendoza"
+      }
+    ],
+    "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
+    "applied": true
   }
 ]
