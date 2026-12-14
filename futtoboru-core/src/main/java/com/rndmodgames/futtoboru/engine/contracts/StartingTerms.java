@@ -143,7 +143,8 @@ public final class StartingTerms {
         if (top != null && ContractTerms.wageBill(club, false).compareTo(means) <= 0) {
             capPounds = capPounds.max(top);
         }
-        return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band : band.cappedAt(capPounds);
+        return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band
+                : band.scaledTo(capPounds, ContractBand.ofShillings(minWageShillings(club))); // BIG67-03: the spread stays
     }
 
     /**

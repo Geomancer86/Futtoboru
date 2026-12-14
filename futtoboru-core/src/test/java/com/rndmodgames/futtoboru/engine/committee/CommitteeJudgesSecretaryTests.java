@@ -90,6 +90,8 @@ class CommitteeJudgesSecretaryTests extends BaseTest {
         ClubCommittee c = mine.getCommittee();
         assertEquals(owner.getId(), c.getSecretaryId(), "the committee judges the player");
         c.setConfidence(12);
+        c.addMovers(java.util.List.of(new com.rndmodgames.futtoboru.data.CommitteeMover(game.getGameDate(),
+                com.rndmodgames.futtoboru.data.CommitteeMover.DEFEAT, false, 3, null))); // BIG67-07: a warning names its cause
         passDays(7);
         assertEquals(1, c.getWarnings());
         assertEquals(1, letters(CommitteeManager.MSG_WARNING).size(), "warned");

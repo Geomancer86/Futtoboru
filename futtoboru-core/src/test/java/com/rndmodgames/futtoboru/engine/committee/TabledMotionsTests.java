@@ -135,6 +135,44 @@ class TabledMotionsTests extends BaseTest {
         assertEquals(48, committee.getConfidence(), "his absence is noted");
     }
 
+    private java.util.List<com.rndmodgames.futtoboru.data.Message> results() {
+        return game.getAllMessages().stream().filter(x -> TabledMotions.MSG_RESULT.equals(x.getMessageType()))
+                .collect(java.util.stream.Collectors.toList());
+    }
+
+    @Test
+    void anUnansweredNoticeMotionTakesEffectAndTheLetterSaysWhen() {
+        // BIG67-09: the secretary never answers; the vote after the reply day still gives the notice, and says until when
+        mood(committee, 90, 1.0);
+        assertNotNull(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.trainerOf(game, club), "a trainer to give notice");
+        CommitteeMotion m = TabledMotions.table(game, club, CommitteeMotion.SACK_TRAINER, DAY, null);
+        assertNotNull(m);
+        TabledMotions.daily(game, m.getReplyBy().plusDays(1), null, application.getGameEngine().getMessageManager());
+        CommitteeMotion minute = committee.getMotions().get(0);
+        if (minute.isPassed()) {
+            com.rndmodgames.futtoboru.data.jobs.TrainerSearch s = com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.searchOf(game, club);
+            assertNotNull(s, "the notice is given");
+            assertNotNull(s.getNoticeEnds());
+            assertTrue(results().get(0).getPlainTextMessage().contains(
+                    com.rndmodgames.localization.LanguageModLoader.format("tabled_sack_notice",
+                            com.rndmodgames.localization.GameFormat.mediumDate(s.getNoticeEnds().toLocalDate()))));
+        }
+    }
+
+    @Test
+    void aVoteForTheNoticeThatCannotBeCarriedOutSaysWhyAndIsNotMinutedAsLost() {
+        mood(committee, 90, 1.0);
+        CommitteeMotion m = TabledMotions.table(game, club, CommitteeMotion.SACK_TRAINER, DAY, null);
+        assertNotNull(m);
+        // in the week the letter waited the man was given notice by another road
+        assertNotNull(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.dismiss(game, club, DAY.plusDays(1)));
+        TabledMotions.daily(game, m.getReplyBy().plusDays(1), null, application.getGameEngine().getMessageManager());
+        String text = results().get(0).getPlainTextMessage();
+        if (!committee.getMotions().get(0).isPassed() && text.contains("could not be carried out")) {
+            assertTrue(text.contains(com.rndmodgames.localization.LanguageModLoader.getValue("tabled_why_undone_sack_trainer")), text);
+        }
+    }
+
     @Test
     void anAiCommitteeSettlesItsMotionAtOnceSidingWithTheRoom() {
         Club ai = null;

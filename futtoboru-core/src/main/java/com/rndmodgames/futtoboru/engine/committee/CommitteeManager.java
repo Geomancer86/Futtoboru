@@ -936,6 +936,32 @@ public final class CommitteeManager {
         return 1.25 - 0.5 * patience / c.getMembers().size();
     }
 
+    /** BIG67-07: how far back a warning looks for what is displeasing the committee. */
+    static final int WARNING_CAUSES_DAYS = 35;
+
+    /**
+     * BIG67-07: the displeasing things of the last weeks, heaviest first, in words ("the defeat, a match, the League place"),
+     * or "" when nothing weighed against the secretary lately (then no warning goes out).
+     */
+    static String warningCauses(ClubCommittee c, LocalDateTime today) {
+        Map<String, Integer> weights = new java.util.LinkedHashMap<>();
+        Map<String, CommitteeMover> first = new java.util.LinkedHashMap<>();
+        for (CommitteeMover m : c.getMovers()) {
+            if (m == null || m.isUp() || m.getWeek() == null || m.getWeek().isBefore(today.minusDays(WARNING_CAUSES_DAYS))) {
+                continue;
+            }
+            weights.merge(m.getCause(), m.getWeight(), Integer::sum);
+            first.putIfAbsent(m.getCause(), m);
+        }
+        List<String> causes = new ArrayList<>();
+        weights.entrySet().stream().sorted((a, b) -> Integer.compare(b.getValue(), a.getValue())).limit(3).forEach(e -> {
+            CommitteeMover m = first.get(e.getKey());
+            causes.add(LanguageModLoader.format(com.rndmodgames.futtoboru.tables.club.CommitteeReadout.moverKey(m),
+                    m.args(LanguageModLoader.getValue("committee_why_a_match"))));
+        });
+        return String.join(", ", causes);
+    }
+
     /** Praise, warnings and dismissal after the week's confidence. */
     static void judge(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
             ClubStaffManager staff, MessageManager messages) {
@@ -962,9 +988,18 @@ public final class CommitteeManager {
             return;
         }
         if (warnings == 0 && confidence < WARNING_BELOW) {
+            String because = warningCauses(c, today);
+            if (because.isEmpty()) {
+                return; // BIG67-07: a mood with nothing recent behind it is no ground for a warning
+            }
             c.setWarnings(1);
             c.setLastWarning(today);
-            letterIf(ours, messages, game, club, c, MSG_WARNING, today, "msg_committee_warning_title", "msg_committee_warning_text", name);
+            if (ours && messages != null) {
+                Message letter = letter(game, club, c, MSG_WARNING, today, "msg_committee_warning_title",
+                        "msg_committee_warning_text", name);
+                LetterTokens.append(letter, "\n\n" + LanguageModLoader.format("msg_committee_warning_because", because));
+                messages.deliverMessage(letter);
+            }
             return;
         }
         if (warnings > 0 && confidence >= RELIEVED_AT) {
@@ -1286,8 +1321,11 @@ public final class CommitteeManager {
         } else if (c.getLeagueSize() != null && c.getTargetPosition() >= c.getLeagueSize()) {
             lines.add(LanguageModLoader.getValue("committee_exp_league_any"));
         } else {
-            lines.add(LanguageModLoader.format("committee_exp_league", c.getTargetPosition(),
-                    league != null ? league.getName() : ""));
+            // BIG67-02: the aim of a division in sections is judged in the club's own zone: say so
+            boolean zoned = league != null && club != null && game != null
+                    && com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, game.getGameDate()) != null;
+            lines.add(LanguageModLoader.format(zoned ? "committee_exp_league_zone" : "committee_exp_league",
+                    c.getTargetPosition(), league != null ? league.getName() : ""));
         }
         lines.add(LanguageModLoader.format(c.isKeepBalancePositive() ? "committee_exp_balance_positive"
                 : "committee_exp_balance_debt", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, shownBalance)));
