@@ -99,6 +99,11 @@ public class AuthorityScreenTable extends VisTable {
         return LanguageModLoader.getValue(key);
     }
 
+    /** FIX-FH-ENG: a key that may be absent (the open-era text, a body with no own words): the key itself when it is */
+    private static String probe(String key) {
+        return LanguageModLoader.hasValue(key) ? LanguageModLoader.getValue(key) : key;
+    }
+
     private static float pad() {
         return UiTheme.space("sm");
     }
@@ -290,13 +295,13 @@ public class AuthorityScreenTable extends VisTable {
                 return data.nameOn(body, today); // FIX-ARGREV-02: the name of the day (the AAFL is the AFA from 1934)
             }
             // once its authority's amateur rule has lapsed, the body's open-era role text (when it has one)
-            String open = text(prefix + body + ROLE_OPEN);
+            String open = probe(prefix + body + ROLE_OPEN);
             if (ROLE_KEY.equals(prefix) && dated.authority() != null && !open.equals(prefix + body + ROLE_OPEN)
                     && !com.rndmodgames.futtoboru.engine.era.Amateurism.strictBody(dated.authority(), today)) {
                 return open;
             }
         }
-        String value = text(prefix + body);
+        String value = probe(prefix + body);
         if (!value.equals(prefix + body)) {
             return value;
         }

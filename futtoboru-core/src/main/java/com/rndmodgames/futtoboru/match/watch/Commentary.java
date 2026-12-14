@@ -286,7 +286,7 @@ public final class Commentary {
     /** How many numbered variants of {@code base} the bundle holds. */
     private static int variants(String base) {
         int n = 0;
-        while (!LanguageModLoader.getValue(base + (n + 1)).equals(base + (n + 1))) {
+        while (LanguageModLoader.hasValue(base + (n + 1))) { // FIX-FH-ENG: a probe, not a read: logs no missing key
             n++;
         }
         return n;

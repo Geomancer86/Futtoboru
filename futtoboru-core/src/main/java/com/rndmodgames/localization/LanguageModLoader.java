@@ -393,6 +393,16 @@ public class LanguageModLoader {
 	    return "aeiouAEIOU".indexOf(c) >= 0;
 	}
 
+	/** FIX-FH-ENG: the keys {@link #getValue} could not find, with how many times, for scripts that read the log's gaps */
+	private static final java.util.Map<String, Integer> MISSING_SEEN = new java.util.concurrent.ConcurrentHashMap<>();
+
+	/** FIX-FH-ENG: the missing keys asked for since the last call (key -> times), then forgotten */
+	public static java.util.Map<String, Integer> drainMissingKeys() {
+	    java.util.Map<String, Integer> out = new java.util.TreeMap<>(MISSING_SEEN);
+	    MISSING_SEEN.clear();
+	    return out;
+	}
+
 	private static String getValueRaw(String key) {
 	    // GP-15 (D80): a country's own words: "<key>@<country id>" wins over "<key>" while a career of that country is on
 	    java.util.function.Supplier<String> source = countrySource;
@@ -433,6 +443,7 @@ public class LanguageModLoader {
 	    String value = lookup(key);
 	    if (value == null) {
 	        Log.info(Log.DATA_LOADING, "missing bundle key: " + key);
+	        MISSING_SEEN.merge(key, 1, Integer::sum);
 	        return key;
 	    }
 	    return value.replace("???", "");

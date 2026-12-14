@@ -1554,7 +1554,7 @@ public class NewCareerScreen implements Screen {
         String id = option.season() == null ? null : option.season().getDataId();
         if (id != null) {
             String key = SEASON_DESC_KEY + id;
-            String worded = LanguageModLoader.getValue(key);
+            String worded = LanguageModLoader.hasValue(key) ? LanguageModLoader.getValue(key) : null; // FIX-FH-ENG: a probe
             if (worded != null && !worded.isEmpty() && !worded.equals(key)) {
                 return worded + books(id);
             }

@@ -754,6 +754,9 @@ class FirstHourEngPart1ReviewDumpTest {
     private void end() {
         double seconds = (System.nanoTime() - stepStart) / 1e9;
         rows.add(new String[] { step, Integer.toString(clicks), String.format("%.1f", seconds) });
+        // FIX-FH-ENG: a "missing bundle key" info line is a finding too (text the player would see as a raw key)
+        com.rndmodgames.localization.LanguageModLoader.drainMissingKeys()
+                .forEach((k, n) -> finding("missing bundle key: " + k + " (" + n + "x)"));
         synchronized (errors) {
             for (String e : errors) {
                 finding("error logged: " + e);
