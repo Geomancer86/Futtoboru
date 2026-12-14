@@ -157,7 +157,7 @@ public class NationalDeskScreenTable extends VisTable {
         }
         for (CallUps.Fixture f : desk.fixtures()) {
             line(fixtures, LanguageModLoader.format("nat_desk_fixture", GameFormat.mediumDate(f.date()),
-                    CallUps.countryName(f.home()), CallUps.countryName(f.away()), competition(f.competition(), f.date())),
+                    CallUps.countryName(f.home()), CallUps.countryName(f.away()), listed(competition(f.competition(), f.date()))),
                     "text.primary");
         }
         LocalDate window = desk.windowBeforeFixtures(save, day); // NAT66C-06: the next open window, not only fixed matches
@@ -205,7 +205,7 @@ public class NationalDeskScreenTable extends VisTable {
         for (NationalRecord.Entry e : desk.results()) {
             line(results, LanguageModLoader.format("nat_desk_result", GameFormat.mediumDate(e.day()),
                     CallUps.countryName(e.home()), e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away()),
-                    competition(e.competition(), e.day())), "text.primary");
+                    listed(competition(e.competition(), e.day()))), "text.primary");
         }
         flow.with(results);
 
@@ -402,6 +402,11 @@ public class NationalDeskScreenTable extends VisTable {
         return c == null || c.isBlank() ? LanguageModLoader.getValue("nat_desk_friendly")
                 : AiWindows.KIND_FRIENDLY.equals(c) ? LanguageModLoader.getValue("nat_desk_friendly")
                         : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : NationalUx.competitionName(c, day);
+    }
+
+    /** NATARG-12: a competition in a list reads capitalised, as the sourced names do ("Friendly", not "friendly") */
+    public static String listed(String name) {
+        return name == null || name.isEmpty() ? name : Character.toUpperCase(name.charAt(0)) + name.substring(1);
     }
 
     private static String name(NationalDesk.Man m) {

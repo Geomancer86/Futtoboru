@@ -46,7 +46,14 @@ public final class CareerCurrency {
     /** @return the country of the career's club (also while the committee runs it), or null */
     public static Country country() {
         Club club = club();
-        return club == null ? null : club.getCountry();
+        if (club == null) { // NATARG-11: a desk-only national manager is paid in his side's money
+            SaveGame g = game;
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+            String side = g == null || db == null ? null : com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(g);
+            return side == null || !com.rndmodgames.futtoboru.engine.internationals.NationalJob.deskOnly(g) ? null
+                    : db.getCountryByDataId(side);
+        }
+        return club.getCountry();
     }
 
     /** ECO-06: the career's club (also while the committee runs it), whose books the desk shows; or null */
