@@ -511,6 +511,7 @@ public class LoadGameDialog extends VisDialog {
             return false; // PT1-13b: a second press while a save is loading
         }
         game.awaitAutosave();
+        com.rndmodgames.futtoboru.screens.ErrorChoices.loadStarted(save.getFile()); // POL-12a: a crash now is during this load
         if (stage == null) {
             return startLoaded(game, null, SaveLoadSystem.loadGame(save.getFile()));
         }

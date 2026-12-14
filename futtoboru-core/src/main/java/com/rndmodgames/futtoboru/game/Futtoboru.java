@@ -215,7 +215,7 @@ public class Futtoboru extends Game {
     }
 
     private void crashed(Throwable crash) {
-        setScreen(com.rndmodgames.futtoboru.screens.ErrorScreen.after(crash));
+        setScreen(com.rndmodgames.futtoboru.screens.ErrorScreen.after(crash, this));
     }
 
     /** @return the context a crash report states: build, seed, game date, current in-game screen */
@@ -643,6 +643,7 @@ public class Futtoboru extends Game {
             renderHeld(Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : 0f);
         } else {
             super.render();
+            com.rndmodgames.futtoboru.screens.ErrorChoices.frameSurvived();
         }
         drawFade();
     }
