@@ -163,7 +163,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
 | NAT-D-CSUR (D88: Chile/Peru/Paraguay windows 1965-72 from printed dates, managers 1965-89, posts/windows for the five new CONMEBOL sides) | BOOK3PRO | `b3/NAT-D-CSUR` | 2026-12-11 |
 | RB3-ENG66-75-GOALS (D91 research: Football League goals a game + home/draw/away shares 1966-67 to 1974-75) | BOOK3PRO | `b3/RB3-ENG66-75-GOALS` | 2026-12-14 |
-| POS-65 (D107 research: sourced positions for the 33 real 1967 Argentine squads and English First Division 1965-66) | BOOK3PRO | `b3/POS-65` | 2026-12-14 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
