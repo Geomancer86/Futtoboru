@@ -102,6 +102,13 @@ class NationalFullTournamentTest extends BaseTest {
         Tournament.Result done = Tournament.fromState(data, competition, state, seed);
         assertTrue(done.complete(), "every match played, his and the background's");
         assertNotNull(done.winner());
+        // NAT66B-08: the final's closing line names the champions or the beaten finalists, never "the next round"
+        Tournament.Fixture fin = done.schedule().stream().filter(x -> "final".equals(x.stage())).findFirst().orElseThrow();
+        CallUps.Fixture finalCall = new CallUps.Fixture(fin.id(), fin.date(), done.winner(), done.runnerUp(), fin.venue(),
+                fin.competition());
+        assertEquals("final", TournamentPlay.stageOf(run.game, finalCall));
+        String key = NationalMatchDay.koKey(run.game, finalCall, state.match(fin.id()));
+        assertTrue(key.equals("nat66b_ko_champions") || key.equals("nat66b_ko_runnersup"), key);
     }
 
     private static void step(LocalDate d, RandomSource root) {

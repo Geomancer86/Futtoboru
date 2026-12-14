@@ -284,8 +284,10 @@ public class WorldCupScreenTable extends VisTable {
             int size = table.size();
             int stars = size < 2 || mine.played() == 0 ? 3 : 5 - Math.round((pos - 1) * 4f / (size - 1));
             String word = LanguageModLoader.getValue(FORM_KEYS[stars - 1]);
-            NationalUx.line(card, LanguageModLoader.format("uxp30_wc_stand", side, pos, size, group.name(), mine.points(),
-                    mine.played()) + " " + PerceptionStars.withText(word, PerceptionStars.whole(stars)), "text.primary");
+            // NAT66B-01: before a ball is kicked every side is level: no "3 of 4 with 0 points from 0 played"
+            NationalUx.line(card, (mine.played() == 0 ? LanguageModLoader.format("nat66b_wc_unplayed", side, group.name())
+                    : LanguageModLoader.format("uxp30_wc_stand", side, pos, size, group.name(), mine.points(), mine.played())
+                            + " " + PerceptionStars.withText(word, PerceptionStars.whole(stars))), "text.primary");
             int advance = advancing(view);
             boolean done = table.stream().allMatch(r -> r.played() >= size - 1);
             boolean knockout = view.stages().stream().anyMatch(st -> st.lines().stream().anyMatch(l -> l.home() != null));

@@ -144,8 +144,11 @@ public final class TournamentPlay {
     private static TournamentState.Match play(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
             String away, String host, Map<String, Double> strength, boolean finalReplay, List<Club> clubs,
             TournamentState state) {
-        NationalSelection.Squad hs = NationalPool.order(game, home, squad(clubs, home, f.date()));
-        NationalSelection.Squad as = NationalPool.order(game, away, squad(clubs, away, f.date()));
+        // NAT66B-05: a side short of men is made up with generated men (as in the friendlies), so its games have scorers
+        NationalSelection.Squad hs = NationalPool.order(game, home,
+                NationalGenerated.topUp(game, home, f.date(), squad(clubs, home, f.date())));
+        NationalSelection.Squad as = NationalPool.order(game, away,
+                NationalGenerated.topUp(game, away, f.date(), squad(clubs, away, f.date())));
         boolean neutral = f.playoff() || host != null && !home.equals(host);
         Score s = match(game, root, root.fork("tour:" + f.competition() + ":" + f.id()), f, f.id(), home, away, hs, as,
                 neutral, host, strength);
@@ -296,6 +299,20 @@ public final class TournamentPlay {
             }
         }
         return false;
+    }
+
+    /** NAT66B-08: the stage ("final", "semi-final"...) of a live edition's fixture, or null. */
+    public static String stageOf(SaveGame game, CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        Tournament.Result now = db == null || f == null ? null : live(game, db.getGameData(), f.competition());
+        if (now != null) {
+            for (Tournament.Fixture x : now.schedule()) {
+                if (x.id().equals(f.id())) {
+                    return x.stage();
+                }
+            }
+        }
+        return null;
     }
 
     /** NAT-21: true when the match is played on neutral ground (a side that is not the edition's host). */
