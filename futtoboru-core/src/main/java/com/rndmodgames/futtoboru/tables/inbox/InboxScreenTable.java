@@ -1059,6 +1059,11 @@ public class InboxScreenTable extends VisTable {
         if (tabledPress != null) {
             replyBox.add(tabledPress).left().pad(UiTheme.space("xs")).row();
         }
+        // ECO-ARG-B: the socios' works proposal (Accept / A smaller sum / Keep it in the bank)
+        VisTable works = WorksLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (works != null) {
+            replyBox.add(works).left().pad(UiTheme.space("xs")).row();
+        }
         // GP-09a: the chairman's ask (Do it / Plead my case / Refuse)
         VisTable boardAsk = BoardAskActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (boardAsk != null) {

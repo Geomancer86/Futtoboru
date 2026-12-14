@@ -1631,7 +1631,7 @@ public class FuttoboruGameEngine {
             step("money.monthReset", this::resetMonthTotals);
             // ECO-15: member clubs book their socios' dues, board clubs their directors' loans and dividend
             step("money.members", () -> com.rndmodgames.futtoboru.engine.finances.MemberClubs.daily(
-                    gameInstance.getCurrentGame(), newDate.toLocalDate()));
+                    gameInstance.getCurrentGame(), newDate.toLocalDate(), getMessageManager()));
             // W-04: Living History measures the world's pressures once a month (Historical returns at once)
             step("era.pressures", () -> com.rndmodgames.futtoboru.engine.era.PressureLedger.monthly(
                     gameInstance.getCurrentGame(), newDate.toLocalDate()));

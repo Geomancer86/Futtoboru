@@ -183,12 +183,18 @@ public final class MemberClubs {
 
     /** The day step: on the 1st of a month every club's membership books. @return the clubs booked */
     public static int daily(SaveGame game, LocalDate day) {
+        return daily(game, day, null);
+    }
+
+    /** As {@link #daily(SaveGame, LocalDate)}; the player's club's works proposal is a letter through {@code messages} */
+    public static int daily(SaveGame game, LocalDate day,
+            com.rndmodgames.futtoboru.engine.messages.MessageManager messages) {
         if (game == null || day == null || day.getDayOfMonth() != 1) {
             return 0;
         }
         int n = 0;
         for (Club club : ContractManager.uniqueClubs(game)) {
-            if (monthly(game, club, day)) {
+            if (monthly(game, club, day, messages)) {
                 n++;
             }
         }
@@ -197,6 +203,11 @@ public final class MemberClubs {
 
     /** One club's month (once per month). @return true when anything was booked */
     public static boolean monthly(SaveGame game, Club club, LocalDate day) {
+        return monthly(game, club, day, null);
+    }
+
+    static boolean monthly(SaveGame game, Club club, LocalDate day,
+            com.rndmodgames.futtoboru.engine.messages.MessageManager messages) {
         Row r = memberRow(game, club, day);
         boolean board = r == null && boardRung(game, club, day);
         if (r == null && !board) {
@@ -213,14 +224,15 @@ public final class MemberClubs {
         }
         m.setLastMonth(month);
         if (r != null) {
-            members(game, club, m, r, day);
+            members(game, club, m, r, day, messages);
         } else {
             board(club, m, day);
         }
         return true;
     }
 
-    private static void members(SaveGame game, Club club, ClubMembership m, Row r, LocalDate day) {
+    private static void members(SaveGame game, Club club, ClubMembership m, Row r, LocalDate day,
+            com.rndmodgames.futtoboru.engine.messages.MessageManager messages) {
         int before = m.getSocios() > 0 ? m.getSocios() : target(club, r);
         int now = m.getSocios() > 0 ? nextSocios(before, target(club, r), form(club, day.minusDays(31), day)) : before;
         m.setSociosBefore(before);
@@ -230,8 +242,52 @@ public final class MemberClubs {
             book(club, dues);
             m.addDues(new DuesEntry(day.atStartOfDay(), dues, now));
         }
+        works(game, club, m, day, messages);
         Risk risk = electionRisk(club, day);
         m.setElection(risk.points(), risk.whyKey());
+    }
+
+    /** ECO-ARG-B: the share of a month's surplus a club of its own money puts into its institution (placeholder, D30) */
+    public static final BigDecimal WORKS_SHARE = new BigDecimal("0.8");
+
+    /** ECO-ARG-B: the reserve it keeps first, in years of its players' wage bill (placeholder, D30) */
+    public static final BigDecimal WORKS_RESERVE_YEARS = new BigDecimal("0.5");
+
+    /**
+     * ECO-ARG-B: a big Argentine club did not bank its gates: its socios' club built stands, sedes and sports sections
+     * with them (Racing's 1967 books ran to m$n 100M by October on gates and dues alone). Each month a member club in
+     * its own money spends {@link #WORKS_SHARE} of the month's gain on them, never below a reserve of
+     * {@link #WORKS_RESERVE_YEARS} of its players' wage bill; a month in the red takes nothing back. Every club alike
+     * (D31). Reads {@code dividendBase} as the balance at the last month's close (a member club has no dividend).
+     *
+     * @return the money spent, in the club's book money (zero when none)
+     */
+    static BigDecimal works(SaveGame game, Club club, ClubMembership m, LocalDate day,
+            com.rndmodgames.futtoboru.engine.messages.MessageManager messages) {
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        if (BookMoney.rate(club) == null) {
+            return BigDecimal.ZERO;
+        }
+        BigDecimal base = m.getDividendBase();
+        BigDecimal spent = BigDecimal.ZERO;
+        if (m.getWorksOffer() != null) {
+            WorksProposals.lapse(club); // last month's proposal went unanswered: the money stays in the bank
+        }
+        if (base != null && balance.compareTo(base) > 0) {
+            BigDecimal reserve = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)
+                            .multiply(BigDecimal.valueOf(52)).multiply(WORKS_RESERVE_YEARS);
+            spent = balance.subtract(base).multiply(WORKS_SHARE).min(balance.subtract(reserve).max(BigDecimal.ZERO))
+                    .setScale(2, RoundingMode.HALF_UP);
+            if (spent.signum() > 0 && game != null && club == game.getCurrentClub()) {
+                // D41: the player's own club proposes; nothing is spent without the secretary's word
+                WorksProposals.propose(club, spent, day.atStartOfDay(), messages);
+                spent = BigDecimal.ZERO;
+            } else if (spent.signum() > 0) {
+                WorksProposals.spend(club, spent, day.atStartOfDay());
+            }
+        }
+        m.setDividendBase(club.getClubBalance());
+        return spent.signum() > 0 ? spent : BigDecimal.ZERO;
     }
 
     /**
