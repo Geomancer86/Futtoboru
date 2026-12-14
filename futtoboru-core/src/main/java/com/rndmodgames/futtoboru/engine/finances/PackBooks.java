@@ -95,9 +95,9 @@ public final class PackBooks {
         }
         com.rndmodgames.futtoboru.data.League own = com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club);
         int homeGames = own == null || own.getLeagueClubs() == null ? 0 : own.getLeagueClubs().size() - 1;
-        BigDecimal pounds = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.placeholderAllowance(club,
-                ClubEconomies.of(game, club, game.getGameDate().toLocalDate()), homeGames);
         java.time.LocalDate day = game.getGameDate().toLocalDate();
+        BigDecimal pounds = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.placeholderAllowance(club,
+                ClubEconomies.of(game, club, day), homeGames, day); // ECO-ARG-MEANS: at the gate's own price
         BigDecimal allowed = pounds == null ? BigDecimal.ZERO : BookMoney.toBooks(club, pounds, day);
         // the members' dues are the larger part of a small club's receipts: the same wage share of a year of them
         MemberClubs.Row member = MemberClubs.memberRow(game, club, day);

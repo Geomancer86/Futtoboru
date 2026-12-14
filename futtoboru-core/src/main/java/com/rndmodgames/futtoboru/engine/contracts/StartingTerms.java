@@ -162,11 +162,16 @@ public final class StartingTerms {
      * @return the means' yearly share of the wage bill, in pounds (the engine's money; null when the club has no ground)
      */
     public static BigDecimal placeholderAllowance(Club club, ClubEconomy economy, int homeGames) {
+        return placeholderAllowance(club, economy, homeGames, null);
+    }
+
+    /** ECO-ARG-MEANS: {@link #placeholderAllowance(Club, ClubEconomy, int)} at the price the gate charges on {@code day} */
+    public static BigDecimal placeholderAllowance(Club club, ClubEconomy economy, int homeGames, LocalDate day) {
         if (club == null || economy == null || club.getStadium() == null || club.getStadium().getCapacity() == null) {
             return null;
         }
         int home = homeGames > 0 ? homeGames : OUTSIDE_LEAGUE_HOME_GAMES;
-        BigDecimal allowed = weeklyMeans(club, club.getStadium().getCapacity(), economy, home)
+        BigDecimal allowed = weeklyMeans(club, club.getStadium().getCapacity(), economy, home, day)
                 .multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS));
         return allowed.signum() > 0 ? allowed : null;
     }
@@ -177,11 +182,24 @@ public final class StartingTerms {
      * the gates first. Before, every committee planned its wages on takings it never booked. Any club alike.
      */
     static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames) {
+        return weeklyMeans(club, capacity, economy, homeGames, null);
+    }
+
+    /**
+     * ECO-ARG-MEANS (D31): {@link #weeklyMeans(Club, int, ClubEconomy, int)} at the League price the gate charges on
+     * {@code day} ({@code GatePrice.leaguePence}: a country's dated admission table from 1946, ECO-12), not the raw
+     * economy ladder. Before it an Argentine club of 1967 reckoned its gates at 4d (about m$n 11) while its gate
+     * charged the table's m$n 80: Boca's means read m$n 351k a week on a bill of 653k, every committee refused every
+     * new wage, and once four home gates were played the same means read m$n 1.8M. Without a day, or without a table
+     * (before 1946), the ladder price as before. Any club alike.
+     */
+    static BigDecimal weeklyMeans(Club club, int capacity, ClubEconomy economy, int homeGames, LocalDate day) {
         double leak = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(club,
                 (int) Math.round(saleCrowd(capacity)));
         // MEANS-01 rule 2: the club's own League price (GATE-02) and its stature (as its gates read it, D60 P6)
-        double pence = com.rndmodgames.futtoboru.engine.finances.GatePrice.pence(club, economy,
-                com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH);
+        double pence = day != null ? com.rndmodgames.futtoboru.engine.finances.GatePrice.leaguePence(club, economy, day)
+                : com.rndmodgames.futtoboru.engine.finances.GatePrice.pence(club, economy,
+                        com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH);
         double stature = com.rndmodgames.futtoboru.engine.club.ClubStature.gateFactor(club);
         BigDecimal perGame = BigDecimal.valueOf(saleCrowd(capacity) * (1.0 - leak) * pence * stature)
                 .divide(PENCE_PER_POUND, 10, RoundingMode.HALF_UP);
@@ -686,6 +704,7 @@ public final class StartingTerms {
         }
         ClubEconomy economy = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.ofSeason(club, season,
                 ContractManager.standingOf(g, club, season)); // POL-02: the dated rows of the club's own calendar
-        return weeklyMeans(club, (int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames);
+        return weeklyMeans(club, (int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames,
+                g.getGameDate() != null ? g.getGameDate().toLocalDate() : null);
     }
 }

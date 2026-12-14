@@ -236,9 +236,9 @@ class SigningE2ETests extends BaseTest {
 
     @Test
     void argentina1967TheManagerBuysAManFromAnotherClub() {
-        // a club whose books carry its wage bill: the big clubs start at 2x their means (bill 650k a week against
-        // means 350k), where the committee's FIX-AIMONEY vote refuses any new wage, so Boca cannot buy a man at start
-        start(1967L, "1967", "argentina", "flandria-1965", Profession.MANAGER, LocalDateTime.of(1930, 7, 14, 0, 0));
+        // ECO-ARG-MEANS: Boca opens within its means (the gates reckoned at the price the gate charges), so its
+        // committee passes a new wage at start
+        start(1967L, "1967", "argentina", "boca-juniors", Profession.MANAGER, LocalDateTime.of(1930, 7, 14, 0, 0));
         bidAndSign(game.getCurrentClub());
     }
 
