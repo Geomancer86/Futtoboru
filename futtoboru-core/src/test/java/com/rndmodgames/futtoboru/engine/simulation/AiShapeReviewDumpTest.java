@@ -83,6 +83,7 @@ class AiShapeReviewDumpTest extends BaseTest {
         m.put("marker", "marker " + (takers && s.getSetPieceTakers().getMarkerId() != null));
         m.put("cornerTaker", "namedCornerTaker " + (takers && s.getSetPieceTakers().getCornerTakerId() != null));
         m.put("fkTaker", "namedFkTaker " + (takers && s.getSetPieceTakers().getFreeKickTakerId() != null));
+        m.put("ltTaker", "namedLongThrowTaker " + (takers && s.getSetPieceTakers().getLongThrowTakerId() != null));
         return m;
     }
 
@@ -105,6 +106,9 @@ class AiShapeReviewDumpTest extends BaseTest {
                                     root.fork("attributes:" + player.getPerson().getId()));
                         }
                     }
+                    // TAC66AI-07: a real game draws every club's manager trait at New Game; the harness did not
+                    com.rndmodgames.futtoboru.engine.club.BoardTraits.ensure(c, GameData.loadDefault(),
+                            root.fork("traits"), 1965);
                     clubs.put(id, c);
                     AiTactics.ensure(c, p.date().atStartOfDay(), ClubIdentities.loadDefault());
                 }

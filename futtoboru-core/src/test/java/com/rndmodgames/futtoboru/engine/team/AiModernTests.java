@@ -128,11 +128,9 @@ class AiModernTests {
         assertNotNull(c.sheet().getSetPieceTakers().getMarkerId());
 
         // outside the years, and with no clear star, nobody is named
-        assertNull(choose(club(802, "estudiantes-la-plata", "argentina", null), opponent, D1971).sheet()
-                .getSetPieceTakers());
+        assertNull(markTarget(choose(club(802, "estudiantes-la-plata", "argentina", null), opponent, D1971)));
         Club flat = club(803, "flat", "argentina", null);
-        assertNull(choose(club(804, "estudiantes-la-plata", "argentina", null), flat, D1968).sheet()
-                .getSetPieceTakers());
+        assertNull(markTarget(choose(club(804, "estudiantes-la-plata", "argentina", null), flat, D1968)));
     }
 
     @Test
@@ -148,7 +146,7 @@ class AiModernTests {
         Club leeds = club(902, "leeds-united", "england", "cautious");
         assertNull(played(leeds, null, D1890).getStep("leadPlay"), "no leadPlay before the modern sheet");
         assertNull(choose(club(903, "x", "england", "cautious"), club(904, "y", "england", null), D1890).sheet()
-                .getSetPieceTakers());
+                .getSetPieceTakers(), "no named takers before the modern sheet");
     }
 
     @Test
@@ -201,7 +199,65 @@ class AiModernTests {
         assertTrue(rows >= 20, "rows: " + rows);
     }
 
+    /** TAC66AI-05: the routine varies by club: on level squads every routine turns up, none above ~45%. */
+    @Test
+    void theCornerRoutineVariesAcrossLevelClubsAndFollowsTheTrait() {
+        java.util.Map<String, Integer> all = new java.util.TreeMap<>();
+        int attackingShortEdge = 0, cautiousShortEdge = 0, planned = 0;
+        for (int i = 0; i < 200; i++) {
+            String r = played(club(4000 + i, "level-" + i, "england", null), null, D1966).getStep("corners");
+            if (r != null) {
+                all.merge(r, 1, Integer::sum);
+                planned++;
+            }
+            String a = played(club(5000 + i, "lean-" + i, "england", "attacking"), null, D1966).getStep("corners");
+            String c = played(club(6000 + i, "lean-" + i, "england", "cautious"), null, D1966).getStep("corners");
+            attackingShortEdge += "short".equals(a) || "edge".equals(a) ? 1 : 0;
+            cautiousShortEdge += "short".equals(c) || "edge".equals(c) ? 1 : 0;
+        }
+        assertEquals(4, all.size(), "every routine is picked by somebody: " + all);
+        for (var e : all.entrySet()) {
+            assertTrue(e.getValue() < planned * 0.45, e + " of " + planned);
+        }
+        assertTrue(attackingShortEdge > cautiousShortEdge + 20, attackingShortEdge + " v " + cautiousShortEdge);
+    }
+
+    /** TAC66AI-04: corner, free-kick and (for a few) long-throw men are named from their skills, seeded. */
+    @Test
+    void anAiClubNamesItsDeadBallMenFromTheirSkills() {
+        int corner = 0, free = 0, longThrow = 0, right = 0;
+        for (int i = 0; i < 120; i++) {
+            Club c = club(7000 + i, "takers-" + i, "england", null);
+            Player kicker = man(c, Position.RIGHT_WING, 20f);
+            kicker.setCornerKicks(22f);
+            kicker.setFreeKicks(22f);
+            AiTactics.Choice choice = choose(c, null, D1966);
+            var t = choice.sheet().getSetPieceTakers();
+            if (t == null) {
+                continue;
+            }
+            corner += t.getCornerTakerId() != null ? 1 : 0;
+            free += t.getFreeKickTakerId() != null ? 1 : 0;
+            longThrow += t.getLongThrowTakerId() != null ? 1 : 0;
+            boolean onSheet = choice.sheet().getPlayerIds().contains(kicker.getId());
+            if (onSheet && kicker.getId().equals(t.getCornerTakerId())) {
+                right++;
+            }
+        }
+        assertTrue(corner > 60 && corner < 115, "most name a corner man: " + corner);
+        assertTrue(free > 60 && free < 115, "most name a free-kick man: " + free);
+        assertTrue(longThrow > 3 && longThrow < 45, "a few name a long-throw man: " + longThrow);
+        assertTrue(right > 20, "the corner man is the best at corners: " + right);
+        Club same = club(7500, "takers-same", "england", null);
+        assertEquals(choose(same, null, D1966).sheet().getSetPieceTakers(),
+                choose(club(7500, "takers-same", "england", null), null, D1966).sheet().getSetPieceTakers());
+    }
+
     // ---------------------------------------------------------------------------------------------- helpers
+
+    private static Long markTarget(AiTactics.Choice c) {
+        return c.sheet().getSetPieceTakers() != null ? c.sheet().getSetPieceTakers().getMarkTargetId() : null;
+    }
 
     private static AiTactics.Choice choose(Club club, Club opponent, LocalDateTime day) {
         AiTactics.ensure(club, day, ClubIdentities.loadDefault());
@@ -224,14 +280,21 @@ class AiModernTests {
         assertTrue(routines > 20 && routines < 40, "most plan a corner routine, some leave it to the taker: " + routines);
         assertTrue(setUps > 20 && setUps < 40, "most pick a corner set-up: " + setUps);
 
-        String step = null;
-        for (int i = 0; i < 10 && step == null; i++) { // a club the plain draw leaves alone has no routine at all
-            Club c = club(991 + i, "corners-header-" + i, "england", null);
-            Player p = man(c, Position.STRIKER, 12f);
-            p.setHeading(22f);
-            step = played(c, null, D1966).getStep("corners");
+        // TAC66AI-05: a gifted header lifts the header routines; no routine is everybody's
+        int headers = 0, plainHeaders = 0, planned = 0;
+        for (int i = 0; i < 80; i++) {
+            Club c = club(1991 + i, "corners-header-" + i, "england", null);
+            man(c, Position.STRIKER, 20f).setHeading(23f);
+            String routine = played(c, null, D1966).getStep("corners");
+            planned += routine != null ? 1 : 0;
+            headers += "nearPost".equals(routine) || "farPost".equals(routine) ? 1 : 0;
+            Club base = club(2991 + i, "corners-header-" + i, "england", null);
+            man(base, Position.STRIKER, 20f).setHeading(12f);
+            String plain = played(base, null, D1966).getStep("corners");
+            plainHeaders += "nearPost".equals(plain) || "farPost".equals(plain) ? 1 : 0;
         }
-        assertEquals("nearPost", step, "a great header: the near-post flick");
+        assertTrue(headers > plainHeaders + 5, "a great header lifts the header routines: " + headers + " v " + plainHeaders);
+        assertTrue(headers < planned, "but not every routine: " + headers + " of " + planned);
         assertEquals(played(club(950, "same-corners", "england", null), null, D1966).getStep("corners"),
                 played(club(951, "same-corners", "england", null), null, D1966).getStep("corners"));
 

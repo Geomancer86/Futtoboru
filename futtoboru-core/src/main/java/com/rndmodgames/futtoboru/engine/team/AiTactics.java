@@ -316,7 +316,7 @@ public final class AiTactics {
             best = new TeamSheet(club.getId(), bestShape, played.legacyStyle());
         }
         AiModern.roles(played, best, squad, season, country, modernIdentity); // TAC66-16: a role only where a man's skills fit
-        AiModern.setPieces(club, played, best, squad, season, country); // TAC66-27: planned corners and the corner set-up
+        AiModern.setPieces(club, played, best, squad, season, country, modernIdentity); // TAC66-27: planned corners and the corner set-up
         best.applyTactic(played);
         best.setClubId(club.getId());
         AiModern.marker(game, club, opponent, modernIdentity, best, squad, season, country); // TAC66-16
