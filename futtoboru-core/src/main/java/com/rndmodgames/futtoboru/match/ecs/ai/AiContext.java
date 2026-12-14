@@ -1185,6 +1185,18 @@ final class AiContext {
         return 1 - bp.biteSpeed * athlete[i].tired(bp);
     }
 
+    /**
+     * CAL-LATE (placeholder D30): how tired a defender is for his late lapse, 0..1 ({@code AthleteComponent#tired});
+     * 0 on the ball's side, before the first touch or with neither lapse set.
+     */
+    double lapse(int i) {
+        if (bp.biteMark == 0 && bp.biteTrailS == 0 || poss == null || poss.lastTouchTeam < 0
+                || poss.lastTouchTeam == side[i]) {
+            return 0;
+        }
+        return athlete[i].tired(bp);
+    }
+
     /** Cruising pace: falls as the match reserve empties; B-14: a determined man keeps more of it. */
     double cruise(int i) {
         AthleteComponent a = athlete[i];
