@@ -322,13 +322,8 @@ class AiShapeReviewDumpTest extends BaseTest {
         return m;
     }
 
-    @Test
-    void dump() throws Exception {
-        DatabaseLoader.resetDatabaseLoaderInstance();
-        DatabaseLoader.chooseStartSeason("1965-66");
-        DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(1965L));
-        RandomSource root = RandomSource.seeded(1965L);
-        List<Cal65AdvisoryTest.Pairing> pairs = Cal65AdvisoryTest.read("results_1965-66_first.csv", "football-league");
+    /** The clubs of the pairings as a 1965 New Game makes them: attributes, manager traits, AI identities. */
+    static Map<String, Club> prepareClubs(List<Cal65AdvisoryTest.Pairing> pairs, RandomSource root) {
         Map<String, Club> clubs = new HashMap<>();
         PlayerAttributeGenerator attributes = new PlayerAttributeGenerator();
         for (Cal65AdvisoryTest.Pairing p : pairs) {
@@ -349,11 +344,28 @@ class AiShapeReviewDumpTest extends BaseTest {
                 }
             }
         }
+        return clubs;
+    }
+
+    /** Every n-th pairing, at most {@code cap} of them (the review slice). */
+    static List<Cal65AdvisoryTest.Pairing> slice(List<Cal65AdvisoryTest.Pairing> pairs, int cap) {
         List<Cal65AdvisoryTest.Pairing> sample = new ArrayList<>();
-        int step = Math.max(1, pairs.size() / CAP);
-        for (int i = 0; i < pairs.size() && sample.size() < CAP; i += step) {
+        int step = Math.max(1, pairs.size() / cap);
+        for (int i = 0; i < pairs.size() && sample.size() < cap; i += step) {
             sample.add(pairs.get(i));
         }
+        return sample;
+    }
+
+    @Test
+    void dump() throws Exception {
+        DatabaseLoader.resetDatabaseLoaderInstance();
+        DatabaseLoader.chooseStartSeason("1965-66");
+        DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(1965L));
+        RandomSource root = RandomSource.seeded(1965L);
+        List<Cal65AdvisoryTest.Pairing> pairs = Cal65AdvisoryTest.read("results_1965-66_first.csv", "football-league");
+        Map<String, Club> clubs = prepareClubs(pairs, root);
+        List<Cal65AdvisoryTest.Pairing> sample = slice(pairs, CAP);
         EcsMatchEngineAdapter ecs = new EcsMatchEngineAdapter();
         ExecutorService pool = Executors.newFixedThreadPool(Math.max(1, Runtime.getRuntime().availableProcessors() / 2));
         List<Future<Played>> fs = new ArrayList<>();
