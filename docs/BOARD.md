@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-BIG67 (BIG67-01 River 1967 squad has 7-8 men twice (short and long names); 02 zone place judged against a whole-league aim; 03 flat renewal offers 45,689.25; 07 committee warning with no real trigger; 08 raw stars phrase in draw letter; 09 carried trainer-notice motion has no effect), FIX-JUJ-C (ROOT: inbox drops letters with a repeated type+title (found 3 times today), fix the class + guard; lowest Argentine clubs spend 2x income (non-wage outgo); England 1965 asks after MEANS_ASK_MULTIPLE 2.0 -> 1.0), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-BIG67`, `ws/FIX-JUJ-C`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ARGMONEY (BIG67-04 Nacional gate without cup step; 05 works sums double count?; 06 AI small-club tail p25 0.17: one-off outgo (travel 12.8k, friendly guarantee 44k, medical) on small incomes; seam lowLines weekly outgo includes one-offs), FIX-BIG67 (BIG67-01 River 1967 squad has 7-8 men twice (short and long names); 02 zone place judged against a whole-league aim; 03 flat renewal offers 45,689.25; 07 committee warning with no real trigger; 08 raw stars phrase in draw letter; 09 carried trainer-notice motion has no effect), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARGMONEY`, `ws/FIX-BIG67`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -178,7 +178,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT66C-08 | Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
 | NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
-| BIG67-04/05/06 | Nacional home gate ~50/head (no cup step); works suggested sums add to ~80M against a 21M rise (double count?); ~25% of AI member clubs near or below zero (after FIX-JUJ-C) | WS next |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
