@@ -680,7 +680,7 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
-                "manager", "ref:person", "managerPost", "str", "managerPostUntil", "str", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
+                "manager", "ref:person", "managerPost", "str", "managerPostUntil", "str", "president", "ref:person", "wageBill", "num", "wageBillFit", "str", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq", "fame", "map:squad_fame");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
@@ -763,7 +763,7 @@ public class GameData {
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
                 "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
                 "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "from", "int",
-                "until", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "until", "int", "provinces", "strs", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "from", "int", "until", "int", "clubCountries",
                 "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");

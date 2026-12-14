@@ -641,7 +641,7 @@ SPECS = {
               "currency": ("ref:currency", False), "manager": ("ref:person", False), "president": ("ref:person", False),
               "managerPost": ("str", False),  # CLUB-NOMGR: "secretary" = a secretary-run club, no manager
               "managerPostUntil": ("str", False),  # CLUB-NOMGR-b: ISO day the board appoints a manager (ends the secretary run)
-              "wageBill": ("num", False), "subscriptions": ("num", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
+              "wageBill": ("num", False), "wageBillFit": ("str", False), "subscriptions": ("num", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
               "players": ("refs:person", True), "notes": ("str", False),
               # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
               "moves": ("list:squad_move", False),
@@ -797,7 +797,7 @@ SPECS = {
                     "phrasesWin": ("strs", True), "phrasesDraw": ("strs", True), "phrasesLoss": ("strs", True),
                     "phrasesNeedleWin": ("strs", True), "phrasesNeedleLoss": ("strs", True),
                     "founded": ("int", False), "closed": ("int", False), "country": ("ref:country", False),
-                    "from": ("int", False), "until": ("int", False),
+                    "from": ("int", False), "until": ("int", False), "provinces": ("strs", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
               "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),

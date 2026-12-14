@@ -9636,7 +9636,8 @@
     "wageBill": 9521000,
     "socios": 8500,
     "manager": "genaro-molina-1922",
-    "president": "antonio-rafael-correa-1910"
+    "president": "antonio-rafael-correa-1910",
+    "wageBillFit": "means"
   },
   {
     "club": "deportivo-riestra",
@@ -16580,6 +16581,7 @@
     "socios": 8500,
     "manager": "antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach",
     "president": "leon-batagliero-1910",
+    "wageBillFit": "means",
     "ground": "club-atletico-central-cordoba-santiago-del-estero-ground"
   },
   {
@@ -16797,6 +16799,7 @@
     "socios": 8500,
     "manager": "hector-gamarra-chaco-for-ever-coach",
     "president": "mario-orlandini-1902",
+    "wageBillFit": "means",
     "ground": "chaco-for-ever-ground"
   },
   {
@@ -17014,6 +17017,7 @@
     "socios": 8500,
     "manager": "jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach",
     "president": "bartolome-lopez-1915",
+    "wageBillFit": "means",
     "ground": "san-lorenzo-mar-del-plata-1965-ground"
   },
   {
@@ -17231,6 +17235,7 @@
     "socios": 8500,
     "manager": "raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach",
     "president": "angel-strembel-1914",
+    "wageBillFit": "means",
     "ground": "club-atletico-san-martin-mendoza-ground"
   },
   {
@@ -17448,6 +17453,7 @@
     "socios": 8500,
     "manager": "vicente-pedernera-1913",
     "president": "enrique-rial-1920",
+    "wageBillFit": "means",
     "ground": "club-atletico-belgrano-ground"
   },
   {
@@ -17665,6 +17671,7 @@
     "socios": 8500,
     "manager": "antonio-zozaya-1908",
     "president": "juan-spadaro-1903",
+    "wageBillFit": "means",
     "ground": "club-huracan-ingeniero-white-ground"
   },
   {
@@ -17882,6 +17889,7 @@
     "socios": 8500,
     "manager": "roberto-libonatti-1909",
     "president": "jose-diano-1918",
+    "wageBillFit": "means",
     "ground": "club-sportivo-independiente-rivadavia-ground"
   },
   {
@@ -18099,6 +18107,7 @@
     "socios": 8500,
     "manager": "juan-zubeldia-1926",
     "president": "eliseo-anton-1922",
+    "wageBillFit": "means",
     "ground": "club-atletico-san-martin-tucuman-ground"
   },
   {
@@ -18316,6 +18325,7 @@
     "socios": 8500,
     "manager": "juan-iraneta-1916",
     "president": "diego-perducca-1908",
+    "wageBillFit": "means",
     "ground": "club-sportivo-desamparados-ground"
   },
   {
@@ -18533,6 +18543,7 @@
     "socios": 8500,
     "manager": "oscar-loustau-1924",
     "president": "nicolas-frumento-1907",
+    "wageBillFit": "means",
     "ground": "talleres-cordoba-ground"
   },
   {
@@ -18750,6 +18761,7 @@
     "socios": 8500,
     "manager": "julio-sastre-1923",
     "president": "arturo-laferrara-1912",
+    "wageBillFit": "means",
     "ground": "gimnasia-y-esgrima-de-mendoza-ground"
   },
   {
@@ -18967,6 +18979,7 @@
     "socios": 8500,
     "manager": "hector-cucchiaroni-1924",
     "president": "jose-arregui-1916",
+    "wageBillFit": "means",
     "ground": "kimberley-mar-del-plata-ground"
   },
   {
@@ -19184,6 +19197,7 @@
     "socios": 8500,
     "manager": "ramon-benitez-1921",
     "president": "oscar-villalba-1912",
+    "wageBillFit": "means",
     "ground": "guarani-antonio-franco-posadas-ground"
   },
   {
@@ -19401,6 +19415,7 @@
     "socios": 8500,
     "manager": "hugo-ledesma-1925",
     "president": "emilio-sotelo-1910",
+    "wageBillFit": "means",
     "ground": "don-orione-barranqueras-ground"
   },
   {
@@ -19618,6 +19633,7 @@
     "socios": 8500,
     "manager": "ruben-gutierrez-1919",
     "president": "armando-colque-1908",
+    "wageBillFit": "means",
     "ground": "juventud-antoniana-salta-ground"
   },
   {
@@ -19835,6 +19851,7 @@
     "socios": 8500,
     "manager": "raul-ibarra-1923",
     "president": "ismael-oyarzun-1911",
+    "wageBillFit": "means",
     "ground": "huracan-comodoro-rivadavia-ground"
   },
   {
@@ -20052,6 +20069,7 @@
     "socios": 8500,
     "manager": "celestino-romero-1920",
     "president": "anibal-quiroga-1905",
+    "wageBillFit": "means",
     "ground": "bartolome-mitre-posadas-ground"
   },
   {
@@ -20269,6 +20287,7 @@
     "socios": 8500,
     "manager": "jorge-pereyra-1922",
     "president": "walter-jones-1909",
+    "wageBillFit": "means",
     "ground": "independiente-trelew-ground"
   },
   {
@@ -20486,6 +20505,7 @@
     "socios": 8500,
     "manager": "mario-cabana-1921",
     "president": "pedro-ontiveros-1908",
+    "wageBillFit": "means",
     "ground": "gimnasia-y-esgrima-de-jujuy-ground"
   },
   {
@@ -20703,6 +20723,7 @@
     "socios": 8500,
     "manager": "luis-ferrero-1924",
     "president": "hector-bustos-1910",
+    "wageBillFit": "means",
     "ground": "club-atletico-san-martin-san-juan-ground"
   },
   {
@@ -20920,6 +20941,7 @@
     "socios": 8500,
     "manager": "vicente-bagnulo-1911",
     "president": "domingo-carricaberry-1903",
+    "wageBillFit": "means",
     "ground": "all-boys-santa-rosa-ground"
   },
   {
@@ -21137,6 +21159,7 @@
     "socios": 8500,
     "manager": "juan-cabillon-1912",
     "president": "angel-pedevilla-1902",
+    "wageBillFit": "means",
     "ground": "altos-hornos-zapla-ground"
   },
   {
@@ -21354,6 +21377,7 @@
     "socios": 8500,
     "manager": "alberto-freschi-1918",
     "president": "jose-rua-1916",
+    "wageBillFit": "means",
     "ground": "americo-tesorieri-catamarca-ground"
   },
   {
@@ -21571,6 +21595,7 @@
     "socios": 8500,
     "manager": "arcadio-arrieta-1918",
     "president": "carlos-garasini-1899",
+    "wageBillFit": "means",
     "ground": "lipton-corrientes-ground"
   },
   {
@@ -21788,6 +21813,7 @@
     "socios": 8500,
     "manager": "fernando-masantonio-1912",
     "president": "lorenzo-maglio-1907",
+    "wageBillFit": "means",
     "ground": "los-andes-san-juan-ground"
   },
   {
@@ -22005,6 +22031,7 @@
     "socios": 8500,
     "manager": "leon-damico-1912",
     "president": "ricardo-marapodi-1922",
+    "wageBillFit": "means",
     "ground": "sarmiento-santiago-del-estero-ground"
   },
   {
@@ -22222,6 +22249,7 @@
     "socios": 8500,
     "manager": "angel-martinez-1911",
     "president": "rodolfo-paternoster-1902",
+    "wageBillFit": "means",
     "ground": "sportivo-belgrano-san-francisco-ground"
   },
   {
@@ -22439,6 +22467,7 @@
     "socios": 8500,
     "manager": "luis-griffa-1924",
     "president": "jorge-gayol-1919",
+    "wageBillFit": "means",
     "ground": "sporting-punta-alta-ground"
   },
   {
@@ -22656,6 +22685,7 @@
     "socios": 8500,
     "manager": "juan-garcia-perez-1920",
     "president": "ernesto-torres-1910",
+    "wageBillFit": "means",
     "ground": "atenas-santo-tome-ground"
   },
   {
@@ -22873,6 +22903,7 @@
     "socios": 8500,
     "manager": "claudio-areso-1915",
     "president": "ramon-hayes-1899",
+    "wageBillFit": "means",
     "ground": "argentinos-del-norte-tucuman-ground"
   },
   {
@@ -23090,6 +23121,7 @@
     "socios": 8500,
     "manager": "oscar-valussi-1917",
     "president": "mariano-zumelzu-1903",
+    "wageBillFit": "means",
     "ground": "central-norte-argentino-chaco-ground"
   },
   {
@@ -23307,6 +23339,7 @@
     "socios": 8500,
     "manager": "laureano-marvezzi-1915",
     "president": "atilio-cesarini-1914",
+    "wageBillFit": "means",
     "ground": "colon-juniors-san-juan-ground"
   },
   {
@@ -23524,6 +23557,7 @@
     "socios": 8500,
     "manager": "manuel-kolbowski-1908",
     "president": "lorenzo-cancino-1906",
+    "wageBillFit": "means",
     "ground": "juventud-unida-san-luis-ground"
   },
   {
@@ -23741,6 +23775,7 @@
     "socios": 8500,
     "manager": "rene-grillo-1920",
     "president": "pedro-de-cesari-1907",
+    "wageBillFit": "means",
     "ground": "atletico-palmira-mendoza-ground"
   },
   {
@@ -23958,6 +23993,7 @@
     "socios": 8500,
     "manager": "ernesto-varallo-1912",
     "president": "julio-de-jonge-1904",
+    "wageBillFit": "means",
     "ground": "quilmes-mar-del-plata-ground"
   },
   {
@@ -24175,6 +24211,7 @@
     "socios": 8500,
     "manager": "jose-masantonio-1912",
     "president": "ernesto-libonatti-1909",
+    "wageBillFit": "means",
     "ground": "rosario-puerto-belgrano-ground"
   },
   {
@@ -24392,6 +24429,7 @@
     "socios": 8500,
     "manager": "jose-diaz-1909",
     "president": "vicente-canteli-1919",
+    "wageBillFit": "means",
     "ground": "club-atletico-tucuman-ground"
   },
   {
@@ -24609,6 +24647,7 @@
     "socios": 8500,
     "manager": "arnaldo-pizarro-1925",
     "president": "obdulio-vacca-1917",
+    "wageBillFit": "means",
     "ground": "godoy-cruz-antonio-tomba-ground"
   },
   {
@@ -24826,6 +24865,7 @@
     "socios": 8500,
     "manager": "alberto-cucchiaroni-1913",
     "president": "ennis-vivaldo-1899",
+    "wageBillFit": "means",
     "ground": "club-atletico-central-norte-salta-ground"
   },
   {
@@ -25043,6 +25083,7 @@
     "socios": 8500,
     "manager": "francisco-soriva-1922",
     "president": "luis-zumelzu-1908",
+    "wageBillFit": "means",
     "ground": "instituto-atletico-central-cordoba-ground"
   },
   {
@@ -25260,6 +25301,7 @@
     "socios": 8500,
     "manager": "antonio-rial-1920",
     "president": "vicente-rodriguez-1913",
+    "wageBillFit": "means",
     "ground": "club-atletico-mitre-santiago-del-estero-ground"
   },
   {

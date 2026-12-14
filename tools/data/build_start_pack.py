@@ -20,6 +20,7 @@ carried the season as history hands it over. Squads of clubs no pack loads and n
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime
 import json
 import re
@@ -1517,6 +1518,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if economies is None:
         economies = _inherit(core, season, "economy.json")
     on_after = registered(squads, start)
+    # FIX-NAC67-I: the one generated bill many clubs share (a band's median, placeholder D30) is fitted to each club's gates
+    shared = collections.Counter(r["wageBill"] for r in setup.values()
+                                 if r.get("wageBill") is not None and not r.get("wageBillSource")).most_common(1)
+    placeholder_bill = shared[0][0] if shared and shared[0][1] >= 10 else None
     for sq in squads if not follow_on else []:  # PACK-90: start state only
         club = sq["club"]
         if club in setup:  # ARG65-04: the club's own money (m$n, ARG65-03), director tecnico and president
@@ -1531,6 +1536,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                 if covered != row["balance"]:
                     sq["balance"] = covered
                     row = {**row, "balance": covered}
+            if row.get("wageBill") is not None and not row.get("wageBillSource") \
+                    and row["wageBill"] == placeholder_bill:
+                # FIX-NAC67-I: a band's median bill is a placeholder: the Java fits it to what the club's gates carry
+                sq["wageBillFit"] = "means"
             if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
                 sq.pop("manager", None)
                 sq["managerPost"] = "secretary"

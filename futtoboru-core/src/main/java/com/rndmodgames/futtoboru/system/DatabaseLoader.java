@@ -2359,7 +2359,8 @@ public class DatabaseLoader {
             if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
                 packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(
                         sq.ref("currency"), sq.decimal("balance"), sq.has("wageBill") ? sq.decimal("wageBill") : null,
-                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president")));
+                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president"),
+                        "means".equals(sq.str("wageBillFit", null))));
             }
 
             // Ground

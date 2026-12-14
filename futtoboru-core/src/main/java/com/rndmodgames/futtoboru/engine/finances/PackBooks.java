@@ -31,7 +31,12 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 public final class PackBooks {
 
     /** one squad entry's books: the money, the balance and annual wage bill in it, the socios, the president's person id */
-    public record Row(String currency, BigDecimal balance, BigDecimal wageBill, int socios, String president) {
+    public record Row(String currency, BigDecimal balance, BigDecimal wageBill, int socios, String president,
+            boolean fitToMeans) {
+        /** a row whose bill is the pack's own figure */
+        public Row(String currency, BigDecimal balance, BigDecimal wageBill, int socios, String president) {
+            this(currency, balance, wageBill, socios, president, false);
+        }
     }
 
     private PackBooks() {
@@ -61,9 +66,9 @@ public final class PackBooks {
             }
             // FIX-REV3-MONEY (REV3-08): a bill drawn up for a full league year, at a small league's share of it
             double share = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.seasonShare(game, club);
-            scaleWages(club, r.wageBill() == null || share >= 1.0 ? r.wageBill()
-                    : r.wageBill().multiply(BigDecimal.valueOf(share)).setScale(0, RoundingMode.HALF_UP),
-                    plainBand(game, club));
+            BigDecimal bill = r.wageBill() == null || share >= 1.0 ? r.wageBill()
+                    : r.wageBill().multiply(BigDecimal.valueOf(share)).setScale(0, RoundingMode.HALF_UP);
+            scaleWages(club, fitToMeans(game, club, r, bill), plainBand(game, club));
             if (r.socios() > 0) {
                 ClubMembership m = club.getMembership() != null ? club.getMembership() : new ClubMembership();
                 m.setSocios(r.socios());
@@ -76,6 +81,31 @@ public final class PackBooks {
             n++;
         }
         return n;
+    }
+
+    /**
+     * FIX-NAC67-I (NAC67-25, D31): a bill the data marks as a band's placeholder median ({@code wageBillFit: means}) never
+     * exceeds what the club's own ground carries ({@link com.rndmodgames.futtoboru.engine.contracts.StartingTerms#placeholderAllowance}),
+     * in the club's money. A small interior club opened on the bill of a Primera B side and ran m$n 10M a year into debt.
+     * A sourced or anchored bill is never marked. Draw-free; every club alike.
+     */
+    static BigDecimal fitToMeans(SaveGame game, Club club, Row r, BigDecimal bill) {
+        if (!r.fitToMeans() || bill == null || bill.signum() <= 0 || game == null || game.getGameDate() == null) {
+            return bill;
+        }
+        com.rndmodgames.futtoboru.data.League own = com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club);
+        int homeGames = own == null || own.getLeagueClubs() == null ? 0 : own.getLeagueClubs().size() - 1;
+        BigDecimal pounds = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.placeholderAllowance(club,
+                ClubEconomies.of(game, club, game.getGameDate().toLocalDate()), homeGames);
+        java.time.LocalDate day = game.getGameDate().toLocalDate();
+        BigDecimal allowed = pounds == null ? BigDecimal.ZERO : BookMoney.toBooks(club, pounds, day);
+        // the members' dues are the larger part of a small club's receipts: the same wage share of a year of them
+        MemberClubs.Row member = MemberClubs.memberRow(game, club, day);
+        if (member != null && r.socios() > 0) {
+            allowed = allowed.add(MemberClubs.dues(game, club, member, r.socios(), day).multiply(BigDecimal.valueOf(12))
+                    .multiply(BigDecimal.valueOf(com.rndmodgames.futtoboru.engine.contracts.StartingTerms.WAGE_SHARE)));
+        }
+        return allowed.signum() <= 0 ? bill : bill.min(allowed.setScale(0, RoundingMode.HALF_UP));
     }
 
     private static void setStart(ClubCommittee c, BigDecimal balance) {

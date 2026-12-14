@@ -136,7 +136,9 @@ public final class WeeklyPaper {
      */
     public static Press.Paper paperOf(Club club, Press press) {
         PoolRegion r = club == null ? null : CandidatePools.regionOf(club);
-        return press.forCountry(countryOf(club)).during(currentYear()).forRegion(r == null ? null : r.dataId());
+        String province = club == null || club.getState() == null || club.getState().getName() == null ? null
+                : com.rndmodgames.futtoboru.system.data.Provinces.slug(club.getState().getName());
+        return press.forCountry(countryOf(club)).during(currentYear()).forRegion(r == null ? null : r.dataId(), province);
     }
 
     /** ARG-PLAY-5: the papers a club's place reads (its country's press, else the default press) */

@@ -26,7 +26,18 @@ public final class Press {
             String rule, String mastheadScale, String mastheadAlign, int columns, String headings,
             List<String> favours, List<String> needles, int rumourAppetite, List<String> phrasesWin,
             List<String> phrasesDraw, List<String> phrasesLoss, List<String> phrasesNeedleWin,
-            List<String> phrasesNeedleLoss, String country, Integer from, Integer until) {
+            List<String> phrasesNeedleLoss, String country, Integer from, Integer until, List<String> provinces) {
+
+        /** a paper with no province list (covers its whole region) */
+        public Paper(String id, String name, String tagline, List<String> regions, String tone, String palette,
+                String rule, String mastheadScale, String mastheadAlign, int columns, String headings,
+                List<String> favours, List<String> needles, int rumourAppetite, List<String> phrasesWin,
+                List<String> phrasesDraw, List<String> phrasesLoss, List<String> phrasesNeedleWin,
+                List<String> phrasesNeedleLoss, String country, Integer from, Integer until) {
+            this(id, name, tagline, regions, tone, palette, rule, mastheadScale, mastheadAlign, columns, headings,
+                    favours, needles, rumourAppetite, phrasesWin, phrasesDraw, phrasesLoss, phrasesNeedleWin,
+                    phrasesNeedleLoss, country, from, until, List.of());
+        }
 
         /** a paper of a country's press with no dated span (always in print) */
         public Paper(String id, String name, String tagline, List<String> regions, String tone, String palette,
@@ -76,6 +87,15 @@ public final class Press {
         /** @return true when the paper covers this pool region (the fallback covers none by name) */
         public boolean covers(String regionId) {
             return regionId != null && regions.contains(regionId);
+        }
+
+        /**
+         * FIX-NAC67-I: true when the paper reads for a club of this province (a slug, see {@code Provinces}). A paper
+         * with no {@code provinces} in the data covers its whole region; a club with no known province keeps the
+         * region's paper (no change for data that names no province).
+         */
+        public boolean coversProvince(String provinceSlug) {
+            return provinces == null || provinces.isEmpty() || provinceSlug == null || provinces.contains(provinceSlug);
         }
 
         /** @return true when the paper sets its section headings in capitals */
@@ -134,7 +154,7 @@ public final class Press {
                     r.str("palette"), r.str("rule"), r.str("mastheadScale"), r.str("mastheadAlign"),
                     r.integer("columns"), r.str("headings"), r.refs("favours"), r.refs("needles"),
                     r.integer("rumourAppetite"), r.strs("phrasesWin"), r.strs("phrasesDraw"), r.strs("phrasesLoss"),
-                    r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss"), r.ref("country"), r.integer("from"), r.integer("until")));
+                    r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss"), r.ref("country"), r.integer("from"), r.integer("until"), r.strs("provinces")));
         }
         // DC-03c: the default press is the country of the file's first paper (England's, said in the data)
         String first = out.isEmpty() || !out.get(0).hasCountry() ? null : out.get(0).country();
@@ -199,9 +219,17 @@ public final class Press {
 
     /** @return the paper of a pool region: the one that covers it, else the fallback paper (no regions), else {@link #FALLBACK} */
     public Paper forRegion(String regionId) {
+        return forRegion(regionId, null);
+    }
+
+    /**
+     * FIX-NAC67-I: as {@link #forRegion(String)}, but a paper that names its provinces only covers a club of one of them;
+     * a club of another province of the region reads the national fallback paper, not another province's paper.
+     */
+    public Paper forRegion(String regionId, String provinceSlug) {
         Paper fallback = null;
         for (Paper p : papers.values()) {
-            if (p.covers(regionId)) {
+            if (p.covers(regionId) && p.coversProvince(provinceSlug)) {
                 return p;
             }
             if (p.regions().isEmpty() && fallback == null) {

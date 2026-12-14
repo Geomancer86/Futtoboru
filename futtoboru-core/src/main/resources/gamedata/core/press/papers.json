@@ -505,6 +505,9 @@
     "regions": [
       "arg-interior"
     ],
+    "provinces": [
+      "tucuman"
+    ],
     "country": "argentina",
     "tone": "sober",
     "palette": "buff",
