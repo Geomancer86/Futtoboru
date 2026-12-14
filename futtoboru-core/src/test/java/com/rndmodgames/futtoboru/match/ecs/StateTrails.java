@@ -24,19 +24,19 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * the trails are rewritten (the final-hash check then still fails until the constants are set to each trail's last
  * line).
  */
-final class StateTrails {
+public final class StateTrails {
 
     static final String WRITE_PROPERTY = "futtoboru.golden.write";
     private static final Path DIR = Paths.get("src", "test", "resources", "ecs-golden");
 
     /** A finished match and its trail. */
-    record Run(EcsMatchResult result, StateTrail trail) {
+    public record Run(EcsMatchResult result, StateTrail trail) {
     }
 
     private StateTrails() {
     }
 
-    static Run play(EcsMatchEngine engine, EcsMatchInput input, RandomSource rng) {
+    public static Run play(EcsMatchEngine engine, EcsMatchInput input, RandomSource rng) {
         return play(engine, input, rng, -1, null);
     }
 
@@ -70,7 +70,7 @@ final class StateTrails {
      * Checks {@code run} against the golden trail {@code name} and the golden final hash. On a mismatch the message
      * names the first bad minute.
      */
-    static void assertGolden(String name, long goldenFinalHash, Run run) {
+    public static void assertGolden(String name, long goldenFinalHash, Run run) {
         StateTrail actual = run.trail();
         if (Boolean.getBoolean(WRITE_PROPERTY)) {
             write(name, actual);
@@ -85,6 +85,23 @@ final class StateTrails {
                     + Long.toHexString(goldenFinalHash) + " " + run.result());
         }
         assertEquals(goldenFinalHash, run.result().finalStateHash(), name + ": final hash");
+    }
+
+    /**
+     * As {@link #assertGolden} for a match with added time (1898 on): its trail stops at the last whole minute, before
+     * the final whistle, so the trail is checked minute by minute and the final hash on its own (CAL-STEP-GOLD).
+     */
+    public static void assertGoldenWithAddedTime(String name, long goldenFinalHash, Run run) {
+        if (Boolean.getBoolean(WRITE_PROPERTY)) {
+            write(name, run.trail());
+        }
+        String bad = StateTrail.report(load(name), run.trail());
+        if (bad != null) {
+            fail(name + ": " + bad + "; final " + Long.toHexString(run.result().finalStateHash()) + ", golden "
+                    + Long.toHexString(goldenFinalHash) + " " + run.result());
+        }
+        assertEquals(goldenFinalHash, run.result().finalStateHash(),
+                () -> name + ": final hash " + Long.toHexString(run.result().finalStateHash()));
     }
 
     /** The golden trail, from the source tree when run from the module directory, else from the classpath. */
