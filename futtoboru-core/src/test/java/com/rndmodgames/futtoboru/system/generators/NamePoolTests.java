@@ -134,6 +134,23 @@ class NamePoolTests {
         }
     }
 
+    /** POL-BAR (D89): a generated official never carries a real president's or office-holder's full name. */
+    @Test
+    void realPresidentsAndOfficeHoldersAreBarredForGeneratedOfficials() {
+        NamePool arg = POOLS.get("argentina");
+        String[][] real = { { "Santiago", "Saccol" }, { "Alberto", "Armando" }, { "Raúl", "Colombo" } };
+        for (String[] r : real) {
+            assertTrue(arg.isBarred(r[0], r[1]), r[0] + " " + r[1] + " is a real president or AFA office-holder");
+        }
+        // draw() is the one door every generated official passes (OfficeHolders, ExecSeat, ClubBoardElection, Advisors)
+        for (int decade = 1900; decade <= 1930; decade += 10) {
+            for (int i = 0; i < 1500; i++) {
+                String[] n = arg.draw(decade + 5, RandomSource.seeded(i));
+                assertFalse(arg.isBarred(n[0], n[1]), n[0] + " " + n[1]);
+            }
+        }
+    }
+
     @Test
     void drawIsDeterministicAndTakesTwoNumbers() {
         NamePool arg = POOLS.get("argentina");
