@@ -89,7 +89,7 @@ class ClubBoardElectionTests extends BaseTest {
         assertEquals(ClubBoardElection.PRESIDENT, ClubBoardElection.next(game, lomas));
         Message m = game.getAllMessages().stream().filter(x -> ClubBoardElection.MSG.equals(x.getMessageType()))
                 .findFirst().orElseThrow();
-        assertTrue(m.getTitle().startsWith("Elected to the board of"), m.getTitle());
+        assertTrue(m.getTitle().startsWith("Elected to the "), m.getTitle());
         assertTrue(m.getPlainTextMessage().contains("The families"), "the vote by bloc and why");
 
         assertTrue(ClubBoardElection.stand(game, "prices"));

@@ -190,7 +190,7 @@ public final class HistBlock {
                 LanguageModLoader.format(carried ? "hist_carried" : "hist_blocked", Bodies.nameOf(body, meeting), after, kept));
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(meeting, r, options));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
         Message m = FormatProposal.letter(body.id(), LanguageModLoader.format("hist_title", Bodies.nameOf(body, meeting)), text.toString(),
                 key(body.id(), comp, year), meeting.minusDays(1));

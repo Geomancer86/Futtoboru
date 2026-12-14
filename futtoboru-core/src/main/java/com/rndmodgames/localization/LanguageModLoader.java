@@ -495,7 +495,17 @@ public class LanguageModLoader {
 	    for (int i = 0; i < args.length; i++) {
 	        result = result.replace("{" + i + "}", String.valueOf(args[i]));
 	    }
-	    return result;
+	    return args.length == 0 ? result : noDoubleArticle(result);
+	}
+
+	private static final java.util.regex.Pattern DOUBLE_THE = java.util.regex.Pattern.compile("\\b([Tt]he) [Tt]he\\b(?= [A-Za-z])");
+
+	/**
+	 * FIX-POL88 (POL88-02): a pattern that says "the {0}" given a name that already carries its article ("The Football
+	 * Association") would read "the The Football Association"; the second article goes, so no call site has to care.
+	 */
+	public static String noDoubleArticle(String text) {
+	    return text == null || text.length() < 7 ? text : DOUBLE_THE.matcher(text).replaceAll("$1");
 	}
 
 	private static Properties fallback;

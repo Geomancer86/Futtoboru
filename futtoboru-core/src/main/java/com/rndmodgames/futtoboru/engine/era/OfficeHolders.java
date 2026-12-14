@@ -459,13 +459,19 @@ public final class OfficeHolders {
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("asm_election_title", Bodies.nameOf(body, day), post));
-        m.setPlainTextMessage(kept ? LanguageModLoader.format(years == 1 ? "asm_election_kept_one" : "asm_election_kept", winner, post, Bodies.nameOf(body, day), years, old)
-                : LanguageModLoader.format(years == 1 ? "asm_election_new_one" : "asm_election_new", winner, post, Bodies.nameOf(body, day), years, old));
+        String key = (kept ? "asm_election_kept" : "asm_election_new") + (years == 1 ? "_one" : "");
+        m.setPlainTextMessage(LanguageModLoader.format(key, winner, post, Bodies.nameOf(body, day), years, old));
         m.setMessageTime(day.atStartOfDay());
         m.setActionData(body.id() + "|" + day);
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
+    }
+
+    /** FIX-POL88 (POL88-05): the word of a need dimension as the era words it (a dated {@code needword} row), else the default */
+    public static String needWord(String dim, java.time.LocalDate day) {
+        String key = Blocs.needWordKey(dim, day);
+        return key != null && !LanguageModLoader.getValue(key).equals(key) ? LanguageModLoader.getValue(key) : word("asm_need_", dim);
     }
 
     /** the bundle word for {@code prefix + id}, else the id (data the bundle does not know yet) */

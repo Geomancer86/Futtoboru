@@ -138,7 +138,54 @@ public final class Council {
         if (game != null && today != null && body != null && body.meets()
                 && today.equals(body.meeting(today.getYear())) && !today.isBefore(body.from())) {
             countyRung(game, today.getYear());
+            Message m = meetingLetter(game, today, data, body);
+            if (m != null) {
+                if (messages != null) {
+                    messages.deliverMessage(m);
+                }
+                sent.add(m);
+            }
         }
         return sent;
+    }
+
+    public static final String MSG_MEETING = "COUNCIL_MEETING";
+
+    /**
+     * FIX-POL88 (POL88-07): in Historical the meeting day sends no question or vote, so the seat is told what the council
+     * did that day: the sourced business it carried (the dated laws of the year) and that he sits on it. Informational,
+     * once a year; null when he does not sit, the career is not Historical or it went out already.
+     */
+    static Message meetingLetter(SaveGame game, LocalDate today, LivingHistoryData data, LivingHistoryData.Body body) {
+        if (!seated(game) || !Delegate.ceremonial(game)
+                || game.getDelegateBook().containsKey("council meeting " + today.getYear())) {
+            return null;
+        }
+        game.getDelegateBook().put("council meeting " + today.getYear(), "sent");
+        String name = Bodies.nameOf(data, body, today);
+        StringBuilder text = new StringBuilder(com.rndmodgames.localization.LanguageModLoader.format("council_meeting_text",
+                name, com.rndmodgames.localization.GameFormat.mediumDate(today)));
+        com.rndmodgames.futtoboru.system.data.EraProfile era = EraRules.loadedProfile();
+        Delegate.Brief b = era == null ? null : Delegate.brief(game, data, era, body.id(), today.getYear());
+        if (b != null && !b.motions().isEmpty()) {
+            text.append("\n\n").append(com.rndmodgames.localization.LanguageModLoader.getValue("council_meeting_business"));
+            for (Delegate.Item it : b.motions()) {
+                text.append("\n- ").append(it.title());
+            }
+        } else {
+            text.append("\n\n").append(com.rndmodgames.localization.LanguageModLoader.getValue("council_meeting_quiet"));
+        }
+        Message m = new Message();
+        m.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.AUTHORITY);
+        m.setMessageType(MSG_MEETING);
+        m.setSender(body.id());
+        m.setPriority(com.rndmodgames.futtoboru.data.MessagePriority.NORMAL);
+        m.setTitle(com.rndmodgames.localization.LanguageModLoader.format("council_meeting_title", name));
+        m.setPlainTextMessage(text.toString());
+        m.setMessageTime(today.atStartOfDay());
+        m.setActionData(body.id() + "|" + today.getYear());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
     }
 }

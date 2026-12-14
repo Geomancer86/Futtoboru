@@ -35,7 +35,7 @@ public final class Blocs {
 
     /** One row of the file. */
     record Row(String type, String bloc, String criterion, String op, double value, double disposition, String body,
-            String country, int from, int to) {
+            String country, String word, int from, int to) {
 
         boolean holds(String forCountry, int year) {
             return year >= from && year <= to && (country == null || country.equals(forCountry));
@@ -58,6 +58,21 @@ public final class Blocs {
                 }
             }
             return new ArrayList<>(out);
+        }
+
+        /**
+         * FIX-POL88 (POL88-01): the division number a club in no league counts as on that year (rows of type
+         * {@code outside}, value = the level), or null when such clubs are in no bloc (the default).
+         */
+        Integer outsideLevel(String country, int year) {
+            Row best = null;
+            for (Row r : rows) {
+                if ("outside".equals(r.type) && r.holds(country, year)
+                        && (best == null || (r.country != null && best.country == null) || r.from > best.from)) {
+                    best = r;
+                }
+            }
+            return best == null ? null : (int) best.value;
         }
 
         /** The rows of one bloc that hold; a country row replaces the default rows of the same criterion. */
@@ -111,7 +126,7 @@ public final class Blocs {
         for (JsonValue r = root.child; r != null; r = r.next) {
             rows.add(new Row(r.getString("type", "bloc"), r.getString("bloc"), r.getString("criterion", ""),
                     r.getString("op", "=="), r.getDouble("value", 0), r.getDouble("disposition", 0),
-                    r.getString("body", null), r.getString("country", null), r.getInt("from", Integer.MIN_VALUE),
+                    r.getString("body", null), r.getString("country", null), r.getString("word", null), r.getInt("from", Integer.MIN_VALUE),
                     r.getInt("to", Integer.MAX_VALUE)));
         }
         return rows;
@@ -122,6 +137,49 @@ public final class Blocs {
     /** The bloc kinds the country has on a day (file order). */
     public static List<String> kinds(String country, LocalDate day) {
         return data().kinds(country, day.getYear());
+    }
+
+    /**
+     * FIX-POL88 (POL88-05): the language key of a dated word for a need dimension (rows of type {@code needword}, bloc =
+     * the dimension, word = the key), or null when the era keeps the default word.
+     */
+    public static String needWordKey(String dim, LocalDate day) {
+        if (dim == null || day == null) {
+            return null;
+        }
+        String found = null;
+        int from = Integer.MIN_VALUE;
+        for (Row r : data().rows()) {
+            if ("needword".equals(r.type) && r.bloc.equals(dim) && r.word != null && r.holds(null, day.getYear())
+                    && r.from >= from) {
+                found = r.word;
+                from = r.from;
+            }
+        }
+        return found;
+    }
+
+    /**
+     * FIX-POL88 (POL88-03): may an executive question be put to a body in {@code year}? Rows of type {@code question}
+     * (bloc = the question id, optional body, from/to) date a question: with none the question is always open, with
+     * some it is open only inside one of them.
+     */
+    public static boolean questionOpen(String bodyId, String question, int year) {
+        boolean dated = false;
+        for (Row r : data().rows()) {
+            if ("question".equals(r.type) && r.bloc.equals(question) && (r.body == null || r.body.equals(bodyId))) {
+                dated = true;
+                if (year >= r.from && year <= r.to) {
+                    return true;
+                }
+            }
+        }
+        return !dated;
+    }
+
+    /** FIX-POL88 (POL88-01): the division a club in no league counts as in the country that year, or null (no bloc takes it). */
+    public static Integer outsideLevel(String country, LocalDate day) {
+        return day == null ? null : data().outsideLevel(country, day.getYear());
     }
 
     /** The non-voting stakeholders of a body (rows naming no body count for every body). */
@@ -148,19 +206,31 @@ public final class Blocs {
     static Map<String, List<Long>> compute(Table table, String country, List<Club> clubs, LocalDate day,
             java.util.function.ToIntFunction<Club> level) {
         int year = day.getYear();
+        Integer outside = table.outsideLevel(country, year);
         List<Club> sorted = new ArrayList<>();
+        Set<Long> outsiders = new LinkedHashSet<>();
         for (Club c : clubs) {
-            if (c != null && c.getId() != null && c.getCurrentLeague() != null && level.applyAsInt(c) != Integer.MAX_VALUE) {
+            if (c == null || c.getId() == null) {
+                continue;
+            }
+            if (c.getCurrentLeague() != null && level.applyAsInt(c) != Integer.MAX_VALUE) {
                 sorted.add(c);
+            } else if (c.getCurrentLeague() == null && outside != null) {
+                sorted.add(c); // POL88-01: a club of the association in no league (data: the era's outside level)
+                outsiders.add(c.getId());
             }
         }
         sorted.sort(Comparator.comparing(Club::getId));
+        final java.util.function.ToIntFunction<Club> inLeague = level;
+        final java.util.function.ToIntFunction<Club> lvl = c -> outsiders.contains(c.getId()) ? outside : inLeague.applyAsInt(c);
+        List<Club> ranked = new ArrayList<>(sorted);
+        ranked.removeIf(c -> outsiders.contains(c.getId())); // outsiders never take a place among the greatest names
         // REV-ASM: a modern start caps every stature at the era ceiling (all equal), so ties go to the bigger ground
-        Map<Long, Integer> statureRank = rank(sorted, c -> -ClubStature.points(c),
+        Map<Long, Integer> statureRank = rank(ranked, c -> -ClubStature.points(c),
                 c -> c.getStadium() == null || c.getStadium().getCapacity() == null ? 0 : -c.getStadium().getCapacity());
-        Map<Long, Integer> balanceRank = rank(sorted,
+        Map<Long, Integer> balanceRank = rank(ranked,
                 c -> c.getClubBalance() == null ? 0 : -c.getClubBalance().doubleValue());
-        java.util.Set<Long> capital = capitalRegions(sorted, level);
+        java.util.Set<Long> capital = capitalRegions(ranked, lvl);
         Map<String, List<Long>> out = new LinkedHashMap<>();
         for (String bloc : table.kinds(country, year)) {
             List<Row> rules = table.rulesOf(bloc, country, year);
@@ -171,13 +241,13 @@ public final class Blocs {
                     double v;
                     switch (r.criterion) {
                     case "division":
-                        v = level.applyAsInt(c);
+                        v = lvl.applyAsInt(c);
                         break;
                     case "stature-rank":
-                        v = statureRank.get(c.getId());
+                        v = statureRank.getOrDefault(c.getId(), Integer.MAX_VALUE);
                         break;
                     case "balance-rank":
-                        v = balanceRank.get(c.getId());
+                        v = balanceRank.getOrDefault(c.getId(), Integer.MAX_VALUE);
                         break;
                     case "capital-region":
                         v = c.getState() == null || c.getState().getId() == null || capital.isEmpty()

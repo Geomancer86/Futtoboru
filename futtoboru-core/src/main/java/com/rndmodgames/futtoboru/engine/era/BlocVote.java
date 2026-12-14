@@ -424,11 +424,25 @@ public final class BlocVote {
                 PerceptionStars.withText(what, stars));
     }
 
+    /** FIX-POL88 (POL88-06): the player's list label ("Your list") reads in lower case inside a sentence; a man's name stays */
+    static String inSentence(String label) {
+        if (label != null && !label.isEmpty() && (label.equals(LanguageModLoader.getValue("exec_your_list"))
+                || label.equals(LanguageModLoader.getValue("asm_club_your_list")))) {
+            return Character.toLowerCase(label.charAt(0)) + label.substring(1);
+        }
+        return label;
+    }
+
     /** the result line of a group with its why: needs met or not, trust in the chair, favours owed */
     public static String whyText(SavedGroup g, String winner) {
+        return whyText(g, winner, null);
+    }
+
+    /** as {@link #whyText(SavedGroup, String)} with the need worded as the era words it (POL88-05) */
+    public static String whyText(SavedGroup g, String winner, java.time.LocalDate day) {
         String need = g.need() == null ? LanguageModLoader.getValue("asm_why_no_need")
                 : LanguageModLoader.format(g.met() ? "asm_why_need_met" : "asm_why_need_unmet",
-                        OfficeHolders.word("asm_need_", g.need()), winner);
+                        OfficeHolders.needWord(g.need(), day), inSentence(winner));
         String why = need + LanguageModLoader.format("asm_why_trust", trustWords(g.trust()))
                 + (g.favours() > 0 ? LanguageModLoader.getValue("asm_why_favours") : "");
         String name = groupName(g.id(), g.kind());
