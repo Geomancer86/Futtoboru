@@ -116,7 +116,7 @@ public final class SaveCodec {
      * an older save has none, ASM-23);
      * 24: the politics state holds the clean tools offered and adopted; an older save has none, ASM-24).
      */
-    public static final int SAVE_VERSION = 24;
+    public static final int SAVE_VERSION = Integer.valueOf(24);
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;
