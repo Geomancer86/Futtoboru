@@ -73,6 +73,19 @@ class FixArgRev07bTests extends BaseTest {
     }
 
     @Test
+    void theAimOfAZonedDivisionNamesTheZone() {
+        // BIG67-02: "top 3 of the Argentine Primera Division" read as the whole league; the place is judged in the zone
+        Futtoboru app = new Futtoboru(1967L);
+        SaveGame game = start(app, "boca-juniors");
+        Club boca = game.getCurrentClub();
+        ClubCommittee c = boca.getCommittee();
+        CommitteeManager.setExpectations(game, boca, c, 1967, game.getGameDate());
+        String aim = CommitteeManager.expectationLines(game, c, boca).get(0);
+        assertTrue(aim.contains("your zone"), aim);
+        assertTrue(aim.contains("" + c.getTargetPosition()), aim);
+    }
+
+    @Test
     void anUnsectionedLeagueKeepsItsOneTable() {
         Futtoboru app = new Futtoboru(1967L);
         SaveGame game = start(app, "boca-juniors");

@@ -342,7 +342,7 @@ public final class TabledMotions {
         c.setTabledOpen(null);
         c.addMotion(m);
         if (messages != null && TeamSheets.isManaged(club, game)) {
-            messages.deliverMessage(result(club, m, n, now));
+            messages.deliverMessage(result(game, club, m, n, now));
         }
         return m;
     }
@@ -443,11 +443,22 @@ public final class TabledMotions {
         return letter;
     }
 
-    private static Message result(Club club, CommitteeMotion m, int[] n, LocalDateTime now) {
+    private static Message result(SaveGame game, Club club, CommitteeMotion m, int[] n, LocalDateTime now) {
         String what = LanguageModLoader.getValue(kindKey(m.getKind()));
-        String text = LanguageModLoader.format(m.isPassed() ? "tabled_result_carried" : "tabled_result_lost", what,
-                GameFormat.integer(n[0]), GameFormat.integer(n[1])) + "\n"
+        boolean voted = n[0] > n[1];
+        String text = LanguageModLoader.format(m.isPassed() ? "tabled_result_carried" : voted ? "tabled_result_voted_undone"
+                : "tabled_result_lost", what, GameFormat.integer(n[0]), GameFormat.integer(n[1])) + "\n"
                 + LanguageModLoader.getValue(stanceKey(m.getStance()));
+        if (!m.isPassed() && voted) { // BIG67-09: the room was for it but it could not be done: say why, not "lost"
+            text += "\n" + LanguageModLoader.getValue(CommitteeMotion.SACK_TRAINER.equals(m.getKind())
+                    ? "tabled_why_undone_sack_trainer" : "tabled_why_undone");
+        } else if (m.isPassed() && CommitteeMotion.SACK_TRAINER.equals(m.getKind()) && !m.isAmended()) {
+            com.rndmodgames.futtoboru.data.jobs.TrainerSearch search = TrainerHiring.searchOf(game, club);
+            if (search != null && search.getNoticeEnds() != null) { // BIG67-09: when the notice takes effect
+                text += "\n" + LanguageModLoader.format("tabled_sack_notice",
+                        GameFormat.mediumDate(search.getNoticeEnds().toLocalDate()));
+            }
+        }
         return base(MSG_RESULT, LanguageModLoader.format("tabled_result_title", what, GameFormat.mediumDate(now.toLocalDate())), text, now);
     }
 

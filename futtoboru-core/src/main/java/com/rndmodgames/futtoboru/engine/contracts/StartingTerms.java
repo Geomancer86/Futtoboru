@@ -137,7 +137,8 @@ public final class StartingTerms {
         double cap = means.doubleValue() / band.getSquadSize() * MEANS_ASK_MULTIPLE;
         int shillings = Math.max(minWageShillings(club), (int) Math.floor(cap * 20));
         BigDecimal capPounds = ContractBand.ofShillings(shillings);
-        return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band : band.cappedAt(capPounds);
+        return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band
+                : band.scaledTo(capPounds, ContractBand.ofShillings(minWageShillings(club))); // BIG67-03: the spread stays
     }
 
     /**
