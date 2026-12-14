@@ -95,22 +95,33 @@ class PressZoneEcsTest {
         // CAL-TAC66: goToMan now pushes its line up 5 m and holds back only in its own third, so it wins about as many
         // balls in their half as the zone (368 v 373 on these seeds). CAL-TAC66-B re-pin: the zone presses only with
         // the legs for it (0.45 of the reserve) and its pressers are out of the play after a press played through, so
-        // it wins a little fewer there than going to the man everywhere (340 v 373); not fewer beyond 15 %
+        // it wins a little fewer there than going to the man everywhere (340 v 373); not fewer beyond 15 %. CAL-PRESS-B
+        // re-pin: one extra man in the zone (was two) and the reserve gate at 0.55: 325 v 373 (wait 299)
         assertTrue(high >= 0.85 * man, "the zone wins about as many there as go to the man: " + high + " vs " + man);
     }
 
     /**
-     * CAL-TAC66-B: a press played through (the ball out of the zone toward the presser's goal, still the other
-     * side's) opens the beaten window on the pressing side's phase component; a side without a zone never sets it.
+     * CAL-TAC66-B: a press played through opens the beaten window on the pressing side's phase component; a side
+     * without a zone never sets it. CAL-PRESS-B: only a real break opens it: far fewer windows than balls the other side
+     * takes out of the zone (CAL-TAC66-B's rule, replayed here), and each opens with the other side owning the ball and
+     * a man of the side from behind its forward line upfield of it.
      */
     @Test
-    void aPressPlayedThroughOpensTheBeatenWindowOnlyForAZone() {
-        assertTrue(beatenTicks(knobs("pressHigh")) > 0, "pressHigh: the window opens");
-        assertEquals(0, beatenTicks(knobs("goToMan")), "no zone: never");
+    void onlyARealBreakOpensTheBeatenWindowAndOnlyForAZone() {
+        int[] high = beaten(knobs("pressHigh"));
+        System.out.println(String.format(Locale.ROOT,
+                "CAL-PRESS-B beaten windows %d (balls out of the zone %d), open ticks %d", high[1], high[2], high[0]));
+        assertTrue(high[0] > 0, "pressHigh: the window opens");
+        assertTrue(high[1] * 3 < high[2], "a real break, not every ball out of the zone: " + high[1] + " v " + high[2]);
+        assertEquals(0, high[3], "every window opens with the ball the other side's");
+        assertEquals(0, beaten(knobs("goToMan"))[0], "no zone: never");
     }
 
-    /** Ticks the home side's beaten-press window was open in one seeded match. */
-    private static int beatenTicks(List<TacticKnobs> knobs) {
+    /**
+     * The home side's beaten-press window in one seeded match: {ticks open, windows opened, balls the away side took
+     * out of the zone (the old rule), windows opened without the away side owning the ball}.
+     */
+    private static int[] beaten(List<TacticKnobs> knobs) {
         String key = "cal-tac66-b";
         EcsMatchInput.Side h = new EcsMatchInput.Side(TeamSheet.stub(Shape.FOUR_TWO_FOUR),
                 EcsMatchEngineAdapter.styleOf(ClubStyle.COMBINATION), List.of(), knobs);
@@ -118,22 +129,51 @@ class PressZoneEcsTest {
                 EcsMatchEngineAdapter.styleOf(ClubStyle.COMBINATION));
         EcsMatchInput in = new EcsMatchInput(key, new UniformPitch(Surface.DRY, PitchConditions.DRY), 0.0, HALF, h, a);
         EcsMatchEngine.Live live = engine().start(in, RandomSource.seeded(1965L).fork("match:" + key));
+        var engine = live.world().engine();
         com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent home = null;
-        for (Entity e : live.world().engine().getEntitiesFor(
+        for (Entity e : engine.getEntitiesFor(
                 Families.all(com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class))) {
             var ph = e.getComponent(com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class);
             if (ph.team == Team.HOME.ordinal()) {
                 home = ph;
             }
         }
-        int open = 0;
-        while (!live.finished()) {
-            live.tick();
-            if (home.pressBeatenUntil > live.world().tickCount()) {
-                open++;
+        TeamTacticsComponent tc = null;
+        for (Entity e : engine.getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
+            if (e.getComponent(TeamTacticsComponent.class).team == Team.HOME) {
+                tc = e.getComponent(TeamTacticsComponent.class);
             }
         }
-        return open;
+        Entity ballE = engine.getEntitiesFor(Families.all(BallComponent.class)).get(0);
+        BallComponent ball = ballE.getComponent(BallComponent.class);
+        PlayStateComponent play = ballE.getComponent(PlayStateComponent.class);
+        double hl = 52.5;
+        int open = 0, windows = 0, exits = 0, notTheirs = 0;
+        long last = -1;
+        boolean pressing = false;
+        while (!live.finished()) {
+            live.tick();
+            long t = live.world().tickCount();
+            if (home.pressBeatenUntil > t) {
+                open++;
+                if (home.pressBeatenUntil != last) {
+                    windows++;
+                    notTheirs += home.ownerTeam == Team.AWAY.ordinal() ? 0 : 1;
+                    last = home.pressBeatenUntil;
+                }
+            }
+            PossessionComponent poss = ballE.getComponent(PossessionComponent.class);
+            int touch = poss == null ? -1 : poss.lastTouchTeam;
+            if (!play.inPlay() || touch != Team.AWAY.ordinal()) {
+                pressing = false;
+            } else if (tc.knobs().inPressZone(tc.attackSign * ball.x, hl)) {
+                pressing = true;
+            } else if (pressing) {
+                pressing = false;
+                exits++;
+            }
+        }
+        return new int[] { open, windows, exits, notTheirs };
     }
 
     private static EcsMatchEngine engine() {
