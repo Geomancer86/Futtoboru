@@ -190,6 +190,8 @@ public final class CommitteeManager {
         if (newSeason && c.getSeasonYear() != null && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())) {
             if (leagueSeasonPending(league, c.getSeasonYear()) && today.toLocalDate().isBefore(SeasonWindow.leagueWaitEnds(today.getYear()))) {
                 newSeason = false; // the League season runs into April: judge it when its table is final
+            } else if (finalsPending(club, today)) {
+                newSeason = false; // CUP65-09: a cup tie or final still to play: judge the season after it
             } else {
                 review(game, club, c, today, ours, messages);
             }
@@ -205,7 +207,7 @@ public final class CommitteeManager {
                 messages.deliverMessage(expectationsLetter(game, club, c, today));
             }
         } else if (!newSeason && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())
-                && leagueSeasonOver(league, c.getSeasonYear())) {
+                && leagueSeasonOver(league, c.getSeasonYear()) && !finalsPending(club, today)) {
             review(game, club, c, today, ours, messages);
         }
 
@@ -1051,6 +1053,54 @@ public final class CommitteeManager {
         return new int[] { played, won };
     }
 
+    /** CUP65-09: how far ahead (days) a club's cup tie still holds its season's review back (placeholder, D30) */
+    static final int FINALS_WAIT_DAYS = 60;
+
+    /** CUP65-09: true while the club has a cup tie or final still to play within {@value #FINALS_WAIT_DAYS} days */
+    static boolean finalsPending(Club club, LocalDateTime today) {
+        if (club == null || today == null || club.getScheduledMatches() == null) {
+            return false;
+        }
+        LocalDateTime horizon = today.plusDays(FINALS_WAIT_DAYS);
+        for (Match m : club.getScheduledMatches()) {
+            if (m != null && m.getMatchType() != null && m.getMatchType() == Match.CUP_MATCH && !m.isTestMatch()
+                    && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null
+                    && !m.getMatchDateTime().isBefore(today) && !m.getMatchDateTime().isAfter(horizon)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** CUP65-09: +1 a cup won this season, 0 a final reached, from the editions finished since {@code from} */
+    static int trophyKind(SaveGame game, Club club, LocalDateTime from) {
+        int best = -1;
+        if (game == null || club == null || club.getId() == null || game.getAllCups() == null) {
+            return best;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition cup : game.getAllCups()) {
+            if (cup == null || cup.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : cup.getEditions()) {
+                if (e == null || e.getStartDate() == null || e.getStartDate().isBefore(from)) {
+                    continue;
+                }
+                if (club.getId().equals(e.getChampionsId())) {
+                    return 1;
+                }
+                if (club.getId().equals(e.getRunnersUpId())) {
+                    best = 0;
+                }
+            }
+        }
+        return best;
+    }
+
+    /** CUP65-09 (placeholder, D30): the confidence a cup won or a final reached adds to the season's verdict */
+    static final int TROPHY_WON_DELTA = 6;
+    static final int TROPHY_FINAL_DELTA = 3;
+
     /** The season's expectations judged: confidence moves, the player's club gets the review. */
     static void review(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
             MessageManager messages) {
@@ -1097,6 +1147,12 @@ public final class CommitteeManager {
                 lines.append(LanguageModLoader.format(met ? "committee_review_cup_met" : "committee_review_cup_missed",
                         won)).append('\n');
             }
+        }
+        int trophy = trophyKind(game, club, from);
+        if (trophy >= 0) { // CUP65-09: a cup won or a final reached shows in the verdict
+            delta += trophy == 1 ? TROPHY_WON_DELTA : TROPHY_FINAL_DELTA;
+            lines.append(LanguageModLoader.getValue(trophy == 1 ? "committee_review_trophy_won"
+                    : "committee_review_trophy_final")).append('\n');
         }
         if (newMan(c, today, ours ? newManDays(game) : NEW_MAN_DAYS)) {
             delta = 0; // FIX-AGM: a man engaged in the season's last weeks is not judged on a season he did not run
