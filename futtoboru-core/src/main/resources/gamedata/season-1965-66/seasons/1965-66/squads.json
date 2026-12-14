@@ -301,6 +301,7 @@
     "balance": 71600,
     "wageBill": 76687,
     "subscriptions": 78572,
+    "leagueCrowdAverage": 38498,
     "foreignGuarantee": 21520,
     "manager": "harry-catterick-1917",
     "president": "e-holland-hughes-1909"
@@ -448,6 +449,7 @@
     "balance": 59300,
     "wageBill": 74900,
     "subscriptions": 76700,
+    "leagueCrowdAverage": 22366,
     "foreignGuarantee": 21520,
     "manager": "alan-brown-1922",
     "president": "andrew-stephen-1906",
@@ -809,6 +811,7 @@
     "balance": 63300,
     "wageBill": 94700,
     "subscriptions": 97000,
+    "leagueCrowdAverage": 46344,
     "foreignGuarantee": 21520,
     "manager": "bill-shankly-1923",
     "president": "sidney-cecil-reakes-1904"
@@ -944,6 +947,7 @@
     "balance": 56100,
     "wageBill": 92600,
     "subscriptions": 65200,
+    "leagueCrowdAverage": 27739,
     "foreignGuarantee": 16180,
     "manager": "don-smith-1913",
     "president": "albert-alexander-jnr-1907",
@@ -1161,6 +1165,7 @@
     "balance": 32300,
     "wageBill": 53300,
     "subscriptions": 37500,
+    "leagueCrowdAverage": 18322,
     "foreignGuarantee": 16180,
     "manager": "tom-johnston-1910",
     "president": "roger-b-kaye-1915",
@@ -1384,6 +1389,7 @@
     "balance": 33800,
     "wageBill": 55700,
     "subscriptions": 39200,
+    "leagueCrowdAverage": 14398,
     "foreignGuarantee": 16180,
     "manager": "joe-mallett-1920",
     "president": "clifford-coombs-1905",
@@ -1744,6 +1750,7 @@
     "balance": 67300,
     "wageBill": 92500,
     "subscriptions": 94800,
+    "leagueCrowdAverage": 38769,
     "foreignGuarantee": 21520,
     "manager": "matt-busby-1911",
     "president": "louis-edwards-1914"
@@ -2001,6 +2008,7 @@
     "balance": 59000,
     "wageBill": 84900,
     "subscriptions": 87000,
+    "leagueCrowdAverage": 22503,
     "foreignGuarantee": 21520,
     "manager": "tony-waddington-1923",
     "president": "g-taylor-1916"
@@ -2298,6 +2306,7 @@
     "balance": 67400,
     "wageBill": 58300,
     "subscriptions": 59700,
+    "leagueCrowdAverage": 18634,
     "foreignGuarantee": 21520,
     "manager": "dave-bowen-1924",
     "president": "ted-buller-1899"
@@ -2578,6 +2587,7 @@
     "balance": 71000,
     "wageBill": 80900,
     "subscriptions": 82900,
+    "leagueCrowdAverage": 24836,
     "foreignGuarantee": 21520,
     "manager": "ron-greenwood-1922",
     "president": "reg-pratt-1905"
@@ -2819,6 +2829,7 @@
     "balance": 54500,
     "wageBill": 59900,
     "subscriptions": 61400,
+    "leagueCrowdAverage": 29036,
     "foreignGuarantee": 21520,
     "manager": "billy-wright-1925",
     "president": "denis-hill-wood-1906"
@@ -3046,6 +3057,7 @@
     "balance": 60100,
     "wageBill": 60500,
     "subscriptions": 62000,
+    "leagueCrowdAverage": 21063,
     "foreignGuarantee": 21520,
     "manager": "dick-taylor-1919",
     "president": "norman-smith-1899"
@@ -3219,6 +3231,7 @@
     "balance": 63400,
     "wageBill": 97200,
     "subscriptions": 99600,
+    "leagueCrowdAverage": 35785,
     "foreignGuarantee": 21520,
     "manager": "don-revie-1915",
     "president": "harry-reynolds-1896",
@@ -3444,6 +3457,7 @@
     "balance": 75500,
     "wageBill": 90300,
     "subscriptions": 92500,
+    "leagueCrowdAverage": 19968,
     "foreignGuarantee": 21520,
     "manager": "harry-potts-1914",
     "president": "robert-lord-1908",
@@ -3676,6 +3690,7 @@
     "balance": 65900,
     "wageBill": 92100,
     "subscriptions": 94400,
+    "leagueCrowdAverage": 31346,
     "foreignGuarantee": 21520,
     "manager": "tommy-docherty-1929",
     "president": "joe-mears-1905",
@@ -3903,6 +3918,7 @@
     "balance": 98800,
     "wageBill": 86700,
     "subscriptions": 88800,
+    "leagueCrowdAverage": 19834,
     "foreignGuarantee": 21520,
     "manager": "jimmy-hagan-1922",
     "president": "frank-denoon-1899",
@@ -4145,6 +4161,7 @@
     "balance": 65100,
     "wageBill": 82300,
     "subscriptions": 84300,
+    "leagueCrowdAverage": 22325,
     "foreignGuarantee": 21520,
     "manager": "matt-gillies-1911",
     "president": "tommy-gillies-1916",
@@ -4414,6 +4431,7 @@
     "balance": 72000,
     "wageBill": 83000,
     "subscriptions": 85000,
+    "leagueCrowdAverage": 38320,
     "foreignGuarantee": 21520,
     "manager": "bill-nicholson-1909",
     "president": "fred-wale-1895",
@@ -4659,6 +4677,7 @@
     "balance": 67200,
     "wageBill": 79800,
     "subscriptions": 81800,
+    "leagueCrowdAverage": 19405,
     "foreignGuarantee": 21520,
     "manager": "john-harris-1920",
     "president": "jimmy-rowley-1913",
@@ -4910,6 +4929,7 @@
     "balance": 72500,
     "wageBill": 69500,
     "subscriptions": 71200,
+    "leagueCrowdAverage": 16185,
     "foreignGuarantee": 21520,
     "manager": "ron-suart-1924",
     "president": "john-ruffell-1908",
@@ -5141,6 +5161,7 @@
     "balance": 66600,
     "wageBill": 74700,
     "subscriptions": 76500,
+    "leagueCrowdAverage": 33793,
     "foreignGuarantee": 21520,
     "manager": "joe-harvey-1912",
     "president": "lord-westwood-william-westwood-2nd-baron-westwood-1900",
@@ -5380,6 +5401,7 @@
     "balance": 73600,
     "wageBill": 65900,
     "subscriptions": 67500,
+    "leagueCrowdAverage": 23725,
     "foreignGuarantee": 21520,
     "manager": "johnny-carey-1917",
     "president": "g-f-sisson-1897",
@@ -5627,6 +5649,7 @@
     "balance": 74100,
     "wageBill": 68300,
     "subscriptions": 70000,
+    "leagueCrowdAverage": 34488,
     "foreignGuarantee": 21520,
     "manager": "ian-mccoll-1922",
     "president": "syd-collings-1901",
@@ -5861,6 +5884,7 @@
     "balance": 67700,
     "wageBill": 68300,
     "subscriptions": 70000,
+    "leagueCrowdAverage": 21138,
     "foreignGuarantee": 21520,
     "manager": "vic-buckingham-1920",
     "president": "tommy-trinder-1909",
@@ -6098,6 +6122,7 @@
     "balance": 41200,
     "wageBill": 43300,
     "subscriptions": 44400,
+    "leagueCrowdAverage": 13513,
     "foreignGuarantee": 21520,
     "manager": "jack-marshall-1929",
     "president": "robert-oxley-1905",
@@ -6406,6 +6431,7 @@
     "balance": 50300,
     "wageBill": 82900,
     "subscriptions": 58400,
+    "leagueCrowdAverage": 18917,
     "foreignGuarantee": 16180,
     "manager": "ted-bates-1910",
     "president": "ernest-oxley-1901"
@@ -6623,6 +6649,7 @@
     "balance": 42100,
     "wageBill": 69400,
     "subscriptions": 48900,
+    "leagueCrowdAverage": 25370,
     "foreignGuarantee": 16180,
     "manager": "jimmy-hill-1914",
     "president": "stan-kay-1898"
@@ -6840,6 +6867,7 @@
     "balance": 48600,
     "wageBill": 80100,
     "subscriptions": 56400,
+    "leagueCrowdAverage": 17297,
     "foreignGuarantee": 16180,
     "manager": "fred-ford-1923",
     "president": "peter-smith-1915"
@@ -7066,6 +7094,7 @@
     "balance": 39100,
     "wageBill": 64400,
     "subscriptions": 45300,
+    "leagueCrowdAverage": 22361,
     "foreignGuarantee": 16180,
     "manager": "andy-beattie-1921",
     "president": "arthur-drinnan-1908"
@@ -7283,6 +7312,7 @@
     "balance": 34800,
     "wageBill": 57300,
     "subscriptions": 40300,
+    "leagueCrowdAverage": 10096,
     "foreignGuarantee": 16180,
     "manager": "jack-mansell-1917",
     "president": "alex-sullivan-1902"
@@ -7500,6 +7530,7 @@
     "balance": 33300,
     "wageBill": 54900,
     "subscriptions": 38600,
+    "leagueCrowdAverage": 14151,
     "foreignGuarantee": 16180,
     "manager": "tim-ward-1926",
     "president": "george-pringle-1907"
@@ -7717,6 +7748,7 @@
     "balance": 29600,
     "wageBill": 48800,
     "subscriptions": 34400,
+    "leagueCrowdAverage": 12005,
     "foreignGuarantee": 16180,
     "manager": "bill-ridding-1922",
     "president": "william-dixon-1903"
@@ -7934,6 +7966,7 @@
     "balance": 32900,
     "wageBill": 54300,
     "subscriptions": 38200,
+    "leagueCrowdAverage": 14809,
     "foreignGuarantee": 16180,
     "manager": "dick-graham-1923",
     "president": "arthur-wait-1895"
@@ -8151,6 +8184,7 @@
     "balance": 30200,
     "wageBill": 49800,
     "subscriptions": 35100,
+    "leagueCrowdAverage": 12473,
     "foreignGuarantee": 16180,
     "manager": "bill-mcgarry-1920",
     "president": "john-cobbold-1911"
@@ -8368,6 +8402,7 @@
     "balance": 31800,
     "wageBill": 52400,
     "subscriptions": 36900,
+    "leagueCrowdAverage": 14983,
     "foreignGuarantee": 16180,
     "manager": "ron-ashman-1920",
     "president": "geoffrey-watling-1896"
@@ -8585,6 +8620,7 @@
     "balance": 32400,
     "wageBill": 53400,
     "subscriptions": 37600,
+    "leagueCrowdAverage": 12271,
     "foreignGuarantee": 16180,
     "manager": "bob-stokoe-1920",
     "president": "michael-gliksten-1912"
@@ -8802,6 +8838,7 @@
     "balance": 31600,
     "wageBill": 52100,
     "subscriptions": 36700,
+    "leagueCrowdAverage": 14023,
     "foreignGuarantee": 16180,
     "manager": "jimmy-milne-1918",
     "president": "bill-roseboom-1897"
@@ -9019,6 +9056,7 @@
     "balance": 28700,
     "wageBill": 47300,
     "subscriptions": 33300,
+    "leagueCrowdAverage": 13450,
     "foreignGuarantee": 16180,
     "manager": "raich-carter-1929",
     "president": "sam-ruffell-1905"
@@ -9236,6 +9274,7 @@
     "balance": 27900,
     "wageBill": 46000,
     "subscriptions": 32400,
+    "leagueCrowdAverage": 11005,
     "foreignGuarantee": 16180,
     "manager": "jimmy-scoular-1916",
     "president": "fred-dewey-1909"
@@ -9463,6 +9502,7 @@
     "balance": 32100,
     "wageBill": 52900,
     "subscriptions": 37200,
+    "leagueCrowdAverage": 13217,
     "foreignGuarantee": 16180,
     "manager": "derek-ufton-1919",
     "president": "billy-oakes-1904"
@@ -9690,6 +9730,7 @@
     "balance": 29700,
     "wageBill": 48900,
     "subscriptions": 34400,
+    "leagueCrowdAverage": 7667,
     "foreignGuarantee": 16180,
     "manager": "bert-head-1926",
     "president": "don-rowley-1915"
@@ -10429,6 +10470,7 @@
     "balance": 45600,
     "wageBill": 58200,
     "subscriptions": 24500,
+    "leagueCrowdAverage": 8706,
     "foreignGuarantee": 10920,
     "manager": "malky-macdonald-1922",
     "president": "dougie-mccrae-1902"
@@ -10887,6 +10929,7 @@
     "balance": 33100,
     "wageBill": 34700,
     "subscriptions": 14600,
+    "leagueCrowdAverage": 11955,
     "foreignGuarantee": 10920,
     "manager": "bob-shankly-1918",
     "president": "george-neil-1898"
@@ -11592,6 +11635,7 @@
     "balance": 31900,
     "wageBill": 52500,
     "subscriptions": 37000,
+    "leagueCrowdAverage": 14644,
     "foreignGuarantee": 16180,
     "manager": "george-smith-1927",
     "president": "billy-sillito-1902"
@@ -11809,6 +11853,7 @@
     "balance": 32600,
     "wageBill": 53700,
     "subscriptions": 37800,
+    "leagueCrowdAverage": 12067,
     "foreignGuarantee": 16180,
     "manager": "alan-ashman-1921",
     "president": "jack-chambers-1909"
@@ -12026,6 +12071,7 @@
     "balance": 26400,
     "wageBill": 43500,
     "subscriptions": 30600,
+    "leagueCrowdAverage": 7378,
     "foreignGuarantee": 16180,
     "manager": "tony-wright-1928",
     "president": "thomas-dexter-1909"
@@ -12243,6 +12289,7 @@
     "balance": 51500,
     "wageBill": 85000,
     "subscriptions": 44900,
+    "leagueCrowdAverage": 22828,
     "foreignGuarantee": 13000,
     "manager": "cliff-britton-1915",
     "president": "bob-ferrari-1904"
@@ -12460,6 +12507,7 @@
     "balance": 40000,
     "wageBill": 66000,
     "subscriptions": 34900,
+    "leagueCrowdAverage": 13978,
     "foreignGuarantee": 13000,
     "manager": "billy-gray-1913",
     "president": "don-hurst-1916"
@@ -12677,6 +12725,7 @@
     "balance": 31700,
     "wageBill": 52200,
     "subscriptions": 27600,
+    "leagueCrowdAverage": 8263,
     "foreignGuarantee": 13000,
     "manager": "alec-stock-1926",
     "president": "thomas-beecham-1908"
@@ -12894,6 +12943,7 @@
     "balance": 29700,
     "wageBill": 48900,
     "subscriptions": 25800,
+    "leagueCrowdAverage": 5181,
     "foreignGuarantee": 13000,
     "manager": "alec-mudie-1921",
     "president": "ted-picken-1904"
@@ -13111,6 +13161,7 @@
     "balance": 30600,
     "wageBill": 50500,
     "subscriptions": 26700,
+    "leagueCrowdAverage": 3263,
     "foreignGuarantee": 13000,
     "manager": "george-ainsley-1910",
     "president": "joe-buchan-1896"
@@ -13328,6 +13379,7 @@
     "balance": 28500,
     "wageBill": 46900,
     "subscriptions": 24800,
+    "leagueCrowdAverage": 7492,
     "foreignGuarantee": 13000,
     "manager": "freddie-cox-1921",
     "president": "walter-kitching-1909"
@@ -13545,6 +13597,7 @@
     "balance": 29000,
     "wageBill": 47800,
     "subscriptions": 25200,
+    "leagueCrowdAverage": 13125,
     "foreignGuarantee": 13000,
     "manager": "danny-williams-1917",
     "president": "martin-clough-1902"
@@ -13762,6 +13815,7 @@
     "balance": 29800,
     "wageBill": 49100,
     "subscriptions": 25900,
+    "leagueCrowdAverage": 8857,
     "foreignGuarantee": 13000,
     "manager": "roy-bentley-1912",
     "president": "james-bowser-1896"
@@ -13989,6 +14043,7 @@
     "balance": 27200,
     "wageBill": 44900,
     "subscriptions": 23700,
+    "leagueCrowdAverage": 9297,
     "foreignGuarantee": 13000,
     "manager": "ray-shaw-1922",
     "president": "tommy-britton-1914"
@@ -14206,6 +14261,7 @@
     "balance": 27800,
     "wageBill": 45800,
     "subscriptions": 24200,
+    "leagueCrowdAverage": 5118,
     "foreignGuarantee": 13000,
     "manager": "arthur-rowley-1921",
     "president": "arthur-bishop-1903"
@@ -14423,6 +14479,7 @@
     "balance": 26600,
     "wageBill": 43900,
     "subscriptions": 23200,
+    "leagueCrowdAverage": 7239,
     "foreignGuarantee": 13000,
     "manager": "tommy-mallett-1923",
     "president": "george-shankly-1910"
@@ -14640,6 +14697,7 @@
     "balance": 24600,
     "wageBill": 40500,
     "subscriptions": 21400,
+    "leagueCrowdAverage": 7695,
     "foreignGuarantee": 13000,
     "manager": "ken-furphy-1925",
     "president": "bill-waddington-1911"
@@ -14857,6 +14915,7 @@
     "balance": 28100,
     "wageBill": 46300,
     "subscriptions": 24500,
+    "leagueCrowdAverage": 7238,
     "foreignGuarantee": 13000,
     "manager": "gordon-clark-1911",
     "president": "roderick-whatmore-1900"
@@ -15074,6 +15133,7 @@
     "balance": 27300,
     "wageBill": 45000,
     "subscriptions": 23800,
+    "leagueCrowdAverage": 9301,
     "foreignGuarantee": 13000,
     "manager": "arthur-turner-1912",
     "president": "ernie-ainsley-1916"
@@ -15291,6 +15351,7 @@
     "balance": 27800,
     "wageBill": 45800,
     "subscriptions": 24200,
+    "leagueCrowdAverage": 12799,
     "foreignGuarantee": 13000,
     "manager": "archie-macaulay-1917",
     "president": "andy-newman-1897"
@@ -15508,6 +15569,7 @@
     "balance": 25400,
     "wageBill": 41900,
     "subscriptions": 22100,
+    "leagueCrowdAverage": 9007,
     "foreignGuarantee": 13000,
     "manager": "bert-tann-1910",
     "president": "ted-barkas-1900"
@@ -15725,6 +15787,7 @@
     "balance": 25700,
     "wageBill": 42400,
     "subscriptions": 22400,
+    "leagueCrowdAverage": 7694,
     "foreignGuarantee": 13000,
     "manager": "glyn-davies-1924",
     "president": "louis-ballsom-1914"
@@ -15942,6 +16005,7 @@
     "balance": 24700,
     "wageBill": 40700,
     "subscriptions": 21500,
+    "leagueCrowdAverage": 6329,
     "foreignGuarantee": 13000,
     "manager": "reg-flewin-1928",
     "president": "tommy-carey-1912"
@@ -16159,6 +16223,7 @@
     "balance": 25000,
     "wageBill": 41200,
     "subscriptions": 21800,
+    "leagueCrowdAverage": 6087,
     "foreignGuarantee": 13000,
     "manager": "ernie-potts-1915",
     "president": "harold-barrington-1909"
@@ -16376,6 +16441,7 @@
     "balance": 23900,
     "wageBill": 39400,
     "subscriptions": 20800,
+    "leagueCrowdAverage": 8943,
     "foreignGuarantee": 13000,
     "manager": "gordon-hurst-1917",
     "president": "jack-shankly-1913"
@@ -16593,6 +16659,7 @@
     "balance": 24000,
     "wageBill": 39500,
     "subscriptions": 20900,
+    "leagueCrowdAverage": 7536,
     "foreignGuarantee": 13000,
     "manager": "ted-fenton-1928",
     "president": "james-earle-1895"
@@ -16810,6 +16877,7 @@
     "balance": 23700,
     "wageBill": 39100,
     "subscriptions": 44161,
+    "leagueCrowdAverage": 5590,
     "foreignGuarantee": 13000,
     "manager": "ellis-stuttard-1909",
     "president": "frank-phillips-1909"
@@ -17027,6 +17095,7 @@
     "balance": 23300,
     "wageBill": 38400,
     "subscriptions": 20300,
+    "leagueCrowdAverage": 8416,
     "foreignGuarantee": 13000,
     "manager": "tommy-cavanagh-1923",
     "president": "francis-whatmore-1902"
@@ -17244,6 +17313,7 @@
     "balance": 17600,
     "wageBill": 28900,
     "subscriptions": 15300,
+    "leagueCrowdAverage": 5921,
     "foreignGuarantee": 13000,
     "manager": "tom-lockie-1910",
     "president": "harry-keetley-1908"
@@ -17461,6 +17531,7 @@
     "balance": 25100,
     "wageBill": 41400,
     "subscriptions": 14200,
+    "leagueCrowdAverage": 10398,
     "foreignGuarantee": 9360,
     "manager": "bill-leivers-1914",
     "president": "david-webster-1896"
@@ -17678,6 +17749,7 @@
     "balance": 25600,
     "wageBill": 42200,
     "subscriptions": 14500,
+    "leagueCrowdAverage": 7953,
     "foreignGuarantee": 9360,
     "manager": "bert-cavanagh-1922",
     "president": "cyril-houghton-1908"
@@ -17895,6 +17967,7 @@
     "balance": 24000,
     "wageBill": 39600,
     "subscriptions": 13600,
+    "leagueCrowdAverage": 6208,
     "foreignGuarantee": 9360,
     "manager": "frank-ofarrell-1918",
     "president": "tommy-merrie-1905"
@@ -18112,6 +18185,7 @@
     "balance": 25600,
     "wageBill": 42200,
     "subscriptions": 14500,
+    "leagueCrowdAverage": 5151,
     "foreignGuarantee": 9360,
     "manager": "neil-franklin-1913",
     "president": "george-hagan-1917"
@@ -18329,6 +18403,7 @@
     "balance": 24000,
     "wageBill": 39600,
     "subscriptions": 13600,
+    "leagueCrowdAverage": 8031,
     "foreignGuarantee": 9360,
     "manager": "dave-russell-1915",
     "president": "raich-rowley-1912"
@@ -18546,6 +18621,7 @@
     "balance": 23600,
     "wageBill": 38900,
     "subscriptions": 13400,
+    "leagueCrowdAverage": 7675,
     "foreignGuarantee": 9360,
     "manager": "george-martin-1923",
     "president": "don-ridding-1910"
@@ -18763,6 +18839,7 @@
     "balance": 22500,
     "wageBill": 37000,
     "subscriptions": 12700,
+    "leagueCrowdAverage": 8504,
     "foreignGuarantee": 9360,
     "manager": "peter-hauser-1913",
     "president": "roy-jarvis-1905"
@@ -18980,6 +19057,7 @@
     "balance": 22500,
     "wageBill": 37100,
     "subscriptions": 12700,
+    "leagueCrowdAverage": 4949,
     "foreignGuarantee": 9360,
     "manager": "eddie-lowe-1925-2",
     "president": "sidney-turner-1897"
@@ -19197,6 +19275,7 @@
     "balance": 17900,
     "wageBill": 29400,
     "subscriptions": 10100,
+    "leagueCrowdAverage": 2636,
     "foreignGuarantee": 9360,
     "manager": "billy-lucas-1922",
     "president": "tom-parry-1896"
@@ -19414,6 +19493,7 @@
     "balance": 22000,
     "wageBill": 36200,
     "subscriptions": 12400,
+    "leagueCrowdAverage": 4257,
     "foreignGuarantee": 9360,
     "manager": "ray-buckingham-1922",
     "president": "john-hooper-1904"
@@ -19631,6 +19711,7 @@
     "balance": 21600,
     "wageBill": 35500,
     "subscriptions": 12200,
+    "leagueCrowdAverage": 5287,
     "foreignGuarantee": 9360,
     "manager": "jack-rowley-1914",
     "president": "jack-sloan-1903"
@@ -19848,6 +19929,7 @@
     "balance": 22300,
     "wageBill": 36800,
     "subscriptions": 12600,
+    "leagueCrowdAverage": 4701,
     "foreignGuarantee": 9360,
     "manager": "don-mcevoy-1909",
     "president": "john-alcock-1901"
@@ -20065,6 +20147,7 @@
     "balance": 17100,
     "wageBill": 28200,
     "subscriptions": 9700,
+    "leagueCrowdAverage": 7802,
     "foreignGuarantee": 9360,
     "manager": "trevor-porteous-1911",
     "president": "george-lloyd-1905"
@@ -20282,6 +20365,7 @@
     "balance": 17100,
     "wageBill": 28100,
     "subscriptions": 9700,
+    "leagueCrowdAverage": 3873,
     "foreignGuarantee": 9360,
     "manager": "ernie-tagg-1929",
     "president": "raich-potts-1911"
@@ -20499,6 +20583,7 @@
     "balance": 17300,
     "wageBill": 28500,
     "subscriptions": 9800,
+    "leagueCrowdAverage": 3069,
     "foreignGuarantee": 9360,
     "manager": "willie-watson-1928",
     "president": "johnny-nicholson-1913"
@@ -20716,6 +20801,7 @@
     "balance": 16700,
     "wageBill": 27500,
     "subscriptions": 9400,
+    "leagueCrowdAverage": 4510,
     "foreignGuarantee": 9360,
     "manager": "johnny-steele-1914",
     "president": "edwin-alcock-1902"
@@ -20933,6 +21019,7 @@
     "balance": 17400,
     "wageBill": 28700,
     "subscriptions": 9900,
+    "leagueCrowdAverage": 3825,
     "foreignGuarantee": 9360,
     "manager": "tommy-watson-1928",
     "president": "roy-cowen-1900"
@@ -21150,6 +21237,7 @@
     "balance": 17900,
     "wageBill": 29400,
     "subscriptions": 10100,
+    "leagueCrowdAverage": 4842,
     "foreignGuarantee": 9360,
     "manager": "geoff-twentyman-1910",
     "president": "bill-ainsley-1919"
@@ -21367,6 +21455,7 @@
     "balance": 24900,
     "wageBill": 41092,
     "subscriptions": 14100,
+    "leagueCrowdAverage": 6015,
     "foreignGuarantee": 9360,
     "manager": "jackie-mudie-1926",
     "president": "william-alford-1909"
@@ -21584,6 +21673,7 @@
     "balance": 16900,
     "wageBill": 27800,
     "subscriptions": 9500,
+    "leagueCrowdAverage": 4995,
     "foreignGuarantee": 9360,
     "manager": "tony-mcshane-1910",
     "president": "richard-mooney-1906"
@@ -21801,6 +21891,7 @@
     "balance": 16500,
     "wageBill": 27200,
     "subscriptions": 9300,
+    "leagueCrowdAverage": 2974,
     "foreignGuarantee": 9360,
     "manager": "tony-collins-1920",
     "president": "bobby-kissock-1897"
@@ -22018,6 +22109,7 @@
     "balance": 15800,
     "wageBill": 26000,
     "subscriptions": 8900,
+    "leagueCrowdAverage": 3845,
     "foreignGuarantee": 9360,
     "manager": "roy-chapman-1927",
     "president": "ian-shankly-1912"
@@ -22235,6 +22327,7 @@
     "balance": 16500,
     "wageBill": 27100,
     "subscriptions": 9300,
+    "leagueCrowdAverage": 4025,
     "foreignGuarantee": 9360,
     "manager": "bill-harris-1917",
     "president": "george-lester-1896"
@@ -22452,6 +22545,7 @@
     "balance": 14900,
     "wageBill": 24500,
     "subscriptions": 8400,
+    "leagueCrowdAverage": 5567,
     "foreignGuarantee": 9360,
     "manager": "ken-barnes-1918",
     "president": "charlie-glover-1919"
@@ -24265,6 +24359,7 @@
     "balance": 42400,
     "wageBill": 62200,
     "subscriptions": 26200,
+    "leagueCrowdAverage": 25507,
     "foreignGuarantee": 10920,
     "manager": "scot-symon-1926",
     "president": "john-lawrence-1899"

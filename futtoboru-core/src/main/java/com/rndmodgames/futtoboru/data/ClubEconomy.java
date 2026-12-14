@@ -181,6 +181,17 @@ public class ClubEconomy {
         return leagueCrowdScale * Math.pow(members.doubleValue(), leagueCrowdPull) * factor;
     }
 
+    /**
+     * ENG65C-04: the League crowd of {@code club}: its own sourced home average when its squad gives one (and the row has a
+     * curve at all), else the curve on its members' money.
+     */
+    public double leagueCrowdOf(Club club, int level) {
+        if (leagueCrowdScale > 0 && club != null && club.getLeagueCrowdAverage() != null && club.getLeagueCrowdAverage() > 0) {
+            return club.getLeagueCrowdAverage();
+        }
+        return leagueCrowd(club != null ? club.getSubscriptions() : null, level);
+    }
+
     /** ENG65M-03: the row's wage share of receipts, or {@code fallback} when the row gives none */
     public double wageShareOr(double fallback) {
         return wageShare > 0 ? wageShare : fallback;

@@ -2350,6 +2350,9 @@ public class DatabaseLoader {
             if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
                 club.setSubscriptions(sq.decimal("subscriptions"));
             }
+            if (sq.has("leagueCrowdAverage")) { // ENG65C-04: its sourced League home average (people)
+                club.setLeagueCrowdAverage(sq.integer("leagueCrowdAverage"));
+            }
             if (sq.has("foreignGuarantee")) { // ECO65-PH3: what the club pays a foreign visitor (shillings)
                 club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
             }

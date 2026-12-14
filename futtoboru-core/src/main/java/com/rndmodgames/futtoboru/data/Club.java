@@ -129,6 +129,12 @@ public class Club implements Serializable {
     private java.math.BigDecimal subscriptions;
 
     /**
+     * ENG65C-04: the crowd the club's League home matches centre on, people, from its start squad's
+     * {@code leagueCrowdAverage} (its sourced 1965-66 home average); null = the curve on its members' money. Optional in saves.
+     */
+    private Integer leagueCrowdAverage;
+
+    /**
      * ECO65-PH3: what this club pays a FOREIGN visiting side for a friendly at its ground, in shillings, scaled by its
      * division (squad {@code foreignGuarantee}); null = the visitors' standing figure ({@code friendlyGuarantee}).
      */
@@ -1071,5 +1077,14 @@ public class Club implements Serializable {
 
     public void setSubscriptions(java.math.BigDecimal subscriptions) {
         this.subscriptions = subscriptions;
+    }
+
+    /** ENG65C-04: the crowd its League home matches centre on, or null for the curve on its members' money */
+    public Integer getLeagueCrowdAverage() {
+        return leagueCrowdAverage;
+    }
+
+    public void setLeagueCrowdAverage(Integer leagueCrowdAverage) {
+        this.leagueCrowdAverage = leagueCrowdAverage;
     }
 }
