@@ -154,6 +154,9 @@ public final class Succession {
     /** SUCC-04: exactly what taking {@code man} as {@code kind} would pass and lose (null: nothing pending) */
     public static Inheritance.Preview preview(SaveGame game, Person man, String kind) {
         Inheritance.Rules rules = previewRules(game, man);
+        if (rules != null && man != null) {
+            ensureJudgement(game, man); // as the take will: a man outside the world judges as he will once in it
+        }
         return rules == null || !Inheritance.isKind(kind) ? null
                 : Inheritance.preview(game.getOwner(), man, kind, heirRules(rules, game, man, kind));
     }
@@ -484,6 +487,18 @@ public final class Succession {
      * player, a man out of work) leaves his post, a made-up man is given an id; both get a judgement and languages.
      * The player's and the AI clubs' successions share it.
      */
+    /**
+     * FIX-SUCC: the judging of a man who has none, drawn from the game's seed and his name and birth (not his id, which
+     * he has only once in the world), so the card's preview and the take give him the same levels.
+     */
+    static void ensureJudgement(SaveGame game, Person man) {
+        if (man.getJudgement() == null) {
+            long seed = game.getSeed() != null ? game.getSeed() : 0L;
+            man.setJudgement(StaffRoles.judgementOf(man, Profession.SECRETARY, new ArrayList<>(), RandomSource.seeded(seed)
+                    .fork("succession-judge:" + man.getName() + "_" + man.getLastname() + "_" + man.getBirthDate())));
+        }
+    }
+
     static void enterWorld(SaveGame game, RandomSource root, Person man, Person old) {
         boolean inWorld = man.getId() != null && game.getAllPersons().contains(man);
         if (inWorld) {
@@ -502,10 +517,7 @@ public final class Succession {
             game.assignId(man);
             game.getAllPersons().add(man);
         }
-        if (man.getJudgement() == null) {
-            man.setJudgement(StaffRoles.judgementOf(man, Profession.SECRETARY, new ArrayList<>(),
-                    root.fork("succession-judge:" + man.getId())));
-        }
+        ensureJudgement(game, man);
         if (man.getLanguages().isEmpty() && DatabaseLoader.getInstance().getLanguageData() != null) {
             LanguageGenerator.assign(man, DatabaseLoader.getInstance().getLanguageData(), null,
                     root.fork("succession-languages:" + man.getId()));

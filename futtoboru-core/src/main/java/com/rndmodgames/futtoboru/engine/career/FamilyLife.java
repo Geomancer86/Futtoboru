@@ -62,13 +62,21 @@ public final class FamilyLife {
 
     // -------------------------------------------------------------------------------------------- New Game
 
-    /** New Game: the owner's brothers and sisters (none when he has no birth day). */
+    /** New Game: the owner's brothers and sisters and, from marriage age, his marriage and children (none without a birth day). */
     public static void atNewGame(SaveGame game) {
         Person owner = game != null ? game.getOwner() : null;
         if (owner == null || game.getGameDate() == null) {
             return;
         }
-        drawSiblings(owner, countryOf(game), game.getGameDate().toLocalDate(), root(game));
+        LocalDate today = game.getGameDate().toLocalDate();
+        String country = countryOf(game);
+        RandomSource root = root(game);
+        drawSiblings(owner, country, today, root);
+        // FIX-SUCC (SUCCESSION_V2 11): a man of marriage age or older starts with his past (wife, children by the
+        // country's spacing, no letters), so a career played to retirement can offer an heir
+        if (owner.getBirthDate() != null) {
+            backfillMarriage(owner, country, today, root.fork("family:backfill:" + key(owner)));
+        }
     }
 
     /**
