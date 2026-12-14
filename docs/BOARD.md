@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| WHO-RUNS (FUT-07 card 16 + D93 ask-once: home week card says who runs training, sheet and tactic when untouched, why + one-click take-back; ask once trainer or manager runs training), FH-LITE-ENG-b (FUT-07 card 12: first hour part two through the real widgets: play the first League Saturday from the hub, read the result, Continue to Monday; seconds, clicks, dead buttons; fix small bugs), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/WHO-RUNS`, `ws/FH-LITE-ENG-b`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-FH-ENG (D31 from FH-LITE-ENG-b: match report says "in the fog" under a "Heavy rain" venue line; ~720 missing bundle key watch_cm_* lines on the ticker: real game or harness?), WHO-RUNS (FUT-07 card 16 + D93 ask-once: home week card says who runs training, sheet and tactic when untouched, why + one-click take-back; ask once trainer or manager runs training), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FH-ENG`, `ws/WHO-RUNS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
