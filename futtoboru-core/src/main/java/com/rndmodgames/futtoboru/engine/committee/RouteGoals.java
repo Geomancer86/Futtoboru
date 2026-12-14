@@ -282,7 +282,10 @@ public final class RouteGoals {
         String via = s.via != null ? name(game, s.via) : "";
         String key;
         if (Qualification.STAGE.equals(s.source)) {
-            key = Qualification.GROUP_WINNERS.equals(s.stage) ? "route_goal_group" : "route_goal_stage";
+            key = Qualification.GROUP_WINNERS.equals(s.stage)
+                    ? (com.rndmodgames.futtoboru.engine.season.SplitYear.groupsDrawn(game, s.via, s.year)
+                            ? "route_goal_group" : "route_goal_group_pending") // ARG68-01: no group before the draw
+                    : "route_goal_stage";
         } else if (Qualification.PLAYOFF.equals(s.source)) {
             com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null
                     ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(s.via, s.year) : null;

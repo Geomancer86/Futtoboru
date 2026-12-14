@@ -466,6 +466,9 @@ public final class CommitteeManager {
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
                         club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
         c.setWageBandPence(wageBandPence(club, band, ContractManager.bandOf(game, club, year)));
+        if (c.getStageAim() != null && c.getStageAim().year < year) {
+            c.setStageAim(null); // ARG68-01: last year's stage verdict was given in its own letter; the new season starts clean
+        }
         RouteGoals.assign(game, club, c, year); // ARG67-10: the road to a higher competition, from the graph
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + ": top "
                 + c.getTargetPosition() + ", balance " + balance + ", cup " + c.getCupTiesExpected());
@@ -1242,7 +1245,7 @@ public final class CommitteeManager {
         }
         League league = club != null ? leagueOf(game, club) : null;
         if (c.getTargetPosition() == null) {
-            lines.add(LanguageModLoader.getValue("committee_exp_no_league"));
+            lines.add(LanguageModLoader.getValue(c.getRoute() != null ? "committee_exp_no_league_route" : "committee_exp_no_league")); // ARG68-01
         } else if (c.getLeagueSize() != null && c.getTargetPosition() >= c.getLeagueSize()) {
             lines.add(LanguageModLoader.getValue("committee_exp_league_any"));
         } else {
