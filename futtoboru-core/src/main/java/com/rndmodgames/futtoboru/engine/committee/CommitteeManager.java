@@ -1226,7 +1226,7 @@ public final class CommitteeManager {
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
         if (ours && messages != null) {
             Message m = letter(game, club, c, MSG_REVIEW, today, "msg_committee_review_title", "msg_committee_review_text", Season.shown(year),
-                    lines.toString().trim(), LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
+                    lines.toString().strip(), LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
             messages.deliverMessage(m);
         }
     }
@@ -1346,7 +1346,7 @@ public final class CommitteeManager {
         Person secretary = person(game, c.getSecretaryId());
         return letter(game, club, c, MSG_EXPECTATIONS, today, "msg_committee_expectations_title", "msg_committee_expectations_text",
                 secretary != null ? fullName(secretary) : "", Season.shown(c.getSeasonYear()),
-                lines.toString().trim());
+                lines.toString().strip());
     }
 
     private static void letterIf(boolean ours, MessageManager messages, SaveGame game, Club club, ClubCommittee c,

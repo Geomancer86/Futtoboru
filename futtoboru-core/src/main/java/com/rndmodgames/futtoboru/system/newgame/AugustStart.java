@@ -257,7 +257,7 @@ public final class AugustStart {
                 : LanguageModLoader.getValue("start_aug_meeting_none"));
         Message m = CommitteeManager.letter(game, club, club.getCommittee(), MSG_SUMMARY, s.to(),
                 "msg_start_aug_title", "msg_start_aug_text", fullName(game.getOwner()),
-                GameFormat.mediumDate(s.from().toLocalDate()), lines.toString().trim());
+                GameFormat.mediumDate(s.from().toLocalDate()), lines.toString().strip());
         m.setActionScreen(GameScreenId.MAIN_SQUAD);
         return m;
     }
