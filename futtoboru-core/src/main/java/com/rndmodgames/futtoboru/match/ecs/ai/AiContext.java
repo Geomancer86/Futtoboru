@@ -1171,7 +1171,18 @@ final class AiContext {
 
     double sprint(int i) {
         AthleteComponent a = athlete[i];
-        return a.stamina < 0.2 ? 0.8 * a.topSpeed : a.topSpeed;
+        return (a.stamina < 0.2 ? 0.8 * a.topSpeed : a.topSpeed) * defendingBite(i);
+    }
+
+    /**
+     * FATIGUE-BITE (placeholder D30): a tired man's pace while the other side has the ball, 1 - biteSpeed x tired
+     * (1 when fresh, on the ball's side or with no bite set): he tracks back, closes down and chases runners slower.
+     */
+    double defendingBite(int i) {
+        if (bp.biteSpeed == 0 || poss == null || poss.lastTouchTeam < 0 || poss.lastTouchTeam == side[i]) {
+            return 1;
+        }
+        return 1 - bp.biteSpeed * athlete[i].tired(bp);
     }
 
     /** Cruising pace: falls as the match reserve empties; B-14: a determined man keeps more of it. */
@@ -1182,9 +1193,10 @@ final class AiContext {
         if (!tk.neutral()) {
             // TAC-03 effort: "all out" runs nearer the top pace off the ball, "easy" saves the legs
             double spend = tk.value(TacticKnobs.Knob.RESERVE_SPEND);
-            return Math.min(a.topSpeed, a.topSpeed * cruiseShare * (1 - loss) * (1 + EFFORT_PACE * spend));
+            return Math.min(a.topSpeed, a.topSpeed * cruiseShare * (1 - loss) * (1 + EFFORT_PACE * spend))
+                    * defendingBite(i);
         }
-        return a.topSpeed * cruiseShare * (1 - loss);
+        return a.topSpeed * cruiseShare * (1 - loss) * defendingBite(i);
     }
 
     // ---- small helpers -----------------------------------------------------------------------------------------------
