@@ -264,6 +264,47 @@ public final class NeutralVenues {
         return pool.get(rng.nextInt(pool.size()));
     }
 
+    /**
+     * CUP65-11 (placeholder, D30): a neutral ground for a single-leg continental final: the ground of a club of the
+     * edition from a third country (neither finalist's), else any third club's ground ({@link #thirdClubGround}); never
+     * a finalist's own. Drawn from {@code fork("venue:" + tie id)}. Null when the edition holds no such ground.
+     */
+    public static String thirdCountryGround(SaveGame game, Match tie, Collection<Match> editionMatches,
+            RandomSource root) {
+        if (tie == null || tie.getHomeClubId() == null || tie.getAwayClubId() == null) {
+            return null;
+        }
+        Set<String> sides = new java.util.HashSet<>();
+        sides.add(homeGround(game, tie.getHomeClubId()));
+        sides.add(homeGround(game, tie.getAwayClubId()));
+        Set<String> countries = new java.util.HashSet<>();
+        for (Long id : new Long[] { tie.getHomeClubId(), tie.getAwayClubId() }) {
+            countries.add(com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(clubOf(game, id)));
+        }
+        java.util.TreeSet<Long> others = new java.util.TreeSet<>();
+        for (Match m : editionMatches == null ? Collections.<Match>emptyList() : editionMatches) {
+            for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
+                if (id != null && !id.equals(tie.getHomeClubId()) && !id.equals(tie.getAwayClubId())) {
+                    others.add(id);
+                }
+            }
+        }
+        List<String> abroad = new ArrayList<>();
+        for (Long id : others) {
+            Club c = clubOf(game, id);
+            String ground = c != null && c.getStadium() != null ? c.getStadium().getDataId() : null;
+            if (ground != null && !sides.contains(ground) && !abroad.contains(ground)
+                    && !countries.contains(com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(c))) {
+                abroad.add(ground);
+            }
+        }
+        if (abroad.isEmpty()) {
+            return thirdClubGround(game, tie, editionMatches, root);
+        }
+        RandomSource rng = (root != null ? root : RandomSource.seeded(0L)).fork("venue:" + tie.getId());
+        return abroad.get(rng.nextInt(abroad.size()));
+    }
+
     private static Club clubOf(SaveGame game, Long id) {
         Club club = game != null ? game.getClubById(id) : null;
         return club != null ? club : com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getClubById(id);

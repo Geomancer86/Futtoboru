@@ -418,6 +418,13 @@ public final class ContinentalCups {
             }
             Match first = match(game, comp, e, round, position, home, away, legs.get(0), "C" + round + "M" + position);
             ties.add(first);
+            if (round == rounds && rules.legs() == 1) {
+                // CUP65-11: a single-leg final is played on neutral ground, never a finalist's (placeholder, D30)
+                String ground = NeutralVenues.thirdCountryGround(game, first, matches(game, e), random);
+                if (ground != null) {
+                    first.setVenue(ground);
+                }
+            }
             schedule(game, first);
             ContinentalCalendar.refixClashes(game, first, reserved);
             if (rules.legs() == 2) {
