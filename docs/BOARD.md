@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TAC-WHY (FUT-07 card 27, tactics-screen priority: every 1965 option on the tactic sheet says what it does and what beats it, in words and stars from the measured comparisons), TACUI-DRAW (FUT-07 card 36, tactics-screen priority: corner defence (zonal or man for man) and the press line drawn on the board for the chosen step; attack corners show the target area), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TAC-WHY`, `ws/TACUI-DRAW`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| WK-02 (FUT-07 card 26: a League week asks at most six things: the five newer letter kinds (socios letter, trainer engaged, split stage, member clubs, politics consequences) land in Also this week unless they expire that day), TAC-WHY (FUT-07 card 27, tactics-screen priority: every 1965 option on the tactic sheet says what it does and what beats it, in words and stars from the measured comparisons), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/WK-02`, `ws/TAC-WHY`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -182,7 +182,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
 | GATE88-CHECK | FUT-07 #25 lane A (Sonnet): Test-side table: the modelled home crowd of each 1888 League club against its 11 sourced gates (mean and highest). Test code only (D17). | WS next |
-| WK-02 | FUT-07 #26 lane B (Sonnet): A League week asks at most six things: the five newer letter kinds (socios letter, trainer engaged, split stage, member clubs, politics consequences) land in 'Also this week' unless they expire that day. | WS next |
 | FH-LITE-ARG | FUT-07 #28 lane B (Sonnet): The same first-hour script for Racing 1967 (opening day 5 March). | WS next |
 | CAL-INSTANT-ARG | FUT-07 #29 lane A (Opus): The instant engine on generated Argentine squads against the 2.0-2.6 goals band (a smoke hint read 3.6). | WS next |
 | WK-04 | FUT-07 #30 lane B (Sonnet): A season-end card for the manager era: aims against outcome, money, three men of the year, the board's verdict with its why. | WS next |
