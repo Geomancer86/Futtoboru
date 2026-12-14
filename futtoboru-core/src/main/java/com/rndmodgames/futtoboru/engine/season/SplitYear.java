@@ -553,10 +553,15 @@ public final class SplitYear {
             }
             if (!who.isEmpty()) {
                 out.add(LanguageModLoader.format("split_nacional_places", targetName(game, r.to(), year + 1),
-                        year + 1, String.join(LanguageModLoader.getValue("split_nacional_places_and"), who)));
+                        year + 1, joinWho(who, LanguageModLoader.getValue("split_nacional_places_and"))));
             }
         }
         return out;
+    }
+
+    /** NAC67-28: "a (champions) and b (runners-up)": a .properties value loses its leading space, so it is put back */
+    static String joinWho(List<String> who, String and) {
+        return String.join(" " + (and == null ? "and" : and.trim()) + " ", who);
     }
 
     /** the name of a qualification target: the game's cup, else the continental record's of the year, else the data's */
