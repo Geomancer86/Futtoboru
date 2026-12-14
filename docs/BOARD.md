@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-ARG68-TURN (Nac67Seam carried through the 1967->1968 turn as an interior club: 1968 route (Regional / Metropolitano / Nacional), promotion, contracts, aims, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG68-TURN`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-88-1214 (1888-89 main start after the 13-14 Dec merges: cup letters, fixture clash, trainer reviews, gates, money, ECS; regressions as cards), REV-ARG68-TURN (Nac67Seam carried through the 1967->1968 turn as an interior club: 1968 route (Regional / Metropolitano / Nacional), promotion, contracts, aims, letters; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-88-1214`, `ws/REV-ARG68-TURN`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
