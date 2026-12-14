@@ -66,7 +66,8 @@
     "throwRoutine",
     "trapStep",
     "interchange",
-    "cornerDefence"
+    "cornerDefence",
+    "zonePickUp"
   ],
   "groups": [
     {
@@ -828,9 +829,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_defence_mixed",
-          "note": "TAC66-04: placeholder (D30).",
+          "note": "TAC66-04, TAC-NE: placeholder (D30). ECS: a back holds the line and steps across to the man who comes into his zone, goal-side of him when he is behind the line (zonePickUp); the cost is the running (fatigueRate) and the hole a man pulled out of place leaves.",
           "instant": {
             "attack": 1.0,
             "defence": 1.02,
@@ -838,7 +838,8 @@
           },
           "ecs": {
             "knobs": {
-              "markWeight": 0.15
+              "zonePickUp": 1.0,
+              "fatigueRate": 0.03
             }
           }
         }

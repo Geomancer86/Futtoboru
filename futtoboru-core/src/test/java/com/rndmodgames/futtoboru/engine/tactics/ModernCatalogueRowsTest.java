@@ -70,7 +70,7 @@ class ModernCatalogueRowsTest {
             }
         }
         assertFalse(CAT.step("closing:pressHigh").needsEngine(), "TAC66-06: the ECS plays the press zone");
-        assertTrue(CAT.step("defence:mixed").needsEngine());
+        assertFalse(CAT.step("defence:mixed").needsEngine(), "TAC-NE: the ECS plays mixed marking");
     }
 
     @Test
