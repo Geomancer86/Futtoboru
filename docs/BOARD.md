@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-NAC67-JUJ (Gimnasia de Jujuy seam to Apr 1968 after the money/trainer fixes: squad turnover, works letters, yearly AI trainer-change rate, Scotland-style ask ratios for Argentine clubs; cards), FIX-NAT66B (NAT66B-03 knock-out letters without extra time/replay/lots; 04 Home Championship has no champion; 07 no call-ups or squad letters for round-robin/World Cup matches; 09 missing previews; 10 no gate income in the national ledger), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAC67-JUJ`, `ws/FIX-NAT66B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-NAT66-C (Scotland national side 1965-66 as manager plus one ECS international: Home Championship call-ups/squad letters/champion, previews kept, gate income, knock-out wording; confirms FIX-NAT66B), REV-NAC67-JUJ (Gimnasia de Jujuy seam to Apr 1968 after the money/trainer fixes: squad turnover, works letters, yearly AI trainer-change rate, Scotland-style ask ratios for Argentine clubs; cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAT66-C`, `ws/REV-NAC67-JUJ`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
