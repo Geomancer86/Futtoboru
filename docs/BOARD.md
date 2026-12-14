@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-ARG68-RE (re-run Arg68BaSeamTest (Huracán, Tigre) + the Jujuy turn after FIX-ARG68-A/B/C, ECO-ARG-MEANS, PACK-ARG68: count trainer notices a month, squad turnover, welcome/aims, paper tables; fix what is off), PACK-ARG67Z (sourced Metropolitano zones for the 1967 start and 1969 (staged RB3-ARG67R/69R) via stage_split_members; 1968 semis/final dates + venues from staging; Primera B 1968 21 v 19 sourced clubs, season window to 14 Jul), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG68-RE`, `ws/PACK-ARG67Z`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-ARG68-RE (re-run Arg68BaSeamTest (Huracán, Tigre) + the Jujuy turn after FIX-ARG68-A/B/C, ECO-ARG-MEANS, PACK-ARG68: count trainer notices a month, squad turnover, welcome/aims, paper tables; fix what is off), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG68-RE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
