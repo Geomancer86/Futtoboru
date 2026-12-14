@@ -140,6 +140,7 @@ public class ContractManager {
         }
         answerOffers(today);
         MidSeasonRelease.aiDaily(g, running, now); // SQD-01 (D31): AI clubs deep in debt let a man go
+        AiWageTrim.daily(g, running, today); // FIX-ARGM-07 (D31): and AI clubs in debt over their means cut the bill
     }
 
     /** TRF-05: the tribunal's decisions due today; the player's club gets a letter for each of its men */

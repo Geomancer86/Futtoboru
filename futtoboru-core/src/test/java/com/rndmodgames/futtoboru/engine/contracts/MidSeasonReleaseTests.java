@@ -178,4 +178,28 @@ class MidSeasonReleaseTests extends BaseTest {
         assertEquals(0, MidSeasonRelease.aiDaily(world.game, 1888, LocalDateTime.of(1888, 10, 1, 4, 0)));
         assertEquals(MidSeasonRelease.MIN_MEN, ai.getPlayers().size());
     }
+
+    /** FIX-ARGM-07: an AI club in debt with a bill over its means takes at most a tenth off a month; the player's never */
+    @Test
+    void anAiClubInDebtOverItsMeansTrimsItsBillByAtMostATenth() {
+        for (Club club : new Club[] { mine, ai }) {
+            for (PlayerContract c : club.getPlayerContracts()) {
+                c.setWeeklyWage(ContractBand.ofShillings(200));
+            }
+        }
+        LocalDateTime firstMonday = LocalDateTime.of(1888, 10, 1, 4, 0);
+        world.game.setGameDate(firstMonday);
+        int season = ContractCalendar.seasonOf(firstMonday.toLocalDate());
+        BigDecimal aiBill = ContractTerms.wageBill(ai, false);
+        BigDecimal myBill = ContractTerms.wageBill(mine, false);
+        ai.setClubBalance(BigDecimal.valueOf(500));
+        assertFalse(AiWageTrim.trim(world.game, ai, season, firstMonday.toLocalDate()), "in credit: nothing");
+        ai.setClubBalance(BigDecimal.valueOf(-50));
+        mine.setClubBalance(BigDecimal.valueOf(-50));
+        AiWageTrim.daily(world.game, season, firstMonday.toLocalDate());
+        BigDecimal after = ContractTerms.wageBill(ai, false);
+        assertTrue(after.compareTo(aiBill) < 0, "the bill came down");
+        assertTrue(after.doubleValue() >= aiBill.doubleValue() * 0.88, "by about a tenth at most: " + aiBill + " -> " + after);
+        assertEquals(0, myBill.compareTo(ContractTerms.wageBill(mine, false)), "the player's club is untouched");
+    }
 }

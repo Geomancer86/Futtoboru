@@ -572,7 +572,7 @@ public final class StartingTerms {
     }
 
     /** Every professional's wage and summer pay times the share that brings their bill within {@code means}. */
-    static void cutToMeans(Club club, BigDecimal means) {
+    public static void cutToMeans(Club club, BigDecimal means) {
         BigDecimal pros = BigDecimal.ZERO;
         for (PlayerContract c : club.getPlayerContracts()) {
             if (c != null && !c.isAmateur() && c.getWeeklyWage() != null) {
