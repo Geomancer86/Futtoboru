@@ -122,6 +122,16 @@ public final class ClubBoardElection {
         return sum / BLOCS.size();
     }
 
+    /** PAR-RESCUE: moves the trust of every socios bloc of the club by {@code delta} (kept within 0..1) */
+    public static void shiftTrust(SaveGame game, Club club, double delta) {
+        if (game == null || club == null) {
+            return;
+        }
+        for (String bloc : BLOCS.keySet()) {
+            BlocVote.setTrust(game, bodyId(club), bloc, BlocVote.trust(game, bodyId(club), bloc) + delta);
+        }
+    }
+
     /** the office and platform the player stands on, or null */
     public static String[] standing(SaveGame game, Club club) {
         String s = game.getBlocs().get("clubboard/stand/" + bodyId(club));

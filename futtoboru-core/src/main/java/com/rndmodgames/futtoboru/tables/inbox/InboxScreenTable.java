@@ -1064,6 +1064,11 @@ public class InboxScreenTable extends VisTable {
         if (works != null) {
             replyBox.add(works).left().pad(UiTheme.space("xs")).row();
         }
+        // PAR-RESCUE: in debt over its means: a members' appeal / ask the men to take less / do nothing
+        VisTable debtRescue = DebtRescueActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (debtRescue != null) {
+            replyBox.add(debtRescue).left().pad(UiTheme.space("xs")).row();
+        }
         // GP-09a: the chairman's ask (Do it / Plead my case / Refuse)
         VisTable boardAsk = BoardAskActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (boardAsk != null) {
