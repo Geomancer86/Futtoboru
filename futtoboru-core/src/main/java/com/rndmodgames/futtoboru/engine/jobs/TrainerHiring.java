@@ -391,6 +391,7 @@ public final class TrainerHiring {
             return;
         }
         Club mine = game.getCurrentClub();
+        int reviewed = 0;
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null) {
                 continue;
@@ -407,16 +408,20 @@ public final class TrainerHiring {
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
                 step(game, club, s, today, root);
-            } else if (club != mine && isReviewDay(club, today.toLocalDate())
+            } else if (club != mine && reviewed < REVIEWS_PER_DAY && isReviewDay(club, today.toLocalDate())
                     && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {
+                    reviewed++;
                     dismiss(game, club, today, reason);
                     advertise(game, club, today);
                 }
             }
         }
     }
+
+    /** CUP65-12: the most notices the AI committees give in one day, whatever the calendar (placeholder, D30) */
+    public static final int REVIEWS_PER_DAY = 2;
 
     /** NAC67-36: the days after the season's turn over which the clubs' committees review their trainers (placeholder, D30) */
     public static final int REVIEW_SPREAD_DAYS = 28;
@@ -428,7 +433,10 @@ public final class TrainerHiring {
 
     /** NAC67-36: true on the club's own day of the {@link #REVIEW_SPREAD_DAYS}-day window that opens at the season's turn */
     static boolean isReviewDay(Club club, java.time.LocalDate day) {
-        return SeasonWindow.isTurnDay(day.minusDays(reviewOffset(club)));
+        // CUP65-12: the turn of the club's own country's calendar, never the career's: no review in mid-season
+        java.time.LocalDate turn = day.minusDays(reviewOffset(club));
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.nextSeasonStart(club,
+                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(club, turn) - 1).toLocalDate().equals(turn);
     }
 
     /**

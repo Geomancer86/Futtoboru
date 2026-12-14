@@ -2487,9 +2487,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // Create cup completion message
         MessageManager messageManager = game.getGameEngine().getMessageManager();
-        Message completionMessage = createCupCompletionMessage(cup, edition, winner);
+        String score = com.rndmodgames.futtoboru.engine.cup.CupCeremony.scoreLine(finalMatch, winner, runnerUp);
+        Message completionMessage = createCupCompletionMessage(cup, edition, winner, runnerUp, score);
         if (completionMessage != null) {
             messageManager.deliverMessage(completionMessage);
+        }
+        // CUP65-08: the player's club won it: the winners' letter (the honour itself is entered at the final)
+        Club mine = gameToUse.getCurrentClub();
+        if (mine != null && mine.getId() != null && mine.getId().equals(winner.getId())
+                && !com.rndmodgames.futtoboru.engine.internationals.NationalJob.deskOnly(gameToUse)) {
+            messageManager.deliverMessage(com.rndmodgames.futtoboru.engine.cup.CupCeremony.wonLetter(
+                    edition.getName() != null ? edition.getName() : cup.getName(), winner, runnerUp, score));
         }
         
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cup complete: " + cup.getName() + " won by " + winner.getName());
@@ -2548,7 +2556,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /**
      * Create cup completion message
      */
-    private Message createCupCompletionMessage(Competition cup, CompetitionEdition edition, Club winner) {
+    private Message createCupCompletionMessage(Competition cup, CompetitionEdition edition, Club winner,
+            Club runnerUp, String score) {
         Message message = new Message();
         message.setCategory(MessageCategory.CUP);
         message.setMessageType("CUP_COMPLETE");
@@ -2560,6 +2569,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         StringBuilder content = new StringBuilder();
         content.append(LanguageModLoader.format("msg_cup_complete_text", LetterTokens.cup(cup, cup.getName()),
                 LetterTokens.club(winner)));
+        // CUP65-08: the runner-up and the score of the final
+        if (score != null) {
+            content.append("\n\n").append(score);
+        }
+        if (runnerUp != null) {
+            content.append("\n\n").append(LanguageModLoader.format("msg_cup_complete_runner_up", LetterTokens.club(runnerUp)));
+        }
         
         LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);

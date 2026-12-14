@@ -660,7 +660,11 @@ public class MessageManager {
             content.append(LanguageModLoader.format("msg_cup_draw_result_done", com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName())));
         }
         content.append("\n\n");
-        content.append(LanguageModLoader.format("msg_cup_draw_result_opponent", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent)));
+        // CUP65-08: the letter leads with the player's own tie: home or away, and who
+        content.append(LanguageModLoader.format(
+                mineAway && !mineHome ? "msg_cup_draw_result_you_away" : "msg_cup_draw_result_you_home",
+                com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club),
+                com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent)));
         content.append("\n\n");
 
         if (matchDate != null) {
@@ -669,6 +673,12 @@ public class MessageManager {
             content.append(LanguageModLoader.getValue("msg_cup_draw_result_no_date"));
         }
         
+        // CUP65-08: a semi-final or final gets its own line (date, ground) and one press line
+        String stage = com.rndmodgames.futtoboru.engine.cup.CupCeremony.stageText(roundName, cup.getName(), club,
+                opponent, matchDate, mineAway && !mineHome ? opponent : club);
+        if (stage != null) {
+            content.append("\n\n").append(stage);
+        }
         com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
