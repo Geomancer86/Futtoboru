@@ -119,7 +119,7 @@ public final class SplitYear {
     static final String INTERZONAL = "MZI";
     static final String SEMI = "MSF";
     static final String FINAL = "MF";
-    static final String NAC = "NAC";
+    public static final String NAC = "NAC";
 
     static final int[] POINTS = { 2, 1, 0 };
     static final List<TieBreaker> ORDER = List.of(TieBreaker.POINTS, TieBreaker.GOAL_AVERAGE, TieBreaker.GOALS_SCORED,

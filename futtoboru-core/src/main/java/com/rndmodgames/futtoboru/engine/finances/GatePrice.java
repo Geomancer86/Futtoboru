@@ -62,6 +62,9 @@ public final class GatePrice {
         if (match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH) {
             return true;
         }
+        if (com.rndmodgames.futtoboru.engine.season.SplitYear.NAC.equals(match.getBracketPath())) {
+            return true; // FIX-ARGMONEY (BIG67-04): the national stage of a split year is a league match that draws like a Cup tie
+        }
         return match.getMatchDateTime() != null && Holidays.isHoliday(match.getMatchDateTime().toLocalDate());
     }
 
