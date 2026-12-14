@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.engine.era;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.charset.StandardCharsets;
@@ -167,7 +168,7 @@ class Pol88ReviewDumpTest extends BaseTest {
         } finally {
             Path p = Path.of("target", "pol88-review");
             Files.createDirectories(p);
-            Files.writeString(p.resolve("pol88-review.txt"), out, StandardCharsets.UTF_8);
+            DumpStamp.write(p.resolve("pol88-review.txt"), out);
         }
         // a review dump, not a gate: the findings are in the file (cards POL88-nn in the log)
         assertTrue(Files.exists(Path.of("target", "pol88-review", "pol88-review.txt")));

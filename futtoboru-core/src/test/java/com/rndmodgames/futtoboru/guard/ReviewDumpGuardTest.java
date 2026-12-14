@@ -24,6 +24,27 @@ class ReviewDumpGuardTest {
     private static final Pattern ANNOTATED = Pattern.compile("(?m)^@ReviewDump\\b");
     private static final Pattern WRONG_TAG = Pattern.compile("(?m)^@Tag\\(\"(slow|season|soak|smoke)\"\\)");
 
+    private static final Pattern WRITES = Pattern.compile("Files\\.write|PrintWriter|FileWriter|FileOutputStream");
+
+    /** CAL-STAMP (D101): a @ReviewDump class that writes output must stamp it with DumpStamp (engine, save, commit, date, settings). */
+    @Test
+    void everyReviewDumpThatWritesOutputIsStamped() throws IOException {
+        List<String> bad = new ArrayList<>();
+        try (Stream<Path> s = Files.walk(ROOT)) {
+            for (Path p : (Iterable<Path>) s.filter(f -> f.toString().endsWith(".java"))::iterator) {
+                if (p.getFileName().toString().equals("ReviewDumpGuardTest.java")) {
+                    continue;
+                }
+                String src = Files.readString(p);
+                if (ANNOTATED.matcher(src).find() && WRITES.matcher(src).find() && !src.contains("DumpStamp.")) {
+                    bad.add(p + " is a @ReviewDump that writes output without DumpStamp");
+                }
+            }
+        }
+        assertTrue(bad.isEmpty(), "Dumps must say what they measured (CAL-STAMP, D101): use DumpStamp.write:\n"
+                + String.join("\n", bad));
+    }
+
     @Test
     void everyReviewDumpClassCarriesTheAnnotation() throws IOException {
         List<String> bad = new ArrayList<>();

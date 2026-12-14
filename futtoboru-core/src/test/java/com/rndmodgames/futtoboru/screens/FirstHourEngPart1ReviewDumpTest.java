@@ -34,6 +34,7 @@ import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisTextField;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -1002,6 +1003,6 @@ class FirstHourEngPart1ReviewDumpTest {
         System.out.println(out);
         Path file = Path.of("target", "first-hour-eng", fileName);
         Files.createDirectories(file.getParent());
-        Files.writeString(file, out.toString(), StandardCharsets.UTF_8);
+        DumpStamp.write(file, out.toString());
     }
 }

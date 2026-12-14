@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.autotest;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -264,6 +265,6 @@ public final class CalibrationProbe {
         System.out.println(t);
         Path out = Paths.get("target", "cal-probe-" + engine + ".txt");
         Files.createDirectories(out.getParent());
-        Files.write(out, t.getBytes(StandardCharsets.UTF_8));
+        DumpStamp.write(out, "CalibrationProbe", DumpStamp.systemSettings(), t);
     }
 }

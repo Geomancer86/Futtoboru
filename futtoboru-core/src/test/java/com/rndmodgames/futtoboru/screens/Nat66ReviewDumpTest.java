@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -197,9 +198,9 @@ class Nat66ReviewDumpTest {
                         .append(m.getTitle()).append(" | ").append(m.getPlainTextMessage()).append("\n---\n");
             }
         }
-        Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("inbox.txt"), inbox);
         log.append("PROBLEMS ").append(problems).append('\n');
-        Files.writeString(dir.resolve("_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("_log.txt"), log);
         long worldCup = NationalRecord.all(game).stream()
                 .filter(e -> "world-cup-1966".equals(e.competition()) && (SIDE.equals(e.home()) || SIDE.equals(e.away()))).count();
         assertTrue(worldCup >= 3, "England played its three group games, played " + worldCup);
@@ -278,7 +279,7 @@ class Nat66ReviewDumpTest {
                     screen.render(1 / 60f);
                     StringBuilder sb = new StringBuilder();
                     collect(screen.stage().getRoot(), sb);
-                    Files.writeString(dir.resolve(id.name() + ".txt"), sb, StandardCharsets.UTF_8);
+                    DumpStamp.write(dir.resolve(id.name() + ".txt"), sb);
                     Matcher raw = Pattern.compile("\\b[a-z]+(_[a-z0-9]+)+\\b").matcher(sb);
                     if (raw.find() && id != GameScreenId.INBOX) {
                         problems.add(dir.getFileName() + " " + id + ": raw key " + raw.group());
@@ -305,7 +306,7 @@ class Nat66ReviewDumpTest {
                     screen.render(1 / 60f);
                     StringBuilder sb = new StringBuilder();
                     collect(screen.stage().getRoot(), sb);
-                    Files.writeString(dir.resolve("TACTICS.txt"), sb, StandardCharsets.UTF_8);
+                    DumpStamp.write(dir.resolve("TACTICS.txt"), sb);
                 }
             } catch (RuntimeException | AssertionError e) {
                 log.append("SCREEN TACTICS: ").append(e).append('\n');

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
 import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -134,7 +135,7 @@ class Sco65ReviewDumpTest {
                         .append(m.getTitle()).append(" | ").append(m.getPlainTextMessage()).append("\n---\n");
             }
         }
-        Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("inbox.txt"), inbox);
 
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);
@@ -153,8 +154,7 @@ class Sco65ReviewDumpTest {
                     screen.render(1 / 60f);
                     StringBuilder sb = new StringBuilder();
                     collect(screen.stage().getRoot(), sb);
-                    Files.writeString(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb,
-                            StandardCharsets.UTF_8);
+                    DumpStamp.write(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb);
                 } catch (RuntimeException | AssertionError e) {
                     log.append("SCREEN ").append(t.name()).append(": ").append(e).append('\n');
                 }
@@ -162,7 +162,7 @@ class Sco65ReviewDumpTest {
         } finally {
             screen.dispose();
         }
-        Files.writeString(dir.resolve("_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("_log.txt"), log);
     }
 
     private static void collect(Actor a, StringBuilder sb) {
