@@ -58,11 +58,32 @@ public final class ExtraTimeScorers {
         Map<Long, Player> squad = club != null && club.getPlayers() != null ? TeamSheets.squadById(club) : Map.of();
         for (int i = 0; i < drawn.size(); i++) {
             Player scorer = sheet != null && !squad.isEmpty() ? TeamStrength.pickScorer(sheet, squad, random) : null;
+            if (scorer == null && club != null && club.getTeamSheet() != null && !squad.isEmpty()) {
+                scorer = TeamStrength.pickScorer(club.getTeamSheet(), squad, random); // CUP65-13: the club's own sheet
+            }
+            if (scorer == null && !squad.isEmpty()) {
+                scorer = anyMan(squad, random); // CUP65-13: never a goal with no man (the lists add up)
+            }
             if (scorer != null && scorer.getPerson() != null) {
                 scorers.add(scorer.getPerson().getId());
             }
             minutes.add(drawn.get(i));
         }
+    }
+
+    /** CUP65-13: a man of the squad by a plain draw (a world match with no sheet), null when none has a person. */
+    private static Player anyMan(Map<Long, Player> squad, RandomSource random) {
+        List<Long> ids = new ArrayList<>();
+        for (Map.Entry<Long, Player> e : squad.entrySet()) {
+            if (e.getValue() != null && e.getValue().getPerson() != null) {
+                ids.add(e.getKey());
+            }
+        }
+        if (ids.isEmpty()) {
+            return null;
+        }
+        Collections.sort(ids);
+        return squad.get(ids.get(random.nextInt(ids.size())));
     }
 
     /** One extra-time goal: its minute and the man credited (null: none known). */

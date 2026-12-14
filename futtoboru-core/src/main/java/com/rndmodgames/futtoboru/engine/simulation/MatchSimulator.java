@@ -694,6 +694,23 @@ public class MatchSimulator {
         return Math.max(0, Math.min(capacity, (int) (gateFor(capacity, draw, leagueFactor, groundFactor) * share)));
     }
 
+    /** CUP65-10 (placeholder, D30): a cup semi-final or final at a neutral ground fills this much of it at the least */
+    public static final double NEUTRAL_CUP_FLOOR = 0.85;
+
+    /**
+     * CUP65-10: the gate of a cup match at a neutral ground (semi-final, final): the crowd comes from two towns, so the
+     * ground fills from {@link #NEUTRAL_CUP_FLOOR} of its capacity to full by the day's {@code draw}; never above the
+     * capacity, never below {@code gate}. Any other match keeps {@code gate}.
+     */
+    public static int neutralCupGate(Match match, int capacity, double draw, int gate) {
+        if (match == null || !NeutralVenues.isNeutral(match) || match.getMatchType() == null
+                || match.getMatchType() != Match.CUP_MATCH) {
+            return gate;
+        }
+        int lifted = (int) (capacity * (NEUTRAL_CUP_FLOOR + (1 - NEUTRAL_CUP_FLOOR) * draw));
+        return Math.max(gate, Math.min(capacity, lifted));
+    }
+
     /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
      * middle draw (75%); 0 when the ground has no capacity.
@@ -703,10 +720,11 @@ public class MatchSimulator {
         if (ground == null || ground.getCapacity() == null) {
             return 0;
         }
-        return com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, match, gateFor(ground.getCapacity(), 0.5,
+        return neutralCupGate(match, ground.getCapacity(), 0.5,
+                com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, match, gateFor(ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
                 com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)
-                * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match)); // ARGMD-06, L4-07
+                * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match))); // ARGMD-06, L4-07
     }
 
     /**
@@ -718,11 +736,13 @@ public class MatchSimulator {
         RandomSource gate = root.fork("gate:" + p.matchKey);
         Stadium ground = groundOf(p.match, p.homeClub, p.neutral);
         if (ground != null && ground.getCapacity() != null) {
-            return com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, p.match,
-                    gateFor(ground.getCapacity(), gate.nextDouble(),
+            double draw = gate.nextDouble();
+            return neutralCupGate(p.match, ground.getCapacity(), draw,
+                    com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, p.match,
+                    gateFor(ground.getCapacity(), draw,
                     com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, p.match), // ALL-01e
                     com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match) // WEATHER-01
-                    * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, p.match), p.match)); // ARGMD-06, L4-07
+                    * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, p.match), p.match))); // ARGMD-06, L4-07
         }
         return 1000 + gate.nextInt(4000); // default attendance if no stadium data
     }

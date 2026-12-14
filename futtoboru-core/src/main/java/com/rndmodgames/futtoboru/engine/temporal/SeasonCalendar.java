@@ -299,6 +299,15 @@ public final class SeasonCalendar {
         return out;
     }
 
+    /** CUP65-07: every day the cup's calendar data names for a tie (round days, both legs, extra tie days) */
+    public java.util.Set<LocalDate> cupDays() {
+        java.util.Set<LocalDate> out = new java.util.TreeSet<>(cupSaturdays());
+        out.addAll(cupSecondLegs().keySet());
+        out.addAll(cupSecondLegs().values());
+        out.addAll(extraTieDays());
+        return out;
+    }
+
     /** START65-11: first-leg day to second-leg day of the cup's two-legged rounds (SF and final; supplementary and QF) */
     public java.util.Map<LocalDate, LocalDate> cupSecondLegs() {
         java.util.Map<LocalDate, LocalDate> out = new java.util.LinkedHashMap<>();
