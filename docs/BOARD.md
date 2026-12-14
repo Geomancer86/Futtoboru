@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-RED-1214D (fast #586 reds on develop 2eede: TrainingGridPin cup-week afternoons, GroundHistory validator, ArgentinePyramid roll call 3 v 1, LinkAllRecruitmentLetters cup draw links, FixArg67rA opening day x2, EngRev12ManagerWords msg_cup_won_text 1888 words; FixArgRev07b in FIX-ARGM-07), FIX-ARGM-07 (lowest Argentine member clubs pay wages over dues+gates; plus FixArgRev07bTests.anUnsectionedLeagueKeepsItsOneTable red (Primera B 1967 Group A zone); 1968-82 staging has ~60 short/long name pairs), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-RED-1214D`, `ws/FIX-ARGM-07`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ARGM-08 (static calendar leaks between tests: MidSeasonReleaseTests fails after FixArgRev07bTests in one JVM; lowest clubs non-wage outgo 24k/wk over wages (Juventud Unida 84.7k v 60.8k); old debt never recovers), FIX-RED-1214D (fast #586 reds on develop 2eede: TrainingGridPin cup-week afternoons, GroundHistory validator, ArgentinePyramid roll call 3 v 1, LinkAllRecruitmentLetters cup draw links, FixArg67rA opening day x2, EngRev12ManagerWords msg_cup_won_text 1888 words; FixArgRev07b in FIX-ARGM-07), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARGM-08`, `ws/FIX-RED-1214D`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -178,6 +178,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT66C-08 | Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
 | NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
+| ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
