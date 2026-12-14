@@ -95,7 +95,9 @@ public class ExpenseCalculator {
         // Get club attributes for scaling
         int rosterSize = club.getPlayers() != null ? club.getPlayers().size() : 20;
         Stadium stadium = club.getStadium();
-        BigDecimal stadiumValue = stadium != null && stadium.getValue() != null ?
+        // ENG65C-01b (D31): Stadium.getValue() reads zero for a ground with no value in the data, so the default must
+        // stand in for zero too, or every such club (most AI grounds of 1965) pays no ground upkeep at all
+        BigDecimal stadiumValue = stadium != null && stadium.getValue() != null && stadium.getValue().signum() > 0 ?
             stadium.getValue() : rules.get(FinanceRules.DEFAULT_GROUND_VALUE);
         int stadiumCapacity = stadium != null && stadium.getCapacity() != null ?
             stadium.getCapacity() : rules.get(FinanceRules.DEFAULT_GROUND_CAPACITY).intValue();

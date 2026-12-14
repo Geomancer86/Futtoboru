@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -35,6 +36,65 @@ import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 @Tag("long")
 class Eng65MoneyReviewTest {
 
+    /** ENG65C-01b: income and spend since {@code from} by ledger line; "other" is what no book line explains. */
+    static void breakdown(StringBuilder o, String tag, Club c, LocalDateTime from, BigDecimal startBalance) {
+        Map<String, BigDecimal> in = new TreeMap<>();
+        BigDecimal listedIn = BigDecimal.ZERO;
+        for (com.rndmodgames.futtoboru.data.MatchIncome m : c.getMatchIncomes()) {
+            if (m == null || m.getMatchDate() == null || m.getMatchDate().isBefore(from)) {
+                continue;
+            }
+            String comp = m.getCompetitionName() != null ? m.getCompetitionName() : "type" + m.getMatchType();
+            BigDecimal gate = m.getTicketRevenue() != null ? m.getTicketRevenue() : BigDecimal.ZERO;
+            BigDecimal g = m.getGuarantee() != null ? m.getGuarantee() : BigDecimal.ZERO;
+            in.merge("gate[" + comp + "/t" + m.getMatchType() + "]", gate.add(g), BigDecimal::add);
+            in.merge("n[" + comp + "/t" + m.getMatchType() + "]", BigDecimal.ONE, BigDecimal::add);
+            listedIn = listedIn.add(gate).add(g);
+        }
+        Map<String, BigDecimal> oneOffIn = new TreeMap<>();
+        Map<String, BigDecimal> oneOffOut = new TreeMap<>();
+        BigDecimal subs = BigDecimal.ZERO;
+        BigDecimal oth = BigDecimal.ZERO;
+        BigDecimal[] sp = new BigDecimal[9];
+        java.util.Arrays.fill(sp, BigDecimal.ZERO);
+        for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
+            if (e == null || e.getPeriodStart() == null || e.getPeriodStart().isBefore(from)) {
+                continue;
+            }
+            if (e.getOtherIncome().signum() > 0) {
+                oneOffIn.merge(e.getTag() + "|" + e.getMemo(), e.getOtherIncome(), BigDecimal::add);
+            }
+            if ("ONE_OFF".equals(e.getPeriodType()) && e.getTotalExpenses().signum() > 0) {
+                oneOffOut.merge(e.getTag() + "|" + e.getMemo(), e.getTotalExpenses(), BigDecimal::add);
+            }
+            subs = subs.add(e.getSubscriptions());
+            oth = oth.add(e.getOtherIncome());
+            sp[0] = sp[0].add(e.getPlayerWages());
+            sp[1] = sp[1].add(e.getStaffWages()).add(e.getSecretaryWage());
+            sp[2] = sp[2].add(e.getStadiumMaintenance()).add(e.getPitchMaintenance()).add(e.getStadiumRent());
+            sp[3] = sp[3].add(e.getTravelExpenses());
+            sp[4] = sp[4].add(e.getMatchdayExpenses());
+            sp[5] = sp[5].add(e.getMaterialsEquipment()).add(e.getAdministrativeExpenses());
+            sp[6] = sp[6].add(e.getOtherExpenses()).add(e.getMenExpenses());
+            sp[7] = sp[7].add(e.getInterestExpenses());
+            sp[8] = sp[8].add(e.getTotalExpenses());
+        }
+        BigDecimal listed = listedIn.add(subs).subtract(sp[8]);
+        BigDecimal delta = c.getClubBalance().subtract(startBalance);
+        o.append(tag).append(' ').append(c.getName()).append(" groundValue ")
+                .append(c.getStadium() != null ? c.getStadium().getValue() : null).append(" owned ")
+                .append(c.getStadium() != null && c.getStadium().isOwned()).append(" delta ").append(delta).append(" gates+guar ").append(listedIn)
+                .append(" subs ").append(subs).append(" otherIncomeBook ").append(oth).append(" | wagesPl ").append(sp[0])
+                .append(" staff ").append(sp[1]).append(" ground ").append(sp[2]).append(" travel ").append(sp[3])
+                .append(" matchday ").append(sp[4]).append(" admin/kit ").append(sp[5]).append(" otherExp ").append(sp[6])
+                .append(" interest ").append(sp[7]).append(" totalExp ").append(sp[8]).append(" | UNBOOKED(transfers,prize,"
+                        + "events,tickets..) ").append(delta.subtract(listed)).append(" prizeSeason ").append(c.getSeasonPrizeIncome())
+                .append('\n');
+        o.append("  ").append(tag).append(" gates by competition ").append(in).append('\n');
+        o.append("  ").append(tag).append(" one-off income by tag|memo ").append(oneOffIn).append('\n');
+        o.append("  ").append(tag).append(" one-off spend by tag|memo ").append(oneOffOut).append('\n');
+    }
+
     private static void play(String club) throws Exception {
         CupSeam65 seam = CupSeam65.start(club, false);
         StringBuilder o = new StringBuilder();
@@ -52,6 +112,8 @@ class Eng65MoneyReviewTest {
                 }
             }
             aiSigning(o, r, sample, season, "START");
+            LocalDate startDay = r.today();
+            BigDecimal mineStart = mine.getClubBalance();
             Map<Club, BigDecimal> startBal = new java.util.LinkedHashMap<>();
             for (Club c : sample) {
                 startBal.put(c, c.getClubBalance());
@@ -85,6 +147,15 @@ class Eng65MoneyReviewTest {
                             .append(ContractTerms.wageBill(e.getKey(), false)).append(" men ")
                             .append(e.getKey().getPlayers() != null ? e.getKey().getPlayers().size() : 0).append(" richFactor ")
                             .append(com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(e.getKey())).append('\n'));
+            // ENG65C-01b: the ledger lines behind each AIBAL line, and the player's club on the same lines
+            LocalDateTime t0 = startDay.atStartOfDay();
+            List<Club> shown = new ArrayList<>();
+            startBal.entrySet().stream().sorted((a, b) -> b.getValue().compareTo(a.getValue())).limit(10)
+                    .forEach(e -> shown.add(e.getKey()));
+            for (Club c : shown) {
+                breakdown(o, "AILINES", c, t0, startBal.get(c));
+            }
+            breakdown(o, "MYLINES", mine, t0, mineStart);
             o.append("AIBIDGATES ").append(com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.counts()).append('\n');
             com.rndmodgames.futtoboru.engine.recruitment.AiBidTally.enable(false);
             o.append("LETTERS by type ").append(letters).append(" total ").append(seen.size()).append('\n');
