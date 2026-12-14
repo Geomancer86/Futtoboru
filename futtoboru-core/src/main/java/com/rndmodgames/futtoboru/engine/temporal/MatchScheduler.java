@@ -300,8 +300,9 @@ public class MatchScheduler {
                 }
                 
                 // R88-05: a neutral cup tie sells to the crowd the ground will hold, at the day's cup admission
-                int neutralFloor = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.neutralCupDailyFloor(scheduled,
-                        capacity);
+                int neutralFloor = Math.max(com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.neutralCupDailyFloor(scheduled,
+                        capacity), com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.cupDailyFloor(
+                                game.getCurrentGame(), scheduled, homeClub, currentAttendance, daysUntilMatch)); // ENG65M-04
                 if (neutralFloor > 0) {
                     maxPerDay = Math.max(maxPerDay, neutralFloor);
                 }

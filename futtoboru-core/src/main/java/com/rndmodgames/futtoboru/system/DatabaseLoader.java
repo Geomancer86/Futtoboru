@@ -1517,6 +1517,9 @@ public class DatabaseLoader {
                 }
                 e.setAdmissionSteps(steps.stream().mapToDouble(Double::doubleValue).toArray());
             }
+            if (r.has("wageShare")) { // ENG65M-03: the committee's wage share of receipts
+                e.setWageShare(r.decimal("wageShare").doubleValue());
+            }
             if (r.has("leagueCrowdScale")) { // CAL-GATE65b: the League crowd curve on members' money
                 java.util.List<Double> levels = new ArrayList<>();
                 if (r.has("leagueCrowdLevels")) {
