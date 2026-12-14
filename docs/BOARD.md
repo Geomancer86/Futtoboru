@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-R88 (R88-01b other draw-letter call sites; 02 clash wording in 1888; 03 null-type cup entry letters, "1 qualifying rounds"; 04 Cup week plan with no cup; 05 neutral-ground revenue per head; 06 "within the top 12" of 12), FIX-ARG68-A (ARG68-01 1967 stage verdict in the 1968 aims letter; 04 explain the gap to the Regional; 05 names-only edition names + null-type new-season letters; 06 ten papers every Monday; 07 rival trainer news folding; 08 two verdicts read as a contradiction), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-R88`, `ws/FIX-ARG68-A`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ARG68-B (ARG68-03 placeholder clubs as trainers' new employers; 09 8 of 20 men leave a qualified interior club at the turn), FIX-ARG68-A (ARG68-01 1967 stage verdict in the 1968 aims letter; 04 explain the gap to the Regional; 05 names-only edition names + null-type new-season letters; 06 ten papers every Monday; 07 rival trainer news folding; 08 two verdicts read as a contradiction), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARG68-B`, `ws/FIX-ARG68-A`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -172,7 +172,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-10 | capped.json links for 1965-66 Argentina point to "-1966" ids that do not exist (pack records are birth-year ids like luis-artime-1938): re-link each capped row to its pack record by sourced identity (source per link, never name+year guessing); restores the sourced-cap selection bonus | research+data B3 |
 | SHEET-SEASON | player club v AI self over a full season (Kilmarnock 1965 18th v 4.6th, Racing 1967 20th with the 2nd-best XI) not reproduced in 14-round mini-leagues; measure on Jenkins/TOSHIBA (season run, not in lanes) after SHEET-ECS (identity tactic + trainer week) | M, Jenkins |
 | NAC67-34 | 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
-| ARG68-03/09 | "Champions of Portugal" as a trainer's new employer (placeholder clubs in trainer moves); 8 of 20 men leave a qualified interior club at the turn (mood/wage demands v ECO-SMALL) | FIX-ARG68-B (WS next) |
+| ARG68-03/09 | "Champions of Portugal" as a trainer's new employer (placeholder clubs in trainer moves); 8 of 20 men leave a qualified interior club at the turn (mood/wage demands v ECO-SMALL) | FIX-ARG68-B |
 | ARG68-04r | no Liga Jujeña (or other missing provincial leagues) in data: Jujuy idle Jan-May | research B3 |
 | ARG68-10 | 1968 Metropolitano + Primera B start from a Buenos Aires club (seam) | REV (WS next) |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
