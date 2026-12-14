@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TAC-NE (the tactics catalogue steps still marked needsEngine: wire them in ECS so the sheet shows them; named-marker rows tested with a known opponent at 1080p/1440p), FIX-CUP65 (CUP65-02 FA Cup 1965-66 neutral grounds read 1888 (Oval final, no Wembley); 03 second replays not neutral; 04 extra-time goals without scorers/minutes/ticker; 05 two ties in 2 days unflagged), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TAC-NE`, `ws/FIX-CUP65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| REV-CUP65-B (CupSeam65 rigged to the finals: FA Cup at Wembley, League Cup two-leg final; cup money split, board/press lines, ECS extra time spot-check; bugs as cards), TAC-NE (the tactics catalogue steps still marked needsEngine: wire them in ECS so the sheet shows them; named-marker rows tested with a known opponent at 1080p/1440p), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-CUP65-B`, `ws/TAC-NE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
