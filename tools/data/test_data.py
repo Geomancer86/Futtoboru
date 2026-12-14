@@ -941,13 +941,13 @@ def test_calendar_typos_are_errors(pack):
 def test_neutral_grounds_typos_are_errors(pack):
     def bad(d):
         neutral = fa_cup(d)["neutralVenues"]
-        neutral["rounds"][0]["grounds"] = ["wembley"]
+        neutral["rounds"][0]["grounds"] = ["no-such-ground"]
         neutral["rounds"][1]["round"] = "semi-final"  # listed twice
         neutral["gate"] = "visitors"
         neutral["rounds"].append({"round": "final", "grounds": [], "confidence": "unverified"})
     edit(pack.joinpath(*SEASON), bad)
     out = errors(pack)
-    assert "unknown ground `wembley`" in out
+    assert "unknown ground `no-such-ground`" in out
     assert "`semi-final` listed 2 times" in out
     assert "visitors" in out
     assert "needs at least one ground" in out
@@ -1603,11 +1603,11 @@ def test_ground_history_dates_and_successor(pack):
     out = _ground(pack, lambda g: g.update({
         "works": [{"date": "1899", "confidence": "placeholder"}, {"date": "1892-05", "confidence": "placeholder"},
                   {"date": "1870", "confidence": "placeholder"}],
-        "closed": {"date": "1890", "successor": "wembley", "confidence": "placeholder"}}))
+        "closed": {"date": "1890", "successor": "no-such-ground", "confidence": "placeholder"}}))
     assert "is before the work before it" in out
     assert "is before the ground opened (1875)" in out
     assert "is before the works or record gate" in out
-    assert "unknown ground `wembley`" in out
+    assert "unknown ground `no-such-ground`" in out
     out = _ground(pack, lambda g: g.update({"closed": {"date": "1920", "successor": g["id"],
                                                         "confidence": "placeholder"}}))
     assert "can't succeed itself" in out
