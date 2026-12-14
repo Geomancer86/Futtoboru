@@ -8,7 +8,7 @@ import com.badlogic.gdx.graphics.Color;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
-/** FIX-SUBBOARD: the board's man and position labels (board.ink, board.ink.2) read on the pop-out's ground (WCAG 4.5:1). */
+/** FIX-SUBBOARD: the board's man and position labels (board.ink, board.ink.2, board.ink.3) read on the pop-out's ground (WCAG 4.5:1). */
 class SubstituteBoardContrastTest extends BaseTest {
 
     private static double lin(float c) {
@@ -28,7 +28,7 @@ class SubstituteBoardContrastTest extends BaseTest {
     @Test
     void boardLabelsReadOnThePopOutGround() {
         Color ground = UiTheme.color(SubstituteBoard.GROUND);
-        for (String ink : new String[] { "board.ink", "board.ink.2" }) {
+        for (String ink : new String[] { "board.ink", "board.ink.2", "board.ink.3" }) {
             double r = ratio(UiTheme.color(ink), ground);
             assertTrue(r >= 4.5, ink + " on " + SubstituteBoard.GROUND + " is only " + r + ":1");
         }
