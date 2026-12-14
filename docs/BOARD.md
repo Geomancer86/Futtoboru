@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-SUBBOARD (from TACUI-SHOT: substitute-board pop-out names and position labels drawn light grey on the newsprint pop-out: check real colours, fix contrast if unreadable, UiTheme), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-SUBBOARD`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| CAL-PRESS-A (FUT-07 card 9, Opus: pressHigh v usual closing at 300 paired matches as a long-tier @ReviewDump test that prints why a beaten press costs or not; name the cause of the +0.22 net), FIX-SUBBOARD (from TACUI-SHOT: substitute-board pop-out names and position labels drawn light grey on the newsprint pop-out: check real colours, fix contrast if unreadable, UiTheme), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-PRESS-A`, `ws/FIX-SUBBOARD`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -180,7 +180,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
-| CAL-PRESS-A | FUT-07 #9 lane A (Opus): pressHigh against the usual closing at 300 paired matches, written as a long-tier test that prints why a beaten press still pays. The lane writes the test and runs a short smoke; the 300 pairs run on TOSHIBA. | WS next |
 | FH-LITE-ENG-a | FUT-07 #10 lane B (Sonnet): First hour through the real widgets, part one: New Career, Liverpool 1965-66, answer what asks, pick the eleven. Fails on a dead button or a wait with no progress; prints clicks and seconds. Tagged long, Jenkins only. | WS next |
 | ENG65C-01b-B | FUT-07 #11 lane A (Sonnet): ENG65C-01b found English 1965 grounds have no value (upkeep now defaults to 5000); D102 one more money round: ground values for 1965-66 grounds from repo data only, else a research-B3 card. | WS next |
 | FH-LITE-ENG-b | FUT-07 #12 lane B (Sonnet): First hour, part two: play the first League Saturday, read the result, Continue to Monday; print seconds to kick-off against VISION's 15 minutes. | WS next |
