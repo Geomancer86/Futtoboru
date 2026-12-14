@@ -246,6 +246,13 @@ public final class AiTactics {
         if (newPassing != null) {
             base.setStep(Tactic.PASSING, newPassing);
         }
+        // CAL-DRIFT (D31): the 1880s dribbling game (backers-up, chasers, little passing) is no AI club's game on the
+        // modern sheet; an identity that carries it (bestStyle's pick for a squad of dribblers, older saves) plays the
+        // default passing game there (1965 ECS sides on it scored ~0.6 goals a game fewer)
+        if (Tactic.DRIBBLING_STEP.equals(base.getStep(Tactic.PASSING))
+                && com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, countryOf(club))) {
+            base.setStep(Tactic.PASSING, null);
+        }
         // the shape for the men available
         boolean shortSide = fit.size() < TeamShape.SLOTS;
         double margin = shortSide ? TeamSelector.USUAL_SHAPE_MARGIN : RESHAPE_MARGIN;
@@ -489,7 +496,8 @@ public final class AiTactics {
         String best = null;
         double bestFit = -1;
         for (TacticCatalogue.Step step : passing.steps()) {
-            if (step.id().equals(current) || !step.allowedIn(season)) {
+            if (step.id().equals(current) || !step.allowedIn(season) || Tactic.DRIBBLING_STEP.equals(step.id())
+                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, countryOf(club))) {
                 continue;
             }
             double f = passingFit(step.id(), eleven, squad);

@@ -32,7 +32,9 @@ public class Tactic implements Serializable {
     public static final String PASSING = "passing";
 
     /** The passing steps that play the old {@link ClubStyle#DRIBBLING} (the others play combination). */
-    private static final String DRIBBLING_STEP = "dribbling", LONG_RUSHES_STEP = "longRushes";
+    /** The 1880s dribbling game's passing step (CAL-DRIFT: no AI club's game on the modern sheet). */
+    public static final String DRIBBLING_STEP = "dribbling";
+    private static final String LONG_RUSHES_STEP = "longRushes";
 
     private String id;
     /** The name the secretary gave; null = the default name ({@code tac_default_name}). */
