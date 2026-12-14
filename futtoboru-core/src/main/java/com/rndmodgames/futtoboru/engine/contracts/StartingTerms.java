@@ -112,8 +112,8 @@ public final class StartingTerms {
         return all >= SCALE_MIN_MEN ? top : null;
     }
 
-    /** ARG68-09: the most a man asks at a club, as a multiple of its means shared over a squad (placeholder, D30) */
-    public static final double MEANS_ASK_MULTIPLE = 2.0;
+    /** ARG68-09: the most a man asks at a club, as a multiple of its means shared over a squad (placeholder, D30; FIX-JUJ-B: 1.0, a squad all asking the cap costs the means, not 1.2 times the receipts, WAGE_SHARE being 0.6) */
+    public static final double MEANS_ASK_MULTIPLE = 1.0;
 
     /**
      * ARG68-09 (D31): the band as a man of this club reads it when he names his price. A small club (an interior

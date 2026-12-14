@@ -48,7 +48,10 @@ public final class WorksProposals {
         letter.setCategory(MessageCategory.LEAGUE);
         letter.setMessageType(MSG_WORKS);
         letter.setPriority(MessagePriority.NORMAL);
-        letter.setTitle(LanguageModLoader.format("works_title", club.getName()));
+        // FIX-JUJ-B (JUJ-02): MessageManager drops a letter whose type and title repeat, so the club's second and every
+        // later works letter vanished and its offer pointed at no letter; the month makes each title its own
+        letter.setTitle(LanguageModLoader.format("works_title", club.getName()) + " ("
+                + now.format(java.time.format.DateTimeFormatter.ofPattern("MMM yyyy", java.util.Locale.ENGLISH)) + ")");
         letter.setPlainTextMessage(LanguageModLoader.format("works_body", BookMoney.text(club, offer),
                 BookMoney.text(club, offer.divide(BigDecimal.valueOf(2), 2, RoundingMode.HALF_UP)))
                 + "\n" + LanguageModLoader.getValue("works_why"));

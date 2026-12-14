@@ -178,6 +178,35 @@ public final class Nac67Seam {
                     .append(c.getMembership().getDividendBase()).append(" league ")
                     .append(c.getCurrentLeague() != null ? c.getCurrentLeague().getName() : null).append('\n');
         }
+        java.util.List<Object[]> low = new ArrayList<>(named);
+        low.sort((a, b) -> Double.compare((Double) a[0], (Double) b[0]));
+        lowLines(label, low, out);
+    }
+
+    /** FIX-JUJ-B: for the 3 lowest clubs, the weekly bill against the weekly means (wages, other outgo, subscriptions, dues, gates) */
+    private void lowLines(String label, java.util.List<Object[]> named, StringBuilder out) {
+        for (int i = 0; i < Math.min(3, named.size()); i++) {
+            Club c = (Club) named.get(i)[1];
+            java.util.List<com.rndmodgames.futtoboru.data.ClubExpenses> hist = c.getExpensesHistory();
+            int n = Math.min(8, hist.size());
+            double wages = 0, total = 0, subs = 0;
+            for (int k = hist.size() - n; k < hist.size(); k++) {
+                wages += hist.get(k).getPlayerWages().doubleValue();
+                total += hist.get(k).getTotalExpenses().doubleValue();
+                subs += hist.get(k).getSubscriptions().doubleValue();
+            }
+            n = Math.max(1, n);
+            com.rndmodgames.futtoboru.data.DuesEntry dues = com.rndmodgames.futtoboru.engine.finances.MemberClubs.lastDues(c);
+            double duesWeek = dues == null ? 0 : dues.getAmount().doubleValue() * 12 / 52;
+            out.append("AIMONEY-LOW ").append(label).append(' ').append(c.getName()).append(" x")
+                    .append(String.format("%.2f", (Double) named.get(i)[0])).append(" week: playerWages ")
+                    .append((int) (wages / n)).append(" allOutgo ").append((int) (total / n)).append(" subs ")
+                    .append((int) (subs / n)).append(" dues ").append((int) duesWeek).append(" | season income ")
+                    .append(c.getSeasonIncome().intValue()).append(" expenditure ").append(c.getSeasonExpenditure().intValue())
+                    .append(" | wageBill/wk ").append(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(c, false).intValue())
+                    .append(" squad ").append(c.getPlayerContracts() == null ? 0 : c.getPlayerContracts().size())
+                    .append(" socios ").append(c.getMembership().getSocios()).append('\n');
+        }
     }
 
     /** the player's own Regional matches of today: 2-0 to his club, recorded the way a played match is */
@@ -234,7 +263,11 @@ public final class Nac67Seam {
             return;
         }
         moneyLine(label, out);
-        out.append("SNAP ").append(label).append(' ').append(today()).append(" balance ").append(me.getClubBalance()).append('\n');
+        out.append("SNAP ").append(label).append(' ').append(today()).append(" balance ").append(me.getClubBalance())
+                .append(" wageBill/wk ").append(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(me, false))
+                .append(" reserve ").append(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(me, false)
+                        .multiply(java.math.BigDecimal.valueOf(26)).intValue())
+                .append(" worksBase ").append(me.getMembership() == null ? null : me.getMembership().getDividendBase()).append('\n');
         for (Competition c : run.game.getAllLeagues()) {
             if (c == null || c.getEditions() == null) {
                 continue;
