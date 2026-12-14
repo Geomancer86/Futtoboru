@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.engine.team;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -119,12 +118,7 @@ public final class Bench {
         if (size <= 0) {
             return out;
         }
-        List<Player> order = new ArrayList<>(eligible(sheet, club, reason));
-        if (reason != SubstituteReason.GOALKEEPER_INJURY) {
-            order.sort(Comparator.comparing((Player p) -> p.getPosition() == Position.GOALKEEPER)
-                    .thenComparing(Comparator.comparingInt(Bench::versatility).reversed())
-                    .thenComparing(Comparator.comparingDouble(Bench::bestOutfield).reversed()));
-        }
+        List<Player> order = BenchAdvice.rank(sheet, club, reason); // GP-04: the trainer's logic, AI and secretary alike
         for (Player p : order) {
             if (out.size() >= size) {
                 break;

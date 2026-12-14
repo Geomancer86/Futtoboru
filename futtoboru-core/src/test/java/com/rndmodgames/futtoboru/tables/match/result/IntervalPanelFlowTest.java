@@ -391,6 +391,10 @@ class IntervalPanelFlowTest extends BaseTest {
                     assertFalse(shown.contains(LanguageModLoader.getValue("interval_hurt_line").substring(0, 12))
                             && shown.contains("no substitutes"), "no 'no substitutes' line: " + shown);
                     assertFalse(shown.contains("hurt_") || shown.contains("interval_"), "no raw key: " + shown);
+                    // GP-04: "hurt enough?": the trainer's read and the law before the call
+                    assertNotNull(screen.findActor(MatchResultScreenTable.HURT_READ_NAME), "the trainer's read: " + shown);
+                    assertNotNull(screen.findActor(MatchResultScreenTable.HURT_LAW_NAME), "the law line: " + shown);
+                    assertFalse(shown.contains("hurt_read") || shown.contains("hurt_law"), "no raw key: " + shown);
                     inside(stage, panel);
 
                     VisTextButton silent = screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT");

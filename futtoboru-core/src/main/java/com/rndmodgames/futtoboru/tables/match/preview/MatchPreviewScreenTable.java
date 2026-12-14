@@ -1690,6 +1690,16 @@ public class MatchPreviewScreenTable extends VisTable {
             column.row();
             column.add(bench).left().colspan(4);
             column.row();
+            if (own && !frozen) { // GP-04: the trainer names the man he would put on the bench
+                VisTable advice = com.rndmodgames.futtoboru.tables.squad.BenchAdviceLine.of(club, sheet,
+                        com.rndmodgames.futtoboru.engine.team.Bench.size(match, save),
+                        com.rndmodgames.futtoboru.engine.team.Bench.reason(match, save),
+                        UiTheme.size("preview.col.name") + UiTheme.size("preview.col.pos"), this::updateDynamicComponents);
+                if (advice != null) {
+                    column.add(advice).left().colspan(4);
+                    column.row();
+                }
+            }
         } else if (own) {
             // CONT-12: a competition whose own rules allow no substitute says so where the bench would be
             String why = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(match, save);
