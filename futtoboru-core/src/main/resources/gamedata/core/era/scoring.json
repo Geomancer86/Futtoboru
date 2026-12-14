@@ -11,6 +11,7 @@
       "ecs": {
         "ai.coverBehindMinM": 2.8,
         "ai.coverHoldsBehindMate": 1,
+        "ai.closingHoldsBack": 1,
         "ai.chargeBehindCos": 0.4,
         "action.diveReachMinM": 0.15,
         "action.diveReachMaxM": 0.35,
@@ -18,7 +19,7 @@
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45; FIX-FOULS65: the cover man holds his tight point while the first defender is on the carrier (coverHoldsBehindMate), not a second man going in (fouls ~50 to ~25 a match) Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest). CAL-DRIFT (ecs-0.75): measured with AI clubs' career sheets (Cal65AdvisoryTest -Dcal65.ai=true, CalDriftBandsTest) after FIX-FOULS65 and TAC66: keepers 0.40/0.62 to 0.15/0.35 (England 1965-66 four divisions 2.95/2.42/2.47/2.19 to ~3.2/3.0/3.0/3.1 goals a game with the passing fix and the division rows; fouls 25-27, own goals 3-6 %). CAL-DRAWS (ecs-0.76): away noise 0.6 to 0.7 (AI sheets, 400 fixtures a division: home wins 48-51.5 % to 52-54 %, real 52-55)."
+      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45; FIX-FOULS65: the cover man holds his tight point while the first defender is on the carrier (coverHoldsBehindMate), not a second man going in (fouls ~50 to ~25 a match) Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest). CAL-DRIFT (ecs-0.75): measured with AI clubs' career sheets (Cal65AdvisoryTest -Dcal65.ai=true, CalDriftBandsTest) after FIX-FOULS65 and TAC66: keepers 0.40/0.62 to 0.15/0.35 (England 1965-66 four divisions 2.95/2.42/2.47/2.19 to ~3.2/3.0/3.0/3.1 goals a game with the passing fix and the division rows; fouls 25-27, own goals 3-6 %). CAL-DRAWS (ecs-0.76): away noise 0.6 to 0.7 (AI sheets, 400 fixtures a division: home wins 48-51.5 % to 52-54 %, real 52-55). FIX-CAL88 (ecs-0.82): closing down holds back in the own third (CAL-TAC66) from here only (ai.closingHoldsBack; before 1946 the extra man goes in anywhere: 1888-89 4.93 to ~4.47 goals a game, real 4.45)."
     },
     {
       "id": "postwar-scotland",

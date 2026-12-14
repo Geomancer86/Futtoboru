@@ -246,11 +246,13 @@ final class AiContext {
 
     /**
      * CAL-TAC66: the tactic's extra chasers player i holds back because the ball, as he reads it, is in his side's own
-     * third (0 without a closing tactic, and for a side with a press zone, which has its own rule).
+     * third (0 without a closing tactic, and for a side with a press zone, which has its own rule). FIX-CAL88: only
+     * where the era sets {@link AiParams#closingHoldsBack} (era/scoring.json, post-war): before it the extra man goes in
+     * wherever the ball is, as the 1888-1945 calibration played it.
      */
     int closingHeldBack(int i) {
         TacticKnobs tk = tactics[side[i]].knobs();
-        if (tk.neutral() || tk.pressFromM() > 0) {
+        if (p.closingHoldsBack <= 0 || tk.neutral() || tk.pressFromM() > 0) {
             return 0;
         }
         int ph = phaseOf(i);
