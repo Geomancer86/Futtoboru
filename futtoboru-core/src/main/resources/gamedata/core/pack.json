@@ -208,6 +208,7 @@
     "seasons/1888-89/season.json",
     "seasons/1888-89/squads.json",
     "tactics/eras.json",
+    "tactics/measured_why.json",
     "tactics/identities.json",
     "tactics/leanings.json",
     "tactics/modern_identities.json",

@@ -2281,6 +2281,7 @@ public class GameData {
                     || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
                     || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")
                     || f.equals("tactics/eras.json") // TAC66-20: TacticTimeline reads the resource
+                    || f.equals("tactics/measured_why.json") // TAC-WHY: MeasuredWhy reads the resource
                     || f.equals("ui/board_skins.json")) { // TB-11: TacticBoardSkins reads the resource
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }

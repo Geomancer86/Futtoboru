@@ -11,6 +11,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.engine.tactics.MeasuredWhy;
 import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
@@ -194,7 +195,8 @@ public class ModernInstructionsPanel extends VisTable {
         stars.add(PerceptionCard.stars(effect(current))).left();
         rows.add(stars).left().top().row();
         VisLabel why = new WrapLabel(LanguageModLoader.format("tac_m_does_cost", TacticWords.text(current.doesKey(),
-                true), TacticWords.text(current.counterKey(), true)));
+                true), TacticWords.text(current.counterKey(), true)) + "\n" // TAC-WHY: the measured line, or "not yet measured"
+                + MeasuredWhy.loadDefault().line(s.id(), current.id()));
         why.setName(WHY + s.id());
         why.setWrap(true);
         why.setColor(UiTheme.color("text.secondary"));
