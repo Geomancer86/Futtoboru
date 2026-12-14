@@ -92,8 +92,11 @@ public final class TabledMotions {
         }
         switch (kind) {
         case CommitteeMotion.ADMISSION:
-            return c.getAdmissionPercent() >= PressRules.current().getInt(PressRules.ADMISSION_MAX)
-                    ? "motion_admission_top" : null;
+            if (c.getAdmissionPercent() >= PressRules.current().getInt(PressRules.ADMISSION_MAX)) {
+                return "motion_admission_top";
+            }
+            return decidedRecently(c, CommitteeMotion.ADMISSION, ADMISSION_COOLDOWN_MONTHS, now)
+                    ? "tabled_admission_cooldown" : null; // NAC67-37
         case GroundWorks.STAND:
             return GroundWorks.whyNot(club, kind, now);
         case CommitteeMotion.SACK_TRAINER:
@@ -119,6 +122,19 @@ public final class TabledMotions {
         default:
             return "motion_no_committee";
         }
+    }
+
+    /** NAC67-37 (placeholder, D30): months after an admission-price motion was decided (carried or lost) before another is tabled */
+    static final int ADMISSION_COOLDOWN_MONTHS = 6;
+
+    /** NAC67-37: true when a decided motion of {@code kind} (carried or lost) was put within {@code months} of {@code now} */
+    static boolean decidedRecently(ClubCommittee c, String kind, int months, LocalDateTime now) {
+        for (CommitteeMotion m : c.getMotions()) {
+            if (kind.equals(m.getKind()) && m.getPutOn() != null && m.getPutOn().plusMonths(months).isAfter(now)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** NAC67-33 (placeholder, D30): months a carried notice keeps the committee from tabling another, the new man's grace */

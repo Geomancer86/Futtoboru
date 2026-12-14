@@ -407,7 +407,7 @@ public final class TrainerHiring {
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
                 step(game, club, s, today, root);
-            } else if (club != mine && SeasonWindow.isTurnDay(today.toLocalDate())
+            } else if (club != mine && isReviewDay(club, today.toLocalDate())
                     && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {
@@ -416,6 +416,19 @@ public final class TrainerHiring {
                 }
             }
         }
+    }
+
+    /** NAC67-36: the days after the season's turn over which the clubs' committees review their trainers (placeholder, D30) */
+    public static final int REVIEW_SPREAD_DAYS = 28;
+
+    /** NAC67-36: the day of the turn window a club's committee reviews its trainer on: fixed by the club, never all on one day */
+    static int reviewOffset(Club club) {
+        return Math.floorMod(keyOf(club).hashCode(), REVIEW_SPREAD_DAYS);
+    }
+
+    /** NAC67-36: true on the club's own day of the {@link #REVIEW_SPREAD_DAYS}-day window that opens at the season's turn */
+    static boolean isReviewDay(Club club, java.time.LocalDate day) {
+        return SeasonWindow.isTurnDay(day.minusDays(reviewOffset(club)));
     }
 
     /**
@@ -494,6 +507,9 @@ public final class TrainerHiring {
                 s.setStatus(TrainerSearch.FILLED);
                 Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " engages " + man.getName() + " "
                         + man.getLastname() + " as " + post);
+                if (club == game.getCurrentClub() && trainer) {
+                    engagedLetter(game, club, man, s, today);
+                }
                 if (club != game.getCurrentClub() && trainer) {
                     news(game, club, today, "trainer_rival_engaged", LetterTokens.club(club),
                             LetterTokens.person(man, fullName(man)),
@@ -875,6 +891,28 @@ public final class TrainerHiring {
         ReplyMarks.mark(m, s.getCloses() != null ? s.getCloses().toLocalDate() : now.toLocalDate().plusDays(SEARCH_DAYS));
         game.getAllMessages().add(m);
         s.setLetter(m.getId());
+    }
+
+    public static final String MSG_ENGAGED = "TRAINER_ENGAGED";
+
+    /**
+     * NAC67-38: the player's club has a new trainer: a letter naming him, the club he comes from (his own, or "the
+     * market" for a man out of work) and the wage a week the committee agreed.
+     */
+    static void engagedLetter(SaveGame game, Club club, Person man, TrainerSearch s, LocalDateTime now) {
+        Club from = s.getPoachedFrom() != null ? game.getClubById(s.getPoachedFrom()) : null;
+        String where = from != null ? LanguageModLoader.format("trainer_engaged_from", LetterTokens.club(from))
+                : LanguageModLoader.getValue("trainer_engaged_market");
+        String terms = com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club,
+                        Shortlists.pounds(s.getEngagedPence())));
+        Message m = message(game, MSG_ENGAGED, MessagePriority.NORMAL, now);
+        m.setTitle(LanguageModLoader.getValue("trainer_engaged_title"));
+        LetterTokens.set(m, LanguageModLoader.format("trainer_engaged_body", LetterTokens.club(club),
+                LetterTokens.person(man, fullName(man)), where, terms));
+        m.setActionData(club.getId());
+        m.setActionScreen(GameScreenId.TRAINING);
+        game.getAllMessages().add(m);
     }
 
     /** TRN-02: the player's trainer leaves for a bigger club: a letter, the post to fill from the Training page. */

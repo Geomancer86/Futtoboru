@@ -87,6 +87,20 @@ public final class GateNote {
         return f;
     }
 
+    /**
+     * NAC67-35: why a home gate was priced as it was, in words: a Cup tie or a holiday charges a step dearer for every
+     * club (GATE-02, a placeholder tier, D30), a national-stage tie of an interior club included. Empty for an
+     * ordinary day or before the sale charged a price.
+     */
+    public static String priceWhy(Club home, Match match) {
+        if (home == null || match == null || match.getAdmissionCharged() == null || !GatePrice.isOccasion(match)
+                || !GatePrice.occasionStep(home)) {
+            return "";
+        }
+        return LanguageModLoader.format("pmg_price_step",
+                BookMoney.text(home, BookMoney.toBooks(home, match.getAdmissionCharged())));
+    }
+
     /** The factor leaning furthest the way the gate went, or null when none does. */
     public static String reasonOf(Map<String, Double> factors, boolean more) {
         java.util.List<String> all = reasonsOf(factors, more);

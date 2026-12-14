@@ -146,7 +146,7 @@ class TrainerChangeTests extends BaseTest {
         while (TrainerHiring.review(game, ai, LocalDateTime.of(year, 5, 1, 9, 0), application.random()) == null) {
             year++;
         }
-        day = LocalDateTime.of(year, 4, 30, 9, 0);
+        day = LocalDateTime.of(year, 4, 30, 9, 0).plusDays(TrainerHiring.reviewOffset(ai)); // NAC67-36: the club's own day
         game.setGameDate(day);
         passDays(1);
         TrainerSearch s = TrainerHiring.searchOf(game, ai);
