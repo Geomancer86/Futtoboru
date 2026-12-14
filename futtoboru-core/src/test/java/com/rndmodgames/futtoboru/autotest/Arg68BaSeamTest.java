@@ -38,7 +38,9 @@ class Arg68BaSeamTest {
             seam.snapshot("DEC67", 1967, out);
             seam.playTo(end, seen, out);
             seam.snapshot("END68", 1968, out);
-            for (Match m : seam.run.game.getCurrentClub().getPlayedMatches()) {
+            out.append("TRAINERS clubs ").append(seam.clubsWatched).append(" changed ").append(seam.changedClubs.size())
+                    .append(" per month ").append(seam.changesPerMonth).append('\n');
+            for (Match m : seam.club().getPlayedMatches()) {
                 out.append("MATCH ").append(m.getMatchDateTime()).append(' ').append(m.getHomeClubId()).append(' ')
                         .append(m.getHomeGoals()).append('-').append(m.getAwayGoals()).append(' ').append(m.getAwayClubId())
                         .append(" ed ").append(m.getCompetitionEditionId()).append('\n');

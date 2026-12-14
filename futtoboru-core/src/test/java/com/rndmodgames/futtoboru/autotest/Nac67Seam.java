@@ -11,6 +11,10 @@ import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.finances.WorksProposals;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
 
 /**
@@ -28,6 +32,16 @@ public final class Nac67Seam {
     public static final String REGIONAL = "argentine-torneo-regional";
 
     public final Career1965 run;
+    /** the club last dumped, kept when a dismissal leaves the game without a current club */
+    private Club dumped;
+    /** FIX-ARG68-D: a secretary who answers the socios' works letters with "accept" (false: leaves them to lapse) */
+    public boolean acceptWorks = true;
+    private final java.util.Map<Long, Object> trainers = new java.util.HashMap<>();
+    private final java.util.Map<Long, Integer> openingBalance = new java.util.HashMap<>();
+    /** AI trainer changes seen per month ("yyyy-MM"), and the clubs that changed at least once */
+    public final java.util.Map<String, Integer> changesPerMonth = new java.util.TreeMap<>();
+    public final java.util.Set<Long> changedClubs = new java.util.TreeSet<>();
+    public int clubsWatched;
 
     private Nac67Seam(Career1965 run) {
         this.run = run;
@@ -76,6 +90,7 @@ public final class Nac67Seam {
     /** one day as the Continue button plays it; {@code rig}: the player's Regional group matches due are 2-0 wins */
     public void day(boolean rig) {
         FuttoboruGameEngine engine = run.engine;
+        watch();
         LocalDateTime before = run.game.getGameDate();
         for (int press = 0; press < 8 && !run.game.getGameDate().isAfter(before); press++) {
             for (Message m : run.game.getAllMessages()) {
@@ -93,6 +108,61 @@ public final class Nac67Seam {
                 engine.continueGame();
             }
         }
+    }
+
+    /** FIX-ARG68-D: answers the open works letters and counts the member clubs' trainer changes (AI and not) */
+    private void watch() {
+        SaveGame game = run.game;
+        if (acceptWorks) {
+            for (Message m : new ArrayList<>(game.getAllMessages())) {
+                Club c = WorksProposals.ofLetter(game, m);
+                if (c != null && !WorksProposals.answered(game, m)) {
+                    WorksProposals.answer(c, WorksProposals.ACCEPT, game.getGameDate());
+                }
+            }
+        }
+        if (game.getGameDate().getDayOfMonth() != 2) {
+            return;
+        }
+        int watched = 0;
+        for (Club c : ContractManager.uniqueClubs(game)) {
+            if (c.getMembership() == null || c.getMembership().getSocios() <= 0) {
+                continue;
+            }
+            watched++;
+            Object now = StaffRoles.trainerOf(game, c);
+            if (trainers.containsKey(c.getId()) && trainers.get(c.getId()) != now && now != null && trainers.get(c.getId()) != null
+                    && c != dumped) {
+                changesPerMonth.merge(game.getGameDate().toString().substring(0, 7), 1, Integer::sum);
+                changedClubs.add(c.getId());
+            }
+            trainers.put(c.getId(), now);
+        }
+        clubsWatched = Math.max(clubsWatched, watched);
+    }
+
+    /** a line on the money of the member clubs against their first-seen balance: AI clubs' pile-up check */
+    public void moneyLine(String label, StringBuilder out) {
+        java.util.List<Double> ratios = new ArrayList<>();
+        for (Club c : ContractManager.uniqueClubs(run.game)) {
+            if (c.getMembership() == null || c.getMembership().getSocios() <= 0 || c.getClubBalance() == null || c == dumped) {
+                continue;
+            }
+            int now = c.getClubBalance().intValue();
+            Integer open = openingBalance.putIfAbsent(c.getId(), now);
+            if (open != null && open > 0) {
+                ratios.add((double) now / open);
+            }
+        }
+        java.util.Collections.sort(ratios);
+        out.append("AIMONEY ").append(label).append(" clubs ").append(ratios.size());
+        if (!ratios.isEmpty()) {
+            out.append(" balance/opening p25 ").append(String.format("%.2f", ratios.get(ratios.size() / 4)))
+                    .append(" median ").append(String.format("%.2f", ratios.get(ratios.size() / 2)))
+                    .append(" p75 ").append(String.format("%.2f", ratios.get(ratios.size() * 3 / 4)))
+                    .append(" max ").append(String.format("%.2f", ratios.get(ratios.size() - 1)));
+        }
+        out.append('\n');
     }
 
     /** the player's own Regional matches of today: 2-0 to his club, recorded the way a played match is */
@@ -131,9 +201,24 @@ public final class Nac67Seam {
         }
     }
 
+    /** the player's club, or the one last dumped when its election dismissed the manager */
+    public Club club() {
+        return run.game.getCurrentClub() != null ? run.game.getCurrentClub() : dumped;
+    }
+
     /** a dump of where the player's club stands: its editions of {@code year}, next matches, squad contracts, money */
     public void snapshot(String label, int year, StringBuilder out) {
         Club me = run.game.getCurrentClub();
+        if (me == null) { // the club's election dismissed the bot manager (correct): keep dumping the club
+            out.append("SNAP ").append(label).append(" manager dismissed\n");
+            me = dumped;
+        } else {
+            dumped = me;
+        }
+        if (me == null) {
+            return;
+        }
+        moneyLine(label, out);
         out.append("SNAP ").append(label).append(' ').append(today()).append(" balance ").append(me.getClubBalance()).append('\n');
         for (Competition c : run.game.getAllLeagues()) {
             if (c == null || c.getEditions() == null) {
