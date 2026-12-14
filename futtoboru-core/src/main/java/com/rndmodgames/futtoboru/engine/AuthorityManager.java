@@ -1740,6 +1740,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         com.rndmodgames.futtoboru.engine.cup.CupClashes.redateLate(currentGame, ties,
                 currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null); // FIX-LONG1
         com.rndmodgames.futtoboru.engine.cup.CupClashes.resolve(currentGame, ties); // START65-11: a League day gives way
+        // R88-01: the neutral ground is known before the letters that name it
+        for (Match tie : ties) {
+            com.rndmodgames.futtoboru.engine.cup.NeutralVenues.assign(currentGame, cup, tie, ties, lastRound,
+                    Futtoboru.randomOf(game));
+        }
         for (int i = 0; i < ties.size(); i++) {
             Match tie = ties.get(i);
             setDrawn(tie, clubs.get(2 * i), clubs.get(2 * i + 1), pendingSlots);
@@ -1759,15 +1764,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             }
             if (messageManager != null && home != null && away != null && !roundLetter) {
                 Message result = messageManager.createCupDrawResultMessage(cup, home, away, tie.getMatchDateTime(),
-                        roundName);
+                        roundName, tie.getVenue());
                 if (result != null) {
                     messageManager.deliverMessage(result);
                 }
             }
-        }
-        for (Match tie : ties) {
-            com.rndmodgames.futtoboru.engine.cup.NeutralVenues.assign(currentGame, cup, tie, ties, lastRound,
-                    Futtoboru.randomOf(game));
         }
         if (roundLetter) {
             roundDrawnLetter(cup, edition, roundName, ties);

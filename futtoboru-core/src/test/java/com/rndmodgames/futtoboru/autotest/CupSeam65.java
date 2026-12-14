@@ -44,6 +44,11 @@ public final class CupSeam65 {
         return new CupSeam65(Career1965.start("1965-66", "england", clubDataId, List.of("england", "scotland"), ecs));
     }
 
+    /** REV-88-1214: the same seam for any start (season data id, country, club) on one country */
+    public static CupSeam65 start(String seasonDataId, String country, String clubDataId, boolean ecs) {
+        return new CupSeam65(Career1965.start(seasonDataId, country, clubDataId, List.of(country), ecs));
+    }
+
     public void finish() {
         Career1965.finish();
     }
