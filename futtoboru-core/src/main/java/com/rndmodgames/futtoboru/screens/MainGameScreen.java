@@ -267,6 +267,13 @@ public class MainGameScreen implements Screen {
                     return true;
 
                 /**
+                 * F5 - QUICK SAVE (POL-13): the Save menu's path into the slot last used, refused with its why
+                 */
+                case Keys.F5:
+                    quickSave();
+                    return true;
+
+                /**
                  * / - FIND (QOL-11): the stage has already taken the key when a text field has the focus
                  */
                 case Keys.SLASH:
@@ -569,6 +576,22 @@ public class MainGameScreen implements Screen {
             }
         }
         return false;
+    }
+
+    /** POL-13: F5. Package-private for the tests. */
+    void quickSave() {
+        com.rndmodgames.futtoboru.system.SaveGame save = currentGame;
+        String why = com.rndmodgames.futtoboru.menu.QuickSave.refusalKey(save, watch != null || scenes != null,
+                isDialogOpen(), com.rndmodgames.futtoboru.menu.QuickSave.saving(),
+                mainGameMenu.isBusy());
+        if (why != null) {
+            toastShort(com.rndmodgames.futtoboru.menu.QuickSave.refusalLine(why));
+            return;
+        }
+        if (((Futtoboru) game).getGameEngine() != null) {
+            ((Futtoboru) game).getGameEngine().settleInterval(); // as the Save menu does (MATCH-02)
+        }
+        com.rndmodgames.futtoboru.menu.QuickSave.run(((Futtoboru) game).getSession(), stage, this::toastShort);
     }
 
     /** @return true while a text field has the keyboard (Space is a character there) */

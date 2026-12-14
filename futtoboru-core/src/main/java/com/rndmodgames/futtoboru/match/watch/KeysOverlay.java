@@ -29,6 +29,7 @@ final class KeysOverlay {
             new Binding("R", "keys_overlay_replay"),
             new Binding("L", "keys_overlay_labels"),
             new Binding("P", "keys_overlay_panels"),
+            new Binding("F5", "keys_overlay_quicksave"),
             new Binding("Esc", "keys_overlay_menu"),
             new Binding("? F1", "keys_overlay_keys"));
 
