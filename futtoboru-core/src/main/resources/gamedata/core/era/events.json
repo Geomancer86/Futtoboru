@@ -66,7 +66,7 @@
     ],
     "message": {
       "key": "era.trial-1889-gate",
-      "newsOnly": true
+      "silent": true
     },
     "confidence": "placeholder",
     "activation": "E",
@@ -2304,7 +2304,7 @@
     ],
     "message": {
       "key": "era.fee-1946-instalments",
-      "newsOnly": true
+      "silent": true
     },
     "confidence": "placeholder",
     "activation": "E",
