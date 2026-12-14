@@ -29,7 +29,7 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 
 /**
  * FIX-ARGREV-07b (D31): in a division in sections the place on the Home card and the committee's target are the club's
- * own zone's, not the merged table's; an unsectioned league keeps its one table.
+ * own zone's, not the merged table's; an unsectioned league (Primera C 1967; Primera B has sourced zones) keeps its one table.
  */
 class FixArgRev07bTests extends BaseTest {
 
@@ -89,10 +89,10 @@ class FixArgRev07bTests extends BaseTest {
     void anUnsectionedLeagueKeepsItsOneTable() {
         Futtoboru app = new Futtoboru(1967L);
         SaveGame game = start(app, "boca-juniors");
-        League primeraB = Leagues.byDataId(game, "argentine-primera-b");
-        Club any = primeraB.getLeagueClubs().get(0);
-        assertNull(LeagueSections.zoneOf(primeraB, any, game.getGameDate().plusMonths(3)));
+        League primeraC = Leagues.byDataId(game, "argentine-primera-c");
+        Club any = primeraC.getLeagueClubs().get(0);
+        assertNull(LeagueSections.zoneOf(primeraC, any, game.getGameDate().plusMonths(3)));
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, any);
-        assertEquals(primeraB.getLeagueClubs().size(), place.clubs());
+        assertEquals(primeraC.getLeagueClubs().size(), place.clubs());
     }
 }
