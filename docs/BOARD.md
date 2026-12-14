@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| TACUI-BLANK (FUT-07 card 4: Tactics opened without a current club shows an empty state with a why line, never a blank pane; the 9 Dec blank tactics screen), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/TACUI-BLANK`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| V-CONST (FUT-07 card 5: read ENGINE_VERSION and other bumped constants through a method so javac cannot inline a stale literal), CAL-GOALS65 (league-wide 1965-66 goals per match, home/draw/away and late share on ecs-0.82 v sourced 1965-66 First Division figures; bounded seeded sample, cards or a data-only fix), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/V-CONST`, `ws/CAL-GOALS65`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -180,7 +180,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
-| V-CONST | FUT-07 #5 lane A (Sonnet): Read the engine version through a method so javac cannot copy a stale literal into other classes. No behaviour change, no version bump. | WS next |
 | V-DUMP | FUT-07 #6 lane B (Sonnet): A review dump is a report, not a unit test: one small base class or JUnit extension gives every ReviewDumpTest the long tag, a day or match bound from a system property, and a timeout equal to the brief's limit. | WS next |
 | TACUI-SHOT | FUT-07 #8 lane B (Sonnet): Contact sheet of the tactics screen: 1888 book, 1965 sheet, national sheet, orders pop-out and substitute board at 1920x1080, 2560x1440 and 3840x2160, with the commit id on the page. | WS next |
 | CAL-PRESS-A | FUT-07 #9 lane A (Opus): pressHigh against the usual closing at 300 paired matches, written as a long-tier test that prints why a beaten press still pays. The lane writes the test and runs a short smoke; the 300 pairs run on TOSHIBA. | WS next |
