@@ -1146,6 +1146,7 @@ public final class WeeklyPaper {
         lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
         lines.addAll(marronLines(from)); // ARG-PLAY-3: talk of men paid under the table, and the body's verdicts
         lines.addAll(electionLines(from)); // MGR-12: the socios' votes of the week
+        lines.addAll(parLines(from)); // PAR-LINE: a rival's wage trim or board ask, with its why
         lines.addAll(hypeLines(from)); // RG-9: "the next X" raised, grown, faded or settled in public talk
         if (lines.isEmpty()) {
             return;
@@ -1327,6 +1328,21 @@ public final class WeeklyPaper {
         for (HypeLines.Line l : HypeLines.paperLines(game, from, monday, text, c -> HypeLines.paperName(press, c),
                 GameOptions.showStars())) {
             out.add(l.text());
+        }
+        return out;
+    }
+
+    static final int PAR_LINES = 2;
+
+    /** PAR-LINE: the week's wage trims and board asks of rival clubs (stored, estimates only), at most {@link #PAR_LINES} */
+    private List<String> parLines(LocalDate from) {
+        List<String> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.AiClubEvent e
+                : com.rndmodgames.futtoboru.engine.finances.AiClubEvents.week(game, from, monday)) {
+            String line = out.size() < PAR_LINES ? com.rndmodgames.futtoboru.engine.finances.AiClubEvents.line(game, e, text) : null;
+            if (line != null) {
+                out.add(line);
+            }
         }
         return out;
     }

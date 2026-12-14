@@ -405,6 +405,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** PAR-LINE: what rival AI clubs did that the world says aloud (wage trims, board asks); optional, older saves have none */
+    private List<com.rndmodgames.futtoboru.data.AiClubEvent> aiClubEvents = new ArrayList<>();
     /** BRIEF-01 (save v20): the signing briefs filed with the clubs' transfer-fees holders (optional; older saves have none) */
     private List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs = new ArrayList<>();
     /** SIGN-FIX-04 (save v21): the player's talks with other clubs over a man (bid, agreed fee, terms); older saves have none */
@@ -1268,6 +1270,14 @@ public class SaveGame implements Serializable {
     /** @return every note, player id (as text) to text; never null, read-only */
     public java.util.Map<String, String> getPlayerNotes() {
         return playerNotes == null ? java.util.Map.of() : java.util.Collections.unmodifiableMap(playerNotes);
+    }
+
+    /** @return the rival clubs' sayable doings (never null), PAR-LINE */
+    public List<com.rndmodgames.futtoboru.data.AiClubEvent> getAiClubEvents() {
+        if (aiClubEvents == null) {
+            aiClubEvents = new ArrayList<>();
+        }
+        return aiClubEvents;
     }
 
     /** @return the annual meetings held, one record per club and season (never null) */

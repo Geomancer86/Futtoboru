@@ -71,6 +71,7 @@ final class ClubFacts {
     /** RIVAL-MONEY: the Balance row(s): exact for the viewer's own club, else a word and a band, and the last published report's figure */
     static final String BALANCE_NAME = "club_balance_fact";
     static final String REPORT_NAME = "club_report_fact";
+    static final String EVENT_NAME = "club_event_fact_";
     static final String ADMIN_NAME = "club_admin_fact";
 
     static void balanceFacts(Table table, com.rndmodgames.futtoboru.game.Futtoboru game,
@@ -91,6 +92,19 @@ final class ClubFacts {
         String report = own ? null : com.rndmodgames.futtoboru.engine.finances.PerceivedMoney.lastReport(save, club);
         if (report != null) {
             Cards.fact(table, "", report, null).setName(REPORT_NAME);
+        }
+        if (!own && save != null) { // PAR-LINE: the club's recent doings, as the paper told them (estimates only)
+            java.time.LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
+            int n = 0;
+            for (com.rndmodgames.futtoboru.data.AiClubEvent e : com.rndmodgames.futtoboru.engine.finances.AiClubEvents
+                    .of(save, club.getId(), today == null ? null : today.minusDays(120), null)) {
+                String line = com.rndmodgames.futtoboru.engine.finances.AiClubEvents.line(save, e,
+                        LanguageModLoader::getValue);
+                if (line != null && n++ < 2) {
+                    Cards.fact(table, n == 1 ? LanguageModLoader.getValue("par_events_recent") : "",
+                            com.rndmodgames.localization.GameFormat.mediumDate(e.getDay()) + ": " + line, null).setName(EVENT_NAME + n);
+                }
+            }
         }
     }
     /** the club's facts (name, full name, its country or state on {@code today} (W65-15, null = its own), founded) */
