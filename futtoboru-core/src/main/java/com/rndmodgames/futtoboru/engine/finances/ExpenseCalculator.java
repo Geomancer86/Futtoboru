@@ -140,11 +140,13 @@ public class ExpenseCalculator {
             staff[0] = BigDecimal.valueOf(agreedPence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
         }
         // MGR-09: the coaching staff it engaged are paid the wages agreed, on top
+        boolean postWageAgreed = false;
         if (game != null && game.getCurrentGame() != null) {
             for (String post : com.rndmodgames.futtoboru.engine.jobs.StaffPosts.POSTS) {
                 Integer pence = game.getCurrentGame().getTrainerWages()
                         .get(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.wageKey(club, post));
                 if (pence != null) {
+                    postWageAgreed = true;
                     staff[0] = staff[0].add(BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4,
                             RoundingMode.HALF_UP));
                 }
@@ -171,17 +173,23 @@ public class ExpenseCalculator {
             admin = admin.multiply(rules.get(FinanceRules.CLOSE_SEASON_ADMIN));
             otherCosts = other[1];
         }
-        expenses.setStadiumMaintenance(scaled(stadiumUpkeep, share));
-        expenses.setPitchMaintenance(scaled(pitchUpkeep, share));
-        expenses.setMaterialsEquipment(scaled(equipment, share));
+        // ECO-SMALL: a club of its own money runs the non-wage lines no higher than its squad's bill allows
+        BigDecimal keep = runningCostFactor(club, scaled(stadiumUpkeep, share).add(scaled(pitchUpkeep, share))
+                .add(scaled(equipment, share)).add(scaled(admin.setScale(2, RoundingMode.HALF_UP), share))
+                .add(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share)));
+        expenses.setStadiumMaintenance(scaled(stadiumUpkeep, share).multiply(keep).setScale(2, RoundingMode.HALF_UP));
+        expenses.setPitchMaintenance(scaled(pitchUpkeep, share).multiply(keep).setScale(2, RoundingMode.HALF_UP));
+        expenses.setMaterialsEquipment(scaled(equipment, share).multiply(keep).setScale(2, RoundingMode.HALF_UP));
         expenses.setStaffWages(staffCap(game != null ? game.getCurrentGame() : null, club,
-                scaled(staffWages.setScale(2, RoundingMode.HALF_UP), share)));
+                scaled(staffWages.setScale(2, RoundingMode.HALF_UP), share), agreedPence != null || postWageAgreed));
         // BUG-10: every club pays its secretary (the player at his own club), no draw (the month's draws stay put)
         expenses.setSecretaryWage(secretaryWage(game != null ? game.getCurrentGame() : null, club, share,
                 rules.get(FinanceRules.SECRETARY_WAGE)));
-        expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share));
+        expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share).multiply(keep)
+                .setScale(2, RoundingMode.HALF_UP));
         expenses.setStadiumRent(rent);
-        expenses.setOtherExpenses(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share));
+        expenses.setOtherExpenses(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share).multiply(keep)
+                .setScale(2, RoundingMode.HALF_UP));
         // FIX-DUES: a member club (MemberClubs counts its socios) takes their monthly dues instead of the weekly
         // members' subscriptions, from the day its country's member row is in force; other clubs keep them
         expenses.setSubscriptions(MemberClubs.memberRow(game != null ? game.getCurrentGame() : null, club,
@@ -247,7 +255,15 @@ public class ExpenseCalculator {
      * @return the wages in engine pounds
      */
     static BigDecimal staffCap(SaveGame save, Club club, BigDecimal pounds) {
-        if (save == null || club == null || club == save.getCurrentClub() || BookMoney.rate(club) == null) {
+        return staffCap(save, club, pounds, true);
+    }
+
+    /**
+     * @param agreed true when the player's committee agreed the wages (they stand); ECO-SMALL: the player's club with
+     *        no agreed wage pays the base figures, which the cap holds as it does an AI club's
+     */
+    static BigDecimal staffCap(SaveGame save, Club club, BigDecimal pounds, boolean agreed) {
+        if (save == null || club == null || (club == save.getCurrentClub() && agreed) || BookMoney.rate(club) == null) {
             return pounds;
         }
         BigDecimal bill = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false);
@@ -257,6 +273,29 @@ public class ExpenseCalculator {
         BigDecimal cap = BookMoney.toPounds(club, bill.multiply(BigDecimal.valueOf(STAFF_SHARE_OF_PLAYERS)))
                 .setScale(2, RoundingMode.HALF_UP);
         return pounds.min(cap);
+    }
+
+    /** ECO-SMALL: a own-money club's non-wage running costs (upkeep, kit, administration, other) are at most this share of its players' weekly bill (placeholder, D30) */
+    static final double RUNNING_SHARE_OF_PLAYERS = 0.3;
+
+    /**
+     * ECO-SMALL: the factor (at most 1) that holds the week's non-wage running costs of a club of its own money to
+     * {@link #RUNNING_SHARE_OF_PLAYERS} of its players' weekly bill: the 1888 pounds-a-week figures at the price level
+     * ran a small interior club (Talleres 1967: m$n 35,000 a week on a squad bill of 16,000) well above its means.
+     * A pound club, and a club with no paid squad, runs the base figures (1).
+     *
+     * @param pounds the week's non-wage running costs in engine pounds, before the cap
+     */
+    static BigDecimal runningCostFactor(Club club, BigDecimal pounds) {
+        if (club == null || BookMoney.rate(club) == null || pounds.signum() <= 0) {
+            return BigDecimal.ONE;
+        }
+        BigDecimal bill = ContractTerms.wageBill(club, false);
+        if (bill.signum() <= 0) {
+            return BigDecimal.ONE;
+        }
+        BigDecimal cap = BookMoney.toPounds(club, bill.multiply(BigDecimal.valueOf(RUNNING_SHARE_OF_PLAYERS)));
+        return cap.compareTo(pounds) >= 0 ? BigDecimal.ONE : cap.divide(pounds, 6, RoundingMode.HALF_UP);
     }
 
     /** ECO-ARG-B: the secretary's pay never exceeds this many of the club's average player weeks (placeholder, D30) */
