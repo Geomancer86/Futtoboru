@@ -78,7 +78,12 @@ class Eng65MoneyReviewTest {
             // ENG65MB-05: the richest AI clubs' balances, start to end (do they have the sinks the player's club lacks?)
             startBal.entrySet().stream().sorted((a, b) -> b.getValue().compareTo(a.getValue())).limit(10)
                     .forEach(e -> o.append("AIBAL ").append(e.getKey().getName()).append(' ').append(e.getValue())
-                            .append(" -> ").append(e.getKey().getClubBalance()).append('\n'));
+                            .append(" -> ").append(e.getKey().getClubBalance()).append(" seasonIncome ").append(e.getKey().getSeasonIncome())
+                            .append(" seasonSpend ").append(e.getKey().getSeasonExpenditure()).append(" prize ")
+                            .append(e.getKey().getSeasonPrizeIncome()).append(" bill/wk ")
+                            .append(ContractTerms.wageBill(e.getKey(), false)).append(" men ")
+                            .append(e.getKey().getPlayers() != null ? e.getKey().getPlayers().size() : 0).append(" richFactor ")
+                            .append(com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(e.getKey())).append('\n'));
             o.append("LETTERS by type ").append(letters).append(" total ").append(seen.size()).append('\n');
             // gates per head, home sides, dedup
             Set<Long> ids = new HashSet<>();
@@ -91,6 +96,7 @@ class Eng65MoneyReviewTest {
                     }
                 }
             }
+            int detail = 0;
             for (Club c : r.game.getAllClubs()) {
                 for (Match m : c.getPlayedMatches()) {
                     if (m.getAttendance() == null || m.getAttendance() <= 0 || m.getMatchRevenue() == null
@@ -98,6 +104,16 @@ class Eng65MoneyReviewTest {
                         continue;
                     }
                     String cup = seam.cupOf(m);
+                    if (m.isContinental() && detail++ < 25) {
+                        Club hc = r.game.getClubById(m.getHomeClubId());
+                        o.append("EURTIE ").append(hc != null ? hc.getName() : "?").append(" att ").append(m.getAttendance())
+                                .append(" rev ").append(m.getMatchRevenue()).append(" price ").append(m.getAdmissionCharged())
+                                .append(" missing ").append(m.getGateMissing()).append(" cap ")
+                                .append(hc != null && hc.getStadium() != null ? hc.getStadium().getCapacity() : null)
+                                .append(" round ").append(m.getRound()).append(" venue ").append(m.getVenue())
+                                .append(" holders ").append(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(hc, m))
+                                .append(" date ").append(m.getMatchDateTime()).append('\n');
+                    }
                     if (m.isContinental() == false && cup == null && m.getVenue() == null && continentalHosts.contains(m.getHomeClubId())) {
                         double[] h = gate.computeIfAbsent("league/other AT CLUBS WITH EUROPEAN TIES", k -> new double[3]);
                         h[0]++;
