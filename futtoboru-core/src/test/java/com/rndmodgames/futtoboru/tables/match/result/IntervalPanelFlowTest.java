@@ -652,8 +652,8 @@ class IntervalPanelFlowTest extends BaseTest {
                 com.kotcrab.vis.ui.widget.VisSelectBox<Object> backs = steps.findActor(
                         com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK + "backs");
                 assertNotNull(backs, "the backs drop-down");
-                assertNull(steps.findActor(com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK
-                        + "shape"), "no shape order in play");
+                assertNotNull(steps.findActor(com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK
+                        + "shape"), "TACUI-HT-B: the shape is offered at half-time");
                 assertTrue(steps.codes().isEmpty(), "nothing ordered yet");
                 String label = com.rndmodgames.futtoboru.engine.tactics.TacticWords.text(
                         com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault()
@@ -727,6 +727,65 @@ class IntervalPanelFlowTest extends BaseTest {
                 stage.dispose();
             }
         }
+    }
+
+    /** TACUI-HT-B: a shape pick and a passing pick at half-time are one order each, with a why line, and fit both sizes */
+    @Test
+    @SuppressWarnings("unchecked")
+    void aShapePickAndAPassingPickAtHalfTimeAreOneOrderEachWithAWhyLine() {
+        for (int[] size : new int[][] { { 960, 540 }, { 1280, 720 } }) {
+            world();
+            java.time.LocalDateTime day = java.time.LocalDateTime.of(1965, 9, 4, 15, 0);
+            world.game.setGameDate(day);
+            match.setMatchDateTime(day);
+            Stage stage = stage(size[0], size[1]);
+            try {
+                MatchResultScreenTable screen = playToInterval(stage);
+                screen.advanceTicker(MinuteTicker.SECONDS);
+                settle(stage);
+                IntervalStepsPanel steps = screen.stepsPanel();
+                assertNotNull(steps);
+                com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue cat =
+                        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault();
+                List<Integer> expected = new ArrayList<>();
+                for (String id : new String[] { "shape", "passing" }) {
+                    com.kotcrab.vis.ui.widget.VisSelectBox<Object> box = steps.findActor(
+                            com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK + id);
+                    assertNotNull(box, "a drop-down for " + id);
+                    assertNotNull(steps.findActor(com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.WHY + id),
+                            "a why line for " + id);
+                    com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting setting = cat.setting(id);
+                    com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step held =
+                            com.rndmodgames.futtoboru.engine.tactics.TacticSheetView.stepOf(
+                                    sheetTactic(screen), setting, cat);
+                    com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step other = null;
+                    for (Object item : box.getItems()) {
+                        for (com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step st : setting.steps()) {
+                            if (item.toString().equals(com.rndmodgames.futtoboru.engine.tactics.TacticWords.text(st.labelKey(), true))
+                                    && st != held && other == null) {
+                                other = st;
+                                box.setSelected(item);
+                            }
+                        }
+                    }
+                    assertNotNull(other, id);
+                    expected.add(com.rndmodgames.futtoboru.engine.tactics.TacticSteps.code(other));
+                }
+                assertEquals(expected, steps.codes(), "one order each");
+                inside(stage, screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME));
+                ((VisTextButton) screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT"))
+                        .setChecked(true);
+                settle(stage);
+                assertNull(world.engine.matchAtInterval());
+                assertTrue(home.getPlayedMatches().contains(match));
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    private com.rndmodgames.futtoboru.data.Tactic sheetTactic(MatchResultScreenTable screen) {
+        return home.getTeamSheet() != null ? home.getTeamSheet().getTactic() : null;
     }
 
     /** TAC66-13b: 1888 has no modern book: no step section */

@@ -87,4 +87,54 @@ class TacUiHalfTimeOfferTest {
         Files.write(p, out, StandardCharsets.UTF_8);
         assertNotEquals(0, out.size());
     }
+
+    /** TACUI-HT-B: the half-time panel also offers the shape and the passing game; a pick is one order on both engines. */
+    @Test
+    void aShapeAndAPassingPickBecomeOneOrderAndChangeTheSecondHalfTacticOnBothEngines() {
+        List<TacticSteps.Offer> offered = TacticSteps.offeredAtInterval(CAT, SEASON, COUNTRY, false);
+        TacticSteps.Offer shapes = offered.stream().filter(o -> o.setting().id().equals("shape")).findFirst().orElse(null);
+        TacticSteps.Offer passing = offered.stream().filter(o -> o.setting().id().equals("passing")).findFirst().orElse(null);
+        assertNotNull(shapes, "1965-66: shapes are offered at half-time");
+        assertNotNull(passing, "1965-66: passing games are offered at half-time");
+        assertTrue(shapes.steps().size() >= 3, "" + shapes.steps());
+        // the in-play list (the ECS STEP table) is unchanged: no shape or passing in it
+        assertFalse(TacticSteps.offered(CAT, SEASON, COUNTRY, false).stream()
+                .anyMatch(o -> o.setting().id().equals("shape") || o.setting().id().equals("passing")));
+
+        Tactic sheet = new Tactic();
+        Step other = shapes.steps().stream().filter(st -> st.shape() != null && st.shape() != sheet.getShape()).findFirst().orElseThrow();
+        Tactic second = TacticSteps.withSteps(sheet, CAT, List.of(TacticSteps.code(other)));
+        assertEquals(other.shape(), second.getShape(), "the second half plays the new shape (instant engine)");
+        assertNotEquals(sheet.getShape(), second.getShape());
+        TacticEffect e2 = TacticCompiler.compile(second, TacticContext.neutral(SEASON), CAT);
+        assertEquals(other.id(), e2.step("shape"), "compiled second-half tactic holds the shape step");
+
+        Step pass = passing.steps().stream().filter(st -> !st.id().equals(passing.setting().defaultId())).findFirst().orElseThrow();
+        Tactic third = TacticSteps.withSteps(sheet, CAT, List.of(TacticSteps.code(pass)));
+        assertEquals(pass.id(), third.getStep("passing"));
+
+        // ECS: the same pick is one SHAPE / STYLE order, open at the break, on the match's order menu
+        List<com.rndmodgames.futtoboru.match.watch.OrderMenu.Choice> menu =
+                com.rndmodgames.futtoboru.match.watch.OrderMenu.open(true, true, SEASON, COUNTRY, false);
+        int shapeOrders = 0;
+        for (Step st : shapes.steps()) {
+            if (st.shape() == null) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.match.ecs.body.Shape ecs = null;
+            for (com.rndmodgames.futtoboru.match.ecs.body.Shape c : com.rndmodgames.futtoboru.match.ecs.body.Shape.values()) {
+                if (c.label().equals(st.shape().label())) {
+                    ecs = c;
+                }
+            }
+            if (ecs != null && ecs.inMatchOrder()) {
+                final int arg = ecs.ordinal();
+                assertTrue(menu.stream().anyMatch(c -> c.kind() == com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.Kind.SHAPE
+                        && c.arg() == arg), "SHAPE order for " + st.ref());
+                shapeOrders++;
+            }
+        }
+        assertTrue(shapeOrders >= 3, "" + shapeOrders);
+        assertTrue(menu.stream().anyMatch(c -> c.kind() == com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.Kind.STYLE));
+    }
 }

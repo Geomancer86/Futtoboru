@@ -67,11 +67,27 @@ public final class TacticSteps {
 
     /** The settings and steps a side may be ordered in play in {@code season} in {@code country}. */
     public static List<Offer> offered(TacticCatalogue catalogue, int season, String country, boolean anachronism) {
+        return offers(catalogue, season, country, anachronism, false);
+    }
+
+    /**
+     * TACUI-HT-B: the half-time panel's offer: {@link #offered} plus the shape and the passing game, each with the steps
+     * the era allows. They are not knob steps: the panel sends them as a SHAPE / STYLE order on the ECS engine (the
+     * match's own order path), and as steps of the second half's tactic on the instant engine ({@link #withSteps}).
+     */
+    public static List<Offer> offeredAtInterval(TacticCatalogue catalogue, int season, String country,
+            boolean anachronism) {
+        return offers(catalogue, season, country, anachronism, true);
+    }
+
+    private static List<Offer> offers(TacticCatalogue catalogue, int season, String country, boolean anachronism,
+            boolean withShapeAndPassing) {
         boolean modern = modernOrders(season, country);
         List<Offer> out = new ArrayList<>();
         for (Setting s : catalogue.settings()) {
-            if (TacticCatalogue.SHAPE.equals(s.id()) || NOT_IN_PLAY.contains(s.id())
-                    || !TacticWords.shown(s, season, anachronism, false)) {
+            boolean shapeOrPassing = TacticCatalogue.SHAPE.equals(s.id()) || Tactic.PASSING.equals(s.id());
+            if (shapeOrPassing ? !withShapeAndPassing
+                    : NOT_IN_PLAY.contains(s.id()) || !TacticWords.shown(s, season, anachronism, false)) {
                 continue;
             }
             List<Step> steps = new ArrayList<>();
@@ -124,6 +140,10 @@ public final class TacticSteps {
             }
             if (out == null) {
                 out = tactic.copy();
+            }
+            if (TacticCatalogue.SHAPE.equals(st.setting())) {
+                TacticSheetView.choose(out, st, catalogue); // TACUI-HT-B: the shape is the tactic's, not a step
+                continue;
             }
             out.setStep(st.setting(), st.id());
         }
