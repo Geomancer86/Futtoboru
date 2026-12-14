@@ -421,6 +421,180 @@
         ],
         "confidence": "medium",
         "notes": "C2-18c: Primera D champion (Luz y Fuerza, Torneo Octogonal) goes up to Primera C."
+      },
+      {
+        "from": "1967",
+        "until": "1967",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG66B, RB3-ARG67CD): after 1967 Primera B sends 3 down and takes 1 up from Primera C (up: Liniers; down: Talleres (RE), Central Cordoba (R), El Porvenir); so a career's Primera B has the sourced size next year (1967 to 1968: 21 clubs, 19 printed). The Reclasificatorios of Primera B are not played: the clubs are the game's own table's (bottom 3, top 1; placeholder, D30)."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG66B, RB3-ARG67CD): after 1968 Primera B sends 3 down and takes 1 up from Primera C (up: El Porvenir; down: Villa Dalmine, Deportivo Italiano, Sarmiento (Junin)); so a career's Primera B has the sourced size next year (1967 to 1968: 21 clubs, 19 printed). The Reclasificatorios of Primera B are not played: the clubs are the game's own table's (bottom 3, top 1; placeholder, D30)."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1969_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG66B, RB3-ARG67CD): after 1969 Primera B sends 3 down and takes 1 up from Primera C (up: Comunicaciones; down: Sportivo Dock Sud, El Porvenir, Argentino de Quilmes); so a career's Primera B has the sourced size next year (1967 to 1968: 21 clubs, 19 printed). The Reclasificatorios of Primera B are not played: the clubs are the game's own table's (bottom 3, top 1; placeholder, D30)."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1970_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG66B, RB3-ARG67CD): after 1970 Primera B sends 3 down and takes 1 up from Primera C (up: Talleres (RE); down: Almagro, Liniers, Tigre); so a career's Primera B has the sourced size next year (1967 to 1968: 21 clubs, 19 printed). The Reclasificatorios of Primera B are not played: the clubs are the game's own table's (bottom 3, top 1; placeholder, D30)."
+      },
+      {
+        "from": "1967",
+        "until": "1967",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG67CD): after 1967 Primera C sends 3 down and takes 1 up from the amateur Primera D (up: Macabi; down: Porteno AC, Lujan, Sacachispas), the infobox counts; the clubs are the game's own table's (placeholder, D30)."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG67CD): after 1968 Primera C sends 0 down and takes 1 up from the amateur Primera D (up: Ferrocarril Midland; down: none), the infobox counts; the clubs are the game's own table's (placeholder, D30)."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1969_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "PACK-ARG67Z (RB3-ARG67CD): after 1969 Primera C sends 0 down and takes 1 up from the amateur Primera D (up: Defensores Unidos; down: none printed on the infobox (placeholder)), the infobox counts; the clubs are the game's own table's (placeholder, D30)."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 3
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1970_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "PACK-ARG67Z (RB3-ARG67CD): after 1970 Primera C sends 3 down and takes 1 up from the amateur Primera D (up: Defensores de Almagro; down: Defensores de Cambaceres, Barracas Central, Sportivo Palermo), the infobox counts; the clubs are the game's own table's (placeholder, D30)."
       }
     ],
     "sources": [

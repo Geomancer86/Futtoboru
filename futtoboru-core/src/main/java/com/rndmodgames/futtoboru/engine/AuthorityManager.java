@@ -2987,6 +2987,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             nextEdition.setStartDate(nextSeasonStart(startYear));
             nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
         }
+        // PACK-ARG67Z: a season whose dated format prints its last day ends on it (Primera B 1968: 14 July, not 15 Dec)
+        nextEdition.setEndDate(com.rndmodgames.futtoboru.engine.season.LeagueFormat.endOf(league.getDataId(), startYear,
+                nextEdition.getStartDate(), nextEdition.getEndDate()));
         // PROMO-91 / FIX-LEAGUE-ENTRY: an AI-only data-founded league (Scottish, Irish, Southern) takes the season's sourced
         // members: newcomers join, movers change division, clubs gone leave; no edition for the season: nothing changes
         com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),

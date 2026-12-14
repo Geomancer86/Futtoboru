@@ -50,3 +50,12 @@ def test_1970_to_1972_blocks_pass_and_a_mini_league_needs_its_place():
     assert second["1972"]["stages"][1]["kind"] == "semi-final"
     bad = {"first": {"stages": [block("1970", "1970", [{"kind": "mini-league", "clubs": 4}])]}}
     assert "`position`" in "\n".join(errors(bad))
+
+
+def test_knockout_days_and_grounds_must_be_month_days_and_club_ids_on_a_knockout_stage():
+    ok = {"first": {"stages": [block("1968", "1968", [{"kind": "final", "days": ["08-04"], "grounds": ["river-plate-buenos-aires"]}])]}}
+    assert errors(ok) == []
+    bad = {"first": {"stages": [block("1968", "1968", [{"kind": "final", "days": ["4 Aug"]},
+                                                        {"kind": "zones", "zones": 2, "grounds": ["x"]}])]}}
+    text = "\n".join(errors(bad))
+    assert "`days`" in text and "`grounds`" in text

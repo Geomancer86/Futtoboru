@@ -22,10 +22,14 @@ ROOT = HERE.parents[1]
 STAGING = ROOT / "docs" / "data" / "staging"
 MANIFEST = ROOT / "futtoboru-core" / "src" / "main" / "resources" / "foreign" / "leagues.json"
 # (manifest league id, year, staged zone tables, one glob per zone in zone order): the years whose zones are promoted.
-# 1967 waits (its start-season fixtures are pinned by seeded tests: a separate card); 1969 is staged too (RB3-ARG69R).
+# 1967 (RB3-ARG67R) and 1969 (RB3-ARG69R) join 1968: the sourced zones replace the snake (PACK-ARG67Z).
 PROMOTE = [
+    ("argentine-primera-division", 1967, ["league_table_1967_argentina-metropolitano-a_*.csv",
+                                          "league_table_1967_argentina-metropolitano-b_*.csv"]),
     ("argentine-primera-division", 1968, ["league_table_1968_argentina-metropolitano-a_*.csv",
                                           "league_table_1968_argentina-metropolitano-b_*.csv"]),
+    ("argentine-primera-division", 1969, ["league_table_1969_argentina-metropolitano-a_*.csv",
+                                          "league_table_1969_argentina-metropolitano-b_*.csv"]),
 ]
 
 

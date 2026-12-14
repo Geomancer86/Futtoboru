@@ -53,6 +53,26 @@ public final class LeagueFormat {
         return out;
     }
 
+    /**
+     * PACK-ARG67Z: the last day of a season whose dated format prints one ({@code closes}, e.g. Primera B 1968 ended
+     * 14 July), else {@code calendarEnd} (the country calendar's league end); a season is never closed before it opens.
+     */
+    public static java.time.LocalDateTime endOf(String competition, int year, java.time.LocalDateTime start,
+            java.time.LocalDateTime calendarEnd) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        return endOf(db != null ? db.getGameData() : null, competition, year, start, calendarEnd);
+    }
+
+    /** as {@link #endOf(String, int, java.time.LocalDateTime, java.time.LocalDateTime)}, on the given game data */
+    public static java.time.LocalDateTime endOf(GameData data, String competition, int year,
+            java.time.LocalDateTime start, java.time.LocalDateTime calendarEnd) {
+        Stage stage = of(data, competition, year);
+        if (stage.closes() == null || start != null && !stage.closes().isAfter(start.toLocalDate())) {
+            return calendarEnd;
+        }
+        return stage.closes().atTime(23, 0);
+    }
+
     private static LocalDate day(String monthDay, int year) {
         try {
             return monthDay == null ? null : MonthDay.parse("--" + monthDay).atYear(year);

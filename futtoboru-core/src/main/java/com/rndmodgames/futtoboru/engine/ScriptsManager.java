@@ -370,6 +370,11 @@ public class ScriptsManager {
         // P2-11: the season runs to the league's last match day of the era calendar (mid-April)
         edition.setEndDate(edition.getStartDate() != null
                 ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(edition.getStartDate().toLocalDate(), league.calendarKey()).leagueEnd() : null);
+        if (edition.getStartDate() != null) { // PACK-ARG67Z: the dated format's printed last day
+            edition.setEndDate(com.rndmodgames.futtoboru.engine.season.LeagueFormat.endOf(league.getDataId(),
+                    com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(edition.getStartDate().toLocalDate(),
+                            league.calendarKey()).getStartYear(), edition.getStartDate(), edition.getEndDate()));
+        }
 
         setParticipants(edition, clubIds);
 
