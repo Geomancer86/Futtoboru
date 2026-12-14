@@ -102,6 +102,7 @@ fa-commission
 unrest
 wage.rush
 supporters.petitions
+debt.rescue
 darkgate.lapse
 messages.deliver
 messages.paper

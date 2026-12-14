@@ -148,6 +148,9 @@ public final class ReplyMarks {
         if (PressLetters.MSG_REPORTER.equals(type)) {
             return PressLetters.answered(game, m); // DEPTH-PRESS
         }
+        if (com.rndmodgames.futtoboru.engine.finances.DebtRescue.MSG_LETTER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.finances.DebtRescue.answered(game, m); // PAR-RESCUE
+        }
         if (com.rndmodgames.futtoboru.engine.finances.DarkGates.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.finances.DarkGates.answered(game, m); // POL-DARKGATE
         }

@@ -1762,6 +1762,9 @@ public class FuttoboruGameEngine {
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // PAR-RESCUE: a player's club in debt over its means gets the AI's two tools as a letter (once a month)
+        step("debt.rescue", () -> com.rndmodgames.futtoboru.engine.finances.DebtRescue.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // POL-DARKGATE: a stopped match's gate the secretary left unanswered: the committee's choice is taken
         step("darkgate.lapse", () -> com.rndmodgames.futtoboru.engine.finances.DarkGates.daily(
                 gameInstance.getCurrentGame(), newDate));

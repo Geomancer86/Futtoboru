@@ -1,7 +1,6 @@
 package com.rndmodgames.futtoboru.engine.finances;
 
 import java.math.BigDecimal;
-import java.math.RoundingMode;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -60,17 +59,8 @@ public final class AiDebtRelief {
         return held;
     }
 
-    /** @return true when the members paid something in */
+    /** @return true when the members paid something in (PAR-RESCUE: through the one path the player's appeal takes) */
     static boolean appeal(SaveGame game, Club club, LocalDateTime now) {
-        if (!applies(game, club)) {
-            return false;
-        }
-        BigDecimal paid = BudgetManager.debt(club).multiply(BigDecimal.valueOf(APPEAL_SHARE)).setScale(2,
-                RoundingMode.HALF_UP);
-        if (paid.signum() <= 0) {
-            return false;
-        }
-        Guarantors.book(club, paid, now);
-        return true;
+        return applies(game, club) && DebtRescue.appeal(game, club, now) != null;
     }
 }
