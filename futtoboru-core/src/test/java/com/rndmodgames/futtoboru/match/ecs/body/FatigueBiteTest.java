@@ -43,4 +43,19 @@ class FatigueBiteTest {
         assertThrows(IllegalArgumentException.class,
                 () -> new PhysicsParams().withTuning(Map.of("body.biteSpeed", 1.5)));
     }
+
+    /** CAL-LATE: the late lapse (marking slack, late reaction to a run) is off by default; bad values are refused. */
+    @Test
+    void theLateLapseIsOffByDefaultAndBadValuesAreRefused() {
+        BodyParams p = new BodyParams();
+        assertEquals(0, p.biteMark, 0);
+        assertEquals(0, p.biteTrailS, 0);
+        PhysicsParams tuned = new PhysicsParams().withTuning(Map.of("body.biteMark", 0.5, "body.biteTrailS", 0.6));
+        assertEquals(0.5, tuned.body.biteMark, 0);
+        assertEquals(0.6, tuned.body.biteTrailS, 0);
+        assertThrows(IllegalArgumentException.class,
+                () -> new PhysicsParams().withTuning(Map.of("body.biteMark", 1.5)));
+        assertThrows(IllegalArgumentException.class,
+                () -> new PhysicsParams().withTuning(Map.of("body.biteTrailS", -0.1)));
+    }
 }

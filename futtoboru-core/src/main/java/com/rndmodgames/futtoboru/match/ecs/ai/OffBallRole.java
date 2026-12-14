@@ -385,6 +385,12 @@ final class OffBallRole {
                     goalSide = p.brains.sweeper().stopperGoalSideM()
                             * (1 - MAN_MARK_TIGHTEN * manMark); // TAC66-24: the man-marker stands tighter
                 }
+                double lapse = c.lapse(i); // CAL-LATE: a tired marker reacts late to his man's run
+                if (lapse > 0) {
+                    double trail = c.bp.biteTrailS * lapse;
+                    manX = c.clampX(manX - pc.vx(mark) * trail);
+                    manY = c.clampY(manY - pc.vy(mark) * trail);
+                }
                 double ux = gx - manX;
                 double uy = -manY;
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
@@ -396,6 +402,7 @@ final class OffBallRole {
                     w = Math.max(w, manMark); // TAC66-24: on his man whatever his marking
                     following = !trapping;
                 }
+                w *= 1 - c.bp.biteMark * lapse; // CAL-LATE: and lets him drift off (marking slack)
                 double wx = w;
                 double wy = w;
                 if (pickW > w) {
