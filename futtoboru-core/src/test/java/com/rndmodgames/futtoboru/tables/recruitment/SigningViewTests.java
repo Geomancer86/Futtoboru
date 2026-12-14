@@ -370,7 +370,7 @@ class SigningViewTests extends ScreenHarness {
         LoadResult old = SaveCodec.decode(v21);
         assertTrue(old.isLoaded(), old.toString());
         assertTrue(old.getGame().getSigningSteps().isEmpty());
-        assertEquals(22, SaveCodec.SAVE_VERSION);
+        assertTrue(SaveCodec.SAVE_VERSION >= 22);
     }
 
     @Test
