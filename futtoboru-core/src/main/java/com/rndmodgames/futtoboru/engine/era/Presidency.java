@@ -555,6 +555,9 @@ public final class Presidency {
                 Advisors.daily(game, data, body, chair, today, rng);
                 sent.addAll(Exposure.daily(game, data, body, pres, chair, today, rng, messages)); // ASM-22
             }
+            if (chair || ExecSeat.seated(game, body, exec)) {
+                sent.addAll(ClubAsks.daily(game, data, body, exec, today, rng, messages)); // POL67-04
+            }
             if (!chair && ExecSeat.seated(game, body, exec)) {
                 LocalDate election = nextElection(game, data, body, pres, today, rng);
                 String sentKey = "invite/" + candidacyKey(body.id(), pres.id(), String.valueOf(election));

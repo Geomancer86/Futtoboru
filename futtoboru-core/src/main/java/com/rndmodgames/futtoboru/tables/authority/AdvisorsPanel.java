@@ -73,6 +73,16 @@ public class AdvisorsPanel extends VisTable {
         return LanguageModLoader.getValue(key);
     }
 
+    /** POL67-03: the why of a refused hire; a wage over the allowance says how far over, in money */
+    private String whyText(String why, Advisors.Candidate c) {
+        if ("budget".equals(why)) {
+            return LanguageModLoader.format("fixpol67_why_budget_short", GameFormat.money(BigDecimal.valueOf(c.wage())),
+                    GameFormat.money(BigDecimal.valueOf(Math.max(0, Advisors.room(save, Advisors.PLAYER, body.id())))),
+                    GameFormat.money(BigDecimal.valueOf(Advisors.shortfall(save, Advisors.PLAYER, body.id(), c))));
+        }
+        return text(WHY_KEY + why);
+    }
+
     private void build() {
         clear();
         top().left();
@@ -161,7 +171,7 @@ public class AdvisorsPanel extends VisTable {
             String why = Advisors.why(save, Advisors.PLAYER, body.id(), portfolio, c);
             hire.setDisabled(why != null);
             if (why != null) {
-                row.add(CompetitionUi.dim(text(WHY_KEY + why))).row();
+                row.add(new WrapLabel(whyText(why, c))).growX().row();
             }
             hire.addListener(new ChangeListener() {
                 @Override
