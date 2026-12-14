@@ -218,6 +218,7 @@ class Eng65MoneyReviewTest {
             Path file = Path.of("target", "eng65-money", club + ".txt");
             Files.createDirectories(file.getParent());
             DumpStamp.write(file, o);
+            com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(r.game, "Eng65Money-" + club, Path.of("target", "review-letters"));
         } finally {
             seam.finish();
         }

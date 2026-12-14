@@ -146,6 +146,7 @@ class Gate88CheckReviewDumpTest extends BaseTest {
         String text = String.join("\n", lines) + "\n";
         System.out.println(text);
         DumpStamp.write(Path.of("target", "gate88check.txt"), text);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "Gate88Check", Path.of("target", "review-letters"));
         assertTrue(close >= MIN_CLOSE, close + " of " + seen + " clubs within +-25% of their sourced mean gate");
         assertTrue(corr >= MIN_CORR, "the model follows club size: r " + corr);
     }

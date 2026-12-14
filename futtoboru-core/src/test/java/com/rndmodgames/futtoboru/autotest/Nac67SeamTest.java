@@ -19,6 +19,15 @@ import com.rndmodgames.futtoboru.data.CompetitionEdition;
 @Tag("long")
 class Nac67SeamTest {
 
+    /** REV-READ: the player's letters of the run as one page (a run that never got a game writes none). */
+    private static void lettersOf(Nac67Seam seam, String start) {
+        try {
+            com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(seam.run.game, start, Path.of("target", "review-letters"));
+        } catch (Exception | AssertionError e) {
+            System.out.println("REV-READ: no letters page for " + start + ": " + e);
+        }
+    }
+
     @Test
     void interiorClubReachesTheNacionalsEve() {
         Nac67Seam seam = Nac67Seam.start(Nac67Seam.INTERIOR_CLUB);
@@ -76,6 +85,7 @@ class Nac67SeamTest {
             out.append(com.rndmodgames.futtoboru.engine.report.AiLedger.print(seam.run.game, c -> c == me));
         } finally {
             com.rndmodgames.futtoboru.engine.report.AiLedger.enable(false);
+            lettersOf(seam, "Nac67In");
             seam.finish();
             Path dir = Path.of("target", "nac67-in");
             Files.createDirectories(dir);
@@ -104,6 +114,7 @@ class Nac67SeamTest {
                 }
             }
         } finally {
+            lettersOf(seam, "Arg68Turn");
             seam.finish();
             Path dir = Path.of("target", "arg68-turn");
             Files.createDirectories(dir);

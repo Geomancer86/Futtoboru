@@ -1004,5 +1004,9 @@ class FirstHourEngPart1ReviewDumpTest {
         Path file = Path.of("target", "first-hour-eng", fileName);
         Files.createDirectories(file.getParent());
         DumpStamp.write(file, out.toString());
+        SaveGame played = app.getSession() == null ? null : app.getSession().getGame();
+        if (played != null) {
+            com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(played, "FirstHourEng", Path.of("target", "review-letters"));
+        }
     }
 }

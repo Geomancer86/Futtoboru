@@ -184,6 +184,7 @@ class Eng65L4ReviewTest {
             }
         }
         DumpStamp.write(dir.resolve("inbox.txt"), inbox);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "Eng65L4-" + dir.getFileName(), Path.of("target", "review-letters"));
 
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);
