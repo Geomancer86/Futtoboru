@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ENG65MB (ENG65MB-01 Jan: only 170/296 solvent AI clubs approve a signing; 02 Celtic asks 1.5x wages at a 106.9 band top; 03 Lincoln asks drift to 0.67 by Jan as the band min falls; 04 neutral/European/charity-cup gates below league per head; 05 Celtic balance doubles with no sink), REV-POL67 (D89 authority politics in a 1967 Argentina career: AFA elections, blocs, lobbying, vision aims, advisors, the clean path v corruption fiction, no living names; letters and screens; cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ENG65MB`, `ws/REV-POL67`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-POL67 (POL67-01 FA/SFA/FAW/IFA 1888 offices have no electorate/terms rows, no FA politics; 03 advisor hire fails silently on budget; 04 AI clubs never lobby the player-president; 05 consequence path untested end to end; 06 vote margins at default trust), FIX-ENG65MB (ENG65MB-01 Jan: only 170/296 solvent AI clubs approve a signing; 02 Celtic asks 1.5x wages at a 106.9 band top; 03 Lincoln asks drift to 0.67 by Jan as the band min falls; 04 neutral/European/charity-cup gates below league per head; 05 Celtic balance doubles with no sink), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-POL67`, `ws/FIX-ENG65MB`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -179,6 +179,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
+| POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 

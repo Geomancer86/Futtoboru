@@ -2159,3 +2159,4 @@
 - 2026-12-14 WS PM · CLAIM · REV-ENG65-MONEY-B.
 - 2026-12-14 WS PM · MERGE · ws/FIX-ARGM-08 (BaseTest resets ContractCalendar to England per class (the 1967 calendar leaked between tests); AiDebtRelief: an AI member club in debt halves its non-wage running lines and a monthly members' appeal repays 4% of the debt (placeholders): AI median 1.10x opening, p25 0.40; Juventud Unida -1.33 -> -0.70). CLAIM REV-POL67.
 - 2026-12-14 WS PM · DONE · REV-ENG65-MONEY-B (no code: Lincoln + Celtic Apr 1965-Jan 1966: clubs over means at start 59 -> 1/296, none in Jan; spread kept; FA Cup 0.21-0.22/head, league 0.207; no repeat flood. Cards ENG65MB-01..05 -> CLAIM FIX-ENG65MB).
+- 2026-12-14 WS PM · DONE · REV-POL67 (no code: AsmReviewDumpTest 1967 Boca, 0 findings: elections, blocs, lobbying, vision, advisors, temptations, clean path all work; holders generated, no real names. Cards 01/03-06 -> CLAIM FIX-POL67; 02 research B3).
