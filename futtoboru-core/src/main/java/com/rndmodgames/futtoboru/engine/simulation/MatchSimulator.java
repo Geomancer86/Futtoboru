@@ -755,6 +755,24 @@ public class MatchSimulator {
     }
 
     /**
+     * ENG65C-03: the even share of a League match's or home cup tie's aim still to sell a day ({@code LeagueGate.expectedSale}
+     * of the ground times {@code multiplier}, the day's crowd factors: curve, visitor, price, mood), less the holders who
+     * come free and the {@code sold} so far, over the days left (the match day counted); 0 once reached; -1 for a match
+     * with no aim (a friendly, a neutral ground: their own models).
+     */
+    public static int aimedDaily(SaveGame game, Match match, Club home, int sold, long daysLeft, int capacity,
+            double multiplier) {
+        if (!onSaleModel(match) || home == null || daysLeft < 0) {
+            return -1;
+        }
+        int free = match.getMatchType() == Match.LEAGUE_MATCH
+                ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(home, match) : 0;
+        int aim = (int) Math.min(capacity, com.rndmodgames.futtoboru.engine.finances.LeagueGate.expectedSale(capacity) * multiplier);
+        int rest = aim - free - Math.max(0, sold);
+        return rest <= 0 ? 0 : (int) Math.ceil(rest / (double) (daysLeft + 1));
+    }
+
+    /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
      * middle draw (75%); 0 when the ground has no capacity. ENG65C-03: a League or cup match at the home ground shows
      * the sale's aim ({@link #saleTarget}), the crowd the sale records.

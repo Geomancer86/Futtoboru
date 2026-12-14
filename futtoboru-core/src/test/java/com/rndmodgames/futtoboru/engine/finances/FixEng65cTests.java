@@ -37,6 +37,25 @@ class FixEng65cTests extends BaseTest {
         assertTrue(aim < 0.75 * 40_000 * LeagueGate.crowdFactor(world.game, m), "aim " + aim);
     }
 
+    /** ENG65C-03: the week's sale of a League match comes to its aim, not 1.3 times it (the floor raised every day's least) */
+    @Test
+    void aLeagueSaleComesToItsAim() {
+        EngineTestWorld world = new EngineTestWorld(application, 2);
+        Club home = world.club(0);
+        home.getStadium().setCapacity(40_000);
+        home.setClubBalance(BigDecimal.ZERO);
+        world.club(1).setClubBalance(BigDecimal.ZERO);
+        Match m = world.leagueMatch(home, world.club(1));
+        LocalDateTime when = LocalDateTime.of(1965, 10, 16, 15, 0);
+        m.setMatchDateTime(when);
+        int aim = MatchSimulator.expectedGate(world.game, m, home);
+        for (int d = 7; d >= 0; d--) {
+            world.game.setGameDate(when.minusDays(d).withHour(0));
+            new com.rndmodgames.futtoboru.engine.temporal.MatchScheduler(application).checkClubSheduledMatches(home);
+        }
+        assertTrue(m.getAttendance() >= aim * 0.9 && m.getAttendance() <= aim * 1.1, "sold " + m.getAttendance() + " of " + aim);
+    }
+
     /** ENG65C-03: a bigger visitor adds a share of the gap, held to a cap; a smaller one takes some away, to a floor */
     @Test
     void theVisitorPullsAShareOfTheGapHeldToItsBounds() {
