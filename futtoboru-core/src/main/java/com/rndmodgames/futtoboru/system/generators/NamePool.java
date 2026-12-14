@@ -34,6 +34,7 @@ public final class NamePool {
     private final String country;
     private final TreeMap<Integer, Decade> decades = new TreeMap<>();
     private final Set<String> barred = new HashSet<>();
+    private final Set<String> barredSurnames = new HashSet<>();
     /** SUCC-12: women's first names per birth decade (sourced or placeholder rows, see the record). */
     private final TreeMap<Integer, Decade> femaleDecades = new TreeMap<>();
 
@@ -97,6 +98,9 @@ public final class NamePool {
         for (String b : r.strs("barred")) {
             pool.bar(b);
         }
+        for (String b : r.strs("barredSurnames")) {
+            pool.barSurname(b);
+        }
         JsonValue female = r.raw("female");
         for (JsonValue d = female == null ? null : female.child; d != null; d = d.next) {
             pool.addFemaleDecade(d.getInt("decade"), weights(d.get("firstNames")));
@@ -142,6 +146,22 @@ public final class NamePool {
     public NamePool bar(String fullName) {
         barred.add(key(fullName));
         return this;
+    }
+
+    /** JUJ-07: bars a surname (a famous real coach's) for generated trainers, ignoring case and accents. */
+    public NamePool barSurname(String surname) {
+        barredSurnames.add(surnameKey(surname));
+        return this;
+    }
+
+    /** @return true when the surname is a famous real coach's (see {@link #barSurname}) */
+    public boolean isBarredSurname(String surname) {
+        return surname != null && barredSurnames.contains(surnameKey(surname));
+    }
+
+    private static String surnameKey(String s) {
+        return java.text.Normalizer.normalize(s.trim(), java.text.Normalizer.Form.NFD)
+                .replaceAll("\\p{M}+", "").toLowerCase(Locale.ROOT);
     }
 
     private static String key(String fullName) {

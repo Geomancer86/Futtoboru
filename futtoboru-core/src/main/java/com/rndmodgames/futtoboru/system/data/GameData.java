@@ -404,7 +404,7 @@ public class GameData {
         spec("names", "country", "ref:country!", "firstNames", "strs!", "lastNames", "strs!");
         // RG-1a (D75, REGENS.md §6.1): names/<country>.json from tools/data/build_name_pools.py; nothing reads it yet (RG-1b)
         spec("name_pool", "country", "ref:country!", "generatedBy", "str!", "barRule", "str!", "decades",
-                "list:name_decade!", "barred", "strs!", "notes", "str", "female", "list:female_decade");
+                "list:name_decade!", "barred", "strs!", "notes", "str", "female", "list:female_decade", "barredSurnames", "strs");
         // SUCC-12 (D83 Q-1): women's first names per birth decade, a source on each row
         spec("female_decade", "decade", "int!", "source", "str!", "confidence", "enum:confidence!", "firstNames",
                 "weights!", "notes", "str");

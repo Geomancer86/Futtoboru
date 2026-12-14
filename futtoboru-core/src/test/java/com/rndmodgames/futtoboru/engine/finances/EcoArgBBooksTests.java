@@ -104,12 +104,14 @@ class EcoArgBBooksTests extends BaseTest {
         assertEquals(0, new BigDecimal("1020000.00").compareTo(ai.getClubBalance()));
         ai.setClubBalance(new BigDecimal("900000"));
         assertEquals(0, MemberClubs.works(world.game, ai, m, day.plusMonths(2), null).signum(), "a loss month takes nothing back");
-        // below the reserve nothing is spent: a gain of 100,000 on a balance of 200,000 leaves the 156,000 standing
+        // JUJ-01: base is a high-water mark: a dip and a recovery below it is not skimmed; only a new high is
         ai.setClubBalance(new BigDecimal("100000"));
         MemberClubs.works(world.game, ai, m, day.plusMonths(3), null);
-        ai.setClubBalance(new BigDecimal("200000"));
-        BigDecimal limited = MemberClubs.works(world.game, ai, m, day.plusMonths(4), null);
-        assertEquals(0, new BigDecimal("44000.00").compareTo(limited), "only what stands above the reserve: " + limited);
+        ai.setClubBalance(new BigDecimal("1000000"));
+        assertEquals(0, MemberClubs.works(world.game, ai, m, day.plusMonths(4), null).signum(), "mending a dip takes nothing");
+        ai.setClubBalance(new BigDecimal("1200000"));
+        BigDecimal high = MemberClubs.works(world.game, ai, m, day.plusMonths(5), null);
+        assertEquals(0, new BigDecimal("144000.00").compareTo(high), "80% of the 180,000 above the old high: " + high);
     }
 
     @Test
@@ -176,5 +178,26 @@ class EcoArgBBooksTests extends BaseTest {
         assertEquals(0, WorksProposals.answer(mine, WorksProposals.KEEP, LocalDateTime.of(1967, 5, 2, 0, 0)).signum());
         assertTrue(com.rndmodgames.futtoboru.engine.fans.Supporters.of(mine).getMood() <= mood, "the socios grumble");
         assertEquals(0, new BigDecimal("1400000").compareTo(mine.getClubBalance()));
+    }
+
+    @Test
+    void thePlayersClubWellAboveItsReserveIsOfferedWorksEvenInAMonthWithNoGain() {
+        // JUJ-02: Jujuy sat on 2.7-3.8M with one letter in fifteen months: the gain rule stayed silent
+        Club[] c = new Club[1];
+        EngineTestWorld world = argentine(c);
+        Club mine = c[0];
+        com.rndmodgames.futtoboru.data.Person me = new com.rndmodgames.futtoboru.data.Person();
+        me.setCurrentClubId(mine.getId());
+        world.game.setOwner(me);
+        LocalDate day = LocalDate.of(1967, 2, 1);
+        ClubMembership m = new ClubMembership();
+        mine.setMembership(m);
+        mine.setClubBalance(new BigDecimal("3000000")); // reserve 156,000; above two of them
+        MemberClubs.works(world.game, mine, m, day, null);
+        assertTrue(m.getWorksOffer() != null && m.getWorksOffer().signum() > 0, "offered with no gain: " + m.getWorksOffer());
+        WorksProposals.answer(mine, WorksProposals.KEEP, day.atStartOfDay());
+        mine.setClubBalance(new BigDecimal("200000")); // near the reserve: silent
+        MemberClubs.works(world.game, mine, m, day.plusMonths(1), null);
+        assertEquals(null, m.getWorksOffer());
     }
 }

@@ -38,6 +38,7 @@ MIN_BUCKET = 30
 TOOL = "tools/data/build_name_pools.py"
 BAR_RULE = ("a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is "
             "re-drawn: it is a sourced man's name")
+FAMOUS_COACHES = Path(__file__).resolve().parent / "famous_coach_surnames.json"  # JUJ-07: hand list per country
 INITIAL = re.compile(r"^\w\.?$")
 NAME = re.compile(r"^[^\W\d_]+(?:['’\- ][^\W\d_]+)*$")
 YEAR = re.compile(r"^(\d{4})")
@@ -118,6 +119,13 @@ def pack_people(gamedata: Path = GAMEDATA) -> list:
 def read_extras(folder: Path = EXTRA) -> list:
     """The hand-made era pools, file-name order."""
     return [json.loads(f.read_text(encoding="utf-8")) for f in sorted(folder.glob("*.json"))] if folder.exists() else []
+
+
+def read_famous(path: Path = FAMOUS_COACHES) -> dict:
+    """JUJ-07: country -> surnames of famous real coaches (keys starting with _ are comments)."""
+    if not path.exists():
+        return {}
+    return {k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items() if not k.startswith("_")}
 
 
 def read_female(folder: Path = FEMALE) -> list:
@@ -206,6 +214,9 @@ def build(packs: list, staging: list, countries: set, min_people: int = MIN_PEOP
                 barred.setdefault(full.casefold(), full)
         out[c] = {"country": c, "generatedBy": TOOL, "barRule": BAR_RULE, "decades": rows,
                   "barred": sorted(barred.values(), key=lambda s: (s.casefold(), s))}
+        famous = read_famous().get(c)
+        if famous:  # JUJ-07: surnames a generated trainer never carries
+            out[c]["barredSurnames"] = sorted(set(famous), key=lambda x: (x.casefold(), x))
         for t in female:  # SUCC-12
             if c in t.get("countries", []):
                 out[c]["female"] = female_rows(t)
