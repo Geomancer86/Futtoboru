@@ -158,7 +158,7 @@ public final class LeagueMiniTournaments {
         int[] agg = aggregate(tie, a);
         if (agg[0] == agg[1] && last.getShootoutHome() == null) {
             if (!Boolean.TRUE.equals(last.getExtraTime())) {
-                CupBracketManager.playExtraTime(last, random);
+                CupBracketManager.playExtraTime(game, last, random);
                 agg = aggregate(tie, a);
             }
             if (agg[0] == agg[1]) {
@@ -357,7 +357,7 @@ public final class LeagueMiniTournaments {
     /** a knock-out match's winner: more goals, else extra time, else the kicks from the mark (each played once) */
     static Long knockOut(SaveGame game, Match m, RandomSource random) {
         if (n(m.getHomeGoals()) == n(m.getAwayGoals()) && !Boolean.TRUE.equals(m.getExtraTime())) {
-            CupBracketManager.playExtraTime(m, random);
+            CupBracketManager.playExtraTime(game, m, random);
         }
         if (n(m.getHomeGoals()) == n(m.getAwayGoals()) && m.getShootoutHome() == null) {
             PenaltyShootout.record(m, PenaltyShootout.playAfter(game, m, random));

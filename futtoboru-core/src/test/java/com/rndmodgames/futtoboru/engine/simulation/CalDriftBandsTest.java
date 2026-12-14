@@ -95,6 +95,22 @@ class CalDriftBandsTest extends BaseTest {
         assertResults("England First Division 1965-66", all, 16, 28, 46, 60);
     }
 
+    /**
+     * CAL-ET (ecs-0.77): the Scottish First Division of 1965-66 (real 3.69 goals a game, draws 16.3 %, home wins 51 %)
+     * scored 3.07 after CAL-DRAWS. Bands placeholder (D30), about two standard errors of the sample about the real.
+     */
+    @Test
+    void scotland1965FirstDivisionScoresNearTheReal() throws Exception {
+        List<int[]> all = new ArrayList<>();
+        play("1965-66", Map.of("Scotland first", "scottish_results_1965-66.csv"), FIRST_DIVISION).values()
+                .forEach(all::addAll);
+        double[] s = Cal65AdvisoryTest.stats(all);
+        System.out.println(String.format(Locale.ROOT, "CAL-ET Scotland First Division 1965-66: %.2f goals, home %.1f / "
+                + "draws %.1f / away %.1f %%", s[0], s[1], s[2], s[3]));
+        assertBands("Scotland First Division 1965-66", all, 3.35, 4.05);
+        assertResults("Scotland First Division 1965-66", all, 11, 24, 43, 60);
+    }
+
     @Test
     void argentina1965AiSidesScoreInsideTheBand() throws Exception {
         List<int[]> all = new ArrayList<>();

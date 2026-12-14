@@ -562,7 +562,7 @@ public final class ContinentalCups {
                 }
                 return null;
             case EXTRA_TIME:
-                extraTime(last, random);
+                extraTime(game, last, random);
                 continue;
             case SHOOTOUT:
                 PenaltyShootout.record(last, PenaltyShootout.playAfter(game, last, random)); // ER66-09
@@ -617,17 +617,9 @@ public final class ContinentalCups {
         draw(game, comp, e, c, round + 1, new ArrayList<>(e.getDrawPool()), today, random, data);
     }
 
-    /**
-     * Placeholder (D30), as {@link CupBracketManager}: thirty more minutes on the instant result, each side scoring
-     * once with chance {@link CupBracketManager#EXTRA_TIME_GOAL_CHANCE} ({@code extra-time:<id>}).
-     */
-    static void extraTime(Match m, RandomSource random) {
-        RandomSource r = random.fork("extra-time:" + m.getId());
-        int home = r.nextDouble() < CupBracketManager.EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
-        int away = r.nextDouble() < CupBracketManager.EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
-        m.setHomeGoals((m.getHomeGoals() != null ? m.getHomeGoals() : 0) + home);
-        m.setAwayGoals((m.getAwayGoals() != null ? m.getAwayGoals() : 0) + away);
-        m.setExtraTime(Boolean.TRUE);
+    /** CAL-ET: thirty more minutes at the match's own rate, as {@link CupBracketManager#playExtraTime}. */
+    static void extraTime(SaveGame game, Match m, RandomSource random) {
+        CupBracketManager.playExtraTime(game, m, random);
     }
 
     /**
