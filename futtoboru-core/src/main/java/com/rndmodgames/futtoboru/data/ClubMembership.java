@@ -122,6 +122,23 @@ public class ClubMembership implements Serializable {
         this.directorsLoans = directorsLoans;
     }
 
+    /** ECO-ARG-B: the works the socios proposed to the player's club and no one has answered (null: none) */
+    private BigDecimal worksOffer;
+    private Long worksLetter;
+
+    public BigDecimal getWorksOffer() {
+        return worksOffer;
+    }
+
+    public Long getWorksLetter() {
+        return worksLetter;
+    }
+
+    public void setWorksOffer(BigDecimal offer, Long letter) {
+        this.worksOffer = offer;
+        this.worksLetter = letter;
+    }
+
     public BigDecimal getDividendBase() {
         return dividendBase;
     }
