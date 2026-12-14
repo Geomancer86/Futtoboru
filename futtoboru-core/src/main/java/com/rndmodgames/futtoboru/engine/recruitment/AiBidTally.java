@@ -27,6 +27,11 @@ public final class AiBidTally {
         }
     }
 
+    /** ENG65C-01: true while a review counts (so a costlier split of a gate is asked only then) */
+    static synchronized boolean on() {
+        return on;
+    }
+
     /** @return a copy of the counts so far, by gate name */
     public static synchronized Map<String, Integer> counts() {
         return new TreeMap<>(COUNTS);

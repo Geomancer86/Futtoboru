@@ -169,6 +169,8 @@ public final class StartingTerms {
     public static final double MIN_OWN_ASK = 0.85;
     /** ENG65MC-01: below this share of his wage the band's ask says his standing fell (age, form): no floor then (placeholder, D30) */
     public static final double FELL_BELOW = 0.3;
+    /** ENG65C-05: the most a man whose standing did not rise asks, as a share of his own wage (placeholder, D30) */
+    public static final double MAX_OWN_ASK = 1.5;
 
     /**
      * ENG65MC-01 (D31): what a man at this club asks when he renews: the band's ask, but a man of a pack-paid club whose
@@ -178,8 +180,17 @@ public final class StartingTerms {
     public static BigDecimal askNear(Club club, com.rndmodgames.futtoboru.data.Player p, ContractBand band, java.time.LocalDate day) {
         BigDecimal ask = ContractTerms.askingWage(p, band, day);
         PlayerContract c = club != null && p != null ? club.getContractForPlayer(p.getId()) : null;
-        if (c == null || !c.getIsActive() || c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0
-                || goingWage(club) == null) {
+        if (c == null || !c.getIsActive() || c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
+            return ask;
+        }
+        // ENG65C-05 (D31): nor more than MAX_OWN_ASK of his own wage, unless his standing rose (the papers' hype, RG-10):
+        // a man paid on a pack's scale read the means band's ability ask (up to its 107.75 top) and asked 2-4.6x his wage
+        BigDecimal most = ContractBand.ofShillings((int) Math.ceil(ContractBand.shillings(c.getWeeklyWage()) * MAX_OWN_ASK
+                * (1 + (p.getHypeAsk() != null && p.getHypeAsk() > 0 ? p.getHypeAsk() : 0))));
+        if (ask.compareTo(most) > 0) {
+            ask = most;
+        }
+        if (goingWage(club) == null) {
             return ask;
         }
         double w = c.getWeeklyWage().doubleValue();

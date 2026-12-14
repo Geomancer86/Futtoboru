@@ -15,13 +15,25 @@ public final class TickerReplay {
     private TickerReplay() {
     }
 
+    /**
+     * ENG65C-08: the match's kind as the review reads it: FRIENDLY, LEAGUE or CUP, and CONTINENTAL (or another
+     * non-domestic kind) after it; the competition kind alone read DOMESTIC for every league, cup and friendly
+     */
+    public static String label(Match match) {
+        Integer t = match.getMatchType();
+        String type = t == null ? "?" : t == Match.FRIENDLY_MATCH ? "FRIENDLY" : t == Match.LEAGUE_MATCH ? "LEAGUE"
+                : t == Match.CUP_MATCH ? "CUP" : "TYPE" + t;
+        return match.getCompetitionKind() == com.rndmodgames.futtoboru.data.CompetitionKind.DOMESTIC ? type
+                : type + " " + match.getCompetitionKind();
+    }
+
     public static String dump(SaveGame game, Match match) {
         Club home = game.getClubById(match.getHomeClubId());
         Club away = game.getClubById(match.getAwayClubId());
         StringBuilder sb = new StringBuilder();
         sb.append("=== ").append(match.getMatchDateTime()).append(' ').append(home.getName()).append(' ')
                 .append(match.getHomeGoals()).append('-').append(match.getAwayGoals()).append(' ')
-                .append(away.getName()).append(" | comp ").append(match.getCompetitionKind()).append(" att ")
+                .append(away.getName()).append(" | comp ").append(label(match)).append(" att ")
                 .append(match.getAttendance()).append('\n');
         MatchEventLog log = MatchEvents.of(match);
         if (log == null) {

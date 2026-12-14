@@ -48,7 +48,9 @@ class AiDebtReliefTests extends BaseTest {
         assertEquals(0, BigDecimal.valueOf(AiDebtRelief.SPEND_FACTOR).compareTo(AiDebtRelief.spendFactor(g, debt)));
         assertEquals(BigDecimal.ONE, AiDebtRelief.spendFactor(g, fine));
         assertEquals(BigDecimal.ONE, AiDebtRelief.spendFactor(g, mine));
-        assertEquals(BigDecimal.ONE, AiDebtRelief.spendFactor(g, noMembers));
+        // ENG65C-06: a club without members in debt trims as well (no appeal)
+        assertEquals(0, BigDecimal.valueOf(AiDebtRelief.SPEND_FACTOR).compareTo(AiDebtRelief.spendFactor(g, noMembers)));
+        assertFalse(AiDebtRelief.appeal(g, noMembers, LocalDateTime.of(1967, 5, 1, 0, 0)));
     }
 
     @Test

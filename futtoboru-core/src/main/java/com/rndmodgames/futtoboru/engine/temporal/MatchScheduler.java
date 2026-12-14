@@ -127,6 +127,9 @@ public class MatchScheduler {
      *  - Only sell tickets for matches that haven't been played
      *  - Only sell tickets within a reasonable time window before the match (7 days)
      */
+    /** ENG65C-03 (placeholder, D30): an aimed sale's day sells its even share give or take this much */
+    static final double AIM_SPREAD = 0.25;
+
     public void checkClubSheduledMatches(Club club) {
         
         // DAY-PERF: no line per club per day here (every club, every day: noise and a share of the day's cost)
@@ -314,6 +317,17 @@ public class MatchScheduler {
                 int minPerDay = Math.max((int)(baseMinPerDay * attendanceMultiplier), 1); // At least 1 ticket
                 minPerDay = Math.max(minPerDay, Math.min(neutralFloor, maxPerDay));
                 
+                // ENG65C-03 (D31): a League match or cup tie at the home ground sells its aim, the crowd the day's
+                // sale brings on average, spread evenly over the days left; before it the floor raised each day's least
+                // to an even share of 0.75 of the ground while the most stayed a seventh of it: 1.3-1.4 times the aim
+                int aimed = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.aimedDaily(game.getCurrentGame(),
+                        scheduled, homeClub, currentAttendance, daysUntilMatch, capacity, attendanceMultiplier);
+                if (aimed >= 0) {
+                    minPerDay = daysUntilMatch == 0 ? aimed : (int) (aimed * (1 - AIM_SPREAD));
+                    maxPerDay = daysUntilMatch == 0 ? aimed : (int) Math.ceil(aimed * (1 + AIM_SPREAD));
+                    maxPerDay = Math.max(0, Math.min(maxPerDay, maxTickets));
+                }
+
                 // Ensure minPerDay doesn't exceed maxPerDay
                 if (minPerDay > maxPerDay) {
                     minPerDay = maxPerDay;

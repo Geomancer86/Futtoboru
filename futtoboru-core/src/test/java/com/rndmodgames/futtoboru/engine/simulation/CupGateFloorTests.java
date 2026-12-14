@@ -22,7 +22,10 @@ class CupGateFloorTests extends BaseTest {
         Match tie = world.leagueMatch(world.club(0), world.club(1));
         tie.setMatchType(Match.CUP_MATCH);
         int expected = MatchSimulator.expectedGate(world.game, tie, world.club(0));
-        assertTrue(expected >= 12_000, "60-90% of the ground: " + expected);
+        // ENG65C-03: the sale's own aim (about 58% of the ground times the crowd factors), no longer 60-90% of the ground
+        assertEquals((int) Math.min(20_000, com.rndmodgames.futtoboru.engine.finances.LeagueGate.expectedSale(20_000)
+                * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(world.game, tie)), expected);
+        assertTrue(expected >= 9_000, "the sale's aim: " + expected);
 
         int sold = 0;
         for (long days = 3; days >= 0; days--) { // a replay on sale four days
@@ -40,6 +43,7 @@ class CupGateFloorTests extends BaseTest {
         }
         assertTrue(leagueSold >= leagueExpected && leagueSold <= leagueExpected + 8, "league sold " + leagueSold + " of " + leagueExpected);
         tie.setCharity("hospital");
-        assertEquals(0, MatchSimulator.cupDailyFloor(world.game, tie, world.club(0), 0, 7), "a charity tie: the charity's gate");
+        // ENG65MB-04: a charity tie sells to its crowd too (the charity takes the gate; the sale still reaches the crowd)
+        assertTrue(MatchSimulator.cupDailyFloor(world.game, tie, world.club(0), 0, 7) > 0, "a charity tie has the floor");
     }
 }
