@@ -42,7 +42,7 @@ public class IntervalStepsPanel extends VisTable {
         }
         TacticCatalogue catalogue = TacticCatalogue.loadDefault();
         if (!TacticSteps.modernOrders(season, country)
-                || TacticSteps.offered(catalogue, season, country, anachronism).isEmpty()) {
+                || TacticSteps.offeredAtInterval(catalogue, season, country, anachronism).isEmpty()) {
             return null;
         }
         return new IntervalStepsPanel(catalogue, tactic, season, country, anachronism, wrap);
@@ -55,7 +55,7 @@ public class IntervalStepsPanel extends VisTable {
         this.catalogue = catalogue;
         this.tactic = tactic;
         Map<String, List<Step>> offer = new LinkedHashMap<>();
-        for (TacticSteps.Offer o : TacticSteps.offered(catalogue, season, country, anachronism)) {
+        for (TacticSteps.Offer o : TacticSteps.offeredAtInterval(catalogue, season, country, anachronism)) {
             offer.put(o.setting().id(), o.steps());
         }
         VisLabel head = new WrapLabel(LanguageModLoader.getValue("interval_steps_title"));
