@@ -29,6 +29,10 @@ public final class CompetitionStand {
 
     /** the club's table row in {@code league}, or null when it is not in it */
     static LeagueTableData.Row rowOf(SaveGame game, League league, Club own) {
+        List<LeagueTableData.Row> stage = LeagueTableData.stageRows(game, league, own); // FIX-NAC67-G
+        if (stage != null) {
+            return stage.stream().filter(LeagueTableData.Row::own).findFirst().orElse(null);
+        }
         if (league == null || own == null || league.getLeagueClubs() == null || !league.getLeagueClubs().contains(own)) {
             return null;
         }
@@ -124,7 +128,8 @@ public final class CompetitionStand {
     public static String leagueLine(SaveGame game, League league, Club own, DateTimeFormatter fmt, Country leagueCountry) {
         LeagueTableData.Row mine = rowOf(game, league, own);
         if (mine != null) {
-            int clubs = zoneView(game, league, own).getLeagueClubs().size();
+            List<LeagueTableData.Row> stage = LeagueTableData.stageRows(game, league, own); // FIX-NAC67-G
+            int clubs = stage != null ? stage.size() : zoneView(game, league, own).getLeagueClubs().size();
             String place = LanguageModLoader.format("uxp23_place", MoveWhy.ordinal(mine.position()), clubs, mine.points());
             Match next = nextLeagueMatch(game, league, own, game.getGameDate());
             return next == null ? place + " " + LanguageModLoader.getValue("uxp23_season_done")

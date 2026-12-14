@@ -24,7 +24,11 @@ import com.rndmodgames.futtoboru.engine.cup.CupGroups;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -35,12 +39,14 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@code competition}); its first {@code count} places play in the upper level next season, the rest in the lower.
  * Nothing here names a country, a competition or a year: the data does.
  * <p>
- * The stage opens once both levels' final tables of the season are in, on Sundays and Wednesdays from three days on
- * (the real 1967 one ran from August beside the Nacional, while Primera B still played; the game's Primera B ends in
- * December: placeholder, D30). Its matches are cup matches of the stage's competition with no cup edition, so they
+ * The stage opens once both levels' final tables of the season are in, its first round three days on and not before
+ * the sourced opening of its competition's dated {@code stages} block ({@code opens}, NAC67-20: 13 August 1967), a
+ * round a Sunday when they fit by the sourced {@code closes} (23 December 1967), else Sundays and Wednesdays (the
+ * game's Primera B is one table to December, so its first four are known only then: placeholder, D30). Its matches are cup matches of the stage's competition with no cup edition, so they
  * count in no league table. Until it is decided the pyramid's next editions wait ({@link PyramidRollCall#ready}); then
  * {@link PyramidRollCall#members} moves the clubs it sent up and down ({@link #resolve}). The player's club plays it as
- * the AI's do; it gets a letter when it is drawn in and the final table when its league is one of the two.
+ * the AI's do; it gets a letter when it is formed, and (NAC67-22) the result with who goes up and down and their
+ * places, to any club of the country.
  */
 public final class ReclassificationStage {
 
@@ -212,19 +218,18 @@ public final class ReclassificationStage {
         ed.setSections(new ArrayList<>(List.of(table)));
         List<Match> made = new ArrayList<>();
         LocalDate today = game.getGameDate().toLocalDate();
-        LocalDate day = today.plusDays(3);
-        LocalDate first = null;
+        List<List<long[]>> matchdays = CupGroups.matchdays(table);
+        List<LocalDate> days = days(game, entrants, today, matchdays.size(), window(m.competition(), year));
         int n = 1;
-        for (List<long[]> matchday : CupGroups.matchdays(table)) {
-            day = nextDay(game, entrants, day);
-            first = first == null ? day : first;
-            for (long[] f : matchday) {
-                made.add(match(game, f[0], f[1], day, record.getId(), PATH + year + "M" + n++));
+        for (int d = 0; d < matchdays.size(); d++) {
+            for (long[] f : matchdays.get(d)) {
+                made.add(match(game, f[0], f[1], days.get(d), record.getId(), PATH + year + "M" + n++));
             }
-            day = day.plusDays(3);
         }
-        ed.setStartDate((first != null ? first : today).atStartOfDay());
-        ed.setEndDate(day.minusDays(3).atTime(23, 0));
+        LocalDate first = days.isEmpty() ? today : days.get(0);
+        LocalDate lastDay = days.isEmpty() ? today : days.get(days.size() - 1);
+        ed.setStartDate(first.atStartOfDay());
+        ed.setEndDate(lastDay.atTime(23, 0));
         if (record.getEditions() == null) {
             record.setEditions(new ArrayList<>());
         }
@@ -242,7 +247,7 @@ public final class ReclassificationStage {
                 + names(game, entrants) + "), " + made.size() + " matches from " + first);
         if (messages != null) {
             letter(messages, LanguageModLoader.format("reclass_founded_title", record.getName(), entrants.size()),
-                    foundingText(game, ed, lv, m, entrants, first, day.minusDays(3)));
+                    foundingText(game, ed, lv, m, entrants, first, lastDay));
         }
     }
 
@@ -269,13 +274,93 @@ public final class ReclassificationStage {
 
     /** the first Sunday or Wednesday on or after {@code from} when none of the clubs plays the day before, on or after */
     static LocalDate nextDay(SaveGame game, List<Long> clubs, LocalDate from) {
+        return nextDay(game, clubs, from, false);
+    }
+
+    /** as {@link #nextDay(SaveGame, List, LocalDate)}; {@code sundays}: a Sunday only */
+    static LocalDate nextDay(SaveGame game, List<Long> clubs, LocalDate from, boolean sundays) {
         for (LocalDate d = from; d.isBefore(from.plusDays(60)); d = d.plusDays(1)) {
-            if ((d.getDayOfWeek() == DayOfWeek.SUNDAY || d.getDayOfWeek() == DayOfWeek.WEDNESDAY)
+            if ((d.getDayOfWeek() == DayOfWeek.SUNDAY || (!sundays && d.getDayOfWeek() == DayOfWeek.WEDNESDAY))
                     && free(game, clubs, d)) {
                 return d;
             }
         }
         return from;
+    }
+
+    /**
+     * NAC67-20: the stage's sourced days of season {@code year}, from its competition's dated {@code stages} block
+     * ({@code opens}, {@code closes}: MM-DD of the season's year); nulls where the data has none.
+     */
+    record Window(LocalDate opens, LocalDate closes) {
+        static final Window NONE = new Window(null, null);
+    }
+
+    static Window window(String competition, int year) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        return window(db != null ? db.getGameData() : null, competition, year);
+    }
+
+    static Window window(GameData data, String competition, int year) {
+        DataRecord c = data != null && competition != null ? data.get(GameData.COMPETITION, competition) : null;
+        JsonValue blocks = c != null ? c.raw("stages") : null;
+        Window out = Window.NONE;
+        for (JsonValue b = blocks != null ? blocks.child : null; b != null; b = b.next) {
+            if (!"groups".equals(b.getString("kind", null)) || year < seasonYear(b.getString("from", null), Integer.MIN_VALUE)
+                    || year > seasonYear(b.getString("until", null), Integer.MAX_VALUE)) {
+                continue;
+            }
+            out = new Window(day(b.getString("opens", null), year), day(b.getString("closes", null), year));
+        }
+        return out;
+    }
+
+    private static LocalDate day(String monthDay, int year) {
+        try {
+            return monthDay == null ? null : java.time.MonthDay.parse("--" + monthDay).atYear(year);
+        } catch (java.time.format.DateTimeParseException e) {
+            return null;
+        }
+    }
+
+    private static int seasonYear(String key, int none) {
+        try {
+            return key != null && key.length() >= 4 ? Integer.parseInt(key.substring(0, 4)) : none;
+        } catch (NumberFormatException e) {
+            return none;
+        }
+    }
+
+    /**
+     * NAC67-20: the stage's {@code rounds} match days. They start three days after it is formed (its levels' final
+     * tables are in), and not before the sourced opening of the year ({@link Window#opens}); one round a Sunday when
+     * the rounds fit by the sourced closing day (1967: 13 August to 23 December, 18 rounds), else Sundays and
+     * Wednesdays (a stage formed late, after a level that in the game ends later than it did: placeholder, D30).
+     */
+    static List<LocalDate> days(SaveGame game, List<Long> clubs, LocalDate today, int rounds, Window window) {
+        LocalDate from = today.plusDays(3);
+        if (window != null && window.opens() != null && window.opens().isAfter(from)) {
+            from = window.opens();
+        }
+        if (window != null && window.closes() != null) {
+            List<LocalDate> weekly = schedule(game, clubs, from, rounds, true);
+            if (!weekly.isEmpty() && !weekly.get(weekly.size() - 1).isAfter(window.closes())) {
+                return weekly;
+            }
+        }
+        return schedule(game, clubs, from, rounds, false);
+    }
+
+    private static List<LocalDate> schedule(SaveGame game, List<Long> clubs, LocalDate from, int rounds,
+            boolean sundays) {
+        List<LocalDate> out = new ArrayList<>();
+        LocalDate day = from;
+        for (int r = 0; r < rounds; r++) {
+            day = nextDay(game, clubs, day, sundays);
+            out.add(day);
+            day = day.plusDays(3);
+        }
+        return out;
     }
 
     private static boolean free(SaveGame game, List<Long> clubs, LocalDate day) {
@@ -519,17 +604,74 @@ public final class ReclassificationStage {
         return out.isEmpty() ? "-" : String.join(", ", out);
     }
 
+    /**
+     * NAC67-22: the decided stage's letter, to the secretary of any club of the stage's country (and of a club in it
+     * or its two levels): who goes up and who goes down, each with its place in the stage's table, why (its first
+     * {@code count} play in the upper level), and the player's club's own place when it played.
+     */
     private static void closingLetter(SaveGame game, CompetitionEdition ed, Levels lv, PyramidSeason.Mechanism m,
             Outcome o, MessageManager messages) {
         Club own = game.getCurrentClub();
-        if (messages == null || own == null || !(Leagues.lists(lv.upper(), own) || Leagues.lists(lv.lower(), own)
-                || ed.getParticipantClubsIds().contains(own.getId()))) {
+        if (messages == null || own == null || !concerns(game, own, ed, lv)) {
             return;
         }
         letter(messages, LanguageModLoader.format("reclass_decided_title", ed.getName(), name(game, ed.getChampionsId())),
-                LanguageModLoader.format("reclass_decided_text", ed.getName(), name(game, ed.getChampionsId()),
-                        m.count() != null ? m.count() : 0, lv.upper().getName(), names(game, o.up()),
-                        names(game, o.down()), lv.lower().getName()));
+                decidedText(game, ed, lv, m, o, own));
+    }
+
+    /** the letter goes to a club in the stage or its levels, or of the upper level's country */
+    static boolean concerns(SaveGame game, Club own, CompetitionEdition ed, Levels lv) {
+        if (Leagues.lists(lv.upper(), own) || Leagues.lists(lv.lower(), own)
+                || ed.getParticipantClubsIds().contains(own.getId())) {
+            return true;
+        }
+        String country = lv.upper().getCountry() != null ? lv.upper().getCountry().getDataId()
+                : lv.upper().getCountryDataId();
+        return country != null && own.getCountry() != null && country.equals(own.getCountry().getDataId());
+    }
+
+    /** NAC67-22: the decided letter's text */
+    static String decidedText(SaveGame game, CompetitionEdition ed, Levels lv, PyramidSeason.Mechanism m, Outcome o,
+            Club own) {
+        int seats = m.count() != null ? m.count() : 0;
+        int size = ed.getFinalStandings().size();
+        String you;
+        Integer place = placeOf(ed, own.getId());
+        if (place == null) {
+            you = LanguageModLoader.format("reclass_decided_you_out", own.getName());
+        } else if (o.up().contains(own.getId())) {
+            you = LanguageModLoader.format("reclass_decided_you_up", own.getName(), MoveWhy.ordinal(place), size,
+                    lv.upper().getName());
+        } else if (o.down().contains(own.getId())) {
+            you = LanguageModLoader.format("reclass_decided_you_down", own.getName(), MoveWhy.ordinal(place), size,
+                    lv.lower().getName());
+        } else {
+            you = LanguageModLoader.format("reclass_decided_you_stay", own.getName(), MoveWhy.ordinal(place), size,
+                    place <= seats ? lv.upper().getName() : lv.lower().getName());
+        }
+        return LanguageModLoader.format("reclass_decided_text", ed.getName(), name(game, ed.getChampionsId()), seats,
+                lv.upper().getName(), placed(game, ed, o.up()), placed(game, ed, o.down()), lv.lower().getName(), size,
+                you);
+    }
+
+    private static Integer placeOf(CompetitionEdition ed, Long club) {
+        for (LeagueStandingRow r : ed.getFinalStandings()) {
+            if (club != null && club.equals(r.getClubId())) {
+                return r.getPosition();
+            }
+        }
+        return null;
+    }
+
+    /** "Tigre (second), Los Andes (fourth)"; "nobody" for none */
+    private static String placed(SaveGame game, CompetitionEdition ed, List<Long> ids) {
+        List<String> out = new ArrayList<>();
+        for (Long id : ids) {
+            Integer p = placeOf(ed, id);
+            out.add(p == null ? name(game, id)
+                    : LanguageModLoader.format("reclass_decided_placed", name(game, id), MoveWhy.ordinal(p)));
+        }
+        return out.isEmpty() ? LanguageModLoader.getValue("reclass_decided_nobody") : String.join(", ", out);
     }
 
     private static void letter(MessageManager messages, String title, String text) {

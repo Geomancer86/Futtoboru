@@ -88,6 +88,36 @@ public final class LeagueTableData {
     }
 
     /**
+     * FIX-NAC67-G (NAC67-18/19/21): the rows of a stage's table ({@link com.rndmodgames.futtoboru.engine.season.StageTables}),
+     * from its own standings rows, not the clubs' division rows; a club no longer in the game is left out.
+     */
+    public static List<Row> rows(com.rndmodgames.futtoboru.system.SaveGame game,
+            List<com.rndmodgames.futtoboru.data.LeagueStandingRow> standings, Club own) {
+        List<Row> out = new ArrayList<>();
+        List<com.rndmodgames.futtoboru.data.LeagueStandingRow> sorted = new ArrayList<>(standings);
+        sorted.sort(java.util.Comparator.comparing(r -> r.getPosition() != null ? r.getPosition() : Integer.MAX_VALUE));
+        for (com.rndmodgames.futtoboru.data.LeagueStandingRow r : sorted) {
+            Club c = game != null && r.getClubId() != null ? game.getClubById(r.getClubId()) : null;
+            if (c == null) {
+                continue;
+            }
+            int gf = nz(r.getGoalsFor());
+            int ga = nz(r.getGoalsAgainst());
+            out.add(new Row(out.size() + 1, c, nz(r.getPlayed()), nz(r.getWon()), nz(r.getDrawn()), nz(r.getLost()), gf,
+                    ga, gf - ga, nz(r.getPoints()), goalAverage(gf, ga), MatchPreviewData.recentForm(c), 0,
+                    own != null && own.getId() != null && own.getId().equals(c.getId())));
+        }
+        return out;
+    }
+
+    /** the stage table the league shows on the game's day, as rows, or null when it shows its own table */
+    public static List<Row> stageRows(com.rndmodgames.futtoboru.system.SaveGame game, League league, Club own) {
+        com.rndmodgames.futtoboru.engine.season.StageTables.View v = com.rndmodgames.futtoboru.engine.season.StageTables.of(
+                game, league, game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+        return v == null ? null : rows(game, v.rows(), own);
+    }
+
+    /**
      * Club id to position had the latest matchday (the latest date with a league result) not been played; empty when
      * there is no earlier matchday to compare with.
      */

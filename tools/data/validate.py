@@ -1314,6 +1314,7 @@ SPECS.update({
                     "venue": ("enum:venue_kind", False), "groups": ("int", False), "groupSize": ("int", False),
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
                     "holders": ("bool", False),  # CONT-16a: the holders join at this stage (the Libertadores)
+                    "opens": ("monthday", False), "closes": ("monthday", False),  # NAC67-20: a stage's sourced days
                     **_GRADE},
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
     # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
