@@ -443,9 +443,10 @@ public final class TacticKnobs {
 
     /**
      * placeholder (D30), TAC66-06: the further chasers a side with a press zone sends while the ball is in the zone,
-     * on top of its phase's chasers.
+     * on top of its phase's chasers. CAL-PRESS-B: 1 -> 0: the step's own extra chaser (extraChasers 1) now presses
+     * only in the zone, so pressHigh sends one more man there, not two (two won ~11 more balls a match in their third).
      */
-    public static final int PRESS_ZONE_CHASERS = 1;
+    public static final int PRESS_ZONE_CHASERS = 0;
 
     /**
      * TAC66-06: the press zone's depth, metres out from the goal the side attacks: closing down starts once the ball

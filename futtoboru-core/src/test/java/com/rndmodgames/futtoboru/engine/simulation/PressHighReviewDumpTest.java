@@ -56,6 +56,9 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * and what the other side does in it, and the sides' reserve at 45/60/75/90. Measure only: reads components, changes
  * no match. Dumps to target/cal-press-a.txt. {@code -Dpresshigh.pairs} (300), {@code -Dpresshigh.threads}
  * (cores / 2), {@code -Dpresshigh.budgetMin} (20: pairs not done by then are left out of the table).
+ * CAL-PRESS-B: the press arm's windows are the engine's own ({@code pressBeatenUntil}, the real-break rule); the
+ * wait arm keeps the shadow of CAL-TAC66-B's rule. The wait arm's "engine windows" are its captain's book ordering
+ * closing:pressHigh when behind from the 60th minute (leanings.json book.chasing, TAC66-17), not a zone switch bug.
  */
 @ReviewDump(minutes = 30)
 class PressHighReviewDumpTest extends BaseTest {
@@ -255,6 +258,7 @@ class PressHighReviewDumpTest extends BaseTest {
         q.hz = hz;
         double depth = homeTc != null && homeTc.knobs().pressFromM() > 0 ? homeTc.knobs().pressFromM() : shadowDepth;
         q.depth = depth;
+        boolean engineArm = homeTc != null && homeTc.knobs().pressFromM() > 0;
         long windowTicks = Math.round(FOLLOW_S * hz);
         int lastTeam = -1, lastOwner = -1;
         long inPlaySince = -1;
@@ -292,8 +296,31 @@ class PressHighReviewDumpTest extends BaseTest {
             if (team >= 0) {
                 lastTeam = team;
             }
-            // the engine's trackPress (AiContext), home side, zone depth of the press arm
-            if (homeTc != null && depth > 0) {
+            // CAL-PRESS-B: the press arm reads the engine's own window (TeamPhaseComponent.pressBeatenUntil); the wait
+            // arm replays CAL-TAC66-B's rule (any ball out of the zone) as a shadow with the press arm's zone depth
+            if (engineArm && homePh != null) {
+                long u = homePh.pressBeatenUntil;
+                if (open >= 0 && (u < 0 || t >= until)) {
+                    int end = t >= until ? 2 : inPlay ? 0 : 1;
+                    q.winEnd[end]++;
+                    long close = end == 2 ? until : t;
+                    q.winTicks += close - open;
+                    wins.add(new long[] { open, close });
+                    open = -1;
+                }
+                if (u >= 0 && u > t && u != until) {
+                    if (open >= 0) {
+                        q.winEnd[3]++;
+                        q.winTicks += t - open;
+                        wins.add(new long[] { open, t });
+                    }
+                    open = t;
+                    until = u;
+                }
+                if (homePh.pressing) {
+                    q.pressTicks[period(t, hz)]++;
+                }
+            } else if (homeTc != null && depth > 0) {
                 double fwd = homeTc.attackSign * ball.x;
                 if (open >= 0 && t >= until) {
                     q.winEnd[2]++;

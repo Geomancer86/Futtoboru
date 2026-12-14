@@ -315,8 +315,11 @@ final class AiContext {
      * men left upfield of it are out of the play for up to {@link #PRESS_BEATEN_S} s (no chase, a jog back), the side
      * defends that attack a cover man short (the presser who is not back), and the other
      * side plays that window as a counter-attack (forward balls, runs in behind, one more runner: {@link #pressBroken}).
+     * CAL-PRESS-B (placeholder D30): the reserve gate 0.45 -> 0.55 (at 0.45 half the pressers still pressed at the
+     * hour and all the press's gain came before it; at 0.55 the press fades from about the 35th minute and stops before
+     * tiredness bites, body.biteFrom 0.45), and the window opens only on a real break ({@link #trackPress}).
      */
-    static final double PRESS_RESERVE_MIN = 0.45, PRESS_BEATEN_S = 15;
+    static final double PRESS_RESERVE_MIN = 0.55, PRESS_BEATEN_S = 15;
 
     /** CAL-TAC66-B: side {@code team} has the ball through the other side's press (its beaten window is open). */
     boolean pressBroken(int team) {
@@ -331,8 +334,13 @@ final class AiContext {
 
     /**
      * CAL-TAC66-B: called once a tick for a side {@code team} with a press zone, the true ball {@code fwd} metres
-     * toward the goal it attacks: notes its press, and the press played through (the ball out of the zone toward its
-     * own goal, still the other side's). Winning the ball back or a stoppage ends the window.
+     * toward the goal it attacks: notes its press, and the press played through. CAL-PRESS-B (D86/D31): the ball out
+     * of the zone alone is not a beaten press (117 windows a match, most a hoof won back in a few seconds, only a third
+     * of a shot against in them): once the other side has the ball out of the zone ({@link TeamPhaseComponent#pressExit})
+     * the window opens only when that side owns it (confirmed possession), a man of theirs has touched it out there, and
+     * the ball is past the press: a man of the side from behind its forward line who went up is upfield of it by more
+     * than {@code recoverAheadM} ({@link #pressPlayedThrough}). The judgement lasts {@link #PRESS_BEATEN_S} s at most.
+     * Winning the ball back or a stoppage ends the window and the judgement.
      */
     void trackPress(int team, double fwd, boolean stopped, long tick) {
         TeamPhaseComponent ph = phases[team];
@@ -340,14 +348,50 @@ final class AiContext {
         if (stopped || touch == team || touch < 0) {
             ph.pressing = false;
             ph.pressBeatenUntil = -1;
+            ph.pressExit = -1;
             return;
         }
         if (tactics[team].knobs().inPressZone(fwd, hl)) {
             ph.pressing = true;
+            ph.pressExit = -1;
         } else if (ph.pressing) {
             ph.pressing = false;
+            ph.pressExit = tick;
+        }
+        if (ph.pressExit < 0) {
+            return;
+        }
+        if (tick - ph.pressExit > secondsToTicks(PRESS_BEATEN_S)) {
+            ph.pressExit = -1; // the side got back into shape: no break
+        } else if (ph.ownerTeam == 1 - team && poss.lastTouchTick > ph.pressExit && pressPlayedThrough(team)) {
+            ph.pressExit = -1;
             ph.pressBeatenUntil = tick + secondsToTicks(PRESS_BEATEN_S);
         }
+    }
+
+    /**
+     * CAL-PRESS-B: the ball is past side {@code team}'s press: a man of its half-back or back line (one who went up to
+     * press; the forwards stand upfield of a ball the other side builds with anyway) is upfield of the true ball by more
+     * than {@code recoverAheadM}. No draws.
+     */
+    private boolean pressPlayedThrough(int team) {
+        TeamTacticsComponent tc = tactics[team];
+        int s = tc.attackSign;
+        for (int j = 0; j < cached; j++) {
+            if (side[j] != team || !onField(j) || athlete[j].isKeeper()) {
+                continue;
+            }
+            int k = body[j].slot;
+            int slot = k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : TeamTacticsComponent.NO_SLOT;
+            if (slot == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(slot)
+                    || lineOf(team, slot) == com.rndmodgames.futtoboru.data.Position.Line.FORWARD) {
+                continue;
+            }
+            if (s * (body[j].x - ball.x) > p.recoverAheadM) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**

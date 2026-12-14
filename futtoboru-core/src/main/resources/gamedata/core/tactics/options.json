@@ -1119,7 +1119,7 @@
           },
           "fromSeason": 1958,
           "gateKey": "tac_why_closing_presshigh",
-          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM, played by TAC66-06 (the press zone). CAL-TAC66: a high line (lineBiasM 8). CAL-TAC66-B: the cost is structural (AiContext): a man presses in the zone only with 0.45 of his reserve left and the running drains it (fatigueRate 0.3, was 0.2), so the press fades in the second half; a press played through leaves its pressers upfield jogging back, the side a cover man short and the other side on the counter.",
+          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM, played by TAC66-06 (the press zone). CAL-TAC66: a high line (lineBiasM 8). CAL-TAC66-B: the cost is structural (AiContext): a man presses in the zone only with 0.45 of his reserve left and the running drains it (fatigueRate 0.3, was 0.2), so the press fades in the second half; a press played through leaves its pressers upfield jogging back, the side a cover man short and the other side on the counter. CAL-PRESS-B: the gate is 0.55 of the reserve (the press fades from about the 35th minute), one extra man presses in the zone (the step's extraChasers; the zone adds none: TacticKnobs.PRESS_ZONE_CHASERS 0), and only a real break opens the beaten window (the other side owns the ball out of the zone and a man from behind the forward line is upfield of it: ~16 a match, was 117).",
           "instant": {
             "attack": 1.0,
             "defence": 1.03,

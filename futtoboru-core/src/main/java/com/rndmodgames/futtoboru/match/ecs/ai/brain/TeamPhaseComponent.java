@@ -67,6 +67,11 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
      */
     public boolean pressing;
     public long pressBeatenUntil = -1;
+    /**
+     * CAL-PRESS-B: the tick the other side took the ball out of this side's press zone while it was pressing, -1 none:
+     * the press is judged (played through or not) until the window opens, the ball is won back or dead, or it lapses.
+     */
+    public long pressExit = -1;
 
     public TeamPhaseComponent(int team) {
         this.team = team;
@@ -151,9 +156,10 @@ public final class TeamPhaseComponent implements Component, HashedComponent {
         if (wonSince >= 0) {
             h.mix("phase.wonSince", wonSince); // TAC66-05: only a counter-attacking side sets it
         }
-        if (pressing || pressBeatenUntil >= 0) {
+        if (pressing || pressBeatenUntil >= 0 || pressExit >= 0) {
             h.mix("phase.pressing", pressing ? 1 : 0); // CAL-TAC66-B: only a side with a press zone sets them
             h.mix("phase.pressBeaten", pressBeatenUntil);
+            h.mix("phase.pressExit", pressExit); // CAL-PRESS-B
         }
     }
 }
