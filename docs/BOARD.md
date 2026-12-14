@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-RED-1214 (D31, red on develop: RetainedTermsTests 4 failures (ask bands after FIX-ENG65MB/MC/C) and SeasonPackLoadTests.aNewCareerIsTheSameWithALaterSeasonPack (newer competitions such as argentine-reclasificatorio not stripped)), FIX-FH-ARG (D31 from FH-LITE-ARG: Racing shows 3 matches played on opening day 5 Mar 1967 with 0 friendlies; report mixes Entrenador and Technical director labels; away Your take m$n 0.00: check against the 1967 gate-share data), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-RED-1214`, `ws/FIX-FH-ARG`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| CAL-GATE88-B (D31 from CAL-GATE88: carry each club fitted crowd past 1888-89 so 1889-90 has no ~2x cliff), FIX-RED-1214 (D31, red on develop: RetainedTermsTests 4 failures (ask bands after FIX-ENG65MB/MC/C) and SeasonPackLoadTests.aNewCareerIsTheSameWithALaterSeasonPack (newer competitions such as argentine-reclasificatorio not stripped)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-GATE88-B`, `ws/FIX-RED-1214`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -23,6 +23,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| RB3-ARG67-GATE | Research (D91, from WS FIX-FH-ARG 14 Dec): source the 1967 AFA gate rule for Primera matches (Metropolitano and Nacional): does the visitor get any share of the gross gate, the AFA levy, and does the rule differ for the Nacional? Update gate_shares.json argentina (from 1946) with sources; now placeholder visitorsShare 0, levy 10%. | B3 next |
 | 1 | UI polish (producer 10 Dec: keep going until every screen is done) (M) | Per-screen UXP passes still to do: Staff, Committee, Personal details, Inbox letters, Cup detail, Statistics; ticker result at 1440p (66%); a 4K check; cross-border signing test once a world has clubs abroad | Sonnet | RES-04c, FIX-FONT-LEAK merge lines |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers (UXP-04 merged), Club (UXP-05 merged), League (UXP-06 merged), Fixtures (UXP-07 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
@@ -182,7 +183,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
 | CAL-INSTANT-ARG | FUT-07 #29 lane A (Opus): The instant engine on generated Argentine squads against the 2.0-2.6 goals band (a smoke hint read 3.6). | WS next |
-| CAL-GATE88-B | D31 from CAL-GATE88 (14 Dec): the own-crowd rule is on for 1888-89 only, so 1889-90 returns to ~58% of the ground and crowds jump ~2x: carry each club's fitted crowd forward (it grows with results and stature) for every later season without sourced gates; no cliff at the season turn. | WS next |
 | WK-04 | FUT-07 #30 lane B (Sonnet): A season-end card for the manager era: aims against outcome, money, three men of the year, the board's verdict with its why. | WS next |
 | AI-TAC66-ID | FUT-07 #31 lane A (Sonnet): Over the existing 300-match dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60. Tagged long, run on TOSHIBA. | WS next |
 | POL-13 | FUT-07 #32 lane B (Sonnet): Saving is one key from any game screen, with a short confirmation line. Uses the existing save path; the save format is not touched. | WS next |
