@@ -505,10 +505,13 @@ public final class TrainerHiring {
         return poor ? TrainerSearch.REASON_POOR_SEASON : TrainerSearch.REASON_WEAK;
     }
 
-    /** @return true when the club played in a league this season and stands in the bottom third of its table */
+    /** FIX-ARG68-E: matches a club must have played before its table place is a verdict (after two rounds a third of the league is "bottom") (placeholder, D30) */
+    static final int POOR_MIN_MATCHES = 10;
+
+    /** @return true when the club has played {@value #POOR_MIN_MATCHES}+ matches in a league this season and stands in the bottom third of its table */
     static boolean poorSeason(SaveGame game, Club club) {
         com.rndmodgames.futtoboru.data.League league = Leagues.of(game, club);
-        if (league == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() <= 0) {
+        if (league == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() < POOR_MIN_MATCHES) {
             return false;
         }
         List<Club> table = new LeagueStandingsManager().calculateStandings(league);

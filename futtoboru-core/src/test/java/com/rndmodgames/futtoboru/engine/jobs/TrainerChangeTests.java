@@ -112,6 +112,14 @@ class TrainerChangeTests extends BaseTest {
         }
         ai.setPoints(0);
         assertTrue(TrainerHiring.poorSeason(game, ai), "last in the table");
+        // FIX-ARG68-E: after two rounds the table says nothing: 15 clubs gave notice on the first motion day
+        for (Club c : clubs) {
+            c.setMatchesPlayed(2);
+        }
+        assertFalse(TrainerHiring.poorSeason(game, ai), "last after two matches is not a poor season");
+        for (Club c : clubs) {
+            c.setMatchesPlayed(22);
+        }
         ai.setPoints(60);
         assertFalse(TrainerHiring.poorSeason(game, ai), "top of the table");
     }
@@ -120,13 +128,13 @@ class TrainerChangeTests extends BaseTest {
     void theReviewDismissesOnlyForAReasonAndDrawsTheSameEachTime() {
         Person man = StaffRoles.trainerOf(game, ai);
         skill(man, 20);
-        for (int year = 1889; year < 1910; year++) {
+        for (int year = 1889; year < 1990; year++) {
             assertNull(TrainerHiring.review(game, ai, LocalDateTime.of(year, 5, 1, 9, 0), application.random()),
                     "a first-rate man after an ordinary season keeps his post");
         }
         skill(man, 5);
         int dismissed = 0;
-        for (int year = 1889; year < 1910; year++) {
+        for (int year = 1889; year < 1990; year++) {
             LocalDateTime may = LocalDateTime.of(year, 5, 1, 9, 0);
             String reason = TrainerHiring.review(game, ai, may, application.random());
             assertEquals(reason, TrainerHiring.review(game, ai, may, application.random()), "deterministic");
@@ -135,7 +143,7 @@ class TrainerChangeTests extends BaseTest {
                 dismissed++;
             }
         }
-        assertTrue(dismissed > 0 && dismissed < 21, "a weak man is sometimes let go, not always: " + dismissed);
+        assertTrue(dismissed > 0 && dismissed < 101, "a weak man is sometimes let go, not always: " + dismissed);
     }
 
     @Test

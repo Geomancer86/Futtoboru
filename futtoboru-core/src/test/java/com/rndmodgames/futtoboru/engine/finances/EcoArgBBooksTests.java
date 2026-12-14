@@ -113,6 +113,24 @@ class EcoArgBBooksTests extends BaseTest {
     }
 
     @Test
+    void aFeeWindfallOnAClubInDebtIsDrawnDownOnTheNextFirstDownToItsReserve() {
+        // FIX-ARG68-E: a sale booked after the month's works (a 5M fee on a balance of -527k) is no rule gap: the next
+        // first of the month spends 80% of the gain, never below the reserve
+        Club[] c = new Club[1];
+        EngineTestWorld world = argentine(c);
+        Club ai = c[0];
+        LocalDate day = LocalDate.of(1967, 12, 1);
+        ClubMembership m = new ClubMembership();
+        ai.setMembership(m);
+        ai.setClubBalance(new BigDecimal("-527000"));
+        MemberClubs.works(world.game, ai, m, day, null);
+        ai.setClubBalance(new BigDecimal("4500000"));
+        BigDecimal spent = MemberClubs.works(world.game, ai, m, day.plusMonths(1), null);
+        assertEquals(0, new BigDecimal("4021600.00").compareTo(spent), "80% of the 5,027,000 gain: " + spent);
+        assertEquals(0, new BigDecimal("478400.00").compareTo(ai.getClubBalance()));
+    }
+
+    @Test
     void aPoundClubSpendsNothingOnWorks() {
         EngineTestWorld world = new EngineTestWorld(application, 2);
         Club pounds = world.club(1);
