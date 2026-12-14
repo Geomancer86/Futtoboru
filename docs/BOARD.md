@@ -10,6 +10,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | FIX-SUCC-FAME (D31 vs SUCCESSION_V2.md: the protege has little fame, but a captain card shows his playing fame (96): show managerial fame on succession cards), FIX-ARG65BOOKS (D31 red on develop: Argentina1965BooksTests.theWageBillIsThePacksAndTheSociosAreCounted: a week pay 526524.65 v 653211.54), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-SUCC-FAME`, `ws/FIX-ARG65BOOKS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
