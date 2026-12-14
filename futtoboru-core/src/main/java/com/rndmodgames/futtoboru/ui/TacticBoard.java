@@ -138,28 +138,39 @@ public class TacticBoard extends WidgetGroup {
      * What the board draws: the shape's name, its eleven slots and the squad's fit in each of them. TB-07:
      * {@code phases} the per-slot phase spots (empty: the shape has none).
      */
-    public record Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases, Color shirt) {
+    public record Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases, Color shirt,
+            TacticOverlay overlay) {
         public Model {
+            overlay = overlay == null ? TacticOverlay.NONE : overlay;
             slots = List.copyOf(slots);
             squad = List.copyOf(squad);
             phases = phases == null || phases.size() != slots.size() ? List.of() : List.copyOf(phases);
         }
 
+        public Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases, Color shirt) {
+            this(shape, slots, squad, phases, shirt, null);
+        }
+
         public Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases) {
-            this(shape, slots, squad, phases, null);
+            this(shape, slots, squad, phases, null, null);
         }
 
         public Model(String shape, List<Slot> slots, List<Man> squad) {
-            this(shape, slots, squad, List.of(), null);
+            this(shape, slots, squad, List.of(), null, null);
         }
 
         public Model(String shape, List<Slot> slots) {
-            this(shape, slots, List.of(), List.of(), null);
+            this(shape, slots, List.of(), List.of(), null, null);
         }
 
         /** TB-R2: the same board in a club's shirt colour (the kit data; null: the skin's own disc colour) */
         public Model withShirt(Color shirt) {
-            return new Model(shape, slots, squad, phases, shirt);
+            return new Model(shape, slots, squad, phases, shirt, overlay);
+        }
+
+        /** TACUI-DRAW: the same board with what the chosen steps mean drawn on the pitch */
+        public Model withOverlay(TacticOverlay overlay) {
+            return new Model(shape, slots, squad, phases, shirt, overlay);
         }
 
         /** @return true when the engine has phase spots for this shape */
@@ -598,6 +609,7 @@ public class TacticBoard extends WidgetGroup {
         batch.draw(pitch.get(skin, fit.boxH() * pixelsPerUnit()), getX() + fit.boxX(), getY() + fit.boxY(),
                 fit.boxW(), fit.boxH());
         drawGlows(batch, a);
+        drawOverlay(batch, white, a, fit);
         if (view != View.SHAPE) {
             drawPhase(batch, white, a);
         }
@@ -657,5 +669,82 @@ public class TacticBoard extends WidgetGroup {
                 white.draw(batch, x1 - dot / 4, y1, Math.max(1f, dot / 2), Math.max(0, top - y1));
             }
         }
+    }
+
+    /** TACUI-DRAW: the shapes of what the chosen steps mean; a dark halo under each stroke keeps it legible on any skin */
+    private void drawOverlay(Batch batch, Drawable white, float a, PitchGeometry.Fit fit) {
+        Color halo = UiTheme.color("board.surface");
+        float t = Math.max(1.5f, fit.scale() * 0.35f);
+        for (TacticOverlay.Shape s : model.overlay().shapes()) {
+            Color ink = UiTheme.color(s.ink());
+            switch (s.kind()) {
+            case ZONE -> ring(batch, white, halo, ink, a, fit.x((float) s.x1()), fit.y((float) s.y1()),
+                    (float) s.x2() * fit.scale(), t);
+            case TARGET -> box(batch, white, halo, ink, a, fit.x((float) s.x1()), fit.y((float) s.y1()),
+                    fit.x((float) s.x2()), fit.y((float) s.y2()), t);
+            case PRESS_LINE -> dashes(batch, white, halo, ink, a, fit.pitchX(), fit.y((float) s.y1()),
+                    fit.pitchX() + fit.pitchW(), fit.y((float) s.y1()), t, true);
+            case BACK_LINE -> dashes(batch, white, halo, ink, a, fit.pitchX(), fit.y((float) s.y1()),
+                    fit.pitchX() + fit.pitchW(), fit.y((float) s.y1()), t * 0.7f, false);
+            case LINK -> {
+                Slot from = model.slots().get(s.slot());
+                float x0 = centreX(from), y0 = centreY(from);
+                float x1 = fit.x((float) s.x2()), y1 = fit.y((float) s.y2());
+                dashes(batch, white, halo, ink, a, x0, y0, x1, y1, t * 0.7f, false);
+                square(batch, white, halo, ink, a, x1, y1, t * 2.5f);
+            }
+            }
+        }
+    }
+
+    /** a stroke between two points in board coordinates (y up; the fit's metres are already board-relative) */
+    private void stroke(Batch batch, Drawable white, Color c, float alpha, float x0, float y0, float x1, float y1,
+            float t, boolean dashed) {
+        batch.setColor(c.r, c.g, c.b, alpha);
+        float len = (float) Math.hypot(x1 - x0, y1 - y0);
+        float step = dashed ? t * 4f : t;
+        int n = Math.max(1, (int) (len / step));
+        float dot = dashed ? t * 2.5f : t;
+        for (int k = 0; k < n; k += dashed ? 2 : 1) {
+            float f = (float) k / n;
+            white.draw(batch, getX() + x0 + (x1 - x0) * f - dot / 2, getY() + y0 + (y1 - y0) * f - dot / 2,
+                    dashed ? Math.min(dot * 1.6f, step * 1.5f) : dot, dot);
+        }
+    }
+
+    private void dashes(Batch batch, Drawable white, Color halo, Color ink, float a, float x0, float y0, float x1,
+            float y1, float t, boolean dashed) {
+        stroke(batch, white, halo, a * 0.6f, x0, y0 - 1, x1, y1 - 1, t + 1, dashed);
+        stroke(batch, white, ink, a * 0.95f, x0, y0, x1, y1, t, dashed);
+    }
+
+    private void ring(Batch batch, Drawable white, Color halo, Color ink, float a, float cx, float cy, float r,
+            float t) {
+        for (int pass = 0; pass < 2; pass++) {
+            Color c = pass == 0 ? halo : ink;
+            batch.setColor(c.r, c.g, c.b, a * (pass == 0 ? 0.6f : 0.95f));
+            float d = pass == 0 ? t + 1 : t;
+            int n = Math.max(12, (int) (r * 2));
+            for (int k = 0; k < n; k++) {
+                double ang = Math.PI * 2 * k / n;
+                white.draw(batch, getX() + cx + (float) Math.cos(ang) * r - d / 2,
+                        getY() + cy + (float) Math.sin(ang) * r - d / 2, d, d);
+            }
+        }
+    }
+
+    private void box(Batch batch, Drawable white, Color halo, Color ink, float a, float x0, float y0, float x1,
+            float y1, float t) {
+        dashes(batch, white, halo, ink, a, x0, y0, x1, y0, t, false);
+        dashes(batch, white, halo, ink, a, x0, y1, x1, y1, t, false);
+        dashes(batch, white, halo, ink, a, x0, y0, x0, y1, t, false);
+        dashes(batch, white, halo, ink, a, x1, y0, x1, y1, t, false);
+    }
+
+    private void square(Batch batch, Drawable white, Color halo, Color ink, float a, float x, float y, float size) {
+        batch.setColor(halo.r, halo.g, halo.b, a * 0.6f);
+        white.draw(batch, getX() + x - size / 2 - 1, getY() + y - size / 2 - 1, size + 2, size + 2);
+        batch.setColor(ink.r, ink.g, ink.b, a * 0.95f);
+        white.draw(batch, getX() + x - size / 2, getY() + y - size / 2, size, size);
     }
 }
