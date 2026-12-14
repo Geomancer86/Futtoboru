@@ -47,7 +47,7 @@ class Eco11ContractMoneySaveTests {
 
     private static final String ARGENTINA = "saves/v0.6.2_1893_argentina_may.json.gz";
     private static final LocalDateTime AT = LocalDateTime.of(2000, 1, 1, 0, 0);
-    private static final BigDecimal PESOS = new BigDecimal("11.45");
+    private static final BigDecimal PESOS = new BigDecimal("16.3296"); // 1893 m$n per pound, exchange_rates.json (FX-ARG D82: dated, not the 1899 parity 11.45)
 
     @TempDir
     static Path folder;
