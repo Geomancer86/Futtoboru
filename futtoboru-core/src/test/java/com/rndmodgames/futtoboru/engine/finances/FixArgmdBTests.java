@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.BundleFragments;
 import com.rndmodgames.localization.LanguageModLoader;
 
-/** FIX-ARGMD-B: Argentine text says "entrenador"; rival-trainer letters stay capped; a friendly's gate by visitor and season. */
+/** FIX-ARGMD-B: Argentine text says "coach" (FIX-FH-ARG: the post's own label, never entrenador beside Technical director); rival-trainer letters stay capped; a friendly's gate by visitor and season. */
 class FixArgmdBTests extends BaseTest {
 
     @Test
@@ -46,8 +46,8 @@ class FixArgmdBTests extends BaseTest {
                     "inbox_digest_rivals", "motion_kind_sack_trainer", "trainer_note_title", "msg_injury_text")) {
                 assertFalse(LanguageModLoader.getValue(key).toLowerCase().contains("trainer"), key);
             }
-            assertEquals("Give the entrenador notice", LanguageModLoader.getValue("motion_kind_sack_trainer"));
-            assertEquals("Applicants for the entrenador's post", LanguageModLoader.getValue("training_trainer_applicants"));
+            assertEquals("Give the coach notice", LanguageModLoader.getValue("motion_kind_sack_trainer"));
+            assertEquals("Applicants for the coach's post", LanguageModLoader.getValue("training_trainer_applicants"));
         } finally {
             LanguageModLoader.useRungSource(null);
             LanguageModLoader.useCountry(null);
@@ -63,13 +63,40 @@ class FixArgmdBTests extends BaseTest {
             LanguageModLoader.useRungSource(() -> null); // 1891/1893: a British-run club, the secretary rung
             assertEquals("Give the trainer notice", LanguageModLoader.getValue("motion_kind_sack_trainer"));
             LanguageModLoader.useRungSource(() -> "manager");
-            assertEquals("The entrenador, an entrenador, Entrenadores, trainership, entrenadores', Entrenador's",
+            assertEquals("The coach, a coach, Coaches, trainership, coaches', Coach's",
                     LanguageModLoader.countryWords("The trainer, a trainer, Trainers, trainership, trainers', Trainer's"));
             assertEquals("a man, a train", LanguageModLoader.countryWords("a man, a train"));
         } finally {
             LanguageModLoader.useRungSource(null);
             LanguageModLoader.useCountry(null);
         }
+    }
+
+    /** FIX-FH-ARG: the trainer word of the Argentine 1967 text is the dated Coach label, not the native entrenador */
+    @Test
+    void theArgentineTrainerWordIsTheLadderLabelOfTheCoachPost() {
+        String label = com.rndmodgames.futtoboru.engine.club.ClubPowers.ladder().label("argentina",
+                com.rndmodgames.futtoboru.data.Profession.COACH, java.time.LocalDate.of(1967, 3, 5));
+        try {
+            LanguageModLoader.useCountry("argentina");
+            LanguageModLoader.useRungSource(() -> "manager");
+            assertEquals(label.toLowerCase(), LanguageModLoader.countryWords("trainer"));
+            assertFalse(LanguageModLoader.getValue("msg_injury_text").toLowerCase().contains("entrenador"));
+        } finally {
+            LanguageModLoader.useRungSource(null);
+            LanguageModLoader.useCountry(null);
+        }
+    }
+
+    /** FIX-FH-ARG: an away club with no share of the gate and no guarantee gets a why line, anyone else none */
+    @Test
+    void anAwayTakeOfNothingSaysWhy() {
+        java.math.BigDecimal z = java.math.BigDecimal.ZERO;
+        java.math.BigDecimal ten = java.math.BigDecimal.TEN;
+        assertEquals("pmg_take_none_why", GateFacts.awayNothingWhyKey(new GateFacts.Facts(ten, z, z, z, 0.5), false));
+        assertEquals(null, GateFacts.awayNothingWhyKey(new GateFacts.Facts(ten, z, z, z, 0.5), true));
+        assertEquals(null, GateFacts.awayNothingWhyKey(new GateFacts.Facts(ten, z, ten, ten, 0.5), false));
+        assertTrue(LanguageModLoader.hasValue("pmg_take_none_why"));
     }
 
     @Test

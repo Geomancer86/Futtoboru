@@ -279,6 +279,11 @@ class FirstHourArgPart1ReviewDumpTest {
         // 9. day by day to the first League match hub
         begin("9 continue to the first match");
         note("career opens on " + game.getGameDate() + ", Racing matches played " + playedCount(game));
+        for (var pm : game.getCurrentClub().getPlayedMatches()) {
+            note("  played: " + pm.getMatchDateTime() + " " + pm.getCompetitionId() + " " + pm.getHomeClubId() + " "
+                    + pm.getHomeGoals() + "-" + pm.getAwayGoals() + " " + pm.getAwayClubId() + " friendly="
+                    + com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.isFriendly(pm));
+        }
         onGdx(() -> {
             screen.menuManager.openMenuEntry(GameScreenId.HOME);
             return null;

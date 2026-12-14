@@ -75,6 +75,17 @@ public final class GateFacts {
         return new Facts(gross, levy, share, take, fill);
     }
 
+    /**
+     * FIX-FH-ARG: the bundle key of the line that says why an away club's take is nothing, or null: the visitors got no
+     * share of the gate (the era's data, {@code gate_shares.json}, gives them none) and no friendly guarantee came in
+     */
+    public static String awayNothingWhyKey(Facts facts, boolean home) {
+        if (facts == null || home || facts.take().signum() != 0 || facts.visitorsShare().signum() != 0) {
+            return null;
+        }
+        return "pmg_take_none_why";
+    }
+
     /** the fill as "A full house, 97% (5 stars)", empty when the ground's size is unknown */
     public static String fillText(Facts facts) {
         if (facts == null || facts.fill() < 0) {

@@ -1738,6 +1738,10 @@ public class MatchResultScreenTable extends VisTable {
         facts.add(CompetitionUi.dim(LanguageModLoader.getValue(home ? "pmg_gate_label" : "pmg_take_label"))).left()
                 .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         facts.add(money).left().padTop(UiTheme.space("xxs")).row();
+        String noTake = com.rndmodgames.futtoboru.engine.finances.GateFacts.awayNothingWhyKey(gate, home);
+        if (noTake != null) { // FIX-FH-ARG: a bare 0.00 says why
+            addFact(facts, "", LanguageModLoader.getValue(noTake));
+        }
         String fill = com.rndmodgames.futtoboru.engine.finances.GateFacts.fillText(gate);
         if (!fill.isEmpty()) {
             WrapLabel fillLabel = new WrapLabel(fill);
