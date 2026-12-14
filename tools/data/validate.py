@@ -5846,7 +5846,7 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("version", "confidence", "notes", "book", "traits", "roles", "marker"):
+        if k not in ("version", "confidence", "notes", "book", "traits", "roles", "marker", "reshape"):
             rep.error(where, f"unknown field `{k}`")
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
@@ -5868,6 +5868,15 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
                 sid, step = (st or {}).get("setting"), (st or {}).get("step")
                 if steps and (sid not in steps or step not in steps[sid]):
                     rep.error(f"{bw}.{side}.steps[{i}]", f"`{sid}:{step}` is not a step of tactics/options.json")
+        part = book.get("shortHanded")  # TAC66AI-09: no minute (the MAN_HURT situation)
+        if part is not None:
+            if not isinstance(part, dict) or "from" in part:
+                rep.error(f"{bw}.shortHanded", "must be an object of `steps` with no `from` minute")
+            else:
+                for i, st in enumerate(part.get("steps") or []):
+                    sid, step = (st or {}).get("setting"), (st or {}).get("step")
+                    if steps and (sid not in steps or step not in steps[sid]):
+                        rep.error(f"{bw}.shortHanded.steps[{i}]", f"`{sid}:{step}` is not a step of tactics/options.json")
     if "book" in data:
         check_book(data["book"], f"{where}.book")
     traits = data.get("traits")
@@ -5899,6 +5908,25 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
         rw = f"{where}.roles[{i}]"
         if not isinstance(r, dict) or not isinstance(r.get("role"), str) or not r.get("skills")                 or not isinstance(r.get("min"), (int, float)):
             rep.error(rw, "a role rule needs `role`, `skills` and a number `min`")
+            continue
+        if "traits" in r and (not isinstance(r["traits"], list) or any(t not in traits for t in r["traits"])):
+            rep.error(rw, "`traits` must list manager traits of `traits`")
+        if "offTraitMin" in r and (not isinstance(r["offTraitMin"], (int, float)) or r["offTraitMin"] < r["min"]):
+            rep.error(rw, "`offTraitMin` must be a number at least `min`")
+    rs = data.get("reshape")  # TAC66AI-02
+    if rs is not None:
+        if not isinstance(rs, dict):
+            rep.error(f"{where}.reshape", "expected an object")
+        else:
+            for k in ("strengthScale", "strength", "away", "form", "threshold", "span", "maxCost"):
+                if not isinstance(rs.get(k), (int, float)):
+                    rep.error(f"{where}.reshape", f"`{k}` must be a number")
+            for k in ("strengthScale", "span"):
+                if isinstance(rs.get(k), (int, float)) and rs[k] <= 0:
+                    rep.error(f"{where}.reshape", f"`{k}` must be above 0")
+            tb = rs.get("traitBias", {})
+            if not isinstance(tb, dict) or any(t not in traits or not isinstance(v, (int, float)) for t, v in tb.items()):
+                rep.error(f"{where}.reshape", "`traitBias` maps manager traits of `traits` to numbers")
     marker = data.get("marker")
     if not isinstance(marker, dict) or not isinstance(marker.get("clearMargin"), (int, float)):
         rep.error(where, "`marker.clearMargin` must be a number")
