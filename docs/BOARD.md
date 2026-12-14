@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-R88B (R88B-01 league gates book 2-4d a head v 5d asked, similar crowds 2-3x apart; 02 away matches show Match Revenue; 03 Finances gate wording contradicts the season rules; 04 insolvent club with no wage budget or committee letter), FIX-ARGM-07 (lowest Argentine member clubs pay wages over dues+gates; plus FixArgRev07bTests.anUnsectionedLeagueKeepsItsOneTable red (Primera B 1967 Group A zone); 1968-82 staging has ~60 short/long name pairs), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-R88B`, `ws/FIX-ARGM-07`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ARGM-07 (lowest Argentine member clubs pay wages over dues+gates; plus FixArgRev07bTests.anUnsectionedLeagueKeepsItsOneTable red (Primera B 1967 Group A zone); 1968-82 staging has ~60 short/long name pairs), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ARGM-07`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
