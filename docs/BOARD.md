@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| AI-TAC66-ID (FUT-07 card 31: over the 300-match AI dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60; tagged long, run on TOSHIBA), FIX-ARG65BOOKS (D31 red on develop: Argentina1965BooksTests.theWageBillIsThePacksAndTheSociosAreCounted: a week pay 526524.65 v 653211.54), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-TAC66-ID`, `ws/FIX-ARG65BOOKS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| VIEW-SEEN (FUT-07 B3 code leftover taken by WS under D96: headless frames of a 1965 match at kick-off, minute 50, a goal and minute 85, to a picture page; the 8 Dec viewer faults shown fixed or carded), AI-TAC66-ID (FUT-07 card 31: over the 300-match AI dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60; tagged long, run on TOSHIBA), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/VIEW-SEEN`, `ws/AI-TAC66-ID`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
