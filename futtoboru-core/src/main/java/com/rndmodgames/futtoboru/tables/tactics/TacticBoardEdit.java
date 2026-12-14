@@ -124,8 +124,18 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
         }
         String readOnly = !managed ? LanguageModLoader.getValue("tac_board_readonly_committee")
                 : !sameShape() ? LanguageModLoader.getValue("tac_board_readonly_shape") : null;
-        return new TacticBoardPanel.Content(TacticBoardModel.of(tactic.get(), s, club, day()), rows, readOnly == null,
-                readOnly);
+        TacticBoard.Model model = TacticBoardModel.of(tactic.get(), s, club, day());
+        return new TacticBoardPanel.Content(model.withOverlay(overlayOf(tactic.get(), model)), rows,
+                readOnly == null, readOnly);
+    }
+
+    /** TACUI-DRAW: what the steps the era offers mean on the pitch (nothing for a step it does not offer) */
+    private com.rndmodgames.futtoboru.ui.TacticOverlay overlayOf(Tactic t, TacticBoard.Model model) {
+        return com.rndmodgames.futtoboru.ui.TacticOverlay.of(t,
+                com.rndmodgames.futtoboru.engine.tactics.TacticSteps.offered(
+                        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault(), season(), country(),
+                        com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(save)),
+                model.slots());
     }
 
     // ------------------------------------------------------------------------------------------- the inspector

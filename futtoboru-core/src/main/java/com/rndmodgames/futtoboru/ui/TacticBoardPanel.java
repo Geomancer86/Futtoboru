@@ -159,6 +159,7 @@ public class TacticBoardPanel extends VisTable {
     private final DragAndDrop dnd = new DragAndDrop();
     private Content content;
     public static final String SKINS = "tactic-skins", SKIN = "tactic-skin-", SKIN_LABEL = "tactic-skin-label";
+    public static final String OVERLAY_LEGEND = "tactic-overlay-legend";
     private TacticBoard board;
     private final List<SquadRow> rows = new ArrayList<>();
     private VisScrollPane squadPane;
@@ -310,6 +311,10 @@ public class TacticBoardPanel extends VisTable {
         add(phaseRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-07
         board.setView(view);
         add(skinRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-11
+        if (!content.model().overlay().isEmpty()) { // TACUI-DRAW: a line naming what the board draws
+            add(wrap(overlayLegend(content.model().overlay()), "text.muted", OVERLAY_LEGEND)).left().colspan(3).growX()
+                    .minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
 
         VisTable foot = new VisTable(true);
         status = new WrapLabel(statusText);
@@ -333,6 +338,15 @@ public class TacticBoardPanel extends VisTable {
         }
         clampCursor();
         showMarks();
+    }
+
+    /** TACUI-DRAW: "Drawn on the pitch: ..." naming each thing the board shows for the steps chosen */
+    static String overlayLegend(TacticOverlay overlay) {
+        List<String> words = new java.util.ArrayList<>();
+        for (String key : overlay.legend()) {
+            words.add(LanguageModLoader.getValue(key));
+        }
+        return LanguageModLoader.format("tb_ov_legend", String.join("; ", words));
     }
 
     /** TB-11: the look of the board: one toggle per skin of the data; the pick is kept in the preferences */
