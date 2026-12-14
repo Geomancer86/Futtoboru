@@ -501,6 +501,15 @@ public final class SeasonCalendar {
      * window are added; when even those run out, Saturdays after the closing.
      */
     public List<LocalDateTime> leagueMatchDays(int count, LocalDate notBefore) {
+        return leagueMatchDays(count, notBefore, null);
+    }
+
+    /**
+     * As {@link #leagueMatchDays(int, LocalDate)}, the rounds spread over the days up to {@code closeBy} when that
+     * is earlier than the calendar's closing day (a league format with its own sourced last day, 1967 Primera B: 5
+     * August); null: the calendar's closing day.
+     */
+    public List<LocalDateTime> leagueMatchDays(int count, LocalDate notBefore, LocalDate closeBy) {
         DayOfWeek matchDay = rules.leagueOpens.matchWeekday != null ? rules.leagueOpens.matchWeekday
                 : rules.leagueOpens.weekday;
         LocalDate from = leagueOpening();
@@ -508,6 +517,9 @@ public final class SeasonCalendar {
             from = notBefore.with(TemporalAdjusters.nextOrSame(matchDay));
         }
         LocalDate to = leagueClosing();
+        if (closeBy != null && closeBy.isBefore(to) && closeBy.isAfter(from)) {
+            to = closeBy;
+        }
         Set<LocalDate> blocked = leagueBlockedDates();
 
         List<LocalDate> candidates = new ArrayList<>();

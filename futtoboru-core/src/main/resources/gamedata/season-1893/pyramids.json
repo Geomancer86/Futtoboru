@@ -210,16 +210,14 @@
             ],
             "lowerPlaces": [
               1,
-              2,
-              3,
-              4
+              2
             ],
             "count": 6,
             "sources": [
               "https://www.rsssf.org/tablesa/arg67.html"
             ],
             "confidence": "medium",
-            "notes": "FIX-NAC67-E (RB3-ARG67R, RB3-ARG66B): the Reclasificatorio of 1967: the 9th to 11th of each Metropolitano zone (`upperPlaces`, read in each zone) and the first four of Primera B (`lowerPlaces`) play one table home and away; its first six (`count`) play the Primera next year, the other four Primera B. Primera B 1967 was two zones whose first two went (Tigre, Los Andes; Defensores de Belgrano, Almagro); the game's Primera B is one table, so its first four (placeholder, D30). Which clubs: the game's own tables and the stage's own results (D17)."
+            "notes": "FIX-NAC67-E (RB3-ARG67R, RB3-ARG66B): the Reclasificatorio of 1967: the 9th to 11th of each Metropolitano zone (`upperPlaces`, read in each zone) and the first two of each Primera B zone (`lowerPlaces`, read in each zone like the upper level's: Tigre, Los Andes; Defensores de Belgrano, Almagro) play one table home and away; its first six (`count`) play the Primera next year, the other four Primera B. FIX-NAC67-H: the game's Primera B 1967 is those two zones too (the competition's dated stages block), ending 5 August. Which clubs: the game's own tables and the stage's own results (D17)."
           }
         ],
         "sources": [
@@ -227,7 +225,7 @@
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
         ],
         "confidence": "medium",
-        "notes": "FIX-NAC67-E (D85, D80): after the 1967 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg67, staged league_table_1967_argentina-reclasificacion: Union and Deportivo Espanol down, Tigre and Los Andes up; Newell's, Atlanta, Chacarita and Argentinos stayed). The stage is played in the game (ReclassificationStage) once both final tables are in; its days are the competition's dated stages block (NAC67-20: opens/closes as sourced), held back while the game's Primera B (one table to December) is still playing (placeholder, D30)."
+        "notes": "FIX-NAC67-E (D85, D80): after the 1967 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg67, staged league_table_1967_argentina-reclasificacion: Union and Deportivo Espanol down, Tigre and Los Andes up; Newell's, Atlanta, Chacarita and Argentinos stayed). The stage is played in the game (ReclassificationStage) once both final tables are in (FIX-NAC67-H: Primera B 1967 ends in its two zones on 5 August, 1968 in one table on 14 July, both as sourced); its days are the competition's dated stages block (NAC67-20: opens/closes as sourced)."
       },
       {
         "from": "1968",
@@ -263,7 +261,7 @@
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)"
         ],
         "confidence": "medium",
-        "notes": "FIX-NAC67-E (D85, D80): after the 1968 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg68, staged league_table_1968_argentina-reclasificatorio: Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). The stage is played in the game (ReclassificationStage) once both final tables are in; its days are the competition's dated stages block (NAC67-20: opens/closes as sourced), held back while the game's Primera B (one table to December) is still playing (placeholder, D30)."
+        "notes": "FIX-NAC67-E (D85, D80): after the 1968 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg68, staged league_table_1968_argentina-reclasificatorio: Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). The stage is played in the game (ReclassificationStage) once both final tables are in; its days are the competition's dated stages block (NAC67-20: opens/closes as sourced; FIX-NAC67-H: Primera B 1968 is one table of one round robin ending 14 July, as sourced)."
       },
       {
         "from": "1969",

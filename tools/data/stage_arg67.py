@@ -129,8 +129,27 @@ def _csv_ids(staging: Path, pattern: str) -> list:
     return out
 
 
-def edition(eid: str, comp: str, name: str, ids: list, sources: list, notes: str) -> dict:
-    return {"id": eid, "competition": comp, "name": name, "participants": ids, "sources": sources, "notes": notes}
+def edition(eid: str, comp: str, name: str, ids: list, sources: list, notes: str, extra: dict = None) -> dict:
+    out = {"id": eid, "competition": comp, "name": name, "participants": ids, "sources": sources, "notes": notes}
+    out.update(extra or {})
+    return out
+
+
+def b_zones(staging: Path) -> dict:
+    """FIX-NAC67-H: Primera B 1967's two sourced zones (RSSSF arg2-67 via RB3-ARG66B) as the edition's `sections`, and the
+    title play-off between the zone winners (Defensores de Belgrano 2-0 Tigre, 29 July): LeagueSections plays them."""
+    a = _csv_ids(staging, "league_table_1967_argentina-b-group-a_*.csv")
+    z = _csv_ids(staging, "league_table_1967_argentina-b-group-b_*.csv")
+    return {"sections": [
+        {"id": "group-a", "name": "Group A", "clubs": a,
+         "notes": f"FIX-NAC67-H (RB3-ARG66B): the {len(a)} clubs of zone A, in the printed final order (RSSSF arg2-67)."},
+        {"id": "group-b", "name": "Group B", "clubs": z,
+         "notes": f"FIX-NAC67-H: the {len(z)} clubs of zone B, in the printed final order."}],
+        "sectionOutcome": {"champion": "play-off", "confidence": "medium",
+                           "sources": ["https://www.rsssf.org/tablesa/arg2-67.html"],
+                           "notes": "FIX-NAC67-H: the zone winners met in one play-off for the title (Defensores de Belgrano 2-0 Tigre, "
+                                    "29 July 1967, at Platense, RSSSF arg2-67). The game's play-off is at the first zone winner's ground "
+                                    "on its own days (placeholder, D30)."}}
 
 
 def build(staging: Path = STAGING, write: bool = True) -> dict:
@@ -143,6 +162,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     b = _csv_ids(staging, "league_table_1967_argentina-b-group-[ab]_*.csv")
     c = _csv_ids(staging, "participants_1967_argentina-c_*.csv")
     d = _csv_ids(staging, "participants_1967_argentina-d_*.csv")
+    zones = b_zones(staging)
     doc["editions"] += [
         edition("argentine-primera-division-1967", "argentine-primera-division", "1967 Argentine Primera Division (Asociación del Fútbol Argentino)",
                 metro, [RSSSF, "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"],
@@ -150,7 +170,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                 "(3 Mar to 6 Aug, Estudiantes 3-0 Racing) and the Nacional (8 Sep to 17 Dec, Independiente)."),
         edition("argentine-primera-b-1967", "argentine-primera-b", "1967 Argentine Primera B (Asociación del Fútbol Argentino)",
                 b, ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1967_(Argentina)"],
-                "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre."),
+                "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre.", zones),
         edition("argentine-primera-c-1967", "argentine-primera-c", "1967 Argentine Primera C (Asociación del Fútbol Argentino)",
                 c, ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1967_(Argentina)"],
                 "ARG67-08 (RB3-ARG67CD): the 17 clubs of the participants list; Liniers promoted."),
