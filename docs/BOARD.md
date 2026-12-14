@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ECO-ARG-MEANS (Argentina 1965/1967 clubs open with wage bills 2-4x their means (Boca 653k/week v 351k): committees refuse every new wage, the player and AI cannot sign anyone), REV-ARG68-BA (ARG68-10: a Buenos Aires club from the Metropolitano 1967 end through the 1968 Metropolitano start and Primera B; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ECO-ARG-MEANS`, `ws/REV-ARG68-BA`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| PACK-ARG68 (ARG68-13: 1968 Metropolitano with its sourced zones A/B (staging league_table_1968_*_RB3-ARG67R.csv) + Nacional 1968 as data, not one generated 22-club table), ECO-ARG-MEANS (Argentina 1965/1967 clubs open with wage bills 2-4x their means (Boca 653k/week v 351k): committees refuse every new wage, the player and AI cannot sign anyone), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/PACK-ARG68`, `ws/ECO-ARG-MEANS`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -173,7 +173,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | SHEET-SEASON | player club v AI self over a full season (Kilmarnock 1965 18th v 4.6th, Racing 1967 20th with the 2nd-best XI) not reproduced in 14-round mini-leagues; measure on Jenkins/TOSHIBA (season run, not in lanes) after SHEET-ECS (identity tactic + trainer week) | M, Jenkins |
 | NAC67-34 | 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
 | ARG68-04r | no Liga Jujeña (or other missing provincial leagues) in data: Jujuy idle Jan-May | research B3 |
-| ARG68-10 | 1968 Metropolitano + Primera B start from a Buenos Aires club (seam) | REV-ARG68-BA |
+| ARG68-11/12/14..18 | El Gráfico prints a cleared 0-0 Primera table after the Metropolitano; no 1968 LEAGUE_WELCOME (format/dates/first fixture) + 1968 aims incl. Reclasificatorio survival; Reclasificatorio result letters say "Cup Match"; Primera B LEAGUE_COMPLETE merges two zones; friendly v the club met 3 days earlier in the league; ~100 AI trainer changes a month; July notes say "Pre-season" plan | FIX-ARG68-C (WS next) |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 | NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
