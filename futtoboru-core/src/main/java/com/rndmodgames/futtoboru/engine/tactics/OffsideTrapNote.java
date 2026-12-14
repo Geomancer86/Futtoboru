@@ -47,7 +47,7 @@ public final class OffsideTrapNote {
             return new Note(true, label, LanguageModLoader.format("tac_trap_why_four", law));
         }
         boolean sweeper = shape.slots().contains(Position.SWEEPER);
-        String extra = LanguageModLoader.getValue(sweeper ? "tac_trap_no_four_sweeper" : "tac_trap_no_four_plain");
+        String extra = sweeper ? LanguageModLoader.getValue("tac_trap_no_four_sweeper") : ""; // an empty value reads as a missing key
         return new Note(false, label, LanguageModLoader.format("tac_trap_no_four", shape.label(),
                 String.valueOf(shape.count(Position.Line.BACK)), extra));
     }
