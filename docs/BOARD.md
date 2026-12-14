@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ENG65MC (star asks 0.65x his wage after the MIN_ASK_SCALE shrink; verify Lincoln Jan drift and the AI Jan approval count; European ties price below league; rich AI clubs (Burnley, Spurs, Forest, Celtic) double their balance: do AI ground works and transfer buying fire for them?), FIX-POL88 (POL88-01 lower/regions blocs empty in 1888; 02 "The The Football Association" in ~65 keys; 03 broadcaster question in 1888; 04 sponsors/government/union stakeholders undated; 05 era wording of needs; 06 "Your list" capital; 07 FA Council meeting sends no letter in Historical mode), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ENG65MC`, `ws/FIX-POL88`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-ENG65MC (star asks 0.65x his wage after the MIN_ASK_SCALE shrink; verify Lincoln Jan drift and the AI Jan approval count; European ties price below league; rich AI clubs (Burnley, Spurs, Forest, Celtic) double their balance: do AI ground works and transfer buying fire for them?), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-ENG65MC`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
