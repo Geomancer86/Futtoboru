@@ -85,6 +85,23 @@ class OfficeHoldersTests {
                 OfficeHolders.holderOf(g, d, b, president(d), LocalDate.of(1964, 6, 1), rng).termEnd());
     }
 
+    /** POL-BAR (D89): a real (sourced) holder is never tempted; a temptation reaches only generated holders. */
+    @Test
+    void aRealHolderIsNeverTempted() {
+        LivingHistoryData d = LivingHistoryData.parse(List.of(BODY), null);
+        Body b = d.body("t");
+        SaveGame g = game();
+        OfficeHolders.Holder real = OfficeHolders.holderOf(g, d, b, president(d), LocalDate.of(1961, 3, 1),
+                RandomSource.seeded(3));
+        assertFalse(real.generated());
+        for (int seed = 1; seed <= 20; seed++) {
+            for (LocalDate day = LocalDate.of(1961, 1, 1); day.isBefore(LocalDate.of(1961, 12, 1)); day = day.plusMonths(1)) {
+                assertTrue(Exposure.daily(g, d, b, president(d), false, day, RandomSource.seeded(seed), null).isEmpty(),
+                        "a sourced holder is never offered a favour");
+            }
+        }
+    }
+
     @Test
     void anOlderSaveStringMigratesToAPerson() {
         LivingHistoryData d = LivingHistoryData.parse(List.of(BODY), null);
