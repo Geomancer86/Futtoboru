@@ -58,6 +58,7 @@ public class Message implements Serializable {
     private String craftNote;        // CAREER-04a: what the secretary learned of it: null not yet, "done", or "await:<practice>"
     private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
     private String answeredChoice;  // POL-26: the reply button the secretary pressed (its words), null when none recorded
+    private String heldBack;  // WK-02: why it is held out of the asking queue ("kind" or "cap"), null: it asks / not held
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
     private List<String> textLinks;  // LINK-ALL-01: spans of the body the builder marked as names, "start:end:kind:id" (LetterTokens); null = plain text
     private List<String> mentions;  // POL-25: the men and clubs the letter names, as "P:<id>" / "C:<id>" / "N:<id>" (see Mentions); null = none
@@ -360,6 +361,14 @@ public class Message implements Serializable {
 
     public void setIsPushing(Boolean isPushing) {
         this.isPushing = isPushing;
+    }
+
+    public String getHeldBack() {
+        return heldBack;
+    }
+
+    public void setHeldBack(String heldBack) {
+        this.heldBack = heldBack;
     }
 
     public Long getFoldedInto() {

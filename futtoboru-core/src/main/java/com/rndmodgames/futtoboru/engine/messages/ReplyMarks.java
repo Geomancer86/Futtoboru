@@ -44,6 +44,11 @@ public final class ReplyMarks {
 
     /** True when {@code m} is marked, not deleted, not lapsed and not answered. */
     public static boolean awaiting(SaveGame game, Message m, LocalDate today) {
+        return m != null && m.getHeldBack() == null && wouldAsk(game, m, today); // WK-02: held ones sit in Also this week
+    }
+
+    /** WK-02: {@link #awaiting} without the hold: the letter asks by its own state (marked, open, not lapsed). */
+    public static boolean wouldAsk(SaveGame game, Message m, LocalDate today) {
         return m != null && Boolean.TRUE.equals(m.getNeedsReply()) && !Boolean.TRUE.equals(m.getIsDeleted())
                 && !lapsed(m, today) && !quietUntilLapse(game, m, today) && !answered(game, m);
     }
