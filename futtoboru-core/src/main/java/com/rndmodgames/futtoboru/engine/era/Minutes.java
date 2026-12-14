@@ -262,7 +262,10 @@ public final class Minutes {
         m.setMessageType(MSG_MINUTES);
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format(titleKey(Bodies.nameOf(body, date)), Bodies.nameOf(body, date)));
+        // FIX-RED-1214: "Minutes of the The Football Association meeting": the article is the title's own
+        String name = Bodies.nameOf(body, date);
+        String shown = name.startsWith("The ") ? name.substring(4) : name;
+        m.setTitle(LanguageModLoader.format(titleKey(name), shown));
         m.setPlainTextMessage(text);
         m.setMessageTime(date.atStartOfDay());
         m.setActionData(body.id() + "|" + date);

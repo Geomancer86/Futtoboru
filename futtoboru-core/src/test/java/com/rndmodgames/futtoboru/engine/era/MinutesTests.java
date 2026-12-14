@@ -89,7 +89,7 @@ class MinutesTests {
         assertEquals(2, sent.size(), "the minutes and the editorial");
         Message minutes = sent.get(0);
         assertEquals(Minutes.MSG_MINUTES, minutes.getMessageType());
-        assertTrue(minutes.getTitle().contains("Minutes of the FA meeting"), minutes.getTitle());
+        assertTrue(minutes.getTitle().contains("Minutes of the Football Association meeting"), minutes.getTitle());
         String text = minutes.getPlainTextMessage();
         assertTrue(text.contains("Carried: 3 for, 1 against"), text);
         assertTrue(text.contains("1889"), "the date the law takes effect: " + text);

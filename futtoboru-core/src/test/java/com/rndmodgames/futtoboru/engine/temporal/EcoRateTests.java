@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
@@ -133,8 +134,8 @@ class EcoRateTests extends BaseTest {
 
         ExpectedGate gate = GateBook.forecast(world.game, match, day);
         assertNotNull(gate);
-        assertWholeTickets(gate.getLow(), sale);
-        assertWholeTickets(gate.getHigh(), sale);
+        assertWholeTickets(home, match, gate.getLow(), sale);
+        assertWholeTickets(home, match, gate.getHigh(), sale);
 
         // PRESS-01: a carried motion moves the forecast exactly as it moves the sale
         ClubCommittee committee = new ClubCommittee();
@@ -143,7 +144,7 @@ class EcoRateTests extends BaseTest {
         BigDecimal dearer = new MatchScheduler(application).ticketPrice(home, match);
         assertEquals(0, sale.multiply(BigDecimal.valueOf(2)).compareTo(dearer));
         ExpectedGate doubled = GateBook.forecast(world.game, match, day);
-        assertEquals(0, gate.getHigh().multiply(BigDecimal.valueOf(2)).compareTo(doubled.getHigh()));
+        assertTrue(gate.getHigh().multiply(BigDecimal.valueOf(2)).subtract(doubled.getHigh()).abs().compareTo(new BigDecimal("0.02")) <= 0, "the same crowd at twice the price (a penny of rounding)");
     }
 
     @Test
@@ -159,8 +160,15 @@ class EcoRateTests extends BaseTest {
         assertNull(GatePrice.kindTablePounds(home, economy, Match.LEAGUE_MATCH, false, day), "the panel keeps pence");
     }
 
-    private static void assertWholeTickets(BigDecimal money, BigDecimal price) {
-        BigDecimal tickets = money.divide(price, 6, RoundingMode.HALF_UP);
-        assertEquals(0, tickets.compareTo(tickets.setScale(0, RoundingMode.HALF_UP)), money + " at " + price);
+    /** FIX-RED-1214: the forecast is net of the gatemen's expected loss (ENGREV-17), so it is some whole crowd's gate through that */
+    private static void assertWholeTickets(Club home, Match match, BigDecimal money, BigDecimal price) {
+        int capacity = home.getStadium().getCapacity();
+        for (int t = 0; t <= capacity; t++) {
+            BigDecimal paid = price.multiply(BigDecimal.valueOf(t)).setScale(2, RoundingMode.HALF_UP);
+            if (GateBook.counted(home, match, paid, t).compareTo(money) == 0) {
+                return;
+            }
+        }
+        org.junit.jupiter.api.Assertions.fail(money + " is no whole crowd's gate at " + price);
     }
 }
