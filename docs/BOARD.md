@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-GATE88-B (D31 from CAL-GATE88: carry each club fitted crowd past 1888-89 so 1889-90 has no ~2x cliff), FIX-RED-1214 (D31, red on develop: RetainedTermsTests 4 failures (ask bands after FIX-ENG65MB/MC/C) and SeasonPackLoadTests.aNewCareerIsTheSameWithALaterSeasonPack (newer competitions such as argentine-reclasificatorio not stripped)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-GATE88-B`, `ws/FIX-RED-1214`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| WK-04 (FUT-07 card 30: a season-end card for the manager era: aims against outcome, money, three men of the year, the board verdict with its why), CAL-GATE88-B (D31 from CAL-GATE88: carry each club fitted crowd past 1888-89 so 1889-90 has no ~2x cliff), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/WK-04`, `ws/CAL-GATE88-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -183,7 +183,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
 | CAL-INSTANT-ARG | FUT-07 #29 lane A (Opus): The instant engine on generated Argentine squads against the 2.0-2.6 goals band (a smoke hint read 3.6). | WS next |
-| WK-04 | FUT-07 #30 lane B (Sonnet): A season-end card for the manager era: aims against outcome, money, three men of the year, the board's verdict with its why. | WS next |
 | AI-TAC66-ID | FUT-07 #31 lane A (Sonnet): Over the existing 300-match dump, each of the 7 sourced identity rows plays its own book and holds its shape at minute 60. Tagged long, run on TOSHIBA. | WS next |
 | POL-13 | FUT-07 #32 lane B (Sonnet): Saving is one key from any game screen, with a short confirmation line. Uses the existing save path; the save format is not touched. | WS next |
 | PAR-RESCUE | FUT-07 #33 lane A (Sonnet): The player's club in debt over its means gets the two tools the AI has, as letter choices with a cost: a members' appeal (costs member trust) and asking the men to take less (costs morale; a man may refuse). Same numbers and one code path for both sides; the letters sit under WK-02's six-ask cap. | WS next |
