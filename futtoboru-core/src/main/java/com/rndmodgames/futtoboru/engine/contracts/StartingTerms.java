@@ -488,8 +488,17 @@ public final class StartingTerms {
         }
         int season = ContractCalendar.seasonOf(g.getGameDate().toLocalDate());
         for (Club club : g.getAllClubs()) {
-            if (club != null && packBill(club)) {
-                continue; // START65-09: the squad's own wage bill stands (fitToBill), the pack is its source
+            if (club != null && club.getPlayerContracts() != null && packBill(club)) {
+                // START65-09: the squad's own wage bill stands (fitToBill), the pack is its source. FIX-ENG65MEANS (D31): but
+                // a bill is a division's anchored figure, and a club whose sourced home crowd (ENG65C-04) prices its
+                // means below it (Kilmarnock 1119 on 840) opens within the means every wage vote reads: cut down only
+                // (only a club whose sourced home crowd sets its means; any other pack bill is the pack's own and stands)
+                java.time.LocalDate today = g.getGameDate().toLocalDate();
+                BigDecimal engaging = club.getLeagueCrowdAverage() == null ? null : engagingMeans(g, club, season, today);
+                if (engaging != null && engaging.signum() > 0) {
+                    cutToMeans(club, engaging);
+                }
+                continue;
             }
             BigDecimal means = club != null && club.getPlayerContracts() != null ? meansOf(g, club, season) : null;
             if (means != null) {
