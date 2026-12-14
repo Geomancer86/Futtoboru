@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-DRIFT (ECS goals: 1965-67 low 1.6-1.8 v 2.0-2.6, 1888 high 4.97 v 4.45; cup ties level after extra time), REV-NAC67-C (NAC67-15: the 1967 Nacional from the inside with a qualifying club, then the Reclasificatorio), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-DRIFT`, `ws/REV-NAC67-C`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| CAL-DRAWS (ECS England 1965 First Division draws 28-32% v real 22%; Fourth Division home wins low; cup ties level after extra time), REV-NAC67-C (NAC67-15: the 1967 Nacional from the inside with a qualifying club, then the Reclasificatorio), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-DRAWS`, `ws/REV-NAC67-C`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
