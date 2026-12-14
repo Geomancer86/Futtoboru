@@ -269,8 +269,7 @@ Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (
 | BOOK3PRO + WORKSTATION | Engine (ECS) and viewer | **6 Dec (producer): B3 fleshes out the ECS engine and graphics.** B3 owns `match/ecs/view/**` and new ECS work. WS keeps only what its open 1965 lanes touch: `match/ecs/body/Shape*`, `SubstitutionSystem`, `brains.json` anchors, `MatchWatchView`/`WatchMenTable` (TAC65-02/05/06/08/09/10); ask in the log before editing those until those lanes merge. |
 
 ## Blocked
-- **FIX-FAMOUS-SCO** (since 13 Dec 23:44): fix uncommitted in worktree agent-ad922a6b162497c57 (its commit was denied by a permission check); `jenkins/data` red on famous[scotland]. D92: stays as is until BOOK3PRO returns; nobody recreates, re-commits or reverts it.
-- **Defender java.exe exclusion**: needs the producer (admin PowerShell); gates D94 night lane 3.
 | Item | Blocker |
 |---|---|
-| (none) | E-06 done (ECS default, D53); season 2 ships as the 1889-90 start pack |
+| FIX-FAMOUS-SCO | Since 13 Dec 23:44: fix uncommitted in worktree agent-ad922a6b162497c57 (commit denied by a permission check); `jenkins/data` red on famous[scotland]. D92: stays until BOOK3PRO returns; nobody recreates, re-commits or reverts it. |
+| Defender java.exe exclusion | Needs the producer (admin PowerShell); gates the D94 third night lane. |
