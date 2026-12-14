@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| GP-04 (FUT-07 card 20: the substitute as an event: bench advice on the preview, hurt enough? before the call, a paper line), FIX-ROUTELINE (D31: NewCareerStartRouteLineTest red on develop: the interior-club route line now names the Liga Mendocina and at 1280x720 falls below the window (y -42..39)), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/GP-04`, `ws/FIX-ROUTELINE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| CAL-STAMP (FUT-07 card 21: version and commit on the first line of every calibration report and review dump), GP-04 (FUT-07 card 20: the substitute as an event: bench advice on the preview, hurt enough? before the call, a paper line), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/CAL-STAMP`, `ws/GP-04`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -181,7 +181,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | WK-01b | FUT-07 #14 lane B (Sonnet): The 1965 week number, by letter kind: add Talleres 1967 and a per-kind column to the probe. The run is on the Jenkins long tier; the PM copies the result into STATUS. | WS next |
-| CAL-STAMP | FUT-07 #21 lane A (Sonnet): Version and commit on the first line of every calibration report and review dump. | WS next |
 | POL-12a | FUT-07 #22 lane B (Sonnet): The error screen offers 'Back to the menu' and 'Load the last autosave' beside Quit. Open since FUT-05. | WS next |
 | RAT67-EVID | FUT-07 #23 lane A (Sonnet): Evidence ratings for the 806 real 1967 men from the printed start counts already in their notes, kept inside the club band; the top 30 printed to a private page. Promotion of folded data, no new research. | WS next |
 | TACUI-TASK | FUT-07 #24 lane B (Sonnet): A task script through the real widgets in place of a fifth presence audit: change tempo, closing, corners, corner defence, a role, a taker and a named marker; save; reload; export; import. | WS next |
