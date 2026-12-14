@@ -83,6 +83,14 @@ class Eng65MoneyReviewTest {
             // gates per head, home sides, dedup
             Set<Long> ids = new HashSet<>();
             Map<String, double[]> gate = new TreeMap<>();
+            Set<Long> continentalHosts = new HashSet<>();
+            for (Club c : r.game.getAllClubs()) {
+                for (Match m : c.getPlayedMatches()) {
+                    if (m.isContinental() && m.getHomeClubId() != null) {
+                        continentalHosts.add(m.getHomeClubId());
+                    }
+                }
+            }
             for (Club c : r.game.getAllClubs()) {
                 for (Match m : c.getPlayedMatches()) {
                     if (m.getAttendance() == null || m.getAttendance() <= 0 || m.getMatchRevenue() == null
@@ -90,6 +98,12 @@ class Eng65MoneyReviewTest {
                         continue;
                     }
                     String cup = seam.cupOf(m);
+                    if (m.isContinental() == false && cup == null && m.getVenue() == null && continentalHosts.contains(m.getHomeClubId())) {
+                        double[] h = gate.computeIfAbsent("league/other AT CLUBS WITH EUROPEAN TIES", k -> new double[3]);
+                        h[0]++;
+                        h[1] += m.getAttendance();
+                        h[2] += m.getMatchRevenue().doubleValue();
+                    }
                     String kind = (cup != null ? cup : "league/other") + (m.getVenue() != null ? " NEUTRAL" : "");
                     double[] a = gate.computeIfAbsent(kind, k -> new double[3]);
                     a[0]++;
@@ -133,7 +147,7 @@ class Eng65MoneyReviewTest {
             if (c == null || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
                 continue;
             }
-            BigDecimal ask = ContractTerms.askingWage(p, mb, day);
+            BigDecimal ask = StartingTerms.askNear(mine, p, mb, day); // ENG65MC-01: the ask the renewal path reads
             double ratio = ask.doubleValue() / c.getWeeklyWage().doubleValue();
             ratios.add(ratio);
             if (ratio < 0.7 || ratio > 1.6) {

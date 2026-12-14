@@ -101,7 +101,7 @@ public final class GatePrice {
      * its own ground would charge, the same rule for every club). Any other match: the home club's price alone.
      */
     public static BigDecimal salePounds(SaveGame game, Club seller, ClubEconomy economy, Match match, LocalDate day) {
-        BigDecimal price = salePounds(seller, economy, match, day);
+        BigDecimal price = continentalFloor(seller, economy, match, day, salePounds(seller, economy, match, day));
         if (game == null || match == null || (match.getVenue() == null && !match.isContinental())
                 || match.getAwayClubId() == null) {
             return price;
@@ -114,7 +114,23 @@ public final class GatePrice {
         if (theirs == null) {
             return price;
         }
-        return price.max(salePounds(away, theirs, match, day));
+        return price.max(continentalFloor(away, theirs, match, day, salePounds(away, theirs, match, day)));
+    }
+
+    /**
+     * ENG65MC-03 (D31): a continental tie never sells below the club's own League price: the ties booked 0.153 a head
+     * against the League's 0.207 though their sale volume was covered, the price of a "cup" step on a low ladder
+     * sitting under the dated League table. {@code price} for any other match.
+     */
+    private static BigDecimal continentalFloor(Club club, ClubEconomy economy, Match match, LocalDate day, BigDecimal price) {
+        if (match == null || !match.isContinental() || economy == null) {
+            return price;
+        }
+        BigDecimal league = kindTablePounds(club, economy, Match.LEAGUE_MATCH, false, day);
+        if (league == null) {
+            league = ClubEconomy.pounds(pence(club, economy, Match.LEAGUE_MATCH));
+        }
+        return price.max(league);
     }
 
     /**

@@ -499,7 +499,7 @@ public class ContractManager {
                 band = StartingTerms.meansBand(g, club, band, runningSeason(g, club) + 1, g.getGameDate().toLocalDate()); // ARG68-09
             }
             BigDecimal asking = p != null && g.getGameDate() != null
-                    ? ContractTerms.askingWage(p, band, g.getGameDate().toLocalDate()) : c.getWeeklyWage();
+                    ? StartingTerms.askNear(club, p, band, g.getGameDate().toLocalDate()) : c.getWeeklyWage();
             c.setOfferedWage(asking);
             c.setOfferedSummerWage(c.getSummerWage());
             capOffer(c, WageCap.forClub(g, club, runningSeason(g, club) + 1));
@@ -546,7 +546,7 @@ public class ContractManager {
         if (p == null || g.getGameDate() == null) {
             return 0;
         }
-        BigDecimal asking = ContractTerms.askingWage(p, StartingTerms.meansBand(g, club, bandOf(club,
+        BigDecimal asking = StartingTerms.askNear(club, p, StartingTerms.meansBand(g, club, bandOf(club,
                 runningSeason(g, club) + 1), runningSeason(g, club) + 1, g.getGameDate().toLocalDate()),
                 g.getGameDate().toLocalDate());
         int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
@@ -648,7 +648,7 @@ public class ContractManager {
      */
     private void answer(Club club, Player p, PlayerContract c, int season, LocalDate today) {
         ContractBand band = StartingTerms.meansBand(game(), club, bandOf(club, season + 1), season + 1, today);
-        BigDecimal asking = ContractTerms.askingWage(p, band, today);
+        BigDecimal asking = StartingTerms.askNear(club, p, band, today);
         // RET-02f: the one function the terms panel's word reads too (how he was treated moves it)
         ContractTerms.Odds odds = ContractTerms.odds(game(), club, p, c, asking, today);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
@@ -991,7 +991,7 @@ public class ContractManager {
             return;
         }
         boolean retained = c.getRetain() == PlayerContract.Retain.RETAINED;
-        BigDecimal asking = ContractTerms.askingWage(p, band, day);
+        BigDecimal asking = StartingTerms.askNear(club, p, band, day);
         boolean fair = asking.signum() <= 0 || (c.getOfferedWage() != null && c.getOfferedWage().compareTo(asking) >= 0);
         boolean regular = false;
         if (!retained) {
