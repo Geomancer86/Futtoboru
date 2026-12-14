@@ -639,7 +639,52 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1967_(Argentina)"
       ],
-      "notes": "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre."
+      "notes": "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre.",
+      "sections": [
+        {
+          "id": "group-a",
+          "name": "Group A",
+          "clubs": [
+            "club-atletico-tigre",
+            "club-atletico-los-andes",
+            "deportivo-italiano-buenos-aires",
+            "arsenal-de-sarandi",
+            "villa-dalmine",
+            "club-atletico-sarmiento-junin",
+            "excursionistas-buenos-aires",
+            "club-atletico-san-telmo",
+            "talleres-remedios-de-escalada",
+            "all-boys"
+          ],
+          "notes": "FIX-NAC67-H (RB3-ARG66B): the 10 clubs of zone A, in the printed final order (RSSSF arg2-67)."
+        },
+        {
+          "id": "group-b",
+          "name": "Group B",
+          "clubs": [
+            "club-atletico-defensores-de-belgrano",
+            "club-almagro",
+            "club-deportivo-moron",
+            "club-almirante-brown",
+            "argentino-de-quilmes",
+            "estudiantes-buenos-aires",
+            "club-atletico-temperley",
+            "sportivo-dock-sud",
+            "nueva-chicago",
+            "central-cordoba-rosario",
+            "club-el-porvenir"
+          ],
+          "notes": "FIX-NAC67-H: the 11 clubs of zone B, in the printed final order."
+        }
+      ],
+      "sectionOutcome": {
+        "champion": "play-off",
+        "confidence": "medium",
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg2-67.html"
+        ],
+        "notes": "FIX-NAC67-H: the zone winners met in one play-off for the title (Defensores de Belgrano 2-0 Tigre, 29 July 1967, at Platense, RSSSF arg2-67). The game's play-off is at the first zone winner's ground on its own days (placeholder, D30)."
+      }
     },
     {
       "id": "argentine-primera-c-1967",

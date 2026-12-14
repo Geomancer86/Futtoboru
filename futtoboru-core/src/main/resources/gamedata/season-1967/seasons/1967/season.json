@@ -195,10 +195,10 @@
         "champion": "play-off",
         "confidence": "medium",
         "sources": [
-            "https://www.rsssf.org/tablesa/arg2-67.html"
-          ],
-          "notes": "FIX-NAC67-H: the zone winners met in one play-off for the title (Defensores de Belgrano 2-0 Tigre, 29 July 1967, at Platense, RSSSF arg2-67). The game's play-off is at the first zone winner's ground on its own days (placeholder, D30)."
-        },
+          "https://www.rsssf.org/tablesa/arg2-67.html"
+        ],
+        "notes": "FIX-NAC67-H: the zone winners met in one play-off for the title (Defensores de Belgrano 2-0 Tigre, 29 July 1967, at Platense, RSSSF arg2-67). The game's play-off is at the first zone winner's ground on its own days (placeholder, D30)."
+      },
       "sources": [
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1967_(Argentina)"
       ],
