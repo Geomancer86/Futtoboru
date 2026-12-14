@@ -771,11 +771,24 @@ public class MatchSimulator {
     }
 
     /**
-     * FIX-VIEW-CROWD: the gate {@link #apply} records for this match, on its own stream {@code fork("gate:" + key)} (so
+     * FIX-VIEW-CROWD: the gate {@link #apply} records for this match (FIX-AIBUY: the tickets sold, else a draw on its own stream {@code fork("gate:" + key)}, so
      * asking first never changes it): 60-90% of the capacity of the ground played at (P2-14: a neutral venue) times the
      * crowd factors, 1000-5000 without a capacity. The watch screen fills its stands with it before the result is written.
      */
     public int gate(Prepared p) {
+        // FIX-AIBUY: one source of truth: the crowd is what the sale put on the match (tickets sold + the holders come free
+        // on the day), the same count the gate book and the takings are made of; the draw only stands for a match
+        // nobody sold tickets for (an unsold league fixture of a foreign country, a neutral day without a sale)
+        return crowd(p.match.getAttendance(), () -> drawnGate(p));
+    }
+
+    /** FIX-AIBUY: the recorded crowd: the sale's count when there is one, else the draw (not asked for when sold) */
+    public static int crowd(Integer sold, java.util.function.IntSupplier drawn) {
+        return sold != null && sold > 0 ? sold : drawn.getAsInt();
+    }
+
+    /** the old draw: 60-90% of the ground's capacity times the crowd factors, on its own stream */
+    int drawnGate(Prepared p) {
         RandomSource gate = root.fork("gate:" + p.matchKey);
         Stadium ground = groundOf(p.match, p.homeClub, p.neutral);
         if (ground != null && ground.getCapacity() != null) {

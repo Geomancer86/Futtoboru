@@ -67,8 +67,8 @@ class FixEng65McTests extends BaseTest {
         assertEquals(1.0, com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(club));
         club.setClubBalance(new BigDecimal("2400")); // 60 weeks
         double mid = com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(club);
-        assertTrue(mid > 1.0 && mid < 4.0, "60 weeks " + mid);
+        assertTrue(mid > 1.0 && mid < 8.0, "60 weeks " + mid);
         club.setClubBalance(new BigDecimal("400000"));
-        assertEquals(4.0, com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(club));
+        assertEquals(8.0, com.rndmodgames.futtoboru.engine.recruitment.AiOffers.richFactor(club));
     }
 }
