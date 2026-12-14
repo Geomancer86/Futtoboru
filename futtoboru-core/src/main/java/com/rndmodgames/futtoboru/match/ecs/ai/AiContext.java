@@ -268,6 +268,9 @@ final class AiContext {
      * it (an attacking phase). Always false for a side without the order.
      */
     boolean counterWindow(int team) {
+        if (pressBroken(team)) {
+            return true; // CAL-TAC66-B: through the other side's press, with its pressers upfield
+        }
         TacticKnobs tk = tactics[team].knobs();
         if (tk.neutral()) {
             return false;
@@ -295,11 +298,64 @@ final class AiContext {
         if (tk.pressFromM() <= 0) {
             return 0;
         }
-        if (inPressZone(i)) {
+        if (pressesInZone(i)) {
             return TacticKnobs.PRESS_ZONE_CHASERS;
         }
         int ph = phaseOf(i);
         return extraChasers[ph] - teamChasers[side[i]][ph];
+    }
+
+    /**
+     * CAL-TAC66-B (placeholders D30): pressing high was a free gain (same fixtures: ~0.6 goals a match more for, none
+     * more against): the balls it won near their goal became shots and a press played through cost nothing. Now a man
+     * presses in the zone only with this much of his match reserve left (the press fades as the side tires; pressing
+     * also drains it faster, fatigueRate), and once the other side plays the ball out of the zone past the press the
+     * men left upfield of it are out of the play for up to {@link #PRESS_BEATEN_S} s (no chase, a jog back), the side
+     * defends that attack a cover man short (the presser who is not back), and the other
+     * side plays that window as a counter-attack (forward balls, runs in behind, one more runner: {@link #pressBroken}).
+     */
+    static final double PRESS_RESERVE_MIN = 0.45, PRESS_BEATEN_S = 15;
+
+    /** CAL-TAC66-B: side {@code team} has the ball through the other side's press (its beaten window is open). */
+    boolean pressBroken(int team) {
+        TeamPhaseComponent ph = phases[1 - team];
+        return ph.pressBeatenUntil >= 0 && world.tickCount() < ph.pressBeatenUntil;
+    }
+
+    /** CAL-TAC66-B: player i presses in his side's zone: the ball there as he reads it and the legs for it. */
+    boolean pressesInZone(int i) {
+        return inPressZone(i) && athlete[i].reserve >= PRESS_RESERVE_MIN;
+    }
+
+    /**
+     * CAL-TAC66-B: called once a tick for a side {@code team} with a press zone, the true ball {@code fwd} metres
+     * toward the goal it attacks: notes its press, and the press played through (the ball out of the zone toward its
+     * own goal, still the other side's). Winning the ball back or a stoppage ends the window.
+     */
+    void trackPress(int team, double fwd, boolean stopped, long tick) {
+        TeamPhaseComponent ph = phases[team];
+        int touch = poss.lastTouchTeam;
+        if (stopped || touch == team || touch < 0) {
+            ph.pressing = false;
+            ph.pressBeatenUntil = -1;
+            return;
+        }
+        if (tactics[team].knobs().inPressZone(fwd, hl)) {
+            ph.pressing = true;
+        } else if (ph.pressing) {
+            ph.pressing = false;
+            ph.pressBeatenUntil = tick + secondsToTicks(PRESS_BEATEN_S);
+        }
+    }
+
+    /**
+     * CAL-TAC66-B: player i is one of the men a beaten press left upfield: his side's window is open and he is
+     * further up than the ball, as he reads it, by more than {@code recoverAheadM}.
+     */
+    boolean pressBeaten(int i) {
+        TeamPhaseComponent ph = phases[side[i]];
+        return ph.pressBeatenUntil >= 0 && world.tickCount() < ph.pressBeatenUntil
+                && tactics[side[i]].attackSign * (body[i].x - perception[i].ballX) > p.recoverAheadM;
     }
 
     /** TAC66-06: the ball, as player i reads it, is in his side's press zone (false without a zone). */

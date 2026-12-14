@@ -71,7 +71,22 @@ class AiShapeReviewDumpTest extends BaseTest {
 
     private record Played(int hg, int ag, Map<String, String> home, Map<String, String> away, int subsH, int subsA,
             int reds, int injuries, int cornersAgainstHome, int cornerGoalsAgainstHome, int shotsH, int shotsA,
-            int foulsH, int foulsA) {
+            int foulsH, int foulsA, Probe probe) {
+    }
+
+    /**
+     * CAL-TAC66-B (-Dtac66ai.probe=true): where the home side wins and loses the ball in open play (its thirds, its
+     * own frame), the shots that follow within {@link #FOLLOW_S} s, and the sides' match reserve at 45, 75 and 90.
+     * Reads components only, so it changes no match.
+     */
+    static final class Probe {
+        static final double FOLLOW_S = 15;
+        final int[] won = new int[3], wonShot = new int[3], lost = new int[3], lostShotAgainst = new int[3],
+                lostGoalAgainst = new int[3];
+        final double[][] reserve = new double[2][3];
+        int homeTicks, inPlayTicks;
+        /** goals from the 70th minute: home, away */
+        final int[] late = new int[2];
     }
 
     /**
@@ -115,7 +130,13 @@ class AiShapeReviewDumpTest extends BaseTest {
                 MatchInjuries.roll(InstantMatchEngine.onField(as, away), rules, hurt.fork("away")), rules,
                 null, p.competition());
         WatchedMatch w = ecs.watch(f, root.fork("match:" + key));
-        w.playToEnd();
+        Probe probe = Boolean.getBoolean("tac66ai.probe") ? new Probe() : null;
+        List<long[]> changes = new ArrayList<>(); // {tick, newTeam, third (in home's frame)}
+        if (probe == null) {
+            w.playToEnd();
+        } else {
+            probeMatch(w.live(), EcsMatchEngineAdapter.pitchParams(f).lengthM() / 2, probe, changes);
+        }
         MatchOutcome o = w.outcome();
         int sh = 0, sa = 0, reds = 0, injuries = 0, cornersAgainst = 0, cornerGoalsAgainst = 0;
         int shotsH = 0, shotsA = 0, foulsH = 0, foulsA = 0;
@@ -155,6 +176,9 @@ class AiShapeReviewDumpTest extends BaseTest {
                         }
                     }
                     case GOAL -> {
+                        if (probe != null && e.minute() >= 70) {
+                            probe.late[homeSide ? 0 : 1]++;
+                        }
                         if (!homeSide && e.minute() - lastAwayCorner <= 1) {
                             cornerGoalsAgainst++;
                         }
@@ -164,8 +188,102 @@ class AiShapeReviewDumpTest extends BaseTest {
                 }
             }
         }
+        if (probe != null && log != null) {
+            long follow = Math.round(Probe.FOLLOW_S * log.tickHz());
+            for (long[] c : changes) {
+                int third = (int) c[2];
+                boolean homeWon = c[1] == 0;
+                if (homeWon) {
+                    probe.won[third]++;
+                } else {
+                    probe.lost[third]++;
+                }
+                boolean shot = false, goal = false;
+                for (MatchEvent e : log.events()) {
+                    if (e.side() != null && e.tick() > c[0] && e.tick() <= c[0] + follow && e.side().ordinal() == c[1]) {
+                        shot |= e.type() == com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.SHOT;
+                        goal |= e.type() == com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.GOAL;
+                    }
+                }
+                if (homeWon && shot) {
+                    probe.wonShot[third]++;
+                } else if (!homeWon) {
+                    probe.lostShotAgainst[third] += shot ? 1 : 0;
+                    probe.lostGoalAgainst[third] += goal ? 1 : 0;
+                }
+            }
+        }
         return new Played(o.homeGoals(), o.awayGoals(), describe(hs), describe(as), sh, sa, reds, injuries,
-                cornersAgainst, cornerGoalsAgainst, shotsH, shotsA, foulsH, foulsA);
+                cornersAgainst, cornerGoalsAgainst, shotsH, shotsA, foulsH, foulsA, probe);
+    }
+
+    /** CAL-TAC66-B: plays the match to its end, reading open-play turnovers and the sides' reserve. */
+    private static void probeMatch(com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.Live live, double hl, Probe probe,
+            List<long[]> changes) {
+        var engine = live.world().engine();
+        com.badlogic.ashley.core.Entity ballE = engine.getEntitiesFor(com.rndmodgames.futtoboru.match.ecs.Families
+                .all(com.rndmodgames.futtoboru.match.ecs.ball.BallComponent.class)).get(0);
+        var ball = ballE.getComponent(com.rndmodgames.futtoboru.match.ecs.ball.BallComponent.class);
+        com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent homeTc = null;
+        for (var e : engine.getEntitiesFor(com.rndmodgames.futtoboru.match.ecs.Families
+                .all(com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent.class))) {
+            var t = e.getComponent(com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent.class);
+            if (t.team == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME) {
+                homeTc = t;
+            }
+        }
+        var playE = engine.getEntitiesFor(com.rndmodgames.futtoboru.match.ecs.Families
+                .all(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class));
+        var play = playE.size() == 0 ? null
+                : playE.get(0).getComponent(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class);
+        var men = engine.getEntitiesFor(com.rndmodgames.futtoboru.match.ecs.Families.all(
+                com.rndmodgames.futtoboru.match.ecs.body.BodyComponent.class,
+                com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent.class));
+        int hz = (int) Math.round(1.0 / live.world().tickSeconds());
+        int lastTeam = -1;
+        long inPlaySince = -1;
+        int[] marks = { 45, 75, 90 };
+        int mark = 0;
+        while (!live.finished()) {
+            live.tick();
+            long t = live.ticksDone();
+            boolean inPlay = play == null || play.phase == com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.IN_PLAY;
+            if (!inPlay) {
+                inPlaySince = -1;
+            } else if (inPlaySince < 0) {
+                inPlaySince = t;
+            }
+            var poss = ballE.getComponent(com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent.class);
+            int team = poss == null ? -1 : poss.lastTouchTeam;
+            if (inPlay) {
+                probe.inPlayTicks++;
+                probe.homeTicks += team == 0 ? 1 : 0;
+            }
+            if (team >= 0 && lastTeam >= 0 && team != lastTeam && inPlay && t - inPlaySince > hz && homeTc != null) {
+                double fwd = homeTc.attackSign * ball.x; // metres toward the goal home attacks
+                int third = fwd < -hl / 3 ? 0 : fwd < hl / 3 ? 1 : 2;
+                changes.add(new long[] { t, team, third });
+            }
+            if (team >= 0) {
+                lastTeam = team;
+            }
+            if (mark < marks.length && t >= (long) marks[mark] * 60 * hz) {
+                double[] sum = new double[2];
+                int[] n = new int[2];
+                for (var e : men) {
+                    var b = e.getComponent(com.rndmodgames.futtoboru.match.ecs.body.BodyComponent.class);
+                    if (b.slot == 0) { // the keeper
+                        continue;
+                    }
+                    sum[b.team.ordinal()] += e.getComponent(com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent.class).reserve;
+                    n[b.team.ordinal()]++;
+                }
+                for (int s = 0; s < 2; s++) {
+                    probe.reserve[s][mark] = n[s] == 0 ? 0 : sum[s] / n[s];
+                }
+                mark++;
+            }
+        }
     }
 
     private static double mean(double[] v) {
@@ -315,6 +433,38 @@ class AiShapeReviewDumpTest extends BaseTest {
                 b.append(String.format(Locale.ROOT,
                         "%-24s %s  shots %.1f-%.1f  fouls by %.1f against %.1f  corners against %.2f  goals <=1' after them %d%n",
                         arm[0] + "=" + arm[1], t.show(), shf / n, sha / n, ff / n, fa / n, ca / n, cga));
+                if (!rows.isEmpty() && rows.get(0).probe() != null) {
+                    Probe sum = new Probe();
+                    double[][] res = new double[2][3];
+                    long poss = 0, inPlay = 0, lateF = 0, lateA = 0;
+                    for (Played r : rows) {
+                        Probe q = r.probe();
+                        for (int k = 0; k < 3; k++) {
+                            sum.won[k] += q.won[k];
+                            sum.wonShot[k] += q.wonShot[k];
+                            sum.lost[k] += q.lost[k];
+                            sum.lostShotAgainst[k] += q.lostShotAgainst[k];
+                            sum.lostGoalAgainst[k] += q.lostGoalAgainst[k];
+                            res[0][k] += q.reserve[0][k];
+                            res[1][k] += q.reserve[1][k];
+                        }
+                        lateF += q.late[0];
+                        lateA += q.late[1];
+                        poss += q.homeTicks;
+                        inPlay += q.inPlayTicks;
+                    }
+                    String[] th = { "own", "mid", "att" };
+                    StringBuilder pl = new StringBuilder(String.format(Locale.ROOT, "%-24s possession %.1f%%", "",
+                            100.0 * poss / Math.max(1, inPlay)));
+                    for (int k = 0; k < 3; k++) {
+                        pl.append(String.format(Locale.ROOT, "  %s: won %.1f (shot %.2f) lost %.1f (shot vs %.2f, goal vs %.3f)",
+                                th[k], sum.won[k] / n, sum.wonShot[k] / n, sum.lost[k] / n, sum.lostShotAgainst[k] / n,
+                                sum.lostGoalAgainst[k] / n));
+                    }
+                    b.append(pl).append('\n');
+                    b.append(String.format(Locale.ROOT, "%-24s reserve home 45/75/90 %.3f %.3f %.3f  away %.3f %.3f %.3f  goals 70'+ %.2f-%.2f%n", "",
+                            res[0][0] / n, res[0][1] / n, res[0][2] / n, res[1][0] / n, res[1][1] / n, res[1][2] / n, lateF / n, lateA / n));
+                }
                 List<Played> b0 = base.putIfAbsent(arm[0], rows);
                 if (b0 != null) { // paired difference to the setting's base arm (same fixtures, same seeds)
                     double[] dF = new double[rows.size()], dA = new double[rows.size()];

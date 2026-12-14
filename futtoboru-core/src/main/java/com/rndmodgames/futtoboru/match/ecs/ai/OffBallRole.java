@@ -445,7 +445,9 @@ final class OffBallRole {
         boolean sharp = far > recover || danger || trapping // TAC66-07: the step-up is made at speed
                 || following && far > MAN_MARK_CLOSE_M; // TAC66-24: he goes with his man, not at a jog
         double pace = following && far > MAN_MARK_CLOSE_M ? MAN_MARK_PACE : 0.85; // TAC66-24: he races his man
-        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 ? pace * c.athlete[i].topSpeed : c.cruise(i));
+        // CAL-TAC66-B: a presser the ball went past turns and jogs back (no sprint until the window ends)
+        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 && !c.pressBeaten(i) ? pace * c.athlete[i].topSpeed
+                : c.cruise(i));
     }
 
     /**
