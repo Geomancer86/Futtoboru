@@ -28,6 +28,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 20000,
+        "landValue": 8200,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
     ]
   },
   {
@@ -72,7 +81,16 @@
         "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sheffield Wednesday v Manchester City, FA Cup 5th round. Quote: \"The highest ever attendance was 72,841 on 17 February 1934 for an FA Cup 5th-round game against Manchester City.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 45400,
+        "landValue": 18500,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "saltergate",
@@ -94,6 +112,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 9700,
+        "landValue": 4000,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -117,6 +144,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 44300,
+        "landValue": 18100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -159,6 +195,15 @@
         "https://en.wikipedia.org/wiki/The_Hawthorns"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): West Bromwich Albion v Arsenal, FA Cup. Quote: \"All-time Record Attendance: 64,815 v Arsenal, 6 March 1937.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 54100,
+        "landValue": 22100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   }
 ]

@@ -93,7 +93,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 49200,
+        "landValue": 20100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "cowes-ground",
@@ -207,7 +216,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 8100,
+        "landValue": 3300,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "roker-park",
@@ -240,7 +258,16 @@
         "https://en.wikipedia.org/wiki/Roker_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sunderland v Derby County, FA Cup. Quote: \"the 1932-33 FA Cup match on 4 March 1933 attracting a record crowd of 75,118.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 43600,
+        "landValue": 17800,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "royal-artillery-portsmouth-ground",

@@ -54,7 +54,16 @@
         "https://en.wikipedia.org/wiki/Gigg_Lane"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Bury v Bolton Wanderers, FA Cup 3rd round. Quote: \"This raised the capacity to 35,000 and, as expected, the ground was full for the cup tie;\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 37800,
+        "landValue": 15400,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "paradise-ground-middlesbrough",
