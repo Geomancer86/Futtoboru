@@ -1,0 +1,200 @@
+package com.rndmodgames.futtoboru.autotest;
+
+import java.math.BigDecimal;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeMap;
+
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.contracts.StartingTerms;
+
+/**
+ * REV-ENG65-MONEY: plays an England 1965-66 career (instant result) to {@code -Deng65m.to} (default 15 Jan 1966) and
+ * writes target/eng65-money/{club}.txt: start means v bill, signing votes, asks v means, balances, gates per head.
+ * Review dump, not an assertion test.
+ */
+@Tag("long")
+class Eng65MoneyReviewTest {
+
+    private static void play(String club) throws Exception {
+        CupSeam65 seam = CupSeam65.start(club, false);
+        StringBuilder o = new StringBuilder();
+        try {
+            Career1965 r = seam.run;
+            LocalDate to = LocalDate.parse(System.getProperty("eng65m.to", "1966-01-15"));
+            Club mine = r.game.getCurrentClub();
+            int season = ContractCalendar.seasonOf(r.today());
+            o.append("CLUB ").append(mine.getName()).append(" ").append(r.today()).append("\n");
+            snapshot(o, r, mine, season, "START");
+            List<Club> sample = new ArrayList<>();
+            for (Club c : r.game.getAllClubs()) {
+                if (c != mine && sample.size() < 400) {
+                    sample.add(c);
+                }
+            }
+            aiSigning(o, r, sample, season, "START");
+            LocalDate nextWeek = r.today();
+            Map<String, Integer> letters = new TreeMap<>();
+            Set<Long> seen = new HashSet<>();
+            while (r.problems.isEmpty() && !seam.today().isAfter(to)) {
+                seam.day(null);
+                if (!seam.today().isBefore(nextWeek)) {
+                    o.append("BAL ").append(seam.today()).append(' ').append(mine.getClubBalance()).append(" bill ")
+                            .append(ContractTerms.wageBill(mine, false)).append('\n');
+                    nextWeek = seam.today().plusDays(14);
+                }
+                for (Message m : r.game.getAllMessages()) {
+                    if (m != null && seen.add(m.getId())) {
+                        letters.merge(m.getMessageType() + "", 1, Integer::sum);
+                    }
+                }
+            }
+            int s2 = ContractCalendar.seasonOf(r.today());
+            snapshot(o, r, mine, s2, "END");
+            aiSigning(o, r, sample, s2, "END");
+            o.append("LETTERS by type ").append(letters).append(" total ").append(seen.size()).append('\n');
+            // gates per head, home sides, dedup
+            Set<Long> ids = new HashSet<>();
+            Map<String, double[]> gate = new TreeMap<>();
+            for (Club c : r.game.getAllClubs()) {
+                for (Match m : c.getPlayedMatches()) {
+                    if (m.getAttendance() == null || m.getAttendance() <= 0 || m.getMatchRevenue() == null
+                            || !ids.add(m.getId())) {
+                        continue;
+                    }
+                    String cup = seam.cupOf(m);
+                    String kind = (cup != null ? cup : "league/other") + (m.getVenue() != null ? " NEUTRAL" : "");
+                    double[] a = gate.computeIfAbsent(kind, k -> new double[3]);
+                    a[0]++;
+                    a[1] += m.getAttendance();
+                    a[2] += m.getMatchRevenue().doubleValue();
+                }
+            }
+            for (var e : gate.entrySet()) {
+                double[] a = e.getValue();
+                o.append(String.format("GATE %-40s n=%d avgAtt=%.0f revenue/head=%.4f GBP%n", e.getKey(), (int) a[0],
+                        a[1] / a[0], a[2] / a[1]));
+            }
+            // player's own matches
+            for (Match m : mine.getPlayedMatches()) {
+                o.append("MINE ").append(seam.describe(m)).append('\n');
+            }
+            o.append("PROBLEMS ").append(r.problems).append('\n');
+            Path file = Path.of("target", "eng65-money", club + ".txt");
+            Files.createDirectories(file.getParent());
+            Files.writeString(file, o);
+        } finally {
+            seam.finish();
+        }
+    }
+
+    private static void snapshot(StringBuilder o, Career1965 r, Club mine, int season, String tag) {
+        LocalDate day = r.today();
+        ContractBand band = ContractManager.bandOf(r.game, mine, season + 1);
+        ContractBand mb = StartingTerms.meansBand(r.game, mine, band, season + 1, day);
+        BigDecimal means = StartingTerms.engagingMeans(r.game, mine, season, day);
+        BigDecimal bill = ContractTerms.wageBill(mine, false);
+        o.append(tag).append(" balance ").append(mine.getClubBalance()).append(" bill/wk ").append(bill)
+                .append(" engagingMeans/wk ").append(means).append(" band ").append(band.getSeasonWageMin()).append('-')
+                .append(band.getSeasonWageMax()).append(" squadSize ").append(band.getSquadSize()).append(" meansBand max ")
+                .append(mb.getSeasonWageMax()).append(" capNow ").append(com.rndmodgames.futtoboru.engine.contracts.WageCap.onDay(day))
+                .append('\n');
+        List<Double> ratios = new ArrayList<>();
+        List<String> low = new ArrayList<>();
+        for (Player p : mine.getPlayers()) {
+            PlayerContract c = mine.getContractForPlayer(p.getId());
+            if (c == null || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
+                continue;
+            }
+            BigDecimal ask = ContractTerms.askingWage(p, mb, day);
+            double ratio = ask.doubleValue() / c.getWeeklyWage().doubleValue();
+            ratios.add(ratio);
+            if (ratio < 0.7 || ratio > 1.6) {
+                low.add(p.getId() + " wage " + c.getWeeklyWage() + " ask " + ask);
+            }
+        }
+        ratios.sort(null);
+        if (!ratios.isEmpty()) {
+            o.append(tag).append(" ask/current n=").append(ratios.size()).append(" min ")
+                    .append(String.format("%.2f", ratios.get(0))).append(" median ")
+                    .append(String.format("%.2f", ratios.get(ratios.size() / 2))).append(" max ")
+                    .append(String.format("%.2f", ratios.get(ratios.size() - 1))).append(" outliers ").append(low.size())
+                    .append(low.size() > 8 ? low.subList(0, 8) : low).append('\n');
+        }
+        BigDecimal mid = band.getSeasonWageMin().add(band.getSeasonWageMax()).divide(BigDecimal.valueOf(2));
+        o.append(tag).append(" previewSigning at band mid ").append(mid).append(" -> ")
+                .append(Committee.previewSigning(r.game, mine, mid)).append('\n');
+        o.append(tag).append(" previewSigning at meansBand mid -> ").append(Committee.previewSigning(r.game, mine,
+                mb.getSeasonWageMin().add(mb.getSeasonWageMax()).divide(BigDecimal.valueOf(2)))).append('\n');
+    }
+
+    private static void aiSigning(StringBuilder o, Career1965 r, List<Club> clubs, int season, String tag) {
+        int n = 0, billOver = 0, yes = 0, yesMin = 0;
+        double minRatio = 9, sum = 0;
+        List<String> worst = new ArrayList<>();
+        for (Club c : clubs) {
+            if (c.getPlayers() == null || c.getPlayers().isEmpty()) {
+                continue;
+            }
+            ContractBand band = ContractManager.bandOf(r.game, c, season + 1);
+            if (band == null || band.getSeasonWageMax().signum() <= 0) {
+                continue;
+            }
+            n++;
+            BigDecimal means = StartingTerms.engagingMeans(r.game, c, season, r.today());
+            BigDecimal bill = ContractTerms.wageBill(c, false);
+            if (means != null && bill.compareTo(means) > 0) {
+                billOver++;
+                double q = bill.doubleValue() / means.doubleValue();
+                if (worst.size() < 6) {
+                    worst.add(c.getName() + " bill " + bill + " means " + means);
+                }
+                sum += q;
+            }
+            ContractBand mb = StartingTerms.meansBand(r.game, c, band, season + 1, r.today());
+            BigDecimal mid = mb.getSeasonWageMin().add(mb.getSeasonWageMax()).divide(BigDecimal.valueOf(2));
+            if (Committee.previewSigning(r.game, c, mid).approved()) {
+                yes++;
+            }
+            if (Committee.previewSigning(r.game, c, mb.getSeasonWageMin()).approved()) {
+                yesMin++;
+            }
+        }
+        o.append(tag).append(" AI clubs n=").append(n).append(" billOverMeans ").append(billOver)
+                .append(" (mean ratio ").append(billOver == 0 ? 0 : sum / billOver).append(") sign at meansBand mid ")
+                .append(yes).append(" sign at min ").append(yesMin).append(" ").append(worst).append('\n');
+    }
+
+    @Test
+    void liverpool() throws Exception {
+        play("liverpool");
+    }
+
+    @Test
+    void hullCity() throws Exception {
+        play("hull-city");
+    }
+
+    @Test
+    void lincoln() throws Exception {
+        play("lincoln-city");
+    }
+}
