@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-CUP65-B (CupSeam65 rigged to the finals: FA Cup at Wembley, League Cup two-leg final; cup money split, board/press lines, ECS extra time spot-check; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-CUP65-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-RED-1214 (jenkins/fast #583: 9 reds + fast tier over 150 min: NationalEditions1974Tests 18 min, TournamentDrawTests 12, TournamentGenTests 11), REV-CUP65-B (CupSeam65 rigged to the finals: FA Cup at Wembley, League Cup two-leg final; cup money split, board/press lines, ECS extra time spot-check; bugs as cards), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-RED-1214`, `ws/REV-CUP65-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
