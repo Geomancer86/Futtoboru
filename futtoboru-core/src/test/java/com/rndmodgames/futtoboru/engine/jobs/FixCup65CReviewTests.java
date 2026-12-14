@@ -40,7 +40,7 @@ class FixCup65CReviewTests {
                 turn = d;
             }
         }
-        java.util.Set<Club> done = new java.util.HashSet<>();
+        java.util.Set<Club> done = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
         for (int day = 3; day < 3 + TrainerHiring.REVIEW_ROLL_DAYS && done.size() < clubs.size(); day++) {
             int today = 0;
             for (Club c : clubs) {
