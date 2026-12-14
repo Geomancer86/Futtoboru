@@ -36,15 +36,35 @@ public class SaveLoadingView implements Screen {
      * bar; {@code batch} is the held screen's own (null: a batch of its own), which this view never disposes.
      */
     public SaveLoadingView(String titleKey, ProgressSource progress, Runnable poll, Batch batch) {
+        this(titleKey, null, progress, poll, batch);
+    }
+
+    /** FIX-LOADING: a title already in words (a new career's why line) instead of a language key */
+    public SaveLoadingView(String titleKey, String titleText, ProgressSource progress, Runnable poll, Batch batch) {
         this.poll = poll;
         this.stage = batch == null ? new UiStage(UiScale.newViewport()) : new UiStage(UiScale.newViewport(), batch);
         this.skin = ShellSkin.acquire();
         skin.backdrop(stage);
         VisTable root = new VisTable();
         root.setFillParent(true);
-        panel = new LoadingPanel(skin, titleKey, progress, UiTheme.size("menu.column.w"));
+        panel = new LoadingPanel(skin, titleKey, titleText, progress, UiTheme.size("menu.column.w"));
         root.add(panel);
         stage.addActor(root);
+    }
+
+    /** FIX-LOADING: Esc on this view calls {@code onEscape} (a new career's start stops on the day reached) */
+    public SaveLoadingView onEscape(Runnable onEscape) {
+        stage.addListener(new com.badlogic.gdx.scenes.scene2d.InputListener() {
+            @Override
+            public boolean keyDown(com.badlogic.gdx.scenes.scene2d.InputEvent event, int keycode) {
+                if (keycode == com.badlogic.gdx.Input.Keys.ESCAPE) {
+                    onEscape.run();
+                    return true;
+                }
+                return false;
+            }
+        });
+        return this;
     }
 
     /** LOAD-H3: the frame's work without the draw (a headless test on a stub batch drives a held build to its end) */

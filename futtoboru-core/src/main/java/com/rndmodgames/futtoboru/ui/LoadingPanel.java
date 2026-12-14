@@ -26,10 +26,16 @@ public class LoadingPanel extends VisTable {
 
     /** @param titleKey the language key of the title line, or null for none */
     public LoadingPanel(ShellSkin skin, String titleKey, ProgressSource steps, float width) {
+        this(skin, titleKey, null, steps, width);
+    }
+
+    /** FIX-LOADING: {@code titleText} (already in words, e.g. "Getting Liverpool to the pre-season...") wins over the key */
+    public LoadingPanel(ShellSkin skin, String titleKey, String titleText, ProgressSource steps, float width) {
         this.steps = steps;
         setName(NAME);
-        if (titleKey != null) {
-            add(new WrapLabel(LanguageModLoader.getValue(titleKey), skin.headingStyle)).width(width).row();
+        String title = titleText != null ? titleText : titleKey != null ? LanguageModLoader.getValue(titleKey) : null;
+        if (title != null) {
+            add(new WrapLabel(title, skin.headingStyle)).width(width).row();
         }
         bar = new VisProgressBar(0f, 1f, 0.001f, false);
         bar.setName(BAR);
