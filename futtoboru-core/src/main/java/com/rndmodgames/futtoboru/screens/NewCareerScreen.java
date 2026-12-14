@@ -398,6 +398,12 @@ public class NewCareerScreen implements Screen {
         scroll.setScrollingDisabled(true, false);
         scroll.setOverscroll(false, false);
 
+        startRouteLine = null;
+        if (step == START) {
+            startRouteLine = new WrapLabel("", skin.smallDimStyle);
+            startRouteLine.setName("start-route-line");
+            startRouteLine.setWrap(true);
+        }
         summary = new VisTable();
         summary.setName("summary"); // the layout test finds the "Your career" panel
         summary.setBackground(skin.card);
@@ -406,7 +412,14 @@ public class NewCareerScreen implements Screen {
 
         VisTable body = new VisTable();
         // PT1-02: the step takes the width the summary leaves and never asks for more (no sideways scroll)
-        body.add(scroll).grow().prefWidth(UiTheme.space("none")).top().left().padRight(UiTheme.space("lg"));
+        // the route line (start step only) sits above the scrolling step, so a scrolled club grid never hides it
+        VisTable left = new VisTable();
+        left.top().left();
+        if (startRouteLine != null) {
+            left.add(startRouteLine).growX().minWidth(UiTheme.space("none")).left().padBottom(UiTheme.space("sm")).row();
+        }
+        left.add(scroll).grow().minHeight(UiTheme.space("none")).prefHeight(UiTheme.space("none"));
+        body.add(left).grow().prefWidth(UiTheme.space("none")).top().left().padRight(UiTheme.space("lg"));
         body.add(summary).width(UiTheme.size("newcareer.summary.w")).top();
         // no height of its own: the body takes what the header and footer leave and the step scrolls inside it
         root.add(body).grow().prefHeight(UiTheme.space("none")).padTop(UiTheme.space("lg")).padLeft(marginX)
@@ -2435,14 +2448,8 @@ public class NewCareerScreen implements Screen {
             line.setWrap(true);
             summary.add(line).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
         }
-        // ARG67-08b (D85): an interior club's road to the top tournament, read from the qualification graph
-        String road = started && !unattached ? builder.routeLine(choices) : null;
-        if (road != null) {
-            Label route = new WrapLabel(road, skin.smallDimStyle);
-            route.setName("start-route-line");
-            route.setWrap(true);
-            summary.add(route).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
-        }
+        // ARG67-08b (D85): the road line sits under the club picker (the summary panel stays short at 1280x720)
+        updateRouteLine(started && !unattached ? builder.routeLine(choices) : null);
         if (started) {
             Label why = new WrapLabel(startWhy(), skin.smallAccentStyle);
             why.setName("uxp21-start-why");
@@ -2450,6 +2457,16 @@ public class NewCareerScreen implements Screen {
             summary.add(why).colspan(2).growX().minWidth(UiTheme.space("none")).left().padTop(UiTheme.space("sm")).row();
         }
         skin.shell(summary);
+    }
+
+    /** the interior club's road to the top tournament, shown in the start step under the unattached box */
+    private Label startRouteLine;
+
+    private void updateRouteLine(String road) {
+        if (startRouteLine != null) {
+            startRouteLine.setText(road != null ? road : "");
+            startRouteLine.invalidateHierarchy();
+        }
     }
 
     private void summaryRow(String key, String value) {
