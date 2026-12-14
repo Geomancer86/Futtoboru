@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.career.Honours;
+import com.rndmodgames.futtoboru.engine.season.SeasonVerdicts;
 import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -1176,6 +1177,9 @@ public final class CommitteeManager {
         c.setReviewedYear(year);
         LocalDateTime from = SeasonWindow.startOfSeason(year, java.time.Month.APRIL).atStartOfDay(); // the season turn (ARG-PLAY-2)
         StringBuilder lines = new StringBuilder();
+        StringBuilder extras = new StringBuilder(); // WK-04: what the verdict's own sections do not carry
+        java.util.List<com.rndmodgames.futtoboru.data.SeasonVerdict.Aim> aims = new java.util.ArrayList<>();
+        int confidenceBefore = c.getConfidence();
         int delta = 0;
 
         if (c.getTargetPosition() != null) {
@@ -1195,13 +1199,19 @@ public final class CommitteeManager {
                 if (c.getTargetPosition() >= zoneSize) {
                     // R88-06: an aim as big as the league asks only for the season played through: no threshold to meet
                     delta += 3;
-                    lines.append(leagueReviewLine(place, zoneSize, c.getTargetPosition())).append('\n');
+                    String line = leagueReviewLine(place, zoneSize, c.getTargetPosition());
+                    lines.append(line).append('\n');
+                    aims.add(new com.rndmodgames.futtoboru.data.SeasonVerdict.Aim(SeasonVerdicts.AIM_LEAGUE,
+                            SeasonVerdicts.leagueStars(place, c.getTargetPosition(), zoneSize), 3, line));
                 } else {
                 boolean met = place <= c.getTargetPosition();
-                delta += met ? 8 : -Math.min(16, 6 + 2 * (place - c.getTargetPosition()));
-                lines.append(LanguageModLoader.format(met ? "committee_review_league_met" : "committee_review_league_missed",
-                        place, zoneSize, c.getTargetPosition()))
-                        .append('\n');
+                int move = met ? 8 : -Math.min(16, 6 + 2 * (place - c.getTargetPosition()));
+                delta += move;
+                String line = LanguageModLoader.format(met ? "committee_review_league_met" : "committee_review_league_missed",
+                        place, zoneSize, c.getTargetPosition());
+                lines.append(line).append('\n');
+                aims.add(new com.rndmodgames.futtoboru.data.SeasonVerdict.Aim(SeasonVerdicts.AIM_LEAGUE,
+                        SeasonVerdicts.leagueStars(place, c.getTargetPosition(), zoneSize), move, line));
                 }
             }
         }
@@ -1209,8 +1219,11 @@ public final class CommitteeManager {
         boolean balanceMet = c.isKeepBalancePositive() ? balance.signum() >= 0
                 : balance.compareTo(c.getStartBalance()) >= 0;
         delta += balanceMet ? 3 : -5;
-        lines.append(LanguageModLoader.format(balanceMet ? "committee_review_balance_met" : "committee_review_balance_missed",
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, balance))).append('\n');
+        String balanceLine = LanguageModLoader.format(balanceMet ? "committee_review_balance_met" : "committee_review_balance_missed",
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, balance));
+        lines.append(balanceLine).append('\n');
+        aims.add(new com.rndmodgames.futtoboru.data.SeasonVerdict.Aim(SeasonVerdicts.AIM_BALANCE,
+                SeasonVerdicts.metStars(balanceMet), balanceMet ? 3 : -5, balanceLine));
         if (c.getCupTiesExpected() > 0) {
             int[] tally = cupTally(club, from, today);
             int played = tally[0];
@@ -1218,16 +1231,24 @@ public final class CommitteeManager {
             if (played > 0) {
                 boolean met = won >= c.getCupTiesExpected();
                 delta += met ? 3 : -4;
-                lines.append(LanguageModLoader.format(met ? "committee_review_cup_met" : "committee_review_cup_missed",
-                        won)).append('\n');
+                String cupLine = LanguageModLoader.format(met ? "committee_review_cup_met" : "committee_review_cup_missed",
+                        won);
+                lines.append(cupLine).append('\n');
+                aims.add(new com.rndmodgames.futtoboru.data.SeasonVerdict.Aim(SeasonVerdicts.AIM_CUP,
+                        SeasonVerdicts.metStars(met), met ? 3 : -4, cupLine));
             }
         }
         int trophy = trophyKind(game, club, from);
         if (trophy >= 0) { // CUP65-09: a cup won or a final reached shows in the verdict
             delta += trophy == 1 ? TROPHY_WON_DELTA : TROPHY_FINAL_DELTA;
-            lines.append(LanguageModLoader.getValue(trophy == 1 ? "committee_review_trophy_won"
-                    : "committee_review_trophy_final")).append('\n');
+            String trophyLine = LanguageModLoader.getValue(trophy == 1 ? "committee_review_trophy_won"
+                    : "committee_review_trophy_final");
+            lines.append(trophyLine).append('\n');
+            aims.add(new com.rndmodgames.futtoboru.data.SeasonVerdict.Aim(SeasonVerdicts.AIM_TROPHY,
+                    SeasonVerdicts.trophyStars(trophy == 1), trophy == 1 ? TROPHY_WON_DELTA : TROPHY_FINAL_DELTA,
+                    trophyLine));
         }
+        boolean notJudged = newMan(c, today, ours ? newManDays(game) : NEW_MAN_DAYS);
         if (newMan(c, today, ours ? newManDays(game) : NEW_MAN_DAYS)) {
             delta = 0; // FIX-AGM: a man engaged in the season's last weeks is not judged on a season he did not run
         }
@@ -1249,19 +1270,31 @@ public final class CommitteeManager {
                 com.rndmodgames.futtoboru.engine.career.CraftLearning.aiSeason(game, judged, club, today.toLocalDate());
             }
             if (ours && fame != 0) {
-                lines.append(LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down"))
-                        .append('\n');
+                String fameLine = LanguageModLoader.format(fame > 0 ? "committee_review_fame_up" : "committee_review_fame_down");
+                lines.append(fameLine).append('\n');
+                extras.append(fameLine).append('\n');
             }
         }
         if (c.getRoute() != null && c.getRoute().result != null) {
-            lines.append(RouteGoals.resultText(game, c.getRoute())).append('\n'); // ARG67-10
+            String routeLine = RouteGoals.resultText(game, c.getRoute());
+            lines.append(routeLine).append('\n'); // ARG67-10
+            extras.append(routeLine).append('\n');
         }
         c.setConfidence(clamp(c.getConfidence() + delta));
+        // WK-04: the verdict (aims with stars, money, three men, the board's word), kept for every club (D31)
+        com.rndmodgames.futtoboru.data.SeasonVerdict verdict = SeasonVerdicts.build(club, c, year, aims,
+                SeasonWindow.startOfSeason(year, java.time.Month.AUGUST).atStartOfDay(), today,
+                balance, confidenceBefore, c.getConfidence(), notJudged);
+        c.setVerdict(verdict);
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + " judged: "
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
         if (ours && messages != null) {
+            boolean manager = com.rndmodgames.futtoboru.engine.club.ClubRoles
+                    .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(game, club));
+            String body = manager ? (SeasonVerdicts.letterBody(club, verdict)
+                    + (extras.length() > 0 ? "\n\n" + extras.toString().strip() : "")) : lines.toString().strip();
             Message m = letter(game, club, c, MSG_REVIEW, today, "msg_committee_review_title", "msg_committee_review_text", Season.shown(year),
-                    lines.toString().strip(), LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
+                    body, LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
             messages.deliverMessage(m);
         }
     }

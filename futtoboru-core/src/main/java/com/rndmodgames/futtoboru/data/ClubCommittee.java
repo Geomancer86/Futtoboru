@@ -106,6 +106,17 @@ public class ClubCommittee implements Serializable {
         this.stageAim = stageAim;
     }
 
+    /** WK-04: the board's verdict on the last season it judged (aims, money, men, word), or null; optional in saves */
+    private SeasonVerdict verdict;
+
+    public SeasonVerdict getVerdict() {
+        return verdict;
+    }
+
+    public void setVerdict(SeasonVerdict verdict) {
+        this.verdict = verdict;
+    }
+
     /** ARG67-10: the season's route objective, or null */
     public RouteGoalState getRoute() {
         return route;

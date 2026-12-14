@@ -99,6 +99,11 @@ public class HomeScreenTable extends VisTable {
                 cards.add(week).colspan(3);
                 cards.row();
             }
+            VisTable verdict = seasonVerdictCard(); // WK-04: the season's verdict, until the next season's first match
+            if (verdict != null) {
+                cards.add(verdict).colspan(3);
+                cards.row();
+            }
             cards.add(fixtureCard(dashboard));
             cards.add(leagueCard(dashboard));
             cards.add(lastResultCard(dashboard));
@@ -365,6 +370,18 @@ public class HomeScreenTable extends VisTable {
         card.add(rows).growX().left();
         card.row();
         return card;
+    }
+
+    /** WK-04: the season-end verdict card for a club on the manager's rung, or null (none judged, or another rung) */
+    private VisTable seasonVerdictCard() {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        if (club == null || !com.rndmodgames.futtoboru.engine.club.ClubRoles
+                .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(save, club))) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.SeasonVerdict v = SeasonVerdictCard.shown(club, club.getCommittee());
+        return v == null ? null : new SeasonVerdictCard(club, v);
     }
 
     /** GP-06: "This week" for a club on the manager's rung (by the rung, no era literal, D80); null on any other */
