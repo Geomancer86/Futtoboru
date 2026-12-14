@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.StartingTerms;
+import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 
 /**
  * REV-ENG65-MONEY: plays an England 1965-66 career (instant result) to {@code -Deng65m.to} (default 15 Jan 1966) and
@@ -51,6 +52,10 @@ class Eng65MoneyReviewTest {
                 }
             }
             aiSigning(o, r, sample, season, "START");
+            Map<Club, BigDecimal> startBal = new java.util.LinkedHashMap<>();
+            for (Club c : sample) {
+                startBal.put(c, c.getClubBalance());
+            }
             LocalDate nextWeek = r.today();
             Map<String, Integer> letters = new TreeMap<>();
             Set<Long> seen = new HashSet<>();
@@ -70,6 +75,10 @@ class Eng65MoneyReviewTest {
             int s2 = ContractCalendar.seasonOf(r.today());
             snapshot(o, r, mine, s2, "END");
             aiSigning(o, r, sample, s2, "END");
+            // ENG65MB-05: the richest AI clubs' balances, start to end (do they have the sinks the player's club lacks?)
+            startBal.entrySet().stream().sorted((a, b) -> b.getValue().compareTo(a.getValue())).limit(10)
+                    .forEach(e -> o.append("AIBAL ").append(e.getKey().getName()).append(' ').append(e.getValue())
+                            .append(" -> ").append(e.getKey().getClubBalance()).append('\n'));
             o.append("LETTERS by type ").append(letters).append(" total ").append(seen.size()).append('\n');
             // gates per head, home sides, dedup
             Set<Long> ids = new HashSet<>();
@@ -147,7 +156,8 @@ class Eng65MoneyReviewTest {
     }
 
     private static void aiSigning(StringBuilder o, Career1965 r, List<Club> clubs, int season, String tag) {
-        int n = 0, billOver = 0, yes = 0, yesMin = 0;
+        int n = 0, billOver = 0, yes = 0, yesMin = 0, refused = 0, rMoney = 0, rBand = 0, rMeans = 0, rMen = 0;
+        List<String> why = new ArrayList<>();
         double minRatio = 9, sum = 0;
         List<String> worst = new ArrayList<>();
         for (Club c : clubs) {
@@ -171,8 +181,31 @@ class Eng65MoneyReviewTest {
             }
             ContractBand mb = StartingTerms.meansBand(r.game, c, band, season + 1, r.today());
             BigDecimal mid = mb.getSeasonWageMin().add(mb.getSeasonWageMax()).divide(BigDecimal.valueOf(2));
-            if (Committee.previewSigning(r.game, c, mid).approved()) {
+            Committee.WageDecision d = Committee.previewSigning(r.game, c, mid);
+            if (d.approved()) {
                 yes++;
+            } else { // ENG65MB-01: why a club refuses
+                refused++;
+                BigDecimal bandW = Committee.bandWeekly(c);
+                boolean overBand = mid.compareTo(bandW) > 0;
+                boolean overMeans = means != null && bill.add(mid).compareTo(means) > 0;
+                if (d.shortOfMoney()) {
+                    rMoney++;
+                }
+                if (overBand) {
+                    rBand++;
+                }
+                if (overMeans) {
+                    rMeans++;
+                }
+                if (d.shortOfMen() > 0) {
+                    rMen++;
+                }
+                if (why.size() < 8) {
+                    why.add(c.getName() + " mid " + mid + " band " + bandW + " bill " + bill + " means " + means
+                            + " bal " + c.getClubBalance() + " needed " + Signings.needed(c, mid) + " vote "
+                            + d.yes() + "-" + d.no() + (d.shortOfMoney() ? " SHORTMONEY" : ""));
+                }
             }
             if (Committee.previewSigning(r.game, c, mb.getSeasonWageMin()).approved()) {
                 yesMin++;
@@ -181,6 +214,11 @@ class Eng65MoneyReviewTest {
         o.append(tag).append(" AI clubs n=").append(n).append(" billOverMeans ").append(billOver)
                 .append(" (mean ratio ").append(billOver == 0 ? 0 : sum / billOver).append(") sign at meansBand mid ")
                 .append(yes).append(" sign at min ").append(yesMin).append(" ").append(worst).append('\n');
+        o.append(tag).append(" REFUSED ").append(refused).append(" shortOfMoney ").append(rMoney).append(" midOverBand ")
+                .append(rBand).append(" billPlusMidOverMeans ").append(rMeans).append(" shortOfMen ").append(rMen).append('\n');
+        for (String w : why) {
+            o.append(tag).append(" WHY ").append(w).append('\n');
+        }
     }
 
     @Test

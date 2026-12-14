@@ -41,8 +41,8 @@ public class MatchScheduler {
      */
     BigDecimal ticketPrice(Club seller, Match match) {
         // FIX-ECORATE: one price for the sale and the gate book's forecast (GatePrice.salePounds)
-        return com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(seller, economyOf(seller, match), match,
-                matchDay(match));
+        return com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(game.getCurrentGame(), seller,
+                economyOf(seller, match), match, matchDay(match));
     }
 
     private java.time.LocalDate matchDay(Match match) {

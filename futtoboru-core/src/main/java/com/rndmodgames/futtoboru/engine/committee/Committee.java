@@ -158,7 +158,8 @@ public final class Committee {
             overMeans = 0; // above the secretary's band the members still vote, on the band alone
             relief = true;
         }
-        double shortfall = signing && !relief && club != null && weekly != null ? Signings.shortfall(club, weekly) : 0;
+        double shortfall = signing && !relief && club != null && weekly != null ? Signings.shortfall(club, weekly,
+                game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null) : 0;
         boolean shortOfMoney = shortfall > 0;
         if (weekly == null || (weekly.compareTo(band) <= 0 && overMeans <= 0 && !shortOfMoney)) {
             return new WageDecision(true, false, 0, 0, band);

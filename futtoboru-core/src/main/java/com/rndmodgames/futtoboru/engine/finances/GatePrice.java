@@ -95,6 +95,29 @@ public final class GatePrice {
     }
 
     /**
+     * ENG65MB-04: {@link #salePounds(Club, ClubEconomy, Match, LocalDate)} at a ground that is nobody's own (a neutral
+     * venue, a continental tie): the drawn "home" club's own ladder set the price, so a semi-final of two small clubs
+     * sold at a Fourth Division price in a big stadium. The gate there is the dearer of the two clubs' prices (each as
+     * its own ground would charge, the same rule for every club). Any other match: the home club's price alone.
+     */
+    public static BigDecimal salePounds(SaveGame game, Club seller, ClubEconomy economy, Match match, LocalDate day) {
+        BigDecimal price = salePounds(seller, economy, match, day);
+        if (game == null || match == null || (match.getVenue() == null && !match.isContinental())
+                || match.getAwayClubId() == null) {
+            return price;
+        }
+        Club away = game.getClubById(match.getAwayClubId());
+        if (away == null || away == seller) {
+            return price;
+        }
+        ClubEconomy theirs = ClubEconomies.of(game, away, day);
+        if (theirs == null) {
+            return price;
+        }
+        return price.max(salePounds(away, theirs, match, day));
+    }
+
+    /**
      * The club's admission for {@code match} in engine pounds on {@code day} ({@link #matchPence}). ECO-08
      * (ECONOMY_1965 §4.1): admission is football rule/market money, not a price index, so it takes no inflation
      * factor. ECO-12: from 1946 the country's dated admission table sets the League price; the club's own step, the

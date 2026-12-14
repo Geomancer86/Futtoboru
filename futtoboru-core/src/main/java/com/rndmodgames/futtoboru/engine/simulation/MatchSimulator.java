@@ -734,7 +734,8 @@ public class MatchSimulator {
      * League model (about 58% of the ground) and only on the days the tie was known, while the result recorded 60-90%
      * of the ground: an FA Cup tie booked about 0.11 a head against a League gate's 0.15 at a dearer price, a replay
      * drawn four days out 0.04 (Bournemouth v Brentford, 12,585 recorded and 520 booked). 0 for a League match, a
-     * friendly, a continental tie (its own gate) or a charity cup tie. Any club alike; the price is untouched.
+     * friendly. ENG65MB-04: a continental and a charity cup tie have it too (the exclusion left their sale at the League model's
+     * 58% against a recorded crowd of 60-90%: 0.139 and 0.07-0.12 a head against the League's 0.207). Any club alike; the price is untouched.
      *
      * @param daysLeft whole days to the match (0 on the day)
      */
@@ -745,7 +746,7 @@ public class MatchSimulator {
                 && match.getVenue() == null;
         if (match == null || home == null || match.getMatchType() == null
                 || (match.getMatchType() != Match.CUP_MATCH && !league)
-                || match.isContinental() || match.getCharity() != null || daysLeft < 0) {
+                || daysLeft < 0) {
             return 0;
         }
         int free = league ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(home, match) : 0;

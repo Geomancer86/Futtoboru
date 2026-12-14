@@ -140,11 +140,71 @@ public final class StartingTerms {
         // FIX-JUJ-C: a club whose bill already sits within its means never asks its best-paid man for less than he has:
         // the cap was the means over a squad, an average, and pulled every renewal ask of a pack-paid club down with it
         BigDecimal top = goingWage(club);
+        if (top == null && band.isSeasonWageUncapped()) {
+            top = payScaleTop(club); // ENG65MB-02: an uncapped band's top is a tier figure, not a wage: the club's own best man is the scale
+        }
+        BigDecimal floor = ContractBand.ofShillings(minWageShillings(club));
         if (top != null && ContractTerms.wageBill(club, false).compareTo(means) <= 0) {
-            capPounds = capPounds.max(top);
+            // ENG65MB-02: and when the band asks more of this squad than the pack pays it (Celtic: a 107 star, the rest on
+            // 35-47, every ask at 1.5 times the wage), the whole band shrinks by what the squad is paid over what it asks,
+            // so the asks fall to the pay scale; the spread stays (never below MIN_ASK_SCALE of the best man's wage)
+            double spread = paidOverAsked(club, band, day);
+            if (spread < 1.0) {
+                capPounds = ContractBand.ofShillings((int) Math.ceil(ContractBand.shillings(top) * Math.max(spread, MIN_ASK_SCALE)));
+            } else {
+                capPounds = capPounds.max(top); // FIX-JUJ-C
+            }
+            // ENG65MB-03: and the least a man asks is the low end of what the squad is paid (as the pack pays it), so a
+            // falling means does not take the band floor to nothing
+            BigDecimal low = goingLow(club);
+            if (low != null) {
+                floor = floor.max(low);
+            }
         }
         return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band
-                : band.scaledTo(capPounds, ContractBand.ofShillings(minWageShillings(club))); // BIG67-03: the spread stays
+                : band.scaledTo(capPounds, floor); // BIG67-03: the spread stays
+    }
+
+    /** ENG65MB-02: the least a rich club's ask band shrinks to the pay scale, as a share of its best man's wage (placeholder, D30) */
+    public static final double MIN_ASK_SCALE = 0.65;
+
+    /** ENG65MB-02: what the club's professionals are paid over what {@code band} would have them ask (1 with none) */
+    public static double paidOverAsked(Club club, ContractBand band, java.time.LocalDate day) {
+        if (club == null || club.getPlayers() == null) {
+            return 1.0;
+        }
+        double paid = 0;
+        double asked = 0;
+        for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+            PlayerContract c = p != null ? club.getContractForPlayer(p.getId()) : null;
+            if (c == null || c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
+                continue;
+            }
+            paid += c.getWeeklyWage().doubleValue();
+            asked += ContractTerms.askingWage(p, band, day).doubleValue();
+        }
+        return asked > 0 ? paid / asked : 1.0;
+    }
+
+    /**
+     * ENG65MB-03: the quarter-point of the club's professional wages (its money), what the lower-paid half of a pack
+     * squad earns; null with fewer than four professionals.
+     */
+    public static BigDecimal goingLow(Club club) {
+        if (club == null || club.getPlayerContracts() == null) {
+            return null;
+        }
+        java.util.List<BigDecimal> pros = new java.util.ArrayList<>();
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && c.getIsActive() && !c.isAmateur() && c.getWeeklyWage() != null && c.getWeeklyWage().signum() > 0) {
+                pros.add(c.getWeeklyWage());
+            }
+        }
+        if (pros.size() < 4) {
+            return null;
+        }
+        pros.sort(null);
+        return pros.get(pros.size() / 4);
     }
 
     /**
