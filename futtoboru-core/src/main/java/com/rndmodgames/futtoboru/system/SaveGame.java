@@ -399,6 +399,8 @@ public class SaveGame implements Serializable {
     private com.rndmodgames.futtoboru.engine.era.PoliticsState politics;
     /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
     private Integer delegateStanding;
+    /** WHO-RUNS (D93): the answer to "who runs training": "trainer" or "manager"; null = not asked yet. Optional. */
+    private String trainingRunner;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
@@ -746,6 +748,14 @@ public class SaveGame implements Serializable {
     }
 
     /** DELEG-01: the standing delegation policies of every club (never null; empty in older saves) */
+    public String getTrainingRunner() {
+        return trainingRunner;
+    }
+
+    public void setTrainingRunner(String trainingRunner) {
+        this.trainingRunner = trainingRunner;
+    }
+
     public List<com.rndmodgames.futtoboru.data.DelegationPolicy> getDelegationPolicies() {
         if (delegationPolicies == null) {
             delegationPolicies = new ArrayList<>();
