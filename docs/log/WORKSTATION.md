@@ -2156,3 +2156,4 @@
 - 2026-12-14 WS PM · RED · jenkins fast #586 (develop 2eede2194, aborted at 150 min, 3975 tests, 8 failed): 7 to FIX-RED-1214D, FixArgRev07b already in FIX-ARGM-07. CLAIM FIX-RED-1214D.
 - 2026-12-14 WS PM · MERGE · ws/FIX-ARGM-07 (FixArgRev07b test used Primera B, now zoned: uses Primera C; AiWageTrim: an AI club in debt over its means cuts its pro wages toward means, at most 10% a month (placeholder): AI p25 0.15 -> 0.24, median 0.72 -> 0.88; trainer changes 15%). CLAIM FIX-ARGM-08; 1968-71 name pairs -> research B3.
 - 2026-12-14 WS PM · MERGE · ws/FIX-RED-1214D (fast #586 reds: training pin gets cup ties, ground typo id, pyramid links 3, cup draw letter names the opponent only, 1967 opening re-pinned to Sun 5 Mar (FIX-NAC67-A data), 69 @manager word variants added for keys after 10 Dec). Jenkinsfile: fast tier timeout 150 -> 240 min (#583/#585/#586 all aborted at 150 before finishing the suite).
+- 2026-12-14 WS PM · CLAIM · REV-ENG65-MONEY-B.
