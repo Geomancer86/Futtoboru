@@ -1478,7 +1478,7 @@ public final class SplitYear {
             }
             if (ForeignLeagues.Split.TIE_EXTRA_TIME.equals(word)) {
                 if (!Boolean.TRUE.equals(m.getExtraTime())) {
-                    CupBracketManager.playExtraTime(m, random);
+                    CupBracketManager.playExtraTime(game, m, random);
                 }
             } else if (ForeignLeagues.Split.TIE_PENALTIES.equals(word)) {
                 PenaltyShootout.record(m, PenaltyShootout.playAfter(game, m, random));

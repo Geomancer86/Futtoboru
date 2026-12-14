@@ -825,6 +825,35 @@ public final class InstantMatchEngine implements MatchEngine {
      * calibrated base mean times the side's attack share of the two strengths (1 when level) to the strength
      * exponent, times the half's share of the match's goals; at most {@code cap}.
      */
+    /**
+     * CAL-ET: the goals two level sides are expected to score in {@code minutes} more of a match on {@code date} at a
+     * club of {@code homeCountry} in {@code competition}, {home, away}: the instant result's own rate of the day (the
+     * era rows of {@code era/scoring.json} and the laws of the day), scaled from ninety minutes. Both engines are
+     * calibrated to the same dated bands, so this is the match's scoring rate whichever engine played the ninety. On a
+     * neutral ground neither side has the home edge.
+     */
+    public static double[] levelMeans(java.time.LocalDate date, String homeCountry, String competition, int minutes,
+            boolean neutral) {
+        double perSide = BASE_MEAN_GOALS * EraScoring.goals(date, homeCountry, competition)
+                * LawGoals.factor(date, competition, homeCountry) * minutes / FULL_TIME;
+        double edge = neutral ? 1.0 : EraScoring.homeAdvantage(date, homeCountry, competition, HOME_ADVANTAGE_MULTIPLIER);
+        return new double[] { perSide * edge, perSide };
+    }
+
+    /** CAL-ET: a Poisson draw of mean {@code mean}, at most {@link #MAX_GOALS} (one uniform, as generateScore). */
+    public static int poisson(double mean, RandomSource random) {
+        double r = random.nextDouble();
+        double p = Math.exp(-mean);
+        double cumulative = p;
+        int goals = 0;
+        while (r > cumulative && goals < MAX_GOALS) {
+            goals++;
+            p *= mean / goals;
+            cumulative += p;
+        }
+        return goals;
+    }
+
     static int generateScore(double teamStrength, double opponentStrength, double halfShare, int cap,
             RandomSource random) {
         return generateScore(teamStrength, opponentStrength, halfShare, cap, STRENGTH_EXPONENT, random);

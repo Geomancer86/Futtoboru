@@ -8,6 +8,7 @@ import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.simulation.InstantMatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.Log;
 
@@ -513,18 +514,25 @@ public class CupBracketManager {
     }
 
     /**
-     * C2-10: thirty more minutes of a level match on the instant result. Placeholder (D30): each side scores once
-     * with chance 0.3 ({@code extra-time:<id>}); the goals join the match's score.
+     * C2-10, CAL-ET: thirty more minutes of a level match ({@code extra-time:<id>}); the goals join the match's score.
      */
     private void playExtraTime(Match match) {
-        playExtraTime(match, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+        playExtraTime(currentGame, match, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
     }
 
-    /** FIX-KO-TIES: the same thirty minutes for a tie another competition settles (the zoned Nacional's knock-out). */
-    public static void playExtraTime(Match match, com.rndmodgames.futtoboru.engine.random.RandomSource root) {
+    /**
+     * FIX-KO-TIES, CAL-ET: thirty more minutes of a level match, for every competition that plays them. Each side
+     * scores at the match's own rate for thirty minutes ({@link InstantMatchEngine#levelMeans}: the dated era rows of
+     * the day, home country and competition, the laws of the day), a Poisson draw each on {@code extra-time:<id>};
+     * whether a tie goes to extra time at all is the competition's dated tie rules (C2-11). Placeholder (D30): no
+     * tiredness, the same rate per minute as the ninety.
+     */
+    public static void playExtraTime(SaveGame game, Match match,
+            com.rndmodgames.futtoboru.engine.random.RandomSource root) {
         com.rndmodgames.futtoboru.engine.random.RandomSource r = root.fork("extra-time:" + match.getId());
-        int home = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
-        int away = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
+        double[] mean = extraTimeMeans(game, match);
+        int home = InstantMatchEngine.poisson(mean[0], r);
+        int away = InstantMatchEngine.poisson(mean[1], r);
         match.setHomeGoals((match.getHomeGoals() != null ? match.getHomeGoals() : 0) + home);
         match.setAwayGoals((match.getAwayGoals() != null ? match.getAwayGoals() : 0) + away);
         match.setExtraTime(Boolean.TRUE);
@@ -532,8 +540,18 @@ public class CupBracketManager {
                 + match.getHomeGoals() + "-" + match.getAwayGoals());
     }
 
-    /** Placeholder (D30): the chance a side scores in extra time on the instant result. */
-    static final double EXTRA_TIME_GOAL_CHANCE = 0.3;
+    /** CAL-ET: the minutes of extra time (two halves of fifteen). */
+    static final int EXTRA_TIME_MINUTES = 30;
+
+    /** CAL-ET: the goals each side, {home, away}, is expected to score in extra time of {@code match}. */
+    static double[] extraTimeMeans(SaveGame game, Match match) {
+        java.time.LocalDateTime when = match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : game != null ? game.getGameDate() : null;
+        return InstantMatchEngine.levelMeans(when != null ? when.toLocalDate() : null,
+                com.rndmodgames.futtoboru.engine.era.EraRules.homeCountryOf(game, match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match), EXTRA_TIME_MINUTES,
+                match.getVenue() != null);
+    }
 
     /**
      * Determine winner of a completed match

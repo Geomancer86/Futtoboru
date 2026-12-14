@@ -133,11 +133,12 @@
         "ai.levelAttackMinute": 55,
         "action.heartFromGoals": 1,
         "action.heartGain": 0.3,
-        "action.heartMaxSteps": 3
+        "action.heartMaxSteps": 3,
+        "ai.wShot": 2.1
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest). ECS (CAL-65e): Scottish First Division keepers reach further than the clock's (4.01 to ~3.64 goals a game, real 3.69). CAL-DRIFT (ecs-0.75): keepers 0.30/0.53 to 0.15/0.35 (AI sheets). CAL-DRAWS (ecs-0.76): a level side goes at them from the 55th minute and a side behind plays nervier (heartFromGoals 1, heartGain 0.3): all 306 fixtures, draws 28.1 % to 19.3 % (real 16.3), home 46.1 to 51.6 % (real 51.3); goals ~3.1 (real 3.69, open)."
+      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest). ECS (CAL-65e): Scottish First Division keepers reach further than the clock's (4.01 to ~3.64 goals a game, real 3.69). CAL-DRIFT (ecs-0.75): keepers 0.30/0.53 to 0.15/0.35 (AI sheets). CAL-DRAWS (ecs-0.76): a level side goes at them from the 55th minute and a side behind plays nervier (heartFromGoals 1, heartGain 0.3): all 306 fixtures, draws 28.1 % to 19.3 % (real 16.3), home 46.1 to 51.6 % (real 51.3); goals ~3.1 (real 3.69, open). CAL-ET (ecs-0.77): ai.wShot 2.1 (AI sheets, 300 fixtures: 3.11 to 3.68 goals a game, home 52.3 / draws 17.3 / away 30.3 %, real 3.69, 51.3 / 16.3; 1.8 gave 3.43 and 20.3 % draws)."
     },
     {
       "id": "postwar-scottish-league-second",
