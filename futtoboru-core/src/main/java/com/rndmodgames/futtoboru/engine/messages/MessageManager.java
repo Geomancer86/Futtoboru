@@ -237,7 +237,8 @@ public class MessageManager {
             for (Message existing : currentGame.getAllMessages()) {
                 if (existing != null && 
                     existing.getMessageType() != null && existing.getMessageType().equals(message.getMessageType()) &&
-                    existing.getTitle() != null && existing.getTitle().equals(message.getTitle())) {
+                    existing.getTitle() != null && existing.getTitle().equals(message.getTitle())
+                    && isSameLetter(existing, message, currentGame)) {
                     Log.info(Log.ENGINE_MESSAGES, "MessageManager", "Duplicate message detected by type/title: " + message.getMessageType() + " / " + message.getTitle());
                     Log.info(Log.ENGINE_MESSAGES, "MessageManager: Duplicate message detected by type/title: " + message.getMessageType() + " / " + message.getTitle());
                     return;
@@ -272,6 +273,17 @@ public class MessageManager {
         Log.info(Log.ENGINE_MESSAGES, "MessageManager: Delivered message ID " + message.getId() + ": " + message.getTitle() + " (Total messages: " + totalMessages + ")");
     }
     
+    /** FIX-JUJ-C: type + title alone is not a duplicate (a recurring letter has a fixed title); same day or same body is. */
+    static boolean isSameLetter(Message existing, Message incoming, SaveGame game) {
+        if (existing.getPlainTextMessage() != null
+                && existing.getPlainTextMessage().equals(incoming.getPlainTextMessage())) {
+            return true;
+        }
+        java.time.LocalDateTime a = existing.getMessageTime();
+        java.time.LocalDateTime b = incoming.getMessageTime() != null ? incoming.getMessageTime() : game.getGameDate();
+        return a != null && b != null && a.toLocalDate().equals(b.toLocalDate());
+    }
+
     // ========================================
     // WELCOME MESSAGE CREATION METHODS
     // ========================================
