@@ -1373,7 +1373,7 @@ public class ContractManager {
         int locals = 0;
         ClubJudges judges = ClubJudges.of(g, club, random());
         Regens.Door door = Regens.Door.of(g); // RG-6: the player's club's local men may be regens as the others' (D31)
-        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(g, club, band); guard++) {
+        for (int guard = 0; guard < MAX_SIGNINGS && needsMenToTarget(g, club, band); guard++) {
             Position.Line line = shortLine(g, club);
             Player p = bestFreeAgent(g, line, club, releasedBy, judges, day);
             if (p != null) {
@@ -1552,6 +1552,20 @@ public class ContractManager {
                 com.rndmodgames.localization.GameFormat.integer(bandOf(g, club, season).getMinimumSquad()));
     }
 
+    /** JUJ-03: men the committee tops a squad up to beyond the band's minimum (as the AI clubs' own target; placeholder, D30) */
+    public static final int FILL_OVER_MINIMUM = 2;
+
+    /**
+     * JUJ-03 (D31): the player's committee fills to what the AI clubs aim at (the minimum squad plus
+     * {@link #FILL_OVER_MINIMUM}, at most the band's squad size), so an ignored retained list does not leave the
+     * squad at the bare minimum.
+     */
+    static boolean needsMenToTarget(SaveGame g, Club club, ContractBand band) {
+        int target = Math.max(band.getMinimumSquad(), Math.min(band.getSquadSize(),
+                band.getMinimumSquad() + FILL_OVER_MINIMUM));
+        return club.getPlayers().size() < target || !ClubShape.canField(g, club);
+    }
+
     static boolean needsMen(SaveGame g, Club club, ContractBand band) {
         return club.getPlayers().size() < band.getMinimumSquad() || !ClubShape.canField(g, club);
     }
@@ -1674,7 +1688,8 @@ public class ContractManager {
             g.getCandidates().remove(known); // SQD-01: a released man engaged by the committee leaves the pool too
         }
         RandomSource rng = root.fork("contracts:sign:" + season + ":" + club.getId() + ":" + idOf(p));
-        boolean professional = band.getProfessionalShare() > 0 && rng.nextDouble() < band.getProfessionalShare();
+        boolean professional = band.getProfessionalShare() > 0
+                && rng.nextDouble() < StartingTerms.proShareAtClub(club, band.getProfessionalShare());
         // FIX-DEBT (D31): what the ground and last year's books let the club pay; a club with no room left for even
         // the least wage engages him as an amateur (expenses only)
         LocalDate today = g.getGameDate() != null ? g.getGameDate().toLocalDate() : start.toLocalDate();
@@ -1710,6 +1725,10 @@ public class ContractManager {
             }
             if (shortRelief && band.getSeasonWageMax() != null && wage.compareTo(band.getSeasonWageMax()) > 0) {
                 wage = band.getSeasonWageMax(); // MEANS-01: never above the band's season maximum
+            }
+            BigDecimal scaleTop = StartingTerms.payScaleTop(club); // JUJ-04: a new man asks what the club pays its best
+            if (scaleTop != null && wage.compareTo(scaleTop) > 0) {
+                wage = scaleTop;
             }
             c.setWeeklyWage(wage);
             c.setSummerWage(rng.nextDouble() < band.getSummerPayShare() ? ContractTerms.summerFor(wage, band)

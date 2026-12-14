@@ -170,8 +170,10 @@ public class NameGenerator {
                 }
             }
         }
+        NamePool pool = DatabaseLoader.getInstance().getOwnNamePool(country);
         String[] name = generateForCountry(country, birthYear, rng);
         for (int k = 1; k <= MAX_DISTINCT && (full.contains(fullKey(name[0], name[1]))
+                || (pool != null && pool.isBarredSurname(name[1])) // JUJ-07: never a famous real coach's surname
                 || sameTradeSurnames.contains(name[1].toLowerCase(java.util.Locale.ROOT)) || clashes(name, taken)); k++) {
             name = generateForCountry(country, birthYear, rng.fork("name-world:" + k + ":" + name[0] + " " + name[1]));
         }

@@ -72,17 +72,22 @@ class FixNac67DTests extends BaseTest {
     void nac07GeneratedNamesNeverReuseAWorldName() {
         Country argentina = DatabaseLoader.getInstance().getCountryByDataId("argentina");
         Profession trainer = DatabaseLoader.getInstance().getProfessionByDataId(Profession.TRAINER);
-        String[] first = NameGenerator.generateForCountry(argentina, 1927, RandomSource.seeded(5L));
+        long seed = 5L; // JUJ-07: a draw that is not a famous coach's barred surname
+        while (DatabaseLoader.getInstance().getOwnNamePool(argentina).isBarredSurname(
+                NameGenerator.generateForCountry(argentina, 1927, RandomSource.seeded(seed))[1])) {
+            seed++;
+        }
+        String[] first = NameGenerator.generateForCountry(argentina, 1927, RandomSource.seeded(seed));
         Person real = new Person();
         real.setName(first[0]);
         real.setLastname(first[1]);
         real.setPrimaryProfession(trainer);
-        String[] again = NameGenerator.generateInWorld(argentina, 1927, RandomSource.seeded(5L), List.of(real),
+        String[] again = NameGenerator.generateInWorld(argentina, 1927, RandomSource.seeded(seed), List.of(real),
                 trainer.getId(), null);
         assertNotEquals((first[0] + " " + first[1]).toLowerCase(), (again[0] + " " + again[1]).toLowerCase());
         assertNotEquals(first[1].toLowerCase(), again[1].toLowerCase(), "no second trainer of that surname");
         // free draw is kept as is
-        assertEquals(first[0] + first[1], NameGenerator.generateInWorld(argentina, 1927, RandomSource.seeded(5L),
+        assertEquals(first[0] + first[1], NameGenerator.generateInWorld(argentina, 1927, RandomSource.seeded(seed),
                 List.of(), trainer.getId(), null)[0] + first[1]);
     }
 

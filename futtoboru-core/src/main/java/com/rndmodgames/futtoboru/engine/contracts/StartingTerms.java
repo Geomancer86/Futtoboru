@@ -64,6 +64,54 @@ public final class StartingTerms {
     private StartingTerms() {
     }
 
+    /** JUJ-04: engagements a squad needs before its own pay scale and mix of paid and unpaid men lead (placeholder, D30) */
+    public static final int SCALE_MIN_MEN = 8;
+
+    /**
+     * JUJ-04 (D31): the share of paid men a new engagement is drawn on: the club's own mix once it has
+     * {@link #SCALE_MIN_MEN} engagements (a club of half amateurs does not sign all professionals), else the band's.
+     */
+    public static double proShareAtClub(Club club, double bandShare) {
+        if (club == null || club.getPlayerContracts() == null) {
+            return bandShare;
+        }
+        int all = 0;
+        int paid = 0;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c == null || !c.getIsActive()) {
+                continue;
+            }
+            all++;
+            if (!c.isAmateur() && c.getWeeklyWage() != null && c.getWeeklyWage().signum() > 0) {
+                paid++;
+            }
+        }
+        return all >= SCALE_MIN_MEN && paid > 0 ? paid / (double) all : bandShare;
+    }
+
+    /**
+     * JUJ-04 (D31): the best weekly wage the club pays today (its pay scale's top), or null when fewer than
+     * {@link #SCALE_MIN_MEN} are engaged or none is paid: a signing never asks above it.
+     */
+    public static BigDecimal payScaleTop(Club club) {
+        if (club == null || club.getPlayerContracts() == null) {
+            return null;
+        }
+        int all = 0;
+        BigDecimal top = null;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c == null || !c.getIsActive()) {
+                continue;
+            }
+            all++;
+            if (!c.isAmateur() && c.getWeeklyWage() != null && c.getWeeklyWage().signum() > 0
+                    && (top == null || c.getWeeklyWage().compareTo(top) > 0)) {
+                top = c.getWeeklyWage();
+            }
+        }
+        return all >= SCALE_MIN_MEN ? top : null;
+    }
+
     /** ARG68-09: the most a man asks at a club, as a multiple of its means shared over a squad (placeholder, D30) */
     public static final double MEANS_ASK_MULTIPLE = 2.0;
 

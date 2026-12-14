@@ -250,6 +250,11 @@ public final class MemberClubs {
     /** ECO-ARG-B: the share of a month's surplus a club of its own money puts into its institution (placeholder, D30) */
     public static final BigDecimal WORKS_SHARE = new BigDecimal("0.8");
 
+    /** JUJ-02: a balance above this many reserves offers a share of the excess each month (placeholder, D30) */
+    public static final BigDecimal WORKS_EXCESS_MULTIPLE = new BigDecimal("2");
+    /** JUJ-02: the share of that excess offered a month (placeholder, D30) */
+    public static final BigDecimal WORKS_EXCESS_SHARE = new BigDecimal("0.1");
+
     /** ECO-ARG-B: the reserve it keeps first, in years of its players' wage bill (placeholder, D30) */
     public static final BigDecimal WORKS_RESERVE_YEARS = new BigDecimal("0.5");
 
@@ -273,20 +278,28 @@ public final class MemberClubs {
         if (m.getWorksOffer() != null) {
             WorksProposals.lapse(club); // last month's proposal went unanswered: the money stays in the bank
         }
-        if (base != null && balance.compareTo(base) > 0) {
-            BigDecimal reserve = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)
-                            .multiply(BigDecimal.valueOf(52)).multiply(WORKS_RESERVE_YEARS);
-            spent = balance.subtract(base).multiply(WORKS_SHARE).min(balance.subtract(reserve).max(BigDecimal.ZERO))
-                    .setScale(2, RoundingMode.HALF_UP);
-            if (spent.signum() > 0 && game != null && club == game.getCurrentClub()) {
-                // D41: the player's own club proposes; nothing is spent without the secretary's word
-                WorksProposals.propose(club, spent, day.atStartOfDay(), messages);
-                spent = BigDecimal.ZERO;
-            } else if (spent.signum() > 0) {
-                WorksProposals.spend(club, spent, day.atStartOfDay());
-            }
+        BigDecimal reserve = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)
+                .multiply(BigDecimal.valueOf(52)).multiply(WORKS_RESERVE_YEARS);
+        BigDecimal room = balance.subtract(reserve).max(BigDecimal.ZERO);
+        // JUJ-01: base is the high-water mark of the balance; only ground gained beyond it is skimmed, so a month in
+        // the red is not taken back by skimming the months that mend it
+        BigDecimal gain = base != null && balance.compareTo(base) > 0
+                ? balance.subtract(base).multiply(WORKS_SHARE) : BigDecimal.ZERO;
+        // JUJ-02: the secretary's club, with a balance well above the reserve, is offered a slice of the excess even
+        // when the month brought no new high (he may decline it; an AI club spends by the gain rule alone)
+        BigDecimal excess = game != null && club == game.getCurrentClub()
+                ? balance.subtract(reserve.multiply(WORKS_EXCESS_MULTIPLE)).max(BigDecimal.ZERO)
+                        .multiply(WORKS_EXCESS_SHARE) : BigDecimal.ZERO;
+        spent = gain.max(excess).min(room).setScale(2, RoundingMode.HALF_UP);
+        if (spent.signum() > 0 && game != null && club == game.getCurrentClub()) {
+            // D41: the player's own club proposes; nothing is spent without the secretary's word
+            WorksProposals.propose(club, spent, day.atStartOfDay(), messages);
+            spent = BigDecimal.ZERO;
+        } else if (spent.signum() > 0) {
+            WorksProposals.spend(club, spent, day.atStartOfDay());
         }
-        m.setDividendBase(club.getClubBalance());
+        BigDecimal after = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        m.setDividendBase(base != null ? base.max(after) : after);
         return spent.signum() > 0 ? spent : BigDecimal.ZERO;
     }
 

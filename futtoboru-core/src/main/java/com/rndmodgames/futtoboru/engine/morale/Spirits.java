@@ -310,6 +310,9 @@ public final class Spirits {
         if (c == null || !Boolean.TRUE.equals(c.getIsActive())) {
             return Double.NaN;
         }
+        if (c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
+            return Double.NaN; // JUJ-05: an unpaid (amateur) man does not weigh his pay against an ask
+        }
         // ECO88-01: the terms he signed at the career's start are what he asked, while that engagement runs
         BigDecimal signed = c.signedAskOn(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(
                 club, day));
