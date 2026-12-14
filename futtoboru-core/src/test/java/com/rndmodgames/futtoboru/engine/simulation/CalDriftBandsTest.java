@@ -23,12 +23,19 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * goals a game in England and 1.63 in Argentina (careers: Boca 1965 1.64, Lincoln 1965-66 league-wide 2.10). The
  * 1888-89 E-20 band is {@link MatchEngineCalibrationContractTest}'s. Bands placeholder (D30); England 2.85-3.45
  * (sourced 1965-66 2.95-3.15 per division, widened for the sample), Argentina 2.0-2.6 (sourced 1965 2.28).
+ * <p>
+ * CAL-DRAWS (ecs-0.76): the results too, draws and home wins against the real seasons (England 1965-66 draws 21.6-27.7 %
+ * per division, 23.7 % pooled, home wins 53.5 %; Argentina 1965 draws 33.4 %, home wins 38.0 %), and the First Division
+ * alone on a larger sample (it ran 28-29 % draws against the real 22.3 % before CAL-DRAWS). Bands placeholder (D30),
+ * about two standard errors of the sample either side of the real share.
  */
 @Tag("slow")
 class CalDriftBandsTest extends BaseTest {
 
     /** ECS fixtures per league (stride sample of the real season); placeholder (D30). */
-    private static final int PER_LEAGUE = Integer.getInteger("caldrift.perLeague", 60);
+    private static final int PER_LEAGUE = Integer.getInteger("caldrift.perLeague", 100);
+    /** CAL-DRAWS: First Division fixtures for its own draw band; placeholder (D30). */
+    private static final int FIRST_DIVISION = Integer.getInteger("caldrift.firstDivision", 300);
 
     @AfterAll
     static void restore() {
@@ -56,6 +63,17 @@ class CalDriftBandsTest extends BaseTest {
         assertTrue(ev[1] < 8, line);
     }
 
+    /** CAL-DRAWS: the draw share and the home-win share (per cent) inside their bands. */
+    private static void assertResults(String label, List<int[]> all, double drawLo, double drawHi, double homeLo,
+            double homeHi) {
+        double[] s = Cal65AdvisoryTest.stats(all);
+        String line = String.format(Locale.ROOT, "CAL-DRAWS %s: %d matches, home %.1f%% (band %.0f-%.0f), draws %.1f%% "
+                + "(band %.0f-%.0f), away %.1f%%", label, all.size(), s[1], homeLo, homeHi, s[2], drawLo, drawHi, s[3]);
+        System.out.println(line);
+        assertTrue(s[2] >= drawLo && s[2] <= drawHi, line);
+        assertTrue(s[1] >= homeLo && s[1] <= homeHi, line);
+    }
+
     @Test
     void england1965AiSidesScoreInsideTheBand() throws Exception {
         Map<String, String> uk = new LinkedHashMap<>();
@@ -66,6 +84,15 @@ class CalDriftBandsTest extends BaseTest {
         List<int[]> all = new ArrayList<>();
         play("1965-66", uk, PER_LEAGUE).values().forEach(all::addAll);
         assertBands("England 1965-66", all, 2.85, 3.45);
+        assertResults("England 1965-66", all, 19, 29, 48, 60);
+    }
+
+    @Test
+    void england1965FirstDivisionDrawsNearTheReal() throws Exception {
+        List<int[]> all = new ArrayList<>();
+        play("1965-66", Map.of("England first", "results_1965-66_first.csv"), FIRST_DIVISION).values()
+                .forEach(all::addAll);
+        assertResults("England First Division 1965-66", all, 16, 28, 46, 60);
     }
 
     @Test
@@ -74,5 +101,6 @@ class CalDriftBandsTest extends BaseTest {
         play("1965", Map.of("Argentina Primera", "results_1965_argentina.csv"), 2 * PER_LEAGUE).values()
                 .forEach(all::addAll);
         assertBands("Argentina 1965", all, 2.0, 2.6);
+        assertResults("Argentina 1965", all, 26, 41, 31, 46);
     }
 }
