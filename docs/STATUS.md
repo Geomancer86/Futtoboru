@@ -32,6 +32,10 @@ _Truth pass 2026-11-28 (BOOK3PRO, DOC-03); checked against both machine logs and
 | Countries as data (D80) | in progress | a new country is data only; `CountryContext` resolves a club's or league's country (save null = england); the DC-01 ratchet (`hardcode-baseline.json`) stands at **36** country/competition/era literals in main Java, may only go down; Testland (a fictional country plays a season from data) has an allowlist that may only shrink |
 | Not built | absent | Spanish text is stale until after the release (ES-01, D82). The old stub screens are gone (U-04a) |
 
+## Spanish
+
+Spanish bill (ES-COUNT, 14 Dec): 15046 en_uk keys, 4505 with no sp_la twin, 4506 with no sp_sp twin (count only; re-count with `python tools/i18n/es_count.py`).
+
 ## Tests and gates
 The gate is D40, stated once in [BUILD.md](BUILD.md) "The gate": one focused unit test per fix, run by name (D81), plus the ten per-push guards once before push (nine UI/format/determinism guards + `HardcodeRatchetGuardTest`); `TestlandSeasonTest` runs in the nightly (D81); the PM merges without tests; Jenkins builds `develop` nightly only; full + smoke + playthrough + soak only before a 0.x.0 release. GitHub is git storage only (D32).
 
