@@ -231,3 +231,30 @@ def test_rule2_season_1965_pairs_are_applied(tmp_path):
     rep = dm.apply(st)  # ARG-DEDUPE65: season 1965 (Argentina) pairs are applied like 1965-66
     assert rep["linked"] == [("bob-cox-1934", "bob-cox-1934-2")] and rep["listed"] == []
     assert "bob-cox-1934-2" not in {x["id"] for x in json.loads((st / "people.json").read_text(encoding="utf-8"))}
+
+
+# ---- D108: a pack with a same_man_links.json (FIX-DEDUPE-XSEASON) ----
+def _links(tmp_path, people):
+    f = tmp_path / "same_man_links.json"
+    f.write_text(json.dumps({"version": 1, "rule": "D108", "links": [{"id": "same-man-x", "people": people}]}), encoding="utf-8")
+    return f
+
+
+def test_rule2_skips_a_pair_the_links_file_joins_in_either_direction(tmp_path):
+    for i, order in enumerate((["bob-cox-1934", "bob-cox-1934-2"], ["bob-cox-1934-2", "bob-cox-1934"])):
+        st = _x(tmp_path / str(i))
+        rep = dm.apply(st, write=False, links_file=_links(tmp_path, order))
+        assert rep["linked"] == [] and rep["listed"] == []
+
+
+def test_rule2_with_a_links_file_lists_an_unlinked_pair_and_never_drops(tmp_path):
+    st = _x(tmp_path)
+    rep = dm.apply(st, links_file=_links(tmp_path, ["someone-1900", "someone-else-1900"]))
+    assert rep["linked"] == [] and [(k, d) for k, d, _n in rep["listed"]] == [("bob-cox-1934", "bob-cox-1934-2")]
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert "bob-cox-1934-2" in sq["players"]  # nothing rewritten
+
+
+def test_rule2_without_a_links_file_still_drops(tmp_path):
+    st = _x(tmp_path)
+    assert dm.apply(st, links_file=tmp_path / "missing.json")["linked"] == [("bob-cox-1934", "bob-cox-1934-2")]
