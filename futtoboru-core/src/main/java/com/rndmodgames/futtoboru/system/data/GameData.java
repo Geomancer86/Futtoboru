@@ -509,6 +509,7 @@ public class GameData {
                 "rounds", "str", "legs", "int", "draw", "enum:draw_kind", "tie", "enums:tie_rule",
                 "venue", "enum:venue_kind", "groups", "int", "groupSize", "int", "qualify", "int",
                 "order", "enums:table_order", "points", "nums", "opens", "monthday", "closes", "monthday",
+                "draws", "strs", "winners", "strs", // ARG67-28
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("tie_block", "from", "seasonkey!", "until", "seasonkey", "rounds", "str", "legs", "int",
                 "tie", "enums:tie_rule!", "awayGoalsFrom", "seasonkey",

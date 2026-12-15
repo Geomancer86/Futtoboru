@@ -606,10 +606,12 @@ on the League divisions; `football-league-second` moved into core (number kept v
   `qualifyingRounds`, `properClubs`, `exempt` [{`who` holder|level|previous-run|data, `round`, `level`, `count`}]},
   `qualificationDay` MM-DD, `venue`, `finalGround`), `table` (`points` [win, draw, loss], `order` starting with
   `POINTS`, `tableTie` {title|promotion|relegation: ORDER|PLAYOFF_NEUTRAL|PLAYOFF_TWO_LEGS}, `deductions`, `eraKey`) and
-  `stages` (`kind` knockout|groups|table, `rounds` = a round or range of `Q1..`, `1..`, `QF`, `SF`, `F` such as `1-SF`,
+  `stages` (`kind` knockout|groups|table|bracket, `rounds` = a round or range of `Q1..`, `1..`, `QF`, `SF`, `F` such as `1-SF`,
   `legs` 1|2, `draw`, `tie` = ordered list of EXTRA_TIME, AWAY_GOALS, AGGREGATE (two legs only), REPLAY:SWAP|SAME|NEUTRAL
   (`*` = until decided), PLAYOFF_NEUTRAL, COIN_TOSS, LOTS, PENALTIES, UPPER_STAYS, SHARED, CORNERS; groups need
-  `groupSize` + `qualify`). Every block may carry `sources`, `confidence`, `notes`.
+  `groupSize` + `qualify`; ARG67-28: `bracket` = a staged knockout whose clubs join at the stage their `K<n>` INVITATION
+  edge names, `draws` one line per stage of `W<i>`/`E<i>` tokens read in pairs, `winners` history's for an unplayed
+  world). Every block may carry `sources`, `confidence`, `notes`.
 - `qualification` (`qualification.json`, no id): `to` (competition), `from`, `until`, `qualificationDay`, `edges`
   (`source` LEAGUE_PLACE with exactly one of `competition`/`pyramid`+`level`/`topFlights` and `places`; CUP_WINNER and
   CUP_RUNNER_UP_IF_DOUBLE with `competition`; HOLDER; INVITATION `clubs`; NOMINEE; PYRAMID `pyramid`; STAGE `stage`),

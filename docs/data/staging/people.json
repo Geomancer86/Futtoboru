@@ -977491,5 +977491,31 @@
       "https://en.wikipedia.org/wiki/Talleres_de_Córdoba"
     ],
     "notes": "President of the comision directiva of talleres-cordoba in 1967 as printed by https://en.wikipedia.org/wiki/Talleres_de_Córdoba ('Rodolfo Berardo', 1967 to 1968); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "julio-gamarra-1918",
+    "firstName": "Julio",
+    "lastName": "Gamarra",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "miguel-cardoso-1911",
+    "firstName": "Miguel",
+    "lastName": "Cardoso",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   }
 ]

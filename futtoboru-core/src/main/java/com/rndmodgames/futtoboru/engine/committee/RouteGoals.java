@@ -283,8 +283,10 @@ public final class RouteGoals {
         String key;
         if (Qualification.STAGE.equals(s.source)) {
             key = Qualification.GROUP_WINNERS.equals(s.stage)
-                    ? (com.rndmodgames.futtoboru.engine.season.SplitYear.groupsDrawn(game, s.via, s.year)
-                            ? "route_goal_group" : "route_goal_group_pending") // ARG68-01: no group before the draw
+                    ? com.rndmodgames.futtoboru.engine.season.RegionalBracket.at(s.via, s.year) != null
+                            ? "route_goal_bracket" // ARG67-28: a staged knockout has no groups
+                            : (com.rndmodgames.futtoboru.engine.season.SplitYear.groupsDrawn(game, s.via, s.year)
+                                    ? "route_goal_group" : "route_goal_group_pending") // ARG68-01: no group before the draw
                     : "route_goal_stage";
         } else if (Qualification.PLAYOFF.equals(s.source)) {
             com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null

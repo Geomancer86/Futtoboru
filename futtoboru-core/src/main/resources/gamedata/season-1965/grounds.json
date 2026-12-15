@@ -2698,5 +2698,14 @@
     "notes": "Generated ground for villa-dalmine 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. GROUNDS-ARG-DATA2: Opened 1961 (infobox, year only). 11,000 undated: unused. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json (RES-ARG-GROUNDS-A2).",
     "opened": 1961,
     "description": "'El Coliseo de Mitre y Puccini', Campana."
+  },
+  {
+    "id": "sol-de-mayo-viedma-ground",
+    "name": "Sol de Mayo (Viedma) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "START-89: generated ground for sol-de-mayo-viedma 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   }
 ]

@@ -777,6 +777,12 @@ public final class ForeignLeagues {
                     if (regional == null) {
                         return List.of();
                     }
+                    com.rndmodgames.futtoboru.engine.season.RegionalBracket bracket = com.rndmodgames.futtoboru.engine
+                            .season.RegionalBracket.at(competition, year);
+                    if (bracket != null) { // ARG67-28: a staged knockout: history's winners take their ties (D17)
+                        return bracket.historyWinners(bracket.entrants(regional, d -> club(d),
+                                new java.util.LinkedHashMap<>()), d -> club(d));
+                    }
                     Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
                     Map<String, List<Long>> groups = com.rndmodgames.futtoboru.engine.season.SplitYear
                             .regionalGroups(regional, year, d -> club(d), this, picks);

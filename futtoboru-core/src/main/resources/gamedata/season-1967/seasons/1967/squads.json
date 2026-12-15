@@ -41187,5 +41187,222 @@
     "president": "julio-garcia-perez-1921",
     "wageBillFit": "means",
     "ground": "rosario-puerto-belgrano-punta-alta-ground"
+  },
+  {
+    "club": "sol-de-mayo-viedma",
+    "players": [
+      "osvaldo-bordon-1943",
+      "nestor-teisaire-1936",
+      "hector-bayo-1944",
+      "antonino-telch-1940",
+      "ricardo-altolaguirre-1941",
+      "lazaro-deluca-1945",
+      "serafin-albarracin-1946",
+      "eduardo-gramajo-1944",
+      "aurelio-sune-1943",
+      "juan-cabrero-1945",
+      "enrique-fernandez-1943",
+      "omar-confesor-1943",
+      "eduardo-romero-1946",
+      "carlos-pavoni-cuneo-1942",
+      "ruben-da-graca-1945",
+      "leopoldo-sanchez-1939",
+      "ruben-gianella-1944",
+      "luis-cavoli-1940",
+      "roberto-luna-1945",
+      "armando-zapata-1940"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 729000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "osvaldo-bordon-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "nestor-teisaire-1936": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hector-bayo-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonino-telch-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ricardo-altolaguirre-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "lazaro-deluca-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "serafin-albarracin-1946": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "eduardo-gramajo-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "aurelio-sune-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-cabrero-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "enrique-fernandez-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "omar-confesor-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "eduardo-romero-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "carlos-pavoni-cuneo-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ruben-da-graca-1945": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "leopoldo-sanchez-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ruben-gianella-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "luis-cavoli-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "roberto-luna-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "armando-zapata-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "osvaldo-bordon-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-teisaire-1936": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hector-bayo-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "antonino-telch-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ricardo-altolaguirre-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "lazaro-deluca-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "serafin-albarracin-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "eduardo-gramajo-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "aurelio-sune-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-cabrero-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enrique-fernandez-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "omar-confesor-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "eduardo-romero-1946": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-pavoni-cuneo-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ruben-da-graca-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "leopoldo-sanchez-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ruben-gianella-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-cavoli-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-luna-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "armando-zapata-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 729000,
+    "wageBill": 2736000,
+    "socios": 1800,
+    "manager": "julio-gamarra-1918",
+    "president": "miguel-cardoso-1911",
+    "ground": "sol-de-mayo-viedma-ground"
   }
 ]

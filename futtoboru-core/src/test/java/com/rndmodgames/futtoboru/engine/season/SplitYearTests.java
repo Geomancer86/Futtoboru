@@ -355,10 +355,11 @@ class SplitYearTests {
             Qualification.Rule row = rows.get(year);
             // ARG67-23: 1970 and 1972 take one plaza by the Liga Mendocina's Torneo de los 4 (a PLAYOFF edge), not a FIXED one
             // ARG67-25: San Martin (Tucuman) is a FIXED edge of its own (it carries its route story)
-            assertEquals(year == 1971 ? 4 : 3, row.edges(Qualification.FIXED).stream().mapToInt(x -> x.clubs().size()).sum(), year + " plazas fijas");
+            // ARG67-28: 1970's Cordoba place is the Talleres v Belgrano tie (a PLAYOFF edge, Talleres first), not FIXED
+            assertEquals(year == 1971 ? 4 : year == 1970 ? 2 : 3, row.edges(Qualification.FIXED).stream().mapToInt(x -> x.clubs().size()).sum(), year + " plazas fijas");
             assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
-            assertEquals(year == 1972 ? 1 : 0, row.edges(Qualification.PLAYOFF).stream()
-                    .filter(e -> !Qualification.miniPlayoff(e)).count(), year + " repechaje edge");
+            assertEquals(year == 1971 ? 0 : 1, row.edges(Qualification.PLAYOFF).stream()
+                    .filter(e -> !Qualification.miniPlayoff(e)).count(), year + " repechaje (1972) or Cordoba tie (1970) edge");
             assertEquals(year == 1971 ? 0 : 1, row.edges(Qualification.PLAYOFF).stream().filter(Qualification::miniPlayoff)
                     .count(), year + " Mendoza Torneo edge");
             List<Long> got = SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, petit, winners);

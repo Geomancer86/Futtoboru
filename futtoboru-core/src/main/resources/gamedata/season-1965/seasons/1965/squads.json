@@ -36284,5 +36284,222 @@
     "president": "julio-garcia-perez-1921",
     "wageBillFit": "means",
     "ground": "rosario-puerto-belgrano-punta-alta-ground"
+  },
+  {
+    "club": "sol-de-mayo-viedma",
+    "players": [
+      "pedro-luna-1941",
+      "jose-nemina-1940",
+      "ismael-tapia-1935",
+      "alberto-camargo-1935",
+      "jorge-castro-1940",
+      "rodolfo-monges-1941",
+      "olindo-cabrera-1942",
+      "aldo-bulla-1942",
+      "miguel-caceres-1943",
+      "alfredo-marcelo-ferrero-1939",
+      "osvaldo-cardoso-1937",
+      "marcelo-spadaro-1937",
+      "domingo-ramon-santana-1938",
+      "edgardo-diaz-1944",
+      "osvaldo-ariel-aimonetti-1944",
+      "anibal-alvarez-1937",
+      "armando-barbieri-1940",
+      "raul-vega-1940",
+      "juan-carlos-ayala-1935",
+      "cayetano-wolff-1937"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 729000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "pedro-luna-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jose-nemina-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ismael-tapia-1935": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alberto-camargo-1935": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jorge-castro-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "rodolfo-monges-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "olindo-cabrera-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "aldo-bulla-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-caceres-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alfredo-marcelo-ferrero-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "osvaldo-cardoso-1937": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "marcelo-spadaro-1937": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "domingo-ramon-santana-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edgardo-diaz-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "osvaldo-ariel-aimonetti-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "anibal-alvarez-1937": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "armando-barbieri-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "raul-vega-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "juan-carlos-ayala-1935": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "cayetano-wolff-1937": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "pedro-luna-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jose-nemina-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ismael-tapia-1935": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alberto-camargo-1935": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-castro-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "rodolfo-monges-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "olindo-cabrera-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "aldo-bulla-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-caceres-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfredo-marcelo-ferrero-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "osvaldo-cardoso-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "marcelo-spadaro-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "domingo-ramon-santana-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edgardo-diaz-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "osvaldo-ariel-aimonetti-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "anibal-alvarez-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "armando-barbieri-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "raul-vega-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-carlos-ayala-1935": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "cayetano-wolff-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 729000,
+    "wageBill": 2736000,
+    "socios": 1800,
+    "manager": "julio-gamarra-1918",
+    "president": "miguel-cardoso-1911",
+    "ground": "sol-de-mayo-viedma-ground"
   }
 ]

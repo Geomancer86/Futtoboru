@@ -49592,5 +49592,291 @@
       "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano"
     ],
     "notes": "Generated man for rosario-puerto-belgrano-punta-alta 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "julio-gamarra-1918",
+    "firstName": "Julio",
+    "lastName": "Gamarra",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "miguel-cardoso-1911",
+    "firstName": "Miguel",
+    "lastName": "Cardoso",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-luna-1941",
+    "firstName": "Pedro",
+    "lastName": "Luna",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-nemina-1940",
+    "firstName": "José",
+    "lastName": "Nemiña",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ismael-tapia-1935",
+    "firstName": "Ismael",
+    "lastName": "Tapia",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-camargo-1935",
+    "firstName": "Alberto",
+    "lastName": "Camargo",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-castro-1940",
+    "firstName": "Jorge",
+    "lastName": "Castro",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-monges-1941",
+    "firstName": "Rodolfo",
+    "lastName": "Monges",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "olindo-cabrera-1942",
+    "firstName": "Olindo",
+    "lastName": "Cabrera",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "aldo-bulla-1942",
+    "firstName": "Aldo",
+    "lastName": "Bulla",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-caceres-1943",
+    "firstName": "Miguel",
+    "lastName": "Caceres",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-marcelo-ferrero-1939",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Ferrero",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-cardoso-1937",
+    "firstName": "Osvaldo",
+    "lastName": "Cardoso",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "marcelo-spadaro-1937",
+    "firstName": "Marcelo",
+    "lastName": "Spadaro",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "domingo-ramon-santana-1938",
+    "firstName": "Domingo Ramón",
+    "lastName": "Santana",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-diaz-1944",
+    "firstName": "Edgardo",
+    "lastName": "Díaz",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-ariel-aimonetti-1944",
+    "firstName": "Osvaldo Ariel",
+    "lastName": "Aimonetti",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-alvarez-1937",
+    "firstName": "Aníbal",
+    "lastName": "Álvarez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "armando-barbieri-1940",
+    "firstName": "Armando",
+    "lastName": "Barbieri",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-vega-1940",
+    "firstName": "Raúl",
+    "lastName": "Vega",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-carlos-ayala-1935",
+    "firstName": "Juan Carlos",
+    "lastName": "Ayala",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cayetano-wolff-1937",
+    "firstName": "Cayetano",
+    "lastName": "Wolff",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   }
 ]
