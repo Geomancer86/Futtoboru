@@ -2,7 +2,9 @@
 
 `python tools/data/apply_pos65.py` writes `docs/data/staging/proposed/positions_POS-65.json` (the sidecar a
 `build_start_pack.py --evidence` rebuild reads) and patches the two squads.json files, position fields only (no squad
-membership, no ratings). Idempotent.
+membership, no ratings). Idempotent. FIX-ARGBUILD (D31): the builder reads the sidecar last by `replaceable` below, and a
+man it moves off a placeholder shifts the other men's placeholder slots (shortest slot first), so after this script
+rebuild the packs (`build_start_pack.py --evidence`) or test_built_files_match_builder goes red.
 
 Rule: a "sourced" row replaces a `placeholder` position, or a line-only link-sourced one (a bare `forward`, or a
 Wikipedia line word `half-back` where the slot read is `centre-half`); any other already-sourced position stays. "low" rows

@@ -38001,7 +38001,7 @@
       "juan-carlos-ayala-1935",
       "cayetano-wolff-1937"
     ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 729000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 1262800 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "pedro-luna-1941": {
         "position": "goalkeeper",
@@ -38187,11 +38187,12 @@
       }
     },
     "currency": "ars-mn",
-    "balance": 729000,
+    "balance": 1262800,
     "wageBill": 2736000,
     "socios": 1800,
     "manager": "julio-gamarra-1918",
     "president": "miguel-cardoso-1911",
+    "wageBillFit": "means",
     "ground": "sol-de-mayo-viedma-ground"
   }
 ]
