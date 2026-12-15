@@ -1,23 +1,23 @@
 [
   {
     "standing": "league",
-    "startingBalance": 3710.4,
-    "leagueAdmissionPence": 49.472,
-    "cupAdmissionPence": 49.472,
-    "friendlyAdmissionPence": 37.104,
+    "startingBalance": 1687.5,
+    "leagueAdmissionPence": 29.188,
+    "cupAdmissionPence": 29.188,
+    "friendlyAdmissionPence": 21.891,
     "friendlyCrowd": 0.3,
     "friendlyCrowdMax": 5000,
-    "subscriptions": 494.72,
+    "subscriptions": 225.0,
     "overheads": 1.0,
     "friendlyChance": 0.7,
     "idleFriendlyChance": 0.9,
-    "friendlyGuarantee": 742.08,
+    "friendlyGuarantee": 337.5,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
-      24.736,
-      37.104,
-      49.472,
-      74.208
+      14.594,
+      21.891,
+      29.188,
+      43.782
     ],
     "confidence": "placeholder",
     "sources": [
@@ -25,60 +25,60 @@
       "docs/data/staging/proposed/economy_1965_RP-31.json",
       "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm"
     ],
-    "notes": "H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: League admission 49.472 pence = about 99 m$n a head = 2,779,660 / 28,000 (the capacity of Estudiantes' 1 y 57, where the match was played, not Boca's Bombonera; 28,000 is low, RB3-CAP65: two undated reads): a PLACEHOLDER and an UPPER BOUND, never a printed price, because the gate also holds the socios' and visitors' shares and attendance is not printed. Every money field (startingBalance, the three admissions, admissionSteps, subscriptions, friendlyGuarantee) is the 1888-89 record x 12.368 (= 49.472 / 4, the League admission's ratio); shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md). RP-ARG65MONEY (Panorama, Oct 1965, https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm): AFA free tickets cut the gate receipts of Primera A and B by 80 million m$n (1965, read once, unverified here); free tickets passed to touts as payment for services to club officials were worth 4,000 to 40,000 m$n each (1965, verified, read twice; the value of a free ticket, not a ticket price list). Notes only: no price, admission or crowd field changes."
+    "notes": "H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: UPPER BOUND of a head = about 99.3 m$n (49.472 pence) = 2,779,660 / 28,000 (the capacity of Estudiantes' 1 y 57, where the match was played, not Boca's Bombonera; 28,000 is low, RB3-CAP65: two undated reads); never a printed price, because the gate also holds the socios' and visitors' shares and no crowd is printed. League admission 29.188 pence = 0.59 of it, the paying share, calibrated so the engine's own attendance gives the sourced mean gate of 1,290,146 m$n a Primera A match (RES-ARG-GATE65): a PLACEHOLDER. The three admissions and admissionSteps are the 1888-89 record x 7.297 (= 29.188 / 4, the League admission's ratio); startingBalance, subscriptions and friendlyGuarantee are not ticket prices and keep the earlier x 5.625 record scale; shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md). RP-ARG65MONEY (Panorama, Oct 1965, https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm): AFA free tickets cut the gate receipts of Primera A and B by 80 million m$n (1965, read once, unverified here); free tickets passed to touts as payment for services to club officials were worth 4,000 to 40,000 m$n each (1965, verified, read twice; the value of a free ticket, not a ticket price list). Notes only: no price, admission or crowd field changes."
   },
   {
     "standing": "other",
-    "startingBalance": 618.4,
-    "leagueAdmissionPence": 37.104,
-    "cupAdmissionPence": 37.104,
-    "friendlyAdmissionPence": 37.104,
+    "startingBalance": 281.25,
+    "leagueAdmissionPence": 21.891,
+    "cupAdmissionPence": 21.891,
+    "friendlyAdmissionPence": 21.891,
     "friendlyCrowd": 0.6,
     "friendlyCrowdMax": 1500,
-    "subscriptions": 742.08,
+    "subscriptions": 337.5,
     "overheads": 0.25,
     "friendlyChance": 0.85,
     "idleFriendlyChance": 0.9,
-    "friendlyGuarantee": 247.36,
+    "friendlyGuarantee": 112.5,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
-      24.736,
-      37.104,
-      49.472,
-      74.208
+      14.594,
+      21.891,
+      29.188,
+      43.782
     ],
     "confidence": "placeholder",
     "sources": [
       "https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml",
       "docs/data/staging/proposed/economy_1965_RP-31.json"
     ],
-    "notes": "H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: League admission 49.472 pence = about 99 m$n a head = 2,779,660 / 28,000 (the capacity of Estudiantes' 1 y 57, where the match was played, not Boca's Bombonera; 28,000 is low, RB3-CAP65: two undated reads): a PLACEHOLDER and an UPPER BOUND, never a printed price, because the gate also holds the socios' and visitors' shares and attendance is not printed. Every money field (startingBalance, the three admissions, admissionSteps, subscriptions, friendlyGuarantee) is the 1888-89 record x 12.368 (= 49.472 / 4, the League admission's ratio); shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md)."
+    "notes": "H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: UPPER BOUND of a head = about 99.3 m$n (49.472 pence) = 2,779,660 / 28,000 (the capacity of Estudiantes' 1 y 57, where the match was played, not Boca's Bombonera; 28,000 is low, RB3-CAP65: two undated reads); never a printed price, because the gate also holds the socios' and visitors' shares and no crowd is printed. League admission 29.188 pence = 0.59 of it, the paying share, calibrated so the engine's own attendance gives the sourced mean gate of 1,290,146 m$n a Primera A match (RES-ARG-GATE65): a PLACEHOLDER. The three admissions and admissionSteps are the 1888-89 record x 7.297 (= 29.188 / 4, the League admission's ratio); startingBalance, subscriptions and friendlyGuarantee are not ticket prices and keep the earlier x 5.625 record scale; shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md)."
   },
   {
     "standing": "amateur",
-    "startingBalance": 371.04,
-    "leagueAdmissionPence": 24.736,
-    "cupAdmissionPence": 24.736,
-    "friendlyAdmissionPence": 24.736,
+    "startingBalance": 168.75,
+    "leagueAdmissionPence": 14.594,
+    "cupAdmissionPence": 14.594,
+    "friendlyAdmissionPence": 14.594,
     "friendlyCrowd": 0.2,
     "friendlyCrowdMax": 600,
-    "subscriptions": 927.6,
+    "subscriptions": 421.875,
     "overheads": 0.1,
     "friendlyChance": 0.7,
     "idleFriendlyChance": 0.9,
-    "friendlyGuarantee": 123.68,
+    "friendlyGuarantee": 56.25,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
-      24.736,
-      37.104,
-      49.472,
-      74.208
+      14.594,
+      21.891,
+      29.188,
+      43.782
     ],
     "confidence": "placeholder",
     "sources": [
       "https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml",
       "docs/data/staging/proposed/economy_1965_RP-31.json"
     ],
-    "notes": "H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: League admission 49.472 pence = about 99 m$n a head = 2,779,660 / 28,000 (the capacity of Estudiantes' 1 y 57, where the match was played, not Boca's Bombonera; 28,000 is low, RB3-CAP65: two undated reads): a PLACEHOLDER and an UPPER BOUND, never a printed price, because the gate also holds the socios' and visitors' shares and attendance is not printed. Every money field (startingBalance, the three admissions, admissionSteps, subscriptions, friendlyGuarantee) is the 1888-89 record x 12.368 (= 49.472 / 4, the League admission's ratio); shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md)."
+    "notes": "H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: UPPER BOUND of a head = about 99.3 m$n (49.472 pence) = 2,779,660 / 28,000 (the capacity of Estudiantes' 1 y 57, where the match was played, not Boca's Bombonera; 28,000 is low, RB3-CAP65: two undated reads); never a printed price, because the gate also holds the socios' and visitors' shares and no crowd is printed. League admission 29.188 pence = 0.59 of it, the paying share, calibrated so the engine's own attendance gives the sourced mean gate of 1,290,146 m$n a Primera A match (RES-ARG-GATE65): a PLACEHOLDER. The three admissions and admissionSteps are the 1888-89 record x 7.297 (= 29.188 / 4, the League admission's ratio); startingBalance, subscriptions and friendlyGuarantee are not ticket prices and keep the earlier x 5.625 record scale; shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md)."
   }
 ]

@@ -43,3 +43,13 @@ def test_grounds_have_the_sourced_capacities():
     anfield = [s for s in _grounds("core")["anfield"]["capacityHistory"] if s["from"] == 1965][0]
     assert anfield["capacity"] == 54082 and anfield["confidence"] == "low"
     assert _cap65(_grounds("core")["anfield"]) >= 54082
+
+
+def test_only_ticket_prices_follow_the_anchor():
+    import subprocess
+    dev = json.loads(subprocess.check_output(['git', 'show', 'origin/develop:docs/data/staging/seasons/1965/economy.json'], cwd=ea.REPO))
+    now = json.loads((ea.STAGING / 'seasons' / '1965' / 'economy.json').read_text(encoding='utf-8'))
+    for d, n in zip(dev, now):
+        assert all(d[f] == n[f] for f in ('startingBalance', 'subscriptions', 'friendlyGuarantee'))
+        assert n['leagueAdmissionPence'] < ea.anchor()['upper_pence']
+    assert ea.PAYING_SHARE == 0.59
