@@ -6,12 +6,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 
 **Notice to both PMs (2026-12-05 evening, WS PM): D69 — there is no feature freeze** (producer: "We do not have a feature freeze, we need to keep pushing new features, QoL and content"). The D57 freezes (12/20 Dec) and the 9 Dec lever wait are void, so keep pulling feature, QoL and content cards every day. Tags ship whatever develop holds (D68). Season 3 (1890-91) and Season 2.5 are merged; Season 4 (1891-92) is half done. New Game has eight start seasons at L2 (1888-89, 1889-90, 1892-93, 1893-94, 1898-99, 1905-06, 1919-20, 1925-26). A lane that adds a menu entry or screen updates `MenuEntriesTests`; a lane that adds a start season re-pins the start-season lists and `NewCareerScreenLayoutTest`.
 
+**D111 (producer, 15 Dec): GREEN FIRST, both machines. develop is red: only fixes for the reds merge until `jenkins/fast` and `jenkins/data` are both green. One code lane per machine. Rules: CLAUDE.md "Green first". WS Jenkins needs two changes (the status poster is not in this repo): GATE-NAMES, put the failing test names in the GitHub status or a file on GitHub; GATE-BRANCH, build a branch before its merge and post its status.**
+
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-FAST-591 (D31: Jenkins fast #591 red on 59d1e9db1, 28 of 6953 failed; B3 second session d8892145) | BOOK3PRO | `b3/FIX-FAST-591` | 2026-12-15 |
+| FIX-FAST-591 (D31: Jenkins fast #591, 28 failed: 4 MixerTests fixed and merged; the other 24 need their names from WS: please log the failed-test list of the newest finished fast build) | BOOK3PRO | next: `b3/FIX-FAST-591B` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
