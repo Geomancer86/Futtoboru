@@ -1849,9 +1849,10 @@
       "alan-baker-1865",
       "barry-stobart-1938-2",
       "phil-woosnam-1932-2",
-      "tony-hateley-1941-2"
+      "tony-hateley-1941-2",
+      "david-roberts-1865-2"
     ],
-    "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground) FIX-ENG65SQ: david-roberts-1865-2 added (1 League app, 20 Nov 1965 at Burnley; StatsCrew t-ASTVI909/y-1965).",
     "ground": "villa-park",
     "positions": {
       "colin-withers-1940": {
@@ -1881,6 +1882,10 @@
       "tony-hateley-1941-2": {
         "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "david-roberts-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -1986,6 +1991,11 @@
       },
       "tony-hateley-1941-2": {
         "R": 0.707,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "david-roberts-1865-2": {
+        "R": 0.7,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }

@@ -10182,6 +10182,18 @@
     "notes": "Generated filler for brechin-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 3.1 (START65-02)."
   },
   {
+    "id": "david-roberts-u",
+    "firstName": "David",
+    "lastName": "Roberts",
+    "born": "1939-09-16",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.statscrew.com/worldfootball/stats/t-ASTVI909/y-1965"
+    ],
+    "notes": "RB3-ENG65-SQGAP / FIX-ENG65SQ: Aston Villa man since 1964 (debut 23 Sep 1964), one League game in 1965-66 (20 Nov 1965 at Burnley per AVFC History; StatsCrew t-ASTVI909/y-1965 prints 1 app 0 goals; 11v11 agrees). Birth not printed (placeholder 1865). Not the david-roberts-1865 of the 1974 Wales match (a different man). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder david-roberts-1865-2."
+  },
+  {
     "id": "david-sadler-1946",
     "firstName": "David",
     "lastName": "Sadler",

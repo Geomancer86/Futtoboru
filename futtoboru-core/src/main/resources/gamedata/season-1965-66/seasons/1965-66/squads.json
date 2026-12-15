@@ -2857,9 +2857,10 @@
       "alan-baker-u",
       "barry-stobart-1938-2",
       "phil-woosnam-1932-2",
-      "tony-hateley-1941-2"
+      "tony-hateley-1941-2",
+      "david-roberts-u"
     ],
-    "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 60100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 60500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 62000 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground) FIX-ENG65SQ: david-roberts-1865-2 added (1 League app, 20 Nov 1965 at Burnley; StatsCrew t-ASTVI909/y-1965). ECO65-ANCHOR: balance 60100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 60500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 62000 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "villa-park",
     "positions": {
       "colin-withers-1940": {
@@ -2890,6 +2891,10 @@
         "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
       },
+      "david-roberts-u": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "john-gavan-u": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
@@ -2907,43 +2912,43 @@
         "source": "placeholder"
       },
       "alan-deakin-1941": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "ray-bloomfield-1944": {
-        "position": "right-wing",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "mike-tindall-1941": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "bobby-park-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "lew-chatterley-1945": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "johnny-macleod-1938": {
+      "lew-chatterley-1945": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "dave-pountney-1939": {
+      "johnny-macleod-1938": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "tony-scott-aston-villa-u": {
+      "dave-pountney-1939": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "alan-baker-u": {
+      "tony-scott-aston-villa-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "barry-stobart-1938-2": {
+      "alan-baker-u": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "barry-stobart-1938-2": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -3050,6 +3055,11 @@
       },
       "tony-hateley-1941-2": {
         "R": 0.707,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "david-roberts-u": {
+        "R": 0.665,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
