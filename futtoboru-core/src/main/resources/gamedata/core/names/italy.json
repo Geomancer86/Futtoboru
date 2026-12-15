@@ -496,7 +496,7 @@
       },
       {
         "decade": 1930,
-        "origin": "staging",
+        "origin": "packs+staging",
         "people": 58,
         "firstNames": {
           "Carlo": 3,
@@ -611,7 +611,7 @@
       },
       {
         "decade": 1940,
-        "origin": "staging",
+        "origin": "packs+staging",
         "people": 53,
         "firstNames": {
           "Mario": 4,

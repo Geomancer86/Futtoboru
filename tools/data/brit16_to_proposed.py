@@ -74,15 +74,26 @@ def build() -> dict:
 # older row stays when the newer row leaves it blank: the same-man fact does not lapse). Only `missing_start` rows go in; a row
 # with no birth goes in too (the fill gives the staging placeholder birth). Within a club: most league apps first, then a full
 # birth, then `sourced`, then file order, so a full squad keeps the most-used men (the fill holds the rest: overflow).
-SQGAP_CSVS = ("squads6566_RB3-SQGAP2.csv", "squads6566_RB3-SQGAP3.csv", "squads6566_RB3-SQGAP4.csv")
+SQGAP_CSVS = ("squads6566_RB3-SQGAP2.csv", "squads6566_RB3-SQGAP3.csv", "squads6566_RB3-SQGAP4.csv",
+              "squads6566_RB3-SQGAP5.csv", "squads6566_RB3-SQGAP6.csv")  # SQGAP-APPLY-B: Scotland (5), 25 English clubs (6)
 SQGAP_OUT = STAGING / "proposed" / "squads_1965-66_RB3-SQGAP.json"
 SQGAP_MD = "docs/data/staging/squads6566_RB3-SQGAP4.md"
+
+
+def _lane_md(lane: str) -> str:
+    """The research note a row without a link cites: SQGAP2-4 rows keep the SQGAP4 note (as applied), SQGAP5/6 their own."""
+    return SQGAP_MD if lane in ("RB3-SQGAP2", "RB3-SQGAP3", "RB3-SQGAP4") else f"docs/data/staging/squads6566_{lane}.md"
 # the research's position words -> words fill_sq6566_squads.slot_band reads (shirt number 5 = centre-half, a back in 1965)
 _SQPOS = {"GK": "GK", "DF centre-half": "ch", "DF full back": "full back", "MF wing-half": "wh", "FW winger": "winger",
           "FW inside forward": "if", "FW centre-forward": "cf", "DF": "DF", "MF": "MF", "FW": "FW"}
 # one man at two clubs in 1965-66 under a new id: he starts at the club of his earlier spell (Neil Brown's spans, the Port Vale
 # transfer list); the row of the other club leaves the file, its move text joins his note. A dated move is a transfer anchor.
-SQGAP_START = {"Alan Fox": ("hartlepools-united", "bradford-city"), "John Nicholson": ("burslem-port-vale", "doncaster-rovers"),
+# SQGAP-APPLY-B (PM): John Nicholson left Port Vale for Doncaster in Sept 1965 (5000 pounds). Port Vale's squad is full of
+# more-used real men, so a dated anchor from Port Vale has no seat to start from: he stands at Doncaster from the start, the
+# move in his note. Bobby Ross (Shrewsbury -> Brentford, no date): Brentford's season page prints his 17 league starts, the
+# better source, so Brentford keeps him and Shrewsbury goes in his note.
+SQGAP_START = {"Alan Fox": ("hartlepools-united", "bradford-city"), "John Nicholson": ("doncaster-rovers", "burslem-port-vale"),
+               "Bobby Ross": ("brentford", "shrewsbury-town"),
                # Wrexham's keeper in 23 league games; the SQGAP3 Stockport row cites match 1433, which is in his Wrexham list too
                "Graham Beighton": ("wrexham", "stockport-county")}
 _URL = re.compile(r"https?://[^\s;,)]+")
@@ -105,6 +116,8 @@ def _sqgap_rows() -> list:
                         r["namesake_of"] = old["namesake_of"]
                     r["_order"] = old["_order"]
                     rows[index[key]] = r
+                    continue
+                if key in index:  # SQGAP-APPLY-B: SQGAP6 re-reads 13 Colchester men of SQGAP4: the applied row stays, one per man
                     continue
                 index[key] = len(rows)
                 rows.append(r)
@@ -132,7 +145,7 @@ def build_sqgap() -> dict:
         p = {"printed": r["name"], "born": born, "position": _SQPOS.get(r["position"]) if urls else None,
              "evidence": f"{r['lane']}: {r['source']} (research confidence {r['confidence']}; league apps {r['league_apps'] or 'n/a'}"
                          f"/{r['league_goals'] or 'n/a'}; {r['code_lane_action']})",
-             "sources": urls or [SQGAP_MD], "apps": int(r["league_apps"] or 0)}
+             "sources": urls or [_lane_md(r["lane"])], "apps": int(r["league_apps"] or 0)}
         if conf:
             p["confidence"] = conf
         pid = r["person_id_or_new"]

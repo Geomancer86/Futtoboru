@@ -23670,5 +23670,25 @@
     ],
     "notes": "DEDUPE65: same man (variant name, same full birth date 1939-04-27); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Norberto_Raffo, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only banfield-athletic-club, in no squad/staff/officials file; the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "don-kerrigan-1941",
+    "drop": "don-kerrigan-1941-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Kerrigan"
+    ],
+    "applied": true,
+    "notes": "SQGAP-APPLY-B: same man in two 1965-66 squads (dunfermline-athletic, heart-of-midlothian); Hearts line-ups on londonhearts.com 13 Nov 1965 to 12 Mar 1966 (six games); his article's infobox lists Hearts and Dunfermline Athletic both 1965-1967 with no month, so he stands at Hearts all of 1965-66 (Dunfermline in this note, no anchor)."
+  },
+  {
+    "keep": "alan-cousin-1938",
+    "drop": "alan-cousin-1938-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Cousin"
+    ],
+    "applied": true,
+    "notes": "SQGAP-APPLY-B: same man in two 1965-66 squads (dundee, hibernian); Hibernian line-ups on londonhearts.com 1 Jan and 21 Feb 1966 and a scorer on the 1965-66 Hibernian season page; his article's infobox ends Dundee in 1965 and starts Hibernian in 1965 with no month, so he stands at Hibernian all of 1965-66 (no anchor)."
   }
 ]
