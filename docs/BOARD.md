@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-FAST-591 (D31: Jenkins fast #591 red on 59d1e9db1, 28 of 6953 failed; B3 second session d8892145) | BOOK3PRO | `b3/FIX-FAST-591` | 2026-12-15 |
 | SQGAP-APPLY (apply RB3-SQGAP2/3/4 into the 1965-66 pack: Ipswich + 24 Division Four clubs real men, namesakes folded, George Kerr to Barnsley, squad caps) | BOOK3PRO | `b3/SQGAP-APPLY` | 2026-12-15 |
-| RB3-LFC-AGM (research, RB3-BAL67 gap 1: Liverpool AGM 1965/1966 accounts (playupliverpool.com, after its 429), to check the game 1965-66 balance 75,400, wages 94,700, members money 97,000) | BOOK3PRO | `b3/RB3-LFC-AGM` | 2026-12-15 |
 | RB3-SQGAP6 (research: remaining English 1965-66 clubs under 16 real men (Divisions One-Three, Oldham, Brentford, York, Exeter, Workington, Millwall, Scunthorpe...), Wikipedia season tables and club archives) | BOOK3PRO | `b3/RB3-SQGAP6` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
