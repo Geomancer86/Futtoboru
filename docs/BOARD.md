@@ -14,6 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-FAST-591 (D31: Jenkins fast #591 red on 59d1e9db1, 28 of 6953 failed; B3 second session d8892145) | BOOK3PRO | `b3/FIX-FAST-591` | 2026-12-15 |
 | ECON-ANCHOR65 (D31/D85: 1965 Argentine admission anchor divided the 1 y 57 gate by the Bombonera capacity; fix the anchor (~100 m$n), Estudiantes 1 y 57 ~28,000, Bombonera 60,000, Anfield above the 54,082 1965 gate) | BOOK3PRO | `b3/ECON-ANCHOR65` | 2026-12-15 |
 | SAME-MAN-24-APPLY (D108: promote the 23 RB3-SAMEMAN24 rows into same_man_links.json; Savoy birth 1940-11-11) | BOOK3PRO | `b3/SAME-MAN-24-APPLY` | 2026-12-15 |
+| RB3-CAP65B (D85 research: 1965-67 capacities of the 17 Argentine Primera grounds and 1967 interior grounds RB3-CAP65 left unsourced; Mario Pardo same-man check) | BOOK3PRO | `b3/RB3-CAP65B` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
