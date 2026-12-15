@@ -73,6 +73,14 @@
                 <test.excludedGroups></test.excludedGroups>
             </properties>
         </profile>
+        <profile>
+            <!-- -Pfast with -Dtest='com.rndmodgames.futtoboru.<pkg>.**': a package's fast tests only. Without it single-test above
+                 clears every exclusion and the package run plays whole seasons for hours. Keep it AFTER single-test: the last profile wins. -->
+            <id>fast</id>
+            <properties>
+                <test.excludedGroups>slow,season,smoke,soak,drift,sweep,calibration,long</test.excludedGroups>
+            </properties>
+        </profile>
         <!-- -Psmoke (futtoboru-desktop/pom.xml) adds the smoke tier: the real desktop jar, started for a few seconds -->
     </profiles>
     

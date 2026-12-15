@@ -38,13 +38,15 @@ class MixerTests {
         now = 1000;
         backend = new FakeAudioBackend(() -> now);
         mixer = new Mixer(backend, () -> now);
+        mixer.setMuted(false); // sound is off by default (SND-OFF, D103); these tests listen
         handle = backend.load("kick.ogg");
     }
 
     @Test
-    void defaultsAreOnWithMasterSeventy() {
-        assertFalse(mixer.isMuted());
-        assertTrue(mixer.isAudible());
+    void defaultsAreOffWithMasterSeventy() {
+        mixer = new Mixer(backend, () -> now);
+        assertTrue(mixer.isMuted(), "sound off by default (SND-OFF, D103)");
+        assertFalse(mixer.isAudible());
         assertTrue(mixer.isMuteWhenUnfocused());
         assertEquals(70f, mixer.getMaster(), EPS);
         assertEquals(32, mixer.getVoiceBudget());
@@ -83,6 +85,7 @@ class MixerTests {
     void unfocusedWindowMutesOnlyWhenAsked() {
         boolean[] focused = { true };
         Mixer m = new Mixer(backend, () -> now, () -> focused[0], 32);
+        m.setMuted(false);
         long v = m.loop(BED, handle, 1f, 1f, 0f);
         focused[0] = false;
         m.tick();

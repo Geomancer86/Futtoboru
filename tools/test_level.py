@@ -240,7 +240,7 @@ def affected_tests(files, explain=None):
 
 
 # D35: tests run while coding and in the data/presentation gate skip the slow tiers (Jenkins runs them)
-FAST_ONLY = "-Dtest.excludedGroups=slow,season,smoke,soak"
+FAST_ONLY = "-Dtest.excludedGroups=slow,season,smoke,soak,drift,sweep,calibration,long"
 
 
 def mvnw():

@@ -9,12 +9,14 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.system.Log;
 
 /** POL-29: a healthy 1965-66 / Argentina 1965 start writes nothing to stderr (no "left out" lines) and keeps every club. */
+@Tag("slow")
 class CleanStartStderrTest extends BaseTest {
 
     private static String stderrOf(Supplier<Career1965> start, List<String> errors, List<Career1965> out) {
