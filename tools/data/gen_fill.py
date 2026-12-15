@@ -59,7 +59,7 @@ GEN_MAX_TIER = 4
 # FILL-R (D30 placeholder): the banded R is stored (not just its tier), so the club strength order survives above tier 4:
 # R up to GEN_SOFT_FROM is the band itself, above it the band is squeezed so the strongest club's men reach GEN_MAX_R
 # (below 0.8, tier 4) without a flat top: Celtic and Rangers fillers sit above a mid club's.
-GEN_MAX_R = 0.79
+GEN_MAX_R = 0.75  # RAT-TOP50: was 0.79; the weakest evidence men of a top-ten (Celtic 0.775, Artime 1967 0.77) sit above every band man
 GEN_SOFT_FROM = 0.6
 
 

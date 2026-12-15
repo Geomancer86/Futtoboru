@@ -60418,18 +60418,18 @@
    "position": "half-back",
    "pool": "half",
    "P": 0.7968,
-   "F": 0.15,
+   "F": 0.5,
    "confidence": 0.9,
-   "R": 0.6495,
+   "R": 0.761,
    "tier": 4,
    "keyCentres": {
-    "passing": 15.49,
-    "stamina": 15.49,
-    "tackling": 15.49,
-    "teamwork": 15.49,
-    "endurance": 15.49
+    "passing": 16.61,
+    "stamina": 16.61,
+    "tackling": 16.61,
+    "teamwork": 16.61,
+    "endurance": 16.61
    },
-   "otherCentre": 11.99,
+   "otherCentre": 13.11,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -60437,8 +60437,8 @@
    "age": 22,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.7969,
-    "O": 0.7188
+    "A": 0.7979,
+    "O": 0.8511
    },
    "evidence": [
     "R-702:billy-bremner-1942:1965-66",
@@ -60619,25 +60619,25 @@
    "position": "defender",
    "pool": "back",
    "P": 0.7968,
-   "F": 0.0,
+   "F": 0.35,
    "confidence": 0.9,
-   "R": 0.6195,
+   "R": 0.726,
    "tier": 4,
    "keyCentres": {
-    "tackling": 15.19,
-    "marking": 15.19,
-    "positioning": 15.69,
-    "strength": 15.19,
-    "heading": 15.19
+    "tackling": 16.26,
+    "marking": 16.26,
+    "positioning": 16.76,
+    "strength": 16.26,
+    "heading": 16.26
    },
-   "otherCentre": 11.69,
+   "otherCentre": 12.76,
    "draw": 2,
    "roles": [],
    "age": 30,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.8667,
-    "O": 0.92
+    "A": 0.8765,
+    "O": 0.9259
    },
    "evidence": [
     "R-702:jack-charlton-1935:1965-66",
@@ -60782,28 +60782,30 @@
    "person": "norman-hunter-1943",
    "season": "1965-66",
    "club": "leeds-united",
-   "position": "defender",
-   "pool": "back",
+   "position": "half-back",
+   "pool": "half",
    "P": 0.7968,
-   "F": 0.15,
+   "F": 0.5,
    "confidence": 0.9,
-   "R": 0.6652,
+   "R": 0.761,
    "tier": 4,
    "keyCentres": {
-    "tackling": 15.65,
-    "marking": 15.65,
-    "positioning": 14.65,
-    "strength": 15.65,
-    "heading": 15.65
+    "passing": 16.61,
+    "stamina": 16.11,
+    "tackling": 16.61,
+    "teamwork": 15.61,
+    "endurance": 16.11
    },
-   "otherCentre": 12.15,
+   "otherCentre": 13.11,
    "draw": 2,
-   "roles": [],
+   "roles": [
+    "tireless-runner"
+   ],
    "age": 21,
    "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9267,
-    "O": 0.9067
+    "A": 0.7979,
+    "O": 0.7766
    },
    "evidence": [
     "R-702:norman-hunter-1943:1965-66",
@@ -63492,18 +63494,18 @@
    "position": "half-back",
    "pool": "half",
    "P": 0.7908,
-   "F": 0.35,
+   "F": 0.7,
    "confidence": 1.0,
-   "R": 0.7355,
-   "tier": 4,
+   "R": 0.8384,
+   "tier": 5,
    "keyCentres": {
-    "passing": 16.36,
-    "stamina": 16.36,
-    "tackling": 16.36,
-    "teamwork": 16.36,
-    "endurance": 16.36
+    "passing": 17.38,
+    "stamina": 17.38,
+    "tackling": 17.38,
+    "teamwork": 17.38,
+    "endurance": 17.38
    },
-   "otherCentre": 12.86,
+   "otherCentre": 13.88,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -63511,8 +63513,8 @@
    "age": 23,
    "starsSpread": 0.5,
    "subscores": {
-    "A": 0.9062,
-    "O": 0.5312
+    "A": 0.9149,
+    "O": 0.5638
    },
    "evidence": [
     "R-702:nobby-stiles-1942:1965-66",
@@ -69398,25 +69400,25 @@
    "position": null,
    "pool": "unplaced",
    "P": 0.7656,
-   "F": 0.35,
+   "F": 0.7,
    "confidence": 0.8,
-   "R": 0.6853,
-   "tier": 4,
+   "R": 0.8045,
+   "tier": 5,
    "keyCentres": {
-    "passing": 15.85,
-    "stamina": 15.85,
-    "tackling": 15.85,
-    "teamwork": 15.85,
-    "endurance": 15.85
+    "passing": 17.04,
+    "stamina": 17.04,
+    "tackling": 17.04,
+    "teamwork": 17.04,
+    "endurance": 17.04
    },
-   "otherCentre": 12.35,
+   "otherCentre": 13.54,
    "draw": 2,
    "roles": [],
    "age": 26,
    "starsSpread": 0.8,
    "subscores": {
-    "A": 0.8604,
-    "O": 0.8784
+    "A": 0.9114,
+    "O": 0.88
    },
    "evidence": [
     "R-702:alan-gilzean-1938:1965-66",
@@ -69565,32 +69567,35 @@
    "person": "dave-mackay-1934",
    "season": "1965-66",
    "club": "tottenham-hotspur",
-   "position": null,
-   "pool": "unplaced",
+   "position": "half-back",
+   "pool": "half",
    "P": 0.7656,
-   "F": null,
-   "confidence": 0.7,
-   "R": 0.5382,
-   "tier": 3,
+   "F": 1.0,
+   "confidence": 0.9,
+   "R": 0.9158,
+   "tier": 5,
    "keyCentres": {
-    "passing": 14.38,
-    "stamina": 13.38,
-    "tackling": 14.38,
-    "teamwork": 14.88,
-    "endurance": 13.38
+    "passing": 18.16,
+    "stamina": 17.16,
+    "tackling": 18.16,
+    "teamwork": 18.66,
+    "endurance": 17.16
    },
-   "otherCentre": 10.88,
+   "otherCentre": 14.66,
    "draw": 2,
-   "roles": [],
+   "roles": [
+    "tireless-runner"
+   ],
    "age": 30,
-   "starsSpread": 0.95,
+   "starsSpread": 0.65,
    "subscores": {
-    "A": 0.9054,
-    "O": 0.7162
+    "A": 0.7979,
+    "O": 0.8298
    },
    "evidence": [
     "R-702:dave-mackay-1934:1965-66",
-    "https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965"
+    "https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965",
+    "https://en.wikipedia.org/wiki/Dave_Mackay"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
   },
@@ -71753,6 +71758,276 @@
     "R-702:victor-hugo-romero-1949:1966",
     "https://historiadeboca.com.ar/campeonato-1966/1966/9.html",
     "https://historiadeboca.com.ar/jugadores/victor-hugo-romero/819/1966/1966/9.html"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "roberto-hector-zarate-banfield-athletic-club-1967",
+   "season": "1967",
+   "club": "banfield-athletic-club",
+   "position": "left-wing",
+   "pool": "forward",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 14.56,
+    "longShots": 17.56,
+    "heading": 17.56,
+    "acceleration": 14.56,
+    "positioning": 18.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:roberto-hector-zarate-banfield-athletic-club-1967:1967",
+    "https://en.wikipedia.org/wiki/Roberto_Zárate"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "antonio-roma-boca-juniors-1967",
+   "season": "1967",
+   "club": "boca-juniors",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.56,
+    "areaControl": 17.56,
+    "handToHand": 17.56,
+    "areaPositioning": 17.56,
+    "concentration": 18.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:antonio-roma-boca-juniors-1967:1967",
+    "https://en.wikipedia.org/wiki/Antonio_Roma"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "antonio-ubaldo-rattin-boca-juniors-1967",
+   "season": "1967",
+   "club": "boca-juniors",
+   "position": "half-back",
+   "pool": "half",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.56,
+    "stamina": 14.56,
+    "tackling": 17.56,
+    "teamwork": 18.56,
+    "endurance": 14.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:antonio-ubaldo-rattin-boca-juniors-1967:1967",
+    "https://en.wikipedia.org/wiki/Antonio_Rattín"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "carmelo-simeone-boca-juniors-1967",
+   "season": "1967",
+   "club": "boca-juniors",
+   "position": "full-back",
+   "pool": "back",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 17.56,
+    "marking": 17.56,
+    "positioning": 18.56,
+    "strength": 17.56,
+    "heading": 17.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:carmelo-simeone-boca-juniors-1967:1967",
+    "https://en.wikipedia.org/wiki/Carmelo_Simeone"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "silvio-marzolini-boca-juniors-1967",
+   "season": "1967",
+   "club": "boca-juniors",
+   "position": "full-back",
+   "pool": "back",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 17.56,
+    "marking": 17.56,
+    "positioning": 18.56,
+    "strength": 17.56,
+    "heading": 17.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:silvio-marzolini-boca-juniors-1967:1967",
+    "https://en.wikipedia.org/wiki/Silvio_Marzolini"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "luis-artime-club-atletico-independiente-1967",
+   "season": "1967",
+   "club": "club-atletico-independiente",
+   "position": "centre-forward",
+   "pool": "forward",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "speed": 14.56,
+    "longShots": 17.56,
+    "heading": 17.56,
+    "acceleration": 14.56,
+    "positioning": 18.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:luis-artime-club-atletico-independiente-1967:1967",
+    "https://en.wikipedia.org/wiki/Luis_Artime"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "roberto-oscar-ferreiro-club-atletico-independiente-1967",
+   "season": "1967",
+   "club": "club-atletico-independiente",
+   "position": "full-back",
+   "pool": "back",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "tackling": 17.56,
+    "marking": 17.56,
+    "positioning": 18.56,
+    "strength": 17.56,
+    "heading": 17.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:roberto-oscar-ferreiro-club-atletico-independiente-1967:1967",
+    "https://en.wikipedia.org/wiki/Roberto_Ferreiro"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "amadeo-raul-carrizo-river-plate-buenos-aires-1967",
+   "season": "1967",
+   "club": "river-plate-buenos-aires",
+   "position": "goalkeeper",
+   "pool": "keeper",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "shotStopping": 17.56,
+    "areaControl": 17.56,
+    "handToHand": 17.56,
+    "areaPositioning": 17.56,
+    "concentration": 18.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:amadeo-raul-carrizo-river-plate-buenos-aires-1967:1967",
+    "https://en.wikipedia.org/wiki/Amadeo_Carrizo"
+   ],
+   "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
+  },
+  {
+   "person": "ermindo-angel-onega-river-plate-buenos-aires-1967",
+   "season": "1967",
+   "club": "river-plate-buenos-aires",
+   "position": "half-back",
+   "pool": "half",
+   "P": null,
+   "F": 1.0,
+   "confidence": 0.5,
+   "R": 0.856,
+   "tier": 5,
+   "keyCentres": {
+    "passing": 17.56,
+    "stamina": 14.56,
+    "tackling": 17.56,
+    "teamwork": 18.56,
+    "endurance": 14.56
+   },
+   "otherCentre": 14.06,
+   "draw": 2,
+   "roles": [],
+   "age": 102,
+   "starsSpread": 1.25,
+   "subscores": {},
+   "evidence": [
+    "R-702:ermindo-angel-onega-river-plate-buenos-aires-1967:1967",
+    "https://en.wikipedia.org/wiki/Ermindo_Onega"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
   }

@@ -155,11 +155,12 @@ GAME_SQUADS = HERE.parents[1] / "futtoboru-core" / "src" / "main" / "resources" 
     "seasons" / SEASON / "squads.json"
 
 
-def band_unrated(row: dict, percentile) -> int:
+def band_unrated(row: dict, percentile, season: str = SEASON) -> int:
     """FIX-SCO65-A (SCO65-05): a sourced man with no rating entry (membership only, RP-07/SQ6566) took the game's
     generic band (tier 2-3) whatever his club, so a club of mostly sourced men (Hearts, Hibernian) played weaker than its
     own fillers. He gets the club's banded rating like a filler (placeholder, D30; re-banded every run, labelled
-    generated); a sourced rating is never touched. Returns the men rated."""
+    generated); a sourced rating is never touched. Returns the men rated. RAT-TOP50: `season` also 1965 and 1967 (Argentina,
+    the same bug: 337 and 91 sourced men, Perfumo among them, had no rating at all)."""
     if percentile is None:
         return 0
     ratings = row.setdefault("ratings", {})
@@ -167,7 +168,7 @@ def band_unrated(row: dict, percentile) -> int:
     for m in row.get("players") or []:
         r = ratings.get(m)
         if r is None or r.get("source") == UNRATED_SOURCE:
-            rated = gen_fill.rating_for(m, SEASON, percentile)
+            rated = gen_fill.rating_for(m, season, percentile)
             rated["source"] = UNRATED_SOURCE
             ratings[m] = rated
             n += 1

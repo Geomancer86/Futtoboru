@@ -1,0 +1,550 @@
+{
+ "_comment": "RAT-TOP50 (FUT-06): caps and honours of the famous men of the 1965-66 and 1967 starts that the top-50 lists read too low, each row from the man's Wikipedia page fetched in the lane (the honours box as printed, only honours dated before the start). Placeholder weights (D30).",
+ "rows": [
+  {
+   "person": "nobby-stiles-1942",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-first-division",
+     "season": "1964-65"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "fa-cup",
+     "season": "1962-63"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Nobby_Stiles"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Manchester United First Division 1964-65, FA Cup 1962-63 (also 1966-67, later, not counted). Caps by year start in 1965 (8): none counted."
+  },
+  {
+   "person": "jack-charlton-1935",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-second-division",
+     "season": "1963-64"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Jack_Charlton"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Leeds Second Division 1963-64 (infobox/lead). England caps 1965-70 only."
+  },
+  {
+   "person": "norman-hunter-1943",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-second-division",
+     "season": "1963-64"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Norman_Hunter_(footballer)"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Leeds Second Division 1963-64. England span 1965-1974."
+  },
+  {
+   "person": "billy-bremner-1942",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-second-division",
+     "season": "1963-64"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Billy_Bremner"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Leeds Second Division 1963-64. Scotland caps start 1965 (4): none counted."
+  },
+  {
+   "person": "alan-gilzean-1938",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "scottish-league-first-division",
+     "season": "1961-62"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Alan_Gilzean"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Dundee Scottish League Division One 1961-62. Scotland 1963-71, no per-year table."
+  },
+  {
+   "person": "dave-mackay-1934",
+   "season": "1965-66",
+   "capsTo": 21,
+   "capsAsOf": "1964-12-31",
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "scottish-league-first-division",
+     "season": "1957-58"
+    },
+    {
+     "kind": "champion",
+     "competition": "football-league-first-division",
+     "season": "1960-61"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "scottish-cup",
+     "season": "1955-56"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "scottish-league-cup",
+     "season": "1954-55"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "scottish-league-cup",
+     "season": "1958-59"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "fa-cup",
+     "season": "1960-61"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "fa-cup",
+     "season": "1961-62"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "european-cup-winners-cup",
+     "season": "1962-63"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Dave_Mackay"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Hearts and Tottenham. Scotland caps by year 1957-64 add to 21 (1+3+4+6+1+6); 1 more in 1965."
+  },
+  {
+   "person": "antonio-ubaldo-rattin-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1962"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1964"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1965"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-libertadores",
+     "season": "1963"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "taca-das-nacoes",
+     "season": "1964"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-america",
+     "season": "1959"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Antonio_Rattín"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Boca Primera 1962, 1964, 1965; Libertadores runner-up 1963; Taca das Nacoes 1964; Copa America runner-up 1959. Caps 34 (infobox) vs 32 (text), no date: none counted."
+  },
+  {
+   "person": "antonio-roma-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1962"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1964"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1965"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-libertadores",
+     "season": "1963"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-america",
+     "season": "1957"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Antonio_Roma"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Boca Primera 1962, 1964, 1965; Libertadores runner-up 1963; Copa America 1957. 42 caps 1956-67, no date: none counted."
+  },
+  {
+   "person": "silvio-marzolini-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1962"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1964"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1965"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-libertadores",
+     "season": "1963"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "panamerican-championship",
+     "season": "1960"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Silvio_Marzolini"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Boca Primera 1962, 1964, 1965; Libertadores runner-up 1963; Panamerican Championship 1960. 28 caps 1960-69, no date: none counted."
+  },
+  {
+   "person": "carmelo-simeone-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": 22,
+   "capsAsOf": "1966-12-31",
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1962"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1964"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1965"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-libertadores",
+     "season": "1963"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-america",
+     "season": "1959"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "taca-das-nacoes",
+     "season": "1964"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Carmelo_Simeone"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Boca Primera 1962, 1964, 1965; Libertadores runner-up 1963; Copa America 1959; Taca das Nacoes 1964. 22 caps 1959-66."
+  },
+  {
+   "person": "ermindo-angel-onega-river-plate-buenos-aires-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1957"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-aldao",
+     "season": "1957"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "panamerican-championship",
+     "season": "1960"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "taca-das-nacoes",
+     "season": "1964"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-libertadores",
+     "season": "1966"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Ermindo_Onega"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: River Primera 1957, Copa Aldao 1957, Panamerican 1960, Taca das Nacoes 1964, Libertadores runner-up 1966. Infobox 30 appearances 1960-1967: none counted."
+  },
+  {
+   "person": "amadeo-raul-carrizo-river-plate-buenos-aires-1967",
+   "season": "1967",
+   "capsTo": 20,
+   "capsAsOf": "1964-12-31",
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1945"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1947"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1952"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1953"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1955"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1956"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1957"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-aldao",
+     "season": "1945"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-aldao",
+     "season": "1947"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-aldao",
+     "season": "1957"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "copa-ibarguren",
+     "season": "1952"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "taca-das-nacoes",
+     "season": "1964"
+    },
+    {
+     "kind": "cup-finalist",
+     "competition": "copa-libertadores",
+     "season": "1966"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Amadeo_Carrizo"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: River Primera 1945, 1947, 1952, 1953, 1955, 1956, 1957; Copa Aldao 1945, 1947, 1957; Ibarguren 1952; Taca 1964; Libertadores runner-up 1966. 20 appearances 1954-1964."
+  },
+  {
+   "person": "roberto-oscar-ferreiro-club-atletico-independiente-1967",
+   "season": "1967",
+   "capsTo": 18,
+   "capsAsOf": "1966-12-31",
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1960"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1963"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-libertadores",
+     "season": "1964"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-libertadores",
+     "season": "1965"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Roberto_Ferreiro"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Independiente Primera 1960, 1963 (1967 Nacional is later); Libertadores 1964, 1965. 18 caps 1962-1966."
+  },
+  {
+   "person": "roberto-hector-zarate-banfield-athletic-club-1967",
+   "season": "1967",
+   "capsTo": 14,
+   "capsAsOf": "1963-12-31",
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1952"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1953"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1955"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1956"
+    },
+    {
+     "kind": "champion",
+     "competition": "argentine-primera-division",
+     "season": "1957"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "copa-ibarguren",
+     "season": "1952"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "copa-de-oro",
+     "season": "1957"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "copa-aldao",
+     "season": "1957"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Roberto_Zárate"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: River Primera 1952, 1953, 1955, 1956, 1957; Ibarguren 1952; Copa de Oro 1957; Aldao 1957. International career 1956-1963, 14 matches in the text (15 in the infobox)."
+  },
+  {
+   "person": "luis-artime-club-atletico-independiente-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "international-trophy",
+     "competition": "taca-das-nacoes",
+     "season": "1964"
+    },
+    {
+     "kind": "top-scorer",
+     "competition": "argentine-primera-division",
+     "season": "1962"
+    },
+    {
+     "kind": "top-scorer",
+     "competition": "argentine-primera-division",
+     "season": "1963"
+    },
+    {
+     "kind": "top-scorer",
+     "competition": "argentine-primera-division",
+     "season": "1966"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Luis_Artime"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50, page fetched 2026-12-15, honours as printed in its honours box: Taca das Nacoes 1964; Primera top scorer 1962, 1963, 1966 (infobox: Independiente 1965-1967). 25 caps, no dates: none counted."
+  }
+ ]
+}

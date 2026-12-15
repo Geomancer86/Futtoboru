@@ -53,7 +53,11 @@ def test_sourced_kept_and_generated_marked_with_v2_positions():
     # 2635 -> 2634 men); DEDUPE65's 6 merges are sourced into sourced (no count change). Was sourced >= 1000, generated >= 1500.
     # ENG65D1-DATA: Baker (Arsenal) and Britt (West Ham) start at their selling clubs, so Forest and Blackburn are each one
     # man short (listed gaps, no filler added): 2634 -> 2632.
-    assert sourced >= 1200 and generated >= 1350 and sourced + generated == 2632
+    # FIX-ENG65SQ re-pin (RAT-TOP50 found it red on develop): David Roberts (RB3-ENG65-SQGAP, a sourced man) joined Aston Villa's
+    # 21 men and no filler left, so Villa has 22: 2632 -> 2633 (cbe4e75c9, the only commit that changed the man count).
+    # BRIT-16-APPLY re-pin (9b213287a): 196 real men of BRIT-16 replaced generated fillers (148 new persons, 32 linked), 1450 sourced +
+    # 1183 generated now (was generated >= 1350).
+    assert sourced >= 1400 and generated >= 1150 and sourced + generated == 2633
 
 
 def test_no_other_season_men_added():

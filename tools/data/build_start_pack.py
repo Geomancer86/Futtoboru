@@ -1602,6 +1602,12 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         banded = sum(fill_start65_squads.band_unrated(sq, pct.get(sq.get("club"))) for sq in squads)
         print(f"banded: {banded} sourced men without a rating (FIX-SCO65-A)")
 
+    if season in ("1965", "1965-66", "1967"):  # RAT-TOP50: band the unrated Argentine men, apply the GEN_MAX_R cap, carry the famous
+        import rate_arg67_starts
+        steps = rate_arg67_starts.build_steps(squads, sorted(added["person"], key=lambda r: r["id"]) + generated, season, staging)
+        if steps:
+            print("RAT-TOP50: " + ", ".join(f"{v} {k}" for k, v in steps.items()))
+
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
     for sq in squads:
