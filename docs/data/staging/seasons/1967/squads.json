@@ -220,69 +220,7 @@
       "julio-morales-1945",
       "jorge-oyarbide-1865"
     ],
-    "notes": "R-184: men printed in the XI of Copa Libertadores 1967 final, first leg (not a full club squad). Calendar-year season 1967. R-184: men printed in the XI of Copa Libertadores 1967 final, play-off (not a full club squad). Calendar-year season 1967. R-184: men printed in the XI of Copa Libertadores 1967 final, second leg (not a full club squad). Calendar-year season 1967. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30).",
-    "ratings": {
-      "rogelio-dominguez-1931": {
-        "R": 0.034,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "luis-ubina-1940": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jorge-manicera-1938": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "emilio-alvarez-1939": {
-        "R": 0.041,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-mujica-1943": {
-        "R": 0.011,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "milton-viera-1946": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "julio-montero-castillo-1944": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "victor-esparrago-1944": {
-        "R": 0.079,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ruben-sosa-1936": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jose-urruzmendi-1944": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "julio-morales-1945": {
-        "R": 0.001,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jorge-oyarbide-1865": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      }
-    }
+    "notes": "R-184: men printed in the XI of Copa Libertadores 1967 final, first leg (not a full club squad). Calendar-year season 1967. R-184: men printed in the XI of Copa Libertadores 1967 final, play-off (not a full club squad). Calendar-year season 1967. R-184: men printed in the XI of Copa Libertadores 1967 final, second leg (not a full club squad). Calendar-year season 1967. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30)."
   },
   {
     "club": "estudiantes-la-plata",
@@ -646,36 +584,14 @@
     },
     "ratings": {
       "antonio-roma-boca-juniors-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.75,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Antonio_Roma",
-        "evidence": {
-          "honours": [
-            "champion",
-            "champion",
-            "champion",
-            "cup-finalist",
-            "international-trophy"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "carmelo-simeone-boca-juniors-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.75,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Carmelo_Simeone",
-        "evidence": {
-          "caps": 22,
-          "honours": [
-            "champion",
-            "champion",
-            "champion",
-            "cup-finalist",
-            "international-trophy",
-            "international-trophy"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "ruben-alfredo-magdalena-boca-juniors-1967": {
         "R": 0.75,
@@ -688,19 +604,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "silvio-marzolini-boca-juniors-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.75,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Silvio_Marzolini",
-        "evidence": {
-          "honours": [
-            "champion",
-            "champion",
-            "champion",
-            "cup-finalist",
-            "international-trophy"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "hugo-marcos-zarich-boca-juniors-1967": {
         "R": 0.75,
@@ -708,20 +614,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "antonio-ubaldo-rattin-boca-juniors-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.75,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Antonio_Rattín",
-        "evidence": {
-          "honours": [
-            "champion",
-            "champion",
-            "champion",
-            "cup-finalist",
-            "international-trophy",
-            "cup-finalist"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "alberto-mario-gonzalez-boca-juniors-1967": {
         "R": 0.75,
@@ -2343,19 +2238,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "roberto-oscar-ferreiro-club-atletico-independiente-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Roberto_Ferreiro",
-        "evidence": {
-          "caps": 18,
-          "honours": [
-            "champion",
-            "champion",
-            "international-trophy",
-            "international-trophy"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "idalino-monges-club-atletico-independiente-1967": {
         "R": 0.719,
@@ -2393,18 +2278,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "luis-artime-club-atletico-independiente-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Luis_Artime",
-        "evidence": {
-          "honours": [
-            "international-trophy",
-            "top-scorer",
-            "top-scorer",
-            "top-scorer"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "roberto-anibal-tarabini-club-atletico-independiente-1967": {
         "R": 0.684,
@@ -3063,19 +2939,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "ermindo-angel-onega-river-plate-buenos-aires-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.75,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Ermindo_Onega",
-        "evidence": {
-          "honours": [
-            "champion",
-            "international-trophy",
-            "international-trophy",
-            "international-trophy",
-            "cup-finalist"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "eduardo-grispo-river-plate-buenos-aires-1967": {
         "R": 0.73,
@@ -3093,28 +2959,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "amadeo-raul-carrizo-river-plate-buenos-aires-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.74,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Amadeo_Carrizo",
-        "evidence": {
-          "caps": 20,
-          "honours": [
-            "champion",
-            "champion",
-            "champion",
-            "champion",
-            "champion",
-            "champion",
-            "champion",
-            "international-trophy",
-            "international-trophy",
-            "international-trophy",
-            "cup-winner",
-            "international-trophy",
-            "cup-finalist"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "ricardo-ramon-perez-river-plate-buenos-aires-1967": {
         "R": 0.713,
@@ -3428,23 +3275,9 @@
         "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "roberto-hector-zarate-banfield-athletic-club-1967": {
-        "R": 0.856,
-        "confidence": 0.5,
+        "R": 0.721,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Roberto_Zárate",
-        "evidence": {
-          "caps": 14,
-          "honours": [
-            "champion",
-            "champion",
-            "champion",
-            "champion",
-            "champion",
-            "cup-winner",
-            "cup-winner",
-            "international-trophy"
-          ]
-        }
+        "source": "ARG67-RATE (RAT67-EVID, placeholder D30): club strength band, placed inside it by the man's printed 1967 starts against his clubmates' (AFA Cronicas y Estadisticas 1a Division 1967 line-ups)"
       },
       "eduardo-rolando-ucha-banfield-athletic-club-1967": {
         "R": 0.651,
@@ -19964,129 +19797,7 @@
       "ricardo-hector-roca-chaco-for-ever-1967",
       "juan-carlos-ebel-chaco-for-ever-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching); line-ups printed with fewer than 11 starters (page, count): [(69, 10)].",
-    "ratings": {
-      "ramon-alberto-villanueva-chaco-for-ever-1967": {
-        "R": 0.097,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "roberto-augusto-cassiet-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "julio-miranda-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "leonardo-domingo-rotger-chaco-for-ever-1967": {
-        "R": 0.057,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "julio-argentino-silgueiro-chaco-for-ever-1967": {
-        "R": 0.095,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "antonio-maria-lopez-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "oscar-pyszczek-chaco-for-ever-1967": {
-        "R": 0.031,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "santiago-fernandez-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "julio-cesar-cubillas-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "hector-hugo-villagra-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "porfirio-caceres-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "r-ferrari-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "hector-raul-lemme-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "miguel-mesa-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ignacio-obregon-chaco-for-ever-1967": {
-        "R": 0.06,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "teodoro-diaz-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "n-alcaraz-chaco-for-ever-1967": {
-        "R": 0.077,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "carlos-alberto-sandoval-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ausberto-gonzalez-chaco-for-ever-1967": {
-        "R": 0.095,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "pedro-olivera-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "alberto-silva-chaco-for-ever-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "a-rosales-chaco-for-ever-1967": {
-        "R": 0.006,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ricardo-hector-roca-chaco-for-ever-1967": {
-        "R": 0.061,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-carlos-ebel-chaco-for-ever-1967": {
-        "R": 0.002,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      }
-    }
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching); line-ups printed with fewer than 11 starters (page, count): [(69, 10)]."
   },
   {
     "club": "club-atletico-central-cordoba-santiago-del-estero",
@@ -20115,124 +19826,7 @@
       "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967",
       "jose-elias-trejo-club-atletico-central-cordoba-santiago-del-estero-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching).",
-    "ratings": {
-      "antonio-carott-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.067,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "alfredo-heraldo-mackeprang-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "rene-mauricio-ruiz-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "hector-saganias-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.05,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-carlos-rossi-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "hugo-avila-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.08,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "alberto-chazarreta-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.031,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "felipe-gino-del-valle-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.096,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jorge-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.013,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "manuel-reinero-rojas-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "victor-exequiel-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.069,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "carlos-isaac-perez-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-gil-caro-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jose-patricio-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.091,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "carlos-a-taboada-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "marcelo-aranda-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.098,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "roger-rene-galvan-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "rene-roberto-taboada-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.087,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "miguel-veliz-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.082,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "samuel-osvaldo-vizgarra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.033,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "roland-d-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jose-elias-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      }
-    }
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching)."
   },
   {
     "club": "san-lorenzo-mar-del-plata-1965",
@@ -20259,114 +19853,7 @@
       "juan-carlos-ciancio-san-lorenzo-mar-del-plata-1965-1967",
       "hugo-berasueta-san-lorenzo-mar-del-plata-1965-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching).",
-    "ratings": {
-      "manuel-ramon-tome-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.083,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "luis-felipe-calandra-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "francisco-allo-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.035,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "luis-martin-acosta-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.039,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "miguel-alaniz-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "miguel-angel-tau-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "sergio-de-gioia-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ludovico-hector-avio-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.07,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "angel-osvaldo-nardiello-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.048,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "modesto-obdulio-del-rosario-benitez-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.027,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ramon-benitez-oviedo-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ruben-alberto-lucangioli-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.084,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "mario-bernabe-castro-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.021,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "domingo-rodriguez-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.089,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "nestor-ramon-lauge-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "luis-pintos-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "abel-alberto-pacheco-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "miguel-angel-lhomy-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jorge-bautista-pereyra-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-carlos-ciancio-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "hugo-berasueta-san-lorenzo-mar-del-plata-1965-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      }
-    }
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching)."
   },
   {
     "club": "club-atletico-san-martin-mendoza",
@@ -20531,121 +20018,6 @@
         "R": 0.052,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "enrique-juan-reggi-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "roberto-troyano-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "osvaldo-marcelo-sosa-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ruben-oscar-altolaguirre-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "pedro-jose-tau-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-carlos-forti-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.078,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "miguel-angel-guzman-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.068,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "roberto-antonio-molina-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.065,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "osvaldo-jose-lamelza-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "salvador-noguera-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.072,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "ruben-angel-ambroggi-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-humberto-peralta-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "eduardo-maryllack-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.022,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "mario-carmelo-herrera-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "benito-emilio-valencia-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "luis-gabriel-marquez-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "roberto-jose-lorca-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "americo-nestor-molina-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.035,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "luis-angel-vizzo-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.066,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "alberto-ricardo-perez-suarez-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.039,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "juan-manuel-chacon-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "sergio-abel-vazquez-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.018,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "antonio-suarez-club-atletico-san-martin-mendoza-1967": {
-        "R": 0.085,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     }
   },

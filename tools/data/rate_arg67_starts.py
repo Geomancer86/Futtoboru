@@ -90,7 +90,7 @@ def carry_evidence(squads: list, season: str = SEASON, staging: Path = None) -> 
         for m in sq.get("players") or []:
             rr = rated.get((m, sq.get("club")))
             old = str((ratings.get(m) or {}).get("source") or "")
-            if not rr or not (old in GENERATED or old.startswith(("generated", "RAT-E1"))):
+            if not rr or not (old in GENERATED or old.startswith(("generated", "RAT-E1", "ARG67-RATE"))):
                 continue
             links = [e for e in rr.get("evidence") or [] if isinstance(e, str) and e.startswith("http")]
             entry = {"R": rr["R"], "confidence": rr["confidence"], "roles": list(rr.get("roles") or []),
@@ -135,6 +135,28 @@ def reband_all(squads: list, people: list, season: str, pct: dict, low: float | 
     if season == SEASON:
         n += len(rate(squads, people, pct))
     return n
+
+
+BUILD_STRENGTH = {"1965": "club_strength_1965.json", "1967": "club_strength_1965.json", "1965-66": "club_strength_1965-66.json"}
+
+
+def build_steps(squads: list, people: list, season: str, staging: Path) -> dict:
+    """RAT-TOP50: the rating steps `build_start_pack.build` runs for the three 1965-era starts, in this order, so a rebuild keeps
+    them: (1) `band_unrated` for Argentina (a sourced man with no rating takes his club's band; England and Scotland have their own
+    FIX-SCO65-A step), (2) `reband_all` (every band rating under the current gen_fill rule, GEN_MAX_R cap), (3) `carry_evidence`
+    (the men of evidence_honours_RAT-TOP50.json take their RAT-E1 rating). Needs the season's club strength file in staging."""
+    name = BUILD_STRENGTH.get(season)
+    if not name or not (staging / "proposed" / name).exists():
+        return {}
+    import fill_start65_squads as fss
+    pct = gen_fill.load_strength(staging / "proposed" / name)
+    low = None if season == "1965-66" else min(pct.values())
+    out = {"banded": 0}
+    if season != "1965-66":
+        out["banded"] = sum(fss.band_unrated(sq, pct.get(sq.get("club"), low), season) for sq in squads)
+    out["rebanded"] = reband_all(squads, people, season, pct, low)
+    out["evidence"] = carry_evidence(squads, season, staging)
+    return out
 
 
 def page(rows: list, path: Path) -> None:

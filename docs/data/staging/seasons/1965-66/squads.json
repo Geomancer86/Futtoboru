@@ -1055,19 +1055,9 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "nobby-stiles-1942": {
-        "R": 0.8384,
-        "confidence": 1.0,
-        "roles": [
-          "tireless-runner"
-        ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table), https://en.wikipedia.org/wiki/Nobby_Stiles, https://en.wikipedia.org/wiki/1963_FA_Cup_final",
-        "evidence": {
-          "caps": 0,
-          "honours": [
-            "champion",
-            "cup-winner"
-          ]
-        }
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "willie-anderson-1865": {
         "R": 0.75,
@@ -2056,31 +2046,14 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "billy-bremner-1942": {
-        "R": 0.761,
-        "confidence": 0.9,
-        "roles": [
-          "tireless-runner"
-        ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965, https://en.wikipedia.org/wiki/Billy_Bremner",
-        "evidence": {
-          "caps": 0,
-          "honours": [
-            "champion",
-            "cup-finalist"
-          ]
-        }
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "jack-charlton-1935": {
-        "R": 0.726,
-        "confidence": 0.9,
+        "R": 0.737,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965, https://en.wikipedia.org/wiki/Jack_Charlton",
-        "evidence": {
-          "caps": 0,
-          "honours": [
-            "champion"
-          ]
-        }
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "johnny-giles-1940": {
         "R": 0.712,
@@ -2088,19 +2061,9 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "norman-hunter-1943": {
-        "R": 0.761,
-        "confidence": 0.9,
-        "roles": [
-          "tireless-runner"
-        ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965, https://en.wikipedia.org/wiki/Norman_Hunter_(footballer)",
-        "evidence": {
-          "caps": 0,
-          "honours": [
-            "champion",
-            "cup-finalist"
-          ]
-        }
+        "R": 0.737,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "mike-o-grady-1942": {
         "R": 0.717,
@@ -2756,16 +2719,9 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "alan-gilzean-1938": {
-        "R": 0.8045,
-        "confidence": 0.8,
+        "R": 0.69,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965, https://en.wikipedia.org/wiki/Alan_Gilzean",
-        "evidence": {
-          "honours": [
-            "champion",
-            "champion"
-          ]
-        }
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "eddie-clayton-1937": {
         "R": 0.713,
@@ -2788,25 +2744,9 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "dave-mackay-1934": {
-        "R": 0.9158,
-        "confidence": 0.9,
-        "roles": [
-          "tireless-runner"
-        ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965, https://en.wikipedia.org/wiki/Dave_Mackay",
-        "evidence": {
-          "caps": 21,
-          "honours": [
-            "champion",
-            "champion",
-            "cup-winner",
-            "cup-winner",
-            "cup-winner",
-            "cup-winner",
-            "cup-winner",
-            "international-trophy"
-          ]
-        }
+        "R": 0.735,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
       "derek-possee-1946": {
         "R": 0.694,
