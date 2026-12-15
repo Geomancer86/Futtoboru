@@ -1,0 +1,11 @@
+club,season,field,value,unit,as_of,confidence,url,note
+liverpool,1963-64,seasonTicketIncome,63000,GBP,1964-06-25,low,https://playupliverpool.com/1964/06/25/liverpool-f-c-the-annual-meeting-of-1964,Liverpool Echo 26 Jun 1964 AGM report: season ticket income up 36500 to 63000; one read; accounts year 1963-64 not 1964-65
+liverpool,1963-64,incomeRiseReal,20709,GBP,1964-06-25,low,https://playupliverpool.com/1964/06/25/liverpool-f-c-the-annual-meeting-of-1964,income up 53729 nominal but real rise 20709 (11 pct); one read
+liverpool,1963-64,playersWagesRise,15000,GBP,1964-06-25,low,https://playupliverpool.com/1964/06/25/liverpool-f-c-the-annual-meeting-of-1964,players wages and bonuses up 15000 = 34 pct (implies about 59100 for the year; derived); no bank or profit printed
+liverpool,1964-65,startingBalance,not found,GBP,1965-06,none,,1965 AGM page on playupliverpool not reached (site 429 for 1 hour); no Companies House or Echo figure fetched
+boca,1961,socios,45000,members,1961,low,https://www.infobae.com/sociedad/2021/05/27/la-ciudad-deportiva-de-boca-el-proyecto-faraonico-de-alberto-j-armando-que-casi-quiebra-al-club-y-termino-en-ruinas/,Infobae 2021 retrospective: about 45000 socios when La Candela was bought (1961); one read; game holds 58200
+boca,1966,transferSpend,30000000,m$n,1966,low,https://www.magicasruinas.com.ar/revistero/argentina/futbol-secreto-boca-juniors.htm,Primera Plana 22 Apr 1969: passes of Zarich Luna Madurga A.Perez cost 30 million; Minoian 8 million plus Marinelli (one read)
+boca,1967,liabilitiesAdded,81000000,m$n,1967,low,https://www.magicasruinas.com.ar/revistero/argentina/futbol-secreto-boca-juniors.htm,Primera Plana 22 Apr 1969: 1967 signings raised pasivo by 81 million (Cabrera+Fernandez 20; Pardo+Rogel 23; Cardozo 10; Viera 17.5; Texeira Lima 3.5; Melendez 7); one read
+boca,1965,startingBalance,not found,m$n,1965,none,,no Memoria y Balance 1965-67 printed in any fetched source
+boca,1967,wageBill,not found,m$n,1967,none,,Brazao offer Dec 1967 (a coach) is not a wage bill
+river;racing;independiente;san-lorenzo,1965-67,balances,not found,m$n,1965-67,none,,only modern debts or pre-1924 accounts found
