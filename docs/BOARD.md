@@ -13,6 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-RAFFO65 (D31: the pending DEDUPE65 same-man pair norberto-santiago-raffo-1939 / norberto-raffo-1939 in the 1965 Argentina squad) | BOOK3PRO | `b3/FIX-RAFFO65` | 2026-12-15 |
 | SEEN-M1 (SEEN-67 M1, D30: estimated marks on the friendly foreign guarantee, the board view wage bill and band-generated men stars) | BOOK3PRO | `b3/SEEN-M1` | 2026-12-15 |
+| TEST-LEAK-SEASON (D31: a test that picks a start season leaks it to the next test in the JVM; clear it centrally, ~127 callers) | BOOK3PRO | `b3/TEST-LEAK-SEASON` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
