@@ -16,3 +16,14 @@ Still under 16 and not reached: every other club in the list above (Carlisle, Cl
 
 Code lane: the six people named above that are already in staging people only need adding to the club `players` list in the staging squad (`docs/data/staging/seasons/1965-66/squads.json`); Ravn and Ogston need new person records first (born dates above, confidence unverified, sources Wikipedia). Then rerun `build_start_pack.py` so fewer generated men are drawn. No mid-season moves were found for these clubs (Pointer's Bury arrival is dated only to 1965).
 Confidence spread: 5 sourced (Ravn, Ogston, Pointer, Wilson, plus in_pack Smith), the rest low.
+
+## BRIT-16b (second pass, 2026-12-14)
+Method that worked: the en Wikipedia API (category members of "<club> F.C. players", wikitext of each article, infobox `clubsN/yearsN/capsN`, spell must cover 1965-66), plus the Wikipedia "List of <club> players" pages and national-football-teams.com club/season tables. Infobox caps are whole-spell totals, so rows say "spell" unless a season table printed the 1965-66 figure. The API rate-limits (429) after a few hundred requests and the scan is slow (about 4 to 10 minutes per club); Orient, Rotherham, Wolves, Palace, Preston, the Scottish 10s and the other Division Two clubs were NOT scanned (time).
+
+Added (33 CSV rows): Aberdeen Tom White (born 12 Aug 1939, two agreeing reads: season table 14/4 and his article; closes the born-blank "Tommy White" row); Carlisle +10 (Balderstone, Welsh, Simpson, Carlin, Large, Livingstone, Green, Heslop; Dave Wilson and Stan Harland already in staging people); Portsmouth +10 (Lewis, Edwards, Gamblin, Haydock, Harris, McClelland, Milkins, Gordon, Hiron, Tindall); Ipswich +2 (Baker 38/11 sourced, Broadfoot); Bury +10 (Knowles, Maltby, Beardall, G. Kerr, Atherton, Ramsbottom, Bird, plus Henderson, Tinney, Clunie already in staging people).
+
+Real men per club after (pack + first pass + this pass): Carlisle 11, Portsmouth 13, Bury 17 (done), Ipswich 9, Aberdeen 15. Unchanged: Clapton Orient 2, Rotherham 8, Wolves 9, Crystal Palace 9, Preston 9, Charlton 10, Dundee United 10, Kilmarnock 10, Motherwell 10, and the rest of the first-pass list. The 11 other born-blank Aberdeen men are still unread.
+
+Rejected: Ray Crawford for Ipswich (Wikipedia has him at Colchester in 1965-66; national-football-teams.com prints 12/8 for Ipswich: conflict); Mick Mills (list page says Ipswich from 1966); Jimmy Blain (Carlisle 1964-65); Portsmouth Lill, Summersby, Roger Jones (spells end 1965); Bobby Kellard (Portsmouth 1966-68 per Wikipedia).
+Mid-season arrivals: none dated. Clunie's Bury spell prints as "1965" only; Large's Carlisle spell ends 1966 (may be mid-season). Confidence: sourced White, Welsh, Wilson, Baker; the rest low (one read).
+Next: rerun the scan one club per session at a slow pace, Orient first.
