@@ -1,4 +1,4 @@
-# Roadmap and decisions (decisions to D110, 2026-12-14)
+# Roadmap and decisions (decisions to D111, 2026-12-15)
 
 What the game is for and when it is done: [VISION.md](VISION.md). Hand-played script: [PLAYTEST.md](PLAYTEST.md). Slice designs of D36: [design/PLAY_FIRST.md](design/PLAY_FIRST.md).
 Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (open in a browser).
@@ -116,6 +116,7 @@ Full audit with evidence: `docs/analysis/FUTTOBORU_ANALYSIS_2026-11-27.html` (op
 | D108 | **Same man: links file** (producer, 2026-12-14, FUT-06 Q-6): a links file built only from a printed tie or two independent reads, read by the loader, before any further Argentine start is promoted. |
 | D109 | **Three featured starts** (producer, 2026-12-14, FUT-06 Q-9): 1888-89, England and Scotland 1965-66, one Argentine start featured; the rest under "More seasons", each marked for real men, sourced grounds and played by hand. |
 | D110 | **Decision rows within the hour** (producer, 2026-12-14, FUT-06 Q-12): whoever relays a decision writes its ROADMAP row within the hour; a PM builds only from a row. FUT-06 Q-11 (Jenkins) was overtaken by the 10 Dec gate. |
+| D111 | **Green first** (producer, 2026-12-15): develop red = only fixes merge; branches are tested before merge; one code lane per machine and one Maven run at a time on BOOK3PRO; the per-merge run under 15 minutes with whole-world tests nightly; Jenkins publishes failing test names. Replaces merge-at-once (D40/D57), the lane counts of D57/D94 and "every slot busy" (D87). Why: 422 lane merges in a week with about one fix commit in four, a fast tier of over 3 hours, develop red. |
 
 ## Phases
 **Phase 0: consolidate git** (done 2026-11-27 except P0-4)
