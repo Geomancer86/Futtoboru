@@ -374,6 +374,8 @@ def dedupe_aliases(staging: Path, ids_doc, loaded: set, prev_aliases: dict) -> d
         k, seen = pairs[old], 0
         while k not in loaded and k in pairs and seen < 16:
             k, seen = pairs[k], seen + 1
+        if k not in loaded and (prev_aliases or {}).get(k) in loaded:  # FIX-DATA-REDS: the kept man as staged (-1865), loaded by his logged id (-u)
+            k = prev_aliases[k]
         if k in loaded and k != old:
             out[old] = k
     for old, t in list(out.items()):  # ARG-IDS65: an earlier alias whose target was itself renamed/merged since: follow the chain

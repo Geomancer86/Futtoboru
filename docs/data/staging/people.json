@@ -347716,13 +347716,14 @@
     "id": "james-kerray-1865",
     "firstName": "James",
     "lastName": "Kerray",
-    "born": "1865",
+    "born": "1935-12-02",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Kerray",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'James Kerray' named for st-johnstone in 1965-66. Evidence: named in the st-johnstone line-up on londonhearts in: 1965-09-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-johnstone James Kerray}"
+    "notes": "SQ6566-DATA (RP-H08): 'James Kerray' named for st-johnstone in 1965-66. Evidence: named in the st-johnstone line-up on londonhearts in: 1965-09-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-johnstone James Kerray} FIX-DATA-REDS: same man as the BRIT-16 record jim-kerray-1935 (Jim Kerray, born 1935-12-02, st-johnstone in 1965-66 on his own article), merged into this line-up record; birth, confidence and source from it. {SQ6566 st-johnstone Jim Kerray}"
   },
   {
     "id": "james-king-1893",
@@ -351460,13 +351461,14 @@
     "id": "james-rowan-1865",
     "firstName": "James",
     "lastName": "Rowan",
-    "born": "1865",
+    "born": "1935-07-27",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Rowan",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'James Rowan' named for falkirk in 1965-66. Evidence: named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 falkirk James Rowan}"
+    "notes": "SQ6566-DATA (RP-H08): 'James Rowan' named for falkirk in 1965-66. Evidence: named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 falkirk James Rowan} FIX-DATA-REDS: same man as the BRIT-16 record jim-rowan-1935 (Jim Rowan, born 1935-07-27, falkirk in 1965-66 on his own article), merged into this line-up record; birth, confidence and source from it. {SQ6566 falkirk Jim Rowan}"
   },
   {
     "id": "james-roy-carlisle-united-1865",
@@ -711564,13 +711566,14 @@
     "id": "william-murdoch-morrison-whigham-1865",
     "firstName": "William Murdoch Morrison",
     "lastName": "Whigham",
-    "born": "1865",
+    "born": "1939-10-09",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Whigham",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'William Murdoch Morrison Whigham' named for falkirk in 1965-66. Evidence: named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 falkirk William Murdoch Morrison Whigham}"
+    "notes": "SQ6566-DATA (RP-H08): 'William Murdoch Morrison Whigham' named for falkirk in 1965-66. Evidence: named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 falkirk William Murdoch Morrison Whigham} FIX-DATA-REDS: same man as the BRIT-16 record willie-whigham-1939 (Willie Whigham, born 1939-10-09, falkirk in 1965-66 on his own article), merged into this line-up record; birth, confidence and source from it. {SQ6566 falkirk Willie Whigham}"
   },
   {
     "id": "william-murray-1865",
@@ -977141,18 +977144,6 @@
     "notes": "SQ6566-DATA (BRIT-16): 'Jim Beardall' named for bury in 1965-66. Evidence: BRIT-16: en.wikipedia Jim_Beardall (infobox: 1964-1967 at Bury) (confidence low; league apps spell/n/a). born 1946-10-18 on his own article (https://en.wikipedia.org/wiki/Jim_Beardall). {SQ6566 bury Jim Beardall}"
   },
   {
-    "id": "jim-kerray-1935",
-    "firstName": "Jim",
-    "lastName": "Kerray",
-    "born": "1935-12-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jim_Kerray"
-    ],
-    "notes": "SQ6566-DATA (BRIT-16): 'Jim Kerray' named for st-johnstone in 1965-66. Evidence: BRIT-16: en.wikipedia Jim_Kerray (infobox: St Johnstone 1964-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a). born 1935-12-02 on his own article (https://en.wikipedia.org/wiki/Jim_Kerray). {SQ6566 st-johnstone Jim Kerray}"
-  },
-  {
     "id": "jim-richmond-1932",
     "firstName": "Jim",
     "lastName": "Richmond",
@@ -977163,18 +977154,6 @@
       "https://en.wikipedia.org/wiki/Jim_Richmond"
     ],
     "notes": "SQ6566-DATA (BRIT-16): 'Jim Richmond' named for st-johnstone in 1965-66. Evidence: BRIT-16: en.wikipedia Jim_Richmond (infobox: St Johnstone 1963-1967; one read) (confidence low; league apps spell/n/a). born 1932-10-13 on his own article (https://en.wikipedia.org/wiki/Jim_Richmond). {SQ6566 st-johnstone Jim Richmond}"
-  },
-  {
-    "id": "jim-rowan-1935",
-    "firstName": "Jim",
-    "lastName": "Rowan",
-    "born": "1935-07-27",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jim_Rowan"
-    ],
-    "notes": "SQ6566-DATA (BRIT-16): 'Jim Rowan' named for falkirk in 1965-66. Evidence: BRIT-16: en.wikipedia Jim_Rowan (infobox: Falkirk 1965-69; one read) (confidence low; league apps spell/n/a). born 1935-07-27 on his own article (https://en.wikipedia.org/wiki/Jim_Rowan). {SQ6566 falkirk Jim Rowan}"
   },
   {
     "id": "jimmy-lawson-1947",
@@ -978041,15 +978020,42 @@
     "notes": "SQ6566-DATA (BRIT-16): 'Willie Watt' named for preston-north-end in 1965-66. Evidence: BRIT-16: en.wikipedia Willie_Watt_(footballer,_born_1946) (infobox: Preston North End 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a). born 1946-06-06 on his own article (https://en.wikipedia.org/wiki/Willie_Watt_(footballer,_born_1946)). {SQ6566 preston-north-end Willie Watt}"
   },
   {
-    "id": "willie-whigham-1939",
-    "firstName": "Willie",
-    "lastName": "Whigham",
-    "born": "1939-10-09",
+    "id": "hugh-quinn-1932",
+    "firstName": "Hugh",
+    "lastName": "Quinn",
+    "born": "1932-01-14",
     "country": "scotland",
-    "confidence": "unverified",
+    "confidence": "placeholder",
+    "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Willie_Whigham"
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "SQ6566-DATA (BRIT-16): 'Willie Whigham' named for falkirk in 1965-66. Evidence: BRIT-16: en.wikipedia Willie_Whigham (infobox: Falkirk 1960-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a). born 1939-10-09 on his own article (https://en.wikipedia.org/wiki/Willie_Whigham). {SQ6566 falkirk Willie Whigham}"
+    "notes": "Generated filler for st-johnstone 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 50.0 (START65-02)."
+  },
+  {
+    "id": "jim-yeats-1934",
+    "firstName": "Jim",
+    "lastName": "Yeats",
+    "born": "1934-07-11",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for falkirk 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 68.0 (START65-02)."
+  },
+  {
+    "id": "jimmy-bennett-1934",
+    "firstName": "Jimmy",
+    "lastName": "Bennett",
+    "born": "1934-06-09",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for falkirk 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 68.0 (START65-02)."
   }
 ]

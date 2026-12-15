@@ -23620,5 +23620,35 @@
     ],
     "notes": "ARG67-08c (BIG67-01): one man printed under a short and a long name in the club's 1967 line-ups.",
     "applied": true
+  },
+  {
+    "keep": "james-rowan-1865",
+    "drop": "jim-rowan-1935",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Rowan"
+    ],
+    "applied": true,
+    "notes": "FIX-DATA-REDS: one man twice in the falkirk squad of 1965-66 under a nickname pair (James / Jim Rowan): the BRIT-16 record folds into the line-up record."
+  },
+  {
+    "keep": "william-murdoch-morrison-whigham-1865",
+    "drop": "willie-whigham-1939",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Whigham"
+    ],
+    "applied": true,
+    "notes": "FIX-DATA-REDS: one man twice in the falkirk squad of 1965-66 under a nickname pair (William Murdoch Morrison / Willie Whigham): the BRIT-16 record folds into the line-up record."
+  },
+  {
+    "keep": "james-kerray-1865",
+    "drop": "jim-kerray-1935",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Kerray"
+    ],
+    "applied": true,
+    "notes": "FIX-DATA-REDS: one man twice in the st-johnstone squad of 1965-66 under a nickname pair (James / Jim Kerray): the BRIT-16 record folds into the line-up record."
   }
 ]

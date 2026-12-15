@@ -6,12 +6,15 @@ Reads `docs/data/staging/brit16_squads_BRIT-16.csv`, writes `docs/data/staging/p
 shape the RP-ENG65D files use. Only `missing_start` rows with a full birth date go in (not `reject`, not `in_pack`, no born-blank
 man: "not addable"). A row whose person is already staged carries `person_id`; the others are new men (one record each, the
 confidence word of the CSV in the note). A spell that ends 1966 stays in, its source text says "may be mid-season". Deterministic.
+FIX-DATA-REDS (D31): a new man whose namesake (the squad-namesake rule, Willie / William Whigham) already stands in his club's
+staged 1965-66 squad carries `namesake_of` (those ids); fill_sq6566_squads folds him into that record, never a second one.
 """
 from __future__ import annotations
 
 import csv
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -25,7 +28,20 @@ _POS = {"GK": "GK", "DF": "DF", "MF": "MF", "FW": "FW", "MF/W": "MF", "WG": "win
 _WIKI = re.compile(r"https?://\S+")
 
 
+def _squads():
+    """club -> its staged 1965-66 squad row, and the staged people (the namesake check reads both)."""
+    sq = STAGING / "seasons" / "1965-66" / "squads.json"
+    pp = STAGING / "people.json"
+    if not sq.exists() or not pp.exists():
+        return {}, {}
+    rows = {r["club"]: r for r in json.loads(sq.read_text(encoding="utf-8"))}
+    return rows, {p["id"]: p for p in json.loads(pp.read_text(encoding="utf-8"))}
+
+
 def build() -> dict:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fill_sq6566_squads as fs  # noqa: E402  the same namesake rule the fill applies
+    rows, people = _squads()
     clubs: dict = {}
     with open(CSV_PATH, encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
@@ -42,6 +58,12 @@ def build() -> dict:
                 p["person_id"] = pid
             if r["move"]:
                 p["note"] = r["move"]
+            if pid.startswith("new") and r["club"] in rows:
+                first, _, last = r["name"].rpartition(" ")
+                nk = [m for m in fs.brit_namesakes(first, last, r["born"], rows[r["club"]], people)
+                      if not str(people[m].get("notes") or "").startswith("SQ6566-DATA (BRIT-16)")]  # not the man this row added
+                if nk:
+                    p["namesake_of"] = nk
             clubs.setdefault(r["club"], []).append(p)
     return {"batch": "BRIT-16", "season": "1965-66",
             "clubs": [{"club": c, "count": len(v), "players": v} for c, v in clubs.items()]}
@@ -49,7 +71,7 @@ def build() -> dict:
 
 def main() -> None:
     doc = build()
-    OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(sum(c["count"] for c in doc["clubs"]), "men in", len(doc["clubs"]), "clubs ->", OUT.name)
 
 

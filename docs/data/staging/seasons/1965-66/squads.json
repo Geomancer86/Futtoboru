@@ -16298,11 +16298,11 @@
       "andy-haddock-1946",
       "craig-brown-1940",
       "harry-kirk-1944",
-      "jim-rowan-1935",
-      "willie-whigham-1939",
       "george-brodie-1936",
       "johnny-knox-1932",
-      "tommy-mcnab-1943"
+      "tommy-mcnab-1943",
+      "jimmy-bennett-1934",
+      "jim-yeats-1934"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers.",
     "ground": "brockville-park",
@@ -16317,6 +16317,14 @@
       },
       "tommy-mcnab-1943": {
         "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jimmy-bennett-1934": {
+        "position": "centre-half",
+        "source": "placeholder"
+      },
+      "jim-yeats-1934": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -16395,6 +16403,16 @@
         "R": 0.642,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jimmy-bennett-1934": {
+        "R": 0.645,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jim-yeats-1934": {
+        "R": 0.608,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     }
   },
@@ -17147,11 +17165,11 @@
       "ian-cowan-1865",
       "ian-mcphee-1865-2",
       "jim-richmond-1932",
-      "jim-kerray-1935",
       "tommy-shewan-1944",
       "bob-mcfadzean-1937",
       "jackie-wilson-1943",
-      "david-mulhall-1937"
+      "david-mulhall-1937",
+      "hugh-quinn-1932"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_St_Johnstone_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers.",
     "ground": "st-johnstone-ground-1965",
@@ -17170,6 +17188,10 @@
       },
       "david-mulhall-1937": {
         "position": "striker",
+        "source": "placeholder"
+      },
+      "hugh-quinn-1932": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -17263,6 +17285,11 @@
         "R": 0.447,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hugh-quinn-1932": {
+        "R": 0.407,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     }
   },

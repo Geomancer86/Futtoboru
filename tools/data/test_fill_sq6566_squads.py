@@ -235,3 +235,38 @@ def test_h09_hull_input_upgrades_lineup_adds_new_and_fb_hb_words_band(tmp_path):
     assert row["positions"]["lou-line-1944"]["position"] == "full-back"
     assert row["positions"]["neu-man-1940"]["position"] == "half-back"
     assert fs.apply(st)["upgraded"] == [] and fs.apply(st)["added"] == []
+
+
+def test_brit16_nickname_pair_folds_into_the_lineup_record_and_an_added_twin_merges(tmp_path):
+    """FIX-DATA-REDS (D31): a BRIT-16 man whose namesake (the squad-namesake rule: Willie / William) stands in the club's squad as a
+    line-up record is that man: (a) a new row folds into the record (birth, source; no second record, no filler retired); (b) a BRIT-16
+    record already added beside his line-up record merges into it (applied dedupe row, one generated filler refills the slot).
+    A second run changes nothing and the squad-namesake guard finds no pair."""
+    import test_squad_namesakes as guard
+    st = _mini(tmp_path, [])
+    added = {"id": "jim-row-1935", "firstName": "Jim", "lastName": "Row", "born": "1935-07-27", "country": "england",
+             "confidence": "unverified", "sources": ["https://en.wikipedia.org/wiki/Jim_Row"],
+             "notes": "SQ6566-DATA (BRIT-16): 'Jim Row' named for club-x in 1965-66. {SQ6566 club-x Jim Row}"}
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [
+        _lineup("william-whig-1865", "William", "Whig"), _lineup("james-row-1865", "James", "Row"), added]
+    _w(st / "people.json", people)
+    sqp = st / "seasons" / "1965-66" / "squads.json"
+    sq = json.loads(sqp.read_text(encoding="utf-8"))
+    sq[0]["players"] += ["william-whig-1865", "james-row-1865", "jim-row-1935"]
+    _w(sqp, sq)
+    _w(st / "proposed" / "club_strength_1965-66.json", {"clubs": [{"club": "club-x", "percentile_world": 50.0}]})
+    _w(st / "proposed" / fs.FILES[-1], {"batch": "BRIT-16", "clubs": [{"club": "club-x", "players": [
+        _man("Willie Whig", "1939-10-09", "GK"), _man("Jim Row", "1935-07-27", None)]}]})
+    rep = fs.apply(st)
+    assert [(t[1], t[2]) for t in rep["twins"]] == [("james-row-1865", "jim-row-1935")]
+    assert rep["added"] == [] and rep["retired"] == {} and [x[2] for x in rep["linked"]] == ["william-whig-1865"]
+    people = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}
+    assert "jim-row-1935" not in people and people["james-row-1865"]["born"] == "1935-07-27"
+    assert people["william-whig-1865"]["born"] == "1939-10-09" and "https://en.wikipedia.org/wiki/Whig" in people["william-whig-1865"]["sources"]
+    row = json.loads(sqp.read_text(encoding="utf-8"))[0]
+    assert len(row["players"]) == 8 and row["positions"]["william-whig-1865"]["position"] == "goalkeeper"
+    dd = json.loads((st / "proposed" / "dedupe.json").read_text(encoding="utf-8"))
+    assert any(d["keep"] == "james-row-1865" and d["drop"] == "jim-row-1935" and d["applied"] for d in dd)
+    assert guard.flagged(people, [row], []) == []
+    again = fs.apply(st)
+    assert again["linked"] == [] and again["added"] == [] and not again.get("twins")
