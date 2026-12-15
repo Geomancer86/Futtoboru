@@ -8,6 +8,7 @@ T-01 (D27): which tests a change needs, from the files it touches (ported from D
     python tools/test_level.py --full          the full tier (-Pfull) instead of the fast one at level simulation
     python tools/test_level.py --offline       Maven offline (-o)
     python tools/test_level.py --json          the decision as JSON (CI and agents)
+    python tools/test_level.py --affected --explain   ... and why each test was picked
     python tools/test_level.py --affected      while coding (tools/test-changed): only the tests touched by the
                                                uncommitted change (--base develop: by the branch), no lock, no record
 
@@ -106,19 +107,135 @@ def is_test_file(name):
     return name.endswith(("Test.java", "Tests.java"))
 
 
-def affected_tests(files):
-    """The changed tests and the tests whose source names a changed main class"""
+GOLDEN_NAME = re.compile(r"golden", re.I)
+SEED_FILE = re.compile(r"golden|seed|expected", re.I)  # in a quoted resource name only: 'seed' alone is a random seed
+MAIN_PKG = "com/rndmodgames/"
+
+
+def test_sources():
+    """(path relative to ROOT, test class, package path under com/rndmodgames, text) of every test class"""
+    for test_root in TEST_ROOTS:
+        for folder, _, entries in os.walk(os.path.join(ROOT, test_root)):
+            for entry in sorted(entries):
+                if is_test_file(entry):
+                    full = os.path.join(folder, entry)
+                    with open(full, encoding="utf-8", errors="ignore") as handle:
+                        text = handle.read()
+                    rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
+                    pkg = os.path.dirname(rel.split(MAIN_PKG, 1)[1]) if MAIN_PKG in rel else ""
+                    yield rel, entry[:-5], pkg, text
+
+
+def test_packages(pkg, text):
+    """The main packages a test is about: its own and the com.rndmodgames ones it imports (as folder paths)"""
+    out = {pkg} if pkg else set()
+    for m in re.finditer(r"^import\s+(?:static\s+)?com\.rndmodgames\.([\w.]+?)\.[A-Z]\w*", text, re.M):
+        out.add(m.group(1).replace(".", "/"))
+    return out
+
+
+def resource_mentions(text):
+    """Quoted path-like strings in a test source (file names, folders, 'gamedata/...' paths)"""
+    return {m.group(1) for m in re.finditer(r'"([\w./-]*[\w-])"', text) if "/" in m.group(1) or "." in m.group(1)}
+
+
+def basename_counts():
+    """How many gamedata files carry each file name (a name carried by many, season.json, says nothing)"""
+    counts = {}
+    for _, _, entries in os.walk(os.path.join(ROOT, GAMEDATA)):
+        for entry in entries:
+            counts[entry] = counts.get(entry, 0) + 1
+    return counts
+
+
+def extra_tests(files, explain=None):
+    """Tests that read a golden/seed file or a gamedata file the change moves: {test: why}.
+    - a changed test resource (src/test/resources/...) picks the tests that name its folder (or file name), directly
+      or through a test helper class that does (StateTrails -> the golden tests using it);
+    - a changed main file under a package picks the golden tests (Golden in the class name, or a quoted golden/seed/
+      expected resource name) of that package or of a deeper-than-top package it imports;
+    - a changed gamedata file picks the tests that name its path (a folder prefix counts, >= 2 components) or its
+      file name when no other gamedata file has that name."""
+    files = [f for f in files if f]
+    res_marker = "/src/test/resources/"
+    res_files = [f for f in files if res_marker in "/" + f]
+    data_files = [f[len(GAMEDATA):] for f in files if f.startswith(GAMEDATA)]
+    main_pkgs = {}
+    for f in files:
+        if f.startswith(CORE_MAIN) and f.endswith(".java"):
+            main_pkgs.setdefault(os.path.dirname(f[len(CORE_MAIN):]), f)
+    picked = {}
+    if not (res_files or data_files or main_pkgs):
+        return picked
+    counts = basename_counts() if data_files else {}
+    sources = list(test_sources())
+    helpers = {}  # resource tail -> test helper class names that name the resource (non-test classes)
+    if res_files:
+        for folder_root in TEST_ROOTS:
+            for folder, _, entries in os.walk(os.path.join(ROOT, folder_root, "java")):
+                for entry in entries:
+                    if entry.endswith(".java") and not is_test_file(entry):
+                        with open(os.path.join(folder, entry), encoding="utf-8", errors="ignore") as handle:
+                            text = handle.read()
+                        for f in res_files:
+                            if needle_of(f, res_marker) in text:
+                                helpers.setdefault(f, []).append(entry[:-5])
+    for rel, name, pkg, text in sources:
+        mentions = resource_mentions(text)
+        golden = bool(GOLDEN_NAME.search(name)) or any(SEED_FILE.search(m) for m in mentions)
+        if golden and main_pkgs:
+            for tp in (p for p in test_packages(pkg, text) if p.count("/") >= 2):  # not a bare top package
+                hit = next((d for d in main_pkgs if d == tp or d.startswith(tp + "/")), None)
+                if hit:
+                    picked.setdefault(name, "golden test of package %s (changed %s)" % (tp, main_pkgs[hit]))
+                    break
+        for f in res_files:
+            tail = f.split(res_marker, 1)[1]
+            if needle_of(f, res_marker) in text or any(re.search(r"\b%s\b" % h, text) for h in helpers.get(f, [])):
+                picked.setdefault(name, "reads the changed test resource %s" % tail)
+        for g in data_files:
+            comps = g.split("/")
+            hit = None
+            for i in range(len(comps) - 1):  # path suffixes of >= 2 components, and folder prefixes of them
+                suffix = "/".join(comps[i:])
+                if len(comps) - i >= 2 and suffix in text:
+                    hit = suffix
+                    break
+            if hit is None:
+                if counts.get(comps[-1], 0) == 1 and re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(comps[-1]), text):
+                    hit = comps[-1]
+            if hit:
+                picked.setdefault(name, "names gamedata %s (changed %s)" % (hit, g))
+    if explain is not None:
+        explain.update(picked)
+    return picked
+
+
+def needle_of(path, marker):
+    """What a test says to name a test resource: its top folder when it has one, else the file name"""
+    parts = path.split(marker, 1)[1].split("/")
+    return parts[0]
+
+
+def affected_tests(files, explain=None):
+    """The changed tests, the tests whose source names a changed main class, and the golden/seed/gamedata
+    readers (extra_tests). explain, when given, is filled with {test: why}"""
     names = {class_name(f) for f in files if f.endswith(".java") and not f.startswith(TEST_ROOTS)}
     picked = {class_name(f) for f in files if f.startswith(TEST_ROOTS) and is_test_file(f)}
+    why = {t: "changed test" for t in picked}
     if names:
         pattern = re.compile(r"\b(" + "|".join(sorted(map(re.escape, names))) + r")\b")
-        for test_root in TEST_ROOTS:
-            for folder, _, entries in os.walk(os.path.join(ROOT, test_root)):
-                for entry in entries:
-                    if is_test_file(entry):
-                        with open(os.path.join(folder, entry), encoding="utf-8", errors="ignore") as handle:
-                            if pattern.search(handle.read()):
-                                picked.add(entry[:-5])
+        for rel, name, _, text in test_sources():
+            m = pattern.search(text)
+            if m and name not in picked:
+                picked.add(name)
+                why[name] = "names changed class %s" % m.group(1)
+    for name, reason in extra_tests(files).items():
+        if name not in picked:
+            picked.add(name)
+            why[name] = reason
+    if explain is not None:
+        explain.update(why)
     return sorted(picked)
 
 
@@ -156,7 +273,7 @@ def decide(base=None, tier="fast", offline=False, use_green=True):
             level = lv
     tests = []
     if level == "data":
-        tests = GUARD_TESTS + DATA_TESTS
+        tests = GUARD_TESTS + DATA_TESTS + [t for t in affected_tests(files) if t not in GUARD_TESTS + DATA_TESTS]
     elif level == "presentation":
         selected = affected_tests(files)
         if len(selected) > MAX_SELECTED:
@@ -209,21 +326,24 @@ def show(command, locked):
     return ("python tools/suite_lock.py run -- " if locked else "") + " ".join(command).replace(sys.executable, "python")
 
 
-def affected(base, offline):
+def affected(base, offline, explain=False):
     """tools/test-changed: the changed tests and the tests naming a changed class, against base (HEAD: uncommitted)"""
     files = set(git("diff", "--name-only", base).splitlines())
     files |= set(git("ls-files", "--others", "--exclude-standard", "--", "futtoboru-core", "futtoboru-desktop").splitlines())
-    tests = affected_tests(sorted(f for f in files if f))
+    why = {}
+    tests = affected_tests(sorted(f for f in files if f), why)
     print("changed: %d files; tests: %d" % (len(files), len(tests)))
     if not tests:
         return 0
     for t in tests:
-        print("  " + t)
+        print("  " + t + ("  <- " + why[t] if explain else ""))
     desktop = any(f.startswith("futtoboru-desktop/") for f in files)
     command = [mvnw(), "-B", "-ntp", "-q"] + (["-o"] if offline else []) + [
         "test", "-Dtest=" + ",".join(tests), "-Dsurefire.failIfNoSpecifiedTests=false", FAST_ONLY]
     command += ["-pl", "futtoboru-desktop", "-am"] if desktop else ["-pl", "futtoboru-core"]
     print("run: " + " ".join(command))
+    if explain:
+        return 0  # --explain only lists: nothing runs
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import suite_lock
     code = suite_lock.run_locked(command, cwd=ROOT)  # every Maven run takes turns, small ones too (T-03)
@@ -240,9 +360,10 @@ def main(argv=None):
     parser.add_argument("--no-green", action="store_true", help="ignore target/.last-green-* (CI)")
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--affected", action="store_true")
+    parser.add_argument("--explain", action="store_true", help="with --affected: say why each test was picked, run nothing")
     args = parser.parse_args(argv)
     if args.affected:
-        return affected(args.base or "HEAD", args.offline)
+        return affected(args.base or "HEAD", args.offline, args.explain)
     decision = decide(args.base, "full" if args.full else "fast", args.offline, not args.no_green)
     todo = commands(decision)
     if args.json:

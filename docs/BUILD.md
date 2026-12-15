@@ -156,6 +156,12 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 - **Rule:** a test class over 2 s gets `@Tag("slow")` (on the class, or on its slow methods); `python tools/test_tiers.py`
   (after any Maven run, from the surefire reports) fails when an untagged class took more than 5 s.
 - **`tools/test-changed.ps1` / `.sh`** (while coding, through the suite lock: no two Maven runs ever overlap): the changed tests and the tests that name a changed class, `-Dtest`.
+  SPD-03: it also picks the tests that read a golden or seed file or a gamedata file the change moves: a changed main
+  package picks its golden tests (`*Golden*`, or a test naming a golden/seed/expected resource) of that package or one
+  it imports (`match/ecs/**` picks `EcsStepGoldenTest`); a changed `gamedata/` file picks the tests that name its path
+  or its (unique) file name (`gamedata/core/tactics/eras.json` picks `TacticTimelineTest`); a changed
+  `src/test/resources/` file picks the tests that name its folder, also through a helper such as `StateTrails`.
+  `python tools/test_level.py --affected --base <rev> --explain` lists the tests and why each was picked, runs nothing.
 - **`python tools/test_level.py [--run] [--full] [--offline] [--base <rev>]`** (= `tools/dev/check.ps1` / `.sh`), the gate:
   levels from the files changed since the last green `--run` (`target/.last-green-<tier>`, the working tree as a git
   tree) or since the merge base with origin/develop: **docs** (docs, `*.md`, CI files, tools) nothing;
