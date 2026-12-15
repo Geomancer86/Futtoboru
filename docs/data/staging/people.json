@@ -162012,6 +162012,18 @@
     "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record found with a fitting club; listed as the printed name only (Oxford United). Named in: press-1974-0514-scotland-v-wales-1974. Country is the nation of his club or national side in the matches printed."
   },
   {
+    "id": "david-roberts-1865-2",
+    "firstName": "David",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.statscrew.com/worldfootball/stats/t-ASTVI909/y-1965"
+    ],
+    "notes": "RB3-ENG65-SQGAP / FIX-ENG65SQ: Aston Villa man since 1964 (debut 23 Sep 1964), one League game in 1965-66 (20 Nov 1965 at Burnley per AVFC History; StatsCrew t-ASTVI909/y-1965 prints 1 app 0 goals; 11v11 agrees). Birth not printed (placeholder 1865). Not the david-roberts-1865 of the 1974 Wales match (a different man)."
+  },
+  {
     "id": "david-roberts-1894",
     "firstName": "David",
     "lastName": "Roberts",
