@@ -8,6 +8,8 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.engine.tactics.MeasuredWhy;
+import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
@@ -31,7 +33,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class TacticInstructionsStrip extends VisTable {
 
     /** Actor names for the headless tests. */
-    public static final String NAME = "tactic-strip", CHIP = "tactic-chip-", WHY = "tactic-why-";
+    public static final String NAME = "tactic-strip", CHIP = "tactic-chip-", WHY = "tactic-why-", TRAP = "tactic-trap";
 
     public TacticInstructionsStrip(TacticCatalogue catalogue, Tactic tactic, SaveGame save, int season, String country,
             boolean modern, float maxRow, Consumer<Step> onChoose) {
@@ -80,7 +82,8 @@ public class TacticInstructionsStrip extends VisTable {
                         why.append(TacticWords.text(step.labelKey(), modern)).append(": ").append(era.reasonText(modern));
                     } else {
                         UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step",
-                                TacticWords.text(step.doesKey(), modern), TacticWords.text(step.counterKey(), modern)));
+                                TacticWords.text(step.doesKey(), modern), TacticWords.text(step.counterKey(), modern))
+                                + "\n" + MeasuredWhy.loadDefault().line(s.id(), step.id()));
                     }
                     b.addListener(new ChangeListener() {
                         @Override
@@ -98,6 +101,14 @@ public class TacticInstructionsStrip extends VisTable {
                     line.setName(WHY + s.id());
                     line.setWrap(true);
                     line.setColor(UiTheme.color("text.muted"));
+                    group.add(line).left().growX().minWidth(WrapLabel.narrowest()).row();
+                }
+                OffsideTrapNote.Note trap = OffsideTrapNote.of(s, tactic.getShape(), season, country, anachronism);
+                if (trap != null) { // TACUI-TRAP: the trap named, with what it wins and risks, or why it is not offered
+                    VisLabel line = new WrapLabel(OffsideTrapNote.line(trap));
+                    line.setName(TRAP);
+                    line.setWrap(true);
+                    line.setColor(UiTheme.color(trap.offered() ? "text.secondary" : "text.muted"));
                     group.add(line).left().growX().minWidth(WrapLabel.narrowest()).row();
                 }
                 any = true;

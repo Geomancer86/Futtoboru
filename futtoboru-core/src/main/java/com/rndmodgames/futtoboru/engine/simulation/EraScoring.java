@@ -296,6 +296,12 @@ public final class EraScoring {
         return r == null ? base : or(r.homeAdvantage(), base);
     }
 
+    /** CAL-ET: the home side's multiplier on {@code date} at a club of {@code homeCountry} in {@code competition}. */
+    static double homeAdvantage(LocalDate date, String homeCountry, String competition, double base) {
+        Row r = table().at(date, homeCountry, competition);
+        return r == null ? base : or(r.homeAdvantage(), base);
+    }
+
     /**
      * CAL-65d: the draw pull of the fixture's day (0 before every row): in a later part of the match the side ahead
      * scores at {@code 1 - pull} of its mean and the side behind at {@code 1 + pull} (more equalisers, more draws; a

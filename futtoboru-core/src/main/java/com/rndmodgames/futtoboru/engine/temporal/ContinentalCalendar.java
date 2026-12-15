@@ -281,6 +281,18 @@ public final class ContinentalCalendar {
                         || !m.getMatchDateTime().toLocalDate().equals(day)) {
                     continue;
                 }
+                if (sourcedCupDay(game, m)) {
+                    // CUP65-07: a sourced cup date wins; the continental tie (placeholder day, D30) moves instead
+                    LocalDate step = day.plusWeeks(1);
+                    while (!SeasonCalendar.isFree(game, tie.getHomeClubId(), step)
+                            || !SeasonCalendar.isFree(game, tie.getAwayClubId(), step)) {
+                        step = step.plusWeeks(1);
+                    }
+                    tie.setMatchDateTime(step.atTime(tie.getMatchDateTime().toLocalTime()));
+                    Log.info(Log.ENGINE_SCHEDULING, "ContinentalCalendar", "Continental tie " + tie.getId()
+                            + " moved from " + day + " to " + step + ": a sourced cup date (match " + m.getId() + ")");
+                    return moved;
+                }
                 LocalDateTime from = m.getMatchDateTime();
                 LocalDate to = freeDay(game, m, res, null);
                 if (m.getPostponedFrom() == null) {
@@ -298,6 +310,16 @@ public final class ContinentalCalendar {
             }
         }
         return moved;
+    }
+
+    /** CUP65-07: a domestic cup match on a day its cup's calendar data names (a sourced date) */
+    static boolean sourcedCupDay(SaveGame game, Match m) {
+        if (m == null || m.getMatchType() == null || m.getMatchType() != Match.CUP_MATCH || m.isContinental()
+                || m.getMatchDateTime() == null) {
+            return false;
+        }
+        LocalDate d = m.getMatchDateTime().toLocalDate();
+        return com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOfMatch(game, m, d).cupDays().contains(d);
     }
 
     /**

@@ -165,7 +165,7 @@ public class BodiesTreeTable extends VisTable {
             }
         });
         add(toggle).left().padTop(gap).padBottom(gap).row();
-        for (BodyTree.Node node : BodyTree.build(data, date, showHidden)) {
+        for (BodyTree.Node node : BodyTree.build(data, date, showHidden, homeCountry)) {
             add(card(node)).left().padTop(gap).row();
         }
     }
@@ -184,7 +184,7 @@ public class BodiesTreeTable extends VisTable {
         box.pad(pad);
         float w = CompetitionUi.PARAGRAPH_WIDTH;
 
-        VisLabel name = new WrapLabel(b.name());
+        VisLabel name = new WrapLabel(datedName(b));
         name.setName(BODY_NAME + b.id());
         name.setFontScale(UiTheme.fontScale("subheading"));
         if (!node.alive()) {
@@ -466,9 +466,24 @@ public class BodiesTreeTable extends VisTable {
         return String.join(", ", out);
     }
 
+    /** ARG67R-06: the name the body bore on the date (the AFA of 1967 is the Asociacion del Futbol Argentino) */
+    private String datedName(Body b) {
+        String dated = data.nameOn(b.id(), date);
+        return dated == null ? b.name() : dated;
+    }
+
+    /** ARG67R-06: the career's country: its bodies are listed first */
+    public BodiesTreeTable withHomeCountry(String country) {
+        this.homeCountry = country;
+        rebuild();
+        return this;
+    }
+
+    private String homeCountry;
+
     private String bodyName(String id) {
         Body b = data.body(id);
-        return b == null ? word("gbh_member_", id) : b.name();
+        return b == null ? word("gbh_member_", id) : datedName(b);
     }
 
     /** the bundle word for {@code prefix + id}, else the id with a capital (data the bundle does not know yet) */

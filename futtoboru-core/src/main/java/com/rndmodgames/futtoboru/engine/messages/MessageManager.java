@@ -237,7 +237,8 @@ public class MessageManager {
             for (Message existing : currentGame.getAllMessages()) {
                 if (existing != null && 
                     existing.getMessageType() != null && existing.getMessageType().equals(message.getMessageType()) &&
-                    existing.getTitle() != null && existing.getTitle().equals(message.getTitle())) {
+                    existing.getTitle() != null && existing.getTitle().equals(message.getTitle())
+                    && isSameLetter(existing, message, currentGame)) {
                     Log.info(Log.ENGINE_MESSAGES, "MessageManager", "Duplicate message detected by type/title: " + message.getMessageType() + " / " + message.getTitle());
                     Log.info(Log.ENGINE_MESSAGES, "MessageManager: Duplicate message detected by type/title: " + message.getMessageType() + " / " + message.getTitle());
                     return;
@@ -272,6 +273,17 @@ public class MessageManager {
         Log.info(Log.ENGINE_MESSAGES, "MessageManager: Delivered message ID " + message.getId() + ": " + message.getTitle() + " (Total messages: " + totalMessages + ")");
     }
     
+    /** FIX-JUJ-C: type + title alone is not a duplicate (a recurring letter has a fixed title); same day or same body is. */
+    static boolean isSameLetter(Message existing, Message incoming, SaveGame game) {
+        if (existing.getPlainTextMessage() != null
+                && existing.getPlainTextMessage().equals(incoming.getPlainTextMessage())) {
+            return true;
+        }
+        java.time.LocalDateTime a = existing.getMessageTime();
+        java.time.LocalDateTime b = incoming.getMessageTime() != null ? incoming.getMessageTime() : game.getGameDate();
+        return a != null && b != null && a.toLocalDate().equals(b.toLocalDate());
+    }
+
     // ========================================
     // WELCOME MESSAGE CREATION METHODS
     // ========================================
@@ -447,7 +459,7 @@ public class MessageManager {
         message.setIsMandatory(true);  // CRITICAL: Blocks time advancement
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_draw_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName()))));
+        content.append(LanguageModLoader.format("msg_league_draw_text", com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName())));
         
         com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
@@ -524,6 +536,15 @@ public class MessageManager {
      * Sent to each club when they join a league
      */
     public Message createLeagueWelcomeMessage(League league, Club club, LocalDateTime seasonStart, LocalDateTime seasonEnd) {
+        return createLeagueWelcomeMessage(league, club, seasonStart, seasonEnd, null, null);
+    }
+
+    /**
+     * ARG68-12: the welcome of a season that rolled over, once its fixtures exist: also the club's first fixture
+     * (opponent and day) when given.
+     */
+    public Message createLeagueWelcomeMessage(League league, Club club, LocalDateTime seasonStart, LocalDateTime seasonEnd,
+            Club firstOpponent, LocalDateTime firstFixtureDay) {
         if (league == null || club == null) {
             return null;
         }
@@ -538,13 +559,25 @@ public class MessageManager {
         content.append(LanguageModLoader.format("msg_league_welcome_accepted", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.league(league, league.getName())));
         content.append("\n\n");
 
-        if (league.getLeagueClubs() != null) {
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, seasonStart);
+        if (zone != null) { // REV-NAC67: a division in zones says its zone, not "22 clubs, each twice"
+            content.append(LanguageModLoader.format("msg_league_welcome_zone",
+                    zone.name(), zone.view().getLeagueClubs().size() - 1));
+            content.append("\n\n");
+        } else if (league.getLeagueClubs() != null) {
             content.append(LanguageModLoader.format("msg_league_welcome_clubs", league.getLeagueClubs().size()));
             content.append("\n\n");
         }
 
         content.append(LanguageModLoader.format("msg_league_welcome_dates", formatDate(seasonStart), formatDate(seasonEnd)));
         content.append("\n\n");
+
+        if (firstOpponent != null && firstFixtureDay != null) { // ARG68-12
+            content.append(LanguageModLoader.format("fix_arg68c_welcome_first", firstOpponent.getName(),
+                    formatDate(firstFixtureDay)));
+            content.append("\n\n");
+        }
 
         content.append(LanguageModLoader.getValue("msg_good_luck"));
         
@@ -590,6 +623,11 @@ public class MessageManager {
         return message;
     }
     
+    /** NATREV-06: true for a national manager with no club: club letters are not his. */
+    private boolean clubless() {
+        return com.rndmodgames.futtoboru.engine.internationals.NationalJob.deskOnly(getCurrentGame());
+    }
+
     /**
      * Create a cup draw date announcement message
      */
@@ -619,8 +657,25 @@ public class MessageManager {
      * Create a cup draw result message
      */
     public Message createCupDrawResultMessage(com.rndmodgames.futtoboru.data.Competition cup, Club club, Club opponent, LocalDateTime matchDate, String roundName) {
-        if (cup == null || club == null || opponent == null) {
+        return createCupDrawResultMessage(cup, club, opponent, matchDate, roundName, null);
+    }
+
+    /** R88-01: {@code venue} is the data id of the neutral ground of the tie (null at a club's own ground) */
+    public Message createCupDrawResultMessage(com.rndmodgames.futtoboru.data.Competition cup, Club club, Club opponent, LocalDateTime matchDate, String roundName, String venue) {
+        if (cup == null || club == null || opponent == null || clubless()) {
+            return null; // NATREV-06: "Your club ..." goes only to a manager with a club
+        }
+        // REV-SCO65: "Your club ..." is the manager's own tie; a letter per tie of the round shared one title, so the
+        // first tie of the draw (a stranger's) was kept and the manager's own dropped as a duplicate
+        Club mine = getCurrentGame() != null ? getCurrentGame().getCurrentClub() : null;
+        boolean mineHome = mine != null && (mine == club || mine.getId() != null && mine.getId().equals(club.getId()));
+        boolean mineAway = mine != null && (mine == opponent || mine.getId() != null && mine.getId().equals(opponent.getId()));
+        if (mine != null && !mineHome && !mineAway) {
             return null;
+        }
+        if (mineAway && !mineHome) {
+            opponent = club;
+            club = mine;
         }
         
         Message message = new Message();
@@ -637,7 +692,14 @@ public class MessageManager {
             content.append(LanguageModLoader.format("msg_cup_draw_result_done", com.rndmodgames.futtoboru.engine.messages.LetterTokens.cup(cup, cup.getName())));
         }
         content.append("\n\n");
-        content.append(LanguageModLoader.format("msg_cup_draw_result_opponent", com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent)));
+        // CUP65-08: the letter leads with the player's own tie: home or away, and who
+        com.rndmodgames.futtoboru.data.Stadium neutral = venue == null || venue.isBlank() ? null
+                : com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(venue);
+        content.append(LanguageModLoader.format(neutral != null ? "msg_cup_draw_result_you_neutral"
+                : mineAway && !mineHome ? "msg_cup_draw_result_you_away" : "msg_cup_draw_result_you_home",
+                com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club),
+                com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(opponent),
+                neutral != null ? neutral.getName() : ""));
         content.append("\n\n");
 
         if (matchDate != null) {
@@ -646,6 +708,12 @@ public class MessageManager {
             content.append(LanguageModLoader.getValue("msg_cup_draw_result_no_date"));
         }
         
+        // CUP65-08: a semi-final or final gets its own line (date, ground) and one press line
+        String stage = com.rndmodgames.futtoboru.engine.cup.CupCeremony.stageText(roundName, cup.getName(), club,
+                opponent, matchDate, mineAway && !mineHome ? opponent : club, neutral != null ? neutral.getName() : null);
+        if (stage != null) {
+            content.append("\n\n").append(stage);
+        }
         com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
         message.setIsRead(false);
@@ -666,8 +734,8 @@ public class MessageManager {
     public Message createCupDrawMessage(com.rndmodgames.futtoboru.data.Competition cup, 
                                        com.rndmodgames.futtoboru.data.CompetitionEdition edition, 
                                        int round, String roundName) {
-        if (cup == null || edition == null) {
-            return null;
+        if (cup == null || edition == null || clubless()) {
+            return null; // NATREV-06: no club in the draw, no mandatory draw view
         }
         
         Message message = new Message();
@@ -699,9 +767,48 @@ public class MessageManager {
     // MATCH MESSAGE CREATION METHODS
     // ========================================
     
-    /**
-     * Create a match result message
-     */
+    /** ARGMD-05: "Home: Ross 12', Goodall 40'; Away: Smith 77'" from the report's goals (null: a goalless game). */
+    static String scorersLine(com.rndmodgames.futtoboru.engine.report.MatchReport report, String home, String away) {
+        StringBuilder out = new StringBuilder();
+        for (boolean h : new boolean[] { true, false }) {
+            StringBuilder side = new StringBuilder();
+            for (com.rndmodgames.futtoboru.engine.report.MatchReport.GoalLine g : report.getGoals()) {
+                if (g.home() != h) {
+                    continue;
+                }
+                if (side.length() > 0) {
+                    side.append(", ");
+                }
+                side.append(g.scorer() != null ? g.scorer() : LanguageModLoader.getValue("match_scorer_unknown"));
+                if (report.isMinutesKnown() && g.minute() > 0) {
+                    side.append(' ').append(g.minute()).append('\'');
+                }
+            }
+            if (side.length() > 0) {
+                if (out.length() > 0) {
+                    out.append("; ");
+                }
+                out.append(h ? home : away).append(": ").append(side);
+            }
+        }
+        return out.length() == 0 ? null : out.toString();
+    }
+
+    /** R88B-02: the visitors' share the books hold for {@code club} on {@code match}, zero when the gate rule gave none */
+    static java.math.BigDecimal visitorsShareOf(Club club, com.rndmodgames.futtoboru.data.Match match) {
+        if (club == null || match == null || club.getMatchIncomes() == null) {
+            return java.math.BigDecimal.ZERO;
+        }
+        for (com.rndmodgames.futtoboru.data.MatchIncome in : club.getMatchIncomes()) {
+            if (in != null && in.getMatchId() != null && in.getMatchId().equals(match.getId())
+                    && in.getVisitorsShare() != null) {
+                return in.getVisitorsShare();
+            }
+        }
+        return java.math.BigDecimal.ZERO;
+    }
+
+    /** Create a match result message */
     public Message createMatchResultMessage(com.rndmodgames.futtoboru.data.Match match, Club homeClub, Club awayClub) {
         if (match == null || homeClub == null || awayClub == null) {
             return null;
@@ -711,14 +818,20 @@ public class MessageManager {
         message.setCategory(MessageCategory.MATCH);
         message.setMessageType("MATCH_RESULT");
         message.setPriority(MessagePriority.NORMAL);
-        message.setTitle(LanguageModLoader.format("msg_match_result_title", homeClub.getName(),
-                         match.getHomeGoals(), match.getAwayGoals(), awayClub.getName()));
+        String competition = competitionNameOf(getCurrentGame(), match);
+        message.setTitle(competition == null
+                ? LanguageModLoader.format("msg_match_result_title", homeClub.getName(),
+                        match.getHomeGoals(), match.getAwayGoals(), awayClub.getName())
+                : LanguageModLoader.format("msg_match_result_title_in", homeClub.getName(),
+                        match.getHomeGoals(), match.getAwayGoals(), awayClub.getName(), competition)); // FIX-NAC67-J (NAC67-27)
         
         StringBuilder content = new StringBuilder();
         // G-03: the report's headline over the score; the full report is one click away (actionData = match id)
         SaveGame reportGame = getCurrentGame();
+        com.rndmodgames.futtoboru.engine.report.MatchReport letterReport = null;
         if (reportGame != null) {
-            content.append(com.rndmodgames.futtoboru.engine.report.MatchReport.of(reportGame, match).getHeadline());
+            letterReport = com.rndmodgames.futtoboru.engine.report.MatchReport.of(reportGame, match);
+            content.append(letterReport.getHeadline());
             content.append("\n");
         }
         content.append(homeClub.getName());
@@ -746,7 +859,16 @@ public class MessageManager {
         }
 
         // Match revenue (v1.0)
-        if (match.getMatchRevenue() != null && match.getMatchRevenue().compareTo(java.math.BigDecimal.ZERO) > 0) {
+        // R88B-02 (D31): an away match books nothing to the visitors unless the season's gate rule gives them a share:
+        // then the letter shows that share, else no money line (the home club keeps the whole gate)
+        Club mine = reportGame != null ? reportGame.getCurrentClub() : null;
+        if (mine != null && mine.getId() != null && !mine.getId().equals(homeClub.getId())
+                && mine.getId().equals(awayClub.getId())) {
+            java.math.BigDecimal share = visitorsShareOf(mine, match);
+            if (share.signum() > 0) {
+                content.append(LanguageModLoader.format("msg_match_visitors_share", Money.format(share))).append("\n");
+            }
+        } else if (match.getMatchRevenue() != null && match.getMatchRevenue().compareTo(java.math.BigDecimal.ZERO) > 0) {
             content.append(LanguageModLoader.format("msg_match_revenue", Money.format(match.getMatchRevenue())));
             content.append("\n");
         }
@@ -755,11 +877,35 @@ public class MessageManager {
             content.append(LanguageModLoader.format("msg_match_guarantee", awayClub.getName(),
                     Money.format(match.getGuarantee())));
             content.append("\n");
+            // FIX-REV88-B (REV88-04): a guarantee above the gross is the home club's loss, paid from its own funds
+            java.math.BigDecimal gross = match.getMatchRevenue() != null ? match.getMatchRevenue() : java.math.BigDecimal.ZERO;
+            if (match.getGuarantee().compareTo(gross) > 0) {
+                content.append(LanguageModLoader.format("msg_match_guarantee_loss", homeClub.getName(),
+                        Money.format(match.getGuarantee().subtract(gross))));
+                content.append("\n");
+            }
         }
 
         // Match type
-        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
+        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(getCurrentGame(), match)));
         content.append("\n\n");
+        // ARGMD-05: the rivalry, the scorers with their minutes and one line of the paper's verdict
+        String rivalry = reportGame != null
+                ? com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(reportGame, match) : null;
+        if (rivalry != null) {
+            content.append(LanguageModLoader.format("msg_match_derby", rivalry, homeClub.getName(), awayClub.getName()))
+                    .append("\n");
+        }
+        if (letterReport != null) {
+            String scorers = scorersLine(letterReport, homeClub.getName(), awayClub.getName());
+            if (scorers != null) {
+                content.append(LanguageModLoader.format("msg_match_scorers", scorers)).append("\n");
+            }
+            if (letterReport.getVerdict() != null && !letterReport.getVerdict().isBlank()) {
+                content.append(LanguageModLoader.format("msg_match_verdict", letterReport.getVerdict())).append("\n");
+            }
+            content.append("\n");
+        }
         // CONT-15: a continental tie names its round and leg; after the last match, the aggregate and who goes through
         String continental = reportGame != null
                 ? com.rndmodgames.futtoboru.engine.cup.ContinentalPress.reportLine(reportGame, match) : null;
@@ -767,13 +913,22 @@ public class MessageManager {
             content.append(continental).append("\n\n");
         }
 
-        // Result summary
-        if (match.getHomeGoals() > match.getAwayGoals()) {
+        // Result summary (CUP65-01: "after extra time" where the score came after it, then the tie's own line)
+        if (Boolean.TRUE.equals(match.getExtraTime()) && !match.getHomeGoals().equals(match.getAwayGoals())) {
+            content.append(com.rndmodgames.futtoboru.engine.cup.FullTimeWords.resultLine(homeClub.getName(),
+                    awayClub.getName(), match.getHomeGoals(), match.getAwayGoals(), true));
+        } else if (match.getHomeGoals() > match.getAwayGoals()) {
             content.append(LanguageModLoader.format("msg_match_won", homeClub.getName()));
         } else if (match.getAwayGoals() > match.getHomeGoals()) {
             content.append(LanguageModLoader.format("msg_match_won", awayClub.getName()));
         } else {
             content.append(LanguageModLoader.getValue("msg_match_drawn"));
+        }
+        String tieLine = reportGame != null && match.getCompetitionEditionId() != null
+                ? com.rndmodgames.futtoboru.engine.cup.FullTimeWords.lineOf(reportGame, match,
+                        Futtoboru.randomOf(gameInstance)) : null;
+        if (tieLine != null) {
+            content.append("\n").append(tieLine);
         }
 
         message.setActionScreen(GameScreenId.MATCH_RESULT);
@@ -822,7 +977,7 @@ public class MessageManager {
         }
 
         // Match type
-        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
+        content.append(LanguageModLoader.format("msg_match_type", matchTypeName(getCurrentGame(), match)));
         
         com.rndmodgames.futtoboru.engine.messages.LetterTokens.set(message, content.toString());
         message.setRemitent(null);
@@ -976,8 +1131,60 @@ public class MessageManager {
         }
     }
 
+    /**
+     * NAC67-27: the name of the league, stage or cup a league or cup match belongs to (the title says where it was
+     * played, as a friendly's says it is one); null for a friendly, a test match or a competition the save lacks.
+     */
+    public static String competitionNameOf(SaveGame game, com.rndmodgames.futtoboru.data.Match match) {
+        if (game == null || match == null || match.isTestMatch() || match.getCompetitionId() == null
+                || match.getMatchType() == null || (match.getMatchType() != com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH
+                        && match.getMatchType() != com.rndmodgames.futtoboru.data.Match.CUP_MATCH)) {
+            return null;
+        }
+        java.util.List<java.util.List<com.rndmodgames.futtoboru.data.Competition>> all = java.util.List.of(
+                game.getAllLeagues() != null ? game.getAllLeagues() : java.util.List.of(),
+                game.getAllCups() != null ? game.getAllCups() : java.util.List.of());
+        for (java.util.List<com.rndmodgames.futtoboru.data.Competition> list : all) {
+            for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                if (c != null && match.getCompetitionId().equals(c.getId()) && c.getName() != null) {
+                    return c.getName();
+                }
+            }
+        }
+        if (game.getMainAuthority() != null) { // the pyramid's divisions
+            for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
+                if (l != null && match.getCompetitionId().equals(l.getId()) && l.getName() != null) {
+                    return l.getName();
+                }
+            }
+        }
+        return null;
+    }
+
+    /** ARG68-14: true when a cup-typed match belongs to a competition the game lists among its leagues */
+    static boolean isLeagueStage(SaveGame game, com.rndmodgames.futtoboru.data.Match match) {
+        if (game == null || match == null || match.getCompetitionId() == null || game.getAllLeagues() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition c : game.getAllLeagues()) {
+            if (c != null && match.getCompetitionId().equals(c.getId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** "League Match", "Cup Match" or "Friendly" in the current language. */
     static String matchTypeName(com.rndmodgames.futtoboru.data.Match match) {
+        return matchTypeName(null, match);
+    }
+
+    /**
+     * ARG68-14: a stage the game forms between two levels (the Reclasificatorio) is kept as a cup match for the
+     * engine's gates, but its letters call it a stage match: a match of a competition the game lists among its
+     * leagues, not among its cups.
+     */
+    static String matchTypeName(SaveGame game, com.rndmodgames.futtoboru.data.Match match) {
         if (match.isTestMatch()) {
             return LanguageModLoader.getValue("test_match_name"); // LG-1892f
         }
@@ -985,7 +1192,8 @@ public class MessageManager {
             if (match.getMatchType() == com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH) {
                 return LanguageModLoader.getValue("msg_match_type_league");
             } else if (match.getMatchType() == com.rndmodgames.futtoboru.data.Match.CUP_MATCH) {
-                return LanguageModLoader.getValue("msg_match_type_cup");
+                return LanguageModLoader.getValue(isLeagueStage(game, match) ? "fix_arg68c_match_type_stage"
+                        : "msg_match_type_cup");
             }
         }
         return LanguageModLoader.getValue("msg_match_type_friendly");

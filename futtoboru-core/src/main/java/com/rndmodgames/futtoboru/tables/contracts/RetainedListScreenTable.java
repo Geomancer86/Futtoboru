@@ -429,9 +429,7 @@ public class RetainedListScreenTable extends VisTable {
 
     /** RET-01: the weekly wage he asks for next season (his asking wage in next season's band) */
     private BigDecimal asking(ContractManager manager, Player p) {
-        SaveGame save = game.getSession().getGame();
-        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save, currentClub) + 1);
-        return ContractTerms.askingWage(p, band, save.getGameDate().toLocalDate());
+        return manager.askingFor(currentClub, p); // the same ask the draft and his answer read
     }
 
     /**

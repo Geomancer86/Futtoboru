@@ -28,6 +28,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 34600,
+        "landValue": 14100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
     ]
   },
   {

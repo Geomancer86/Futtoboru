@@ -87,7 +87,16 @@ public final class TacticKnobs {
         // REV65-11 (appended likewise): per slot only, the disc moved off its spot on the tactics board: the offset of
         // the slot's anchor toward the goal attacked (a share of half the length) and to the left attacking (a share of
         // half the width), read by OffBallRole#anchor on every shape
-        SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral");
+        SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral"),
+        // TAC66-26 (appended likewise): fluid interchange (0.5 or more: the men swap places inside a zone when one
+        // leaves his; AiContext#interchangeSlot, brains.json interchange)
+        INTERCHANGE("interchange"),
+        // TAC66-27 (appended likewise): the side's set-up defending a corner, a code picking its corner_against tree
+        // (0: the base tree; BtLeaves#CORNER_DEFENCES by index + 1: zonal, man for man)
+        CORNER_DEFENCE("cornerDefence"),
+        // TAC-NE (appended likewise): mixed marking (per unit: a back holds the line and steps across to the man who
+        // comes into his zone, goal-side of him when he is behind the line; OffBallRole#defend)
+        ZONE_PICK_UP("zonePickUp");
 
         public final String id;
 
@@ -379,11 +388,27 @@ public final class TacticKnobs {
     }
 
     /**
+     * TAC66-27: the routine code of the tree a side plays when the other side has restart {@code restart} (a
+     * {@code RestartType} ordinal): its corner set-up (zonal, man for man), 0 elsewhere or by default.
+     */
+    public int defenceRoutine(int restart) {
+        if (neutral || restart != com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK.ordinal()) {
+            return 0;
+        }
+        return (int) Math.round(team[Knob.CORNER_DEFENCE.ordinal()]);
+    }
+
+    /**
      * TAC66-07: the back four's step-up ordered (a share of {@code AiParams#trapStepM}), 0 when none: the static line
      * and its jitter play as before.
      */
     public double trapStep() {
         return neutral ? 0 : team[Knob.TRAP_STEP.ordinal()];
+    }
+
+    /** TAC66-26: the side plays fluid interchange (the men swap places when one leaves his). */
+    public boolean interchange() {
+        return !neutral && team[Knob.INTERCHANGE.ordinal()] >= 0.5;
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */
@@ -418,9 +443,10 @@ public final class TacticKnobs {
 
     /**
      * placeholder (D30), TAC66-06: the further chasers a side with a press zone sends while the ball is in the zone,
-     * on top of its phase's chasers.
+     * on top of its phase's chasers. CAL-PRESS-B: 1 -> 0: the step's own extra chaser (extraChasers 1) now presses
+     * only in the zone, so pressHigh sends one more man there, not two (two won ~11 more balls a match in their third).
      */
-    public static final int PRESS_ZONE_CHASERS = 1;
+    public static final int PRESS_ZONE_CHASERS = 0;
 
     /**
      * TAC66-06: the press zone's depth, metres out from the goal the side attacks: closing down starts once the ball

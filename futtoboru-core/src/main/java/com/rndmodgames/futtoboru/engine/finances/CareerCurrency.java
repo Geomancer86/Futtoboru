@@ -46,7 +46,14 @@ public final class CareerCurrency {
     /** @return the country of the career's club (also while the committee runs it), or null */
     public static Country country() {
         Club club = club();
-        return club == null ? null : club.getCountry();
+        if (club == null) { // NATARG-11: a desk-only national manager is paid in his side's money
+            SaveGame g = game;
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+            String side = g == null || db == null ? null : com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(g);
+            return side == null || !com.rndmodgames.futtoboru.engine.internationals.NationalJob.deskOnly(g) ? null
+                    : db.getCountryByDataId(side);
+        }
+        return club.getCountry();
     }
 
     /** ECO-06: the career's club (also while the committee runs it), whose books the desk shows; or null */
@@ -106,7 +113,7 @@ public final class CareerCurrency {
     }
 
     /**
-     * "$1,250.50 m$n" (English) or "$ 1.250,50 m$n" (Spanish, Argentina's own marks); "-" first when negative.
+     * "m$n 1,250.50" (English) or "m$n 1.250,50" (Spanish); "-" first when negative.
      */
     public static String format(BigDecimal pounds, Currency currency, Locale in) {
         BigDecimal local = toLocal(pounds, currency);
@@ -117,6 +124,10 @@ public final class CareerCurrency {
         Currencies.Money book = bookMoney(currency);
         String sym = book != null ? book.symbol() : currency.symbol();
         String codeText = book != null && book.code() != null ? book.code() : currency.code();
+        // ARG67R-11: a bare "$" with a code that carries its own "$" is written once, as the code leads: "m$n 1,250.50"
+        if ("$".equals(sym) && codeText != null && codeText.indexOf('$') >= 0) {
+            return (local.signum() < 0 ? "-" : "") + codeText + " " + digits;
+        }
         String symbol = sym == null || sym.isEmpty() ? "" : sym + (spanish ? " " : "");
         String code = codeText == null || codeText.isEmpty() ? "" : " " + codeText;
         return (local.signum() < 0 ? "-" : "") + symbol + digits + code;

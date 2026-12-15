@@ -88,7 +88,7 @@ class StepOrdersOfferTest {
         assertEquals(0.0, table.get(TacticSteps.code("backs:stayHome")).delta()[TacticKnobs.Knob.LINE_BIAS_M
                 .ordinal()], 1e-9, "the step it holds: no change");
         assertNotNull(table.get(TacticSteps.code("closing:pressHigh")), "TAC66-06 plays the press zone on ECS");
-        assertNull(table.get(TacticSteps.code("defence:mixed")), "needsEngine: not offered");
+        assertNotNull(table.get(TacticSteps.code("defence:mixed")), "TAC-NE plays mixed marking on ECS");
         StepOrders.Entry overlap = table.get(TacticSteps.code("fullBacks:overlap"));
         assertEquals(3.0, overlap.delta()[TacticKnobs.Knob.FULL_BACK_DUTY.ordinal()], 1e-9);
     }

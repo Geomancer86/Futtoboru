@@ -57,12 +57,7 @@ class MatchVoicesBenchTests {
     @BeforeAll
     static void loadBundles() throws IOException {
         for (String name : BUNDLES) {
-            Properties p = new Properties();
-            try (InputStream in = MatchVoicesBenchTests.class
-                    .getResourceAsStream("/mods/language/" + name + ".properties")) {
-                assertNotNull(in, name);
-                p.load(new InputStreamReader(in, StandardCharsets.UTF_8));
-            }
+            Properties p = com.rndmodgames.localization.BundleFragments.builtIn(name.substring("BaseBundle_".length())); // fragments count (FIX-MATCHREV)
             bundles.put(name, p);
         }
     }

@@ -107,6 +107,19 @@ public class ContinentalPressTests {
     }
 
     @Test
+    void theDrawLetterKeepsTheStrengthAndLastSeasonOnTheirOwnLines() {
+        SaveGame game = foreignTie();
+        Message draw = letters(game, ContinentalPress.MSG_DRAW).get(0);
+        ContinentalPress.Opponent o = ContinentalPress.opponent(game, ContinentalPress.tieOf(game, draw),
+                data.get("european-cup"));
+        String body = draw.getPlainTextMessage();
+        assertTrue(body.contains(LanguageModLoader.format("cont15_card_strength_line", o.word(),
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.text(o.stars()))), body);
+        assertTrue(body.contains("\nLast season: "), body);
+        assertFalse(body.matches("(?s).*stars\\s+not known here.*"), body);
+    }
+
+    @Test
     void theDrawLetterCarriesTheOpponentsCard() {
         SaveGame game = foreignTie();
         Message draw = letters(game, ContinentalPress.MSG_DRAW).get(0);

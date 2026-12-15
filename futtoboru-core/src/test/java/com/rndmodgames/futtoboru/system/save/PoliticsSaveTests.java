@@ -103,6 +103,8 @@ class PoliticsSaveTests {
         s.exposureDue().put("afa/player/1970-03-04/tempt-grant-votes", "1969-03-04|audit|2.0");
         s.exposed().put("afa/ai:Don Pedro/1969-05-01/press", "|check|");
         s.advisorMoods().put("player/afa/treasurer", "-1");
+        s.consequences().put("afa/player/1969-05-01/cons-suspension", "suspension|1970-05-01|"); // ASM-23
+        s.cleanTools().put("afa/player/clean-open-accounts", "adopted|1969-03-01|1969-03-04|"); // ASM-24
         String once = SaveCodec.encode(game, "ASM-10", AT);
         LoadResult again = SaveCodec.decode(once);
         assertTrue(again.isLoaded(), again.toString());
@@ -124,6 +126,8 @@ class PoliticsSaveTests {
         assertEquals(s.exposureDue(), back.exposureDue());
         assertEquals(s.exposed(), back.exposed());
         assertEquals(s.advisorMoods(), back.advisorMoods());
+        assertEquals(s.consequences(), back.consequences());
+        assertEquals(s.cleanTools(), back.cleanTools());
         assertEquals(once, SaveCodec.encode(again.getGame(), "ASM-10", AT), "byte for byte");
     }
 

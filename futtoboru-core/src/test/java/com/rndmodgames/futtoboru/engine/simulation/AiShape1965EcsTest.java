@@ -37,7 +37,9 @@ import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.match.ecs.Families;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.TickProfile;
+import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
+import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
@@ -53,7 +55,10 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * {@code MatchSimulator.prepare}) are 4-2-4 or 4-3-3 is played headless and seeded on the adapter's unwatched path. At
  * kick-off and over minutes 20-30 each side's men are read by line (defence, midfield, attack): the engine plays the
  * sheet's shape, the lines hold the shape's counts (4 / 2 / 4 or 4 / 3 / 3) in depth order, and the back four stands
- * as a line. Tolerances {@code placeholder} (D30).
+ * as a line when the other side has the ball in its half. Tolerances {@code placeholder} (D30).
+ * <p>FIX-ECS65-RED: the fixture is played on {@link #MATCHES} seeds and the back four's spread is read only while the
+ * other side has the ball. One match's ten minutes with the ball counted too measured the overlapping full back
+ * (TAC66-25) up in support, not the line: one seed flipped between 10.6 m and 18.4 m on unrelated engine changes.
  */
 @Tag("slow")
 class AiShape1965EcsTest extends BaseTest {
@@ -66,6 +71,8 @@ class AiShape1965EcsTest extends BaseTest {
     private static final int OUT_OF_RANK = 2;
     /** the minutes the held shape is averaged over (one sample a second) */
     private static final int FROM_MINUTE = 20, AT_MINUTE = 30;
+    /** FIX-ECS65-RED: seeds the fixture is played on, the depths averaged over all of them */
+    private static final int MATCHES = 4;
 
     @AfterAll
     static void finish() {
@@ -79,7 +86,7 @@ class AiShape1965EcsTest extends BaseTest {
         report.addAll(career("1965-66", "england", "liverpool", List.of("england", "scotland"), "football-league"));
         report.addAll(career("1965", "argentina", "boca-juniors", List.of("argentina"),
                 "argentine-primera-division"));
-        report.forEach(System.out::println);
+        assertTrue(!report.isEmpty(), "report");
     }
 
     private static List<String> career(String seasonId, String country, String clubId, List<String> countries,
@@ -121,7 +128,8 @@ class AiShape1965EcsTest extends BaseTest {
         lines.add(String.format(Locale.ROOT, "ENG-AI65 %s: %s (%s) v %s (%s) %s", leagueId, fixture.home().getName(),
                 fixture.homeSheet().getShape().label(), fixture.away().getName(),
                 fixture.awaySheet().getShape().label(), fixture.kickOff().toLocalDate()));
-        play(adapter, fixture, root.fork("match:" + p.fixture().matchKey()), lines);
+        System.out.println(lines.get(0));
+        play(adapter, fixture, root, "match:" + p.fixture().matchKey(), lines);
         return lines;
     }
 
@@ -153,48 +161,70 @@ class AiShape1965EcsTest extends BaseTest {
         return null;
     }
 
-    /** The unwatched path as {@link EcsMatchEngineAdapter#play} runs it, read at kick-off and over minutes 20-30. */
-    private static void play(EcsMatchEngineAdapter adapter, MatchFixture fixture, RandomSource rng,
+    /**
+     * The unwatched path as {@link EcsMatchEngineAdapter#play} runs it, read at kick-off and over minutes 20-30 of
+     * {@link #MATCHES} seeds: depths by slot over every sample (the lines' order and ranks), and over the samples where
+     * the other side has the ball in this side's half (the back four's spread).
+     */
+    private static void play(EcsMatchEngineAdapter adapter, MatchFixture fixture, RandomSource root, String key,
             List<String> lines) {
-        EcsMatchEngineAdapter.Eleven[] sides = EcsMatchEngineAdapter.Eleven.pair(fixture);
-        TickProfile profile = adapter.unwatchedProfile(fixture);
-        EcsMatchEngine engine = adapter.engineFor(fixture, profile);
-        EcsMatchEngine.Live live = engine.start(EcsMatchEngineAdapter.input(fixture, sides[0], sides[1],
-                EcsMatchEngineAdapter.tossOf(fixture, rng), EcsMatchEngineAdapter.bareOf(fixture)), rng);
-        live.autoTalks(Team.HOME, Team.AWAY);
-        live.autoCaptains(Team.HOME, Team.AWAY);
-        live.autoSubs(Team.HOME, Team.AWAY);
         TeamShape[] sheetShapes = { fixture.homeSheet().getShape(), fixture.awaySheet().getShape() };
-        TeamTacticsComponent[] tc = tactics(live);
-        for (Team t : Team.values()) {
-            assertEquals(EcsMatchEngineAdapter.shapeOf(sheetShapes[t.ordinal()]), tc[t.ordinal()].shape,
-                    t + ": the engine plays the sheet's shape");
-        }
-        List<Entity> men = men(live);
-        // kick-off: every man on his slot's spot
-        double[][] depth = new double[2][16];
-        sample(men, tc, depth, new int[2][16]);
-        check("kick-off", tc, depth, lines, 0.0, 6.0);
-        long tickHz = engine.params().tickHz;
-        long from = FROM_MINUTE * 60L * tickHz;
-        long to = AT_MINUTE * 60L * tickHz;
         double[][] sum = new double[2][16];
         int[][] n = new int[2][16];
+        double[][][] defending = new double[2][2][16];
+        int[][][] dn = new int[2][2][16];
+        TeamTacticsComponent[] tc = null;
         int samples = 0;
-        while (live.ticksDone() < to && !live.finished()) {
-            live.tick();
-            if (live.ticksDone() >= from && live.ticksDone() % tickHz == 0) {
-                sample(men, tc, sum, n);
-                samples++;
+        for (int m = 0; m < MATCHES; m++) {
+            RandomSource rng = root.fork(m == 0 ? key : key + ":" + m);
+            EcsMatchEngineAdapter.Eleven[] sides = EcsMatchEngineAdapter.Eleven.pair(fixture);
+            TickProfile profile = adapter.unwatchedProfile(fixture);
+            EcsMatchEngine engine = adapter.engineFor(fixture, profile);
+            EcsMatchEngine.Live live = engine.start(EcsMatchEngineAdapter.input(fixture, sides[0], sides[1],
+                    EcsMatchEngineAdapter.tossOf(fixture, rng), EcsMatchEngineAdapter.bareOf(fixture)), rng);
+            live.autoTalks(Team.HOME, Team.AWAY);
+            live.autoCaptains(Team.HOME, Team.AWAY);
+            live.autoSubs(Team.HOME, Team.AWAY);
+            tc = tactics(live);
+            for (Team t : Team.values()) {
+                assertEquals(EcsMatchEngineAdapter.shapeOf(sheetShapes[t.ordinal()]), tc[t.ordinal()].shape,
+                        t + ": the engine plays the sheet's shape");
+            }
+            List<Entity> men = men(live);
+            // kick-off: every man on his slot's spot
+            double[][] depth = new double[2][16];
+            sample(men, tc, depth, new int[2][16]);
+            check("kick-off", tc, depth, depth, lines, 0.0, 6.0);
+            Entity ballE = live.world().engine().getEntitiesFor(Families.all(BallComponent.class)).get(0);
+            BallComponent ball = ballE.getComponent(BallComponent.class);
+            long tickHz = engine.params().tickHz;
+            long from = FROM_MINUTE * 60L * tickHz;
+            long to = AT_MINUTE * 60L * tickHz;
+            while (live.ticksDone() < to && !live.finished()) {
+                live.tick();
+                if (live.ticksDone() >= from && live.ticksDone() % tickHz == 0) {
+                    sample(men, tc, sum, n);
+                    PossessionComponent poss = ballE.getComponent(PossessionComponent.class);
+                    if (poss != null && poss.lastTouchTeam >= 0) {
+                        // the side without the ball defends; its back four is a line with the ball in its own half
+                        int def = 1 - poss.lastTouchTeam;
+                        if (tc[def].attackSign * ball.x < 0) {
+                            sample(men, tc, defending[def], dn[def]);
+                        }
+                    }
+                    samples++;
+                }
             }
         }
         assertTrue(samples > 0, "sampled");
+        double[][] back = new double[2][16];
         for (int t = 0; t < 2; t++) {
             for (int s = 0; s < 16; s++) {
                 sum[t][s] = n[t][s] > 0 ? sum[t][s] / n[t][s] : Double.NaN;
+                back[t][s] = dn[t][t][s] > 0 ? defending[t][t][s] / dn[t][t][s] : Double.NaN;
             }
         }
-        check("minute " + FROM_MINUTE + "-" + AT_MINUTE, tc, sum, lines, OUT_OF_RANK, BACK_LINE_SPREAD);
+        check("minute " + FROM_MINUTE + "-" + AT_MINUTE, tc, sum, back, lines, OUT_OF_RANK, BACK_LINE_SPREAD);
     }
 
     private static TeamTacticsComponent[] tactics(EcsMatchEngine.Live live) {
@@ -235,9 +265,10 @@ class AiShape1965EcsTest extends BaseTest {
     /**
      * Each side: the lines in depth order (defence behind midfield behind attack, by their means), the shape's line
      * counts held (the deepest four are the back four, the highest the forwards, up to {@code outOfRank} men out of
-     * place), and the back four within {@code spread} metres of depth.
+     * place), and the back four within {@code spread} metres of depth in {@code backDepth} (the depths while the other
+     * side has the ball).
      */
-    private static void check(String when, TeamTacticsComponent[] tc, double[][] depth,
+    private static void check(String when, TeamTacticsComponent[] tc, double[][] depth, double[][] backDepth,
             List<String> lines, double outOfRank, double spread) {
         for (Team team : Team.values()) {
             TeamTacticsComponent t = tc[team.ordinal()];
@@ -257,8 +288,10 @@ class AiShape1965EcsTest extends BaseTest {
                 mean[line.ordinal()] += d;
                 count[line.ordinal()]++;
                 if (line == Position.Line.BACK) {
-                    backMin = Math.min(backMin, d);
-                    backMax = Math.max(backMax, d);
+                    double db = backDepth[team.ordinal()][s];
+                    assertTrue(!Double.isNaN(db), team + " slot " + s + " not seen defending");
+                    backMin = Math.min(backMin, db);
+                    backMax = Math.max(backMax, db);
                 }
             }
             for (int l = 0; l < mean.length; l++) {
@@ -283,6 +316,7 @@ class AiShape1965EcsTest extends BaseTest {
                     "  %-14s %-5s %-6s back %6.1f mid %6.1f fwd %6.1f (n %d/%d/%d) back spread %4.1f m, out of rank %d",
                     when, team, label, mean[back], mean[half], mean[fwd], count[back], count[half], count[fwd],
                     backMax - backMin, out));
+            System.out.println(lines.get(lines.size() - 1)); // FIX-ECS65-RED: seen before an assert stops the run
             assertTrue(mean[back] < mean[half] && mean[half] < mean[fwd],
                     when + " " + team + " " + label + ": lines out of order " + mean[back] + " / " + mean[half] + " / "
                             + mean[fwd]);

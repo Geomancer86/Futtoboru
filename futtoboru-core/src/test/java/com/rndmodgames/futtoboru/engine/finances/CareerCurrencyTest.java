@@ -26,7 +26,7 @@ import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * ARG-PLAY-4 (D71 Q3): an Argentine career shows pesos m$n ("$1,250.50 m$n", "$ 1.250,50 m$n"), a £ career keeps
+ * ARG-PLAY-4 (D71 Q3): an Argentine career shows pesos m$n ("m$n 1,250.50", "m$n 1.250,50"), a £ career keeps
  * its £sd text, the "(about £X)" line follows the dated gold premium, and imports cost premium x gold price.
  */
 class CareerCurrencyTest extends BaseTest {
@@ -44,18 +44,22 @@ class CareerCurrencyTest extends BaseTest {
     @Test
     void pesosReadInEnglishAndSpanish() {
         BigDecimal sum = new BigDecimal("1250.50");
-        assertEquals("$1,250.50 m$n", CareerCurrency.format(sum, ONE_TO_ONE, Locale.UK));
-        assertEquals("$1,250.50 m$n", CareerCurrency.format(sum, ONE_TO_ONE, Locale.US));
-        assertEquals("$ 1.250,50 m$n", CareerCurrency.format(sum, ONE_TO_ONE, GameFormat.localeOf("sp_SP")));
-        assertEquals("$ 1.250,50 m$n", CareerCurrency.format(sum, ONE_TO_ONE, GameFormat.localeOf("sp_LA")));
-        assertEquals("-$12.05 m$n", CareerCurrency.format(new BigDecimal("-12.05"), ONE_TO_ONE, Locale.UK));
-        assertEquals("$0.00 m$n", CareerCurrency.format(null, ONE_TO_ONE, Locale.UK));
+        assertEquals("m$n 1,250.50", CareerCurrency.format(sum, ONE_TO_ONE, Locale.UK));
+        assertEquals("m$n 1,250.50", CareerCurrency.format(sum, ONE_TO_ONE, Locale.US));
+        assertEquals("m$n 1.250,50", CareerCurrency.format(sum, ONE_TO_ONE, GameFormat.localeOf("sp_SP")));
+        assertEquals("m$n 1.250,50", CareerCurrency.format(sum, ONE_TO_ONE, GameFormat.localeOf("sp_LA")));
+        assertEquals("-m$n 12.05", CareerCurrency.format(new BigDecimal("-12.05"), ONE_TO_ONE, Locale.UK));
+        assertEquals("m$n 0.00", CareerCurrency.format(null, ONE_TO_ONE, Locale.UK));
+        // ARG67R-11: the peso symbol is written once, never "$2,460,092.99 m$n"
+        String big = CareerCurrency.format(new BigDecimal("2460092.99"), ONE_TO_ONE, Locale.UK);
+        assertEquals("m$n 2,460,092.99", big);
+        assertEquals(1, big.chars().filter(c -> c == '$').count(), big);
     }
 
     @Test
     void enginePoundsTurnIntoPesosAtTheEraRate() {
         assertEquals(new BigDecimal("1145.00"), CareerCurrency.toLocal(new BigDecimal("100"), PESOS));
-        assertEquals("$1,145.00 m$n", CareerCurrency.format(new BigDecimal("100"), PESOS, Locale.UK));
+        assertEquals("m$n 1,145.00", CareerCurrency.format(new BigDecimal("100"), PESOS, Locale.UK));
     }
 
     @Test
@@ -78,7 +82,7 @@ class CareerCurrencyTest extends BaseTest {
 
         world.club(0).setCountry(DatabaseLoader.getInstance().getCountryByDataId("argentina"));
         assertNotNull(CareerCurrency.active());
-        assertTrue(Money.format(sum).endsWith(" m$n"), Money.format(sum));
+        assertTrue(Money.format(sum).startsWith("m$n "), Money.format(sum));
         assertEquals(CareerCurrency.format(sum, CareerCurrency.active()), GameFormat.money(sum));
     }
 

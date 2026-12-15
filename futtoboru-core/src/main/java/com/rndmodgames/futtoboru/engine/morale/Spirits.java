@@ -298,7 +298,7 @@ public final class Spirits {
     }
 
     /** MOR-02: his wage over what he asked (NaN when he has no active engagement or no band). */
-    static double wageRatio(SaveGame game, Club club, Player p, LocalDate day) {
+    public static double wageRatio(SaveGame game, Club club, Player p, LocalDate day) {
         return wageRatio(club, p, bandOf(game, club, day), day);
     }
 
@@ -310,7 +310,13 @@ public final class Spirits {
         if (c == null || !Boolean.TRUE.equals(c.getIsActive())) {
             return Double.NaN;
         }
-        BigDecimal ask = ContractTerms.askingWage(p, band, day);
+        if (c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
+            return Double.NaN; // JUJ-05: an unpaid (amateur) man does not weigh his pay against an ask
+        }
+        // ECO88-01: the terms he signed at the career's start are what he asked, while that engagement runs
+        BigDecimal signed = c.signedAskOn(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(
+                club, day));
+        BigDecimal ask = signed != null ? signed : ContractTerms.askingWage(p, band, day);
         if (ask == null || ask.signum() <= 0) {
             return Double.NaN;
         }

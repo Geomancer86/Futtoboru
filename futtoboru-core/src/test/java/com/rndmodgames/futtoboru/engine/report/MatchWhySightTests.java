@@ -31,7 +31,7 @@ class MatchWhySightTests extends BaseTest {
     }
 
     private static List<String> played(String shift, boolean home) {
-        return MatchWhy.played(match(shift), new MatchEventLog(10, 45, Surface.WET.ordinal(), 0), null, home);
+        return MatchWhy.played(match(shift), new MatchEventLog(10, 45, Surface.DRY.ordinal(), 0), null, home); // FIX-FH-ENG: a wet match names its rain (FixFhEngTests)
     }
 
     @Test

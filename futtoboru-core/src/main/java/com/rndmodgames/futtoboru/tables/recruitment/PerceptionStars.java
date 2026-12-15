@@ -179,7 +179,8 @@ public final class PerceptionStars {
             return "";
         }
         return r.exact()
-                ? com.rndmodgames.localization.LanguageModLoader.format("stars_text_exact", starsText(r.lo()))
+                ? com.rndmodgames.localization.LanguageModLoader.format(r.lo() == 2 ? "stars_text_one" : "stars_text_exact", // REV65-R3: "1 star"
+                        starsText(r.lo()))
                 : com.rndmodgames.localization.LanguageModLoader.format("stars_text_range", starsText(r.lo()),
                         starsText(r.hi()));
     }

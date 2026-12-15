@@ -143,6 +143,26 @@ class RegionalSeasonTest {
     }
 
     @Test
+    void aLeagueThatExistsIsNeverReseededFromTheEdition() throws Exception {
+        Futtoboru app = world("testland/data");
+        SaveGame old = start(app);
+        String text = SaveCodec.encode(old, "before ARG67-04", old.getGameDate());
+        app.getGameEngine().getAutosave().setEnabled(false);
+        app.awaitAutosave();
+        useMods("regional/data");
+        SaveGame game = SaveCodec.decode(text).getGame();
+        app.startLoadedGame(game);
+        app.getScriptsManager().checkGameScripts();
+        League north = Leagues.byDataId(game, NORTH);
+        assertNotNull(north);
+        north.getLeagueClubs().remove(north.getLeagueClubs().size() - 1); // the league's own membership moved on
+        int members = north.getLeagueClubs().size();
+        // a division whose league exists (the player's, or any) is skipped: membership follows play, not the edition
+        assertEquals(0, RegionalLeagues.joinOnLoad(game, DatabaseLoader.getInstance(), RandomSource.seeded(SEED)));
+        assertEquals(members, Leagues.byDataId(game, NORTH).getLeagueClubs().size());
+    }
+
+    @Test
     void withoutRegionalDataNothingChanges() throws Exception {
         Futtoboru app = world("testland/data");
         SaveGame game = start(app);

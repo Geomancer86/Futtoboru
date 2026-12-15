@@ -11,6 +11,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * {@code entry} data: qualifiers the year before, then the finals; a sourced file always wins; a fictional body's
  * tournament generates from data alone.
  */
+@Tag("long") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class TournamentGenTests extends BaseTest {
 
     private static final String QUALIFYING = "world-cup-1970-qualifying";

@@ -416,29 +416,73 @@ public class MatchResultRecorder {
                 ? com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(game(), league)
                 : CompetitionRules.createDefaultRules();
 
-        homeClub.setMatchesPlayed(homeClub.getMatchesPlayed() + 1);
-        awayClub.setMatchesPlayed(awayClub.getMatchesPlayed() + 1);
-        homeClub.setGoalsScored(homeClub.getGoalsScored() + homeScore);
-        homeClub.setGoalsConceded(homeClub.getGoalsConceded() + awayScore);
-        awayClub.setGoalsScored(awayClub.getGoalsScored() + awayScore);
-        awayClub.setGoalsConceded(awayClub.getGoalsConceded() + homeScore);
-
-        if (homeScore > awayScore) {
-            homeClub.setMatchesWon(homeClub.getMatchesWon() + 1);
-            awayClub.setMatchesLost(awayClub.getMatchesLost() + 1);
-            homeClub.setPoints(homeClub.getPoints() + rules.getPointsForWin());
-            awayClub.setPoints(awayClub.getPoints() + rules.getPointsForLoss());
-        } else if (awayScore > homeScore) {
-            awayClub.setMatchesWon(awayClub.getMatchesWon() + 1);
-            homeClub.setMatchesLost(homeClub.getMatchesLost() + 1);
-            awayClub.setPoints(awayClub.getPoints() + rules.getPointsForWin());
-            homeClub.setPoints(homeClub.getPoints() + rules.getPointsForLoss());
-        } else {
-            homeClub.setMatchesDrawn(homeClub.getMatchesDrawn() + 1);
-            awayClub.setMatchesDrawn(awayClub.getMatchesDrawn() + 1);
-            homeClub.setPoints(homeClub.getPoints() + rules.getPointsForDraw());
-            awayClub.setPoints(awayClub.getPoints() + rules.getPointsForDraw());
+        // FIX-NAC67-E (D31): each side's row counts only a match of its own league (a Torneo Regional group match
+        // is never the Liga Cordobesa's, nor the Nacional the Liga Mendocina's)
+        SaveGame game = game();
+        if (countsInRow(game, match, homeClub)) {
+            addToRow(homeClub, homeScore, awayScore, rules);
         }
+        if (countsInRow(game, match, awayClub)) {
+            addToRow(awayClub, awayScore, homeScore, rules);
+        }
+    }
+
+    private static void addToRow(Club club, int scored, int conceded, CompetitionRules rules) {
+        club.setMatchesPlayed(club.getMatchesPlayed() + 1);
+        club.setGoalsScored(club.getGoalsScored() + scored);
+        club.setGoalsConceded(club.getGoalsConceded() + conceded);
+        if (scored > conceded) {
+            club.setMatchesWon(club.getMatchesWon() + 1);
+            club.setPoints(club.getPoints() + rules.getPointsForWin());
+        } else if (scored < conceded) {
+            club.setMatchesLost(club.getMatchesLost() + 1);
+            club.setPoints(club.getPoints() + rules.getPointsForLoss());
+        } else {
+            club.setMatchesDrawn(club.getMatchesDrawn() + 1);
+            club.setPoints(club.getPoints() + rules.getPointsForDraw());
+        }
+    }
+
+    /**
+     * FIX-NAC67-E (D31): whether a league match goes into the club's table row: a match of the club's own league's
+     * competition, or of a tournament its league's year is split into (the Metropolitano, the Nacional:
+     * {@link com.rndmodgames.futtoboru.engine.season.SplitYear}). A match of another competition the club plays as a
+     * league (a Torneo Regional group, a Nacional for an interior club) keeps its own table and never enters the row
+     * of the club's league. A match with no competition id (saved before ALL-01a), or a club in no league, counts as
+     * before.
+     */
+    public static boolean countsInRow(SaveGame game, Match match, Club club) {
+        Long id = match.getCompetitionId();
+        com.rndmodgames.futtoboru.data.League own = game != null
+                ? com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club) : null;
+        if (id == null || own == null) {
+            return true;
+        }
+        if (id.equals(own.getId()) || id.equals(com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(game, own))) {
+            return true;
+        }
+        String competition = competitionDataId(game, id);
+        String league = com.rndmodgames.futtoboru.engine.season.Leagues.dataIdOf(game, own);
+        if (competition == null || league == null || match.getMatchDateTime() == null) {
+            return competition == null; // an id the game does not hold: as before
+        }
+        int year = match.getMatchDateTime().getYear();
+        return competition.equals(com.rndmodgames.futtoboru.engine.season.SplitYear.metroId(league, year))
+                || competition.equals(com.rndmodgames.futtoboru.engine.season.SplitYear.nacionalId(league, year));
+    }
+
+    /** the data id of the game's competition (league or cup record) with this id, or null */
+    private static String competitionDataId(SaveGame game, Long id) {
+        for (java.util.List<com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(
+                game.getAllLeagues(), game.getAllCups())) {
+            for (com.rndmodgames.futtoboru.data.Competition c : list != null ? list
+                    : java.util.List.<com.rndmodgames.futtoboru.data.Competition>of()) {
+                if (c != null && id.equals(c.getId())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
     }
 
     /**

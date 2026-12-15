@@ -16,6 +16,7 @@ pipeline {
         choice(name: 'BUILD_NODE', choices: ['TOSHIBA', 'any'], description: 'Node label; "any" takes any Windows agent')
         string(name: 'SEASON', defaultValue: '1888-89', description: 'Start season id (1888-89) or a start date (1965-08-14: the latest season starting on or before it)')
         string(name: 'CLUB', defaultValue: '', description: 'Club name; empty = the first club with players')
+        string(name: 'CLUBS', defaultValue: 'ALL', description: 'Field by club name, comma list; ALL = the first FIELD clubs with players')
         string(name: 'CANDIDATES', defaultValue: '24', description: 'Candidate tactics (shapes in a grid, the rest seeded)')
         string(name: 'SEEDS', defaultValue: '10', description: 'Seeded rounds per tactic (each plays the field home and away)')
         string(name: 'FIELD', defaultValue: '8', description: 'Opponents in the fixed field')
@@ -36,7 +37,8 @@ pipeline {
             steps {
                 script {
                     node(params.BUILD_NODE == 'any' ? '' : params.BUILD_NODE) {
-                        tool name: 'OpenJDK 17', type: 'jdk'
+                        // the scripted tool step only returns the path: JAVA_HOME must be set or the agent's old system Java compiles ("invalid target release: 17", lab #1)
+                        def jdkHome = tool name: 'OpenJDK 17', type: 'jdk'
                         checkout([
                             $class: 'GitSCM',
                             branches: [[name: "*/${params.BUILD_BRANCH}"]],
@@ -47,9 +49,9 @@ pipeline {
                             ]]
                         ])
                         // -Dtest runs the slow-tagged class by name (pom profile single-test); lab.out unset = skipped. Surefire hands the -D properties to the test JVM.
-                        withEnv(["LAB_OUT=${params.OUT}"]) {
+                        withEnv(["LAB_OUT=${params.OUT}", "JAVA_HOME=${jdkHome}", "PATH+JDK=${jdkHome}\\bin"]) {
                             bat '''
-                                mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest=TacticsLabJob -Dsurefire.failIfNoSpecifiedTests=false "-Dlab.out=%LAB_OUT%" "-Dlab.season=%SEASON%" "-Dlab.club=%CLUB%" "-Dlab.candidates=%CANDIDATES%" "-Dlab.rounds=%SEEDS%" "-Dlab.field=%FIELD%" "-Dlab.engine=%ENGINE%" "-Dlab.seed=%SEED%" "-DargLine=-Xmx4g"
+                                mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest=TacticsLabJob -Dsurefire.failIfNoSpecifiedTests=false "-Dlab.out=%LAB_OUT%" "-Dlab.season=%SEASON%" "-Dlab.club=%CLUB%" "-Dlab.candidates=%CANDIDATES%" "-Dlab.rounds=%SEEDS%" "-Dlab.field=%FIELD%" "-Dlab.clubs=%CLUBS%" "-Dlab.engine=%ENGINE%" "-Dlab.seed=%SEED%" "-DargLine=-Xmx4g"
                             '''
                         }
                         junit testResults: '**/target/surefire-reports/TEST-*.xml', allowEmptyResults: true

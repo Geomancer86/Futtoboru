@@ -335,7 +335,7 @@ public record RegionalBracket(int legs, boolean extraTime, List<String> draws, L
         Match last = legs.get(legs.size() - 1);
         int[] agg = aggregate(legs, a);
         if (agg[0] == agg[1] && extraTime() && !Boolean.TRUE.equals(last.getExtraTime())) {
-            CupBracketManager.playExtraTime(last, random);
+            CupBracketManager.playExtraTime(game, last, random);
             agg = aggregate(legs, a);
         }
         if (agg[0] == agg[1] && last.getShootoutHome() == null) {

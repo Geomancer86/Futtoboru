@@ -71,7 +71,8 @@ public final class OppositionData {
 
     /** The whole card. {@code why} is null when their last match left no why line. */
     public record Card(String clubName, TeamShape shape, ClubStyle style, List<Man> eleven, Text form,
-            List<Text> results, Text why, List<Text> toFear, List<Text> out, List<Player> named) {
+            List<Text> results, Text why, List<Text> toFear, List<Text> out, List<Player> named,
+            OppositionSetup.Setup setup) {
 
         /** @return the hub's one line for step 1: "Preston North End, 2-3-5 (Combination). Unbeaten in their last 4." */
         public Text hubLine() {
@@ -95,6 +96,9 @@ public final class OppositionData {
             }
             for (Text t : out) {
                 all.add(render(t));
+            }
+            if (setup != null) { // TAC66AI-01
+                all.addAll(setup.texts());
             }
             for (Man m : eleven) {
                 all.add(render(Text.of(m.wordKey())));
@@ -134,7 +138,11 @@ public final class OppositionData {
         return new Card(opponent.getName(), sheet != null ? sheet.getShape() : null,
                 sheet != null ? sheet.getStyle() : null, eleven, form(MatchPreviewData.recentForm(opponent)), results,
                 why(opponent, last.isEmpty() ? null : last.get(last.size() - 1), clubName),
-                toFear(opponent, season, fanTier), out(opponent), named(opponent, season, fanTier));
+                toFear(opponent, season, fanTier), out(opponent), named(opponent, season, fanTier),
+                OppositionSetup.of(sheet, opponent,
+                        match != null && match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
+                        id -> opponent.getPlayers() == null ? null : opponent.getPlayers().stream()
+                                .filter(p -> p != null && id.equals(p.getId())).findFirst().orElse(null)));
     }
 
     /** POL-25: the men the fear and out lines name (scorer, favourite, the men out), one entry each, for their links. */

@@ -106,14 +106,5 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for sportivo-barracas 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
-  },
-  {
-    "id": "sportivo-guzman-1965-ground",
-    "name": "Sportivo Guzmán ground",
-    "capacity": 6000,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated ground for sportivo-guzman-1965 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   }
 ]

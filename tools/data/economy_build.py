@@ -579,6 +579,26 @@ def _members65(out: list, strength: list, prop: Path) -> None:
         r["subscriptions"], r["subscriptionsSource"] = subs, src
 
 
+ATTENDANCE65 = REPO / "docs" / "data" / "attendance_1965-66.csv"
+
+
+def _crowd65(out: list, csv_path: Path = ATTENDANCE65) -> None:
+    """ENG65C-04: `leagueCrowdAverage` (+ source) on every row whose club has a sourced 1965-66 League home average in
+    docs/data/attendance_1965-66.csv: the game's League crowd curve centres on it (ClubEconomy.leagueCrowd). Every other
+    club keeps the curve on its members' money estimate."""
+    import csv
+    if not csv_path.exists():
+        return
+    with csv_path.open(encoding="utf-8", newline="") as f:
+        avg = {r["club"]: r for r in csv.DictReader(f) if (r.get("average") or "").strip().isdigit()}
+    for r in out:
+        a = avg.get(r["club"])
+        if a:
+            r["leagueCrowdAverage"] = int(a["average"])
+            r["leagueCrowdAverageSource"] = {"kind": "sourced", "confidence": "unverified", "sources": [a["source"]],
+                                             "note": f"{a['notes']} (docs/data/attendance_1965-66.csv)"}
+
+
 def _accounts65(prop: Path) -> dict:
     """{club: {"wages": pounds, "income": pounds, "sources": [...], "note": str}} of the clubs with a 1964-65 accounts anchor."""
     raw = _json(prop / RP31C, {})
@@ -712,6 +732,7 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
                                      "maxWeeklyPence": wb["maxWeeklyPence"], "bandId": wb["id"],
                                      "confidence": wb.get("confidence", "placeholder")}})
     _members65(out, strength, prop)  # ECO65-PH2
+    _crowd65(out)  # ENG65C-04
     _friendly65(out, strength)  # ECO65-PH3
     if write:
         (prop / SETUP65_06).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")

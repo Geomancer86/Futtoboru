@@ -79,6 +79,7 @@ class PenaltyKicksGameTests extends BaseTest {
         TeamSheet standing = TeamSheets.standing(mine);
         Long chosen = standing.selectedIds().get(standing.selectedIds().size() - 1);
         standing.setPenaltyTakerId(chosen);
+        standing.markPickedByHand(); // FIX-SHEET-AUTO: the secretary kept this eleven, so the selector leaves it alone
         TeamSheet frozen = TeamSheets.kickOff(match(9_000_003L, mine, aiClub(), LocalDateTime.of(1891, 12, 5, 15, 0)),
                 mine, true, game, RandomSource.seeded(1888L));
         Long expected = frozen.isSelected(chosen) ? chosen
@@ -92,6 +93,7 @@ class PenaltyKicksGameTests extends BaseTest {
         TeamSheet standing = TeamSheets.standing(mine);
         Long chosen = standing.selectedIds().get(0);
         standing.setPenaltyTakerId(chosen);
+        standing.markPickedByHand(); // FIX-SHEET-AUTO: the secretary kept this eleven, so the selector leaves it alone
         Match played = match(9_000_004L, mine, aiClub(), LocalDateTime.of(1891, 12, 5, 15, 0));
         Player taker = TeamSheets.squadById(mine).get(chosen);
         String kicks = PenaltyKicks.encode(List.of(new PenaltyKicks.Kick(33, true, taker.getPerson().getId(),

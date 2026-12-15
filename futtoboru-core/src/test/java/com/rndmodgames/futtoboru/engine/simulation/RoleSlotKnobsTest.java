@@ -127,8 +127,8 @@ class RoleSlotKnobsTest {
         assertEquals(base.attack() * 1.01 * 1.005, e.attack(), 1e-12);
         assertEquals(base.defence() * 0.99 * 0.995, e.defence(), 1e-12);
         Tactic held = plain.copy();
-        held.setRole(4, "stay-back"); // no instant numbers: the old result
-        assertEquals(base.attack(), compile(held).attack());
-        assertEquals(base.defence(), compile(held).defence());
+        held.setRole(4, "stay-back"); // TAC66-29: stay-back has its own instant numbers (roles.json)
+        assertEquals(base.attack() * 0.995, compile(held).attack(), 1e-12);
+        assertEquals(base.defence() * 1.005, compile(held).defence(), 1e-12);
     }
 }

@@ -52,6 +52,9 @@ final class CompetitionsV2Checks {
         MOVE_NEEDS.put("assign", new String[][] { { "by" } });
         MOVE_NEEDS.put("closed", new String[0][]);
         MOVE_NEEDS.put("expand", new String[][] { { "targetSize" } });
+        // FIX-NAC67-E: a reclassification stage (the AFA's Reclasificatorio): its competition, the seats, the entrants
+        MOVE_NEEDS.put("reclassification", new String[][] { { "competition" }, { "count" }, { "upperPlaces" },
+                { "lowerPlaces" } });
     }
 
     private CompetitionsV2Checks() {

@@ -95,6 +95,28 @@ public class ClubCommittee implements Serializable {
     /** GRD-03b: the limited company, null for a members' club (optional in saves). */
     private LimitedCompany company;
 
+    /** NAC67-26: the board's aim for the split-year stage the club plays (the Nacional), null when none (optional in saves). */
+    private StageAimState stageAim;
+
+    public StageAimState getStageAim() {
+        return stageAim;
+    }
+
+    public void setStageAim(StageAimState stageAim) {
+        this.stageAim = stageAim;
+    }
+
+    /** WK-04: the board's verdict on the last season it judged (aims, money, men, word), or null; optional in saves */
+    private SeasonVerdict verdict;
+
+    public SeasonVerdict getVerdict() {
+        return verdict;
+    }
+
+    public void setVerdict(SeasonVerdict verdict) {
+        this.verdict = verdict;
+    }
+
     /** ARG67-10: the season's route objective, or null */
     public RouteGoalState getRoute() {
         return route;

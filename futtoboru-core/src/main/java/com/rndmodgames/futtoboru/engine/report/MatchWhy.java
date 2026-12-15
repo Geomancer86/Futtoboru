@@ -287,6 +287,7 @@ public final class MatchWhy {
         }
         String sight = sight(match.getSightShift(), home);
         if (sight != null) {
+            sight = inTheWeatherOf(sight, log.surface()); // FIX-FH-ENG: the line names the weather the match was played in
             out.add(sight); // ENG-SIGHT-c: how the side played what it could not see, next after its goals
         }
         if (decision != null) {
@@ -325,6 +326,27 @@ public final class MatchWhy {
             out.add(WEATHER + ":" + surface);
         }
         return out.size() > MAX_PLAYED ? new ArrayList<>(out.subList(0, MAX_PLAYED)) : out;
+    }
+
+    /** FIX-FH-ENG: the {@code sight:} cause marks of a fog thickened by rain or by frost (the match's own weather). */
+    static final char MIST_RAIN = 'r', MIST_FROST = 'z';
+
+    /**
+     * FIX-FH-ENG: the day's "fog" is the mist of its weather (ViewWeather.fog: rain or frost on the ground), so a
+     * {@code sight:f} code of a wet, muddy or frozen match is re-marked to name that weather, never a fog the venue
+     * line does not show. One source of truth: the surface the match stored.
+     */
+    static String inTheWeatherOf(String sightCode, int surface) {
+        if (sightCode == null || !sightCode.startsWith(SIGHT + ":f")) {
+            return sightCode;
+        }
+        Surface ground = surface > Surface.DRY.ordinal() && surface < Surface.values().length
+                ? Surface.values()[surface] : null;
+        if (ground == null) {
+            return sightCode;
+        }
+        char mark = ground == Surface.FROZEN ? MIST_FROST : MIST_RAIN;
+        return SIGHT + ":" + mark + sightCode.substring((SIGHT + ":f").length());
     }
 
     /**
@@ -536,6 +558,14 @@ public final class MatchWhy {
                 default -> null;
             };
         case SIGHT:
+            if (arg != null && !arg.isEmpty() && (arg.charAt(0) == MIST_RAIN || arg.charAt(0) == MIST_FROST)) {
+                String word = LanguageModLoader.getValue(arg.charAt(0) == MIST_FROST
+                        ? "match_why_sight_word_frost" : "match_why_sight_word_rain");
+                String order = parts.length > 2 ? parts[2] : "";
+                return LanguageModLoader.format(MURK_GROUND.equals(order) ? "match_why_sight_mist_ground"
+                        : MURK_USUAL.equals(order) ? "match_why_sight_mist_usual"
+                        : HELD.equals(order) ? "match_why_sight_mist_held" : "match_why_sight_mist", word);
+            }
             com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.Cause cause = arg == null || arg.isEmpty() ? null
                     : com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.Cause.of(arg.charAt(0));
             if (cause == null) {

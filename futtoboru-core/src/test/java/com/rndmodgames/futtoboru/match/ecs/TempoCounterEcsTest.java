@@ -123,14 +123,57 @@ class TempoCounterEcsTest {
         return new long[] { passes, runs, quickShots, wins };
     }
 
+    /**
+     * CAL-TAC66-B re-pin: patience is now off in the side's own third (it plays its usual game there) and the short-pass
+     * length has the right sign (quick goes longer), so on these seeds a quick side strings as many passes per
+     * possession as a patient one (1.50 v 1.47). A patient side still keeps the ball longer than the usual game and
+     * finds its man more often than a quick side (pass completion 0.40 v 0.38, usual 0.36).
+     */
     @Test
-    void aPatientSidePassesMoreTimesPerPossessionThanAQuickOne() {
+    void aPatientSideKeepsTheBallLongerAndSaferThanTheOthers() {
         long[] patient = pooled(PATIENT);
-        long[] quick = pooled(QUICK);
+        long[] neutral = pooled(null);
         double perPatient = patient[0] / (double) patient[1];
-        double perQuick = quick[0] / (double) quick[1];
-        assertTrue(perPatient > perQuick, "passes per possession: patient " + perPatient + " " + List.of(patient[0],
-                patient[1]) + ", quick " + perQuick + " " + List.of(quick[0], quick[1]));
+        double perNeutral = neutral[0] / (double) neutral[1];
+        assertTrue(perPatient > perNeutral, "passes per possession: patient " + perPatient + " " + List.of(patient[0],
+                patient[1]) + ", usual " + perNeutral + " " + List.of(neutral[0], neutral[1]));
+        double fp = found(PATIENT);
+        double fq = found(QUICK);
+        assertTrue(fp > fq, "passes found: patient " + fp + ", quick " + fq);
+    }
+
+    /** Pooled over the matches, the share of the home side's passes that found a man. */
+    private static double found(TacticKnobs home) {
+        long[] f = IntStream.range(0, MATCHES).parallel().mapToObj(k -> {
+            long all = 0, hit = 0;
+            for (MatchEvent e : play("tac66-05-" + k, 45, home, null, 1965L + k).events().events()) {
+                if (e.type() == MatchEventType.PASS && e.side() == Team.HOME) {
+                    all++;
+                    hit += e.passFound() ? 1 : 0;
+                }
+            }
+            return new long[] { all, hit };
+        }).reduce(new long[2], (a, b) -> new long[] { a[0] + b[0], a[1] + b[1] });
+        return f[1] / (double) Math.max(1, f[0]);
+    }
+
+    /** Pooled over the matches, the corners the home side concedes. */
+    private static long cornersAgainst(TacticKnobs home) {
+        return IntStream.range(0, MATCHES).parallel().mapToLong(k -> play("tac66-05-" + k, 45, home, null, 1965L + k)
+                .events().events().stream().filter(e -> e.type() == MatchEventType.CORNER && e.side() == Team.AWAY)
+                .count()).sum();
+    }
+
+    /**
+     * CAL-TAC66: patience was the ball sideways and back in front of the side's own goal (a patient side conceded ~3.5
+     * times the corners and ~1.6 goals a match more on the same fixtures). A patient side now concedes about as many
+     * corners as a neutral one.
+     */
+    @Test
+    void aPatientSideDoesNotGiveTheBallAwayInFrontOfItsOwnGoal() {
+        long patient = cornersAgainst(PATIENT);
+        long neutral = cornersAgainst(null);
+        assertTrue(patient <= neutral * 1.5 + 3, "corners against: patient " + patient + ", neutral " + neutral);
     }
 
     @Test

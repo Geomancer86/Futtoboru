@@ -9,7 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
+| FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
@@ -23,8 +24,11 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | UI polish (producer 10 Dec: keep going until every screen is done) (M) | Per-screen UXP passes still to do: Staff, Committee, Personal details, Inbox letters, Cup detail, Statistics; ticker result at 1440p (66%); a 4K check; cross-border signing test once a world has clubs abroad | Sonnet | RES-04c, FIX-FONT-LEAK merge lines |
-| 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers (UXP-04 merged), Club (UXP-05 merged), League (UXP-06 merged), Fixtures (UXP-07 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
+| OPP-PUBLIC | From WS AI-DOUBT-B 14 Dec (D31 parity, the other way): the player's opposition card (OppositionData.outEntries) lists every man out for any reason; the AI now sees only public absences (match injuries, 21+ days, suspensions, bans, call-ups) unless it watched them (RivalView). Give the player the same public/watched limit, with a why line ('the papers do not print a training knock'). | B3 next |
+| WK-01b | Handed from WS 14 Dec (week end): the 1965 week number by letter kind: add Talleres 1967 and a per-kind column to the probe; run on the Jenkins long tier; result into STATUS. | B3 next |
+| AI-TAC66-ID-RUN | Handed from WS 14 Dec: run the full identity dump on TOSHIBA: `./mvnw -B -pl futtoboru-core -Dtest=AiIdentityReviewDumpTest -Dsurefire.failIfNoSpecifiedTests=false -Daitac.matches=300 test`; watch Leicester (4-3-3 identity, picked 4-2-4 3/3 at n=60) and Arsenal (W-M dropped 8/22): if a club never plays its book, look at RESHAPE_MARGIN 6%. Data note: modern_identities.json dates Leeds/Spurs/Everton 4-4-2 from 1965-07 but eras.json opens 4-4-2 in England from 1966. | B3 next |
+| VIEW-SEEN-GL | Handed from WS 14 Dec: the two viewer faults only a GL frame can show (stud-mark lines in the second half; ground drawn for the recorded crowd, 8 Dec #1/#3): render ViewerShotRegressionTest scenes on a GL-capable executor or one real-match look. Draw-model sheet: futtoboru-private/match-view/view-seen-2026-12-14/. | B3 next |
+| RB3-ENG66-75-GOALS | Research (D91, from WS CAL-INSTANT-ARG 14 Dec): sourced Football League goals a game, home/draw/away shares for 1966-67 to 1974-75 (First Division at least), so the England 1966-70 and 1971-75 scoring bands and dated era/scoring.json rows stop being placeholders (instant engine reads ~3.2 against unsourced 2.6-3.1 / 2.35-2.85). | B3 next |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
@@ -161,15 +165,32 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG-LIB2 | Libertadores follow-up: the 1976/1977/1979/1980 runners-up play-offs (who, date, score, rule), why 1969 Argentina sent no league entrants, the 1968 Primera-vs-Nacional wording, and es Wikipedia edition pages as second read for RB3-ARG-LIBs 249 one-read ties; stop on 403; no Wikidata | merged (research 7b1a92d6a) | 243 of 249 ties lifted to sourced; play-offs 1976/77/80; 1969 Velez + River declined |
 | RB3-ARG-CAP2 | Argentine grounds 1973-89 (Primera + Nacional clubs): dated capacities, openings, rebuilds (1978 World Cup works), ground moves and shared grounds as printed, with largest dated crowds from the MATCHDAY files as lower bounds; RB3-ARG-CAP shape; stop on 403; no Wikidata | merged (research c920a1446) | 32 grounds researched, 21 capacities (4 differs), 1978 works, ground moves 1973-89 |
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
-| NAT-FMT-COPA (D88: Copa America 1975-89 with 10 sides: 5 CONMEBOL sides, home-away groups, holder bye, two-leg KO, 1989 final round robin) | BOOK3PRO | `b3/NAT-FMT-COPA` | 2026-12-11 |
-| NAT-D-BRURU2 (D88: Brazil/Uruguay windows 1965-72 from printed dates + selection spells (Brazil 1964-89, Uruguay 1950-89) from RB3-NAT-BRURU) | BOOK3PRO | `b3/NAT-D-BRURU2` | 2026-12-11 |
-| ARG67-27 (D85: the 25 Torneo Regional clubs missing 1967-72 per RB3-ARG-REGALL (1970 excepted): clubs + entries + 1972 4th-place stage) | BOOK3PRO | `b3/ARG67-27` | 2026-12-11 |
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
+| BRIT-16c (FUT-06/D107 research, third pass: 1965-66 Div 2 / Scottish Div 1 clubs one at a time, Orient first) | BOOK3PRO | `b3/BRIT-16c` | 2026-12-14 |
 
-## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
+## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
 |---|---|---|
-| ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
+| ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
+| NATARG-06 | 1967 Campeonato Sudamericano real fixtures/table/venues (Montevideo) as data; windows 18 Jan-2 Feb | research B3 |
+| NATARG-10 | capped.json links for 1965-66 Argentina point to "-1966" ids that do not exist (pack records are birth-year ids like luis-artime-1938): re-link each capped row to its pack record by sourced identity (source per link, never name+year guessing); restores the sourced-cap selection bonus | research+data B3 |
+| SHEET-SEASON | player club v AI self over a full season (Kilmarnock 1965 18th v 4.6th, Racing 1967 20th with the 2nd-best XI) not reproduced in 14-round mini-leagues; measure on Jenkins/TOSHIBA (season run, not in lanes) after SHEET-ECS (identity tactic + trainer week) | M, Jenkins |
+| NAC67-34 | 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
+| ARG68-04r | no Liga Jujeña (or other missing provincial leagues) in data: Jujuy idle Jan-May | research B3 |
+| NAT66B-11/14 | England 1965-66 real friendlies/tours and grounds (Scotland 10 Apr 1965, Dec 1965-Mar 1966 friendlies; venues are country names) | research B3 (with NATREV-02/03) |
+| NAT66C-01 | Scotland 1966 World Cup qualifying group (UEFA group: Poland, Italy, Finland, verify) as data; finals field from the played qualifiers (D17) | research B3 |
+| NAT66C-08 | Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
+| NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
+| NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
+| ARG-PAIRS-68 | 17 short/long printed name pairs in staging seasons 1968 (8), 1969 (1), 1970 (3), 1971 (5): merge with tools/data/replace_arg67_squads.py printed_pairs before those packs are built | research B3 |
+| POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
+| NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
+| NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
+
+## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
+Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
+| Card | What | Model | Done when |
+|---|---|---|---|
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
@@ -218,4 +239,5 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 ## Blocked
 | Item | Blocker |
 |---|---|
-| (none) | E-06 done (ECS default, D53); season 2 ships as the 1889-90 start pack |
+| FIX-FAMOUS-SCO | Since 13 Dec 23:44: fix uncommitted in worktree agent-ad922a6b162497c57 (commit denied by a permission check); `jenkins/data` red on famous[scotland]. D92: stays until BOOK3PRO returns; nobody recreates, re-commits or reverts it. |
+| Defender java.exe exclusion | Needs the producer (admin PowerShell); gates the D94 third night lane. |

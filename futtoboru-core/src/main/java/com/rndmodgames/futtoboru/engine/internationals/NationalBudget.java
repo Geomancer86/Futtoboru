@@ -25,14 +25,17 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * ledger past it; a match already played and the fee of its XI are always booked, so a year can end in the red and the
  * body then refuses everything until 1 January. A row with no budget caps nothing and the ledger still records.
  * AI sides follow the same rule for their hires; the friendlies they arrange come from the dated windows, not from the
- * ledger, and are not charged. The year is the calendar year (placeholder). Gate shares have no data yet and are not
- * booked.
+ * ledger, and are not charged. The year is the calendar year (placeholder). A home international and a hosted tournament match book a placeholder gate share as income (NAT66B-10, D30).
  */
 public final class NationalBudget {
 
     public static final String WAGE = "wage";
     public static final String TRAVEL = "travel";
     public static final String FEE = "fee";
+    /** NATARG-04: the camp of a match (the squad's days together), booked for every international played */
+    public static final String CAMP = "camp";
+    /** NAT66B-10: the authority's share of the gate of a home international or a hosted tournament match (income) */
+    public static final String GATE = "gate";
 
     /** years of ledger kept (this one and the last) */
     private static final int KEEP_YEARS = 2;
@@ -95,6 +98,48 @@ public final class NationalBudget {
         }
     }
 
+    /** NATARG-17 placeholders (D30): the officials, doctors and trainers who travel with the squad. */
+    static final int OFFICIALS = 6;
+    /** NATARG-17 placeholder: the party the row's trip rate was written for (the rate is per this many travellers). */
+    static final int RATE_PARTY = 4;
+    /** NATARG-17 placeholder: a trip inside the continent but to another region costs this much more than a near one. */
+    static final double REGION_BAND = 1.5;
+
+    /**
+     * NATARG-17: what {@code country}'s trip to {@code other} costs on {@code f}'s day: the dated row's near or far rate
+     * (far when the continents differ), raised a band for another region of the same continent and scaled by the party
+     * (squad size plus {@link #OFFICIALS}) over {@link #RATE_PARTY}. Placeholder numbers (D30).
+     */
+    public static double tripCost(NationalData.Posts row, String country, String other, CallUps.Fixture f) {
+        if (row == null) {
+            return 0;
+        }
+        boolean far = !String.valueOf(NationalFriendlies.continent(country))
+                .equals(String.valueOf(NationalFriendlies.continent(other)));
+        double band = far ? 1 : sameRegion(country, other, f.date()) ? 1 : REGION_BAND;
+        return (far ? row.travelFar() : row.travelNear()) * band * party(country, f) / RATE_PARTY;
+    }
+
+    /** NATARG-17: what the camp of {@code f} costs {@code country}: a share of the near rate a day for the party. */
+    public static double campCost(NationalData.Posts row, String country, CallUps.Fixture f, double share) {
+        if (row == null) {
+            return 0;
+        }
+        AwayWindows.Span span = AwayWindows.current().span(f, country);
+        long days = Math.max(1, java.time.temporal.ChronoUnit.DAYS.between(span.assemble(), span.release()) + 1);
+        return row.travelNear() * share * days * party(country, f) / RATE_PARTY;
+    }
+
+    static int party(String country, CallUps.Fixture f) {
+        return NationalPool.squadSize(country, f, f.date()) + OFFICIALS;
+    }
+
+    private static boolean sameRegion(String a, String b, LocalDate day) {
+        String ra = AwayWindows.current().region(a, day);
+        String rb = AwayWindows.current().region(b, day);
+        return ra == null || rb == null || ra.equals(rb);
+    }
+
     /** @return the posts row of the side's body on the day, or null */
     public static NationalData.Posts row(String country, LocalDate day) {
         return NationalStaff.rowToday(country, day);
@@ -132,7 +177,7 @@ public final class NationalBudget {
 
     /** @return the weeks a wage runs from {@code day} to the year's end (1 to 52) */
     public static int weeksLeft(LocalDate day) {
-        long days = java.time.temporal.ChronoUnit.DAYS.between(day, LocalDate.of(day.getYear(), 12, 31)) + 1;
+        long days = java.time.temporal.ChronoUnit.DAYS.between(day, LocalDate.of(day.getYear(), 12, 31)) + 1; // SEASON-WINDOW-OK: the national budget runs to the calendar year end
         return (int) Math.max(1, Math.min(NationalStaff.WEEKS, (days + 6) / 7));
     }
 
@@ -159,7 +204,7 @@ public final class NationalBudget {
         double granted = 0;
         for (Entry e : ledger(game, country, day.getYear())) {
             double v = convert(e.amount(), e.currency(), cur, day);
-            if (GRANT.equals(e.kind())) {
+            if (GRANT.equals(e.kind()) || GATE.equals(e.kind())) { // income raises what is left
                 granted += v;
             } else {
                 spent += v;

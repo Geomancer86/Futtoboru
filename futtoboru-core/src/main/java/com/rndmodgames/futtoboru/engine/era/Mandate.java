@@ -94,6 +94,11 @@ public final class Mandate {
         return new Table(start, step, spread, ds);
     }
 
+    /** a mandate as words + stars ("Firm (4 stars)", D46) */
+    public static String words(int stars) {
+        return PerceptionStars.withText(LanguageModLoader.getValue(levelKey(stars)), PerceptionStars.whole(stars));
+    }
+
     /** the language key of a mandate's words for 1-5 stars */
     public static String levelKey(int stars) {
         return "mandate_level_" + stars;
@@ -233,9 +238,9 @@ public final class Mandate {
         } else if (j.stars() >= 4) {
             text.append("\n").append(LanguageModLoader.getValue("mandate_board_content"));
         }
-        text.append("\n").append(LanguageModLoader.format("mandate_now", LanguageModLoader.getValue(j.levelKey())));
+        text.append("\n").append(LanguageModLoader.format("mandate_now", words(j.stars())));
         Message m = Presidency.letter(Presidency.MSG_MANDATE, body.id(),
-                LanguageModLoader.format(j.serves() ? "mandate_title_serves" : "mandate_title_strays", body.name()),
+                LanguageModLoader.format(j.serves() ? "mandate_title_serves" : "mandate_title_strays", Bodies.nameOf(body, today)),
                 text.toString(), j.decision(), today);
         if (messages != null) {
             messages.deliverMessage(m);
@@ -254,6 +259,9 @@ public final class Mandate {
         int last = Committee.season(end);
         for (int season = last - Math.max(1, years); season < last; season++) {
             for (Committee.Question q : ExecSeat.QUESTIONS) {
+                if (!Blocs.questionOpen(bodyId, q.id(), season + 1)) {
+                    continue; // POL88-03: a question not yet asked of the body in that era
+                }
                 boolean yes = Counsel.follow(game, bodyId, name, q.id(), season, rng,
                         rng.fork("mandate:" + bodyId + ":" + name + ":" + season + ":" + q.id()).nextBoolean()); // ASM-16
                 decide(game, bodyId, name, season, q.id(), q.id() + (yes ? ".yes" : ".no"), end);

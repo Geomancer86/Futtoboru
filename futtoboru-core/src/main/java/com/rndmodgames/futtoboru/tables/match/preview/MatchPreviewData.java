@@ -69,6 +69,11 @@ public final class MatchPreviewData {
     private static final String[] STRENGTH_KEYS = { "preview_strength_weak", "preview_strength_ordinary",
             "preview_strength_good", "preview_strength_strong", "preview_strength_great" };
 
+    /** REV88-06: the bundle key for a side's league place: no "9 of 12" before the table has a match in it */
+    public static String placeKey(com.rndmodgames.futtoboru.tables.main.HomeDashboard.LeaguePosition place) {
+        return place == null ? "preview_place_none" : place.played() <= 0 ? "preview_place_unplayed" : "preview_place";
+    }
+
     /** PT-C01-3: the word for a side's strength ("a weak side" ... "a very strong side"), as a bundle key. */
     public static String strengthKey(double overall) {
         return STRENGTH_KEYS[PerceptionStars.band(overall, STRENGTH_CUTS) - 1];

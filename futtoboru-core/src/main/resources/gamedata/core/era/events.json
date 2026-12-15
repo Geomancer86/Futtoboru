@@ -66,7 +66,7 @@
     ],
     "message": {
       "key": "era.trial-1889-gate",
-      "newsOnly": true
+      "silent": true
     },
     "confidence": "placeholder",
     "activation": "E",
@@ -1124,7 +1124,7 @@
     "confidence": "placeholder",
     "activation": "T",
     "earliest": "1888-01-01",
-    "coded": true,
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Combination_game"
     ],
@@ -2112,7 +2112,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Argentine_Football_Association"
     ],
-    "notes": "TRF-13 (D73, TRANSFERS_ABROAD 6.1): the amateur association and the professional Liga Argentina de Football unite on 3 November 1934 as the Asociacion del Futbol Argentino (the era body aafl's nameHistory has the same day). The news of the day the transfer market row market-argentina-1934 makes every level professional under the pase, with a foreigners' quota (placeholder)."
+    "notes": "TRF-13 (D73, TRANSFERS_ABROAD 6.1): the amateur association and the professional Liga Argentina de Football unite on 3 November 1934 as the Asociación del Fútbol Argentino (the era body aafl's nameHistory has the same day). The news of the day the transfer market row market-argentina-1934 makes every level professional under the pase, with a foreigners' quota (placeholder)."
   },
   {
     "id": "ifab-1937-ball-weight",
@@ -2304,7 +2304,7 @@
     ],
     "message": {
       "key": "era.fee-1946-instalments",
-      "newsOnly": true
+      "silent": true
     },
     "confidence": "placeholder",
     "activation": "E",

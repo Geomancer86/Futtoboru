@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.screens;
 
+import com.rndmodgames.futtoboru.ReviewDump;
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -9,7 +11,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
-import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -40,7 +41,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * ENG-REV: dumps the text of every main screen and the inbox of three England 1965-66 careers (Liverpool, Hull City, Celtic)
  * months in, to target/eng65-review/*.txt, for a human review of words, era and money. Not an assertion test.
  */
-@Tag("slow")
+@ReviewDump
 class Eng65ReviewDumpTest {
 
     private static final long SEED = 1965L;
@@ -135,7 +136,8 @@ class Eng65ReviewDumpTest {
                         .append(m.getTitle()).append(" | ").append(m.getPlainTextMessage()).append("\n---\n");
             }
         }
-        Files.writeString(dir.resolve("inbox.txt"), inbox, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("inbox.txt"), inbox);
+        com.rndmodgames.futtoboru.tables.inbox.ReviewLetters.write(game, "Eng65-" + dir.getFileName(), Path.of("target", "review-letters"));
 
         UiScale.setSetting(UiScale.AUTO);
         UiScale.setSystemScale(1f);
@@ -154,8 +156,7 @@ class Eng65ReviewDumpTest {
                     screen.render(1 / 60f);
                     StringBuilder sb = new StringBuilder();
                     collect(screen.stage().getRoot(), sb);
-                    Files.writeString(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb,
-                            StandardCharsets.UTF_8);
+                    DumpStamp.write(dir.resolve(t.name().replaceAll("[^A-Za-z0-9_-]+", "_") + ".txt"), sb);
                 } catch (RuntimeException | AssertionError e) {
                     log.append("SCREEN ").append(t.name()).append(": ").append(e).append('\n');
                 }
@@ -163,7 +164,7 @@ class Eng65ReviewDumpTest {
         } finally {
             screen.dispose();
         }
-        Files.writeString(dir.resolve("_log.txt"), log, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("_log.txt"), log);
     }
 
     private static void collect(Actor a, StringBuilder sb) {

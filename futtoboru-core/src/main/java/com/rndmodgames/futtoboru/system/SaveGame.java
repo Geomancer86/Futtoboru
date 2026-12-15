@@ -350,6 +350,8 @@ public class SaveGame implements Serializable {
     private com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost;
     /** NAT-18 (D88): the friendlies and tour matches the player's national manager arranged (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> arrangedFriendlies;
+    /** NATARG-14: the friendlies offered to the player's national side and his answers (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalInvites.Invite> friendlyInvites;
     /** NAT-14b (D88): the national posts open for applications (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> nationalVacancies;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
@@ -397,10 +399,14 @@ public class SaveGame implements Serializable {
     private com.rndmodgames.futtoboru.engine.era.PoliticsState politics;
     /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
     private Integer delegateStanding;
+    /** WHO-RUNS (D93): the answer to "who runs training": "trainer" or "manager"; null = not asked yet. Optional. */
+    private String trainingRunner;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** PAR-LINE: what rival AI clubs did that the world says aloud (wage trims, board asks); optional, older saves have none */
+    private List<com.rndmodgames.futtoboru.data.AiClubEvent> aiClubEvents = new ArrayList<>();
     /** BRIEF-01 (save v20): the signing briefs filed with the clubs' transfer-fees holders (optional; older saves have none) */
     private List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs = new ArrayList<>();
     /** SIGN-FIX-04 (save v21): the player's talks with other clubs over a man (bid, agreed fee, terms); older saves have none */
@@ -744,6 +750,14 @@ public class SaveGame implements Serializable {
     }
 
     /** DELEG-01: the standing delegation policies of every club (never null; empty in older saves) */
+    public String getTrainingRunner() {
+        return trainingRunner;
+    }
+
+    public void setTrainingRunner(String trainingRunner) {
+        this.trainingRunner = trainingRunner;
+    }
+
     public List<com.rndmodgames.futtoboru.data.DelegationPolicy> getDelegationPolicies() {
         if (delegationPolicies == null) {
             delegationPolicies = new ArrayList<>();
@@ -1236,6 +1250,14 @@ public class SaveGame implements Serializable {
         return arrangedFriendlies;
     }
 
+    /** @return the friendlies offered to the player's national side, oldest first (never null, live list; NATARG-14) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalInvites.Invite> getFriendlyInvites() {
+        if (friendlyInvites == null) {
+            friendlyInvites = new ArrayList<>();
+        }
+        return friendlyInvites;
+    }
+
     /** @return the national post the player holds, or null (NAT-14a) */
     public com.rndmodgames.futtoboru.engine.internationals.NationalPost getNationalPost() {
         return nationalPost;
@@ -1248,6 +1270,14 @@ public class SaveGame implements Serializable {
     /** @return every note, player id (as text) to text; never null, read-only */
     public java.util.Map<String, String> getPlayerNotes() {
         return playerNotes == null ? java.util.Map.of() : java.util.Collections.unmodifiableMap(playerNotes);
+    }
+
+    /** @return the rival clubs' sayable doings (never null), PAR-LINE */
+    public List<com.rndmodgames.futtoboru.data.AiClubEvent> getAiClubEvents() {
+        if (aiClubEvents == null) {
+            aiClubEvents = new ArrayList<>();
+        }
+        return aiClubEvents;
     }
 
     /** @return the annual meetings held, one record per club and season (never null) */

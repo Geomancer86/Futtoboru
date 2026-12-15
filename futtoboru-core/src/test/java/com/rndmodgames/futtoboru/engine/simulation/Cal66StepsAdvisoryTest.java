@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -308,6 +309,14 @@ class Cal66StepsAdvisoryTest {
     private static void write(String file, String text) throws IOException {
         System.out.println(text);
         Files.createDirectories(OUT);
-        Files.writeString(OUT.resolve(file), text, StandardCharsets.UTF_8);
+        java.util.Map<String, Object> st = new java.util.TreeMap<>(DumpStamp.systemSettings());
+        st.put("seed", SEED);
+        st.put("pairs", PAIRS);
+        st.put("ecsPairs", ECS_PAIRS);
+        st.put("combos", COMBOS);
+        st.put("opponents", OPPONENTS);
+        st.put("sweepPairs", SWEEP_PAIRS);
+        st.put("sweepEcsPairs", SWEEP_ECS_PAIRS);
+        DumpStamp.write(OUT.resolve(file), "Cal66StepsAdvisoryTest", st, text);
     }
 }

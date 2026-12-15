@@ -26,6 +26,18 @@ public final class EuropeHistoryCard {
     private EuropeHistoryCard() {
     }
 
+    /**
+     * FIX-REV3-ARG (REV3-06): whether the European finals belong on the player's page: his club's country sits in
+     * Europe (no club, country or continent known: shown as before)
+     */
+    public static boolean offeredTo(Club mine) {
+        if (mine == null || mine.getCountry() == null || mine.getCountry().getContinent() == null) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.data.Continent c = mine.getCountry().getContinent();
+        return "europe".equals(c.getDataId()) || "Europe".equalsIgnoreCase(c.getName());
+    }
+
     /** @return the card, or null when there is nothing to show (no final before today, no European match) */
     public static VisTable build(Club mine, List<EuropeHistory.Row> rows) {
         EuropeHistory.Record rec = EuropeHistory.recordOf(mine, rows);

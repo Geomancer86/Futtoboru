@@ -131,8 +131,9 @@ public final class Needs {
     static Map<Long, Map<String, Double>> clubNeeds(SaveGame game, String country, LocalDate day) {
         List<Club> clubs = new ArrayList<>();
         Blocs.seatLeagues(game, country);
+        Integer outside = Blocs.outsideLevel(country, day); // POL88-01: clubs in no league count as that division
         for (Club c : game.getAllClubs()) {
-            if (c != null && c.getId() != null && c.getCurrentLeague() != null && c.getCurrentLeague().getLevel() != null
+            if (c != null && c.getId() != null && (c.getCurrentLeague() != null || outside != null)
                     && c.getCountry() != null && country.equals(c.getCountry().getDataId())) {
                 clubs.add(c);
             }
@@ -146,7 +147,7 @@ public final class Needs {
         for (Club c : clubs) {
             double mood = c.getSupporters() == null ? 0.5 : c.getSupporters().getMood() / 100.0;
             boolean debt = c.getClubBalance() != null && c.getClubBalance().signum() < 0;
-            out.put(c.getId(), ofClub(new Situation(c.getCurrentLeague().getLevel(), table.getOrDefault(c.getId(), 0.5),
+            out.put(c.getId(), ofClub(new Situation(c.getCurrentLeague() == null ? outside : com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, c.getCurrentLeague()), table.getOrDefault(c.getId(), 0.5),
                     poor.get(c.getId()), debt, small.get(c.getId()), clamp(mood), regions.contains(c.getId()))));
         }
         return out;
@@ -169,7 +170,7 @@ public final class Needs {
         List<League> done = new ArrayList<>();
         for (Club c : clubs) {
             League l = c.getCurrentLeague();
-            if (done.contains(l) || l.getLeagueClubs() == null || l.getLeagueClubs().size() < 2) {
+            if (l == null || done.contains(l) || l.getLeagueClubs() == null || l.getLeagueClubs().size() < 2) {
                 continue;
             }
             done.add(l);
@@ -302,7 +303,12 @@ public final class Needs {
 
     /** "pressing safety (4 stars)": the need's word and dimension, with the stars the observer sees */
     public static String words(String dim, double need, double knowledge) {
-        String what = OfficeHolders.word("asm_need_", dim);
+        return words(dim, need, knowledge, null);
+    }
+
+    /** as {@link #words(String, double, double)} with the dimension worded as the era words it (POL88-05) */
+    public static String words(String dim, double need, double knowledge, LocalDate day) {
+        String what = OfficeHolders.needWord(dim, day);
         String word = LanguageModLoader.getValue(BAND_KEYS[band(need) - 1]);
         return PerceptionStars.withText(word + " " + what, stars(need, knowledge));
     }

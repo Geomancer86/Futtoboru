@@ -18,8 +18,9 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
  * "setting:step" id, which never changes, so a saved order log replays whatever rows the catalogue gains). The classic
  * book keeps the seven {@code TeamInstruction} orders ({@link #modernOrders}).
  *
- * <p>Left out of the in-match list: the shape group (the SHAPE order changes the shape), the passing game (the STYLE
- * order) and the toss (decided before the kick-off). A step is offered when its era gate allows it in the match's
+ * <p>Left out of the in-match list: the shape itself (the SHAPE order changes the shape), the passing game (the STYLE
+ * order) and the toss (decided before the kick-off). TACUI-HT: the other settings of the shape group (centre half,
+ * wing halves, interchange) are knob steps like any other and are ordered in play. A step is offered when its era gate allows it in the match's
  * season and country ({@link TacticEra#checkStep}: a step still flagged {@code needsEngine} is not), the sheet of that
  * book shows it ({@link TacticWords#shown}), and its setting has another step to go to.
  */
@@ -66,11 +67,27 @@ public final class TacticSteps {
 
     /** The settings and steps a side may be ordered in play in {@code season} in {@code country}. */
     public static List<Offer> offered(TacticCatalogue catalogue, int season, String country, boolean anachronism) {
+        return offers(catalogue, season, country, anachronism, false);
+    }
+
+    /**
+     * TACUI-HT-B: the half-time panel's offer: {@link #offered} plus the shape and the passing game, each with the steps
+     * the era allows. They are not knob steps: the panel sends them as a SHAPE / STYLE order on the ECS engine (the
+     * match's own order path), and as steps of the second half's tactic on the instant engine ({@link #withSteps}).
+     */
+    public static List<Offer> offeredAtInterval(TacticCatalogue catalogue, int season, String country,
+            boolean anachronism) {
+        return offers(catalogue, season, country, anachronism, true);
+    }
+
+    private static List<Offer> offers(TacticCatalogue catalogue, int season, String country, boolean anachronism,
+            boolean withShapeAndPassing) {
         boolean modern = modernOrders(season, country);
         List<Offer> out = new ArrayList<>();
         for (Setting s : catalogue.settings()) {
-            if (TacticCatalogue.SHAPE.equals(s.group()) || NOT_IN_PLAY.contains(s.id())
-                    || !TacticWords.shown(s, season, anachronism, false)) {
+            boolean shapeOrPassing = TacticCatalogue.SHAPE.equals(s.id()) || Tactic.PASSING.equals(s.id());
+            if (shapeOrPassing ? !withShapeAndPassing
+                    : NOT_IN_PLAY.contains(s.id()) || !TacticWords.shown(s, season, anachronism, false)) {
                 continue;
             }
             List<Step> steps = new ArrayList<>();
@@ -123,6 +140,10 @@ public final class TacticSteps {
             }
             if (out == null) {
                 out = tactic.copy();
+            }
+            if (TacticCatalogue.SHAPE.equals(st.setting())) {
+                TacticSheetView.choose(out, st, catalogue); // TACUI-HT-B: the shape is the tactic's, not a step
+                continue;
             }
             out.setStep(st.setting(), st.id());
         }

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -373,7 +374,7 @@ class TacticSweepTests {
                 .append(" with enough matches; UNDERPOWERED = nothing seen but too few matches.").append(NL);
         Path dir = Path.of(System.getProperty("sweep.out", "target"));
         Files.createDirectories(dir);
-        Files.writeString(dir.resolve("tactic-sweep.txt"), txt, StandardCharsets.UTF_8);
+        DumpStamp.write(dir.resolve("tactic-sweep.txt"), txt);
         Files.writeString(dir.resolve("tactic-sweep.html"), html(rows, controls, presetLines, txt.length()),
                 StandardCharsets.UTF_8);
         System.out.println(summary(rows));

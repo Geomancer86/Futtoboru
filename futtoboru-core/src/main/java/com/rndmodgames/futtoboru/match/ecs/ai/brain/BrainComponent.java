@@ -58,6 +58,33 @@ public final class BrainComponent implements Component, HashedComponent {
     public long nextReview;
     /** B-08: the first defender jockeys (holds goal-side of the carrier) until this tick, 0 none. */
     public long jockeyUntil;
+    /**
+     * TAC66-27b: his duty in his side's corner set-up, kept from the dead ball into the first seconds of play
+     * ({@code CornerSetUp}): {@link #DUTY_NONE}, {@link #DUTY_ZONE} (he attacks the ball that comes into his zone
+     * around {@code dutyX, dutyY}) or {@link #DUTY_MAN} (he stays goal-side of attacker {@code dutyMan}, AI player
+     * order, and contests his header); the corner it belongs to (its ready tick, -1 none). Hashed only when set, so a
+     * side without a set-up hashes as before.
+     */
+    public int cornerDuty, dutyMan = -1;
+    public double dutyX, dutyY;
+    public long dutyRestart = -1;
+    /** TAC66-27b: his first think in play after that corner (-1 not yet). */
+    public long dutyLive = -1;
+    /**
+     * TAC66-27b: the corner (its ready tick) at which he made a planned run into the goalmouth (attacking side), -1
+     * none: he attacks the ball from his run. Hashed only when set.
+     */
+    public long runRestart = -1;
+
+    public static final int DUTY_NONE = 0, DUTY_ZONE = 1, DUTY_MAN = 2;
+
+    /** TAC66-27b: drops the corner duty. */
+    public void dutyEnd() {
+        cornerDuty = DUTY_NONE;
+        dutyMan = -1;
+        dutyRestart = -1;
+        dutyLive = -1;
+    }
 
     /** Drops the role (dead ball, a holder, off the field): the next think picks freely. */
     public void clear() {
@@ -167,5 +194,16 @@ public final class BrainComponent implements Component, HashedComponent {
         h.mix("brain.planRunUntil", planRunUntil);
         h.mix("brain.nextReview", nextReview);
         h.mix("brain.jockeyUntil", jockeyUntil);
+        if (cornerDuty != DUTY_NONE) { // TAC66-27b: only a corner set-up's men (old matches hash as before)
+            h.mix("brain.cornerDuty", cornerDuty);
+            h.mix("brain.dutyMan", dutyMan);
+            h.mix("brain.dutyX", dutyX);
+            h.mix("brain.dutyY", dutyY);
+            h.mix("brain.dutyRestart", dutyRestart);
+            h.mix("brain.dutyLive", dutyLive);
+        }
+        if (runRestart != -1) {
+            h.mix("brain.runRestart", runRestart);
+        }
     }
 }

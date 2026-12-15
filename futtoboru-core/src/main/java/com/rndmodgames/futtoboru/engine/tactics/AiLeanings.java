@@ -9,6 +9,7 @@ import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.TreeMap;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -45,14 +46,53 @@ public final class AiLeanings {
         }
     }
 
-    /** TAC66-17: the captain's book an AI club writes: the steps when behind (chasing) and when ahead (holding). */
-    public record BookLean(BookPart chasing, BookPart holding) {
+    /**
+     * TAC66-17: the captain's book an AI club writes: the steps when behind (chasing) and when ahead (holding).
+     * TAC66AI-09: {@code shortHanded}, the steps when a man is off or a passenger and no substitute is left (the
+     * book's MAN_HURT situation; null: none).
+     */
+    public record BookLean(BookPart chasing, BookPart holding, BookPart shortHanded) {
+        public BookLean(BookPart chasing, BookPart holding) {
+            this(chasing, holding, null);
+        }
     }
 
-    /** A role a man earns by skills: the mean of his {@code skills} (attribute names) must reach {@code min}. */
-    public record RoleRule(String role, List<String> skills, double min) {
+    /**
+     * A role a man earns by skills: the mean of his {@code skills} (attribute names) must reach {@code min}.
+     * TAC66AI-03: when {@code traits} is not empty and the manager's trait is not in it, the bar is {@code offTraitMin}
+     * (a manager who does not ask for the role gives it only to a man who plainly is one).
+     */
+    public record RoleRule(String role, List<String> skills, double min, List<String> traits, double offTraitMin) {
         public RoleRule {
             skills = List.copyOf(skills);
+            traits = traits == null ? List.of() : List.copyOf(traits);
+        }
+
+        public RoleRule(String role, List<String> skills, double min) {
+            this(role, skills, min, List.of(), min);
+        }
+
+        /** The skill bar for a club whose manager has {@code trait} (null: none known, the off-trait bar). */
+        public double minFor(String trait) {
+            return traits.isEmpty() || trait != null && traits.contains(trait) ? min : Math.max(min, offTraitMin);
+        }
+    }
+
+    /**
+     * TAC66AI-02: the situational reshape of an AI side on the modern sheet. Its caution for a match is
+     * {@code strength} x the opponent's strength edge over {@code strengthScale}, plus {@code away} (away; minus at
+     * home), plus {@code form} x how far its recent points fall below half, plus the manager trait's bias. Past
+     * {@code threshold} (either way) it may move one shape more defensive (or more attacking), the chance rising to one
+     * over {@code span}, never into a shape whose eleven is more than {@code maxCost} weaker. All placeholders (D30).
+     */
+    public record Reshape(double strengthScale, double strength, double away, double form,
+            Map<String, Double> traitBias, double threshold, double span, double maxCost) {
+        public Reshape {
+            traitBias = Map.copyOf(traitBias);
+        }
+
+        public double bias(String trait) {
+            return trait == null ? 0 : traitBias.getOrDefault(trait, 0.0);
         }
     }
 
@@ -66,7 +106,7 @@ public final class AiLeanings {
             String trait) {
         public Row {
             settings = Collections.unmodifiableMap(new TreeMap<>(settings));
-            tags = List.copyOf(tags);
+            tags = List.copyOf(new java.util.LinkedHashSet<>(tags)); // REV-NAT66: "narrow, wingless" and "wingless" are one word once
             roles = List.copyOf(roles);
         }
 
@@ -90,10 +130,15 @@ public final class AiLeanings {
     private final BookLean defaultBook;
     private final List<RoleRule> roles;
     private final double clearMargin;
+    private final Reshape reshape;
     private final Map<String, List<Row>> rows;
+    private final Set<String> sideIds;
 
     private AiLeanings(Map<String, TraitLean> traits, Map<String, BookLean> books, BookLean defaultBook,
-            List<RoleRule> roles, double clearMargin, Map<String, List<Row>> rows) {
+            List<RoleRule> roles, double clearMargin, Reshape reshape, Map<String, List<Row>> rows,
+            Set<String> sideIds) {
+        this.sideIds = sideIds;
+        this.reshape = reshape;
         this.traits = traits;
         this.books = books;
         this.defaultBook = defaultBook;
@@ -118,6 +163,7 @@ public final class AiLeanings {
         BookLean defaultBook = null;
         List<RoleRule> roles = new ArrayList<>();
         double margin = 0.08;
+        Reshape reshape = null;
         if (leanings != null) {
             JsonValue root = new JsonReader().parse(leanings);
             if (root == null || root.getInt("version", 0) != 1) {
@@ -143,14 +189,28 @@ public final class AiLeanings {
                 for (JsonValue k = e.get("skills").child; k != null; k = k.next) {
                     skills.add(k.asString());
                 }
-                roles.add(new RoleRule(e.getString("role"), skills, e.getDouble("min")));
+                double min = e.getDouble("min");
+                roles.add(new RoleRule(e.getString("role"), skills, min, words(e.get("traits")),
+                        e.getDouble("offTraitMin", min)));
             }
             JsonValue m = root.get("marker");
             if (m != null) {
                 margin = m.getDouble("clearMargin", margin);
             }
+            JsonValue rs = root.get("reshape");
+            if (rs != null) {
+                Map<String, Double> bias = new LinkedHashMap<>();
+                JsonValue tb = rs.get("traitBias");
+                for (JsonValue x = tb == null ? null : tb.child; x != null; x = x.next) {
+                    bias.put(x.name, x.asDouble());
+                }
+                reshape = new Reshape(rs.getDouble("strengthScale"), rs.getDouble("strength"), rs.getDouble("away"),
+                        rs.getDouble("form"), bias, rs.getDouble("threshold"), rs.getDouble("span"),
+                        rs.getDouble("maxCost"));
+            }
         }
         Map<String, List<Row>> rows = new LinkedHashMap<>();
+        Set<String> sides = new java.util.LinkedHashSet<>();
         if (identities != null) {
             JsonValue root = new JsonReader().parse(identities);
             if (root == null || root.getInt("version", 0) != 1) {
@@ -165,8 +225,12 @@ public final class AiLeanings {
                 }
                 JsonValue src = c.get("source");
                 String shape = c.getString("shape", null);
-                rows.computeIfAbsent(c.getString("club"), k -> new ArrayList<>())
-                        .add(new Row(c.getString("club"), LocalDate.parse(c.getString("from")),
+                String id = c.getString("side", c.getString("club", null));
+                if (c.has("side")) {
+                    sides.add(id); // NAT-IDENT: a national side's row, not a club's
+                }
+                rows.computeIfAbsent(id, k -> new ArrayList<>())
+                        .add(new Row(id, LocalDate.parse(c.getString("from")),
                                 LocalDate.parse(c.getString("until")), shape != null ? TeamShape.valueOf(shape) : null,
                                 settings, c.getBoolean("markDanger", false), src.getString("tag"),
                                 src.getString("ref"), words(c.get("tags")), words(c.get("roles")),
@@ -174,7 +238,7 @@ public final class AiLeanings {
             }
         }
         return new AiLeanings(Collections.unmodifiableMap(traits), Collections.unmodifiableMap(books), defaultBook,
-                List.copyOf(roles), margin, rows);
+                List.copyOf(roles), margin, reshape, rows, Set.copyOf(sides));
     }
 
     private static List<String> words(JsonValue list) {
@@ -189,7 +253,7 @@ public final class AiLeanings {
         if (b == null) {
             return null;
         }
-        return new BookLean(bookPart(b.get("chasing")), bookPart(b.get("holding")));
+        return new BookLean(bookPart(b.get("chasing")), bookPart(b.get("holding")), bookPart(b.get("shortHanded")));
     }
 
     private static BookPart bookPart(JsonValue p) {
@@ -201,7 +265,7 @@ public final class AiLeanings {
         for (JsonValue l = s == null ? null : s.child; l != null; l = l.next) {
             steps.add(new Lean(l.getString("setting"), l.getString("step"), 1));
         }
-        return new BookPart(p.getInt("from"), steps);
+        return new BookPart(p.getInt("from", 0), steps); // TAC66AI-09: shortHanded has no minute
     }
 
     /** TAC66-17: the captain's book of a manager trait (its own, else the default one); null when the data has none. */
@@ -217,6 +281,11 @@ public final class AiLeanings {
 
     public List<RoleRule> roleRules() {
         return roles;
+    }
+
+    /** TAC66AI-02: the situational reshape's weights, or null when the data has none (no reshape). */
+    public Reshape reshape() {
+        return reshape;
     }
 
     /** How far above the next man the danger man must rate (0-1 ability scale). */
@@ -250,6 +319,16 @@ public final class AiLeanings {
             }
         }
         return any ? new Identity(shape, settings, mark, tags, roleIds, trait) : null;
+    }
+
+    /** TAC66-30: the data ids of every club with a row, file order */
+    public List<String> clubIds() {
+        return List.copyOf(rows.keySet());
+    }
+
+    /** NAT-IDENT: true when {@code id} is a national side's (a row keyed by {@code side}), not a club's. */
+    public boolean isSide(String id) {
+        return sideIds.contains(id);
     }
 
     /** @return every row of the club, file order */

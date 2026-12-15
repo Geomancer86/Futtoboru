@@ -41,7 +41,7 @@ class TacticCoreTest {
     void everyStepHasAnEffectACounterAndASource() {
         assertTrue(CAT.settings().size() >= 12, "about 15 settings");
         for (Setting s : CAT.settings()) {
-            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 10 : 4; // TAC-03: shapes are formations (TAC65-03: nine)
+            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 10 : "corners".equals(s.id()) ? 5 : 4; // TAC66-27: five corner routines; // TAC-03: shapes are formations (TAC65-03: nine)
             assertTrue(s.steps().size() >= 2 && s.steps().size() <= most, s.id());
             for (Step p : s.steps()) {
                 assertNotNull(p.instant(), p.ref());
@@ -197,7 +197,7 @@ class TacticCoreTest {
         TacticEffect a = TacticCompiler.compile(t, TacticContext.neutral(1888));
         TacticEffect b = TacticCompiler.compile(t.copy(), TacticContext.neutral(1888));
         assertEquals(a, b);
-        assertEquals(8.0, a.ecsKnob("lineBiasM"), 1e-12);
+        assertEquals(13.0, a.ecsKnob("lineBiasM"), 1e-12); // CAL-TAC66: goToMan adds its higher line (5 m)
         assertEquals(1.0, a.ecsKnob("extraChasers"), 1e-12);
         assertEquals(0.2 + 0.3, a.ecsKnob("crossEarly"), 1e-12, "lofted + the outside right's note");
         assertEquals(0.03 + 0.06, a.variance(), 1e-12);

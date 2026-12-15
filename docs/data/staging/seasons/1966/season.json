@@ -585,7 +585,7 @@
     {
       "id": "argentine-primera-division-1966",
       "competition": "argentine-primera-division",
-      "name": "1966 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "name": "1966 Argentine Primera Division (Asociación del Fútbol Argentino)",
       "participants": [
         "argentinos-juniors",
         "banfield-athletic-club",
@@ -617,7 +617,7 @@
     {
       "id": "argentine-primera-b-1966",
       "competition": "argentine-primera-b",
-      "name": "1966 Argentine Primera B (Asociacion del Futbol Argentino)",
+      "name": "1966 Argentine Primera B (Asociación del Fútbol Argentino)",
       "participants": [
         "all-boys",
         "club-almagro",
@@ -719,7 +719,7 @@
     {
       "id": "argentine-primera-c-1966",
       "competition": "argentine-primera-c",
-      "name": "1966 Argentine Primera C (Asociacion del Futbol Argentino)",
+      "name": "1966 Argentine Primera C (Asociación del Fútbol Argentino)",
       "participants": [
         "estudiantes-buenos-aires",
         "general-mitre-sarandi-1965",
@@ -748,7 +748,7 @@
     {
       "id": "argentine-primera-d-1966",
       "competition": "argentine-primera-d",
-      "name": "1966 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+      "name": "1966 Argentine Primera D / Primera Aficionados (Asociación del Fútbol Argentino)",
       "participants": [
         "9-de-julio-merlo-1965",
         "club-atletico-acassuso",
@@ -810,7 +810,7 @@
     {
       "id": "liga-cordobesa-primera-1966",
       "competition": "liga-cordobesa-primera",
-      "name": "1966 Liga Cordobesa (Córdoba), names only",
+      "name": "1966 Liga Cordobesa (Córdoba)",
       "participants": [
         "racing-cordoba-1965",
         "instituto-atletico-central-cordoba",
@@ -826,7 +826,7 @@
     {
       "id": "federacion-tucumana-primera-1966",
       "competition": "federacion-tucumana-primera",
-      "name": "1966 Federación Tucumana (Tucumán), names only",
+      "name": "1966 Federación Tucumana (Tucumán)",
       "participants": [
         "club-atletico-tucuman",
         "sportivo-guzman-1965",
@@ -835,12 +835,12 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
       ],
-      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: San Martín de Tucumán in the champions list, 'Desierto' (no title played) in the palmarés: the page differs, both kept. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Atlético Tucumán (champion 1964), Sportivo Guzmán (champion 1965) and San Martín (champion list 1966)."
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: none (ARG67-25, RB3-ARG-TUC: the Anual was 'Desierto', for lack of dates, in the es palmarés and 'No champion crowned' on the en page; the es champions list prints San Martín de Tucumán, the one page that differs, so no champion is recorded). History only (D17), no table is printed. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Atlético Tucumán (champion 1964), Sportivo Guzmán (champion 1965) and San Martín (champion list 1966)."
     },
     {
       "id": "liga-del-sur-primera-1966",
       "competition": "liga-del-sur-primera",
-      "name": "1966 Liga del Sur (Bahía Blanca), names only",
+      "name": "1966 Liga del Sur (Bahía Blanca)",
       "participants": [
         "club-atletico-olimpo",
         "sporting-bahia-blanca-1965",
@@ -854,7 +854,7 @@
     {
       "id": "liga-saltena-primera-1966",
       "competition": "liga-saltena-primera",
-      "name": "1966 Liga Salteña (Salta), names only",
+      "name": "1966 Liga Salteña (Salta)",
       "participants": [
         "club-atletico-central-norte-salta",
         "argentinos-del-norte-salta-1965",
@@ -868,7 +868,7 @@
     {
       "id": "liga-sanjuanina-primera-1966",
       "competition": "liga-sanjuanina-primera",
-      "name": "1966 Liga Sanjuanina (San Juan), names only",
+      "name": "1966 Liga Sanjuanina (San Juan)",
       "participants": [
         "penarol-san-juan-1965",
         "club-sportivo-desamparados",

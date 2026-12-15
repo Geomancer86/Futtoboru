@@ -215,7 +215,7 @@ public class Futtoboru extends Game {
     }
 
     private void crashed(Throwable crash) {
-        setScreen(com.rndmodgames.futtoboru.screens.ErrorScreen.after(crash));
+        setScreen(com.rndmodgames.futtoboru.screens.ErrorScreen.after(crash, this));
     }
 
     /** @return the context a crash report states: build, seed, game date, current in-game screen */
@@ -643,6 +643,7 @@ public class Futtoboru extends Game {
             renderHeld(Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : 0f);
         } else {
             super.render();
+            com.rndmodgames.futtoboru.screens.ErrorChoices.frameSurvived();
         }
         drawFade();
     }
@@ -830,7 +831,9 @@ public class Futtoboru extends Game {
             com.rndmodgames.futtoboru.data.Club club = clubId == null ? null : game.getClubById(clubId);
             countryOf = com.rndmodgames.futtoboru.engine.country.CountryContext.of(club);
         }
-        return countryOf;
+        // NATARG-11: a desk-only national manager (no club) reads his side's country's words
+        return countryOf != null || game == null ? countryOf
+                : com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(game);
     }
 
     /** REV65-07: the rung of the club the player holds now ("manager"), null on the base rung (1888 words stay) */

@@ -25,7 +25,7 @@ class EngRev12ManagerWordsTests extends BaseTest {
 
     /** History supports these: a real body's committee, a League / Association secretary. */
     private static final Pattern REAL_BODY = Pattern.compile(
-            "(management|selection|cup|alliance|league|association|disciplinary|appeals?|referees'?|football|international"
+            "(management|selection|normalisation|cup|alliance|league|association|disciplinary|appeals?|referees'?|football|international"
                     + "|executive)\\s+committee|(league|association|FA|alliance)\\s+secretar"
                     + "|secretar\\w*\\s+of\\s+the\\s+(league|association|football|FA|alliance)",
             Pattern.CASE_INSENSITIVE);
@@ -59,7 +59,7 @@ class EngRev12ManagerWordsTests extends BaseTest {
             Properties en = BundleFragments.builtIn("en_uk");
             for (String key : en.stringPropertyNames()) {
                 String plain = en.getProperty(key);
-                if (key.indexOf('@') >= 0 || key.startsWith("era.") || !OLD.matcher(plain).find()
+                if (key.indexOf('@') >= 0 || key.startsWith("era.") || key.contains("1888") /* a 1888 pitch is never shown on the manager rung */ || !OLD.matcher(plain).find()
                         || REAL_BODY.matcher(plain).find() || en.containsKey(key + "@argentina")) {
                     continue;
                 }

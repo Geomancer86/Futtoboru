@@ -46,7 +46,7 @@ public final class FamousFriendlies {
             day = day.plusDays(1);
         }
         for (int week = 0; week < WEEKS_LOOKED_AT; week++, day = day.plusDays(7)) {
-            if (ContractCalendar.isCloseSeason(day) || busy(club, day)) {
+            if (ContractCalendar.isCloseSeason(club, day) || busy(club, day)) {
                 continue;
             }
             Club best = null;
@@ -90,6 +90,21 @@ public final class FamousFriendlies {
     /** FIX-REG-GAP: the tag of the one-off record of a famous side's guarantee (what a refund strikes) */
     public static final String TAG_GUARANTEE = "FAMOUS_GUARANTEE";
 
+    /** FIX-ARGMONEY (BIG67-06): the most of its balance an AI club puts into one guarantee (placeholder, D30) */
+    public static final BigDecimal AI_GUARANTEE_SHARE = new BigDecimal("0.10");
+
+    /**
+     * FIX-ARGMONEY (BIG67-06): can the club pay {@code cost}? The secretary's club may spend its whole balance on it
+     * (his choice); an AI club asks a famous side only when the guarantee is at most {@link #AI_GUARANTEE_SHARE} of
+     * its balance, so a small income is never sunk by one night.
+     */
+    public static boolean affordable(SaveGame game, Club club, BigDecimal balance, BigDecimal cost) {
+        if (game != null && club == game.getCurrentClub()) {
+            return balance.compareTo(cost) >= 0;
+        }
+        return balance.multiply(AI_GUARANTEE_SHARE).compareTo(cost) >= 0;
+    }
+
     /**
      * Pays the guarantee and fixes the friendly at the club's ground (accepted; both clubs' lists).
      *
@@ -103,7 +118,7 @@ public final class FamousFriendlies {
         // ECO-06: the guarantee in the club's own money, as its balance is
         BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(guaranteePence));
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
-        if (balance.compareTo(cost) < 0) {
+        if (!affordable(game, club, balance, cost)) {
             return null;
         }
         Match match = new Match();

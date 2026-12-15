@@ -68,6 +68,9 @@ public class Person implements Serializable {
      */
     private Integer reputation = 50;
 
+    /** FIX-SUCC-FAME: his name as a player, kept when he takes a secretary's post (then {@link #reputation} is his standing in the role); optional in saves */
+    private Integer playingFame;
+
     /**
      * CAREER-02: why his standing moved, the last lines (one per season or event, "year;change;reason,reason");
      * optional in saves (null reads as empty); see {@code engine/jobs/FameLog}.
@@ -406,6 +409,15 @@ public class Person implements Serializable {
 
     public void setReputation(Integer reputation) {
         this.reputation = reputation;
+    }
+
+    /** @return his fame as a player once he has left the pitch for the secretary's desk; null when none was kept */
+    public Integer getPlayingFame() {
+        return playingFame;
+    }
+
+    public void setPlayingFame(Integer playingFame) {
+        this.playingFame = playingFame;
     }
 
     public List<String> getFameLog() {

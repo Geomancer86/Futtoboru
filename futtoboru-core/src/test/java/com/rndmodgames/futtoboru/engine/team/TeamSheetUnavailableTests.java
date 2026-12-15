@@ -85,6 +85,7 @@ class TeamSheetUnavailableTests {
         other.setName("Accrington");
         SaveGame game = game(mine, other);
         TeamSheet standing = TeamSheets.standing(mine);
+        standing.markPickedByHand(); // FIX-SHEET-AUTO: his own sheet (an untouched one is picked again per match)
         Player hurt = hurt(mine, standing, 8);
 
         Match match = new Match();

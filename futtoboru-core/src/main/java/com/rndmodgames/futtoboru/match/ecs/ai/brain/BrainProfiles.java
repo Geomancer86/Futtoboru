@@ -154,6 +154,14 @@ public final class BrainProfiles {
         return overlap;
     }
 
+    /** TAC66-26: fluid interchange ({@code interchange} block). */
+    private InterchangeKnobs interchange = InterchangeKnobs.DEFAULT;
+
+    /** TAC66-26: how a side with the interchange setting swaps places. */
+    public InterchangeKnobs interchange() {
+        return interchange;
+    }
+
     /** B-08: the marking duties of the file ({@link MarkingDuties#NONE} when it has none). */
     public MarkingDuties marking() {
         return marking;
@@ -229,6 +237,7 @@ public final class BrainProfiles {
         b.markingSweeper = MarkingDuties.parse(root.get("markingSweeper")); // TAC65-06
         b.sweeper = SweeperKnobs.parse(root.get("markingSweeper"));
         b.overlap = OverlapKnobs.parse(root.get("overlap")); // TAC66-25
+        b.interchange = InterchangeKnobs.parse(root.get("interchange")); // TAC66-26
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
                 for (int s = 0; s < BASE_STYLES.size(); s++) {

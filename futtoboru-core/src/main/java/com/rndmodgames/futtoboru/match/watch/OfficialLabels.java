@@ -34,6 +34,9 @@ public final class OfficialLabels {
             return null;
         }
         // ERA-1891-VIEW: from 1891-92 the club men run the lines ("Preston's linesman")
+        if (crew.neutral() && official > 0) {
+            return text.apply(official == 1 ? "official_linesman_neutral_1" : "official_linesman_neutral_2");
+        }
         String key = crew.linesmen() ? "official_linesman_of" : "official_umpire_of";
         return official == 0 ? text.apply("official_referee")
                 : text.apply(key).replace("{0}", official == 1 ? homeName : awayName);

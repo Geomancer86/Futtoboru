@@ -44,6 +44,11 @@ public final class ReplyMarks {
 
     /** True when {@code m} is marked, not deleted, not lapsed and not answered. */
     public static boolean awaiting(SaveGame game, Message m, LocalDate today) {
+        return m != null && m.getHeldBack() == null && wouldAsk(game, m, today); // WK-02: held ones sit in Also this week
+    }
+
+    /** WK-02: {@link #awaiting} without the hold: the letter asks by its own state (marked, open, not lapsed). */
+    public static boolean wouldAsk(SaveGame game, Message m, LocalDate today) {
         return m != null && Boolean.TRUE.equals(m.getNeedsReply()) && !Boolean.TRUE.equals(m.getIsDeleted())
                 && !lapsed(m, today) && !quietUntilLapse(game, m, today) && !answered(game, m);
     }
@@ -128,6 +133,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.contracts.WageRush.MSG_CLAIM.equals(type)) {
             return com.rndmodgames.futtoboru.engine.contracts.WageRush.answered(game, m); // TRF-17: accepted / met / refused
         }
+        if (com.rndmodgames.futtoboru.engine.finances.WorksProposals.MSG_WORKS.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.finances.WorksProposals.answered(game, m); // ECO-ARG-B
+        }
         if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
             return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
         }
@@ -139,6 +147,9 @@ public final class ReplyMarks {
         }
         if (PressLetters.MSG_REPORTER.equals(type)) {
             return PressLetters.answered(game, m); // DEPTH-PRESS
+        }
+        if (com.rndmodgames.futtoboru.engine.finances.DebtRescue.MSG_LETTER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.finances.DebtRescue.answered(game, m); // PAR-RESCUE
         }
         if (com.rndmodgames.futtoboru.engine.finances.DarkGates.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.finances.DarkGates.answered(game, m); // POL-DARKGATE
@@ -161,6 +172,9 @@ public final class ReplyMarks {
         }
         if (com.rndmodgames.futtoboru.engine.era.Exposure.owns(m)) {
             return com.rndmodgames.futtoboru.engine.era.Exposure.answered(game, m); // ASM-22: accepted / declined / lapsed
+        }
+        if (com.rndmodgames.futtoboru.engine.era.CleanTools.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.CleanTools.answered(game, m); // ASM-24: adopted / declined / lapsed
         }
         if (com.rndmodgames.futtoboru.engine.era.Presidency.owns(m)) {
             return com.rndmodgames.futtoboru.engine.era.Presidency.answered(game, m); // ASM-10: stood / agenda / cast

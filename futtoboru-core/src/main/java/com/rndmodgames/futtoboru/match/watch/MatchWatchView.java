@@ -377,6 +377,8 @@ public final class MatchWatchView {
         this.crew = MatchOfficials.of(match, homeClub, awayClub);
         this.text.officials(crew.referee().surname(), crew.homeUmpire().surname(), crew.awayUmpire().surname());
         this.text.linesmen(crew.linesmen()); // ERA-1891-VIEW: the referee on the field, two linesmen, from 1891-92
+        this.text.neutral(crew.neutral());
+        this.text.rivalry(com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(homeClub, awayClub)); // ARGMD-05
         this.voices.officials(crew, awayClub.getName());
         this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
@@ -746,6 +748,43 @@ public final class MatchWatchView {
         }
         return LanguageModLoader.format("fix_et_watch_summary", home90, away90, et[0], et[1], match.getHomeGoals(),
                 match.getAwayGoals());
+    }
+
+    /**
+     * CUP65-04: the extra time's scorers with their minutes ("Extra time: Smith 97', Jones 112'"), so the goals of
+     * extra time add up to the score after it; null when the match had none or no goal is known.
+     *
+     * @param nameOf a man's surname by person id (null: unknown)
+     */
+    public static String extraTimeScorersLine(Match match, int home90, int away90,
+            java.util.function.Function<Long, String> nameOf) {
+        java.util.List<com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.Goal> goals =
+                com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.of(match, home90, away90);
+        if (goals.isEmpty()) {
+            return null;
+        }
+        StringBuilder sb = new StringBuilder();
+        for (com.rndmodgames.futtoboru.engine.cup.ExtraTimeScorers.Goal g : goals) {
+            String who = g.scorerId() != null ? nameOf.apply(g.scorerId()) : null;
+            sb.append(sb.length() > 0 ? ", " : "")
+                    .append(who != null ? who : LanguageModLoader.getValue("fix_cup65_et_own_goal")).append(' ')
+                    .append(g.minute()).append('\'');
+        }
+        return LanguageModLoader.format("fix_cup65_et_scorers", sb.toString());
+    }
+
+    /** CUP65-04: a man of either club by person id, his surname */
+    private String surnameOfPerson(Long personId) {
+        for (com.rndmodgames.futtoboru.data.Club c : new com.rndmodgames.futtoboru.data.Club[] { homeClub, awayClub }) {
+            for (com.rndmodgames.futtoboru.data.Player p : c != null && c.getPlayers() != null ? c.getPlayers()
+                    : java.util.List.<com.rndmodgames.futtoboru.data.Player>of()) {
+                if (p != null && p.getPerson() != null && personId.equals(p.getPerson().getId())) {
+                    String last = p.getPerson().getLastname();
+                    return last != null && !last.isBlank() ? last.trim() : p.getPerson().getName();
+                }
+            }
+        }
+        return null;
     }
 
     /** ER66-09b: the running score and the last kick over the pitch while the kicks are shown. */
@@ -2399,21 +2438,57 @@ public final class MatchWatchView {
 
     /** MD-02g: the rows of the strip at the feed level, newest first, as {@link #rebuildLines} draws them. */
     static java.util.List<TickerRow> rows(Iterable<Printed> printed, MatchTickerText text) {
-        java.util.List<TickerRow> out = new java.util.ArrayList<>();
+        // FIX-FOULS65: oldest first, so each side's fouls are counted as they came; the rows are turned back at the end
+        java.util.List<Printed> order = new java.util.ArrayList<>();
         for (Printed p : printed) {
+            order.add(0, p);
+        }
+        int[] fouls = new int[Team.values().length];
+        java.util.List<TickerRow> out = new java.util.ArrayList<>();
+        for (int k = 0; k < order.size(); k++) {
+            Printed p = order.get(k);
+            if (p.event() != null && MatchTickerText.foulGiven(p.event()) && p.event().side() != null) {
+                MatchEvent e = p.event();
+                int n = ++fouls[e.side().ordinal()];
+                if (text.foldsFouls() && MatchTickerText.routineFoul(e, sentOffNext(order, k))) {
+                    if (n % MatchTickerText.FOUL_TALLY_EVERY == 0 && text.shows(e)) {
+                        out.add(0, new TickerRow(e.minute() + "'", null, text.foulTally(e.side(), n), "ticker.ink",
+                                false, -1L));
+                    }
+                    continue;
+                }
+            }
             if (p.voice() != null) {
                 if (showsVoice(text.level(), p.voice())) {
-                    out.add(new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
+                    out.add(0, new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
                             "ticker.ink", false, -1L));
                 }
             } else if (text.shows(p.event())) {
                 MatchEvent e = p.event();
-                out.add(new TickerRow(e.minute() + "'", null, text.line(e),
+                out.add(0, new TickerRow(e.minute() + "'", null, text.line(e),
                         e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink", MatchTickerText.emphasised(e),
                         e.type() == MatchEventType.GOAL ? e.tick() : -1L));
             }
         }
         return out;
+    }
+
+    /** FIX-FOULS65: the foul at {@code k} sent its offender off (a sending-off of him on the same tick follows it). */
+    private static boolean sentOffNext(java.util.List<Printed> order, int k) {
+        MatchEvent foul = order.get(k).event();
+        for (int j = k + 1; j < order.size(); j++) {
+            MatchEvent e = order.get(j).event();
+            if (e == null) {
+                continue;
+            }
+            if (e.tick() != foul.tick()) {
+                return false;
+            }
+            if (e.type() == MatchEventType.SENDING_OFF && e.actor() == foul.actor()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     // ---- F-12: stats at half-time and full time; MD-02e: at any moment ----------------------------------------------
@@ -2495,6 +2570,13 @@ public final class MatchWatchView {
                 et.setColor(UiTheme.color("ticker.ink"));
                 et.setAlignment(Align.center);
                 statsContent.add(et).growX().center().padBottom(UiTheme.space("xs")).row();
+                String etScorers = extraTimeScorersLine(match, live.homeGoals(), live.awayGoals(), this::surnameOfPerson);
+                if (etScorers != null) { // CUP65-04: who scored in extra time, and when
+                    VisLabel ets = new WrapLabel(etScorers);
+                    ets.setColor(UiTheme.color("ticker.ink"));
+                    ets.setAlignment(Align.center);
+                    statsContent.add(ets).growX().center().padBottom(UiTheme.space("xs")).row();
+                }
             }
         } else {
             statsContent.add(score).center().padBottom(UiTheme.space("xs")).row();
@@ -2953,7 +3035,7 @@ public final class MatchWatchView {
         }
         java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         subBoardPop.setName(SUB_BOARD_NAME);
-        subBoardPop.setBackground(tinted("ticker.paper"));
+        subBoardPop.setBackground(tinted(SubstituteBoard.GROUND)); // the board inks are light: they sit on the board surface, not newsprint
         SubstituteBoard.pop(subBoardPop, new com.rndmodgames.futtoboru.ui.TacticBoardPanel(
                 new SubstituteBoard(club, sheet, day, subPanel::state, this::substitute), this::refreshSubstitute),
                 () -> subBoardPop.setVisible(false));

@@ -11,7 +11,9 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.RouteGoalState;
+import com.rndmodgames.futtoboru.data.StageAimState;
 import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.cup.RouteGoal;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -127,6 +129,9 @@ public final class RouteGoals {
     public static List<String> lines(SaveGame game, ClubCommittee c) {
         List<String> out = new ArrayList<>();
         RouteGoalState s = c != null ? c.getRoute() : null;
+        if (c != null && c.getStageAim() != null) {
+            out.add(stageAimText(game, c.getStageAim()));
+        }
         if (s == null) {
             return out;
         }
@@ -279,7 +284,9 @@ public final class RouteGoals {
         if (Qualification.STAGE.equals(s.source)) {
             key = Qualification.GROUP_WINNERS.equals(s.stage)
                     ? com.rndmodgames.futtoboru.engine.season.RegionalBracket.at(s.via, s.year) != null
-                            ? "route_goal_bracket" : "route_goal_group" // ARG67-28: a staged knockout has no groups
+                            ? "route_goal_bracket" // ARG67-28: a staged knockout has no groups
+                            : (com.rndmodgames.futtoboru.engine.season.SplitYear.groupsDrawn(game, s.via, s.year)
+                                    ? "route_goal_group" : "route_goal_group_pending") // ARG68-01: no group before the draw
                     : "route_goal_stage";
         } else if (Qualification.PLAYOFF.equals(s.source)) {
             com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null
@@ -367,7 +374,7 @@ public final class RouteGoals {
         if (game == null || rule == null) {
             return;
         }
-        settle(game, rule.to(), year, picks, game.getGameDate() != null ? game.getGameDate() : LocalDate.of(year, 1, 1).atStartOfDay());
+        settle(game, rule.to(), year, picks, game.getGameDate() != null ? game.getGameDate() : LocalDate.of(year, 1, 1).atStartOfDay()); // SEASON-WINDOW-OK: a calendar year, not a season
     }
 
     /**
@@ -398,6 +405,117 @@ public final class RouteGoals {
         if (ours && messages != null) {
             messages.deliverMessage(CommitteeManager.letter(game, club, c, MSG_ROUTE, today, "msg_route_title",
                     "msg_route_text", name(game, s.target), resultText(game, s)));
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------ the stage
+
+    /** confidence moved by a stage's verdict, delighted / pleased / disappointed / displeased (placeholder, D30) */
+    static final int[] STAGE_DELTA = { 5, 3, -3, -5 };
+
+    /** The stage aim's line: "At the Nacional the board wants a place in the top 8 of 16." */
+    static String stageAimText(SaveGame game, StageAimState a) {
+        String line = LanguageModLoader.format("stage_aim_line", name(game, a.stage), a.place, a.size);
+        return a.result == null ? line : line + " " + stageResultText(a);
+    }
+
+    /** the place judged: 0 delighted (top half of the aim), 1 pleased (met), 2 disappointed (just out), 3 displeased */
+    static int stageVerdict(StageAimState a) {
+        if (a.finalPlace <= Math.max(1, a.place / 2)) {
+            return 0;
+        }
+        if (a.finalPlace <= a.place) {
+            return 1;
+        }
+        return a.finalPlace <= a.place + Math.max(1, (a.size - a.place) / 2) ? 2 : 3;
+    }
+
+    /** the verdict as a word with stars (D46) */
+    static String stageResultText(StageAimState a) {
+        int v = stageVerdict(a);
+        String key = v == 0 ? "stage_verdict_0" : v == 1 ? "stage_verdict_1" : v == 2 ? "stage_verdict_2" : "stage_verdict_3";
+        return LanguageModLoader.format(key, stars(new int[] { 5, 4, 2, 1 }[v]),
+                a.finalPlace, a.size);
+    }
+
+    /**
+     * NAC67-26 (D31): a split-year stage has opened with {@code clubs} in it. A club whose route objective was this
+     * stage has qualified (met, whatever the entry's pick said); every club in it now holds the board's stage aim, the
+     * top half of the table (placeholder, D30), the AI clubs the same as the player's (D31).
+     */
+    public static void stageOpened(SaveGame game, String stageId, int year, List<Long> clubs, LocalDateTime on) {
+        stageOpened(game, stageId, year, clubs, on, Math.max(1, clubs == null ? 1 : clubs.size() / 2));
+    }
+
+    /**
+     * ARG68-12: the same with the worst place the board accepts given by the stage's own rule (a Reclasificatorio's
+     * seats: a place among them keeps the club up or takes it up).
+     */
+    public static void stageOpened(SaveGame game, String stageId, int year, List<Long> clubs, LocalDateTime on,
+            int aimPlace) {
+        if (game == null || stageId == null || clubs == null || on == null) {
+            return;
+        }
+        for (Long id : clubs) {
+            Club club = id != null ? game.getClubById(id) : null;
+            ClubCommittee c = club != null ? club.getCommittee() : null;
+            if (c == null) {
+                continue;
+            }
+            RouteGoalState s = c.getRoute();
+            if (s != null && s.result == null && s.year == year && stageId.equals(s.target)) {
+                s.result = QUALIFIED;
+                s.resultOn = on.toLocalDate();
+            }
+            StageAimState a = new StageAimState();
+            a.stage = stageId;
+            a.year = year;
+            a.size = clubs.size();
+            a.place = Math.max(1, Math.min(aimPlace, clubs.size()));
+            c.setStageAim(a);
+        }
+    }
+
+    /**
+     * ARG68-12: the verdict line of the club's judged stage aim ("... disappointed, 8th of 10"), or "" when the club
+     * holds no judged aim for that stage and year.
+     */
+    public static String stageVerdictLine(Club club, String stageId, int year) {
+        StageAimState a = club != null && club.getCommittee() != null ? club.getCommittee().getStageAim() : null;
+        if (a == null || a.result == null || a.year != year || !a.stage.equals(stageId)) {
+            return "";
+        }
+        return LanguageModLoader.format("fix_arg68c_stage_verdict", a.place, a.size, stageResultText(a));
+    }
+
+    /**
+     * NAC67-29 (D31): the stage has ended with {@code places} its clubs in final order: each club holding its aim is
+     * judged by its place (confidence, a verdict), and the player's club gets the board's letter with its place,
+     * points, the verdict and, where {@code route} has a line, the road to next season.
+     */
+    public static void stageEnded(SaveGame game, String stageId, int year, List<com.rndmodgames.futtoboru.data.LeagueStandingRow> rows,
+            LocalDateTime on, MessageManager messages, java.util.function.Function<Club, String> route) {
+        if (game == null || stageId == null || rows == null) {
+            return;
+        }
+        for (com.rndmodgames.futtoboru.data.LeagueStandingRow r : rows) {
+            Club club = r.getClubId() != null ? game.getClubById(r.getClubId()) : null;
+            ClubCommittee c = club != null ? club.getCommittee() : null;
+            StageAimState a = c != null ? c.getStageAim() : null;
+            if (a == null || a.result != null || a.year != year || !stageId.equals(a.stage)) {
+                continue;
+            }
+            a.finalPlace = r.getPosition() != null ? r.getPosition() : rows.indexOf(r) + 1;
+            a.result = a.finalPlace <= a.place ? "met" : MISSED;
+            c.setConfidence(Math.max(0, Math.min(100, c.getConfidence() + STAGE_DELTA[stageVerdict(a)])));
+            if (club == game.getCurrentClub() && messages != null) {
+                String extra = route != null ? route.apply(club) : null;
+                Message m = CommitteeManager.letter(game, club, c, MSG_ROUTE, on, "msg_stage_verdict_title",
+                        "msg_stage_verdict_text", name(game, stageId), r.getPoints(), stageResultText(a),
+                        extra != null && !extra.isBlank() ? "\n\n" + extra : "");
+                m.setTitle(LanguageModLoader.format("msg_stage_verdict_title", name(game, stageId), year));
+                messages.deliverMessage(m);
+            }
         }
     }
 

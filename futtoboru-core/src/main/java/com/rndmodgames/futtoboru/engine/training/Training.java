@@ -134,6 +134,7 @@ public final class Training {
         t.setIntensity(intensity);
         t.setChosen(true);
         t.setSettled(true);
+        t.setTrainerWeek(false); // SHEET-ECS: a week the secretary sets is his
         t.setTemplate(null);
         t.setGrid(null); // TR-2: a plan of single sessions; the grid adds its afternoons after (TrainingGrids.setGrid)
         t.setWeekGrid(null, null);
@@ -172,7 +173,7 @@ public final class Training {
      */
     public static String aiTemplate(Club club, LocalDate day, TrainingRules rules) {
         for (TrainingRules.Template tpl : rules.templates()) {
-            if (tpl.aiMonth(day.getMonthValue())) {
+            if (tpl.aiMonth(day.getMonthValue()) && !inSeason(club, day)) { // ARG68-18: not in the middle of its own season
                 return tpl.id();
             }
         }
@@ -188,7 +189,30 @@ public final class Training {
         boolean plainRecover = hasRecovery && (condition < pivot || fatigue >= Fatigue.aiRecover()); // TR-3a: worn men are rested like jaded ones
         String base = plainRecover ? RECOVERY : ERA_WEEK;
         return TrainingProfiles.template(profile, base, condition, fatigue, pivot, day, hasRecovery,
-                rules.template(CUP_WEEK) != null);
+                rules.template(CUP_WEEK) != null && nextCupTie(club, day, 7) != null); // R88-04: only with a tie in the week
+    }
+
+    /** ARG68-18 (placeholder, D30): days back in which a League match played means the club is in the middle of its season */
+    static final int IN_SEASON_DAYS = 21;
+
+    /**
+     * ARG68-18: true when the club played a League match in the {@value #IN_SEASON_DAYS} days before {@code day}: its
+     * season is running, whatever the northern calendar's months say (a southern club's July is mid-season).
+     */
+    static boolean inSeason(Club club, LocalDate day) {
+        if (club == null || day == null || club.getPlayedMatches() == null) {
+            return false;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchType() != null
+                    && m.getMatchType() == Match.LEAGUE_MATCH && !m.isTestMatch() && m.getMatchDateTime() != null) {
+                LocalDate d = m.getMatchDateTime().toLocalDate();
+                if (!d.isAfter(day) && d.isAfter(day.minusDays(IN_SEASON_DAYS))) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     /** The player hands the week back to the trainer's era plan. */
@@ -196,6 +220,7 @@ public final class Training {
         ClubTraining t = of(club);
         t.setChosen(false);
         t.setSettled(true); // handing the week to the trainer settles it too (playtest 4 Dec, bug 5)
+        t.setTrainerWeek(false); // SHEET-ECS: his choice
         t.setDays(null);
         t.setIntensity(null);
         t.setGrid(null);
@@ -453,12 +478,17 @@ public final class Training {
                 continue;
             }
             ClubTraining t = of(club);
-            if (club != game.getCurrentClub() && (!t.isChosen() || t.getTemplate() != null)
+            boolean trainerSets = untouchedMine(game, club, t); // SHEET-ECS (D31)
+            if ((club != game.getCurrentClub() || trainerSets) && (!t.isChosen() || t.getTemplate() != null)
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 TrainingProfiles.refresh(game, club); // TR-6a: a profile from the trainer and the committee
                 String tpl = aiTemplate(club, today.toLocalDate(), rules);
                 applyTemplate(club, tpl, rules);
                 TrainingGrids.aiGrid(club, tpl, today.toLocalDate(), rules); // TR-2: the profile's afternoons
+                if (trainerSets) {
+                    t.setTrainerWeek(true); // still the trainer's: the secretary has not set a week
+                    t.setSettled(false); // the pre-season letter still waits for his word
+                }
             }
             // TRAIN-AUTO: the player's club, when he has handed training to the trainer, follows the same weekly rule,
             // so a deep squad is not manual weekly clicking. No draw; nothing changes for AI clubs (handled above).
@@ -485,6 +515,19 @@ public final class Training {
             train(game, club, t, today, root, rules, messages);
         }
         RivalTrainingNews.deliver(game, root, today, messages); // TR-7a: a line on a rival's training, rate-limited
+    }
+
+    /**
+     * SHEET-ECS (D31): true when {@code club} is the player's and he never set its training (no plan, template, grid
+     * or era week of his, not handed to the trainer by the inbox): its trainer then sets the week by the AI clubs' rule
+     * (pre-season, cup week, recovery when the men are worn), so an untouched club trains like its AI self.
+     */
+    public static boolean untouchedMine(SaveGame game, Club club, ClubTraining t) {
+        if (club != game.getCurrentClub() || com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(game,
+                club)) {
+            return false;
+        }
+        return t.isTrainerWeek() || (!t.isChosen() && !t.isSettled());
     }
 
     public static LocalDateTime weekStartOf(LocalDateTime day) {
@@ -1065,7 +1108,7 @@ public final class Training {
                 : LanguageModLoader.getValue("trainer_note_the_trainer");
         StringBuilder out = new StringBuilder(LanguageModLoader.format("trainer_note_open", who,
                 LanguageModLoader.getValue(effectKey(report))));
-        if (report.getTemplate() != null) {
+        if (report.getTemplate() != null && report.getSpecial() == null) { // ARG68-18: a week away was not the plan
             out.append(' ').append(LanguageModLoader.format("training_template_note",
                     LanguageModLoader.getValue(TEMPLATE_NAME + report.getTemplate().replace('-', '_'))));
         }
@@ -1148,7 +1191,7 @@ public final class Training {
             if (told++ < 2) { // two changes at most: he does not nag
                 String id = advice.get(kind);
                 out.append(' ').append(LanguageModLoader.format("trainer_note_would",
-                        LanguageModLoader.getValue(METHOD_KIND + kind),
+                        LanguageModLoader.getValue(METHOD_KIND + kind).toLowerCase(java.util.Locale.ROOT),
                         LanguageModLoader.getValue(METHOD_NAME + id.replace('-', '_')),
                         LanguageModLoader.getValue(METHOD_WHY + id.replace('-', '_'))));
             }

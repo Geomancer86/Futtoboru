@@ -468,6 +468,41 @@ public final class CupStructure {
      * Each entrant's bracket round in an edition drawn now: its token by its level, league and holder status today,
      * on the edition's qualifying rounds.
      */
+    /**
+     * FIX-L4-CUPS (L4-02): who gets the byes of a start season's data entry drawn without the structure (a list from
+     * the data, no last tables in the save): first the clubs this structure exempts by level (the 1965-66 League Cup:
+     * the First and Second Division), then the clubs of every level above the lowest one entered (the Third Division:
+     * its first ten had the byes; who they were is last season's table, which the save does not hold, so drawn:
+     * placeholder, D30). The lowest level entered plays the first round (the whole Fourth Division, as sourced).
+     *
+     * @return two lists, in the entrants' order
+     */
+    public List<List<Long>> byeTiers(SaveGame game, List<Long> entrants) {
+        List<Long> first = new ArrayList<>();
+        List<Long> next = new ArrayList<>();
+        Map<Long, Integer> levels = new LinkedHashMap<>();
+        int lowest = Integer.MIN_VALUE;
+        for (Long id : entrants) {
+            Club c = id != null ? game.getClubById(id) : null;
+            Integer level = c != null ? levelOf(game, c) : null;
+            if (c != null && bracketRound(entryToken(level, leagueIdOf(game, c), false), 0) > 1) {
+                first.add(id);
+            } else if (level != null) {
+                levels.put(id, level);
+                lowest = Math.max(lowest, level);
+            }
+        }
+        if (first.isEmpty()) {
+            return List.of(first, next); // no exemption by level: the byes stay a plain draw
+        }
+        for (Map.Entry<Long, Integer> e : levels.entrySet()) {
+            if (e.getValue() < lowest) {
+                next.add(e.getKey());
+            }
+        }
+        return List.of(first, next);
+    }
+
     public Map<Long, Integer> entryRounds(SaveGame game, CompetitionEdition edition, Long holder) {
         Map<Long, Integer> rounds = new LinkedHashMap<>();
         int qualifying = edition.getQualifyingRounds();

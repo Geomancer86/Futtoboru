@@ -71,9 +71,17 @@ public final class SuccessionCandidateCard {
         name.setColor(UiTheme.color("text.primary"));
         text.add(name).left().growX().row();
         text.add(WrapLabel.wrapped(choice.why(save))).left().growX().row();
-        int fame = man.getReputation() == null ? 50 : man.getReputation();
+        int fame = Succession.managerialFame(save, man);
         text.add(PerceptionCard.verdict(LanguageModLoader.getValue(ManagerDetailsData.reputationKey(fame)),
                 ManagerDetailsData.reputationStars(fame, spread(kind)), GameFormat.integer(fame), false)).left().row();
+        if (Succession.knownAsPlayer(save, man)) { // FIX-SUCC-FAME: his playing name, a line of its own
+            int played = man.getReputation() == null ? 50 : man.getReputation();
+            text.add(Cards.dim(LanguageModLoader.getValue("succession_card_known_player")))
+                    .left().growX().row();
+            text.add(PerceptionCard.verdict(LanguageModLoader.getValue(ManagerDetailsData.reputationKey(played)),
+                    ManagerDetailsData.reputationStars(played, spread(kind)), GameFormat.integer(played), false))
+                    .left().row();
+        }
         for (String line : choice.details(save)) {
             text.add(Cards.dim(line)).left().growX().row();
         }

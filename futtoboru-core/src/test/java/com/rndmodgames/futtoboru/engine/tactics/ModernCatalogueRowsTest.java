@@ -21,11 +21,11 @@ class ModernCatalogueRowsTest {
 
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();
     private static final List<String> NEW_SETTINGS =
-            List.of("tempo", "transition", "leadPlay", "corners", "freeKicks", "throwIns");
+            List.of("tempo", "transition", "leadPlay", "corners", "freeKicks", "throwIns", "cornerDefence");
     /** TAC66-05: the new rows the ECS engine plays (no longer needsEngine); TAC66-08 leadPlay. */
     private static final List<String> PLAYED = List.of("tempo", "transition", "leadPlay");
     /** TAC66-12: the routines play on ECS now (their knob picks the restart tree): no longer needsEngine. */
-    private static final List<String> ROUTINES = List.of("corners", "freeKicks", "throwIns");
+    private static final List<String> ROUTINES = List.of("corners", "freeKicks", "throwIns", "cornerDefence"); // TAC66-27 cornerDefence
 
     @Test
     void anOldSheetNeverSeesTheNewRowsAndPlaysAsBefore() {
@@ -70,7 +70,7 @@ class ModernCatalogueRowsTest {
             }
         }
         assertFalse(CAT.step("closing:pressHigh").needsEngine(), "TAC66-06: the ECS plays the press zone");
-        assertTrue(CAT.step("defence:mixed").needsEngine());
+        assertFalse(CAT.step("defence:mixed").needsEngine(), "TAC-NE: the ECS plays mixed marking");
     }
 
     @Test

@@ -151,6 +151,36 @@ public final class LeagueSections {
     }
 
     /**
+     * FIX-NAC67-H: the plan a league's dated format ({@link LeagueFormat}) gives a season that has no data sections:
+     * the league's clubs dealt in a snake over the stage's zones (as {@link #fromFormat}: placeholder, D30, the real
+     * zone lists are the data edition's {@code sections}), a play-off for two zones, each zone's own for more.
+     */
+    public static Plan fromStage(League league, LeagueFormat.Stage stage) {
+        if (league == null || stage == null || !stage.zones() || league.getLeagueClubs() == null) {
+            return NONE;
+        }
+        int n = stage.groups();
+        List<List<String>> deal = new ArrayList<>();
+        for (int k = 0; k < n; k++) {
+            deal.add(new ArrayList<>());
+        }
+        int i = 0;
+        for (Club c : league.getLeagueClubs()) {
+            if (c == null || c.getDataId() == null) {
+                continue;
+            }
+            int at = i % n;
+            deal.get((i / n) % 2 == 0 ? at : n - 1 - at).add(c.getDataId());
+            i++;
+        }
+        List<Spec> specs = new ArrayList<>();
+        for (int k = 0; k < n; k++) {
+            specs.add(new Spec("stage-" + (k + 1), null, deal.get(k)));
+        }
+        return new Plan(specs, n == 2 ? PLAY_OFF : OWN);
+    }
+
+    /**
      * Puts the plan's sections on the edition, each with the league's clubs it names (a club not in the league is
      * left out, a section left with fewer than two clubs is dropped). Fewer than two sections: the edition stays one
      * table.
@@ -297,6 +327,32 @@ public final class LeagueSections {
             }
         }
         return null;
+    }
+
+    /**
+     * REV-NAC67: the club's place and the table's size when the final order {@code ordered} (zones one after the other)
+     * belongs to an edition in sections: the place within its own section and the section's size; else the order's own.
+     */
+    public static int[] placeInSection(CompetitionEdition e, List<Long> ordered, Long clubId) {
+        int overall = ordered.indexOf(clubId) + 1;
+        if (e == null || clubId == null || e.getSections() == null || e.getSections().size() < 2 || overall <= 0) {
+            return new int[] { overall, ordered.size() };
+        }
+        for (CupSection s : e.getSections()) {
+            if (s.getClubIds().contains(clubId)) {
+                int place = 0;
+                for (Long id : ordered) {
+                    if (s.getClubIds().contains(id)) {
+                        place++;
+                    }
+                    if (clubId.equals(id)) {
+                        break;
+                    }
+                }
+                return new int[] { place, s.getClubIds().size() };
+            }
+        }
+        return new int[] { overall, ordered.size() };
     }
 
     /** A section's printed name, else "Zone A", "Zone B" by its number. */

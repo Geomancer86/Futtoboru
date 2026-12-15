@@ -16,7 +16,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -33,6 +35,56 @@ MARK = "RB3-ARG67SQR:"  # the note every held man starts with (also what fill_ar
 CARRIED = "no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30)"
 
 
+def _plain(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z ]", " ", s).split()
+
+
+def printed_pairs(held_rows: list, held_people: list) -> dict:
+    """BIG67-01: {short-name id: long-name id} for one man the line-ups print under two forms (Amadeo Carrizo / Amadeo Raul Carrizo)
+    at one club: the same surname and a first name that is the start (whole words) of the other's. The longer form is kept.
+    A short form that two different longer ones could claim is left alone (ambiguous)."""
+    by_id = {p["id"]: p for p in held_people}
+    out = {}
+    for h in held_rows:
+        men = [by_id[m] for m in h["players"] if m in by_id]
+        men.sort(key=lambda p: -len(_plain(p["firstName"])))
+        for i, short in enumerate(men):
+            fs, ls = _plain(short["firstName"]), _plain(short["lastName"])
+            longer = [p for p in men[:i] if _plain(p["lastName"]) == ls and len(_plain(p["firstName"])) > len(fs)
+                      and _plain(p["firstName"])[:len(fs)] == fs]
+            if longer and all(_plain(longer[0]["firstName"])[:len(_plain(q["firstName"]))] == _plain(q["firstName"]) for q in longer):
+                out[short["id"]] = longer[0]["id"]  # (one chain of forms; two different longer men = ambiguous, left alone)
+    return out
+
+
+def _merged(keep: dict, drop: dict) -> dict:
+    k = json.loads(json.dumps(keep))
+    for src in drop.get("sources", []):
+        if src not in k["sources"]:
+            k["sources"].append(src)
+    if f"BIG67-01: also printed" not in k["notes"]:
+        k["notes"] += (f" BIG67-01: also printed as \"{drop['firstName']} {drop['lastName']}\" in other line-ups of the club (one man, "
+                       f"{drop['id']} is merged into this record).")
+        if "bench GK" in drop["notes"] and "bench GK" not in k["notes"]:
+            k["notes"] += " Also a bench GK (A.S.)."
+    return k
+
+
+def _dedupe_rows(staging: Path, pairs: dict, by_held: dict, club_of: dict) -> None:
+    path = staging / "proposed" / "dedupe.json"
+    rows = st.read(path)
+    have = {r.get("drop") for r in rows}
+    for drop, keep in pairs.items():
+        if drop in have:
+            continue
+        rows.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": list(by_held[drop]["sources"]),
+                     "squads": [{"season": SEASON, "club": club_of[drop]}],
+                     "notes": f"BIG67-01 ({TAG}): one man printed under a short and a long name in the club's 1967 line-ups.",
+                     "applied": True})
+    st.write(path, rows)
+
+
 def replace(staging: Path = fill_squad.STAGING, hold: str = HOLD, write: bool = True) -> dict:
     """Returns {club: (men added, carried men removed)} for the held clubs."""
     base = staging / "incoming" / hold
@@ -44,6 +96,13 @@ def replace(staging: Path = fill_squad.STAGING, hold: str = HOLD, write: bool = 
     taken |= fill_arg65.pack_people_ids()
     used = {m for h in held_rows for m in h["players"]}
     held_people = [p for p in held_people if p["id"] in used]  # a man of the held 1968 row is not a 1967 man
+    pairs = printed_pairs(held_rows, held_people)  # BIG67-01: one man printed twice at a club is one record
+    raw = {p["id"]: p for p in held_people}
+    club_of = {m: h["club"] for h in held_rows for m in h["players"]}
+    held_people = [_merged(p, next(raw[d] for d, k in pairs.items() if k == p["id"])) if p["id"] in pairs.values() else p
+                   for p in held_people if p["id"] not in pairs]
+    for h in held_rows:
+        h["players"] = list(dict.fromkeys(pairs.get(m, m) for m in h["players"]))
     for p in held_people:
         old = by_id.get(p["id"])
         if old is None:
@@ -51,6 +110,9 @@ def replace(staging: Path = fill_squad.STAGING, hold: str = HOLD, write: bool = 
                 raise SystemExit(f"{p['id']}: the id is already a different man's (staging, core or a pack): the identity rule forbids a join")
             people.append(p)
             by_id[p["id"]] = p
+        elif p["id"] in pairs.values() and old != p:
+            old.clear()
+            old.update(p)
         elif old != p:
             raise SystemExit(f"{p['id']}: staging holds a different record under this id")
     held_by = {p["id"]: p for p in held_people}
@@ -88,9 +150,41 @@ def replace(staging: Path = fill_squad.STAGING, hold: str = HOLD, write: bool = 
         if r["club"] not in out and not printed and CARRIED not in str(r.get("notes") or ""):
             r["notes"] = (str(r.get("notes") or "") + f" {TAG}: {CARRIED}.").strip()
     if write:
+        people = [p for p in people if p["id"] not in pairs]
+        _dedupe_rows(staging, pairs, raw, club_of)
         st.write(staging / "people.json", people)  # appended in the file's own order (the sorted writer would rewrite the whole file)
         st.write(sq_path, squads)
     return out
+
+
+def merge_staged_forms(staging: Path = fill_squad.STAGING, write: bool = True) -> dict:
+    """BIG67-01: the same merge for every other staged 1967 club whose printed men (a RB3-ARG67 note) stand twice under a short and a
+    long name (the clubs outside the replaced 29: San Lorenzo de Mar del Plata, Chaco For Ever...). Returns {drop id: keep id}."""
+    people = json.loads((staging / "people.json").read_text(encoding="utf-8"))
+    by_id = {p["id"]: p for p in people}
+    sq_path = staging / "seasons" / SEASON / "squads.json"
+    squads = json.loads(sq_path.read_text(encoding="utf-8"))
+    printed = [{"club": r["club"], "players": [m for m in r["players"] if str((by_id.get(m) or {}).get("notes") or "").startswith("RB3-ARG67")]}
+               for r in squads]
+    pairs = printed_pairs(printed, [by_id[m] for r in printed for m in r["players"]])
+    if not pairs or not write:
+        return pairs
+    club_of = {m: r["club"] for r in printed for m in r["players"]}
+    for drop, keep in pairs.items():
+        by_id[keep].update(_merged(by_id[keep], by_id[drop]))
+    for r in squads:
+        if any(m in pairs for m in r["players"]):
+            r["players"] = list(dict.fromkeys(pairs.get(m, m) for m in r["players"]))
+            for key in ("positions", "ratings"):
+                if isinstance(r.get(key), dict):
+                    for m in [m for m in r[key] if m in pairs]:
+                        v = r[key].pop(m)
+                        if "bench GK" in by_id[m]["notes"] and key == "positions":
+                            r[key].setdefault(pairs[m], v)
+    _dedupe_rows(staging, pairs, by_id, club_of)
+    st.write(staging / "people.json", [p for p in people if p["id"] not in pairs])
+    st.write(sq_path, squads)
+    return pairs
 
 
 def main(argv=None) -> int:
@@ -99,6 +193,8 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     out = replace(hold=a.hold, write=not a.dry_run)
+    if not a.dry_run:
+        merge_staged_forms()
     print(f"{TAG}: {len(out)} club-seasons replaced, {sum(v[0] for v in out.values())} men added, {sum(v[1] for v in out.values())} carried men removed")
     return 0
 

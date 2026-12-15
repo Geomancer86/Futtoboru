@@ -99,6 +99,11 @@ public class HomeScreenTable extends VisTable {
                 cards.add(week).colspan(3);
                 cards.row();
             }
+            VisTable verdict = seasonVerdictCard(); // WK-04: the season's verdict, until the next season's first match
+            if (verdict != null) {
+                cards.add(verdict).colspan(3);
+                cards.row();
+            }
             cards.add(fixtureCard(dashboard));
             cards.add(leagueCard(dashboard));
             cards.add(lastResultCard(dashboard));
@@ -138,6 +143,7 @@ public class HomeScreenTable extends VisTable {
         HomePrimary.Primary primary = HomePrimary.of(deskItems(dashboard));
         String label;
         String why;
+        boolean matchDay = false;
         DeskData.Item item = primary.item();
         switch (primary.action()) {
         case LETTER:
@@ -153,7 +159,10 @@ public class HomeScreenTable extends VisTable {
             label = text("uxp09_go_offer");
             break;
         default:
-            label = format("uxp09_go_continue", GameFormat.weekdayDate(HomePrimary.nextDay(today)));
+            // FH-LITE-ENG-a: the club's match is today: the button opens its hub, Continue would play it unseen
+            matchDay = menuManager != null && menuManager.getTopMenu() != null && menuManager.getTopMenu().isMatchDayNow();
+            label = matchDay ? text("fhlite_go_match")
+                    : format("uxp09_go_continue", GameFormat.weekdayDate(HomePrimary.nextDay(today)));
             break;
         }
         if (item != null) {
@@ -171,10 +180,13 @@ public class HomeScreenTable extends VisTable {
         }
         VisTextButton go = new VisTextButton(label, UiTheme.style("button.primary"));
         go.setName(PRIMARY);
+        final boolean opensMatch = matchDay;
         go.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                if (primary.action() == HomePrimary.Action.CONTINUE) {
+                if (opensMatch) {
+                    menuManager.getTopMenu().matchPreview();
+                } else if (primary.action() == HomePrimary.Action.CONTINUE) {
                     if (menuManager != null && menuManager.getTopMenu() != null) {
                         menuManager.getTopMenu().continueOneDay();
                     }
@@ -360,6 +372,18 @@ public class HomeScreenTable extends VisTable {
         return card;
     }
 
+    /** WK-04: the season-end verdict card for a club on the manager's rung, or null (none judged, or another rung) */
+    private VisTable seasonVerdictCard() {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        if (club == null || !com.rndmodgames.futtoboru.engine.club.ClubRoles
+                .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(save, club))) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.SeasonVerdict v = SeasonVerdictCard.shown(club, club.getCommittee());
+        return v == null ? null : new SeasonVerdictCard(club, v);
+    }
+
     /** GP-06: "This week" for a club on the manager's rung (by the rung, no era literal, D80); null on any other */
     private VisTable managerWeekCard(HomeDashboard dashboard) {
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
@@ -369,11 +393,19 @@ public class HomeScreenTable extends VisTable {
             return null;
         }
         HomeDashboard.Fixture next = dashboard.getNextFixture();
+        java.util.function.Consumer<GameScreenId> open = screen -> {
+            if (menuManager != null) {
+                menuManager.openMenuEntry(screen);
+            }
+        };
         return new ManagerWeekCard(ManagerWeek.of(save, club, dashboard.getDate().toLocalDate(),
-                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0), screen -> {
-                    if (menuManager != null) {
-                        menuManager.openMenuEntry(screen);
-                    }
+                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0),
+                com.rndmodgames.futtoboru.engine.inbox.WhoRuns.lines(save, club),
+                com.rndmodgames.futtoboru.engine.inbox.WhoRuns.askPending(save), open, line -> {
+                    open.accept(com.rndmodgames.futtoboru.engine.inbox.WhoRuns.takeBack(save, club, line));
+                }, trainer -> {
+                    com.rndmodgames.futtoboru.engine.inbox.WhoRuns.answer(save, club, trainer, dashboard.getDate());
+                    open.accept(GameScreenId.HOME);
                 });
     }
 
@@ -649,7 +681,7 @@ public class HomeScreenTable extends VisTable {
                 line(card, format("dashboard_scorers", result.scorers()), "text.secondary");
             }
             if (result.attendance() > 0) {
-                line(card, format("dashboard_attendance", result.attendance()), "text.secondary");
+                line(card, format("dashboard_attendance", com.rndmodgames.localization.GameFormat.integer(result.attendance())), "text.secondary");
             }
         }
         link(card, "match_history", GameScreenId.MATCH_HISTORY);

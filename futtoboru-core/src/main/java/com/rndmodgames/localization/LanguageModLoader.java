@@ -341,13 +341,86 @@ public class LanguageModLoader {
 	 * @return
 	 */
 	public static String getValue(String key) {
+	    return countryWords(getValueRaw(key));
+	}
+
+	private static final java.util.regex.Pattern TRAINER_WORD =
+	        java.util.regex.Pattern.compile("\\b(?:([Aa])\\s+)?([Tt])rainer(s?)\\b");
+
+	/**
+	 * ARGMD-03: a country's word for the trainer ({@code word_trainer@<country>}, {@code word_trainers@<country>}): the
+	 * English "trainer" of any text reads as the country's own word while a career of that country is on (Argentine
+	 * text says "entrenador"; the head coach of 1965 is the "director t\u00e9cnico", keyed by hand). No key: the text as is.
+	 */
+	public static String countryWords(String value) {
+	    if (value == null || value.indexOf("rainer") < 0) {
+	        return value;
+	    }
+	    java.util.function.Supplier<String> source = countrySource;
+	    String scope = source != null ? source.get() : countryScope;
+	    if (scope == null) {
+	        return value;
+	    }
+	    // the words switch on with the rung, as the "<key>@<country>@manager" keys do: a British-run club of 1891 (the
+	    // secretary rung) keeps its English trainer
+	    java.util.function.Supplier<String> rungs = rungSource;
+	    String rung = rungs != null ? rungs.get() : null;
+	    if (rung == null) {
+	        return value;
+	    }
+	    String one = lookup("word_trainer@" + scope + "@" + rung);
+	    String many = lookup("word_trainers@" + scope + "@" + rung);
+	    if (one == null) {
+	        return value;
+	    }
+	    java.util.regex.Matcher m = TRAINER_WORD.matcher(value);
+	    StringBuilder out = new StringBuilder();
+	    while (m.find()) {
+	        boolean plural = !m.group(3).isEmpty();
+	        String w = plural && many != null ? many : one;
+	        if (m.group(2).equals("T")) {
+	            w = Character.toUpperCase(w.charAt(0)) + w.substring(1);
+	        }
+	        // "a trainer" -> "an entrenador": the article of the new word (a vowel opens it)
+	        String art = m.group(1) == null ? "" : (m.group(1) + (isVowel(w.charAt(0)) ? "n " : " "));
+	        m.appendReplacement(out, java.util.regex.Matcher.quoteReplacement(art + w));
+	    }
+	    m.appendTail(out);
+	    return out.toString();
+	}
+
+	private static boolean isVowel(char c) {
+	    return "aeiouAEIOU".indexOf(c) >= 0;
+	}
+
+	/** FIX-FH-ENG: the keys {@link #getValue} could not find, with how many times, for scripts that read the log's gaps */
+	private static final java.util.Map<String, Integer> MISSING_SEEN = new java.util.concurrent.ConcurrentHashMap<>();
+
+	/** FIX-FH-ENG: the missing keys asked for since the last call (key -> times), then forgotten */
+	public static java.util.Map<String, Integer> drainMissingKeys() {
+	    java.util.Map<String, Integer> out = new java.util.TreeMap<>(MISSING_SEEN);
+	    MISSING_SEEN.clear();
+	    return out;
+	}
+
+	private static String getValueRaw(String key) {
 	    // GP-15 (D80): a country's own words: "<key>@<country id>" wins over "<key>" while a career of that country is on
 	    java.util.function.Supplier<String> source = countrySource;
 	    String scope = source != null ? source.get() : countryScope;
+	    // REV-ARG67: a country's words for one rung ("<key>@<country>@<rung>") win over the country's plain words, so an
+	    // Argentine technical director is not called a secretary by the country's secretary-era text
+	    java.util.function.Supplier<String> rungFirst = rungSource;
+	    String rungNow = rungFirst != null ? rungFirst.get() : null;
+	    if (scope != null && rungNow != null && key.indexOf('@') < 0) {
+	        String both = key + "@" + scope + "@" + rungNow;
+	        if (hasValue(both)) {
+	            return getValueRaw(both);
+	        }
+	    }
 	    if (scope != null && key.indexOf('@') < 0) {
 	        String scoped = key + "@" + scope;
 	        if (hasValue(scoped)) {
-	            return getValue(scoped);
+	            return getValueRaw(scoped);
 	        }
 	    }
 
@@ -357,7 +430,7 @@ public class LanguageModLoader {
 	    if (rung != null && key.indexOf('@') < 0) {
 	        String scoped = key + "@" + rung;
 	        if (hasValue(scoped)) {
-	            return getValue(scoped);
+	            return getValueRaw(scoped);
 	        }
 	    }
 
@@ -370,6 +443,7 @@ public class LanguageModLoader {
 	    String value = lookup(key);
 	    if (value == null) {
 	        Log.info(Log.DATA_LOADING, "missing bundle key: " + key);
+	        MISSING_SEEN.merge(key, 1, Integer::sum);
 	        return key;
 	    }
 	    return value.replace("???", "");
@@ -432,7 +506,17 @@ public class LanguageModLoader {
 	    for (int i = 0; i < args.length; i++) {
 	        result = result.replace("{" + i + "}", String.valueOf(args[i]));
 	    }
-	    return result;
+	    return args.length == 0 ? result : noDoubleArticle(result);
+	}
+
+	private static final java.util.regex.Pattern DOUBLE_THE = java.util.regex.Pattern.compile("\\b([Tt]he) [Tt]he\\b(?= [A-Za-z])");
+
+	/**
+	 * FIX-POL88 (POL88-02): a pattern that says "the {0}" given a name that already carries its article ("The Football
+	 * Association") would read "the The Football Association"; the second article goes, so no call site has to care.
+	 */
+	public static String noDoubleArticle(String text) {
+	    return text == null || text.length() < 7 ? text : DOUBLE_THE.matcher(text).replaceAll("$1");
 	}
 
 	private static Properties fallback;

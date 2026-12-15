@@ -69,6 +69,27 @@ public final class AiOffers {
 
     // ------------------------------------------------------------------------------------------------ the scan
 
+    /** ENG65MC-04: a club holding more than this many weeks of its wage bill is rich enough to bid more often (placeholder, D30) */
+    static final double RICH_WEEKS = 40;
+    /** ENG65MC-04: the most a rich club multiplies its weekly chance of a bid (placeholder, D30) */
+    static final double RICH_MAX = 8;
+    /** FIX-AIBUY: one more times the chance for each this many weeks held over {@link #RICH_WEEKS} (placeholder, D30; was 40, so Everton at 80 weeks over bid only 3x) */
+    static final double RICH_STEP_WEEKS = 20;
+
+    /**
+     * ENG65MC-04 (D31): the weekly chance of a bid grows with the club's means: the flat chance left a rich club's
+     * balance to double in nine months (Burnley 75k to 173k) while a poor club bid as often. One more times the chance
+     * for each {@link #RICH_STEP_WEEKS} weeks of the wage bill held over the first, to {@link #RICH_MAX}. 1 for any other club.
+     */
+    public static double richFactor(Club club) {
+        java.math.BigDecimal bill = ContractTerms.wageBill(club, false);
+        if (bill == null || bill.signum() <= 0) {
+            return 1.0;
+        }
+        double weeks = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue() / bill.doubleValue();
+        return weeks <= RICH_WEEKS ? 1.0 : Math.min(RICH_MAX, 1 + (weeks - RICH_WEEKS) / RICH_STEP_WEEKS);
+    }
+
     /** Mondays: each AI club, by its own draw, may bid for one man it needs. */
     static void weekly(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
@@ -78,9 +99,10 @@ public final class AiOffers {
                 continue;
             }
             RandomSource rng = root.fork("recruit:offer:" + CandidateSources.clubKey(rival) + ":" + day);
-            if (rng.nextDouble() >= OFFER_A_WEEK * TransferBudget.bidRate(game, rival, DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)) { // GP-09b: the manager's trait
+            if (rng.nextDouble() >= OFFER_A_WEEK * richFactor(rival) * TransferBudget.bidRate(game, rival, DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)) { // GP-09b: the manager's trait
                 continue;
             }
+            AiBidTally.hit("0 bid rolled");
             bid(game, rival, now, rng, root);
         }
     }
@@ -95,16 +117,23 @@ public final class AiOffers {
         LocalDate day = now.toLocalDate();
         if (rival == null || rival.getId() == null || !TransferFees.retainAndTransfer(game, rival, day)
                 || TransferWindow.closed(game, rival, day)) {
+            AiBidTally.hit("1 window closed");
             return null; // ARGD-07: no bid while its window is closed
         }
         ClubJudges judges = ClubJudges.of(game, rival, root);
         List<Target> targets = targets(game, rival, judges, day);
         if (targets.isEmpty()) {
+            AiBidTally.hit("2 no target");
             return null;
         }
         rank(rival, targets, day);
         Target t = targets.get(rng.nextInt(Math.min(Poaching.LOOKS_AT, targets.size())));
-        return offer(game, rival, t, now, root);
+        AiBidTally.hit("3 target chosen");
+        Approach made = offer(game, rival, t, now, root);
+        if (made != null) {
+            AiBidTally.hit("9 COMPLETED/OPEN");
+        }
+        return made;
     }
 
     /** an AI manager of this trait looks younger (GAPS-1; the trait's name is data in {@link BoardTraits#MANAGER}) */
@@ -158,15 +187,29 @@ public final class AiOffers {
             }
             for (Player p : own.getPlayers()) {
                 if (!buyable(game, rival, own, p, day)) {
+                    AiBidTally.hit("t0 man not buyable");
                     continue;
                 }
                 // the player's man: only his own "will not sell" stops a bid; an AI club's: its asking price's answer
-                if (mine ? AskingPrice.heldOn(own, p, day)
-                        : !Poaching.canLose(own, p) || !AskingPrice.aiMayBuy(game, rival, own, p, day)) {
+                if (mine) {
+                    if (AskingPrice.heldOn(own, p, day)) {
+                        AiBidTally.hit("t1 held not for sale");
+                        continue;
+                    }
+                } else if (!Poaching.canLose(own, p)) {
+                    AiBidTally.hit("t2 seller cannot lose (squad shape)");
+                    continue;
+                } else if (!AskingPrice.aiMayBuy(game, rival, own, p, day)) {
+                    // ENG65C-01: which half of the gate stopped it (a rich buyer must never fail on its balance)
+                    AiBidTally.hit(AiBidTally.on() && !AskingPrice.of(game, own, p, day).willSell()
+                            ? "t3a not for sale (key man / recent signing)" : "t3b buyer balance < ask");
                     continue;
                 }
                 double ability = judges.ability(p);
                 Need need = need(rival, judges, p, ability, day); // POS-c: by place in a modern era
+                if (need == null) {
+                    AiBidTally.hit("t4 no need (has better)");
+                }
                 if (need != null) {
                     out.add(new Target(p, own, need, p.getPosition(), ability));
                 }
@@ -221,23 +264,34 @@ public final class AiOffers {
         AskingPrice.Ask ask = AskingPrice.of(game, own, p, day);
         PlayerContract c = own.getContractForPlayer(p.getId());
         if (ask.pence() == null || c == null || TransferWindow.closed(game, own, day)) {
+            AiBidTally.hit("o0 no ask / seller window");
             return null; // ARGD-07: nor from a club whose window is closed
         }
         int wage = ContractBand.shillings(c.getWeeklyWage());
         int offered = TransferMoney.shillings(own, rival, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));
         if (!Poaching.canPay(game, rival, offered, day)) {
+            AiBidTally.hit("o1 canPay (wage cap / affords / committee)");
             return null;
         }
         boolean mine = Shortlists.isHuman(game, own);
         Integer fee = mine ? Integer.valueOf(OpenBid.aiOpening(ask.pence(), rival, p, day, root))
                 : OpenBid.aiFee(game, rival, own, p, day, root);
-        if (fee == null || fee <= 0 || TransferFees.overCap(rival, own, fee, day)
-                || !TransferFees.affords(rival, offered * 12, fee)) {
+        if (fee == null || fee <= 0) {
+            AiBidTally.hit("o2 seller refuses haggle");
+            return null;
+        }
+        if (TransferFees.overCap(rival, own, fee, day)) {
+            AiBidTally.hit("o3 over fee cap");
+            return null;
+        }
+        if (!TransferFees.affords(rival, offered * 12, fee)) {
+            AiBidTally.hit("o4 affords(fee + season wage)");
             return null;
         }
         if (TransferBudget.verdict(game, rival, Shortlists.pounds(fee), // GP-09b: an AI chairman holds his purse too
                 DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)
                 == TransferBudget.Verdict.REFUSE) {
+            AiBidTally.hit("o5 TransferBudget refuses");
             return null;
         }
         String whyMarked = whyMarked(rival, own, p, t.need(), t.place(), fee, day);
@@ -246,14 +300,21 @@ public final class AiOffers {
             // D31: between AI clubs the haggle already ran (aiFee): the fee is agreed and he moves
             // SIGN-FIX decision 7 (D31): his agreedWage is what he agrees to by the terms logic the player's offers meet
             Integer agreedWage = aiTerms(game, rival, p, day, now, root);
-            if (agreedWage == null || !Poaching.canPay(game, rival, Math.max(1, agreedWage / 12), day)
+            if (agreedWage == null) {
+                AiBidTally.hit("o6 player refuses terms");
+                return null;
+            }
+            if (!Poaching.canPay(game, rival, Math.max(1, agreedWage / 12), day)
                     || !TransferFees.affords(rival, agreedWage, fee)) {
+                AiBidTally.hit("o7 agreed wage canPay/affords");
                 return null;
             }
             Approach a = Poaching.make(game, rival, own, p, agreedWage, now, fee);
             a.setOffer(true);
             a.setWhy(why);
             OpenBid.register(game, a, rival, own, p, now);
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(rival, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.BID);
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(rival, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.DEAL);
             return a;
         }
         Approach a = new Approach(rival.getId(), own.getId(), p.getId(), offered * 12, now,
@@ -270,6 +331,7 @@ public final class AiOffers {
                         + LanguageModLoader.format(KEY + "answer_by", GameFormat.mediumDate(a.getDue().toLocalDate())),
                 p, rival);
         a.setLetter(m.getId());
+        com.rndmodgames.futtoboru.engine.report.AiLedger.hit(rival, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.BID);
         return a;
     }
 

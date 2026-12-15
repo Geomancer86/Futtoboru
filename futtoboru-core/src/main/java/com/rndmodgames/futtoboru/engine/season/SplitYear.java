@@ -11,6 +11,7 @@ import java.util.Map;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.CupSection;
@@ -38,6 +39,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker;
 import com.rndmodgames.futtoboru.engine.career.Honours;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -117,13 +119,32 @@ public final class SplitYear {
     static final String INTERZONAL = "MZI";
     static final String SEMI = "MSF";
     static final String FINAL = "MF";
-    static final String NAC = "NAC";
+    public static final String NAC = "NAC";
 
     static final int[] POINTS = { 2, 1, 0 };
     static final List<TieBreaker> ORDER = List.of(TieBreaker.POINTS, TieBreaker.GOAL_AVERAGE, TieBreaker.GOALS_SCORED,
             TieBreaker.LOTS);
 
     private SplitYear() {
+    }
+
+    /**
+     * NAC67-02 (D31, D80): true while the league's season being played is a split year's first tournament (its zones):
+     * the split's own step ({@link #daily}) keeps its table and names its champion after the knock-out stages the data
+     * lists (semi-finals, the final), so the ordinary league completion (a "champion" from a zone table, its prize and
+     * a vote) never runs for it.
+     */
+    public static boolean ownsCompletion(SaveGame game, League league) {
+        if (league == null || league.getDataId() == null) {
+            return false;
+        }
+        CompetitionEdition e = LeagueSections.playing(league, game != null ? game.getGameDate() : null);
+        if (e == null || e.getStartDate() == null) {
+            return false;
+        }
+        int year = e.getStartDate().getYear();
+        return splits(league, year) && !e.getSections().isEmpty()
+                && e.getSections().size() == zones(game, league.getDataId(), year);
     }
 
     /** @return true when the league's season of {@code year} is played as the Metropolitano and the Nacional */
@@ -144,16 +165,10 @@ public final class SplitYear {
             return made;
         }
         List<Long> seeded = seededOrder(primera);
-        List<List<Long>> zones = new ArrayList<>();
         int zoneCount = zones(game, primera.getDataId(), year);
-        for (int z = 0; z < zoneCount; z++) {
-            zones.add(new ArrayList<>());
-        }
-        for (int i = 0; i < seeded.size(); i++) { // the snake: 1 A, 2 B, 3 B, 4 A, 5 A...
-            int round = i / zoneCount;
-            int at = i % zoneCount;
-            zones.get(round % 2 == 0 ? at : zoneCount - 1 - at).add(seeded.get(i));
-        }
+        // PACK-ARG68 (D85, D80): the year's zones stage lists its printed zones (members): each club in its printed
+        // zone, a club the game's own moves brought up to the smaller zone; no members: the snake by the table before
+        List<List<Long>> zones = zonesOf(game, split.first(year, ForeignLeagues.Split.ZONES), seeded, zoneCount);
         List<CupSection> sections = new ArrayList<>();
         LocalDate opening = split.firstOpening(year);
         LocalDate last = opening;
@@ -349,11 +364,24 @@ public final class SplitYear {
             List<Long> a = top(metro.getSections().get(0), qualify);
             List<Long> b = top(metro.getSections().get(1), qualify);
             List<Match> made = new ArrayList<>();
+            ForeignLeagues.Split.Stage semiStage = split.first(year, ForeignLeagues.Split.SEMI_FINALS);
             LocalDate day = lastZoneDay.plusDays(3);
-            made.add(match(game, a.get(0), b.get(1), day, metroId, metro.getId(), SEMI + "1"));
-            made.add(match(game, b.get(0), a.get(1), day, metroId, metro.getId(), SEMI + "2"));
+            made.add(match(game, a.get(0), b.get(1), printedDay(semiStage, 0, year, lastZoneDay, day), metroId, metro.getId(), SEMI + "1"));
+            made.add(match(game, b.get(0), a.get(1), printedDay(semiStage, 1, year, lastZoneDay, day), metroId, metro.getId(), SEMI + "2"));
+            for (int i = 0; i < made.size(); i++) { // PACK-ARG67Z: a printed ground is the tie's neutral ground
+                String ground = semiStage.groundOf(i);
+                if (ground != null) {
+                    made.get(i).setVenue(neutralGround(game, merged, made.get(i).getHomeClubId(),
+                            made.get(i).getAwayClubId(), ground));
+                }
+            }
             schedule(game, made);
             return;
+        }
+        String semiTie = tieOf(split.first(year, ForeignLeagues.Split.SEMI_FINALS));
+        String finalTie = tieOf(split.first(year, ForeignLeagues.Split.FINAL));
+        for (Match sm : semis) { // PACK-ARG67Z: a level semi-final is played on as its stage's tie rule says
+            settle(game, sm, semiTie, random);
         }
         if (hasSemis && !allPlayed(semis)) {
             return;
@@ -363,39 +391,53 @@ public final class SplitYear {
             Long w2;
             LocalDate when;
             if (hasSemis) {
-                w1 = winner(semis.get(0), merged);
-                w2 = winner(semis.get(1), merged);
+                w1 = knockOutWinner(semis.get(0), merged, semiTie);
+                w2 = knockOutWinner(semis.get(1), merged, semiTie);
                 when = lastZoneDay.plusDays(7);
             } else { // no semi-finals: the zones' winners meet
                 w1 = top(metro.getSections().get(0), 1).get(0);
                 w2 = top(metro.getSections().get(1), 1).get(0);
                 when = lastZoneDay.plusDays(3);
             }
-            Match f = match(game, w1, w2, when, metroId, metro.getId(), FINAL);
-            f.setVenue(neutralGround(game, merged, w1, w2, split.finalGroundClub()));
+            ForeignLeagues.Split.Stage finalStage = split.first(year, ForeignLeagues.Split.FINAL);
+            LocalDate lastSemi = semis.isEmpty() ? lastZoneDay : lastDay(semis);
+            Match f = match(game, w1, w2, printedDay(finalStage, 0, year, lastSemi, when), metroId, metro.getId(), FINAL);
+            String finalGround = finalStage != null && finalStage.groundOf(0) != null ? finalStage.groundOf(0)
+                    : split.finalGroundClub();
+            f.setVenue(neutralGround(game, merged, w1, w2, finalGround));
             schedule(game, List.of(f));
             return;
         }
         if (hasFinal && !Boolean.TRUE.equals(fin.getIsPlayed())) {
             return;
         }
+        if (hasFinal && metro.getChampionsId() == null) {
+            settle(game, fin, finalTie, random);
+        }
         if (metro.getChampionsId() == null) {
-            Long champion = hasFinal ? winner(fin, merged) : merged.get(0).getClubId();
+            Long champion = hasFinal ? knockOutWinner(fin, merged, finalTie) : merged.get(0).getClubId();
             Long runnerUp = !hasFinal ? merged.get(1).getClubId()
                     : champion.equals(fin.getHomeClubId()) ? fin.getAwayClubId() : fin.getHomeClubId();
             metro.setChampionsId(champion);
             metro.setRunnersUpId(runnerUp);
             List<Long> first = new ArrayList<>(List.of(champion, runnerUp));
             for (Match s : semis) {
-                Long loser = winner(s, merged).equals(s.getHomeClubId()) ? s.getAwayClubId() : s.getHomeClubId();
+                Long loser = knockOutWinner(s, merged, semiTie).equals(s.getHomeClubId()) ? s.getAwayClubId() : s.getHomeClubId();
                 first.add(loser);
             }
             metro.setFinalStandings(reorder(merged, first));
             resetRows(game, primera);
             Honours.titleWon(game, game.getClubById(champion));
+            // NAC67-02: the league's prize goes to the final's winner and loser, once the final is played
+            DatabaseLoader db = DatabaseLoader.getInstance();
+            Leagues.Prizes prizes = Leagues.prizesOf(db != null ? db.getGameData() : null,
+                    Leagues.declaredIdOf(game, primera),
+                    com.rndmodgames.futtoboru.engine.AuthorityManager.LEAGUE_CHAMPION_PRIZE,
+                    com.rndmodgames.futtoboru.engine.AuthorityManager.LEAGUE_RUNNER_UP_PRIZE);
+            com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(game.getClubById(champion), prizes.champion());
+            com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(game.getClubById(runnerUp), prizes.runnerUp());
             letter(game, messages, LanguageModLoader.format("split_metro_champion_title", year, name(game, champion)),
-                    LanguageModLoader.format("split_metro_champion_text", year, name(game, champion),
-                            name(game, runnerUp), hasFinal ? fin.getHomeGoals() + "-" + fin.getAwayGoals() : "-"));
+                    metroText(game, year, champion, runnerUp, hasFinal ? fin : null));
         }
         CompetitionEdition nacional = nacionalOf(game, primera.getDataId(), year);
         List<Long> petit = List.of();
@@ -415,7 +457,7 @@ public final class SplitYear {
         if (nacional == null) {
             // ARG67-05a: the Nacional waits for the Torneo Regional's groups; ARG67-23: and a league's mini-tournament
             if (regionalPlayed && !miniPending(game, nacionalRule(split.second(), year), year)) {
-                openNacional(game, primera.getDataId(), metro, year, petit);
+                openNacional(game, primera.getDataId(), metro, year, petit, messages);
             }
             return;
         }
@@ -451,12 +493,150 @@ public final class SplitYear {
         nacional.setFinalStandings(rows);
         nacional.setChampionsId(rows.get(0).getClubId());
         nacional.setRunnersUpId(rows.size() > 1 ? rows.get(1).getClubId() : null);
+        nacionalDecided(game, primera, split.second(), year, rows, messages);
+    }
+
+    /**
+     * NAC67-32: the Metropolitano champion letter. A final that ended level says so and names who went through and by
+     * what (the better place in the zone table, {@link #winner}); only a decided final says "beat".
+     */
+    public static String metroText(SaveGame game, int year, Long champion, Long runnerUp, Match fin) {
+        if (fin != null && n(fin.getHomeGoals()) == n(fin.getAwayGoals())) {
+            return LanguageModLoader.format("split_metro_champion_drawn", year, name(game, champion),
+                    name(game, runnerUp), fin.getHomeGoals() + "-" + fin.getAwayGoals());
+        }
+        return LanguageModLoader.format("split_metro_champion_text", year, name(game, champion), name(game, runnerUp),
+                fin != null ? fin.getHomeGoals() + "-" + fin.getAwayGoals() : "-");
+    }
+
+    /**
+     * NAC67-23 (D31): the Nacional is decided ({@code rows} its final table, champion first): the Primera's rows go
+     * back to zero, the title is counted, the champion and the runner-up get the league's prizes (the Nacional's own
+     * when its record has them), and the letter names the champion, its points, the runner-up, the prize and the
+     * continental places of next year the data gives the Nacional's champion and runner-up ({@code qualification.json}).
+     */
+    static void nacionalDecided(SaveGame game, League primera, String nacionalId, int year,
+            List<LeagueStandingRow> rows, MessageManager messages) {
+        Long champion = rows.get(0).getClubId();
+        Long runnerUp = rows.size() > 1 ? rows.get(1).getClubId() : null;
         resetRows(game, primera);
-        Honours.titleWon(game, game.getClubById(nacional.getChampionsId()));
-        letter(game, messages, LanguageModLoader.format("split_nacional_champion_title", year,
-                name(game, nacional.getChampionsId())),
-                LanguageModLoader.format("split_nacional_champion_text", year, name(game, nacional.getChampionsId()),
-                        rows.get(0).getPoints(), rows.size() > 1 ? name(game, rows.get(1).getClubId()) : "-"));
+        Honours.titleWon(game, game.getClubById(champion));
+        Leagues.Prizes prizes = nacionalPrizes(game, primera, nacionalId);
+        com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(game.getClubById(champion), prizes.champion());
+        if (runnerUp != null) {
+            com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(game.getClubById(runnerUp), prizes.runnerUp());
+        }
+        letter(game, messages, LanguageModLoader.format("split_nacional_champion_title", year, name(game, champion)),
+                nacionalText(game, nacionalId, year, rows, prizes));
+        // NAC67-29: the player's own place, the board's verdict and next season's road
+        com.rndmodgames.futtoboru.engine.committee.RouteGoals.stageEnded(game, nacionalId, year, rows,
+                game.getGameDate() != null ? game.getGameDate() : LocalDate.of(year, 12, 31).atStartOfDay(), // SEASON-WINDOW-OK: a calendar year, not a season
+                messages, club -> nextRoad(game, nacionalId, year, rows, club));
+    }
+
+    /**
+     * NAC67-29: the road the data gives a club's final place into next year ({@code qualification.json} rules of
+     * {@code year + 1} with a place edge on the stage that holds this place): "Your 4th place takes the club to the
+     * Copa of 1968."; null when no rule names it.
+     */
+    static String nextRoad(SaveGame game, String stageId, int year, List<LeagueStandingRow> rows, Club club) {
+        int place = 0;
+        for (LeagueStandingRow r : rows) {
+            if (r.getClubId().equals(club.getId())) {
+                place = r.getPosition() != null ? r.getPosition() : rows.indexOf(r) + 1;
+            }
+        }
+        for (Qualification.Rule r : Qualification.rulesAt(year + 1)) {
+            for (Qualification.Edge e : r.edges()) {
+                if (e != null && stageId.equals(e.competition()) && Qualification.LEAGUE_PLACE.equals(e.source())
+                        && e.places() != null && e.places().contains(place)) {
+                    return LanguageModLoader.format("split_stage_next_road", place, targetName(game, r.to(), year + 1),
+                            year + 1);
+                }
+            }
+        }
+        return null;
+    }
+
+    /** NAC67-23: the Nacional's prizes: its own record's, else its league's (the Metropolitano's), else the default */
+    static Leagues.Prizes nacionalPrizes(SaveGame game, League primera, String nacionalId) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        Leagues.Prizes league = Leagues.prizesOf(data, Leagues.declaredIdOf(game, primera),
+                com.rndmodgames.futtoboru.engine.AuthorityManager.LEAGUE_CHAMPION_PRIZE,
+                com.rndmodgames.futtoboru.engine.AuthorityManager.LEAGUE_RUNNER_UP_PRIZE);
+        return data != null && data.get(GameData.COMPETITION, nacionalId) != null
+                ? Leagues.prizesOf(data, nacionalId, league.champion(), league.runnerUp()) : league;
+    }
+
+    /** NAC67-23: the Nacional champion letter's text */
+    static String nacionalText(SaveGame game, String nacionalId, int year, List<LeagueStandingRow> rows,
+            Leagues.Prizes prizes) {
+        Long champion = rows.get(0).getClubId();
+        Long runnerUp = rows.size() > 1 ? rows.get(1).getClubId() : null;
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("split_nacional_champion_text", year,
+                name(game, champion), rows.get(0).getPoints(), runnerUp != null ? name(game, runnerUp) : "-"));
+        text.append(' ').append(LanguageModLoader.format("split_nacional_prize", name(game, champion),
+                com.rndmodgames.futtoboru.engine.finances.Money.format(prizes.champion())));
+        if (runnerUp != null && prizes.runnerUp() != null && prizes.runnerUp().signum() > 0) {
+            text.append(' ').append(LanguageModLoader.format("split_nacional_prize_runner_up", name(game, runnerUp),
+                    com.rndmodgames.futtoboru.engine.finances.Money.format(prizes.runnerUp())));
+        }
+        for (String place : places(game, nacionalId, year, champion, runnerUp)) {
+            text.append(' ').append(place);
+        }
+        return text.toString();
+    }
+
+    /**
+     * NAC67-23: the places of next year's competitions ({@code qualification.json} rules of {@code year + 1}) whose
+     * edges name the Nacional's champion or runner-up: "The Copa Libertadores 1968 takes Independiente (champions)
+     * and Estudiantes (runners-up)."; none when no rule names them.
+     */
+    static List<String> places(SaveGame game, String nacionalId, int year, Long champion, Long runnerUp) {
+        List<String> out = new ArrayList<>();
+        for (Qualification.Rule r : Qualification.rulesAt(year + 1)) {
+            List<String> who = new ArrayList<>();
+            for (Qualification.Edge e : r.edges()) {
+                if (e == null || !nacionalId.equals(e.competition())) {
+                    continue;
+                }
+                if (Qualification.CHAMPION.equals(e.source())) {
+                    who.add(LanguageModLoader.format("split_nacional_place_champion", name(game, champion)));
+                } else if (Qualification.RUNNER_UP.equals(e.source()) && runnerUp != null) {
+                    who.add(LanguageModLoader.format("split_nacional_place_runner_up", name(game, runnerUp)));
+                }
+            }
+            if (!who.isEmpty()) {
+                out.add(LanguageModLoader.format("split_nacional_places", targetName(game, r.to(), year + 1),
+                        year + 1, joinWho(who, LanguageModLoader.getValue("split_nacional_places_and"))));
+            }
+        }
+        return out;
+    }
+
+    /** NAC67-28: "a (champions) and b (runners-up)": a .properties value loses its leading space, so it is put back */
+    static String joinWho(List<String> who, String and) {
+        return String.join(" " + (and == null ? "and" : and.trim()) + " ", who);
+    }
+
+    /** the name of a qualification target: the game's cup, else the continental record's of the year, else the data's */
+    private static String targetName(SaveGame game, String dataId, int year) {
+        for (Competition c : game.getAllCups() != null ? game.getAllCups() : List.<Competition>of()) {
+            if (c != null && dataId.equals(c.getDataId()) && c.getName() != null) {
+                return c.getName();
+            }
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        com.rndmodgames.futtoboru.system.data.ContinentalCompetitions.Competition cont = data != null
+                && data.continental() != null ? data.continental().get(dataId) : null;
+        if (cont != null) {
+            com.rndmodgames.futtoboru.system.data.ContinentalCompetitions.Competition at = cont.at(String.valueOf(year));
+            return at != null && at.name() != null ? at.name() : cont.name();
+        }
+        String name = competitionName(game, dataId);
+        return name != null ? name : dataId;
     }
 
     /**
@@ -555,6 +735,12 @@ public final class SplitYear {
         } catch (NumberFormatException e) {
             return none;
         }
+    }
+
+    /** ARG68-01: true once the Regional's groups of {@code year} are drawn (its edition holds sections) */
+    public static boolean groupsDrawn(SaveGame game, String regional, int year) {
+        CompetitionEdition e = regionalOf(game, regional, year);
+        return e != null && e.getSections() != null && !e.getSections().isEmpty();
     }
 
     /** @return the Torneo Regional's edition of {@code year}, or null */
@@ -1135,7 +1321,7 @@ public final class SplitYear {
     }
 
     private static void openNacional(SaveGame game, String league, CompetitionEdition metro, int year,
-            List<Long> petit) {
+            List<Long> petit, MessageManager messages) {
         Competition record = competition(game, nacionalId(league, year));
         ForeignLeagues.Split split = ForeignLeagues.split(league, year);
         if (record == null || split == null) {
@@ -1161,6 +1347,7 @@ public final class SplitYear {
         LocalDate opening = split.secondOpening(year);
         if (split.secondZones(year) >= 1 && clubs.size() >= 4) { // ARG67-14: zones, then the knock-out
             openZonedNacional(game, record, ed, split, clubs, year);
+            stageOpened(game, record, ed, clubs, year, split.secondZones(year), messages);
             return;
         }
         CupSection all = new CupSection(1, clubs, 1, 1);
@@ -1184,6 +1371,45 @@ public final class SplitYear {
         schedule(game, made);
         Log.info(Log.ENGINE_AUTHORITY, "SplitYear", ed.getName() + ": " + clubs.size() + " clubs, "
                 + made.size() + " matches from " + opening);
+        stageOpened(game, record, ed, clubs, year, 0, messages);
+    }
+
+    /**
+     * NAC67-26 (D31): a split-year stage has opened. Its clubs' route objectives for it are met and the board sets
+     * its stage aim ({@link com.rndmodgames.futtoboru.engine.committee.RouteGoals#stageOpened}); the player's club, when
+     * one of them, gets the opening letter: the format, the number of clubs, the dates and its first fixture.
+     */
+    static void stageOpened(SaveGame game, Competition record, CompetitionEdition ed, List<Long> clubs, int year,
+            int zones, MessageManager messages) {
+        java.time.LocalDateTime now = game.getGameDate() != null ? game.getGameDate()
+                : LocalDate.of(year, 1, 1).atStartOfDay(); // SEASON-WINDOW-OK: a calendar year, not a season
+        com.rndmodgames.futtoboru.engine.committee.RouteGoals.stageOpened(game, record.getDataId(), year, clubs, now);
+        Club mine = game.getCurrentClub();
+        if (messages == null || mine == null || !clubs.contains(mine.getId())) {
+            return;
+        }
+        Match first = null;
+        for (Match m : mine.getScheduledMatches() != null ? mine.getScheduledMatches() : List.<Match>of()) {
+            if (ed.getId().equals(m.getCompetitionEditionId()) && m.getMatchDateTime() != null
+                    && (first == null || m.getMatchDateTime().isBefore(first.getMatchDateTime()))) {
+                first = m;
+            }
+        }
+        String format = zones >= 1 ? LanguageModLoader.format("split_stage_format_zones", zones)
+                : LanguageModLoader.getValue("split_stage_format_robin");
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("split_stage_opens_text", record.getName(), year,
+                clubs.size(), format, GameFormat.mediumDate(ed.getStartDate().toLocalDate()),
+                GameFormat.mediumDate(ed.getEndDate().toLocalDate())));
+        if (first != null) {
+            text.append(' ').append(LanguageModLoader.format("split_stage_first_match", name(game, first.getHomeClubId()),
+                    name(game, first.getAwayClubId()), GameFormat.mediumDate(first.getMatchDateTime().toLocalDate())));
+        }
+        ClubCommittee c = mine.getCommittee();
+        if (c != null && c.getStageAim() != null) {
+            text.append(' ').append(LanguageModLoader.format("split_stage_aim", c.getStageAim().place, clubs.size()));
+        }
+        letter(game, messages, MSG_SPLIT_STAGE, LanguageModLoader.format("split_stage_opens_title", record.getName(), year),
+                text.toString());
     }
 
     /**
@@ -1300,6 +1526,20 @@ public final class SplitYear {
         return out;
     }
 
+    /**
+     * PACK-ARG67Z: the printed day ({@code MM-dd}) of the {@code i}-th tie of a knock-out stage in {@code year}, when it
+     * falls after {@code after} (the career's own zone days may run later than the sourced ones); else {@code fallback}
+     */
+    private static LocalDate printedDay(ForeignLeagues.Split.Stage st, int i, int year, LocalDate after,
+            LocalDate fallback) {
+        String d = st != null ? st.dayOf(i) : null;
+        if (d == null) {
+            return fallback;
+        }
+        LocalDate day = LocalDate.of(year, Integer.parseInt(d.substring(0, 2)), Integer.parseInt(d.substring(3, 5)));
+        return day.isAfter(after) ? day : fallback;
+    }
+
     /** ARG67-16: the tie rule a knock-out stage prints ({@code table} when none) */
     private static String tieOf(ForeignLeagues.Split.Stage st) {
         return st != null && st.tie() != null ? st.tie() : ForeignLeagues.Split.TIE_TABLE;
@@ -1365,7 +1605,7 @@ public final class SplitYear {
             }
             if (ForeignLeagues.Split.TIE_EXTRA_TIME.equals(word)) {
                 if (!Boolean.TRUE.equals(m.getExtraTime())) {
-                    CupBracketManager.playExtraTime(m, random);
+                    CupBracketManager.playExtraTime(game, m, random);
                 }
             } else if (ForeignLeagues.Split.TIE_PENALTIES.equals(word)) {
                 PenaltyShootout.record(m, PenaltyShootout.playAfter(game, m, random));
@@ -1508,11 +1748,7 @@ public final class SplitYear {
         nac.setFinalStandings(rows);
         nac.setChampionsId(champion);
         nac.setRunnersUpId(runnerUp);
-        resetRows(game, primera);
-        Honours.titleWon(game, game.getClubById(champion));
-        letter(game, messages, LanguageModLoader.format("split_nacional_champion_title", year, name(game, champion)),
-                LanguageModLoader.format("split_nacional_champion_text", year, name(game, champion),
-                        rows.get(0).getPoints(), name(game, runnerUp)));
+        nacionalDecided(game, primera, split.second(), year, rows, messages);
     }
 
     /** @return the Nacional's edition of {@code year}, or null */
@@ -1538,6 +1774,10 @@ public final class SplitYear {
         if (game == null || league == null || today == null || league.getDataId() == null) {
             return null;
         }
+        StageTables.View stage = StageTables.second(game, league, today); // NAC67-19: decided, until the next opens
+        if (stage != null) {
+            return stage.name();
+        }
         int year = today.getYear();
         ForeignLeagues.Split split = ForeignLeagues.split(league.getDataId(), year);
         if (split == null) {
@@ -1555,6 +1795,38 @@ public final class SplitYear {
             }
         }
         return metropolitanoOf(game, league.getDataId(), year) != null ? competitionName(game, split.first()) : null;
+    }
+
+    /**
+     * NAC67-14: the size of the stage the league is playing on {@code today} when it is the Nacional (its own 16 clubs,
+     * not the division's 22; NAC67-19: until the next edition opens; NAC67-21: a stage league's latest edition, see
+     * {@link StageTables}), else the division's clubs; the Competitions row counts it
+     */
+    public static int playingSize(SaveGame game, League league, LocalDate today) {
+        int all = league != null && league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0;
+        StageTables.View stage = StageTables.of(game, league, today); // NAC67-18/19/21: the stage's own clubs
+        if (stage != null) {
+            return stage.clubs().size();
+        }
+        if (game == null || league == null || today == null || league.getDataId() == null) {
+            return all;
+        }
+        ForeignLeagues.Split split = ForeignLeagues.split(league.getDataId(), today.getYear());
+        if (split == null) {
+            return all;
+        }
+        for (Competition c : game.getAllLeagues() != null ? game.getAllLeagues() : List.<Competition>of()) {
+            if (c == null || !split.second().equals(c.getDataId()) || c.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : c.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == today.getYear()
+                        && !today.isBefore(e.getStartDate().toLocalDate()) && !e.getParticipantClubsIds().isEmpty()) {
+                    return e.getParticipantClubsIds().size();
+                }
+            }
+        }
+        return all;
     }
 
     /** the game's name of a competition, else the database's; never adds a record (read by the screens) */
@@ -1649,6 +1921,48 @@ public final class SplitYear {
                         c.setScheduledMatches(new ArrayList<>());
                     }
                     c.getScheduledMatches().add(m);
+                }
+            }
+        }
+        clearDays(game, made);
+    }
+
+    /** FIX-NAC67-E: why a club's own match was moved for a stage of the split year ({@link Match#getPostponedWhy()}) */
+    public static final String WHY_STAGE = "stage";
+
+    /**
+     * FIX-NAC67-E (D31): a stage match (a Torneo Regional group, the Nacional) dated on a day one of its clubs already
+     * plays another competitive match of another competition (the Liga Cordobesa's Sunday) moves that match to a free
+     * day by the rearranging rule ({@link com.rndmodgames.futtoboru.engine.temporal.Postponements#postponeFor}), so no
+     * club plays twice a day. A continental tie keeps its day (its own calendar re-fixes around it); friendlies are
+     * called off by the clash check.
+     */
+    static void clearDays(SaveGame game, List<Match> made) {
+        LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+        if (today == null) {
+            return;
+        }
+        java.util.Set<Long> stage = new java.util.HashSet<>();
+        for (Match m : made) {
+            stage.add(m.getId());
+        }
+        for (Match m : made) {
+            LocalDate day = m.getMatchDateTime().toLocalDate();
+            for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
+                Club c = game.getClubById(id);
+                for (Match other : c != null && c.getScheduledMatches() != null ? new ArrayList<>(c.getScheduledMatches())
+                        : List.<Match>of()) {
+                    if (other == null || stage.contains(other.getId()) || Boolean.TRUE.equals(other.getIsPlayed())
+                            || other.getMatchDateTime() == null || !day.equals(other.getMatchDateTime().toLocalDate())
+                            || other.getMatchType() == null || other.getMatchType() == Match.FRIENDLY_MATCH
+                            || other.isContinental()
+                            || (other.getCompetitionId() != null && other.getCompetitionId().equals(m.getCompetitionId()))) {
+                        continue;
+                    }
+                    LocalDate to = com.rndmodgames.futtoboru.engine.temporal.Postponements.postponeFor(game, other,
+                            day.isAfter(today) ? day : today, WHY_STAGE); // a later free day, as a match put off
+                    Log.info(Log.ENGINE_SCHEDULING, "SplitYear", "Match " + other.getId() + " of " + c.getName()
+                            + " moved from " + day + " to " + to + ": a stage match that day (" + m.getBracketPath() + ")");
                 }
             }
         }
@@ -1820,12 +2134,16 @@ public final class SplitYear {
     }
 
     private static void letter(SaveGame game, MessageManager messages, String title, String text) {
+        letter(game, messages, MSG_SPLIT_CHAMPION, title, text);
+    }
+
+    private static void letter(SaveGame game, MessageManager messages, String type, String title, String text) {
         if (messages == null) {
             return;
         }
         Message msg = new Message();
         msg.setCategory(MessageCategory.LEAGUE);
-        msg.setMessageType(MSG_SPLIT_CHAMPION);
+        msg.setMessageType(type);
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(title);
         msg.setPlainTextMessage(text);
@@ -1836,4 +2154,6 @@ public final class SplitYear {
 
     /** the letter that names a split year's champion */
     public static final String MSG_SPLIT_CHAMPION = "SPLIT_CHAMPION";
+    /** NAC67-26: the letter that opens a split year's stage for the player's club */
+    public static final String MSG_SPLIT_STAGE = "SPLIT_STAGE";
 }

@@ -281,7 +281,7 @@ public final class Delegate {
                 }
             }
         }
-        return new Brief(body.id(), body.name(), year, meeting, ceremonial, motions, tableable,
+        return new Brief(body.id(), Bodies.nameOf(data, body, meeting), year, meeting, ceremonial, motions, tableable,
                 tabledEvent(game, year));
     }
 

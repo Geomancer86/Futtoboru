@@ -151,6 +151,23 @@ public final class SubstituteWords {
     }
 
     /**
+     * GP-04: the paper's line for each substitute who came on for {@code club} in {@code match}, in order ("Smith came
+     * on for the injured Byrne after 34 minutes"; a tactical change drops "the injured"). Empty when none.
+     */
+    public static List<String> paperLines(SaveGame game, Match match, Club club, Function<String, String> text) {
+        List<String> lines = new ArrayList<>();
+        if (match == null || club == null) {
+            return lines;
+        }
+        for (Substitution s : made(match, club.getId())) {
+            String key = s.getReason() == Substitution.Reason.TACTICAL ? "match_paper_sub_tactical"
+                    : "match_paper_sub_injury";
+            lines.add(fill(text.apply(key), name(club, s.getOnId()), name(club, s.getOffId()), minute(s)));
+        }
+        return lines;
+    }
+
+    /**
      * TAC65-08: one line per manager's substitute order the referee would not allow in the ECS match (its
      * {@code SUB_REFUSED} events), in the order refused; empty for a match without one (every instant result).
      */

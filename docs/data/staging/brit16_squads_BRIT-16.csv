@@ -1,0 +1,58 @@
+club,name,person_id_or_new,born,position,league_apps,league_goals,kind,move,source,confidence,code_lane_action
+aberdeen,Jorgen Ravn,new (jorgen-ravn-1940),1940-06-03,FW striker,13,3,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season squad table (13/3); en.wikipedia Jorgen_Ravn (born 3 June 1940; career table 13 apps 3 goals 1965-66),sourced,add new person (Denmark) and to Aberdeen start squad
+aberdeen,John Ogston,new (john-ogston-1939),1939-01-15,GK,1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season (1/0); en.wikipedia John_Ogston (born 15 Jan 1939 Aberdeen; Aberdeen 1958-66),sourced,add new person and to Aberdeen start squad
+aberdeen,Ernie McGarr,ernie-mcgarr-1944,1944-03-09,GK,0,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season (0 apps; in the squad table),low,person already in staging people; add to Aberdeen squad (squad filler)
+aberdeen,Dave Bennett,dave-bennett-1938,1938-11-21,DF,11,0,in_pack,,en.wikipedia 1965-66_Aberdeen_F.C._season,sourced,none (already in pack squad)
+aberdeen,Dave Smith,dave-smith-1943,1943-11-14,MF left-sided,34,3,in_pack,,en.wikipedia 1965-66_Aberdeen_F.C._season; en.wikipedia Dave_Smith (born 14 Nov 1943),sourced,none (already in pack squad)
+aberdeen,John McCormick,not found (same-man check open),,DF,5,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read before adding
+aberdeen,Hugh Stewart,not found,,DF (not labelled in table),1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Ian Burns,not found,,MF,2,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Leif Mortensen,not found,,MF,1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read (Danish)
+aberdeen,Tony Fraser,not found,,MF,1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Tommy White,not found,,FW,14,4,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Jimmy Smith,not found,,FW,7,1,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read; two Aberdeen Jimmy Smiths exist in the era
+aberdeen,Dave Millar,not found,,FW,6,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Sandy Finnie,not found,,FW,3,2,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,George Scott,not found,,FW,2,1,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read; pack has generated Bertie Scott (not the same man)
+aberdeen,Jimmy Noble,not found,,MF,0,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,0 apps; filler
+aberdeen,Pat Wilson,not found,,MF,0,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,0 apps; filler
+bury,Eddie Colquhoun,eddie-colquhoun-1945,1945-03-29,CB,35,2,missing_start,,national-football-teams.com club 731 1965_1 (35/2),low,person already in staging people; add to Bury squad (one read; second read open)
+bury,Ray Pointer,ray-pointer-1936,1936-10-10,CF striker,19,17,missing_start,"Burnley to Bury 1965 (year only, no day)",national-football-teams.com (19/17); en.wikipedia Ray_Pointer (19 league apps 17 goals),sourced,person already in staging people; add to Bury squad; arrival date unknown so start squad
+bury,Alec Lindsay,alec-lindsay-1948,1948-02-27,LB,17,4,in_pack,,national-football-teams.com,low,none
+bury,Ray Parry,ray-parry-1936,1936-01-19,M,37,6,in_pack,,national-football-teams.com,low,none
+bury,Colin Bell,colin-bell-1946,1946-02-26,AM,30,10,in_pack,,national-football-teams.com,low,none
+portsmouth,Alex Wilson,alex-wilson-1933,1933-10-29,DF full back,37,1,missing_start,,national-football-teams.com club 669 (37/1); en.wikipedia Alex_Wilson_(footballer_born_1933) (born 29 Oct 1933; Portsmouth 1949-67),sourced,person already in staging people; add to Portsmouth squad
+portsmouth,Mick Mills,REJECT,1949-01-04,LB,0,0,reject,,national-football-teams.com lists him at Portsmouth 1965-66 with 0 apps,low,do NOT add: Mills was an Ipswich player from 1965; the site row looks wrong
+carlisle-united,Chris Balderstone,new (chris-balderstone-1940),1940-11-16,MF,spell,,missing_start,,en.wikipedia Chris_Balderstone (infobox: 1965-1975 at Carlisle United),low,add new person and to Carlisle start squad
+carlisle-united,Eric Welsh,new (eric-welsh-1942),1942-05-01,MF/W,spell,,missing_start,,en.wikipedia Eric_Welsh_(footballer) (infobox: 1965-1969 at Carlisle United); 11v11 search snippet lists Welsh in the 1966 (1965-66) squad,sourced,add new person and to Carlisle start squad
+carlisle-united,Ron Simpson,new (ron-simpson-1934),1934-02-25,MF/W,spell,,missing_start,,en.wikipedia Ron_Simpson_(English_footballer) (infobox: 1965-1966 at Carlisle United); 11v11 snippet puts him in the 1965 list (1964-65?): season label conflict,low,add new person and to Carlisle start squad
+carlisle-united,Willie Carlin,new (willie-carlin-1940),1940-10-06,MF,spell,,missing_start,,en.wikipedia Willie_Carlin (infobox: 1964-1967 at Carlisle United),low,add new person and to Carlisle start squad
+carlisle-united,Frank Large,new (frank-large-1940),1940-01-26,FW,spell,,missing_start,,"en.wikipedia Frank_Large (infobox: 1964-1966 at Carlisle United); may have left during 1965-66, date not read",low,add new person and to Carlisle start squad
+carlisle-united,Joe Livingstone,new (joe-livingstone-1942),1942-06-18,FW,spell,,missing_start,,en.wikipedia Joe_Livingstone (infobox: 1962-1966 at Carlisle United),low,add new person and to Carlisle start squad
+carlisle-united,Mike Green,new (mike-green-1946),1946-09-08,DF,spell,,missing_start,,"en.wikipedia Mike_Green_(footballer,_born_1946) (infobox: 1964-1968 at Carlisle United)",low,add new person and to Carlisle start squad
+carlisle-united,Brian Heslop,new (brian-heslop-1947),1947-08-04,DF,spell,,missing_start,,en.wikipedia Brian_Heslop (infobox: 1965-1967 at Carlisle United),low,add new person and to Carlisle start squad
+carlisle-united,Dave Wilson,david-wilson-1944,1944-10-04,FW,spell,,missing_start,,"en.wikipedia Dave_Wilson_(footballer,_born_1944) (infobox: 1965-1967 at Carlisle United); 11v11 search snippet lists Wilson in the 1966 (1965-66) squad",sourced,"add to Carlisle start squad (person already in staging people, born matches)"
+carlisle-united,Stan Harland,stan-harland-1940,1940-06-19,DF,spell,,missing_start,,en.wikipedia Stan_Harland (infobox: 1964-1966 at Carlisle United),low,"add to Carlisle start squad (person already in staging people, born matches)"
+portsmouth,Brian Lewis,new (brian-lewis-1943),1943-01-26,MF,spell,,missing_start,,en.wikipedia Brian_Lewis_(footballer) (infobox: 1963-1967 at Portsmouth),low,add new person and to Portsmouth start squad
+portsmouth,Dennis Edwards,new (dennis-edwards-1937),1937-01-19,FW,spell,,missing_start,,en.wikipedia Dennis_Edwards_(footballer) (infobox: 1965-1968 at Portsmouth); arrival date within 1965 not read,low,add new person and to Portsmouth start squad
+portsmouth,Derek Gamblin,new (derek-gamblin-1943),1943-04-07,DF,spell,,missing_start,,en.wikipedia Derek_Gamblin (infobox: 1965-1966 at Portsmouth),low,add new person and to Portsmouth start squad
+portsmouth,Frank Haydock,new (frank-haydock-1940),1940-11-29,MF,spell,,missing_start,,en.wikipedia Frank_Haydock (infobox: 1965-1969 at Portsmouth); arrival date within 1965 not read,low,add new person and to Portsmouth start squad
+portsmouth,Harry Harris,new (harry-harris-1933),1933-11-02,MF,spell,,missing_start,,en.wikipedia Harry_Harris_(footballer) (infobox: 1958-1971 at Portsmouth),low,add new person and to Portsmouth start squad
+portsmouth,John McClelland,new (john-mcclelland-1935),1935-03-05,WG,spell,,missing_start,,"en.wikipedia John_McClelland_(footballer,_born_1935) (infobox: 1963-1968 at Portsmouth)",low,add new person and to Portsmouth start squad
+portsmouth,John Milkins,new (john-milkins-1944),1944-01-03,GK,spell,,missing_start,,en.wikipedia John_Milkins (infobox: 1961-1974 at Portsmouth),low,add new person and to Portsmouth start squad
+portsmouth,Johnny Gordon,new (johnny-gordon-1931),1931-09-11,FW,spell,,missing_start,,en.wikipedia Johnny_Gordon (infobox: 1961-1967 at Portsmouth),low,add new person and to Portsmouth start squad
+portsmouth,Ray Hiron,new (ray-hiron-1943),1943-07-22,FW,spell,,missing_start,,en.wikipedia Ray_Hiron (infobox: 1964-1975 at Portsmouth),low,add new person and to Portsmouth start squad
+portsmouth,Ron Tindall,new (ron-tindall-1935),1935-09-23,FW,spell,,missing_start,,en.wikipedia Ron_Tindall (infobox: 1964-1969 at Portsmouth),low,add new person and to Portsmouth start squad
+ipswich-town,Gerry Baker,gerry-baker-1938,1938-04-11,FW,38,11,missing_start,,"en.wikipedia Gerry_Baker_(footballer,_born_1938) (infobox: 1963-1967 at Ipswich Town, career 38 apps/11 goals); national-football-teams.com Ipswich 1965/66 table 38/11",sourced,add to Ipswich start squad (person already in staging people)
+ipswich-town,Joe Broadfoot,joe-broadfoot-1940,1940-03-04,DF,spell,,missing_start,,"en.wikipedia List_of_Ipswich_Town_F.C._players (infobox: 1963-1968 at Ipswich Town); list page 1963-1968, 115 career apps",low,add to Ipswich start squad (person already in staging people)
+bury,David Knowles,new (david-knowles-1941),1941-04-11,GK,1,0,missing_start,,"en.wikipedia David_Knowles (infobox: 1964-1966 at Bury, career 1 apps/0 goals)",low,add new person and to Bury start squad
+bury,Jackie Maltby,new (jackie-maltby-1939),1939-07-31,FW,57,8,missing_start,,"en.wikipedia Jackie_Maltby (infobox: 1965-1967 at Bury, career 57 apps/8 goals)",low,add new person and to Bury start squad
+bury,Jim Beardall,new (jim-beardall-1946),1946-10-18,FW,spell,,missing_start,,en.wikipedia Jim_Beardall (infobox: 1964-1967 at Bury),low,add new person and to Bury start squad
+bury,George Kerr,new (george-kerr-1943),1943-01-09,FW,15,2,missing_start,,"en.wikipedia George_Kerr (infobox: 1965-1966 at Bury, career 15 apps/2 goals)",low,add new person and to Bury start squad
+bury,Gordon Atherton,new (gordon-atherton-1934),1934-06-18,DF,7,0,missing_start,,"en.wikipedia Gordon_Atherton (infobox: 1965-1966 at Bury, career 7 apps/0 goals)",low,add new person and to Bury start squad
+bury,Neil Ramsbottom,new (neil-ramsbottom-1946),1946-02-25,GK,spell,,missing_start,,en.wikipedia Neil_Ramsbottom (infobox: 1965-1971 at Bury),low,add new person and to Bury start squad
+bury,Ronnie Bird,new (ronnie-bird-1941),1941-12-27,MF/W,13,3,missing_start,,"en.wikipedia Ronnie_Bird (infobox: 1965-1966 at Bury, career 13 apps/3 goals)",low,add new person and to Bury start squad
+bury,Tommy Henderson,tommy-henderson-1943,1943-07-25,WG,7,1,missing_start,,"en.wikipedia Tommy_Henderson (infobox: 1965-1966 at Bury, career 7 apps/1 goals)",low,add to Bury start squad (person already in staging people)
+bury,Hugh Tinney,hugh-tinney-1944,1944-05-14,DF,spell,,missing_start,,en.wikipedia Hugh_Tinney (infobox: 1961-1966 at Bury),low,add to Bury start squad (person already in staging people)
+bury,Jim Clunie,jim-clunie-1933,1933-09-04,DF,10,0,missing_start,,"en.wikipedia Jim_Clunie (infobox: 1965 at Bury, career 10 apps/0 goals); spell printed as 1965 only, may have left during 1965-66",low,add to Bury start squad (person already in staging people)
+aberdeen,Tom White,new (tom-white-1939),1939-08-12,FW,14,4,missing_start,,"en.wikipedia 1965-66_Aberdeen_F.C._season squad table (14/4); en.wikipedia Tom_White_(footballer,_born_1939) (born 12 Aug 1939; Aberdeen 1965-66 spell 14 apps 4 goals)",sourced,"add new person (Tommy White, ex-Hearts/Bury) and to Aberdeen start squad; closes the born-blank row above"

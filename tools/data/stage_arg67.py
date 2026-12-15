@@ -35,6 +35,13 @@ CHAMPIONS = {  # the 1967 champions of RP-ARG65REG2 (reads in `leagues_1965_72_R
     "liga-del-sur-primera": "Huracan of Ingeniero White (the club notes of the 1966 edition)",
     "liga-saltena-primera": "Juventud Antoniana (the club notes of the 1966 edition)",
 }
+# FIX-NAC67-E (ARG67-25, RB3-ARG-TUC): a regional league whose 1967 note carries its sourced route (kept on a rebuild)
+NOTES = {
+    "federacion-tucumana-primera": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a "
+    "first-division list of 1967); ARG67-25 (D85, RB3-ARG-TUC, es + en Wikipedia agree): champion 1967 San Martín de "
+    "Tucumán; history after this pack (D17, no table printed): 1968 Sportivo Guzmán, 1969 San Martín, 1970 San Martín, "
+    "1971 San Martín, 1972 Atlético Tucumán; 1966 had none.",
+}
 YEAR = "1967"
 MEMBERS = "regional_members_*.csv"  # ARG67-21: printed first-division tables of the regional leagues (RB3-ARG-REG67B ...)
 # ARG67-21: research ids left `-ar-unresolved` that name one printed club of a member list -> the club record's id
@@ -122,8 +129,27 @@ def _csv_ids(staging: Path, pattern: str) -> list:
     return out
 
 
-def edition(eid: str, comp: str, name: str, ids: list, sources: list, notes: str) -> dict:
-    return {"id": eid, "competition": comp, "name": name, "participants": ids, "sources": sources, "notes": notes}
+def edition(eid: str, comp: str, name: str, ids: list, sources: list, notes: str, extra: dict = None) -> dict:
+    out = {"id": eid, "competition": comp, "name": name, "participants": ids, "sources": sources, "notes": notes}
+    out.update(extra or {})
+    return out
+
+
+def b_zones(staging: Path) -> dict:
+    """FIX-NAC67-H: Primera B 1967's two sourced zones (RSSSF arg2-67 via RB3-ARG66B) as the edition's `sections`, and the
+    title play-off between the zone winners (Defensores de Belgrano 2-0 Tigre, 29 July): LeagueSections plays them."""
+    a = _csv_ids(staging, "league_table_1967_argentina-b-group-a_*.csv")
+    z = _csv_ids(staging, "league_table_1967_argentina-b-group-b_*.csv")
+    return {"sections": [
+        {"id": "group-a", "name": "Group A", "clubs": a,
+         "notes": f"FIX-NAC67-H (RB3-ARG66B): the {len(a)} clubs of zone A, in the printed final order (RSSSF arg2-67)."},
+        {"id": "group-b", "name": "Group B", "clubs": z,
+         "notes": f"FIX-NAC67-H: the {len(z)} clubs of zone B, in the printed final order."}],
+        "sectionOutcome": {"champion": "play-off", "confidence": "medium",
+                           "sources": ["https://www.rsssf.org/tablesa/arg2-67.html"],
+                           "notes": "FIX-NAC67-H: the zone winners met in one play-off for the title (Defensores de Belgrano 2-0 Tigre, "
+                                    "29 July 1967, at Platense, RSSSF arg2-67). The game's play-off is at the first zone winner's ground "
+                                    "on its own days (placeholder, D30)."}}
 
 
 def build(staging: Path = STAGING, write: bool = True) -> dict:
@@ -136,18 +162,19 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     b = _csv_ids(staging, "league_table_1967_argentina-b-group-[ab]_*.csv")
     c = _csv_ids(staging, "participants_1967_argentina-c_*.csv")
     d = _csv_ids(staging, "participants_1967_argentina-d_*.csv")
+    zones = b_zones(staging)
     doc["editions"] += [
-        edition("argentine-primera-division-1967", "argentine-primera-division", "1967 Argentine Primera Division (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-division-1967", "argentine-primera-division", "1967 Argentine Primera Division (Asociación del Fútbol Argentino)",
                 metro, [RSSSF, "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"],
                 "ARG67-08 (RB3-ARG67R): the 22 clubs of the 1967 Metropolitano, two zones of 11; the Primera's year is the Metropolitano "
                 "(3 Mar to 6 Aug, Estudiantes 3-0 Racing) and the Nacional (8 Sep to 17 Dec, Independiente)."),
-        edition("argentine-primera-b-1967", "argentine-primera-b", "1967 Argentine Primera B (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-b-1967", "argentine-primera-b", "1967 Argentine Primera B (Asociación del Fútbol Argentino)",
                 b, ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1967_(Argentina)"],
-                "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre."),
-        edition("argentine-primera-c-1967", "argentine-primera-c", "1967 Argentine Primera C (Asociacion del Futbol Argentino)",
+                "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre.", zones),
+        edition("argentine-primera-c-1967", "argentine-primera-c", "1967 Argentine Primera C (Asociación del Fútbol Argentino)",
                 c, ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1967_(Argentina)"],
                 "ARG67-08 (RB3-ARG67CD): the 17 clubs of the participants list; Liniers promoted."),
-        edition("argentine-primera-d-1967", "argentine-primera-d", "1967 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+        edition("argentine-primera-d-1967", "argentine-primera-d", "1967 Argentine Primera D / Primera Aficionados (Asociación del Fútbol Argentino)",
                 d, ["https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1967"],
                 "ARG67-08 (RB3-ARG67CD): the clubs of the participants list; Villa San Carlos is left out (no identity yet: "
                 "`villa-san-carlos-ar-unresolved`)."),
@@ -161,16 +188,18 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         r["id"] = e["id"][:-4] + "1967"
         r["name"] = e["name"].replace("1966", "1967")
         champ = CHAMPIONS.get(comp)
-        r["notes"] = ("ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967)"
-                      + (f"; champion 1967: {champ}." if champ else "; the 1967 champion is not read for this league."))
+        r["notes"] = NOTES.get(comp) or (
+            "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967)"
+            + (f"; champion 1967: {champ}." if champ else "; the 1967 champion is not read for this league."))
         doc["editions"].append(r)
     for r in member_editions(staging, write_clubs=write):  # ARG67-21: a printed full list replaces a names-only edition
         doc["editions"] = [e for e in doc["editions"] if e.get("competition") != r["competition"]] + [r]
     cal =next(copy.deepcopy(x) for x in s66["countryCalendars"] if x["country"] == "argentina")
-    cal["league"]["opens"] = {"onOrAfter": "03-03", "weekday": "friday", "confidence": "unverified", "source": RSSSF,
-                              "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). Weekday is the calendar day of that date, not a printed rule."}
+    cal["league"]["opens"] = {"onOrAfter": "03-03", "weekday": "sunday", "confidence": "unverified", "source": RSSSF,
+                              "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). NAC67-08: the game's first League day is the Metropolitano's first round, the first Sunday on or after the printed day (SplitYear: 5 March 1967), so the New Game card, the welcome letter and the fixtures name one day."}
     cal["league"]["closes"] = {"onOrBefore": "12-17", "weekday": "sunday", "confidence": "unverified", "source": RSSSF,
                                "notes": "The Nacional's last day, 17 December 1967 (RSSSF arg67). Weekday is the calendar day of that date, not a printed rule."}
+    cal["league"]["matchDay"] = "sunday"  # ARG67R-03: the rounds after the sourced Friday opening (placeholder, D30)
     cal["league"]["sources"] = [RSSSF]
     cal["league"]["notes"] = ("Metropolitano 3 Mar to 6 Aug 1967, Nacional 8 Sep to 17 Dec 1967 (RP-ARG67); matches mostly on Sundays. "
                               "The split year's own days are in the competitions' format blocks.")

@@ -164,6 +164,28 @@ public final class NationalHistory {
                 scorers.add(m);
             }
         }
+        // FIX-NATREV-B (NATREV-04): the record keeps every scorer's name, so a man the lists do not hold (a generated
+        // man, a substitute, a club outside the lists) still counts: tally the entries' scorers not already listed
+        java.util.Map<String, int[]> tally = new java.util.TreeMap<>();
+        for (NationalRecord.Entry e : record) {
+            boolean home = country.equals(e.home());
+            if (!home && !country.equals(e.away())) {
+                continue;
+            }
+            java.util.Set<String> inMatch = new java.util.HashSet<>();
+            for (String name : home ? e.homeScorers() : e.awayScorers()) {
+                if (name != null && !name.isBlank() && !name.equals(InternationalPlay.ownGoal()) && !listed(men, name)) {
+                    tally.computeIfAbsent(name, k -> new int[2])[0]++;
+                    inMatch.add(name);
+                }
+            }
+            for (String name : inMatch) {
+                tally.get(name)[1]++;
+            }
+        }
+        for (java.util.Map.Entry<String, int[]> t : tally.entrySet()) {
+            scorers.add(new Man(t.getKey(), t.getValue()[1], t.getValue()[0]));
+        }
         scorers.sort(Comparator.comparingInt(Man::goals).reversed().thenComparing(Man::name));
         List<Honour> honours = new ArrayList<>();
         for (Tournament.Result r : editions) {
@@ -177,6 +199,17 @@ public final class NationalHistory {
         }
         honours.sort(Comparator.comparingInt(Honour::year));
         return new Page(country, results, w, d, l, gf, ga, top(leaders), top(scorers), honours);
+    }
+
+    /** A man of the lists whose full or last name is {@code name}. */
+    private static boolean listed(List<Man> men, String name) {
+        for (Man m : men) {
+            Person person = m.player() == null ? null : m.player().getPerson();
+            if (name.equalsIgnoreCase(m.name()) || (person != null && name.equalsIgnoreCase(person.getLastname()))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static List<Man> top(List<Man> men) {

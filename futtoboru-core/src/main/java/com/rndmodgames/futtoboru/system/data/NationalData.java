@@ -34,7 +34,18 @@ public final class NationalData {
      * (goal, back, half, forward), reputation gain on return by finish (winners, finalists, semi-finalists,
      * quarter-finalists, others), and whether a level final is replayed.
      */
-    public record Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay) {
+    public record Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay,
+            boolean knockoutReplay) {
+
+        /** the rules without a knock-out replay (NATARG-16: a level tie goes to lots unless the data says replay) */
+        public Rules(int noticeDays, int squad, int players, int[] quota, int[] gain, boolean finalReplay) {
+            this(noticeDays, squad, players, quota, gain, finalReplay, false);
+        }
+
+        /** NATARG-16: true when a tie level after extra time at {@code stage} is played again before lots are drawn. */
+        public boolean replays(String stage) {
+            return knockoutReplay || finalReplay && "final".equals(stage);
+        }
 
         public static final Rules DEFAULT = new Rules(7, 22, 11, new int[] { 3, 7, 6, 6 }, new int[] { 8, 6, 4, 3, 2 },
                 false);
@@ -54,7 +65,14 @@ public final class NationalData {
 
     /** NAT-02: a dated slot in which a body may play friendlies or tour; empty {@code months} = {@code dates} apply. */
     public record Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
-            List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation) {
+            List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation,
+            int gapNearDays, int gapFarDays, int freezeDays) {
+
+        /** The window without travel numbers (they take the placeholder defaults of {@code AiWindows}). */
+        public Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
+                List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation) {
+            this(id, body, from, until, kind, months, dates, assembleDays, releaseDays, maxMatches, confederation, 0, 0, 0);
+        }
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -225,7 +243,10 @@ public final class NationalData {
             Window row = new Window(r.str("id"),
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), r.str("kind"), months,
                     r.strs("dates"), r.integer("assembleDays"), r.integer("releaseDays"),
-                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches"), r.str("confederation"));
+                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches"), r.str("confederation"),
+                    r.integer("gapNearDays") == null ? 0 : r.integer("gapNearDays"),
+                    r.integer("gapFarDays") == null ? 0 : r.integer("gapFarDays"),
+                    r.integer("freezeDays") == null ? 0 : r.integer("freezeDays"));
             if (row.body() != null) {
                 out.windows.computeIfAbsent(row.body(), k -> new ArrayList<>()).add(row);
             }
@@ -397,7 +418,7 @@ public final class NationalData {
         return new Rules(r.integer("noticeDays") == null ? d.noticeDays() : r.integer("noticeDays"),
                 r.integer("squad") == null ? d.squad() : r.integer("squad"),
                 r.integer("players") == null ? d.players() : r.integer("players"), ints(r, "quota", d.quota()),
-                ints(r, "gain", d.gain()), r.bool("finalReplay", false));
+                ints(r, "gain", d.gain()), r.bool("finalReplay", false), r.bool("knockoutReplay", false));
     }
 
     private static int[] ints(DataRecord r, String field, int[] fallback) {
@@ -488,6 +509,21 @@ public final class NationalData {
             }
         }
         return false;
+    }
+
+    /**
+     * NATARG-08: the matches a body's own friendly and tour window rows allow in the calendar year of {@code day}
+     * (the sum of their {@code maxMatches}).
+     */
+    public int ownMatchesInYear(String body, LocalDate day) {
+        int n = 0;
+        for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (("friendly".equals(w.kind()) || "tour".equals(w.kind())) && w.from().getYear() <= day.getYear()
+                    && (w.until() == null || w.until().getYear() >= day.getYear())) {
+                n += Math.max(1, w.maxMatches());
+            }
+        }
+        return n;
     }
 
     /** @return the confederation's default windows that cover the day (Q-NAT-9 A, placeholder rows) */

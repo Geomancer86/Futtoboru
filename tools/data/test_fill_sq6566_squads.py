@@ -184,7 +184,7 @@ def test_swapped_filler_gets_the_new_clubs_band(tmp_path, monkeypatch):
     _w(st / "proposed" / "club_strength_1965-66.json", {"clubs": [{"club": "club-x", "percentile_world": 3.0},
                                                                   {"club": "club-y", "percentile_world": 95.0}]})
     low, high = gen_fill.rating_for("sell-fill-1940", "1965-66", 0.03), gen_fill.rating_for("sell-fill-1940", "1965-66", 0.95)
-    assert low["tier"] != high["tier"]
+    assert low["R"] < high["R"]  # FILL-R
     monkeypatch.setattr(fs, "MOVERS", ({"man": "bob-bell-1946", "swap": True, "start": "club-y", "dest": "club-x",
                                         "article": "https://en.wikipedia.org/wiki/Bob_Bell", "note": "joined club-x in 1966."},))
     fs.apply(st)

@@ -6,6 +6,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchIncome;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -30,6 +31,11 @@ public final class GateFacts {
     private GateFacts() {
     }
 
+    /** FIX-TICKER-GATE: true when a levy or a visitors' share comes off the gross gate (else gross = take) */
+    public static boolean hasDeduction(Facts f) {
+        return f.levy().signum() != 0 || f.visitorsShare().signum() != 0 || f.gross().compareTo(f.take()) != 0;
+    }
+
     private static MatchIncome entry(Club club, Match match) {
         if (club == null || match == null || club.getMatchIncomes() == null) {
             return null;
@@ -44,6 +50,14 @@ public final class GateFacts {
 
     /** the facts for {@code observer}'s books ({@code home} is the match's home club); null without a gate */
     public static Facts of(Club observer, Club home, Match match, Stadium ground) {
+        return of(null, observer, home, match, ground, null);
+    }
+
+    /**
+     * FIX-REV88-B (REV88-05): as {@link #of(Club, Club, Match, Stadium)}; while a friendly's guarantee is not yet booked
+     * (the match is on), the visitors' take is the expected one (terms or economy figure), the final one after.
+     */
+    public static Facts of(SaveGame game, Club observer, Club home, Match match, Stadium ground, Club away) {
         if (observer == null || home == null || match == null || match.getMatchRevenue() == null
                 || match.getAttendance() == null) {
             return null;
@@ -55,9 +69,26 @@ public final class GateFacts {
         BigDecimal share = own != null ? own.getVisitorsShare() : BigDecimal.ZERO;
         BigDecimal take = own != null && own.getTicketRevenue() != null ? own.getTicketRevenue()
                 : observer == home ? GateNote.recordedBooks(home, match) : BigDecimal.ZERO;
+        if (game != null && away != null && observer == away && observer != home && match.getGuarantee() == null
+                && match.getMatchDateTime() != null
+                && com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.isFriendly(match)) {
+            share = BookMoney.toBooks(observer, FriendlyGuarantee.expected(game, match, home, away));
+            take = share;
+        }
         double fill = ground != null && ground.getCapacity() != null && ground.getCapacity() > 0
                 ? (double) match.getAttendance() / ground.getCapacity() : -1;
         return new Facts(gross, levy, share, take, fill);
+    }
+
+    /**
+     * FIX-FH-ARG: the bundle key of the line that says why an away club's take is nothing, or null: the visitors got no
+     * share of the gate (the era's data, {@code gate_shares.json}, gives them none) and no friendly guarantee came in
+     */
+    public static String awayNothingWhyKey(Facts facts, boolean home) {
+        if (facts == null || home || facts.take().signum() != 0 || facts.visitorsShare().signum() != 0) {
+            return null;
+        }
+        return "pmg_take_none_why";
     }
 
     /** the fill as "A full house, 97% (5 stars)", empty when the ground's size is unknown */

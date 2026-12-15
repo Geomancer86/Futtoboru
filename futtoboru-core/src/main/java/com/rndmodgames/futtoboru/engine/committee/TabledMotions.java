@@ -92,12 +92,22 @@ public final class TabledMotions {
         }
         switch (kind) {
         case CommitteeMotion.ADMISSION:
-            return c.getAdmissionPercent() >= PressRules.current().getInt(PressRules.ADMISSION_MAX)
-                    ? "motion_admission_top" : null;
+            if (c.getAdmissionPercent() >= PressRules.current().getInt(PressRules.ADMISSION_MAX)) {
+                return "motion_admission_top";
+            }
+            return decidedRecently(c, CommitteeMotion.ADMISSION, ADMISSION_COOLDOWN_MONTHS, now)
+                    ? "tabled_admission_cooldown" : null; // NAC67-37
         case GroundWorks.STAND:
             return GroundWorks.whyNot(club, kind, now);
         case CommitteeMotion.SACK_TRAINER:
-            return TrainerHiring.canDismiss(game, club) ? null : "motion_no_trainer";
+            if (!TrainerHiring.canDismiss(game, club)) {
+                return "motion_no_trainer";
+            }
+            if (sackedRecently(c, now) || TrainerHiring.changedRecently(game, club, now)
+                    || (!TeamSheets.isManaged(club, game) && !TrainerHiring.committeeHasGroundsToSack(game, club, now))) {
+                return "tabled_sack_grace"; // NAC67-33; REV-ARG68-RE: an AI committee needs grounds, a year's turnover guard
+            }
+            return null;
         case CommitteeMotion.FRIENDLY_ABROAD:
             // the month before the close season and its first month (England: April-May)
             LocalDate closeStart = com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.closeSeasonStart(now.getYear());
@@ -118,15 +128,48 @@ public final class TabledMotions {
         }
     }
 
+    /** NAC67-37 (placeholder, D30): months after an admission-price motion was decided (carried or lost) before another is tabled */
+    static final int ADMISSION_COOLDOWN_MONTHS = 6;
+
+    /** NAC67-37: true when a decided motion of {@code kind} (carried or lost) was put within {@code months} of {@code now} */
+    static boolean decidedRecently(ClubCommittee c, String kind, int months, LocalDateTime now) {
+        for (CommitteeMotion m : c.getMotions()) {
+            if (kind.equals(m.getKind()) && m.getPutOn() != null && m.getPutOn().plusMonths(months).isAfter(now)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** NAC67-33 (placeholder, D30): months a carried notice keeps the committee from tabling another, the new man's grace */
+    static final int SACK_GRACE_MONTHS = 8;
+
+    /** NAC67-33: true when a "give the trainer notice" motion carried within {@link #SACK_GRACE_MONTHS} of {@code now} */
+    static boolean sackedRecently(ClubCommittee c, LocalDateTime now) {
+        for (CommitteeMotion m : c.getMotions()) {
+            if (CommitteeMotion.SACK_TRAINER.equals(m.getKind()) && m.isPassed() && m.getPutOn() != null
+                    && m.getPutOn().plusMonths(SACK_GRACE_MONTHS).isAfter(now)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** @return the kinds the committee may table now, in {@link #KINDS} order */
     static List<String> eligible(SaveGame game, Club club, LocalDateTime now) {
         List<String> may = new ArrayList<>();
         for (String kind : KINDS) {
-            if (whyNot(game, club, kind, now) == null) {
+            if (whyNot(game, club, kind, now) == null && !aiOverspends(game, club, kind, now)) {
                 may.add(kind);
             }
         }
         return may;
+    }
+
+    /** ECO-INT: an AI committee puts a ground work only past the same purse guard as its own ground-works day */
+    static boolean aiOverspends(SaveGame game, Club club, String kind, LocalDateTime now) {
+        return GroundWorks.isKind(kind) && !TeamSheets.isManaged(club, game)
+                && !GroundWorks.aiCanAfford(club, kind, now);
     }
 
     /** @return the kind actually voted on: the amended form of a stand is banking */
@@ -270,6 +313,7 @@ public final class TabledMotions {
             return m;
         }
         resolve(game, club, aiStance(club, kind), now, null);
+        com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.LETTER);
         return m;
     }
 
@@ -299,7 +343,7 @@ public final class TabledMotions {
         c.setTabledOpen(null);
         c.addMotion(m);
         if (messages != null && TeamSheets.isManaged(club, game)) {
-            messages.deliverMessage(result(club, m, n, now));
+            messages.deliverMessage(result(game, club, m, n, now));
         }
         return m;
     }
@@ -389,8 +433,9 @@ public final class TabledMotions {
         String what = LanguageModLoader.getValue(kindKey(m.getKind()));
         String text = LanguageModLoader.format("tabled_body", what) + "\n"
                 + LanguageModLoader.getValue(whyKey(m.getKind())) + "\n"
-                + LanguageModLoader.format("tabled_cost", m.getCostPence() > 0
-                        ? GameFormat.money(Shortlists.pounds(m.getCostPence())) : "-")
+                + (m.getCostPence() > 0
+                        ? LanguageModLoader.format("tabled_cost", GameFormat.money(Shortlists.pounds(m.getCostPence())))
+                        : LanguageModLoader.getValue("tabled_cost_none"))
                 + "\n" + LanguageModLoader.getValue(forecast(club, m.getKind())) + "\n"
                 + LanguageModLoader.getValue("tabled_ask");
         Message letter = base(MSG_TABLED, LanguageModLoader.format("tabled_title", what, GameFormat.mediumDate(now.toLocalDate())), text, now);
@@ -399,11 +444,22 @@ public final class TabledMotions {
         return letter;
     }
 
-    private static Message result(Club club, CommitteeMotion m, int[] n, LocalDateTime now) {
+    private static Message result(SaveGame game, Club club, CommitteeMotion m, int[] n, LocalDateTime now) {
         String what = LanguageModLoader.getValue(kindKey(m.getKind()));
-        String text = LanguageModLoader.format(m.isPassed() ? "tabled_result_carried" : "tabled_result_lost", what,
-                GameFormat.integer(n[0]), GameFormat.integer(n[1])) + "\n"
+        boolean voted = n[0] > n[1];
+        String text = LanguageModLoader.format(m.isPassed() ? "tabled_result_carried" : voted ? "tabled_result_voted_undone"
+                : "tabled_result_lost", what, GameFormat.integer(n[0]), GameFormat.integer(n[1])) + "\n"
                 + LanguageModLoader.getValue(stanceKey(m.getStance()));
+        if (!m.isPassed() && voted) { // BIG67-09: the room was for it but it could not be done: say why, not "lost"
+            text += "\n" + LanguageModLoader.getValue(CommitteeMotion.SACK_TRAINER.equals(m.getKind())
+                    ? "tabled_why_undone_sack_trainer" : "tabled_why_undone");
+        } else if (m.isPassed() && CommitteeMotion.SACK_TRAINER.equals(m.getKind()) && !m.isAmended()) {
+            com.rndmodgames.futtoboru.data.jobs.TrainerSearch search = TrainerHiring.searchOf(game, club);
+            if (search != null && search.getNoticeEnds() != null) { // BIG67-09: when the notice takes effect
+                text += "\n" + LanguageModLoader.format("tabled_sack_notice",
+                        GameFormat.mediumDate(search.getNoticeEnds().toLocalDate()));
+            }
+        }
         return base(MSG_RESULT, LanguageModLoader.format("tabled_result_title", what, GameFormat.mediumDate(now.toLocalDate())), text, now);
     }
 

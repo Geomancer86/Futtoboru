@@ -53,7 +53,7 @@ public final class InboxBudget {
     /** Kinds that always reach the tray: the player's own results, the committee's verdicts, the season's close. */
     static final Set<String> ALWAYS_SHOWN = Set.of("MATCH_RESULT", "WELCOME", "SEASON_SUMMARY", "COMMITTEE_WARNING",
             "COMMITTEE_FINAL_WARNING", "COMMITTEE_DISMISSAL", "COMMITTEE_RELIEVED", "COMMITTEE_REVIEW", "COMMITTEE_TESTIMONIAL",
-            "REELECTION_RESULT", "CUP_DRAW_RESULT", "LEAGUE_COMPLETE", "CUP_COMPLETE",
+            "REELECTION_RESULT", "CUP_DRAW_RESULT", "LEAGUE_COMPLETE", "CUP_COMPLETE", "CUP_WON",
             "FAMILY_BIRTH", "FAMILY_CHILD"); // SUCC-05: a child born is never folded into the digest
 
     /** Prefixes of kinds that always reach the tray (pre-season items, debts, job letters). */
@@ -68,6 +68,7 @@ public final class InboxBudget {
         if (game == null || today == null || game.getAllMessages() == null) {
             return;
         }
+        WeekAsks.daily(game, today); // WK-02: at most six asks; the five newer kinds go to Also this week
         quietWeek(game, today);
         applyCap(game, today);
         reservesPushing(game, today);
@@ -116,7 +117,8 @@ public final class InboxBudget {
 
     /** True when the letter counts against the week's cap (an informational letter in the tray or filed by hand). */
     public static boolean isInformational(Message m) {
-        return m != null && !Boolean.TRUE.equals(m.getIsDeleted()) && !isOwnOrPaper(m) && !isProtected(m);
+        return m != null && !Boolean.TRUE.equals(m.getIsDeleted()) && !isOwnOrPaper(m) && !isProtected(m)
+                && !WeekAsks.isAlsoKind(m.getMessageType()); // WK-02: those go to the digest on their own
     }
 
     /**
@@ -153,6 +155,7 @@ public final class InboxBudget {
             folded++;
         }
         if (digest != null) {
+            redate(game, digest);
             LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
             digest.setIsRead(false); // new names on it: it comes back to the top of the tray
         }
@@ -168,6 +171,7 @@ public final class InboxBudget {
         m.setFoldedInto(digest.getId());
         m.setIsFiled(true);
         m.setIsRead(true);
+        redate(game, digest);
         LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
     }
@@ -192,6 +196,16 @@ public final class InboxBudget {
         return digest;
     }
 
+    /** REV88-12: the digest is dated at its last item, never before the days it lists. */
+    static void redate(SaveGame game, Message digest) {
+        for (Message m : foldedInto(game, digest)) {
+            if (m.getMessageTime() != null && (digest.getMessageTime() == null
+                    || m.getMessageTime().isAfter(digest.getMessageTime()))) {
+                digest.setMessageTime(m.getMessageTime());
+            }
+        }
+    }
+
     /** "Also this week: …" with one line per folded letter, oldest first. */
     static String digestBody(SaveGame game, Message digest) {
         List<Message> folded = foldedInto(game, digest);
@@ -205,6 +219,10 @@ public final class InboxBudget {
             String title = m.getTitle() != null ? m.getTitle() : LanguageModLoader.getValue("inbox_no_title");
             body.append('\n').append(LanguageModLoader.format("inbox_digest_line",
                     GameFormat.mediumDate(m.getMessageTime()), title));
+            if (m.getHeldBack() != null) { // WK-02: why it is here and not asking
+                body.append(' ').append(LanguageModLoader.getValue(WeekAsks.HELD_CAP.equals(m.getHeldBack())
+                        ? "inbox_held_cap" : "inbox_held_kind"));
+            }
         }
         if (rivals > 0) {
             body.append('\n').append(LanguageModLoader.format("inbox_digest_rivals", rivals));
@@ -220,9 +238,14 @@ public final class InboxBudget {
         }
         body.append(pushingLines(game, digest));
         if (!folded.isEmpty()) {
-            body.append("\n\n").append(LanguageModLoader.format("inbox_digest_footer", folded.size()));
+            body.append("\n\n").append(footer(folded.size()));
         }
         return body.toString();
+    }
+
+    /** REV88-08: "1 notice in all" for one folded letter, "3 notices in all" for more. */
+    static String footer(int folded) {
+        return LanguageModLoader.format(folded == 1 ? "inbox_digest_footer_one" : "inbox_digest_footer", folded);
     }
 
     /** GP-10: the trainer's "pushing for a place" lines of this digest (empty when it carries none). */
@@ -257,6 +280,7 @@ public final class InboxBudget {
         }
         digest.setIsPushing(true);
         digest.setActionScreen(GameScreenId.MAIN_SQUAD);
+        redate(game, digest);
         LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
         return digest;
@@ -286,6 +310,7 @@ public final class InboxBudget {
             return null;
         }
         Message digest = digestOf(game, weekStart(today), today);
+        redate(game, digest);
         LetterTokens.set(digest, digestBody(game, digest)); // LINK-ALL-03: marked names, spans stored
         digest.setIsRead(false);
         return digest;

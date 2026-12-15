@@ -1,0 +1,22 @@
+{
+  "_comment": "JUJ-07: surnames of famous real coaches per country; a generated trainer never carries one (NameGenerator.generateInWorld). Hand list from the sourced coach records (people.json, ids ending -coach) and well-known managers; extend by country.",
+  "argentina": [
+    "Zubeldía",
+    "Bilardo",
+    "Menotti",
+    "Lorenzo",
+    "Pizzuti",
+    "Stábile",
+    "Labruna",
+    "Pedernera",
+    "Minella",
+    "Di Stéfano",
+    "Carniglia",
+    "Fleitas Solich",
+    "Bianchi",
+    "Griguol",
+    "Basile",
+    "Peucelle",
+    "Pontoni"
+  ]
+}

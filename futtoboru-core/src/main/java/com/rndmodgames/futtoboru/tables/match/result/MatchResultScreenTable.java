@@ -544,6 +544,10 @@ public class MatchResultScreenTable extends VisTable {
         };
     }
 
+    /** GP-04: names of the trainer's read of the hurt man and the law line (tests) */
+    public static final String HURT_READ_NAME = "hurt-read";
+    public static final String HURT_LAW_NAME = "hurt-law";
+
     /** MATCH-03: the call on the hurt man the panel shows chosen (the trainer's advice until another is pressed). */
     public com.rndmodgames.futtoboru.data.HurtCall hurtCall() {
         return hurtCall;
@@ -594,6 +598,26 @@ public class MatchResultScreenTable extends VisTable {
                 LanguageModLoader.format(adviceKey(hurtCall), name)));
         advice.setWrap(true);
         intervalPanel.add(advice).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        // GP-04: "hurt enough?": the trainer's read of the injury in words and stars, and what the law allows
+        if (man != null) {
+            com.rndmodgames.futtoboru.engine.injuries.HurtRead.Read r = com.rndmodgames.futtoboru.engine.injuries
+                    .HurtRead.of(com.rndmodgames.futtoboru.engine.training.Training.conditionOf(man,
+                            com.rndmodgames.futtoboru.engine.training.TrainingRules.of(
+                                    com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance())));
+            VisLabel readLine = new WrapLabel(LanguageModLoader.format("hurt_read_line", name,
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                            LanguageModLoader.getValue(r.key()), r.stars())));
+            readLine.setName(HURT_READ_NAME);
+            readLine.setWrap(true);
+            intervalPanel.add(readLine).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        }
+        String lawKey = com.rndmodgames.futtoboru.engine.injuries.HurtRead.lawKey(bench);
+        if (lawKey != null) {
+            VisLabel law = CompetitionUi.dim(LanguageModLoader.format(lawKey, bench.left()));
+            law.setName(HURT_LAW_NAME);
+            law.setWrap(true);
+            intervalPanel.add(law).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        }
         String whyNot = bench.whyNotKey(hurtMan.getPersonId());
         if (whyNot != null) {
             VisLabel why = CompetitionUi.dim(LanguageModLoader.getValue(whyNot));
@@ -1489,9 +1513,9 @@ public class MatchResultScreenTable extends VisTable {
         java.util.Map<String, Integer> season = MatchOfficials.exposureInSeasonOf(save, save.getCurrentClub(), match);
         OfficialsCard.addRow(facts, LanguageModLoader.getValue("official_referee"), crew.referee(), save.getCurrentClub(), seen,
                 season);
-        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew.linesmen()), crew.homeUmpire(),
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(homeClub, crew, 1), crew.homeUmpire(),
                 save.getCurrentClub(), seen, season);
-        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew.linesmen()), crew.awayUmpire(),
+        OfficialsCard.addRow(facts, OfficialsCard.umpireLabel(awayClub, crew, 2), crew.awayUmpire(),
                 save.getCurrentClub(), seen, season);
     }
 
@@ -1693,12 +1717,16 @@ public class MatchResultScreenTable extends VisTable {
             return;
         }
         com.rndmodgames.futtoboru.engine.finances.GateFacts.Facts gate =
-                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(me, homeClub, match, ground);
+                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(save, me, homeClub, match, ground,
+                        home ? null : me);
         if (gate == null) {
             return;
         }
-        addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        boolean deducted = com.rndmodgames.futtoboru.engine.finances.GateFacts.hasDeduction(gate);
+        if (deducted) { // FIX-TICKER-GATE: the gross line only when something comes off it
+            addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        }
         if (gate.levy().signum() > 0) {
             addFact(facts, LanguageModLoader.getValue("pmg_levy_label"),
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.levy()));
@@ -1710,9 +1738,13 @@ public class MatchResultScreenTable extends VisTable {
         }
         WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.take()));
         money.setName(GATE_NAME);
-        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(home ? "pmg_gate_label" : "pmg_take_label"))).left()
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(!home ? "pmg_take_label" : deducted ? "pmg_take_label" : "pmg_gate_label"))).left()
                 .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         facts.add(money).left().padTop(UiTheme.space("xxs")).row();
+        String noTake = com.rndmodgames.futtoboru.engine.finances.GateFacts.awayNothingWhyKey(gate, home);
+        if (noTake != null) { // FIX-FH-ARG: a bare 0.00 says why
+            addFact(facts, "", LanguageModLoader.getValue(noTake));
+        }
         String fill = com.rndmodgames.futtoboru.engine.finances.GateFacts.fillText(gate);
         if (!fill.isEmpty()) {
             WrapLabel fillLabel = new WrapLabel(fill);
@@ -1720,6 +1752,10 @@ public class MatchResultScreenTable extends VisTable {
             facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_fill_label"))).left()
                     .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
             facts.add(fillLabel).left().padTop(UiTheme.space("xxs")).row();
+        }
+        String stepWhy = home ? com.rndmodgames.futtoboru.engine.finances.GateNote.priceWhy(homeClub, match) : "";
+        if (!stepWhy.isEmpty()) {
+            addFact(facts, LanguageModLoader.getValue("pmg_price_label"), stepWhy); // NAC67-35: the price tier, said
         }
         com.rndmodgames.futtoboru.engine.finances.GateNote.Note note = home
                 ? com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match) : null;

@@ -75,12 +75,19 @@ final class OnBallRole {
     static final double CROSS_EARLY_M = 15;
     /**
      * TAC66-05 (placeholders D30): tempo ({@code tempo}, -1 patient .. 1 quick) per unit: the weight of progress in a
-     * pass, the through ball, the long ball and the short-pass length (m, minus for quick). Quick only: the risk taken
+     * pass, the through ball, the long ball and the short-pass length (m, minus for patient). Quick only: the risk taken
      * on a pass's lane (lane^(1 - this x tempo)) and the dribble given up (he lets it go sooner). Patient only: the
      * weight on a safe, open pass against a risky one (1 + this x patience x (2 x lane x open - 1)).
      */
     static final double TEMPO_PROGRESS = 0.8, TEMPO_THROUGH = 0.6, TEMPO_LOFT = 0.3, TEMPO_SHORT_M = 3,
             TEMPO_LANE = 0.5, TEMPO_DRIBBLE = 0.3, TEMPO_SAFE = 1.0;
+    /**
+     * CAL-TAC66 (placeholder D30): the share of a forward pass's progress a patient side gives up per unit of patience
+     * (was {@link #TEMPO_PROGRESS}, 0.8: forward passes weighed a fifth, so the ball went round and back in front of
+     * its own goal: a patient side conceded ~1.6 goals a match more on the same fixtures). A ball back toward its own
+     * goal is never made better by patience.
+     */
+    static final double TEMPO_PATIENT_PROGRESS = 0.3;
     /**
      * TAC66-05 (placeholders D30): in the counter-attack window ({@link AiContext#counterWindow}) the weight of
      * progress, the through ball, the long ball, the dribble forward and the shot go up by these shares.
@@ -91,14 +98,23 @@ final class OnBallRole {
      * TAC66-11 (placeholder D30): the new roles' weights, each per unit of the role's knob: a pass to the playmaker
      * (outletWeight), a lofted pass to the target man (targetWeight) and a cross with him in the goalmouth, his
      * shielding (holding it up), the shot of the wide man who cuts inside (wShot), and his carry inside: the share of
-     * his dribble's aim turned toward goal and the dribble's weight (cutInside).
+     * his dribble's aim turned toward goal and the dribble's weight (cutInside). FIX-ECS65-RED: OUTLET_GAIN 0.6 -> 1.0 and
+     * SHOT_GAIN 0.5 -> 1.5 (over 12 seeds the playmaker drew +20 % of the passes, a knife-edge on the test's +15 %, and the
+     * wide man who cuts inside shot no more than a plain winger).
      */
-    static final double OUTLET_GAIN = 0.6, TARGET_LOFT_GAIN = 0.9, TARGET_CROSS_GAIN = 0.4, TARGET_HOLD_GAIN = 0.5,
-            SHOT_GAIN = 0.5, CUT_TURN = 1.0, CUT_DRIBBLE_GAIN = 0.3;
+    static final double OUTLET_GAIN = 1.0, TARGET_LOFT_GAIN = 0.9, TARGET_CROSS_GAIN = 0.4, TARGET_HOLD_GAIN = 0.5,
+            SHOT_GAIN = 1.5, CUT_TURN = 1.0, CUT_DRIBBLE_GAIN = 0.3;
     /** TAC66-11 (placeholder D30): the target man counts as in the goalmouth within this of its middle, m. */
     static final double TARGET_BOX_M = 14;
     /** TAC66-11 (placeholder D30): a wide man cuts inside from this far off the middle, m. */
     static final double CUT_WIDE_M = 10;
+    /**
+     * FIX-ECS65-RED (placeholder D30): the wide man who cuts inside has a go from further out, this many metres of shot
+     * range per unit of his wShot, and his carry in toward goal counts this much per unit of cutInside in the
+     * direction choice (the carry step's pull up the wing and the crowded middle had turned him back to the line:
+     * over 12 seeds he carried inside little and shot no more than a plain winger).
+     */
+    static final double CUT_SHOT_RANGE_M = 4, CUT_IN_GAIN = 1.0;
     /** TAC-03 (placeholder D30): forwards hustling the backs charge from this much further per unit. */
     static final double HUSTLE_CHARGE_GAIN = 1.0;
     private static final double[] DIR_COS = {1, 0.9238795325112867, 0.9238795325112867, 0.7071067811865476,
@@ -213,7 +229,7 @@ final class OnBallRole {
         boolean danger = c.hl + s * pc.ballX < p.dangerM; // within dangerM of his own goal line: he must go in
         long tick = c.world.tickCount();
         // TAC66-06: in his side's press zone he goes in at once (closing down, not jockeying)
-        if (pounce || danger || c.inPressZone(i)) {
+        if (pounce || danger || c.pressesInZone(i)) { // CAL-TAC66-B: a tired man jockeys
             brain.jockeyUntil = 0;
             return false;
         }
@@ -311,10 +327,36 @@ final class OnBallRole {
         BodyComponent b = c.body[i];
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         c.go(i, tx, ty, far > 4 ? c.sprint(i) : c.cruise(i));
+        if (p.coverHoldsBehindMate > 0 && mateNearerCarrier(i)) {
+            return true; // FIX-FOULS65: he covers; the first defender engages
+        }
         if (!tackle(i)) {
             chargeCarrier(i);
         }
         return true;
+    }
+
+    /**
+     * FIX-FOULS65: a team-mate (on the field) stands nearer the opposing dribbler than i, as i believes it: the first
+     * defender is still on him, so the cover man holds his point instead of going in as a second man.
+     */
+    private boolean mateNearerCarrier(int i) {
+        int carrier = dribbler(i);
+        if (carrier < 0) {
+            return false;
+        }
+        PerceptionComponent pc = c.perception[i];
+        BodyComponent b = c.body[i];
+        double cx = pc.x(carrier);
+        double cy = pc.y(carrier);
+        double mine = AiGeometry.dist(b.x, b.y, cx, cy);
+        for (int j = 0; j < c.cached; j++) {
+            if (j != i && c.side[j] == c.side[i] && c.onField(j)
+                    && AiGeometry.dist(pc.x(j), pc.y(j), cx, cy) < mine) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
@@ -448,6 +490,18 @@ final class OnBallRole {
      * true when a meeting point was found. Beliefs only, no draws, no allocation.
      */
     private boolean aerial(int i, boolean headOnly) {
+        return aerial(i, headOnly, 0, 0, -1);
+    }
+
+    /**
+     * TAC66-27b: {@link #aerial} head only, for a meeting point within {@code r} of ({@code zx, zy}) (a zonal man's zone,
+     * the ground around a marker's man); true when he found one (he runs there, the header armed in time).
+     */
+    boolean aerialNear(int i, double zx, double zy, double r) {
+        return p.aerial && aerial(i, true, zx, zy, r);
+    }
+
+    private boolean aerial(int i, boolean headOnly, double zx, double zy, double zr) {
         BodyComponent b = c.body[i];
         PerceptionComponent pc = c.perception[i];
         double g = c.world.params().gravity;
@@ -468,6 +522,9 @@ final class OnBallRole {
             double py = pc.ballY + pc.ballVy * t;
             if (Math.abs(px) > c.hl || Math.abs(py) > c.hw) {
                 return false; // over a line first
+            }
+            if (zr > 0 && AiGeometry.dist(px, py, zx, zy) > zr) {
+                continue; // TAC66-27b: not in his zone
             }
             double vzt = pc.ballVz - g * t;
             int kind;
@@ -594,6 +651,24 @@ final class OnBallRole {
                 c.act[i].set(ActionIntent.HEADER, c.clampX(b.x + s * 15), b.y, 0, 0.6, c.armTicks);
             }
         }
+        if (fromRun(i)) {
+            c.act[i].runIn = true; // TAC66-27b: he attacks the corner from his planned run
+        }
+    }
+
+    /**
+     * TAC66-27b: he made a planned run at this corner ({@code BrainComponent#runRestart}) and the ball has not been
+     * touched since his side's kick.
+     */
+    boolean fromRun(int i) {
+        BrainComponent br = c.brain[i];
+        if (br.runRestart < 0 || br.runRestart != c.play.readyTick
+                || c.play.restartType() != com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK) {
+            return false;
+        }
+        int k = c.tactics[c.side[i]].restartTaker;
+        int j = k >= 0 && k < 11 ? c.member[c.side[i]][k] : -1;
+        return j >= 0 && c.poss.lastTouchIndex == c.index[j];
     }
 
     /** The ball is (nearly) at his feet: pick and arm the best action, run onto the ball. */
@@ -643,7 +718,8 @@ final class OnBallRole {
         double simple = p.sense ? (1 - c.senseEff) * p.senseSimplicity * p.eraSimplicity : 0;
 
         // TAC66-05: the counter-attack window (off for a side without the order)
-        boolean counter = !c.tacticOf(c.side[i]).neutral() && c.counterWindow(c.side[i]);
+        // CAL-TAC66-B: a side that played through the other's press is on the counter whatever its orders
+        boolean counter = c.pressBroken(c.side[i]) || !c.tacticOf(c.side[i]).neutral() && c.counterWindow(c.side[i]);
         // TAC66-08: a side ahead with "keep the ball" shoots less and keeps it safe (0 for the default, level or behind)
         double keep = LeadPlay.keepBall(c.tacticOf(c.side[i]), c.play, tc.team);
         // TAC66-11: the role of his slot, if the tactic gives it one (0 for every knob without roles)
@@ -658,10 +734,12 @@ final class OnBallRole {
         double gx = s * hl;
         double dg = AiGeometry.dist(bx, by, gx, 0);
         double pick = rnd.nextDouble(); // B-02: tips close calls between a high and a low aim
-        if (dg < (p.shotRangeM + tc.talkEffect.shotRangeM())) {
+        // FIX-ECS65-RED: the wide man who cuts inside shoots from further out (0 for every other man: exact as before)
+        double shotRange = p.shotRangeM + tc.talkEffect.shotRangeM() + (roleShot > 0 ? CUT_SHOT_RANGE_M * roleShot : 0);
+        if (dg < shotRange) {
             double angle = AiGeometry.clamp01(Math.abs(gx - bx) / (dg + 1e-9) * 1.2);
             double q = aimShot(i, bx, by, gx, sk.kicking, pressure, pick);
-            double u = (p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
+            double u = (p.wShot * t.uShot * (1 - dg / shotRange) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
                     * angle + (dg < 14 ? 0.4 : 0)) * (0.7 + 0.8 * q);
             if (counter) {
                 u *= 1 + COUNTER_SHOT; // TAC66-05: on the counter he shoots before they are back
@@ -693,7 +771,13 @@ final class OnBallRole {
         double switchGain = tactic ? tk.of(TacticKnobs.Knob.CROSS_FIELD_WEIGHT, at) : 0;
         // TAC66-05: tempo and the counter-attack window (both 0 / off for a side without the orders: exact as before)
         double tempo = tactic ? tk.of(TacticKnobs.Knob.TEMPO, at) : 0;
-        double progressGain = 1 + TEMPO_PROGRESS * tempo + (counter ? COUNTER_PROGRESS : 0);
+        if (tempo < 0 && s * bx < -hl / 3) {
+            // CAL-TAC66-B: in his own third a patient side plays its usual game (the safe ball round the back still lost
+            // it in front of goal: ~0.3 goals a match more against on the same fixtures, as many for)
+            tempo = 0;
+        }
+        double progressGain = 1 + (tempo < 0 ? TEMPO_PATIENT_PROGRESS : TEMPO_PROGRESS) * tempo
+                + (counter ? COUNTER_PROGRESS : 0);
         double laneExp = 1 - TEMPO_LANE * Math.max(0, tempo);
         double patience = Math.max(0, -tempo);
         double mThrough = Math.max(0, 1 + TEMPO_THROUGH * tempo + (counter ? COUNTER_THROUGH : 0));
@@ -711,7 +795,9 @@ final class OnBallRole {
                 + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM()
                 + (tactic ? tk.of(TacticKnobs.Knob.SHORT_PASS_BIAS_M, at) : 0);
         if (tempo != 0) {
-            shortM -= TEMPO_SHORT_M * tempo; // TAC66-05: patient keeps it short, quick goes longer
+            // TAC66-05: patient keeps it short, quick goes longer (CAL-TAC66-B: the sign was the wrong way round, so a
+            // patient side played the longer ball and a quick one the shorter)
+            shortM += TEMPO_SHORT_M * tempo;
         }
         double boxTarget = 0;
         // TAC66-25: the man on the ball looks for the full back overlapping him (-1: no overlap on)
@@ -742,8 +828,10 @@ final class OnBallRole {
             }
             // progress: upfield, or in shooting range nearer the goal
             double gain = dg < (p.shotRangeM + tc.talkEffect.shotRangeM()) + 8 ? dg - AiGeometry.dist(mx, my, gx, 0) : s * (mx - bx);
-            if (paced) {
-                gain *= progressGain; // TAC66-05: a quick side, or one on the counter, looks forward first
+            if (paced && (gain > 0 || progressGain > 1)) {
+                // TAC66-05: a quick side, or one on the counter, looks forward first; CAL-TAC66: patient weighs the
+                // forward ball less but never makes a ball back toward his own goal as good as one forward
+                gain *= progressGain;
             }
             double progress = AiGeometry.clamp(0.5 + gain / 30, 0.1, 1.5);
             if (keep > 0) {
@@ -912,6 +1000,7 @@ final class OnBallRole {
         double wDribble = rnd.nextDouble() * p.whim;
         double gdx = s;
         double gdy = 0;
+        boolean cutting = false;
         if (fwd > hl - 30) {
             double ux = gx - bx;
             double uy = -by;
@@ -929,6 +1018,7 @@ final class OnBallRole {
             double m = Math.sqrt(vx * vx + vy * vy) + 1e-9;
             gdx = vx / m;
             gdy = vy / m;
+            cutting = true;
         }
         double close = AiGeometry.clamp01(1 - nearest / p.closeControlM);
         double tight = AiGeometry.lerp(p.touchPowerTightWorst, p.touchPowerTightBest, sk.dribbling);
@@ -950,6 +1040,9 @@ final class OnBallRole {
             // ENG-FIX1: a carry or turn step's bonus counts in the direction choice too (it was read only on the
             // best direction, which inside the last 30 m points at the goal, so up the wing to the line never had it)
             double score = v + plans.bonus(i, ActionIntent.DRIBBLE_TOUCH, -1, false, cx, cy);
+            if (cutting) {
+                score += CUT_IN_GAIN * roleCut * Math.max(0, cx * gdx + cy * gdy); // FIX-ECS65-RED: in toward goal
+            }
             if (score > bestScore) {
                 bestScore = score;
                 bestV = v;

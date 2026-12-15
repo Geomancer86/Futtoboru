@@ -19,6 +19,8 @@ public class ClubEconomy {
     private static final BigDecimal PENCE_PER_POUND = BigDecimal.valueOf(240);
 
     private String standing;
+    /** ECO-SCO65: the country (data id) whose clubs alone read this row, null = every club of the standing */
+    private String country;
     private BigDecimal startingBalance = BigDecimal.ZERO;
     private double leagueAdmissionPence;
     private double cupAdmissionPence;
@@ -28,6 +30,8 @@ public class ClubEconomy {
     private BigDecimal subscriptions = BigDecimal.ZERO;
     private double overheads = 1.0;
     private double friendlyChance;
+    /** ARG67R-01: the seeking chance of a club with no match within a week of the day (0 = none; interior leagues, placeholder D30) */
+    private double idleFriendlyChance;
     private double friendlyGuarantee;
     /** ECO65-PH3 (placeholder, D30): a domestic visitor's guarantee as a share of what the home club pays a foreign one */
     private double domesticGuaranteeShare = 0.1;
@@ -43,6 +47,17 @@ public class ClubEconomy {
     private double leagueCrowdScale;
     private double leagueCrowdPull;
     private double[] leagueCrowdLevels = {};
+    /**
+     * CAL-GATE88-B: a season without its own crowd curve whose row carries the clubs' own crowds on ({@code economy.json}
+     * {@code leagueCrowdCarry}): a club's own League crowd ({@link Club#getLeagueCrowdAverage()}, moved by every season
+     * rollover) stands, as under a curve, so the gates do not fall back to the ground's share at a season's turn.
+     */
+    private boolean leagueCrowdCarry;
+    /**
+     * ENG65M-03 (placeholder, D30): the share of a season's receipts a committee spends on its professionals' wages
+     * ({@code economy.json} {@code wageShare}); 0 = the game's default ({@code StartingTerms.WAGE_SHARE}).
+     */
+    private double wageShare;
 
     /**
      * The built-in economy of a game without game data (unit tests that build their own clubs): the figures the game
@@ -71,6 +86,7 @@ public class ClubEconomy {
         }
         ClubEconomy e = new ClubEconomy();
         e.standing = standing;
+        e.country = country;
         e.startingBalance = startingBalance;
         e.leagueAdmissionPence = leagueAdmissionPence;
         e.cupAdmissionPence = cupAdmissionPence;
@@ -80,6 +96,7 @@ public class ClubEconomy {
         e.subscriptions = club.getSubscriptions();
         e.overheads = overheads;
         e.friendlyChance = friendlyChance;
+        e.idleFriendlyChance = idleFriendlyChance;
         e.friendlyGuarantee = friendlyGuarantee;
         e.domesticGuaranteeShare = domesticGuaranteeShare;
         e.friendlyGateShare = friendlyGateShare;
@@ -89,14 +106,32 @@ public class ClubEconomy {
         e.leagueCrowdScale = leagueCrowdScale;
         e.leagueCrowdPull = leagueCrowdPull;
         e.leagueCrowdLevels = leagueCrowdLevels.clone();
+        e.leagueCrowdCarry = leagueCrowdCarry;
+        e.wageShare = wageShare;
         return e;
     }
 
     /** The economy of {@code standing} in {@code economies}, else the built-in one */
     public static ClubEconomy forStanding(List<ClubEconomy> economies, String standing) {
+        return forStanding(economies, standing, null);
+    }
+
+    /**
+     * ECO-SCO65: like {@link #forStanding(List, String)}, but a club of {@code country} first reads the row of its
+     * standing that carries that country, when the season's data gives one; a row carrying a country is never read by a
+     * club of another country (D80: which countries have their own economy is data).
+     */
+    public static ClubEconomy forStanding(List<ClubEconomy> economies, String standing, String country) {
         if (economies != null) {
+            if (country != null) {
+                for (ClubEconomy e : economies) {
+                    if (e != null && country.equals(e.country) && e.standing != null && e.standing.equals(standing)) {
+                        return e;
+                    }
+                }
+            }
             for (ClubEconomy e : economies) {
-                if (e != null && e.standing != null && e.standing.equals(standing)) {
+                if (e != null && e.country == null && e.standing != null && e.standing.equals(standing)) {
                     return e;
                 }
             }
@@ -104,9 +139,17 @@ public class ClubEconomy {
         if (ContractBand.ALLIANCE.equals(standing)) {
             // ALL-01e: an Alliance club keeps the economy of a club outside the League (subscriptions, overheads,
             // friendlies) until a data season gives the Alliance its own; its league gate is LeagueGate's share
-            return forStanding(economies, ContractBand.OTHER);
+            return forStanding(economies, ContractBand.OTHER, country);
         }
         return defaults(standing);
+    }
+
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
     }
 
     /** The admission for a match of {@code matchType} ({@link Match#LEAGUE_MATCH}, ...), in pounds */
@@ -143,6 +186,54 @@ public class ClubEconomy {
         }
         double factor = level >= 1 && level <= leagueCrowdLevels.length ? leagueCrowdLevels[level - 1] : 1.0;
         return leagueCrowdScale * Math.pow(members.doubleValue(), leagueCrowdPull) * factor;
+    }
+
+    /**
+     * ENG65C-04: the League crowd of {@code club}: its own sourced home average when its squad gives one (and the row has a
+     * curve at all), else the curve on its members' money.
+     */
+    public double leagueCrowdOf(Club club, int level) {
+        if (carriesCrowd() && club != null && club.getLeagueCrowdAverage() != null && club.getLeagueCrowdAverage() > 0) {
+            return carriedAt(club, level);
+        }
+        return leagueCrowd(club != null ? club.getSubscriptions() : null, level);
+    }
+
+    /**
+     * CAL-GATE88-B (placeholder, D30): a carried crowd keeps this share for each division a club stands below the one it
+     * was carried at (a relegated club's crowd falls by it; a promoted one's rises by its inverse).
+     */
+    public static final double CARRIED_LEVEL_STEP = 0.75;
+
+    /**
+     * CAL-GATE88-B: {@code club}'s own crowd at a division of {@code level}: its carried crowd, moved by {@link
+     * #CARRIED_LEVEL_STEP} for each level between the one it was carried at and {@code level}; 0 without one.
+     */
+    public static double carriedAt(Club club, int level) {
+        if (club == null || club.getLeagueCrowdAverage() == null || club.getLeagueCrowdAverage() <= 0) {
+            return 0;
+        }
+        Integer at = club.getLeagueCrowdLevel();
+        int below = at == null || level < 1 ? 0 : level - at;
+        return club.getLeagueCrowdAverage() * Math.pow(CARRIED_LEVEL_STEP, below);
+    }
+
+    /** CAL-GATE88-B: true when a club's own crowd stands in this row (a crowd curve, or {@code leagueCrowdCarry}) */
+    public boolean carriesCrowd() {
+        return leagueCrowdScale > 0 || leagueCrowdCarry;
+    }
+
+    public void setLeagueCrowdCarry(boolean carry) {
+        this.leagueCrowdCarry = carry;
+    }
+
+    /** ENG65M-03: the row's wage share of receipts, or {@code fallback} when the row gives none */
+    public double wageShareOr(double fallback) {
+        return wageShare > 0 ? wageShare : fallback;
+    }
+
+    public void setWageShare(double wageShare) {
+        this.wageShare = wageShare;
     }
 
     public void setLeagueCrowd(double scale, double pull, double[] levels) {
@@ -249,6 +340,14 @@ public class ClubEconomy {
     }
 
     /** The chance an AI club with a free Saturday in the playing season seeks a friendly for it */
+    public double getIdleFriendlyChance() {
+        return idleFriendlyChance;
+    }
+
+    public void setIdleFriendlyChance(double idleFriendlyChance) {
+        this.idleFriendlyChance = idleFriendlyChance;
+    }
+
     public double getFriendlyChance() {
         return friendlyChance;
     }

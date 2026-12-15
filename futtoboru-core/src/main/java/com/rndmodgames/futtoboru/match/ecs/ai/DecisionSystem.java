@@ -107,6 +107,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private final OffBallRole offBall;
     private final KeeperRole keeper;
     private final SetPieceRole setPiece;
+    /** TAC66-27b: the defending side's corner set-up in the first seconds of play. */
+    private final CornerSetUp setUp;
     /** B-08: the marking duties. */
     private final UnitDefence unit;
     /** B-09 / B-10: support spots, the goalmouth, carriers. */
@@ -131,6 +133,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         this.offBall = new OffBallRole(c);
         this.keeper = new KeeperRole(c, reading);
         this.setPiece = new SetPieceRole(c, reading, offBall, keeper);
+        this.setUp = new CornerSetUp(c, onBall);
         this.unit = new UnitDefence(c);
         this.spots = new SupportSpots(c, reading);
         this.think = world.params().thinkEveryTicks;
@@ -332,6 +335,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                     && (now == TeamPhase.BUILD_UP || now == TeamPhase.FINAL_THIRD)) {
                 ph.wonSince = tick;
             }
+            if (tk.pressFromM() > 0) {
+                c.trackPress(t, fwd, stopped, tick); // CAL-TAC66-B: a press played through
+            }
         }
     }
 
@@ -346,6 +352,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             brain.clear();
             mv.stop();
             return;
+        }
+        if (!tc.keeperSlot(slot)) {
+            slot = c.interchangeSlot(i, slot); // TAC66-26: the place he plays now (his own without interchange)
         }
         PerceptionComponent pc = c.perception[i];
         if (pc.seenTick < 0 || b.lungeTicks > 0) {
@@ -391,6 +400,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return;
         }
         boolean passenger = c.injury[i] != null && c.injury[i].state == InjuryComponent.PASSENGER;
+        if (!passenger && setUp.think(i, tick, ourBall)) {
+            return; // TAC66-27b: his zone or his man while the corner is in the air
+        }
         int wanted = wantedRole(i, slot, tc, ourBall, passenger, tick);
         Role current = Role.of(brain.role);
         boolean interrupt = passenger || current != null && current.attacking() != ourBall
@@ -458,7 +470,12 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
                 + c.chasersOf(i) // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
-                + c.pressZoneOf(i); // TAC66-06: the press zone (0 without one)
+                + c.pressZoneOf(i) // TAC66-06: the press zone (0 without one)
+                - c.closingHeldBack(i) // CAL-TAC66: closing down holds back in the side's own third
+                - (c.pressBroken(1 - c.side[i]) ? 1 : 0); // CAL-TAC66-B: a beaten press is a cover man short
+        if (!ourBall && !passenger && c.pressBeaten(i)) {
+            return Role.RECOVER.ordinal(); // CAL-TAC66-B: a presser the ball went past is out of the play for a while
+        }
         // TAC66-24: a man-marker stays with his man: a second man to the ball only near him, no run back home
         boolean manMarker = !ourBall && !passenger && c.manMarking(i) > 0;
         if (!ourBall && !passenger && (manMarker ? c.manOnBall(i) || c.rank < chasers && c.manNearBall(i)

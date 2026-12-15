@@ -42,6 +42,11 @@ public final class CompetitionListing {
         return country.getCommonName() == null ? "" : country.getCommonName();
     }
 
+    /** FIX-REV3-ARG (REV3-06): a competition with no entrants this year is not listed */
+    public static boolean hasNoEntrants(int count) {
+        return count <= 0;
+    }
+
     public static boolean sameCountry(Country a, Country b) {
         return a != null && b != null && key(a).equals(key(b));
     }

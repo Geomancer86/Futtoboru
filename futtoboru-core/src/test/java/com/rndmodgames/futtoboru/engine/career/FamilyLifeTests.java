@@ -237,4 +237,24 @@ class FamilyLifeTests extends BaseTest {
         }
         return out;
     }
+
+    @Test
+    void aNewCareerManOfFiftyStartsWithAdultKinSoHeirsExist() {
+        int withHeirs = 0;
+        for (long seed = 1; seed <= 20; seed++) {
+            LocalDate today = LocalDate.of(1965, 8, 1);
+            SaveGame game = bachelorGame(LocalDate.of(1912, 3, 3), today);
+            game.setSeed(seed);
+            FamilyLife.atNewGame(game);
+            Family f = game.getOwner().getFamily();
+            assertTrue(f.isMarried(), "a man of 53 has his marriage behind him");
+            if (!Heirs.kin(game.getOwner(), null, 1965, today.plusYears(15), RandomSource.seeded(seed)).isEmpty()) {
+                withHeirs++;
+            }
+        }
+        assertTrue(withHeirs > 0, "a career played to retirement can offer an heir");
+        SaveGame young = bachelorGame(LocalDate.of(1945, 3, 3), LocalDate.of(1965, 8, 1));
+        FamilyLife.atNewGame(young);
+        assertFalse(young.getOwner().getFamily().isMarried(), "a man of 20 is not married by the builder");
+    }
 }

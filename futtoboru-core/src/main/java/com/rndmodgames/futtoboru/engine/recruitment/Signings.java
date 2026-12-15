@@ -1103,8 +1103,39 @@ public final class Signings {
 
     /** @return the money in hand that S-02 asks for a new man at {@code weekly} (the club's money): his season's wage and the reserve */
     public static BigDecimal needed(Club club, BigDecimal weekly) {
-        return weekly.multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
-                .add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS)));
+        return needed(club, weekly, null);
+    }
+
+    /**
+     * ENG65MB-01: as {@link #needed(Club, BigDecimal)} on {@code day}: a man engaged in January is paid the playing
+     * weeks left of the season, not all of them (his season's wage in hand asked solvent clubs for twice what he costs).
+     * From the retained list's opening and in the close season the next season is whole.
+     */
+    public static BigDecimal needed(Club club, BigDecimal weekly, java.time.LocalDate day) {
+        BigDecimal wage = weekly.multiply(BigDecimal.valueOf(weeksToPay(club, day)));
+        int reserve = RESERVE_WEEKS;
+        if (day != null && com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(club).compareTo(wage) >= 0) {
+            // a club that holds his whole wage is solvent: it keeps a week of its bill in hand, not a month (the month's
+            // reserve refused 126 of 296 clubs in January, balances of 60-240 on a bill of 60-90 a week, on a 6 a week man)
+            reserve = SOLVENT_RESERVE_WEEKS;
+        }
+        return wage.add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(reserve)));
+    }
+
+    /** ENG65MB-01: weeks of its bill a club keeps in hand once it holds the new man's wage (placeholder, D30) */
+    static final int SOLVENT_RESERVE_WEEKS = 1;
+
+    /** ENG65MB-01: the playing weeks a man engaged on {@code day} is paid before his engagement ends (no day: all of them) */
+    static int weeksToPay(Club club, java.time.LocalDate day) {
+        if (day == null || ContractCalendar.isCloseSeason(club, day)) {
+            return ContractCalendar.SEASON_WEEKS;
+        }
+        int season = ContractCalendar.seasonOf(club, day);
+        if (!day.isBefore(ContractCalendar.retainedListOpens(club, season))) {
+            return ContractCalendar.SEASON_WEEKS;
+        }
+        long days = java.time.temporal.ChronoUnit.DAYS.between(day, ContractCalendar.seasonEnd(club, season).toLocalDate());
+        return (int) Math.max(RESERVE_WEEKS, Math.min(ContractCalendar.SEASON_WEEKS, (days + 6) / 7));
     }
 
     /**
@@ -1113,11 +1144,16 @@ public final class Signings {
      * ({@code Committee.approveSigning}), so the player's club keeps the same money rule as the AI's.
      */
     public static double shortfall(Club club, BigDecimal weekly) {
+        return shortfall(club, weekly, null);
+    }
+
+    /** ENG65MB-01: {@link #shortfall(Club, BigDecimal)} for a man engaged on {@code day} (the weeks left of the season) */
+    public static double shortfall(Club club, BigDecimal weekly, java.time.LocalDate day) {
         if (club == null || weekly == null || weekly.signum() <= 0) {
             return 0;
         }
         BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(club); // ECO-11
-        BigDecimal needed = needed(club, weekly);
+        BigDecimal needed = needed(club, weekly, day);
         if (balance.compareTo(needed) >= 0 || needed.signum() <= 0) {
             return 0;
         }

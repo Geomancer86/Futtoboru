@@ -57,10 +57,12 @@ public final class PyramidRollCall {
         List<PyramidSeason.Link> out = new ArrayList<>();
         for (PyramidSeason.Link l : Pyramids.links(pyramidId)) {
             if (l.upper() == null || l.lower() == null || !l.holdsIn(year) || l.closed()
-                    || (l.up("auto") == null && l.down("auto") == null && l.down("averages") == null)) {
+                    || (l.up("auto") == null && l.down("auto") == null && l.down("averages") == null
+                            && ReclassificationStage.of(l) == null)) {
                 continue;
             }
-            if ((l.down("auto") != null || l.down("averages") != null) && !exchangesHere(pyramidId)) {
+            if ((l.down("auto") != null || l.down("averages") != null || ReclassificationStage.of(l) != null)
+                    && !exchangesHere(pyramidId)) {
                 return null; // an exchange: the game's own votes
             }
             out.add(l);
@@ -79,7 +81,7 @@ public final class PyramidRollCall {
     }
 
     /** the edition of the season that started in {@code year}, or null */
-    private static CompetitionEdition edition(League league, int year) {
+    static CompetitionEdition edition(League league, int year) {
         String label = SeasonCalendar.forSeason(year, league.getCountryDataId()).label();
         CompetitionEdition found = null;
         if (league.getEditions() != null) {
@@ -110,7 +112,8 @@ public final class PyramidRollCall {
                 return false;
             }
         }
-        return true;
+        // FIX-NAC67-E: and a reclassification stage between two levels (the Reclasificatorio) is decided
+        return !ReclassificationStage.pending(save, pyramid, startYear - 1);
     }
 
     /** the club ids of the edition, its final table's order first */
@@ -139,8 +142,10 @@ public final class PyramidRollCall {
                 tables.put(Leagues.levelOf(save, l), table(e));
             }
         }
-        return PyramidRollover.next(withFormats(save, pyramid, links, startYear), startYear - 1, tables,
-                rules(save, league, pyramid, startYear));
+        // FIX-NAC67-E: a decided reclassification stage moves the clubs its table sent up and down
+        List<PyramidSeason.Link> moves = ReclassificationStage.resolve(save, pyramid,
+                withFormats(save, pyramid, links, startYear), startYear - 1, tables);
+        return PyramidRollover.next(moves, startYear - 1, tables, rules(save, league, pyramid, startYear));
     }
 
     /**
@@ -322,7 +327,10 @@ public final class PyramidRollCall {
         }
         boolean promoted = destLevel < level;
         String season = com.rndmodgames.futtoboru.data.Season.label(startYear - 1);
-        String why = why(links, league, dest, startYear, own, promoted, level, destLevel);
+        String why = ReclassificationStage.why(save, pyramid, links, startYear - 1, own); // FIX-NAC67-E
+        if (why.isEmpty()) {
+            why = why(links, league, dest, startYear, own, promoted, level, destLevel);
+        }
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MSG_MOVES);
@@ -335,7 +343,8 @@ public final class PyramidRollCall {
         String upper = promoted ? dest.getName() : league.getName();
         String lower = promoted ? league.getName() : dest.getName();
         m.setTitle(LanguageModLoader.format(titleKey, own.getName(), season));
-        m.setPlainTextMessage(LanguageModLoader.format(textKey, own.getName(), upper, lower, why).trim());
+        m.setPlainTextMessage(com.rndmodgames.futtoboru.engine.messages.LetterTokens.tidy(
+                LanguageModLoader.format(textKey, own.getName(), upper, lower, why)));
         m.setIsRead(false);
         m.setIsDeleted(false);
         messages.deliverMessage(m);

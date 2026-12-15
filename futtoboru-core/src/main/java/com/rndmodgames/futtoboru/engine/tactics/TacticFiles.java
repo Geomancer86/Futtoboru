@@ -129,6 +129,13 @@ public final class TacticFiles {
             }
             root.addChild("roles", roles);
         }
+        if (tactic.hasOffsets()) { // TACUI-AUDIT-2: the board's dragged discs travel with the file (optional)
+            JsonValue offsets = new JsonValue(JsonValue.ValueType.object);
+            for (Map.Entry<String, String> e : tactic.getOffsets().entrySet()) {
+                offsets.addChild(e.getKey(), new JsonValue(e.getValue()));
+            }
+            root.addChild("offsets", offsets);
+        }
         return root.prettyPrint(JsonWriter.OutputType.json, 0) + "\n";
     }
 
@@ -235,6 +242,20 @@ public final class TacticFiles {
             }
             if (role.fits(t.getShape().slot(slot))) {
                 t.setRole(slot, role.id());
+            }
+        }
+        // TACUI-AUDIT-2: the board's offsets ("depth,lateral" in hundredths per slot; optional); a damaged entry is skipped
+        JsonValue offsets = root.get("offsets");
+        for (JsonValue o = offsets == null ? null : offsets.child; o != null; o = o.next) {
+            int slot = slotIndex(o.name);
+            String[] parts = o.isString() ? o.asString().split(",") : new String[0];
+            if (slot < 0 || parts.length != 2) {
+                continue;
+            }
+            try {
+                t.setOffset(slot, Integer.parseInt(parts[0].trim()) / 100.0, Integer.parseInt(parts[1].trim()) / 100.0);
+            } catch (NumberFormatException e) {
+                // a damaged entry: he stands on his spot
             }
         }
         return new Imported(t, null, null, defaulted);

@@ -1,0 +1,13 @@
+{
+  "_comment": "ASM-24 (D89, D30): the clean tools' offer (docs/design/AUTHORITY_POLITICS.md 8). offerChance: the monthly chance the chair is offered the next undecided tool of politics/clean_tools.json. replyDays: days the offer stays open. aiAdopt: the chance an AI president (generated) adopts an offered tool, by his strongest trait (rules/president-traits.json; 'other' for the rest). coverCap: the most the adopted tools can cut a channel's risk. Placeholders for review. Words: asm24_*.",
+  "confidence": "placeholder",
+  "offerChance": 0.5,
+  "replyDays": 28,
+  "aiAdopt": {
+    "reformer": 0.6,
+    "technocrat": 0.5,
+    "traditionalist": 0.3,
+    "other": 0.1
+  },
+  "coverCap": 0.9
+}

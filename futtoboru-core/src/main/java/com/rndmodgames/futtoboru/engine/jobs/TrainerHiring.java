@@ -100,13 +100,20 @@ public final class TrainerHiring {
     public static final String MSG_RIVAL = "TRAINER_RIVAL_NEWS";
     public static final String MSG_LEFT = "TRAINER_LEFT";
     /** TRN-02: the chance of notice after a poor season, for a weak man, for both (placeholders, D30). */
-    static final double POOR_SEASON_CHANCE = 0.4;
-    static final double WEAK_CHANCE = 0.3;
-    static final double POOR_AND_WEAK_CHANCE = 0.8;
+    // ARG67R-07: a third of the clubs gave notice each turn day (Nacional: 5 in 3 months); about one in eight now (placeholder, D30)
+    // ARG68-17: a third of the clubs changed trainer in a year (100 notices a month at the turn); the chances are halved and a
+    // club changes its man at most once in TURNOVER_DAYS, whether by notice or by being poached (placeholders, D30)
+    static final double POOR_SEASON_CHANCE = 0.08;
+    static final double WEAK_CHANCE = 0.04;
+    static final double POOR_AND_WEAK_CHANCE = 0.15;
+    /** ARG68-17: days a club keeps the man it has before another notice or a poaching (placeholder, D30) */
+    public static final int TURNOVER_DAYS = 365;
+    /** ARG67R-07: the most rival-trainer letters one week puts in the tray; the rest are named in the week's digest only */
+    public static final int RIVAL_LETTERS_PER_WEEK = 2;
     /** TRN-02: a man of this many stars or fewer is weak in his committee's eyes (one or two, "a raw hand"). */
     static final int WEAK_STARS = 2;
     /** TRN-02: the chance an advert draws a capable man from a smaller club (placeholder, D30). */
-    static final double POACH_CHANCE = 0.35;
+    static final double POACH_CHANCE = 0.15; // ARG68-17: was 0.35, which chained
     /** TRN-02: the least skill of a man worth drawing from another club (a capable trainer, four stars). */
     static final int POACH_MIN_SKILL = 14;
     /** TRN-02: what he asks over his usual wage to leave his club (placeholder, D30). */
@@ -313,6 +320,38 @@ public final class TrainerHiring {
         return engage(game, club, Profession.TRAINER, personId, today);
     }
 
+    /** ECO-INT: what an AI club's staff man is paid never exceeds this many of the club's average player wage (placeholder, D30) */
+    static final double STAFF_WAGE_PLAYERS = 1.0;
+
+    /**
+     * ECO-INT (D31): an AI club of a book money (m$n...) agrees no staff wage above its own players' average: the asks
+     * are pounds of the trainer band (Mendoza's Primera B sides paid five staff men m$n 2.2M a year on a squad bill
+     * of 2.3M). A club in pounds, the player's club and a club with no paid squad are untouched.
+     *
+     * @return the agreed engine pence a week
+     */
+    static int meansCap(SaveGame game, Club club, int askPence) {
+        if (game == null || club == null || club == game.getCurrentClub()
+                || com.rndmodgames.futtoboru.engine.finances.BookMoney.rate(club) == null) {
+            return askPence;
+        }
+        int paid = 0;
+        for (com.rndmodgames.futtoboru.data.PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && Boolean.TRUE.equals(c.getIsActive())) {
+                paid++;
+            }
+        }
+        BigDecimal bill = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false);
+        if (paid == 0 || bill.signum() <= 0) {
+            return askPence;
+        }
+        BigDecimal pounds = com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club,
+                bill.multiply(BigDecimal.valueOf(STAFF_WAGE_PLAYERS)).divide(BigDecimal.valueOf(paid), 4,
+                        java.math.RoundingMode.HALF_UP));
+        int cap = Math.max(SIXPENCE, pounds.multiply(BigDecimal.valueOf(240)).intValue() / SIXPENCE * SIXPENCE);
+        return Math.min(askPence, cap);
+    }
+
     /** MGR-09: {@link #engage} for any post: the same vote, or the top post alone where he holds {@code staff}. */
     public static Outcome engage(SaveGame game, Club club, String post, Long personId, LocalDateTime today) {
         TrainerSearch s = searchOf(game, club, post);
@@ -325,7 +364,7 @@ public final class TrainerHiring {
         if (man == null || (man.getCurrentClubId() != null && !poach) || s.getVoted().contains(personId)) {
             return new Outcome(Result.NOT_AVAILABLE, null);
         }
-        int ask = s.getAsks().get(s.getApplicants().indexOf(personId));
+        int ask = meansCap(game, club, s.getAsks().get(s.getApplicants().indexOf(personId)));
         // FIX-STOKE-2's means cap is the players' professional bill: a trainer is staff (paid as ExpenseCalculator's
         // staff wages are), so the vote is on the committee's band alone, not on the club's means
         // MGR-05: where the top post holds the staff power he engages the man alone, no vote (player and AI alike)
@@ -343,6 +382,9 @@ public final class TrainerHiring {
             starts = free.isAfter(starts) ? free : starts;
         }
         s.engage(personId, ask, starts);
+        if (Profession.TRAINER.equals(post)) {
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(club, com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.TRAINER);
+        }
         man.setCurrentClubId(club.getId()); // he is taken: no other advert has him
         step(game, club, s, today, null);
         return new Outcome(Result.ENGAGED, vote);
@@ -356,6 +398,7 @@ public final class TrainerHiring {
             return;
         }
         Club mine = game.getCurrentClub();
+        int reviewed = 0;
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null) {
                 continue;
@@ -372,15 +415,77 @@ public final class TrainerHiring {
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
                 step(game, club, s, today, root);
-            } else if (club != mine && SeasonWindow.isTurnDay(today.toLocalDate())
+            } else if (club != mine && reviewed < REVIEWS_PER_DAY && isReviewDue(club, today.toLocalDate())
+                    && !changedRecently(game, club, today)
                     && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {
+                    reviewed++;
                     dismiss(game, club, today, reason);
                     advertise(game, club, today);
                 }
             }
         }
+    }
+
+    /**
+     * ARG68-17: true when the club's trainer post changed hands, or was put to a search that let a man go, within
+     * {@link #TURNOVER_DAYS} days before {@code today}: a committee that has just changed its man keeps the next one.
+     */
+    public static boolean changedRecently(SaveGame game, Club club, LocalDateTime today) {
+        if (game == null || club == null || club.getId() == null || today == null) {
+            return false;
+        }
+        for (TrainerSearch t : game.getTrainerSearches()) {
+            if (t != null && club.getId().equals(t.getClub()) && (t.getPost() == null || Profession.TRAINER.equals(t.getPost()))
+                    && (t.getOutgoing() != null || t.getDismissedId() != null) && t.getOpened() != null
+                    && t.getOpened().isAfter(today.minusDays(TURNOVER_DAYS)) && !t.getOpened().isAfter(today)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * REV-ARG68-RE: true when an AI committee has a reason to table "give the trainer notice": the club's season is poor
+     * or he is judged a weak hand (the same two grounds as the yearly review), and the post did not change within
+     * {@link #TURNOVER_DAYS}. Without it every AI committee tabled the motion by a dice roll each month (135 clubs a year).
+     */
+    public static boolean committeeHasGroundsToSack(SaveGame game, Club club, LocalDateTime today) {
+        Person trainer = StaffRoles.trainerOf(game, club);
+        return trainer != null && !changedRecently(game, club, today) && (poorSeason(game, club) || judgedWeak(trainer));
+    }
+
+    /** CUP65-12: the most notices the AI committees give in one day, whatever the calendar (placeholder, D30) */
+    public static final int REVIEWS_PER_DAY = 2;
+
+    /** CUP65-12: days a club whose day was full rolls on to (the review's draw is fixed per club and year, so a later day gives the same verdict) */
+    static final int REVIEW_ROLL_DAYS = 7;
+
+    /** CUP65-12: true on the club's review day and the {@value #REVIEW_ROLL_DAYS} - 1 days after it */
+    static boolean isReviewDue(Club club, java.time.LocalDate day) {
+        for (int k = 0; k < REVIEW_ROLL_DAYS; k++) {
+            if (isReviewDay(club, day.minusDays(k))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** NAC67-36: the days after the season's turn over which the clubs' committees review their trainers (placeholder, D30) */
+    public static final int REVIEW_SPREAD_DAYS = 28;
+
+    /** NAC67-36: the day of the turn window a club's committee reviews its trainer on: fixed by the club, never all on one day */
+    static int reviewOffset(Club club) {
+        return Math.floorMod(keyOf(club).hashCode(), REVIEW_SPREAD_DAYS);
+    }
+
+    /** NAC67-36: true on the club's own day of the {@link #REVIEW_SPREAD_DAYS}-day window that opens at the season's turn */
+    static boolean isReviewDay(Club club, java.time.LocalDate day) {
+        // CUP65-12: the turn of the club's own country's calendar, never the career's: no review in mid-season
+        java.time.LocalDate turn = day.minusDays(reviewOffset(club));
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.nextSeasonStart(club,
+                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(club, turn) - 1).toLocalDate().equals(turn);
     }
 
     /**
@@ -403,10 +508,13 @@ public final class TrainerHiring {
         return poor ? TrainerSearch.REASON_POOR_SEASON : TrainerSearch.REASON_WEAK;
     }
 
-    /** @return true when the club played in a league this season and stands in the bottom third of its table */
+    /** FIX-ARG68-E: matches a club must have played before its table place is a verdict (after two rounds a third of the league is "bottom") (placeholder, D30) */
+    static final int POOR_MIN_MATCHES = 10;
+
+    /** @return true when the club has played {@value #POOR_MIN_MATCHES}+ matches in a league this season and stands in the bottom third of its table */
     static boolean poorSeason(SaveGame game, Club club) {
         com.rndmodgames.futtoboru.data.League league = Leagues.of(game, club);
-        if (league == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() <= 0) {
+        if (league == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() < POOR_MIN_MATCHES) {
             return false;
         }
         List<Club> table = new LeagueStandingsManager().calculateStandings(league);
@@ -459,6 +567,9 @@ public final class TrainerHiring {
                 s.setStatus(TrainerSearch.FILLED);
                 Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " engages " + man.getName() + " "
                         + man.getLastname() + " as " + post);
+                if (club == game.getCurrentClub() && trainer) {
+                    engagedLetter(game, club, man, s, today);
+                }
                 if (club != game.getCurrentClub() && trainer) {
                     news(game, club, today, "trainer_rival_engaged", LetterTokens.club(club),
                             LetterTokens.person(man, fullName(man)),
@@ -487,6 +598,7 @@ public final class TrainerHiring {
             if (p != null && p != owner && p.getId() != null && p.getCurrentClubId() == null
                     && p.getPrimaryProfession() != null && post.getId().equals(p.getPrimaryProfession().getId())
                     && !hasDismissed(game, club, p.getId())
+                    && sameCountry(club, p) // ARG67R-07: an Argentine club's market is its own country's men
                     && !com.rndmodgames.futtoboru.engine.internationals.NationalStaff.employs(game, p.getId())) { // NAT-16
                 pool.add(p);
             }
@@ -504,7 +616,9 @@ public final class TrainerHiring {
             s.getAsks().add(askOf(club, man, s.getPost()));
         }
         ensureModestMan(game, club, s, post, today, root, stream);
-        Club from = Profession.TRAINER.equals(s.getPost()) ? poachTarget(game, club, s) : null; // TRN-02: trainers
+        // TRN-02: trainers; ARG68-17: a club searching because its man was poached does not poach in turn (no chain)
+        Club from = Profession.TRAINER.equals(s.getPost()) && !TrainerSearch.REASON_LEFT.equals(s.getReason())
+                ? poachTarget(game, club, s, today) : null;
         if (from != null && root.fork("trn:poach:" + keyOf(club) + ":" + today.toLocalDate()).nextDouble() < POACH_CHANCE) {
             Person man = StaffRoles.trainerOf(game, from);
             s.getApplicants().add(man.getId());
@@ -512,6 +626,12 @@ public final class TrainerHiring {
             s.setPoached(man.getId(), from.getId());
         }
         s.setApplicantsIn(true);
+    }
+
+    /** ARG67R-07: true when the man is of the club's country (or either is unknown): no English trainer lands in Adrogué */
+    private static boolean sameCountry(Club club, Person man) {
+        return club.getCountry() == null || man.getCountry() == null
+                || java.util.Objects.equals(club.getCountry().getDataId(), man.getCountry().getDataId());
     }
 
     /** @return true when the wage (engine pence a week) is within the committee's band, the one the secretary may agree alone */
@@ -568,13 +688,17 @@ public final class TrainerHiring {
      * club's advert: the best such man (ties by id), or null.
      */
     static Club poachTarget(SaveGame game, Club club, TrainerSearch s) {
+        return poachTarget(game, club, s, null);
+    }
+
+    static Club poachTarget(SaveGame game, Club club, TrainerSearch s, LocalDateTime today) {
         BigDecimal band = Committee.bandWeekly(club);
         Club best = null;
         int bestSkill = -1;
         long bestId = Long.MAX_VALUE;
         for (Club other : ContractManager.uniqueClubs(game)) {
             if (other == club || other.getId() == null || Committee.bandWeekly(other).compareTo(band) >= 0
-                    || searchOf(game, other) != null) {
+                    || searchOf(game, other) != null || changedRecently(game, other, today)) { // ARG68-17
                 continue;
             }
             Person man = StaffRoles.trainerOf(game, other);
@@ -835,6 +959,28 @@ public final class TrainerHiring {
         s.setLetter(m.getId());
     }
 
+    public static final String MSG_ENGAGED = "TRAINER_ENGAGED";
+
+    /**
+     * NAC67-38: the player's club has a new trainer: a letter naming him, the club he comes from (his own, or "the
+     * market" for a man out of work) and the wage a week the committee agreed.
+     */
+    static void engagedLetter(SaveGame game, Club club, Person man, TrainerSearch s, LocalDateTime now) {
+        Club from = s.getPoachedFrom() != null ? game.getClubById(s.getPoachedFrom()) : null;
+        String where = from != null ? LanguageModLoader.format("trainer_engaged_from", LetterTokens.club(from))
+                : LanguageModLoader.getValue("trainer_engaged_market");
+        String terms = com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club,
+                        Shortlists.pounds(s.getEngagedPence())));
+        Message m = message(game, MSG_ENGAGED, MessagePriority.NORMAL, now);
+        m.setTitle(LanguageModLoader.getValue("trainer_engaged_title"));
+        LetterTokens.set(m, LanguageModLoader.format("trainer_engaged_body", LetterTokens.club(club),
+                LetterTokens.person(man, fullName(man)), where, terms));
+        m.setActionData(club.getId());
+        m.setActionScreen(GameScreenId.TRAINING);
+        game.getAllMessages().add(m);
+    }
+
     /** TRN-02: the player's trainer leaves for a bigger club: a letter, the post to fill from the Training page. */
     private static void leftLetter(SaveGame game, Club club, Person man, Club to, LocalDateTime now, LocalDateTime free) {
         Message m = message(game, MSG_LEFT, MessagePriority.NORMAL, now);
@@ -852,17 +998,53 @@ public final class TrainerHiring {
      * the surplus); every other club's change goes to the week's news digest only, with no letter (FIX-ARGREV-10).
      */
     private static void news(SaveGame game, Club rival, LocalDateTime now, String key, Object... args) {
-        if (game.getCurrentClub() == null) {
-            return;
+        if (game.getCurrentClub() == null || !sameCountryClubs(game.getCurrentClub(), rival)) {
+            return; // SCO65-04: a rival trainer of another country's league is no news to this career
         }
         Message m = message(game, MSG_RIVAL, MessagePriority.LOW, now);
-        m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
+        // ARGMD-03: a letter counts against the week's cap whether the weekly cap later folds it or not; a digest-only
+        // note is never a letter, so it carries its own title and is not counted
+        boolean digestOnly = !inPlayersLeague(game, rival)
+                || rivalLettersThisWeek(game, m, now.toLocalDate()) >= RIVAL_LETTERS_PER_WEEK;
+        if (digestOnly) {
+            m.setTitle(LanguageModLoader.getValue("trainer_rival_digest_title"));
+        } else {
+            m.setTitle(LanguageModLoader.getValue("trainer_rival_title"));
+        }
         LetterTokens.set(m, LanguageModLoader.format(key, args)); // LINK-ALL-03: callers mark the names
         m.setActionScreen(GameScreenId.TRAINING);
         game.getAllMessages().add(m);
-        if (!inPlayersLeague(game, rival)) {
+        if (digestOnly) {
             com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate());
         }
+    }
+
+    /** SCO65-04: true when both clubs are of one country (or either is unknown) */
+    static boolean sameCountryClubs(Club a, Club b) {
+        if (b != null && b.isPlaceholderEntrant()) {
+            return false; // NAC67-30: "Champions of Malta" is no rival of any club
+        }
+        return a.getCountry() == null || b == null || b.getCountry() == null
+                || java.util.Objects.equals(a.getCountry().getDataId(), b.getCountry().getDataId());
+    }
+
+    /** ARG67R-07: the rival-trainer letters (not {@code except}) of {@code today}'s week still in the tray */
+    private static int rivalLettersThisWeek(SaveGame game, Message except, java.time.LocalDate today) {
+        java.time.LocalDate from = com.rndmodgames.futtoboru.engine.messages.InboxBudget.weekStart(today);
+        int n = 0;
+        for (Message o : game.getAllMessages()) {
+            if (o != null && o != except && MSG_RIVAL.equals(o.getMessageType()) && !digestTitle(o)
+                    && o.getMessageTime() != null && !o.getMessageTime().toLocalDate().isBefore(from)) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** ARGMD-03: true for a rival note that went straight to the digest (never a letter, never counted) */
+    private static boolean digestTitle(Message o) {
+        return o.getFoldedInto() != null && o.getTitle() != null
+                && o.getTitle().equals(LanguageModLoader.getValue("trainer_rival_digest_title"));
     }
 
     /** @return true when the club plays in the same league as the player's club */

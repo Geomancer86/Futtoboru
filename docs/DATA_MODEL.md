@@ -521,7 +521,7 @@ NAT-02 (NATIONAL_SIDES 2, schema only, no shipped rows yet, no behaviour): `inte
 and dated `format` / `entry` blocks (`from`/`until`, oldest first, no overlap; `entry.slots` = `{body, count, teams?}`); new pack
 files `internationals/editions.json` (`tournament_edition`: a sourced draw in `finals`, or `qualifying` slots + `seeded`/`seed`),
 `windows.json` (`national_window`: `body`, dated, `kind` friendly/tour/qualifier/finals, `months` or `dates`, `assembleDays`,
-`releaseDays`, `maxMatches`) and `posts.json` (`national_posts`: `body`, dated, `posts[]` role/count/appointedBy/contractMonths,
+`releaseDays`, `maxMatches`, optional travel rule `gapNearDays`/`gapFarDays`/`freezeDays`: days between an AI side's legs, same or other confederation, and the days before a tournament it plays in which it may not travel) and `posts.json` (`national_posts`: `body`, dated, `posts[]` role/count/appointedBy/contractMonths,
 `budget{currency, perYear, covers, travelNear?, travelFar?}` (NAT-17: the yearly ledger on `NationalSideState` books wages, away trips and the selection row's `matchFee`; a hard cap refuses hires and trips once spent), `dualRole`, `friendlyRule`). `national_selection` gains optional `leagueStopKinds`, `perClub`,
 `squads[]`, `quota`, `eligibility`, `playerMayRefuse`, `matchFee` + `matchFeeCurrency`, `amateurOnly`. `NationalData` reads all of
 them; validators `check_tournament_editions`, `check_national_windows`, `check_national_posts`, `check_national_refs`; tests

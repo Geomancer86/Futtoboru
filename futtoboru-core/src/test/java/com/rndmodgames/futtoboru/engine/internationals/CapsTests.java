@@ -95,7 +95,7 @@ class CapsTests extends BaseTest {
         assertEquals("1965-03-06", r.getLastDate());
 
         String line = Caps.lines(again).get(0);
-        assertTrue(line.startsWith("2 caps, 1 goals for "), line);
+        assertTrue(line.startsWith("2 caps, 1 goal for "), line);
         assertTrue(line.contains("(first 1965 v "), line);
         assertFalse(line.contains("nat09_"), line);
     }

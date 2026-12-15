@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2701,
+  "next": 2702,
   "ids": {
     "continent": {
       "africa": 38,
@@ -454,7 +454,8 @@
       "langlands-park": 1786,
       "raploch-park": 1787,
       "well-village-cricket-field": 1788,
-      "thistle-park-paisley": 1789
+      "thistle-park-paisley": 1789,
+      "wembley": 2701
     },
     "person": {
       "fred-dewhurst-1863": 361,

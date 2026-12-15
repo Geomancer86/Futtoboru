@@ -4,6 +4,9 @@ import java.util.function.IntFunction;
 
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * The words of the match screen's newspaper ticker (E-21f, H2): one short line for each event shown at the KEY and
@@ -15,6 +18,19 @@ public final class MatchTickerText {
     /** The level the ticker starts at: key events and the extended ones (shots, saves, fouls given, knocks). */
     public static final MatchEventLevel DEFAULT_LEVEL = MatchEventLevel.EXTENDED;
 
+    /**
+     * FIX-FOULS65 (MATCHREV-02, placeholder D30): below the full feed a side's routine fouls are not told one by one;
+     * every this many fouls of a side the reporter says they are piling up.
+     */
+    public static final int FOUL_TALLY_EVERY = 3;
+    /**
+     * FIX-FOULS65 (placeholder D30): a foul this far or more from the centre spot along the pitch (about 30 m or less
+     * from a goal line on a League ground) is a free kick in shooting or crossing range, told on its own.
+     */
+    static final double DANGER_FROM_CENTRE_M = 25.0;
+
+    private final String homeName;
+    private final String awayName;
     private final Commentary commentary;
     /** MD-02c: the level the player chose (key / extended / full) */
     private MatchEventLevel level = DEFAULT_LEVEL;
@@ -23,7 +39,33 @@ public final class MatchTickerText {
      * @param surname the surname of the man a player ref names, null when unknown
      */
     public MatchTickerText(String homeName, String awayName, IntFunction<String> surname) {
+        this.homeName = homeName;
+        this.awayName = awayName;
         this.commentary = new Commentary(homeName, awayName, surname);
+    }
+
+    /** FIX-FOULS65: true when the feed folds routine fouls into a tally (every level below full). */
+    public boolean foldsFouls() {
+        return level != MatchEventLevel.FULL;
+    }
+
+    /** FIX-FOULS65: a foul given (any kind, handball and carrying too). */
+    public static boolean foulGiven(MatchEvent e) {
+        return e != null && e.type() == MatchEventType.FOUL && e.given();
+    }
+
+    /**
+     * FIX-FOULS65: a routine foul, folded below the full feed: given, nobody sent off for it ({@code sentOff}: a
+     * sending-off of its offender on the same tick), and not a free kick in range of goal
+     * ({@link #DANGER_FROM_CENTRE_M}, a penalty included).
+     */
+    public static boolean routineFoul(MatchEvent e, boolean sentOff) {
+        return foulGiven(e) && !sentOff && Math.abs(e.x()) < DANGER_FROM_CENTRE_M;
+    }
+
+    /** FIX-FOULS65: "Fouls are piling up: 6 for United" ({@code count} of {@code side}'s fouls so far). */
+    public String foulTally(Team side, int count) {
+        return LanguageModLoader.format("watch_cm_fouls_piling", count, side == Team.HOME ? homeName : awayName);
     }
 
     /** True when the ticker prints this event at its level. */
@@ -68,6 +110,16 @@ public final class MatchTickerText {
     /** ERA-1891-VIEW: a referee on the field and two linesmen (from 1891-92) instead of two deciding umpires. */
     public void linesmen(boolean linesmen) {
         commentary.linesmen(linesmen);
+    }
+
+    /** ARGMD-05: the name of the rivalry the two clubs share (null: none), told in the first kick-off's line. */
+    public void rivalry(String rivalry) {
+        commentary.rivalry(rivalry);
+    }
+
+    /** FIX-LEFTOVERS-1213: neutral linesmen (1965) instead of club linesmen. */
+    public void neutral(boolean neutral) {
+        commentary.neutral(neutral);
     }
 
     /** True for the lines the ticker sets in heavier type (goals, the whistles, the woodwork). */

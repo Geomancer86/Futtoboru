@@ -139,7 +139,11 @@ public class LeagueDetailScreenTable extends VisTable {
         contentTable.add(CompetitionUi.title(selectedLeague.getName() != null
                 ? com.rndmodgames.futtoboru.engine.season.Leagues.shownTitle(currentGame, selectedLeague) // FIX-ARGREV-07
                 : LanguageModLoader.getValue("competitions_unnamed_league"))).padLeft(pad).padTop(pad).row();
-        int clubCount = (selectedLeague.getLeagueClubs() != null) ? selectedLeague.getLeagueClubs().size() : 0;
+        // FIX-NAC67-G (NAC67-18/19/21): a stage's page (the Nacional, the Reclasificatorio) counts and tables its own clubs
+        stage = com.rndmodgames.futtoboru.engine.season.StageTables.of(currentGame, selectedLeague,
+                currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null);
+        int clubCount = stage != null ? stage.clubs().size()
+                : (selectedLeague.getLeagueClubs() != null) ? selectedLeague.getLeagueClubs().size() : 0;
         StringBuilder info = new StringBuilder();
         if (selectedLeague.getCountry() != null) {
             info.append(LanguageModLoader.format("league_country", selectedLeague.getCountry().getCommonName())).append("   ·   ");
@@ -206,10 +210,12 @@ public class LeagueDetailScreenTable extends VisTable {
 
         // Standings (F-14): position, zone mark, movement, crest, club, P W D L F A GD or GAv Pts, form
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_standings"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
-        List<LeagueTableData.Row> table = LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub(),
-                com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, selectedLeague));
+        List<LeagueTableData.Row> table = stage != null
+                ? LeagueTableData.rows(currentGame, stage.rows(), currentGame.getCurrentClub())
+                : LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, selectedLeague));
         // RS-01: a division in regional sections shows each section's own table under its name
-        List<LeagueTableData.Section> sections = LeagueTableData.sections(selectedLeague,
+        List<LeagueTableData.Section> sections = stage != null ? List.of() : LeagueTableData.sections(selectedLeague,
                 currentGame.getCurrentClub(), currentGame.getGameDate());
         VisTable left = new VisTable();
         left.top().left();
@@ -222,7 +228,16 @@ public class LeagueDetailScreenTable extends VisTable {
         if (!started) {
             addEmptyState(pad);
         }
-        if (table.isEmpty()) {
+        if (stage != null && stage.finished()) { // NAC67-19: the decided stage's table stays until the next opens
+            Club champion = currentGame.getClubById(stage.champion());
+            WrapLabel done = new WrapLabel(LanguageModLoader.format("league_stage_final_open", stage.name(),
+                    champion != null ? champion.getName() : LanguageModLoader.getValue("unknown")));
+            done.setName(STAGE_FINAL_NAME);
+            left.add(done).padLeft(pad).padTop(UiTheme.space("xs")).left().growX().row();
+        }
+        if (stage != null) {
+            addStandings(table, pad, false);
+        } else if (table.isEmpty()) {
             addParticipatingClubs(pad);
         } else if (!sections.isEmpty()) {
             for (LeagueTableData.Section section : sections) {
@@ -307,6 +322,12 @@ public class LeagueDetailScreenTable extends VisTable {
         }
         contentTable.add().height(UiTheme.space("lg")).row();
     }
+
+    /** FIX-NAC67-G: the stage table the page shows (the Nacional, the Reclasificatorio), or null for the division's */
+    private com.rndmodgames.futtoboru.engine.season.StageTables.View stage;
+
+    /** NAC67-19: the actor name of the "final table of a decided stage" line (layout tests) */
+    public static final String STAGE_FINAL_NAME = "league-stage-final";
 
     /** DESK-ART: the actor name of a standings row's crest (layout tests) */
     public static final String CREST_ROW_NAME = "league-row-crest";
@@ -564,7 +585,8 @@ public class LeagueDetailScreenTable extends VisTable {
             return;
         }
         VisTable bar = new VisTable(true);
-        boolean mine = selectedLeague.getLeagueClubs() != null && selectedLeague.getLeagueClubs().contains(own);
+        boolean mine = stage != null ? stage.clubs().contains(own.getId())
+                : selectedLeague.getLeagueClubs() != null && selectedLeague.getLeagueClubs().contains(own);
         VisTextButton primary;
         if (mine) {
             Match next = HomeDashboard.nextMatch(own, currentGame.getGameDate());
@@ -607,10 +629,11 @@ public class LeagueDetailScreenTable extends VisTable {
             bar.add(primary).left();
         }
         if (mine) { // where the club stands
-            for (LeagueTableData.Row r : LeagueTableData.rows(selectedLeague, own,
-                    com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, selectedLeague))) {
+            for (LeagueTableData.Row r : stage != null ? LeagueTableData.rows(currentGame, stage.rows(), own)
+                    : LeagueTableData.rows(selectedLeague, own,
+                            com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, selectedLeague))) {
                 if (r.own()) {
-                    int clubs = selectedLeague.getLeagueClubs().size();
+                    int clubs = stage != null ? stage.clubs().size() : selectedLeague.getLeagueClubs().size();
                     bar.add(CompetitionUi.dim(LanguageModLoader.format("uxp_league_your_row", r.position(), clubs, r.points())))
                             .left();
                     break;

@@ -866,6 +866,11 @@ public class DatabaseLoader {
         return competitionDataId == null ? null : competitionAuthorities.get(competitionDataId);
     }
 
+    /** FIX-REV3-ARG (REV3-12): the day authority {@code dataId} was dissolved (authorities.json), or null while it lives */
+    public java.time.LocalDate getAuthorityDissolved(String dataId) {
+        return dataId == null ? null : authorityDissolved.get(dataId);
+    }
+
     /**
      * ARG-PLAY-7: the day the authority of a competition (competitions.json {@code authority}) was dissolved
      * (authorities.json {@code dissolved}: the 1891 Argentine league's body, 1892), or null: from then on its league
@@ -1484,6 +1489,9 @@ public class DatabaseLoader {
         for (DataRecord r : data.records("economy", season)) {
             com.rndmodgames.futtoboru.data.ClubEconomy e = new com.rndmodgames.futtoboru.data.ClubEconomy();
             e.setStanding(r.str("standing"));
+            if (r.has("country")) { // ECO-SCO65: a country's own row of its standing
+                e.setCountry(r.str("country"));
+            }
             e.setStartingBalance(r.decimal("startingBalance"));
             e.setLeagueAdmissionPence(r.decimal("leagueAdmissionPence").doubleValue());
             e.setCupAdmissionPence(r.decimal("cupAdmissionPence").doubleValue());
@@ -1493,6 +1501,9 @@ public class DatabaseLoader {
             e.setSubscriptions(r.decimal("subscriptions"));
             e.setOverheads(r.decimal("overheads").doubleValue());
             e.setFriendlyChance(r.decimal("friendlyChance").doubleValue());
+            if (r.has("idleFriendlyChance")) { // ARG67R-01
+                e.setIdleFriendlyChance(r.decimal("idleFriendlyChance").doubleValue());
+            }
             if (r.has("friendlyGuarantee")) {
                 e.setFriendlyGuarantee(r.decimal("friendlyGuarantee").doubleValue());
             }
@@ -1508,6 +1519,12 @@ public class DatabaseLoader {
                     steps.add(x.asDouble());
                 }
                 e.setAdmissionSteps(steps.stream().mapToDouble(Double::doubleValue).toArray());
+            }
+            if (r.has("wageShare")) { // ENG65M-03: the committee's wage share of receipts
+                e.setWageShare(r.decimal("wageShare").doubleValue());
+            }
+            if (r.has("leagueCrowdCarry")) { // CAL-GATE88-B: the clubs' own crowds carried into a season without a curve
+                e.setLeagueCrowdCarry(r.bool("leagueCrowdCarry", false));
             }
             if (r.has("leagueCrowdScale")) { // CAL-GATE65b: the League crowd curve on members' money
                 java.util.List<Double> levels = new ArrayList<>();
@@ -1608,10 +1625,11 @@ public class DatabaseLoader {
 
     /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
     public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
-        if (!rating.continuous()) {
+        GameData.Evidence ev = rating.evidence();
+        // FILL-R: a generated man's banded R has no confidence and no counted facts: no evidence line (as his tier had)
+        if (!rating.continuous() || ev == null && rating.confidence() == null) {
             return com.rndmodgames.futtoboru.data.RatingBasis.hand();
         }
-        GameData.Evidence ev = rating.evidence();
         return new com.rndmodgames.futtoboru.data.RatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.Kind.EVIDENCE,
                 rating.r(), rating.confidence(), ev == null ? null : ev.leagueApps(),
                 ev == null ? null : ev.leagueGoals(), ev == null ? null : ev.cupApps(), ev == null ? null : ev.caps(),
@@ -2036,6 +2054,7 @@ public class DatabaseLoader {
         club.setCountry(countriesByDataId.get(record.ref("country")));
         club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(record)); // W65-15
         club.setPlace(placesByDataId.get(record.ref("place")));
+        com.rndmodgames.futtoboru.system.data.Provinces.apply(club, record.str("province", null)); // FIX-ASMR-03
         club.setClubBalance(startingBalance(season, club.getDataId(), true));
         DataRecord ground = groundOf(data, record.id(), season);
         if (ground != null) {
@@ -2100,6 +2119,7 @@ public class DatabaseLoader {
         club.setCountry(countriesByDataId.get(record.ref("country")));
         club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(record)); // W65-15
         club.setPlace(placesByDataId.get(record.ref("place")));
+        com.rndmodgames.futtoboru.system.data.Provinces.apply(club, record.str("province", null)); // FIX-ASMR-03
         club.setClubBalance(startingBalance(year, club.getDataId(), false));
         DataRecord ground = null;
         DataRecord squad = squadOf(data, record.id(), squadSeason);
@@ -2322,12 +2342,19 @@ public class DatabaseLoader {
             club.setCountry(countriesByDataId.get(clubRecord.ref("country")));
             club.setStateHistory(com.rndmodgames.futtoboru.system.data.StatesByDate.stateHistoryOf(clubRecord)); // W65-15
             club.setPlace(placesByDataId.get(clubRecord.ref("place")));
+            com.rndmodgames.futtoboru.system.data.Provinces.apply(club, clubRecord.str("province", null)); // FIX-ASMR-03
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
+            // ECO-COVER: only a club with no balance in data at all (no squad balance, no economy row of its standing)
+            club.setBalanceFromFallback(!sq.has("balance") && !hasEconomyRow(startYear, club.getDataId(),
+                    leagueClubs.contains(club.getDataId())));
 
             if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
                 club.setSubscriptions(sq.decimal("subscriptions"));
+            }
+            if (sq.has("leagueCrowdAverage")) { // ENG65C-04: its sourced League home average (people)
+                club.setLeagueCrowdAverage(sq.integer("leagueCrowdAverage"));
             }
             if (sq.has("foreignGuarantee")) { // ECO65-PH3: what the club pays a foreign visitor (shillings)
                 club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
@@ -2344,7 +2371,8 @@ public class DatabaseLoader {
             if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
                 packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(
                         sq.ref("currency"), sq.decimal("balance"), sq.has("wageBill") ? sq.decimal("wageBill") : null,
-                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president")));
+                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president"),
+                        "means".equals(sq.str("wageBillFit", null))));
             }
 
             // Ground
@@ -2691,6 +2719,18 @@ public class DatabaseLoader {
                 leagueClub).getStanding();
         return com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear), standing)
                 .getStartingBalance();
+    }
+
+    /** ECO-COVER: true when the data's economy rows hold a row for the club's standing (its starting balance is data) */
+    private boolean hasEconomyRow(int startYear, String clubDataId, boolean leagueClub) {
+        String standing = com.rndmodgames.futtoboru.data.ContractBand.forClub(getContractBands(startYear), clubDataId,
+                leagueClub).getStanding();
+        for (com.rndmodgames.futtoboru.data.ClubEconomy e : getEconomies(startYear)) {
+            if (e != null && e.getStanding() != null && e.getStanding().equals(standing)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** G-12a: the club economies of the latest data season starting on or before {@code startYear} (may be empty) */

@@ -45,7 +45,35 @@ final class MessageView {
         if (message.getSender() != null) {
             return message.getSender().toUpperCase(Locale.ROOT);
         }
-        return LanguageModLoader.getValue("inbox_sender_secretary");
+        String bySource = sourceKey(message.getMessageType());
+        return LanguageModLoader.getValue(bySource != null ? bySource : "inbox_sender_secretary");
+    }
+
+    /** NATARG-03: the sender key of a national letter by its source: the press, the authority, or the committee. */
+    static String sourceKey(String type) {
+        if (type == null) {
+            return null;
+        }
+        switch (type) {
+        case com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.MSG_PREVIEW:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.MSG_REPORT:
+            return "inbox_sender_press";
+        case com.rndmodgames.futtoboru.engine.internationals.NationalJob.MSG_APPOINTED:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalJob.MSG_SQUAD:
+        case com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP:
+        case com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps.MSG:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalInvites.MSG_INVITE:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalInvites.MSG_ARRANGED:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalOffers.MSG_INVITED:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalOffers.MSG_NOT_CHOSEN:
+            return "inbox_sender_authority";
+        case com.rndmodgames.futtoboru.engine.internationals.NationalAims.MSG_AIM:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalAims.MSG_VERDICT:
+        case com.rndmodgames.futtoboru.engine.internationals.NationalAims.MSG_DISMISSED:
+            return "inbox_sender_committee";
+        default:
+            return null;
+        }
     }
 
     /** POL-25: where a name link in a letter goes (the game's menu; a test passes its own to watch the targets) */

@@ -129,10 +129,29 @@ public class Club implements Serializable {
     private java.math.BigDecimal subscriptions;
 
     /**
+     * ENG65C-04: the crowd the club's League home matches centre on, people, from its start squad's
+     * {@code leagueCrowdAverage} (its sourced 1965-66 home average); null = the curve on its members' money. Optional in saves.
+     */
+    private Integer leagueCrowdAverage;
+
+    /**
+     * CAL-GATE88-B: the division level (effective, 1 = top) its {@link #leagueCrowdAverage} was carried at by the last
+     * season rollover ({@code engine.finances.CarriedCrowd}); null = the level it plays at (a start squad's figure).
+     * Optional in saves.
+     */
+    private Integer leagueCrowdLevel;
+
+    /**
      * ECO65-PH3: what this club pays a FOREIGN visiting side for a friendly at its ground, in shillings, scaled by its
      * division (squad {@code foreignGuarantee}); null = the visitors' standing figure ({@code friendlyGuarantee}).
      */
     private java.math.BigDecimal foreignGuarantee;
+
+    /**
+     * NAC67-30: true for an invented continental entrant ("Champions of Malta"): it lives in its own competition only,
+     * never in another club's rival news, digest or friendly pool. Optional in saves (false).
+     */
+    private boolean placeholderEntrant;
 
     /**
      * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
@@ -163,6 +182,12 @@ public class Club implements Serializable {
      * Club Finances
      */
     private BigDecimal clubBalance;
+
+    /**
+     * ECO-COVER: true when the start data gave the club no balance of its own and the loader fell back to its standing's
+     * starting balance (the only balance the start may still raise to its close-season cover); never saved.
+     */
+    private transient boolean balanceFromFallback;
 
     /**
      * ECO-05 (D73, ECONOMY_1965 §2.5): the id of the money the club keeps its books in ({@code currencies.json}),
@@ -709,6 +734,14 @@ public class Club implements Serializable {
         return clubBalance;
     }
 
+    public boolean isBalanceFromFallback() {
+        return balanceFromFallback;
+    }
+
+    public void setBalanceFromFallback(boolean balanceFromFallback) {
+        this.balanceFromFallback = balanceFromFallback;
+    }
+
     public void setClubBalance(BigDecimal clubBalance) {
         this.clubBalance = clubBalance;
     }
@@ -1033,6 +1066,14 @@ public class Club implements Serializable {
         return subscriptions;
     }
 
+    public boolean isPlaceholderEntrant() {
+        return placeholderEntrant;
+    }
+
+    public void setPlaceholderEntrant(boolean placeholderEntrant) {
+        this.placeholderEntrant = placeholderEntrant;
+    }
+
     public java.math.BigDecimal getForeignGuarantee() {
         return foreignGuarantee;
     }
@@ -1043,5 +1084,23 @@ public class Club implements Serializable {
 
     public void setSubscriptions(java.math.BigDecimal subscriptions) {
         this.subscriptions = subscriptions;
+    }
+
+    /** ENG65C-04: the crowd its League home matches centre on, or null for the curve on its members' money */
+    public Integer getLeagueCrowdAverage() {
+        return leagueCrowdAverage;
+    }
+
+    public void setLeagueCrowdAverage(Integer leagueCrowdAverage) {
+        this.leagueCrowdAverage = leagueCrowdAverage;
+    }
+
+    /** CAL-GATE88-B: the level its own crowd was carried at, or null for the level it plays at */
+    public Integer getLeagueCrowdLevel() {
+        return leagueCrowdLevel;
+    }
+
+    public void setLeagueCrowdLevel(Integer leagueCrowdLevel) {
+        this.leagueCrowdLevel = leagueCrowdLevel;
     }
 }

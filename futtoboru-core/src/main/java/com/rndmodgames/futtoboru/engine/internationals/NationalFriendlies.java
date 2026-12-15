@@ -37,6 +37,10 @@ public final class NationalFriendlies {
     public static final String R_BUSY = "busy";
     public static final String R_LIMIT = "limit";
     public static final String R_DECLINED = "declined";
+    /** FIX-NATREV-B (NATREV-01): a tour stays in one region; a side may not travel to a match just before its tournament; legs need days between them */
+    public static final String R_REGION = "region";
+    public static final String R_TOURNAMENT = "tournament";
+    public static final String R_TRAVEL = "travel";
     /** NAT-17: the body's budget for the year has no room for the trip */
     public static final String R_BUDGET = "budget";
 
@@ -83,13 +87,21 @@ public final class NationalFriendlies {
         }
         for (int i = CallUps.NOTICE_DAYS; i <= HORIZON_DAYS; i++) {
             LocalDate d = today.plusDays(i);
-            NationalData.Window ours = window(w, mine, d);
-            NationalData.Posts rule = ours == null ? null : w.national().posts(ours.body(), d);
-            if (ours != null && (rule == null || !RULE_BODY.equals(rule.friendlyRule())) && !opponents(game, d).isEmpty()) {
+            if (offerable(game, w, mine, d)) {
                 out.add(d);
             }
         }
         return out;
+    }
+
+    /**
+     * NATARG-15: the one rule for "a window is open": the player's body has a window on {@code d}, does not arrange the
+     * friendlies itself, and a side exists to offer to. The Arrange card ({@link #days}) and the desk's line share it.
+     */
+    static boolean offerable(SaveGame game, AwayWindows w, String mine, LocalDate d) {
+        NationalData.Window ours = window(w, mine, d);
+        NationalData.Posts rule = ours == null ? null : w.national().posts(ours.body(), d);
+        return ours != null && (rule == null || !RULE_BODY.equals(rule.friendlyRule())) && !opponents(game, d).isEmpty();
     }
 
     /** The offer on the loaded data. */
@@ -132,6 +144,25 @@ public final class NationalFriendlies {
                 return no(R_BUSY);
             }
         }
+        boolean tourKind = AiWindows.KIND_TOUR.equals(ours.kind());
+        boolean sameRegion = sameRegion(windows, mine, opponent, date);
+        if (tourKind && !sameRegion) {
+            return no(R_REGION);
+        }
+        String traveller = tourKind || !home ? mine : opponent;
+        NationalData.Window tw = traveller.equals(mine) ? ours : theirs;
+        if (AiWindows.frozen(windows, known, traveller, date, tw)) {
+            return no(R_TOURNAMENT);
+        }
+        int gap = sameRegion ? AiWindows.nearGap(tw) : AiWindows.farGap(tw);
+        for (String side : new String[] { mine, opponent }) {
+            int need = side.equals(traveller) ? gap : AiWindows.nearGap(side.equals(mine) ? ours : theirs);
+            for (CallUps.Fixture f : around(game, known, date, gap)) {
+                if (involves(f, side) && !f.date().equals(date) && Math.abs(f.date().toEpochDay() - date.toEpochDay()) < need) {
+                    return no(R_TRAVEL);
+                }
+            }
+        }
         if (arrangedIn(game, mine, ours) >= Math.max(1, ours.maxMatches())
                 || arrangedIn(game, opponent, theirs) >= Math.max(1, theirs.maxMatches())) {
             return no(R_LIMIT);
@@ -139,7 +170,11 @@ public final class NationalFriendlies {
         boolean far = !String.valueOf(continent.apply(mine)).equals(String.valueOf(continent.apply(opponent)));
         boolean tour = AiWindows.KIND_TOUR.equals(ours.kind());
         NationalData.Posts budget = today == null ? null : national.posts(ours.body(), today);
-        double trip = budget == null || (home && !tour) ? 0 : (far || tour ? budget.travelFar() : budget.travelNear());
+        CallUps.Fixture planned = new CallUps.Fixture("arr-" + date + "-" + (home ? mine : opponent) + "-v-"
+                + (home ? opponent : mine), date, home ? mine : opponent, home ? opponent : mine, "", "");
+        double trip = budget == null || (home && !tour) ? 0
+                : tour && !far ? budget.travelFar() * NationalBudget.party(mine, planned) / NationalBudget.RATE_PARTY
+                        : NationalBudget.tripCost(budget, mine, opponent, planned); // NATARG-17: the cost matchCosts books
         if (trip > 0 && !NationalBudget.canAfford(game, budget, mine, today, trip)) {
             return no(R_BUDGET);
         }
@@ -153,11 +188,24 @@ public final class NationalFriendlies {
         }
         String h = home ? mine : opponent;
         String a = home ? opponent : mine;
-        CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, "",
+        CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, CallUps.groundOf(h),
                 tour ? AiWindows.KIND_TOUR : AiWindows.KIND_FRIENDLY);
         game.getArrangedFriendlies().add(f);
         NationalBudget.charge(game, budget, mine, today, NationalBudget.TRAVEL, opponent, trip);
         return new Reply(true, R_ACCEPTED, f);
+    }
+
+    /** The known fixtures plus the AI's near {@code date}, so a leg keeps its days from both. */
+    private static List<CallUps.Fixture> around(SaveGame game, List<CallUps.Fixture> known, LocalDate date, int gap) {
+        List<CallUps.Fixture> all = new ArrayList<>(known);
+        all.addAll(AiWindows.upcoming(game, date.minusDays(gap), 2 * gap, known));
+        return all;
+    }
+
+    private static boolean sameRegion(AwayWindows windows, String a, String b, LocalDate day) {
+        String ra = windows.region(a, day);
+        String rb = windows.region(b, day);
+        return ra == null || rb == null || ra.equals(rb);
     }
 
     private static Reply no(String reason) {
@@ -189,7 +237,7 @@ public final class NationalFriendlies {
         return c == null || c.existsOn(day);
     }
 
-    private static String continent(String country) {
+    static String continent(String country) {
         DatabaseLoader db = DatabaseLoader.getInstance();
         Country c = db == null ? null : db.getCountryByDataId(country);
         return c == null || c.getContinent() == null ? null : c.getContinent().getDataId();

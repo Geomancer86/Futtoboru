@@ -960,12 +960,32 @@ public final class ForeignLeagues {
          *                 letter and final place) or "SF1" (the winner of the first semi-final); empty: the default shape
          * @param tie      semi-finals/semi-final/final: {@link #TIE_TABLE} (default, also {@code goals-for}), or {@link #TIE_EXTRA_TIME}, {@link #TIE_REPLAY}, {@link #TIE_PENALTIES} joined by {@code +}
          * @param venue    semi-finals/semi-final/final: {@link #VENUE_NEUTRAL}, or null for the first club's ground
+         * @param days     semi-finals/final (PACK-ARG67Z): the printed day of each tie as {@code MM-dd}, in the order of
+         *                 the stage's pairings (empty: the default spacing after the zones)
+         * @param grounds  semi-finals/final (PACK-ARG67Z): the club data id whose ground hosts each tie, in the order of
+         *                 the pairings ("" or missing: none printed, the stage's default ground)
          */
         public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
-                List<List<String>> members, List<String> pairs, String tie, String venue) {
+                List<List<String>> members, List<String> pairs, String tie, String venue, List<String> days,
+                List<String> grounds) {
+            public Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
+                    List<List<String>> members, List<String> pairs, String tie, String venue) {
+                this(kind, zones, qualify, clubs, position, legs, members, pairs, tie, venue, List.of(), List.of());
+            }
+
             public Stage(String kind, int zones, int qualify, int clubs, int position, int legs,
                     List<List<String>> members) {
                 this(kind, zones, qualify, clubs, position, legs, members, List.of(), null, null);
+            }
+
+            /** @return the printed day {@code MM-dd} of the {@code i}-th tie, or null */
+            public String dayOf(int i) {
+                return days != null && i < days.size() && !days.get(i).isEmpty() ? days.get(i) : null;
+            }
+
+            /** @return the club data id hosting the {@code i}-th tie, or null when none is printed */
+            public String groundOf(int i) {
+                return grounds != null && i < grounds.size() && !grounds.get(i).isEmpty() ? grounds.get(i) : null;
             }
 
             public Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {

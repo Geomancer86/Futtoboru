@@ -370,6 +370,11 @@ public class ScriptsManager {
         // P2-11: the season runs to the league's last match day of the era calendar (mid-April)
         edition.setEndDate(edition.getStartDate() != null
                 ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(edition.getStartDate().toLocalDate(), league.calendarKey()).leagueEnd() : null);
+        if (edition.getStartDate() != null) { // PACK-ARG67Z: the dated format's printed last day
+            edition.setEndDate(com.rndmodgames.futtoboru.engine.season.LeagueFormat.endOf(league.getDataId(),
+                    com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(edition.getStartDate().toLocalDate(),
+                            league.calendarKey()).getStartYear(), edition.getStartDate(), edition.getEndDate()));
+        }
 
         setParticipants(edition, clubIds);
 
@@ -538,9 +543,32 @@ public class ScriptsManager {
                     if (seasonStart.toLocalDate().isBefore(calendar.leagueOpening())) {
                         seasonStart = calendar.leagueOpening().atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
                     }
+                    seasonStart = welcomeStart(seasonStart, firstLeagueDay, currentGame.getGameDate()); // REV-SCO65
                     java.time.LocalDateTime seasonEnd = calendar.leagueClosing()
                             .atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
                     
+                    // ARG67R-03: the letter gives this league's own first and last match day, not its country's calendar
+                    if (fixtures != null) {
+                        java.time.LocalDateTime first = null;
+                        java.time.LocalDateTime last = null;
+                        for (com.rndmodgames.futtoboru.data.Match fixture : fixtures) {
+                            java.time.LocalDateTime at = fixture == null ? null : fixture.getMatchDateTime();
+                            if (at != null && (first == null || at.isBefore(first))) {
+                                first = at;
+                            }
+                            if (at != null && (last == null || at.isAfter(last))) {
+                                last = at;
+                            }
+                        }
+                        if (first != null && !first.isBefore(seasonStart)) {
+                            seasonStart = first;
+                        }
+                        if (last != null) {
+                            seasonEnd = last;
+                        }
+                    }
+                    seasonEnd = splitSeasonEnd(league, seasonStart, seasonEnd); // NAC67-08: the final's day
+
                     // Only send league welcome message to player's club (if player has a club)
                     com.rndmodgames.futtoboru.data.Club playerClub = currentGame.getCurrentClub();
                     if (playerClub != null && league.getLeagueClubs() != null) {
@@ -808,20 +836,32 @@ public class ScriptsManager {
             com.rndmodgames.futtoboru.engine.messages.MessageManager messageManager = 
                 gameInstance.getGameEngine().getMessageManager();
             
-            if (messageManager != null) {
+            Club mineForCup = currentGame.getCurrentClub();
+            if (messageManager != null && (mineForCup == null
+                    || com.rndmodgames.futtoboru.engine.cup.NationalCups.member(currentGame, cup, mineForCup))) { // REV-SCO65: no FA Cup news for a Scottish club
                 // Creation Announcement
                 com.rndmodgames.futtoboru.data.Message creationMsg = new com.rndmodgames.futtoboru.data.Message();
                 creationMsg.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.CUP);
+                creationMsg.setMessageType("CUP_CREATED"); // R88-03
                 creationMsg.setPriority(com.rndmodgames.futtoboru.data.MessagePriority.URGENT);
                 creationMsg.setTitle(com.rndmodgames.localization.LanguageModLoader.format("msg_cup_created_title", cupName));
                 // P2-14: the cup opens on its calendar day (October); its first round is drawn later (January), by
                 // AuthorityManager on the calendar's draw day, which then sends the mandatory draw message
                 java.time.LocalDate drawDay = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(gameDate)
                         .withCup(cup.getDataId()).cupFirstDraw();
-                creationMsg.setPlainTextMessage(com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_text",
-                        edition.getName(), edition.getParticipantClubsIds().size(),
-                        com.rndmodgames.futtoboru.engine.messages.MessageManager.formatDay(drawDay.getDayOfMonth(),
-                                drawDay.getMonthValue(), drawDay.getYear())));
+                // FIX-SCO65-B (SCO65-01/06): a sectional cup opens with its sections, not qualifying rounds, and the
+                // count of clubs agrees with the sections they are drawn into
+                com.rndmodgames.futtoboru.engine.cup.CupStructure.Stage sectional = com.rndmodgames.futtoboru.engine.cup.CupGroupStage
+                        .stageOf(currentGame, cup, edition);
+                String drawText = com.rndmodgames.futtoboru.engine.messages.MessageManager.formatDay(drawDay.getDayOfMonth(),
+                        drawDay.getMonthValue(), drawDay.getYear());
+                creationMsg.setPlainTextMessage(sectional != null
+                        ? com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_sections_text",
+                                edition.getName(), edition.getParticipantClubsIds().size(),
+                                com.rndmodgames.futtoboru.engine.cup.CupGroups
+                                        .sections(sectional, edition.getParticipantClubsIds()).size(), drawText)
+                        : com.rndmodgames.localization.LanguageModLoader.format("msg_cup_opened_text",
+                                edition.getName(), edition.getParticipantClubsIds().size(), drawText));
                 creationMsg.setScheduledDate(gameDate);
                 creationMsg.setIsMandatory(false);
                 messageManager.deliverMessage(creationMsg);
@@ -831,6 +871,35 @@ public class ScriptsManager {
         script.setIsExecuted(true);
         Log.info(Log.ENGINE_SCRIPTS, "CUP CREATION SUCCESSFUL!");
         Log.info(Log.ENGINE_SCRIPTS, "========================================");
+    }
+
+    /**
+     * NAC67-08 (D80): a split year's first tournament ends with its knock-out, whose final is not drawn when the welcome
+     * goes out: the season closes on the edition's own last day (the final's, set by {@code SplitYear.open} from the
+     * data), not on the last zone fixture. Any other league: {@code fromFixtures} as given.
+     */
+    static java.time.LocalDateTime splitSeasonEnd(com.rndmodgames.futtoboru.data.League league,
+            java.time.LocalDateTime seasonStart, java.time.LocalDateTime fromFixtures) {
+        if (league == null || seasonStart == null
+                || !com.rndmodgames.futtoboru.engine.season.SplitYear.splits(league, seasonStart.getYear())) {
+            return fromFixtures;
+        }
+        com.rndmodgames.futtoboru.data.CompetitionEdition e =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.editionFor(league, seasonStart);
+        java.time.LocalDateTime end = e != null ? e.getEndDate() : null;
+        if (end == null || (fromFixtures != null && !end.isAfter(fromFixtures))) {
+            return fromFixtures;
+        }
+        return end.toLocalDate().atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
+    }
+
+    /**
+     * REV-SCO65: the opening the league welcome names is the day of the first fixture just generated (Scotland's
+     * opens on a Wednesday, the 25th, before the Saturday rhythm), not the calendar's Saturday; none yet: as given.
+     */
+    static java.time.LocalDateTime welcomeStart(java.time.LocalDateTime calendarOpening,
+            java.time.LocalDateTime firstLeagueDay, java.time.LocalDateTime today) {
+        return firstLeagueDay != null && today != null && firstLeagueDay.isAfter(today) ? firstLeagueDay : calendarOpening;
     }
 
     /**

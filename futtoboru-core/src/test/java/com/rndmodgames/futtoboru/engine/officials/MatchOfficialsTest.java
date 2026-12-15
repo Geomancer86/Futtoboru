@@ -256,15 +256,8 @@ class MatchOfficialsTest {
                 0, false, false, null, 0, DAY.toLocalDate(), play, null);
     }
 
+    /** the bundle as the game sees it: base plus fragments (FIX-MATCHREV keys live in a fragment) */
     private static Properties bundle(String lang) {
-        Properties p = new Properties();
-        try (InputStream in = MatchOfficialsTest.class.getClassLoader()
-                .getResourceAsStream("mods/language/BaseBundle_" + lang + ".properties")) {
-            assertNotNull(in, lang);
-            p.load(in);
-        } catch (IOException e) {
-            throw new AssertionError(e);
-        }
-        return p;
+        return com.rndmodgames.localization.BundleFragments.builtIn(lang);
     }
 }

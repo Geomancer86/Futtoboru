@@ -1571,6 +1571,11 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance),
                 messageManager != null ? messageManager::deliverMessage : null));
 
+        // ASM-23b: a players' strike (a consequence of exposure) puts the country's League matches off
+        step("matches.strike", () -> com.rndmodgames.futtoboru.engine.temporal.Postponements.strikeDaily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // FIX-LINDEBT3 (D31): an AI club on bare books that cannot meet an away cup tie's fare scratches it (walkover)
         step("cups.scratch", () -> com.rndmodgames.futtoboru.engine.cup.CupScratch.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate(), com.rndmodgames.futtoboru.engine.travel.TravelRules.of(
@@ -1626,7 +1631,7 @@ public class FuttoboruGameEngine {
             step("money.monthReset", this::resetMonthTotals);
             // ECO-15: member clubs book their socios' dues, board clubs their directors' loans and dividend
             step("money.members", () -> com.rndmodgames.futtoboru.engine.finances.MemberClubs.daily(
-                    gameInstance.getCurrentGame(), newDate.toLocalDate()));
+                    gameInstance.getCurrentGame(), newDate.toLocalDate(), getMessageManager()));
             // W-04: Living History measures the world's pressures once a month (Historical returns at once)
             step("era.pressures", () -> com.rndmodgames.futtoboru.engine.era.PressureLedger.monthly(
                     gameInstance.getCurrentGame(), newDate.toLocalDate()));
@@ -1757,6 +1762,9 @@ public class FuttoboruGameEngine {
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // PAR-RESCUE: a player's club in debt over its means gets the AI's two tools as a letter (once a month)
+        step("debt.rescue", () -> com.rndmodgames.futtoboru.engine.finances.DebtRescue.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // POL-DARKGATE: a stopped match's gate the secretary left unanswered: the committee's choice is taken
         step("darkgate.lapse", () -> com.rndmodgames.futtoboru.engine.finances.DarkGates.daily(
                 gameInstance.getCurrentGame(), newDate));
@@ -1769,6 +1777,9 @@ public class FuttoboruGameEngine {
         step("messages.deliver", () -> messageManager.deliverScheduledMessages(newDate));
         // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
         step("messages.paper", () -> messageManager.deliverWeeklyPaper(newDate));
+        // CUP65-05: two competitive matches within two days: a line in the inbox
+        step("messages.fixtureClash", () -> com.rndmodgames.futtoboru.engine.messages.FixtureClash.daily(
+                gameInstance.getCurrentGame(), messageManager, newDate));
         // BUG-01: the recruitment letters of the day get their "needs a reply" mark
         step("messages.replyMarks", () -> com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(
                 gameInstance.getCurrentGame()));
@@ -2428,6 +2439,9 @@ public class FuttoboruGameEngine {
         }
     }
 
+    /** FIX-L4-CUPS (L4-04): the cup ties already logged as waiting for their clubs on or after their day */
+    private final Set<Long> undecidedLogged = new java.util.HashSet<>();
+
     private void collectMatches(DayAdvance day) {
         LocalDateTime date = day.current;
         if (date == null || gameInstance == null || gameInstance.getCurrentGame() == null) {
@@ -2476,13 +2490,15 @@ public class FuttoboruGameEngine {
                 }
                 
                 // CRITICAL: Skip matches where teams are not yet determined (future round matches)
+                // FIX-L4-CUPS (L4-04): a later round's tie sits in every entrant's list until its clubs are known; it
+                // was logged here for each list each day (~3.8 million lines a season). A tie whose day has come with
+                // a club still undecided is logged once
                 if (match.getHomeClubId() == null || match.getAwayClubId() == null) {
-                    // Log for debugging cup matches
-                    if (match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH) {
-                        Log.debug(Log.ENGINE_CUP, "FuttoboruGameEngine: SKIPPING cup match " + 
-                            (match.getBracketPath() != null ? match.getBracketPath() : "null") + 
-                            " (Round " + match.getRound() + ", ID: " + match.getId() + 
-                            ") - teams not determined. Home=" + match.getHomeClubId() + ", Away=" + match.getAwayClubId());
+                    if (match.getMatchDateTime() != null && !match.getMatchDateTime().toLocalDate().isAfter(targetDate)
+                            && undecidedLogged.add(match.getId())) {
+                        Log.warn(Log.ENGINE_CUP, "FuttoboruGameEngine", "Cup tie " + match.getBracketPath() + " of "
+                                + match.getMatchDateTime().toLocalDate() + " waits for its clubs (home "
+                                + match.getHomeClubId() + ", away " + match.getAwayClubId() + ")");
                     }
                     continue; // Match not ready to play yet
                 }

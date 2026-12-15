@@ -54,7 +54,7 @@ public final class InboxData {
      * cup and authority to League and Authority; match and system to Club; recruitment and job to Players.
      */
     public static Tab tabOf(Message m) {
-        if (isPaper(m)) {
+        if (isPaper(m) || isNationalPress(m)) {
             return Tab.NEWSPAPER;
         }
         if (m.getRemitent() != null) {
@@ -330,6 +330,12 @@ public final class InboxData {
             .comparing(Message::getReplyBy, Comparator.nullsLast(Comparator.<LocalDateTime>naturalOrder()))
             .thenComparing(Message::getMessageTime, Comparator.nullsLast(Comparator.<LocalDateTime>naturalOrder()))
             .thenComparing(Message::getId, Comparator.nullsLast(Comparator.<Long>naturalOrder()));
+
+    /** NATARG-02: a paper's word on a national match (the preview and the report) files under Newspaper. */
+    static boolean isNationalPress(Message m) {
+        return com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.MSG_PREVIEW.equals(m.getMessageType())
+                || com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.MSG_REPORT.equals(m.getMessageType());
+    }
 
     private static boolean isPaper(Message m) {
         return WeeklyPaper.MSG_TYPE.equals(m.getMessageType());

@@ -116,6 +116,9 @@ public class NameGenerator {
         // G-04 fix: nextInt(size - 1) never drew the last name of either list
         String randomName = names.get(rng.nextInt(numberOfNames));
         String randomLastName = lastnames.get(rng.nextInt(numberOfLastnames));
+        for (int k = 1; k <= 8 && randomName.equalsIgnoreCase(randomLastName); k++) { // REV3-13: never "Antonio Antonio"
+            randomLastName = lastnames.get(rng.fork("name-same:" + k + ":" + randomName + " " + randomLastName).nextInt(numberOfLastnames));
+        }
         
         //
         String generatedName [] = new String [2]; 
@@ -125,5 +128,80 @@ public class NameGenerator {
         generatedName[1] = randomLastName;        
         
         return generatedName;
+    }
+
+    /**
+     * REV3-13: {@link #generateForCountry} for a man of a club or body that already has men ({@code taken}, each
+     * {first, last}): the draw is kept unless his first given name or his surname is one of theirs, then drawn again
+     * from named forks of {@code rng} (the source itself moves by the one draw only). The last draw stays after
+     * {@link #MAX_DISTINCT} tries.
+     */
+    public static String [] generateDistinct(Country country, int birthYear, RandomSource rng,
+            java.util.Collection<String[]> taken) {
+        String[] name = generateForCountry(country, birthYear, rng);
+        for (int k = 1; k <= MAX_DISTINCT && clashes(name, taken); k++) {
+            name = generateForCountry(country, birthYear, rng.fork("name-distinct:" + k + ":" + name[0] + " " + name[1]));
+        }
+        return name;
+    }
+
+    static final int MAX_DISTINCT = 24;
+
+    /**
+     * NAC67-07: a name for a man made for a post, unique in the world: never the full name of anyone already in
+     * {@code everyone} (a sourced man's name included), never the surname of a man of the same profession (so a
+     * generated "Juan Zubeldia" does not stand beside the real coach), and distinct from {@code taken} as in
+     * {@link #generateDistinct}. The draw is kept as is when it is free; else redrawn from named forks of {@code rng}.
+     */
+    public static String [] generateInWorld(Country country, int birthYear, RandomSource rng,
+            java.util.Collection<com.rndmodgames.futtoboru.data.Person> everyone, Long professionId,
+            java.util.Collection<String[]> taken) {
+        java.util.Set<String> full = new java.util.HashSet<>();
+        java.util.Set<String> sameTradeSurnames = new java.util.HashSet<>();
+        if (everyone != null) {
+            for (com.rndmodgames.futtoboru.data.Person p : everyone) {
+                if (p == null || p.getLastname() == null) {
+                    continue;
+                }
+                full.add(fullKey(p.getName(), p.getLastname()));
+                if (professionId != null && p.getPrimaryProfession() != null
+                        && professionId.equals(p.getPrimaryProfession().getId())) {
+                    sameTradeSurnames.add(p.getLastname().toLowerCase(java.util.Locale.ROOT));
+                }
+            }
+        }
+        NamePool pool = DatabaseLoader.getInstance().getOwnNamePool(country);
+        String[] name = generateForCountry(country, birthYear, rng);
+        for (int k = 1; k <= MAX_DISTINCT && (full.contains(fullKey(name[0], name[1]))
+                || (pool != null && pool.isBarredSurname(name[1])) // JUJ-07: never a famous real coach's surname
+                || sameTradeSurnames.contains(name[1].toLowerCase(java.util.Locale.ROOT)) || clashes(name, taken)); k++) {
+            name = generateForCountry(country, birthYear, rng.fork("name-world:" + k + ":" + name[0] + " " + name[1]));
+        }
+        return name;
+    }
+
+    private static String fullKey(String first, String last) {
+        return ((first == null ? "" : first.trim()) + " " + (last == null ? "" : last.trim()))
+                .toLowerCase(java.util.Locale.ROOT);
+    }
+
+    private static String head(String given) {
+        String g = given == null ? "" : given.trim();
+        int space = g.indexOf(' ');
+        return (space > 0 ? g.substring(0, space) : g).toLowerCase(java.util.Locale.ROOT);
+    }
+
+    /** @return true when the name shares a first given name or a surname with one of the men */
+    static boolean clashes(String[] name, java.util.Collection<String[]> taken) {
+        if (taken == null) {
+            return false;
+        }
+        for (String[] other : taken) {
+            if (other != null && other.length >= 2 && (head(other[0]).equals(head(name[0]))
+                    || (other[1] != null && other[1].equalsIgnoreCase(name[1])))) {
+                return true;
+            }
+        }
+        return false;
     }
 }

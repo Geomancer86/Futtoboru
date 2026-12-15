@@ -225,7 +225,9 @@ public class LeagueFixtureGenerator {
 
         // Combine and schedule matches
         allMatches.addAll(firstHalfFixtures);
-        allMatches.addAll(secondHalfFixtures);
+        if (stageOf(league, seasonStartDate).legs() == 2) { // FIX-NAC67-H: a season of one round robin
+            allMatches.addAll(secondHalfFixtures);
+        }
         }
         
         Log.info(Log.ENGINE_SCHEDULING, "TOTAL MATCHES GENERATED: " + allMatches.size());
@@ -243,9 +245,10 @@ public class LeagueFixtureGenerator {
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
         // SCO-1890: on the league's own country calendar (Scotland: August to May); null = England's
         if (sectionDays != null) {
-            scheduleSectionDays(sectionDays, seasonStartDate, league.calendarKey()); // ARG67-04: a regional body's own
+            scheduleSectionDays(sectionDays, seasonStartDate, league.calendarKey(), stageOf(league, seasonStartDate)); // ARG67-04: a regional body's own
         } else {
-            scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.calendarKey());
+            scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.calendarKey(),
+                    stageOf(league, seasonStartDate));
         }
         // E-06: a club's first home match in the season its ground opened is an occasion (fireworks after play)
         Occasions.stampGroundOpenings(allMatches, id -> game().getClubById(id),
@@ -363,7 +366,11 @@ public class LeagueFixtureGenerator {
                 Log.warn(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "no data sections for " + league.getName() + ": " + e);
                 return null;
             }
-            if (!com.rndmodgames.futtoboru.engine.season.LeagueSections.attach(edition, league, plan)) {
+            if (!com.rndmodgames.futtoboru.engine.season.LeagueSections.attach(edition, league, plan)
+                    // FIX-NAC67-H: no data sections that fit this world's clubs: its dated format deals its zones
+                    && !com.rndmodgames.futtoboru.engine.season.LeagueSections.attach(edition, league,
+                            com.rndmodgames.futtoboru.engine.season.LeagueSections.fromStage(league,
+                                    stageOf(league, seasonStart)))) {
                 return null;
             }
         }
@@ -376,7 +383,9 @@ public class LeagueFixtureGenerator {
             }
             List<Match> first = generateRoundRobinFixtures(group);
             List<List<Match>> rounds = byRound(first, group.size());
-            rounds.addAll(byRound(generateReturnFixtures(first), group.size()));
+            if (stageOf(league, seasonStart).legs() != 1) {
+                rounds.addAll(byRound(generateReturnFixtures(first), group.size()));
+            }
             for (int d = 0; d < rounds.size(); d++) {
                 if (days.size() <= d) {
                     days.add(new ArrayList<>());
@@ -399,10 +408,28 @@ public class LeagueFixtureGenerator {
         return out;
     }
 
+    /** FIX-NAC67-H: the league's dated format (competition {@code stages}) of the season opening on {@code seasonStart} */
+    private static com.rndmodgames.futtoboru.engine.season.LeagueFormat.Stage stageOf(League league,
+            LocalDateTime seasonStart) {
+        if (league == null || league.getDataId() == null || seasonStart == null) {
+            return com.rndmodgames.futtoboru.engine.season.LeagueFormat.Stage.NONE;
+        }
+        int year = SeasonCalendar.forDate(seasonStart.toLocalDate(), league.calendarKey()).getStartYear();
+        return com.rndmodgames.futtoboru.engine.season.LeagueFormat.of(league.getDataId(), year);
+    }
+
+    /** the first day match days may fall on: the season's start, or the format's sourced opening when later */
+    private static java.time.LocalDate notBefore(LocalDateTime seasonStart,
+            com.rndmodgames.futtoboru.engine.season.LeagueFormat.Stage stage) {
+        java.time.LocalDate day = seasonStart.toLocalDate();
+        return stage.opens() != null && stage.opens().isAfter(day) ? stage.opens() : day;
+    }
+
     /** RS-01: one era-calendar league match day per entry of {@code days} (P2-11, as {@link #scheduleMatchesAcrossSeason}) */
-    private void scheduleSectionDays(List<List<Match>> days, LocalDateTime seasonStart, String country) {
+    private void scheduleSectionDays(List<List<Match>> days, LocalDateTime seasonStart, String country,
+            com.rndmodgames.futtoboru.engine.season.LeagueFormat.Stage stage) {
         SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart.toLocalDate(), country);
-        List<LocalDateTime> dates = calendar.leagueMatchDays(days.size(), seasonStart.toLocalDate());
+        List<LocalDateTime> dates = calendar.leagueMatchDays(days.size(), notBefore(seasonStart, stage), stage.closes());
         for (int d = 0; d < days.size(); d++) {
             for (Match match : days.get(d)) {
                 match.setMatchDateTime(dates.get(d));
@@ -559,7 +586,8 @@ public class LeagueFixtureGenerator {
      * @param seasonEnd The caller's season end (informative)
      */
     private void scheduleMatchesAcrossSeason(List<Match> matches, int numClubs, LocalDateTime seasonStart,
-            LocalDateTime seasonEnd, String country) {
+            LocalDateTime seasonEnd, String country,
+            com.rndmodgames.futtoboru.engine.season.LeagueFormat.Stage stage) {
         if (matches.isEmpty()) {
             return;
         }
@@ -567,7 +595,7 @@ public class LeagueFixtureGenerator {
         int numMatchdays = (int) Math.ceil((double) matches.size() / matchesPerMatchday);
 
         SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart.toLocalDate(), country);
-        List<LocalDateTime> days = calendar.leagueMatchDays(numMatchdays, seasonStart.toLocalDate());
+        List<LocalDateTime> days = calendar.leagueMatchDays(numMatchdays, notBefore(seasonStart, stage), stage.closes());
         Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "Season " + calendar.getStartYear() + "-"
                 + (calendar.getStartYear() + 1) % 100 + ": " + numMatchdays + " match days from " + days.get(0)
                 + " to " + days.get(days.size() - 1) + " (caller's window " + seasonStart + " to " + seasonEnd + ")");

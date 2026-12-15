@@ -192,6 +192,29 @@ class NeutralVenuesTests extends BaseTest {
         assertEquals(List.of(fin.getHomeClubId(), fin.getAwayClubId()), NeutralVenues.gateClubs(fin, world.game));
     }
 
+    /** FIX-RED-1214C (3): a neutral cup tie sold over its last days takes at least the League price a head */
+    @Test
+    void aNeutralCupTieTakesAtLeastTheLeaguePriceAHead() {
+        EngineTestWorld.Cup cup = cup();
+        Match fin = neutralFinal(cup);
+        Club home = world.game.getClubById(fin.getHomeClubId());
+        MatchScheduler scheduler = new MatchScheduler(application);
+        java.time.LocalDateTime start = world.game.getGameDate();
+        for (int d = 0; d <= 3; d++) {
+            world.game.setGameDate(start.plusDays(d));
+            scheduler.checkClubSheduledMatches(home);
+        }
+        Match league = world.leagueMatch(home, world.game.getClubById(fin.getAwayClubId()));
+        league.setMatchDateTime(fin.getMatchDateTime());
+        double leaguePrice = com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(home,
+                com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(world.game, home,
+                        fin.getMatchDateTime().toLocalDate()), league, fin.getMatchDateTime().toLocalDate()).doubleValue();
+        double perHead = fin.getMatchRevenue().doubleValue() / fin.getAttendance();
+        assertTrue(perHead >= leaguePrice * 0.999, "a head " + perHead + " against the League's " + leaguePrice);
+        int crowd = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.expectedGate(world.game, fin, home);
+        assertTrue(fin.getAttendance() >= crowd * 0.99, "sold " + fin.getAttendance() + " of " + crowd);
+    }
+
     /** The final of the test cup with both clubs known, at the Oval, three days from now */
     private Match neutralFinal(EngineTestWorld.Cup cup) {
         for (Club c : world.clubs) {

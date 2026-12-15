@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,9 +30,15 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 
 /**
  * FIX-ARGREV-07b (D31): in a division in sections the place on the Home card and the committee's target are the club's
- * own zone's, not the merged table's; an unsectioned league keeps its one table.
+ * own zone's, not the merged table's; an unsectioned league (Primera C 1967; Primera B has sourced zones) keeps its one table.
  */
 class FixArgRev07bTests extends BaseTest {
+
+    /** FIX-ARGM-08: a 1967 career leaves the static contract calendar on the calendar year; give it back */
+    @AfterAll
+    static void restoreCalendar() {
+        com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.useEngland();
+    }
 
     private static SaveGame start(Futtoboru app, String club) {
         app.prepareNewGame(1967L, "1967");
@@ -73,13 +80,26 @@ class FixArgRev07bTests extends BaseTest {
     }
 
     @Test
+    void theAimOfAZonedDivisionNamesTheZone() {
+        // BIG67-02: "top 3 of the Argentine Primera Division" read as the whole league; the place is judged in the zone
+        Futtoboru app = new Futtoboru(1967L);
+        SaveGame game = start(app, "boca-juniors");
+        Club boca = game.getCurrentClub();
+        ClubCommittee c = boca.getCommittee();
+        CommitteeManager.setExpectations(game, boca, c, 1967, game.getGameDate());
+        String aim = CommitteeManager.expectationLines(game, c, boca).get(0);
+        assertTrue(aim.contains("your zone"), aim);
+        assertTrue(aim.contains("" + c.getTargetPosition()), aim);
+    }
+
+    @Test
     void anUnsectionedLeagueKeepsItsOneTable() {
         Futtoboru app = new Futtoboru(1967L);
         SaveGame game = start(app, "boca-juniors");
-        League primeraB = Leagues.byDataId(game, "argentine-primera-b");
-        Club any = primeraB.getLeagueClubs().get(0);
-        assertNull(LeagueSections.zoneOf(primeraB, any, game.getGameDate().plusMonths(3)));
+        League primeraC = Leagues.byDataId(game, "argentine-primera-c");
+        Club any = primeraC.getLeagueClubs().get(0);
+        assertNull(LeagueSections.zoneOf(primeraC, any, game.getGameDate().plusMonths(3)));
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, any);
-        assertEquals(primeraB.getLeagueClubs().size(), place.clubs());
+        assertEquals(primeraC.getLeagueClubs().size(), place.clubs());
     }
 }

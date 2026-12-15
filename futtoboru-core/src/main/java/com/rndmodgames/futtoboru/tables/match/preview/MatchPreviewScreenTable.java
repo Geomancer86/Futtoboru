@@ -8,6 +8,7 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.Cell;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.Align;
@@ -307,6 +308,7 @@ public class MatchPreviewScreenTable extends VisTable {
             body.add(wrapped(LanguageModLoader.format("opp_shape_style", MatchHub.shapeWord(card.shape()),
                     LanguageModLoader.getValue(card.style().labelKey())), "text.secondary")).left().width(w).row();
         }
+        addSetup(body, card.setup(), w);
         body.add(section("opp_form")).left().row();
         body.add(wrapped(OppositionData.render(card.form()), "text.primary")).left().width(w).row();
         for (OppositionData.Text t : card.results()) {
@@ -1177,6 +1179,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable right = new VisTable(true);
         right.top().left();
         watchSection(right, match);
+        addSetup(right, card.setup(), 0f);
         right.add(section("opp_form")).left().padTop(UiTheme.space("sm")).row();
         right.add(wrapped(OppositionData.render(card.form()), "text.primary")).left().growX().row();
         for (OppositionData.Text t : card.results()) {
@@ -1344,6 +1347,48 @@ public class MatchPreviewScreenTable extends VisTable {
             row.add(b).right().padLeft(UiTheme.space("xs"));
             right.add(row).left().growX().row();
         }
+    }
+
+    /** name of the setup block of the opposition card and its glance */
+    public static final String SETUP_NAME = "opp-setup";
+
+    /**
+     * TAC66AI-01 (D46): the other side's modern setup: a heading, each step in words (the intensities with stars), the
+     * men with roles and the marker, and the why line. Nothing is added where the sheet has none. {@code w} 0: grow.
+     */
+    private static void addSetup(VisTable into, OppositionSetup.Setup setup, float w) {
+        if (setup == null || setup.isEmpty()) {
+            return;
+        }
+        VisTable block = new VisTable(true);
+        block.setName(SETUP_NAME);
+        block.top().left();
+        block.add(section("opp_setup")).left().colspan(3).row();
+        for (OppositionSetup.Line line : setup.lines()) {
+            VisLabel set = new WrapLabel(LanguageModLoader.getValue(line.settingKey()));
+            set.setColor(UiTheme.color("text.secondary"));
+            block.add(set).left();
+            block.add(PerceptionCard.strong(LanguageModLoader.getValue(line.stepKey()))).left();
+            if (line.stars() != null) {
+                block.add(PerceptionCard.stars(line.stars())).left();
+            } else {
+                block.add();
+            }
+            block.row();
+        }
+        for (OppositionData.Text t : setup.men()) {
+            block.add(wrapped(OppositionData.render(t), "text.primary")).left().colspan(3).growX().row();
+        }
+        if (setup.why() != null) {
+            block.add(wrapped(OppositionData.render(setup.why()), "text.secondary")).left().colspan(3).growX().row();
+        }
+        Cell<?> cell = into.add(block).left().padTop(UiTheme.space("xs"));
+        if (w > 0) {
+            cell.width(w);
+        } else {
+            cell.growX();
+        }
+        into.row();
     }
 
     private static VisLabel section(String key) {
@@ -1521,6 +1566,8 @@ public class MatchPreviewScreenTable extends VisTable {
         card.add(PerceptionCard.verdict(word, MatchPreviewData.sideStars(view), figure, false)).left()
                 .padRight(UiTheme.space("md"));
         VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")
+                : "preview_place_unplayed".equals(MatchPreviewData.placeKey(place))
+                ? LanguageModLoader.format("preview_place_unplayed", place.league()) // REV88-06
                 : LanguageModLoader.format("preview_place", GameFormat.integer(place.position()),
                         GameFormat.integer(place.clubs()), place.league()));
         card.add(where).left();
@@ -1643,6 +1690,16 @@ public class MatchPreviewScreenTable extends VisTable {
             column.row();
             column.add(bench).left().colspan(4);
             column.row();
+            if (own && !frozen) { // GP-04: the trainer names the man he would put on the bench
+                VisTable advice = com.rndmodgames.futtoboru.tables.squad.BenchAdviceLine.of(club, sheet,
+                        com.rndmodgames.futtoboru.engine.team.Bench.size(match, save),
+                        com.rndmodgames.futtoboru.engine.team.Bench.reason(match, save),
+                        UiTheme.size("preview.col.name") + UiTheme.size("preview.col.pos"), this::updateDynamicComponents);
+                if (advice != null) {
+                    column.add(advice).left().colspan(4);
+                    column.row();
+                }
+            }
         } else if (own) {
             // CONT-12: a competition whose own rules allow no substitute says so where the bench would be
             String why = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(match, save);

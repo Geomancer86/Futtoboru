@@ -51,7 +51,7 @@ public final class RivalTrainingNews {
         List<Club> near = new ArrayList<>();
         List<Club> any = new ArrayList<>();
         for (Club club : ContractManager.uniqueClubs(game)) {
-            if (club == null || club == mine || club.getTraining() == null || club.getTraining().getProfile() == null) {
+            if (club == null || club == mine || club.isPlaceholderEntrant() || club.getTraining() == null || club.getTraining().getProfile() == null) {
                 continue;
             }
             LocalDate seen = mem.getRivalNewsOf(club.getId());

@@ -29,10 +29,14 @@ public final class CompetitionStand {
 
     /** the club's table row in {@code league}, or null when it is not in it */
     static LeagueTableData.Row rowOf(SaveGame game, League league, Club own) {
+        List<LeagueTableData.Row> stage = LeagueTableData.stageRows(game, league, own); // FIX-NAC67-G
+        if (stage != null) {
+            return stage.stream().filter(LeagueTableData.Row::own).findFirst().orElse(null);
+        }
         if (league == null || own == null || league.getLeagueClubs() == null || !league.getLeagueClubs().contains(own)) {
             return null;
         }
-        for (LeagueTableData.Row r : LeagueTableData.rows(league, own, Leagues.competitionIdOf(game, league))) {
+        for (LeagueTableData.Row r : LeagueTableData.rows(zoneView(game, league, own), own, Leagues.competitionIdOf(game, league))) {
             if (r.own()) {
                 return r;
             }
@@ -40,15 +44,32 @@ public final class CompetitionStand {
         return null;
     }
 
+    /** REV-NAC67: a division in sections counts the club's place in its own section (the Metropolitano's zone of 11, not 22) */
+    static League zoneView(SaveGame game, League league, Club own) {
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, own, game.getGameDate());
+        return zone == null ? league : zone.view();
+    }
+
     /** "1 point", "2 points" */
     static String points(int n) {
         return n == 1 ? LanguageModLoader.getValue("uxp23_point_one") : LanguageModLoader.format("uxp23_points", n);
     }
 
+    /** REV-NAC67-B: true when some club of the table has played: the season is under way, not "not begun" */
+    static boolean othersPlayed(List<LeagueTableData.Row> table) {
+        for (LeagueTableData.Row r : table) {
+            if (r.played() > 0) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** the stake of the league race: "third, 2 points off the top: the League" (the stake of a league not begun says so) */
     public static String leagueStake(SaveGame game, League league, Club own) {
         String name = Leagues.shownTitle(game, league);
-        List<LeagueTableData.Row> table = LeagueTableData.rows(league, own, Leagues.competitionIdOf(game, league));
+        List<LeagueTableData.Row> table = LeagueTableData.rows(zoneView(game, league, own), own, Leagues.competitionIdOf(game, league));
         LeagueTableData.Row mine = null;
         for (LeagueTableData.Row r : table) {
             if (r.own()) {
@@ -56,6 +77,9 @@ public final class CompetitionStand {
             }
         }
         if (mine == null || mine.played() == 0) {
+            if (othersPlayed(table)) { // REV-NAC67-B: the stage is running and the club is not in it (missed the Nacional)
+                return LanguageModLoader.format("rev67b_stake_out", name);
+            }
             return LanguageModLoader.format("uxp23_stake_begin", name, table.size());
         }
         String place = MoveWhy.ordinal(mine.position());
@@ -80,7 +104,12 @@ public final class CompetitionStand {
 
     /** the club's next unplayed league match of {@code league} on or after {@code today} (null: none) */
     public static Match nextLeagueMatch(SaveGame game, League league, Club own, LocalDateTime today) {
-        Long id = Leagues.competitionIdOf(game, league);
+        Match byId = nextLeagueMatch(game, league, own, today, Leagues.competitionIdOf(game, league));
+        // REV-NAC67: a division whose year has two competition ids (Metropolitano, Nacional) carries the sibling's id
+        return byId != null ? byId : nextLeagueMatch(game, league, own, today, null);
+    }
+
+    private static Match nextLeagueMatch(SaveGame game, League league, Club own, LocalDateTime today, Long id) {
         Match next = null;
         for (Match m : own.getScheduledMatches() == null ? List.<Match>of() : own.getScheduledMatches()) {
             if (m == null || m.getMatchDateTime() == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchType() == null || m.getMatchType() != Match.LEAGUE_MATCH
@@ -99,7 +128,8 @@ public final class CompetitionStand {
     public static String leagueLine(SaveGame game, League league, Club own, DateTimeFormatter fmt, Country leagueCountry) {
         LeagueTableData.Row mine = rowOf(game, league, own);
         if (mine != null) {
-            int clubs = league.getLeagueClubs().size();
+            List<LeagueTableData.Row> stage = LeagueTableData.stageRows(game, league, own); // FIX-NAC67-G
+            int clubs = stage != null ? stage.size() : zoneView(game, league, own).getLeagueClubs().size();
             String place = LanguageModLoader.format("uxp23_place", MoveWhy.ordinal(mine.position()), clubs, mine.points());
             Match next = nextLeagueMatch(game, league, own, game.getGameDate());
             return next == null ? place + " " + LanguageModLoader.getValue("uxp23_season_done")
@@ -126,6 +156,10 @@ public final class CompetitionStand {
         }
         Match next = nextTie(edition, own, game.getGameDate());
         if (next != null) {
+            if (com.rndmodgames.futtoboru.engine.cup.CupGroupStage.isSectionMatch(next)) { // FIX-SCO65-B: a section, not "Round ?"
+                return LanguageModLoader.format("uxp23_cup_section_next", sectionName(edition, own),
+                        next.getMatchDateTime().format(fmt));
+            }
             return LanguageModLoader.format("uxp23_cup_next", roundOf(edition, next), next.getMatchDateTime().format(fmt));
         }
         Match last = null;
@@ -135,12 +169,19 @@ public final class CompetitionStand {
                 last = m;
             }
         }
+        if (last != null && com.rndmodgames.futtoboru.engine.cup.CupGroupStage.isSectionMatch(last)) {
+            if (!com.rndmodgames.futtoboru.engine.cup.CupGroupStage.complete(edition)) {
+                return LanguageModLoader.format("uxp23_cup_section_wait", sectionName(edition, own));
+            }
+            boolean on = com.rndmodgames.futtoboru.engine.cup.CupGroupStage.qualifiers(edition).contains(own.getId());
+            return LanguageModLoader.getValue(on ? "uxp23_cup_sections_through" : "uxp23_cup_sections_out");
+        }
         if (last != null) {
             Long winner = CupDetailScreenTable.winnerId(last);
             boolean through = own.getId() != null && own.getId().equals(winner);
             return LanguageModLoader.format(through ? "uxp23_cup_through" : "uxp23_cup_out", roundOf(edition, last));
         }
-        String why = CupDetailScreenTable.whyNotEntered(cup, edition, own);
+        String why = CupDetailScreenTable.whyNotEntered(game, cup, edition, own);
         if (why != null) {
             return why;
         }
@@ -182,6 +223,13 @@ public final class CompetitionStand {
             }
         }
         return next;
+    }
+
+    private static String sectionName(CompetitionEdition edition, Club own) {
+        com.rndmodgames.futtoboru.data.CupSection sec = com.rndmodgames.futtoboru.engine.cup.CupGroupStage
+                .sectionOf(edition, own.getId());
+        return sec != null ? LanguageModLoader.format("cup_section_n", sec.getNumber())
+                : LanguageModLoader.getValue("cup_sections");
     }
 
     private static String roundOf(CompetitionEdition edition, Match m) {

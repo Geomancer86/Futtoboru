@@ -1059,6 +1059,16 @@ public class InboxScreenTable extends VisTable {
         if (tabledPress != null) {
             replyBox.add(tabledPress).left().pad(UiTheme.space("xs")).row();
         }
+        // ECO-ARG-B: the socios' works proposal (Accept / A smaller sum / Keep it in the bank)
+        VisTable works = WorksLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (works != null) {
+            replyBox.add(works).left().pad(UiTheme.space("xs")).row();
+        }
+        // PAR-RESCUE: in debt over its means: a members' appeal / ask the men to take less / do nothing
+        VisTable debtRescue = DebtRescueActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (debtRescue != null) {
+            replyBox.add(debtRescue).left().pad(UiTheme.space("xs")).row();
+        }
         // GP-09a: the chairman's ask (Do it / Plead my case / Refuse)
         VisTable boardAsk = BoardAskActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (boardAsk != null) {
@@ -1069,6 +1079,11 @@ public class InboxScreenTable extends VisTable {
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (spare != null) {
             replyBox.add(spare).left().pad(UiTheme.space("xs")).row();
+        }
+        // NATARG-14: a friendly offered to the player's national side (Accept / Decline)
+        VisTable friendlyOffer = FriendlyInviteActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (friendlyOffer != null) {
+            replyBox.add(friendlyOffer).left().pad(UiTheme.space("xs")).row();
         }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));

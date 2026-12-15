@@ -64,7 +64,10 @@
     "cornerRoutine",
     "freeKickRoutine",
     "throwRoutine",
-    "trapStep"
+    "trapStep",
+    "interchange",
+    "cornerDefence",
+    "zonePickUp"
   ],
   "groups": [
     {
@@ -308,11 +311,11 @@
             "italy": 1960
           },
           "gateKey": "tac_why_liberoline",
-          "note": "TAC66-22: neutral until TAC66-29 (the instant multipliers of the new shapes); ECS spots and duties placeholder (D30).",
+          "note": "TAC66-22/29: a sweeper behind three markers: fewer clean chances conceded, less going forward (SweeperEcsEffectTest direction; placeholder D30); ECS spots and duties placeholder (D30).",
           "instant": {
-            "attack": 1.0,
-            "defence": 1.0,
-            "variance": 0.0
+            "attack": 0.98,
+            "defence": 1.04,
+            "variance": -0.01
           },
           "ecs": {
             "knobs": {}
@@ -826,9 +829,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_defence_mixed",
-          "note": "TAC66-04: placeholder (D30).",
+          "note": "TAC66-04, TAC-NE: placeholder (D30). ECS: a back holds the line and steps across to the man who comes into his zone, goal-side of him when he is behind the line (zonePickUp); the cost is the running (fatigueRate) and the hole a man pulled out of place leaves.",
           "instant": {
             "attack": 1.0,
             "defence": 1.02,
@@ -836,7 +838,8 @@
           },
           "ecs": {
             "knobs": {
-              "markWeight": 0.15
+              "zonePickUp": 1.0,
+              "fatigueRate": 0.03
             }
           }
         }
@@ -1080,6 +1083,7 @@
           "labelKey": "tac_step_closing_gotoman",
           "doesKey": "tac_does_closing_gotoman",
           "counterKey": "tac_counter_closing_gotoman",
+          "note": "CAL-TAC66: placeholder (D30). ECS: one more man closes down outside the side's own third (in it he holds his place: AiContext.closingHeldBack); the cost is the running (fatigueRate 0.25, was 0.05) and the line pushed up behind him (lineBiasM 5): space in behind.",
           "source": {
             "tag": "M",
             "ref": "generic manager-game mechanic, no period source (M)"
@@ -1099,7 +1103,8 @@
           "ecs": {
             "knobs": {
               "extraChasers": 1,
-              "fatigueRate": 0.05
+              "fatigueRate": 0.25,
+              "lineBiasM": 5
             }
           }
         },
@@ -1114,7 +1119,7 @@
           },
           "fromSeason": 1958,
           "gateKey": "tac_why_closing_presshigh",
-          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM, played by TAC66-06 (the press zone).",
+          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM, played by TAC66-06 (the press zone). CAL-TAC66: a high line (lineBiasM 8). CAL-TAC66-B: the cost is structural (AiContext): a man presses in the zone only with 0.45 of his reserve left and the running drains it (fatigueRate 0.3, was 0.2), so the press fades in the second half; a press played through leaves its pressers upfield jogging back, the side a cover man short and the other side on the counter. CAL-PRESS-B: the gate is 0.55 of the reserve (the press fades from about the 35th minute), one extra man presses in the zone (the step's extraChasers; the zone adds none: TacticKnobs.PRESS_ZONE_CHASERS 0), and only a real break opens the beaten window (the other side owns the ball out of the zone and a man from behind the forward line is upfield of it: ~16 a match, was 117).",
           "instant": {
             "attack": 1.0,
             "defence": 1.03,
@@ -1130,7 +1135,8 @@
             "knobs": {
               "extraChasers": 1,
               "pressFromM": 35,
-              "fatigueRate": 0.08
+              "fatigueRate": 0.3,
+              "lineBiasM": 8
             }
           }
         }
@@ -1843,6 +1849,103 @@
               "cornerRoutine": 3
             }
           }
+        },
+        {
+          "id": "edge",
+          "labelKey": "tac_step_corners_edge",
+          "doesKey": "tac_does_corners_edge",
+          "counterKey": "tac_counter_corners_edge",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_corners_edge",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/corner_for_edge); effect: PlannedSetPiecesTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerRoutine": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cornerDefence",
+      "group": "goalmouth",
+      "labelKey": "tac_set_cornerdefence",
+      "default": "asUsual",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asUsual",
+          "labelKey": "tac_step_cornerdefence_asusual",
+          "doesKey": "tac_does_cornerdefence_asusual",
+          "counterKey": "tac_counter_cornerdefence_asusual",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-27: the neutral first step: today's play, no knob (a man on each post, the rest at their places).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "zonal",
+          "labelKey": "tac_step_cornerdefence_zonal",
+          "doesKey": "tac_does_cornerdefence_zonal",
+          "counterKey": "tac_counter_cornerdefence_zonal",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_cornerdefence_zonal",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_zonal); effect: PlannedSetPiecesTest. TAC66-27b: its men attack the ball in their zones (a set jump: further reach, aerial duel edge, headed clear); a planned run into the seam between zones takes the edge (weak against the near-post run).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.01,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerDefence": 1
+            }
+          }
+        },
+        {
+          "id": "man",
+          "labelKey": "tac_step_cornerdefence_man",
+          "doesKey": "tac_does_cornerdefence_man",
+          "counterKey": "tac_counter_cornerdefence_man",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_cornerdefence_man",
+          "note": "TAC66-27: placeholder (D30); ECS knob cornerDefence picks the defending side's corner tree (engine/trees/corner_against_man); effect: PlannedSetPiecesTest. TAC66-27b: each marker stays goal-side of his man and contests his header (body position: aerial duel edge); a man darting in from a planned run to the near post gets across him (weak against the near-post run).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.01,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerDefence": 2
+            }
+          }
         }
       ]
     },
@@ -1989,6 +2092,63 @@
           "ecs": {
             "knobs": {
               "throwRoutine": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "interchange",
+      "group": "shape",
+      "labelKey": "tac_set_interchange",
+      "default": "holdPlaces",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "holdPlaces",
+          "labelKey": "tac_step_interchange_holdplaces",
+          "doesKey": "tac_does_interchange_holdplaces",
+          "counterKey": "tac_counter_interchange_holdplaces",
+          "source": {
+            "tag": "M",
+            "ref": "Total Football: players swap positions within the team's structure (Ajax under Michels from 1965, the Netherlands 1974; https://en.wikipedia.org/wiki/Total_Football); gate 1958 placeholder (verify, RP-40)"
+          },
+          "note": "TAC66-26: the neutral default: every man keeps his own place; a sheet that never touched the setting plays as before.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "fluid",
+          "labelKey": "tac_step_interchange_fluid",
+          "doesKey": "tac_does_interchange_fluid",
+          "counterKey": "tac_counter_interchange_fluid",
+          "source": {
+            "tag": "M",
+            "ref": "Total Football: players swap positions within the team's structure (Ajax under Michels from 1965, the Netherlands 1974; https://en.wikipedia.org/wiki/Total_Football); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_interchange_fluid",
+          "note": "TAC66-26: placeholder (D30); ECS knob interchange (AiContext#interchangeSlot, brains.json interchange rows: partial from 1958, full from 1970). Instant: a little more going forward, a little less sure at the back, a wider day, and the side tires: a little less in the second half (TAC66-29, InterchangeEcsEffectTest direction; placeholder D30).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 0.99,
+            "variance": 0.02,
+            "conditions": {
+              "secondHalf": {
+                "attack": 0.99,
+                "defence": 0.99
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "interchange": 1
             }
           }
         }

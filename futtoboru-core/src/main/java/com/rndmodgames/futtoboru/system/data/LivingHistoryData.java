@@ -280,6 +280,11 @@ public final class LivingHistoryData {
         return dated == null || date == null ? b.name() : CountryName.nameOn(dated, date.toString(), b.name());
     }
 
+    /** FIX-REV3-ARG: whether body {@code id} has a {@code nameHistory} (its dated names are real names, not a label) */
+    public boolean hasDatedNames(String id) {
+        return id != null && names.containsKey(id);
+    }
+
     /** The body that decides events of {@code authority}, or null (that authority decides on its dates). */
     public Body body(String authority) {
         return authority == null ? null : bodies.get(authority);

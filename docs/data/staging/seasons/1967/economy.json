@@ -1,0 +1,87 @@
+[
+  {
+    "standing": "league",
+    "startingBalance": 829.2857,
+    "leagueAdmissionPence": 11.0571,
+    "cupAdmissionPence": 11.0571,
+    "friendlyAdmissionPence": 8.2929,
+    "friendlyCrowd": 0.3,
+    "friendlyCrowdMax": 5000,
+    "subscriptions": 110.5714,
+    "overheads": 1.0,
+    "friendlyChance": 0.7,
+    "idleFriendlyChance": 0.9,
+    "friendlyGuarantee": 165.8571,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      5.5286,
+      8.2929,
+      11.0571,
+      16.5857
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml",
+      "docs/data/staging/proposed/economy_1965_RP-31.json",
+      "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
+      "futtoboru-core/src/main/resources/gamedata/core/exchange_rates.json: fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13"
+    ],
+    "notes": "ARG67-MONEY-A (D31, D30): Argentina 1967; the money fields of the 1965 Argentine row held at the same m$n (placeholder). Units are the engine's pounds (BookMoney turns them into m$n at the dated rate): 1965 values x 0.49143 = 172 / 350 m$n per US$ (fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13: the 13 Mar 1967 devaluation, held to 1970), the sterling par being 2.8 US$ on both days. So a 1967 League ticket reads the same m$n as the 1965 one, about 45 m$n (anchor: Estudiantes 2-2 Boca gate, 2 May 1965); until the 13 Mar 1967 devaluation the day's rate is lower and the same figure reads fewer m$n. No 1967 Argentine price, wage or dues figure is staged (RES-ARG-MONEY2: none found), and the 1888 English rows no longer leak. Inherited 1965 note: H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: League admission 22.5 pence = about 45 m$n = 2,779,660 / 61,500 (the pack's placeholder capacity for Boca; no ground source names one): a PLACEHOLDER, attendance is not printed, so it is the price if the ground were full. Every money field (startingBalance, the three admissions, admissionSteps, subscriptions, friendlyGuarantee) is the 1888-89 record x 5.625 (= 22.5 / 4, the League admission's ratio); shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md). RP-ARG65MONEY (Panorama, Oct 1965, https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm): AFA free tickets cut the gate receipts of Primera A and B by 80 million m$n (1965, read once, unverified here); free tickets passed to touts as payment for services to club officials were worth 4,000 to 40,000 m$n each (1965, verified, read twice; the value of a free ticket, not a ticket price list). Notes only: no price, admission or crowd field changes."
+  },
+  {
+    "standing": "other",
+    "startingBalance": 138.2143,
+    "leagueAdmissionPence": 8.2929,
+    "cupAdmissionPence": 8.2929,
+    "friendlyAdmissionPence": 8.2929,
+    "friendlyCrowd": 0.6,
+    "friendlyCrowdMax": 1500,
+    "subscriptions": 165.8571,
+    "overheads": 0.25,
+    "friendlyChance": 0.85,
+    "idleFriendlyChance": 0.9,
+    "friendlyGuarantee": 55.2857,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      5.5286,
+      8.2929,
+      11.0571,
+      16.5857
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml",
+      "docs/data/staging/proposed/economy_1965_RP-31.json",
+      "futtoboru-core/src/main/resources/gamedata/core/exchange_rates.json: fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13"
+    ],
+    "notes": "ARG67-MONEY-A (D31, D30): Argentina 1967; the money fields of the 1965 Argentine row held at the same m$n (placeholder). Units are the engine's pounds (BookMoney turns them into m$n at the dated rate): 1965 values x 0.49143 = 172 / 350 m$n per US$ (fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13: the 13 Mar 1967 devaluation, held to 1970), the sterling par being 2.8 US$ on both days. So a 1967 League ticket reads the same m$n as the 1965 one, about 45 m$n (anchor: Estudiantes 2-2 Boca gate, 2 May 1965); until the 13 Mar 1967 devaluation the day's rate is lower and the same figure reads fewer m$n. No 1967 Argentine price, wage or dues figure is staged (RES-ARG-MONEY2: none found), and the 1888 English rows no longer leak. Inherited 1965 note: H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: League admission 22.5 pence = about 45 m$n = 2,779,660 / 61,500 (the pack's placeholder capacity for Boca; no ground source names one): a PLACEHOLDER, attendance is not printed, so it is the price if the ground were full. Every money field (startingBalance, the three admissions, admissionSteps, subscriptions, friendlyGuarantee) is the 1888-89 record x 5.625 (= 22.5 / 4, the League admission's ratio); shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md)."
+  },
+  {
+    "standing": "amateur",
+    "startingBalance": 82.9286,
+    "leagueAdmissionPence": 5.5286,
+    "cupAdmissionPence": 5.5286,
+    "friendlyAdmissionPence": 5.5286,
+    "friendlyCrowd": 0.2,
+    "friendlyCrowdMax": 600,
+    "subscriptions": 207.3214,
+    "overheads": 0.1,
+    "friendlyChance": 0.7,
+    "idleFriendlyChance": 0.9,
+    "friendlyGuarantee": 27.6429,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      5.5286,
+      8.2929,
+      11.0571,
+      16.5857
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml",
+      "docs/data/staging/proposed/economy_1965_RP-31.json",
+      "futtoboru-core/src/main/resources/gamedata/core/exchange_rates.json: fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13"
+    ],
+    "notes": "ARG67-MONEY-A (D31, D30): Argentina 1967; the money fields of the 1965 Argentine row held at the same m$n (placeholder). Units are the engine's pounds (BookMoney turns them into m$n at the dated rate): 1965 values x 0.49143 = 172 / 350 m$n per US$ (fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13: the 13 Mar 1967 devaluation, held to 1970), the sterling par being 2.8 US$ on both days. So a 1967 League ticket reads the same m$n as the 1965 one, about 45 m$n (anchor: Estudiantes 2-2 Boca gate, 2 May 1965); until the 13 Mar 1967 devaluation the day's rate is lower and the same figure reads fewer m$n. No 1967 Argentine price, wage or dues figure is staged (RES-ARG-MONEY2: none found), and the 1888 English rows no longer leak. Inherited 1965 note: H-13 (D82 Q-6): Argentina 1965; units are the engine's (pence of an engine pound; BookMoney turns them into m$n at the dated rate, 172 m$n per US$ x 2.8 US$ per pound = about 482 m$n a pound, so 1 pence = about 2.0 m$n). ANCHOR (the one sourced figure, unverified): gate receipts $ 2.779.660 of Estudiantes de La Plata 2-2 Boca Juniors, 2 May 1965 (Perfil, https://442.perfil.com/noticias/futbol/a-55-anos-del-unico-duelo-entre-bilardo-y-menotti-como-jugadores.phtml; docs/data/staging/proposed/economy_1965_RP-31.json), printed as $ not m$n, no price or crowd printed. Scale: League admission 22.5 pence = about 45 m$n = 2,779,660 / 61,500 (the pack's placeholder capacity for Boca; no ground source names one): a PLACEHOLDER, attendance is not printed, so it is the price if the ground were full. Every money field (startingBalance, the three admissions, admissionSteps, subscriptions, friendlyGuarantee) is the 1888-89 record x 5.625 (= 22.5 / 4, the League admission's ratio); shares, chances and crowd sizes are unchanged. A squad's own balance (squads.json, m$n) stands; startingBalance is only for a squad without one. No Argentine ticket price, socio dues or friendly guarantee was found in staged research (RESEARCH_RP_31.md, RESEARCH_RP_31B.md)."
+  }
+]

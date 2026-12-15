@@ -121,6 +121,26 @@ public final class BodyParams {
     public double accelAtEmptyStamina = 0.60;
     /** Reserve recovered at half-time, share of what was used (D). */
     public double halfTimeReserveRecovery = 0.25;
+    /**
+     * FATIGUE-BITE (D45/D31, placeholder D30): tiredness that tells late. A man is {@code tired} 0..1 once his match
+     * reserve falls below {@code biteFrom}, fully at {@code biteFrom - biteSpan} ({@link AthleteComponent#tired}).
+     * While the other side has the ball his sprint and cruising pace fall by {@code biteSpeed} at full tiredness
+     * (tracking back, closing down, chasing a runner: the reserve's own top-speed factor alone lost ~2 % for a 0.1
+     * gap; a speed loss for both sides' every run took late goals away, 0.85 to ~0.4 a match from the 70th), and his
+     * lunge launches {@code biteLunge} slower. 0 here plays as before; the clock's tuning (engine/ticks.json) sets them.
+     */
+    public double biteFrom = 0, biteSpan = 0.3, biteSpeed = 0, biteLunge = 0;
+    /**
+     * CAL-LATE (D45/D31, placeholder D30): the late lapse of a tired defender (the other side on the ball, his slot
+     * marking a man). At full tiredness he keeps {@code 1 - biteMark} of his pull toward his man's goal side (marking
+     * slack) and aims where his man was {@code biteTrailS} seconds ago (he reacts late to a run). After FATIGUE-BITE goals
+     * from the 70th minute fell to ~22 % of all goals (real football scores more of them late). 0 plays as before, and
+     * the clock (engine/ticks.json) does not set them yet: on the 1965-66 First Division probe (AiShapeReviewDumpTest,
+     * 3 x 120 paired matches) 0.5/0.6 s moved the late share 22.9 to 24.3 % at 3.31 goals (base arm, was 3.20) and
+     * 0.8/1.2 s (with First Division keepers 0.33/0.53 m) 21.6 % at 3.22: inside the noise, so the lever waits for a
+     * larger seeded run (placeholder D30).
+     */
+    public double biteMark = 0, biteTrailS = 0;
 
     // ---- contacts and charges (§3.3) --------------------------------------------------------------------------------
 
@@ -228,6 +248,9 @@ public final class BodyParams {
         }
         req(bootReferenceKg > 0, "boot reference");
         req(aerobicPowerShare > 0 && aerobicPowerShare < 1 && sprintDrainPerS >= 0 && recoverPerS >= 0, "stamina");
+        req(biteFrom >= 0 && biteFrom <= 1 && biteSpan > 0 && biteSpeed >= 0 && biteSpeed < 1 && biteLunge >= 0
+                && biteLunge < 1 && biteMark >= 0 && biteMark <= 1 && biteTrailS >= 0 && biteTrailS <= 2,
+                "fatigue bite");
         req(carryOffSeconds >= 0 && carryOffBeyondTouchlineM >= 0 && avoidLyingLookaheadM >= 0
                 && avoidLyingMarginM >= 0, "lying men");
         req(bodyRestitution >= 0 && bodyRestitution <= 1, "restitution");

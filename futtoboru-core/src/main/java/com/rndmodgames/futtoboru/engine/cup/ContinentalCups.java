@@ -201,7 +201,7 @@ public final class ContinentalCups {
         ContinentalCompetitions.Edition row = c.edition(key);
         for (ContinentalCompetitions.Entrant en : row != null ? row.entries()
                 : List.<ContinentalCompetitions.Entrant>of()) {
-            Club entrant = history.club(history.byName(en.club()), date, random);
+            Club entrant = history.club(history.byName(en.club(), en.country()), date, random);
             if (entrant != null && !clubs.contains(entrant.getId())) {
                 clubs.add(entrant.getId());
             }
@@ -222,6 +222,7 @@ public final class ContinentalCups {
             if (entrant == null) {
                 entrant = foreignClub(game, id, f.placeholderName().replace("{0}", countryName(gameData, s.country())),
                         date, random);
+                entrant.setPlaceholderEntrant(true); // NAC67-30: no rival news, digest or friendly for it
             }
             if (!clubs.contains(entrant.getId())) {
                 clubs.add(entrant.getId());
@@ -417,6 +418,13 @@ public final class ContinentalCups {
             }
             Match first = match(game, comp, e, round, position, home, away, legs.get(0), "C" + round + "M" + position);
             ties.add(first);
+            if (round == rounds && rules.legs() == 1) {
+                // CUP65-11: a single-leg final is played on neutral ground, never a finalist's (placeholder, D30)
+                String ground = NeutralVenues.thirdCountryGround(game, first, matches(game, e), random);
+                if (ground != null) {
+                    first.setVenue(ground);
+                }
+            }
             schedule(game, first);
             ContinentalCalendar.refixClashes(game, first, reserved);
             if (rules.legs() == 2) {
@@ -562,7 +570,7 @@ public final class ContinentalCups {
                 }
                 return null;
             case EXTRA_TIME:
-                extraTime(last, random);
+                extraTime(game, last, random);
                 continue;
             case SHOOTOUT:
                 PenaltyShootout.record(last, PenaltyShootout.playAfter(game, last, random)); // ER66-09
@@ -617,17 +625,9 @@ public final class ContinentalCups {
         draw(game, comp, e, c, round + 1, new ArrayList<>(e.getDrawPool()), today, random, data);
     }
 
-    /**
-     * Placeholder (D30), as {@link CupBracketManager}: thirty more minutes on the instant result, each side scoring
-     * once with chance {@link CupBracketManager#EXTRA_TIME_GOAL_CHANCE} ({@code extra-time:<id>}).
-     */
-    static void extraTime(Match m, RandomSource random) {
-        RandomSource r = random.fork("extra-time:" + m.getId());
-        int home = r.nextDouble() < CupBracketManager.EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
-        int away = r.nextDouble() < CupBracketManager.EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
-        m.setHomeGoals((m.getHomeGoals() != null ? m.getHomeGoals() : 0) + home);
-        m.setAwayGoals((m.getAwayGoals() != null ? m.getAwayGoals() : 0) + away);
-        m.setExtraTime(Boolean.TRUE);
+    /** CAL-ET: thirty more minutes at the match's own rate, as {@link CupBracketManager#playExtraTime}. */
+    static void extraTime(SaveGame game, Match m, RandomSource random) {
+        CupBracketManager.playExtraTime(game, m, random);
     }
 
     /**
@@ -973,7 +973,7 @@ public final class ContinentalCups {
                 return splitTournamentTable(competition, seasonKey);
             }
             if (league.getEditions() == null) {
-                return out;
+                return beforeStart(competition, seasonKey, false);
             }
             for (int i = league.getEditions().size() - 1; i >= 0; i--) {
                 CompetitionEdition e = league.getEditions().get(i);
@@ -988,7 +988,28 @@ public final class ContinentalCups {
                     return out;
                 }
             }
-            return out;
+            return beforeStart(competition, seasonKey, false);
+        }
+
+        /**
+         * FIX-SCO65-A (SCO65-03): a season the save never played because it is before the start (1964-65 for a
+         * 1965-66 career): its sourced table or finalists (history before the start season, D17), so the champions
+         * and cup winners of the feeding season enter. Empty for any season the save itself plays.
+         */
+        private List<String> beforeStart(String competition, String seasonKey, boolean cup) {
+            if (gameData == null || game.getGameStartDate() == null || competition == null) {
+                return new ArrayList<>();
+            }
+            int year = ContinentalSeasonKeys.startYear(seasonKey);
+            // NAC67-03: the start's season on the competition's own country calendar (a calendar-year league's 1 Jan 1967
+            // start is season 1967, not the split reckoning's 1966)
+            League own = Leagues.byDataId(game, competition);
+            String country = own != null ? own.getCountryDataId() : null;
+            if (year >= SeasonCalendar.startYearOf(game.getGameStartDate().toLocalDate(), country)) {
+                return new ArrayList<>();
+            }
+            return new ArrayList<>(cup ? com.rndmodgames.futtoboru.history.SeasonHonours.finalists(gameData, competition, year)
+                    : com.rndmodgames.futtoboru.history.SeasonHonours.table(gameData, competition, year));
         }
 
         @Override
@@ -1011,10 +1032,10 @@ public final class ContinentalCups {
             ContinentalCompetitions.Competition c = data.get(competition);
             ContinentalCompetitions.Edition row = c != null ? c.edition(seasonKey) : null;
             if (row != null && row.fin() != null) {
-                out.add(byName(row.fin().winner()));
-                out.add(byName(row.fin().runnerUp()));
+                out.add(byName(row.fin().winner(), countryOf(c, row.fin().winner())));
+                out.add(byName(row.fin().runnerUp(), countryOf(c, row.fin().runnerUp())));
             }
-            return out;
+            return out.isEmpty() && c == null ? beforeStart(competition, seasonKey, true) : out;
         }
 
         /**
@@ -1103,19 +1124,49 @@ public final class ContinentalCups {
             return c != null && c.getDataId() != null ? c.getDataId() : "#" + id;
         }
 
+        /**
+         * FIX-NAC67-C: the country a printed finalist belongs to, read from the competition's own entrant rows (the
+         * same printed name, any edition); null when no row names it (then the name alone decides, as before).
+         */
+        private static String countryOf(ContinentalCompetitions.Competition c, String printedName) {
+            if (c == null || printedName == null || c.editions() == null) {
+                return null;
+            }
+            for (ContinentalCompetitions.Edition e : c.editions()) {
+                for (ContinentalCompetitions.Entrant en : e.entries() != null ? e.entries()
+                        : List.<ContinentalCompetitions.Entrant>of()) {
+                    if (en.country() != null && en.club() != null && en.club().trim().equalsIgnoreCase(printedName.trim())) {
+                        return en.country();
+                    }
+                }
+            }
+            return null;
+        }
+
         /** A printed club name to a data id: a club in the save, a club record, else a slug. */
         String byName(String printedName) {
+            return byName(printedName, null);
+        }
+
+        /**
+         * As {@link #byName(String)}; with a country, only a club of that country matches (never a same-named club
+         * of another country: Uruguay's Penarol is not San Juan's), else the slug of a foreign entrant.
+         */
+        String byName(String printedName, String country) {
             String n = printedName.trim();
             for (Club c : game.getAllClubs() != null ? game.getAllClubs() : List.<Club>of()) {
                 if (c != null && c.getDataId() != null && (n.equalsIgnoreCase(c.getName())
-                        || n.equalsIgnoreCase(c.getFullName()))) {
+                        || n.equalsIgnoreCase(c.getFullName()))
+                        && (country == null || c.getCountry() == null || c.getCountry().getDataId() == null
+                                || country.equals(c.getCountry().getDataId()))) {
                     return c.getDataId();
                 }
             }
             String id = null;
             if (gameData != null) {
                 for (DataRecord r : gameData.all(GameData.CLUB)) {
-                    if (n.equalsIgnoreCase(r.str("name", "")) || n.equalsIgnoreCase(r.str("fullName", ""))) {
+                    if ((n.equalsIgnoreCase(r.str("name", "")) || n.equalsIgnoreCase(r.str("fullName", "")))
+                            && (country == null || r.str("country") == null || country.equals(r.str("country")))) {
                         id = r.id();
                         break;
                     }

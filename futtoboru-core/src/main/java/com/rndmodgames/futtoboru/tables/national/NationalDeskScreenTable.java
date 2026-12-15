@@ -157,8 +157,12 @@ public class NationalDeskScreenTable extends VisTable {
         }
         for (CallUps.Fixture f : desk.fixtures()) {
             line(fixtures, LanguageModLoader.format("nat_desk_fixture", GameFormat.mediumDate(f.date()),
-                    CallUps.countryName(f.home()), CallUps.countryName(f.away()), competition(f.competition())),
+                    CallUps.countryName(f.home()), CallUps.countryName(f.away()), listed(competition(f.competition(), f.date()))),
                     "text.primary");
+        }
+        LocalDate window = desk.windowBeforeFixtures(save, day); // NAT66C-06: the next open window, not only fixed matches
+        if (window != null) {
+            line(fixtures, NationalDesk.windowLine(window, day), "text.secondary");
         }
         flow.with(fixtures);
 
@@ -168,6 +172,8 @@ public class NationalDeskScreenTable extends VisTable {
                     CallUps.countryName(next.home()), CallUps.countryName(next.away())));
             if (desk.squad().isEmpty()) {
                 line(squad, LanguageModLoader.getValue("nat_desk_squad_none"), "text.secondary");
+            } else if (desk.provisional()) { // FIX-NATARG-A: the selectors' men before the letters go
+                line(squad, LanguageModLoader.getValue("nat_desk_squad_provisional"), "text.secondary");
             } else {
                 line(squad, LanguageModLoader.format("nat_desk_squad_why", side), "text.secondary");
             }
@@ -199,7 +205,7 @@ public class NationalDeskScreenTable extends VisTable {
         for (NationalRecord.Entry e : desk.results()) {
             line(results, LanguageModLoader.format("nat_desk_result", GameFormat.mediumDate(e.day()),
                     CallUps.countryName(e.home()), e.homeGoals(), e.awayGoals(), CallUps.countryName(e.away()),
-                    competition(e.competition())), "text.primary");
+                    listed(competition(e.competition(), e.day()))), "text.primary");
         }
         flow.with(results);
 
@@ -234,10 +240,13 @@ public class NationalDeskScreenTable extends VisTable {
     /** UXP-27: the primary: name the men for the next international, else the side's history */
     private VisTable primaryCard(SaveGame save, NationalDesk desk, String side) {
         CallUps.Fixture next = desk.next();
+        LocalDate day = save.getGameDate().toLocalDate();
+        LocalDate window = desk.windowBeforeFixtures(save, day); // NAT66C-06: the same next window as the fixtures card
+        String windowWhy = window == null ? null : NationalDesk.windowLine(window, day);
         if (next == null) {
             return com.rndmodgames.futtoboru.tables.jobs.JobsActions.card(CARD_NAME, PRIMARY_NAME, WHY_NAME,
                     LanguageModLoader.format("uxp27_nd_history", side), "tip_uxp27_nd_history",
-                    LanguageModLoader.format("uxp27_nd_why_none", side), () -> {
+                    windowWhy != null ? windowWhy : LanguageModLoader.format("uxp27_nd_why_none", side), () -> {
                         if (menuManager != null) {
                             menuManager.setSelectedNationalSide(desk.country());
                             menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_HISTORY);
@@ -251,8 +260,10 @@ public class NationalDeskScreenTable extends VisTable {
                 LanguageModLoader.format("uxp27_nd_name", CallUps.countryName(next.home()),
                         CallUps.countryName(next.away()), date),
                 "tip_uxp27_nd_name",
-                LanguageModLoader.format("uxp27_nd_why_next", competition(next.competition()), date,
-                        desk.squad().size(), ofMine), () -> {
+                windowWhy != null ? windowWhy
+                        : LanguageModLoader.format(desk.provisional() ? "uxp27_nd_why_provisional" : "uxp27_nd_why_next",
+                                competition(next.competition(), next.date()), date, desk.squad().size(), ofMine),
+                () -> {
                             if (menuManager != null) {
                                 menuManager.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.NATIONAL_POOL);
                             }
@@ -271,7 +282,8 @@ public class NationalDeskScreenTable extends VisTable {
         for (NationalDesk.Man m : desk.squad()) {
             if (m.club() == own) {
                 any = true;
-                line(card, LanguageModLoader.format("uxp27_nd_man", name(m), date), "text.primary");
+                line(card, LanguageModLoader.format(desk.provisional() ? "uxp27_nd_man_provisional" : "uxp27_nd_man",
+                        name(m), date), "text.primary");
             }
         }
         if (!any) {
@@ -365,6 +377,12 @@ public class NationalDeskScreenTable extends VisTable {
             return "nat18_reason_limit";
         case NationalFriendlies.R_BUDGET:
             return "nat18_reason_budget";
+        case NationalFriendlies.R_REGION:
+            return "nat18_reason_region";
+        case NationalFriendlies.R_TOURNAMENT:
+            return "nat18_reason_tournament";
+        case NationalFriendlies.R_TRAVEL:
+            return "nat18_reason_travel";
         default:
             return "nat18_reason_declined";
         }
@@ -380,10 +398,15 @@ public class NationalDeskScreenTable extends VisTable {
         box.setItems(names);
     }
 
-    private static String competition(String c) {
+    private static String competition(String c, java.time.LocalDate day) {
         return c == null || c.isBlank() ? LanguageModLoader.getValue("nat_desk_friendly")
                 : AiWindows.KIND_FRIENDLY.equals(c) ? LanguageModLoader.getValue("nat_desk_friendly")
-                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : c;
+                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : NationalUx.competitionName(c, day);
+    }
+
+    /** NATARG-12: a competition in a list reads capitalised, as the sourced names do ("Friendly", not "friendly") */
+    public static String listed(String name) {
+        return name == null || name.isEmpty() ? name : Character.toUpperCase(name.charAt(0)) + name.substring(1);
     }
 
     private static String name(NationalDesk.Man m) {

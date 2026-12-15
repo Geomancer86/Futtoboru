@@ -51,6 +51,11 @@ public final class ActionParams {
      */
     public double duelReachM = 1.0, duelBase = 0.5, duelJumpW = 1.0, duelHeadingW = 1.0, duelStrengthW = 0.6,
             duelCourageW = 0.6;
+    /**
+     * TAC66-27b (placeholder D30): each metre of a corner set-up man's edge ({@code ActionCommand#edgeM}) adds this
+     * to his aerial duel score (the reach term counts it once more as metres nearer).
+     */
+    public double setUpDuelW = 1.0;
     /** Reach multiplier while stumbling (D). */
     public double stumbleReachFactor = 0.6;
 
@@ -119,6 +124,14 @@ public final class ActionParams {
      * CAL-C (placeholder D30): the data's clock (engine/ticks.json) plays wetBallGain 0.3.
      */
     public double fatigueGain = 1.0, pressureGain = 0.8, wetBallGain = 0.6, awkwardGain = 1.0;
+    /**
+     * FATIGUE-BITE (D45/D31, placeholder D30): a tired man ({@code AthleteComponent#tired}, 0..1 as his match reserve
+     * runs low) plays passes and crosses with noise x (1 + biteNoise x tired) on top of the fatigue gain (shots keep
+     * theirs: tired finishing took late goals away, 0.85 to 0.45 a match from the 70th), and
+     * his tackling foot reaches (1 - biteTackleReach x tired) of its skill's extra length. 0 plays as before; the
+     * clock's tuning (engine/ticks.json) sets the values.
+     */
+    public double biteNoise = 0, biteTackleReach = 0;
     /** Noise x (1 + this) while stumbling (D). */
     public double stumbleGain = 1.0;
     /** An opponent this close (body centres) gives full pressure; none at all beyond, m (D). */
@@ -278,7 +291,7 @@ public final class ActionParams {
         req(jumpMaxM >= jumpMinM && jumpMinM >= 0 && handReachM > 0 && handMaxZ > 0, "jump/hands");
         req(chestMaxZ >= footMaxZ && chestMaxZ <= headMaxZ && chestReachM >= 0 && aerialReachWeight >= 0, "chest/duel");
         req(duelReachM >= 0 && duelBase > 0 && duelJumpW >= 0 && duelHeadingW >= 0 && duelStrengthW >= 0
-                && duelCourageW >= 0, "aerial duel");
+                && duelCourageW >= 0 && setUpDuelW >= 0, "aerial duel");
         req(keeperJumpMaxM >= keeperJumpMinM && keeperJumpMinM >= 0, "keeper jump");
         req(stumbleReachFactor > 0 && stumbleReachFactor <= 1, "stumble reach");
         req(controlSpeedMax >= controlSpeedMin && controlSpeedMin > 0, "control");
@@ -292,6 +305,7 @@ public final class ActionParams {
         req(noiseScale >= 0 && dirSigmaBest >= 0 && dirSigmaWorst >= 0 && elevSigmaBest >= 0
                 && elevSigmaWorst >= 0 && speedSigmaBest >= 0 && speedSigmaWorst >= 0 && spinSigmaBest >= 0
                 && spinSigmaWorst >= 0, "noise");
+        req(biteNoise >= 0 && biteTackleReach >= 0 && biteTackleReach <= 1, "fatigue bite");
         req(fatigueGain >= 0 && pressureGain >= 0 && wetBallGain >= 0 && awkwardGain >= 0 && stumbleGain >= 0
                 && pressureRadiusM > 0 && awayNoiseGain >= 0, "noise gains");
         req(heartGain >= 0 && heartFromGoals >= 1 && heartMaxSteps >= 1, "heart");

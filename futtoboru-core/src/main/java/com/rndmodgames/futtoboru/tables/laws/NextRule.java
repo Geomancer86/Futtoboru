@@ -51,8 +51,8 @@ public final class NextRule {
             for (Line line : group.laws().inForce()) {
                 if ("season_laws_deadline".equals(line.key()) && !line.args().isEmpty()
                         && line.args().get(0) instanceof MonthDay md) {
-                    LocalDate day = md.atYear(md.getMonthValue() <= 6 ? group.laws().seasonEnd().getYear()
-                            : group.laws().seasonEnd().getYear() - 1); // SEASON-WINDOW-OK within the laws' year
+                    LocalDate day = md.atYear(md.getMonthValue() <= 6 ? group.laws().seasonEnd().getYear() // SEASON-WINDOW-OK within the laws' year
+                            : group.laws().seasonEnd().getYear() - 1);
                     if (!day.isBefore(today) && (best == null || day.isBefore(best.day()))) {
                         best = new Pick(Kind.DEADLINE, day,
                                 LanguageModLoader.format("uxp23_next_deadline", GameFormat.weekdayDate(day)),

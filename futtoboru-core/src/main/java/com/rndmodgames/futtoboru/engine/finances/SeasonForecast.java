@@ -86,7 +86,18 @@ public final class SeasonForecast {
     public record Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance,
             BigDecimal ticketPrice, BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues,
             BigDecimal weeklyRunning, BigDecimal feesOut, int feesOutCount, BigDecimal feesIn, int feesInCount,
-            int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount) {
+            int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount,
+            BigDecimal avgTakings) {
+
+        /** the inputs without the average takings: the gate is then the average crowd at the price */
+        public Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance,
+                BigDecimal ticketPrice, BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues,
+                BigDecimal weeklyRunning, BigDecimal feesOut, int feesOutCount, BigDecimal feesIn, int feesInCount,
+                int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount) {
+            this(balance, weeksLeft, homeLeft, avgAttendance, ticketPrice, guessPerMatch, weeklyWages, weeklyDues,
+                    weeklyRunning, feesOut, feesOutCount, feesIn, feesInCount, cupTies, cupGate, rateBasis,
+                    paidSoFar, paidCount, null);
+        }
 
         public Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance, BigDecimal ticketPrice,
                 BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues, BigDecimal weeklyRunning,
@@ -105,6 +116,19 @@ public final class SeasonForecast {
         return v != null ? v : BigDecimal.ZERO;
     }
 
+    /**
+     * R88B-03 (D31): the two clauses of the gate line's why, built from the season's rules on {@code day}: whether a
+     * gate rule gives the visitors a share (else the home club keeps it all) and whether season tickets were sold.
+     */
+    public static List<String> gateBasis(Club club, java.time.LocalDate day) {
+        AdmissionTables.Share rule = AdmissionTables.shareOn(club, day);
+        boolean share = rule != null && rule.visitorsShare() != null && rule.visitorsShare().signum() > 0;
+        boolean holders = SeasonTickets.holdersFor(club, day) > 0;
+        return List.of(
+                com.rndmodgames.localization.LanguageModLoader.getValue(share ? "gate_basis_share" : "gate_basis_keeps_all"),
+                holders ? com.rndmodgames.localization.LanguageModLoader.getValue("gate_basis_holders") : "");
+    }
+
     /** the gate price's basis: the dated economy row's label, a placeholder unless it says otherwise */
     private static String basisOf(Inputs in) {
         return BASIS_SOURCED.equals(in.rateBasis()) ? BASIS_SOURCED : BASIS_PLACEHOLDER;
@@ -121,10 +145,15 @@ public final class SeasonForecast {
         int weeks = Math.max(0, in.weeksLeft());
         if (in.homeLeft() > 0) {
             if (in.avgAttendance() != null && in.ticketPrice() != null) {
-                BigDecimal perMatch = in.avgAttendance().multiply(in.ticketPrice());
-                lines.add(new Line(GATE, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true,
-                        List.of(GameFormat.integer(in.homeLeft()), GameFormat.integer(in.avgAttendance().intValue()),
-                                fmt.apply(in.ticketPrice())), basisOf(in)));
+                // FIX-REV88-09b: the gate is what the books took per match (gross; season tickets were paid beforehand,
+                // so heads x price does not multiply out to it), the crowd and the price are shown beside it
+                BigDecimal perMatch = in.avgTakings() != null ? in.avgTakings()
+                        : in.avgAttendance().multiply(in.ticketPrice());
+                List<String> args = new ArrayList<>(List.of(GameFormat.integer(in.homeLeft()),
+                        GameFormat.integer(in.avgAttendance().intValue()), fmt.apply(in.ticketPrice())));
+                args.add(fmt.apply(perMatch));
+                lines.add(new Line(GATE, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true, args,
+                        basisOf(in)));
             } else {
                 BigDecimal perMatch = nz(in.guessPerMatch());
                 lines.add(new Line(GATE_GUESS, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true,
@@ -171,6 +200,22 @@ public final class SeasonForecast {
         }
         BigDecimal balance = nz(in.balance());
         return new Forecast(lines, total, balance, balance.add(total), weeks);
+    }
+
+    /**
+     * FIX-REV3-MONEY (REV3-08): a member club's socios' dues a week ({@code MemberClubs}: a month's dues x 12 / 52, at
+     * its socios today), zero for a club that is not a member club. Before it the forecast of an Argentine club left out
+     * its main income and ended "in debt" beside books that read Sound.
+     */
+    static BigDecimal sociosWeekly(SaveGame game, Club club, LocalDate today) {
+        MemberClubs.Row r = game != null && club != null && today != null ? MemberClubs.memberRow(game, club, today) : null;
+        if (r == null) {
+            return BigDecimal.ZERO;
+        }
+        int socios = club.getMembership() != null && club.getMembership().getSocios() > 0
+                ? club.getMembership().getSocios() : MemberClubs.target(club, r);
+        return MemberClubs.dues(game, club, r, socios, today).multiply(BigDecimal.valueOf(12))
+                .divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
     }
 
     /** The forecast of {@code club} on {@code today} from its books, fixtures and engagements. */
@@ -288,6 +333,8 @@ public final class SeasonForecast {
             dues = dues.divide(BigDecimal.valueOf(n), 2, RoundingMode.HALF_UP);
             running = running.divide(BigDecimal.valueOf(n), 2, RoundingMode.HALF_UP);
         }
+        // FIX-REV3-MONEY (REV3-08): a member club's socios pay monthly, straight to the balance (not the weekly books)
+        dues = dues.add(sociosWeekly(game, club, today));
 
         BigDecimal feesOut = BigDecimal.ZERO;
         BigDecimal feesIn = BigDecimal.ZERO;
@@ -341,7 +388,7 @@ public final class SeasonForecast {
 
         Inputs in = new Inputs(club.getClubBalance(), weeks, home.size(), attendance, attendance != null ? price : null,
                 guess, ContractTerms.wageBill(club, false), dues, running, feesOut, outCount, feesIn, inCount,
-                cupTies, cupGate, basis, paidSoFar, paidCount);
+                cupTies, cupGate, basis, paidSoFar, paidCount, revenue);
         return compute(in, fmt, MoneyEvents.ahead(club, MoneyEvents.rows(), today, end.toLocalDate()));
     }
 }

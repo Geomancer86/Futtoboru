@@ -80,7 +80,7 @@ public final class CallUps {
     private static NationalData national;
 
     /** NAT-03: the selection rows of the loaded game data (null when nothing is loaded). */
-    static synchronized NationalData national() {
+    public static synchronized NationalData national() {
         GameData data = DatabaseLoader.getInstance().getGameData();
         if (data == null) {
             return null;
@@ -122,20 +122,79 @@ public final class CallUps {
             out.add(new Fixture(r.str("id"),LocalDate.parse(date), r.str("home"), r.str("away"), r.str("venue", ""),
                     r.str("competition", "")));
         }
+        // NAT66B-07: one fixture set: the round-robins of the tournament files (the Home Championship) are internationals too,
+        // so their men are called up, the manager gets his squad letter and the match day finds them
+        Set<String> known = new HashSet<>();
+        for (Fixture f : out) {
+            known.add(f.id());
+        }
+        for (String competition : Tournament.competitions(data)) {
+            NationalData.Competition meta = Tournament.meta(data, competition);
+            if (meta == null || !"round-robin".equals(meta.kind())) {
+                continue;
+            }
+            for (Tournament.Fixture t : Tournament.sourced(data, competition)) { // the sourced editions only
+                if (t.home() != null && t.away() != null && t.id() != null && known.add(t.id())) {
+                    out.add(new Fixture(t.id(), t.date(), t.home(), t.away(), t.venue() == null ? "" : t.venue(),
+                            t.competition()));
+                }
+            }
+        }
         out.sort(Comparator.comparing(Fixture::date));
         return out;
+    }
+
+    /** NAT66B-07: the name a letter gives a fixture's competition: a tournament's period name, else the data's text. */
+    static String competitionName(Fixture f) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db == null ? null : db.getGameData();
+        NationalData.Competition meta = data == null || f.competition() == null ? null
+                : Tournament.meta(data, f.competition());
+        return meta == null ? f.competition() : meta.nameOn(f.date());
+    }
+
+    /**
+     * NATREV-03: where a friendly or tour of {@code home} is played: the side's national ground from {@code sides.json},
+     * else (placeholder, D30) the host country's name; never empty.
+     */
+    public static String groundOf(String home) {
+        NationalData.Side side = national().side(home);
+        if (side != null && side.homeGrounds() != null && !side.homeGrounds().isEmpty()) {
+            return side.homeGrounds().get(0);
+        }
+        return countryName(home);
     }
 
     /** A country's name from the loaded database (its id when unknown). */
     public static String countryName(String id) {
         Country c = DatabaseLoader.getInstance().getCountryByDataId(id);
+        com.rndmodgames.futtoboru.system.SaveGame game = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
+        if (c != null && game != null && game.getGameDate() != null) { // NATREV-09: the name the side bore that day
+            String dated = c.getNameOn(game.getGameDate().toLocalDate());
+            if (dated != null) {
+                return dated;
+            }
+        }
         return c != null && c.getCommonName() != null ? c.getCommonName() : id;
     }
 
     /** The day's step for every club, on the loaded data. */
     public static void daily(SaveGame game, LocalDateTime today, MessageManager messages) {
+        if (today != null) { // NATARG-14: the player's side's AI-arranged matches come as an offer letter, not silently
+            NationalInvites.daily(game, today.toLocalDate(), messages, aiRaw(game, today.toLocalDate(), current()));
+        }
         daily(game, today, messages, today == null ? current() : withAi(game, today.toLocalDate(), current()),
                 CallUps::countryName);
+    }
+
+    /** NAT-12: the AI windows' fixtures of the coming weeks, every side's, beside the sourced and arranged ones. */
+    static List<Fixture> aiRaw(SaveGame game, LocalDate day, List<Fixture> sourced) {
+        List<Fixture> base = sourced;
+        if (game != null && !game.getArrangedFriendlies().isEmpty()) {
+            base = new ArrayList<>(sourced);
+            base.addAll(game.getArrangedFriendlies());
+        }
+        return AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
     }
 
     /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
@@ -145,7 +204,7 @@ public final class CallUps {
             base = new ArrayList<>(sourced);
             base.addAll(game.getArrangedFriendlies());
         }
-        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
+        List<Fixture> ai = NationalInvites.withoutMine(game, AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base));
         if (ai.isEmpty()) {
             return base;
         }
@@ -182,14 +241,17 @@ public final class CallUps {
         Set<String> chosen = new HashSet<>();
         for (Club club : clubs) {
             for (Player p : squad(club)) {
+                if (p.getCallUpDate() != null && p.callUpMatches().size() > 1
+                        && p.getCallUpDate().toLocalDate().isBefore(day)) { // NATARG-13: his first match is played
+                    p.dropCallUp(p.getCallUpMatch());
+                }
                 if (p.getCallUpDate() != null && p.callUpAwayUntil().isBefore(day)) {
                     p.setCallUp(null, null);
                 }
-                if (p.getCallUpMatch() != null) {
-                    chosen.add(p.getCallUpMatch());
-                }
+                chosen.addAll(p.callUpMatches());
             }
         }
+        NationalWithdrawals.daily(game, today, messages, fixtures, clubs, w, countryName); // NAT66C-02
         List<Club> pool = null;
         for (Fixture f : fixtures) {
             AwayWindows.Span home = w.span(f, f.home());
@@ -203,11 +265,7 @@ public final class CallUps {
             List<Pick> picks = new ArrayList<>(NationalPool.picks(game, pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
             picks.addAll(NationalPool.picks(game, pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
-                pick.player().setCallUp(f.date().atStartOfDay(), f.id());
-                AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
-                boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
-                pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
-                        matchDayOnly ? null : span.release().atStartOfDay()); // NAT-05: null = the old one-day save
+                callUp(pick.player(), f, pick.country().equals(f.home()) ? home : away);
                 if (messages != null && pick.club() == game.getCurrentClub()) {
                     messages.deliverMessage(letter(pick, countryName));
                 }
@@ -232,6 +290,24 @@ public final class CallUps {
             }
         }
         return picked;
+    }
+
+    /**
+     * Calls {@code p} for {@code f} on its window (NAT-05: null window = the match day alone). NATARG-13: a man already
+     * called for another match keeps it and gains this one; his window grows to cover both.
+     */
+    static void callUp(Player p, Fixture f, AwayWindows.Span span) {
+        boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
+        if (p.getCallUpMatch() == null || p.getCallUpDate() == null || p.isCalledFor(f.id())) {
+            p.setCallUp(f.date().atStartOfDay(), f.id());
+            p.setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
+                    matchDayOnly ? null : span.release().atStartOfDay());
+            return;
+        }
+        LocalDate from = p.callUpAwayFrom().isBefore(span.assemble()) ? p.callUpAwayFrom() : span.assemble();
+        LocalDate until = p.callUpAwayUntil().isAfter(span.release()) ? p.callUpAwayUntil() : span.release();
+        p.addCallUp(f.date().atStartOfDay(), f.id());
+        p.setCallUpWindow(from.atStartOfDay(), until.atStartOfDay());
     }
 
     /**
@@ -318,11 +394,15 @@ public final class CallUps {
         return last != null && !last.isBlank() ? last : fullName(p);
     }
 
-    private static String fullName(Player p) {
+    static String fullName(Player p) {
         Person person = p.getPerson();
         if (person == null) {
             return String.valueOf(p.getId());
         }
+        return fullNameOf(person);
+    }
+
+    static String fullNameOf(Person person) {
         String first = person.getName() == null ? "" : person.getName();
         String last = person.getLastname() == null ? "" : person.getLastname();
         return (first + " " + last).trim();
@@ -343,15 +423,15 @@ public final class CallUps {
         if (person != null && !person.isBlank()) {
             String mr = LanguageModLoader.getValue("form_of_address_title") + " " + person.substring(person.lastIndexOf(' ') + 1);
             if ("manager".equals(mode)) {
-                return LanguageModLoader.format("msg_callup_text_manager", country, pick.fixture().competition(), man,
+                return LanguageModLoader.format("msg_callup_text_manager", country, competitionName(pick.fixture()), man,
                         date, mr);
             }
             if ("committee-manager".equals(mode)) {
-                return LanguageModLoader.format("msg_callup_text_both", country, pick.fixture().competition(), man,
+                return LanguageModLoader.format("msg_callup_text_both", country, competitionName(pick.fixture()), man,
                         date, mr);
             }
         }
-        return LanguageModLoader.format("msg_callup_text_committee", country, pick.fixture().competition(), man, date);
+        return LanguageModLoader.format("msg_callup_text_committee", country, competitionName(pick.fixture()), man, date);
     }
 
     /** The why line: "Ross is wanted for Scotland against England at Kennington Oval, London." */
@@ -392,7 +472,6 @@ public final class CallUps {
 
     /** NAT-14a: the player's side's squad for {@code f}, one letter to the national manager naming every man and club. */
     static Message squadLetter(Fixture f, String country, List<Pick> picks, Function<String, String> countryName) {
-        String opponent = country.equals(f.home()) ? f.away() : f.home();
         StringBuilder men = new StringBuilder();
         for (Pick pick : picks) {
             if (country.equals(pick.country())) {
@@ -409,10 +488,11 @@ public final class CallUps {
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(NationalJob.MSG_SQUAD);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(country),
-                countryName.apply(opponent), GameFormat.mediumDate(f.date())));
-        LetterTokens.set(m, LanguageModLoader.format("nat_squad_letter_text", linked(country, countryName),
-                linked(opponent, countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().trim());
+        // NATARG-18: home v away, whichever side the player manages
+        m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(f.home()),
+                countryName.apply(f.away()), GameFormat.mediumDate(f.date())));
+        LetterTokens.set(m, LanguageModLoader.format("nat_squad_letter_text", linked(f.home(), countryName),
+                linked(f.away(), countryName), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().stripTrailing());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

@@ -122,9 +122,12 @@ public final class Presidency {
 
     /** null when he may stand for the chair, else the why: he must sit on the body's executive and hold no barred post */
     public static String mayStand(SaveGame game, LivingHistoryData data, Body body, Office office) {
+        if (Consequences.barred(game, body.id(), CAST_PLAYER)) { // ASM-23: a court case ended his career in office
+            return LanguageModLoader.format("asm23_barred", Bodies.nameOf(data, body, game.getGameDate() == null ? null : game.getGameDate().toLocalDate()));
+        }
         Office exec = ExecSeat.officeOf(body);
         if (exec == null || !ExecSeat.seated(game, body, exec)) {
-            return LanguageModLoader.format("pres_need_exec", body.name());
+            return LanguageModLoader.format("pres_need_exec", Bodies.nameOf(data, body, game.getGameDate() == null ? null : game.getGameDate().toLocalDate()));
         }
         return ExecSeat.mayHoldWith(game, data, body, office, body.id() + ":" + exec.id());
     }
@@ -218,11 +221,11 @@ public final class Presidency {
             s.presidencies().remove(key(body.id(), office.id()));
         }
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(day, mine, options));
-        StringBuilder text = new StringBuilder(LanguageModLoader.format(PREFIX + "_result_" + result, body.name()));
+        StringBuilder text = new StringBuilder(LanguageModLoader.format(PREFIX + "_result_" + result, Bodies.nameOf(body, day)));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
-        return letter(MSG_RESULT, body.id(), LanguageModLoader.format("pres_result_title", body.name()),
+        return letter(MSG_RESULT, body.id(), LanguageModLoader.format("pres_result_title", Bodies.nameOf(body, day)),
                 text.toString(), day.toString(), day);
     }
 
@@ -248,7 +251,8 @@ public final class Presidency {
         List<Question> out = new ArrayList<>();
         Map<String, String> motions = PoliticsState.read(game).motions();
         for (Question q : ExecSeat.QUESTIONS) {
-            if (!motions.containsKey(motionKey(bodyId, execId, season, q.id()))) {
+            if (!motions.containsKey(motionKey(bodyId, execId, season, q.id()))
+                    && Blocs.questionOpen(bodyId, q.id(), season + 1)) { // POL88-03: dated questions (the season's spring year)
                 out.add(q);
             }
         }
@@ -316,7 +320,7 @@ public final class Presidency {
         }
         Seat seat = ExecSeat.seat(body, exec);
         boolean member = seat.seated(game);
-        boolean chair = holds(game, body);
+        boolean chair = holds(game, body) && !Consequences.suspended(game, body.id(), CAST_PLAYER, today); // ASM-23
         if (!member && !chair) {
             return sent;
         }
@@ -552,6 +556,9 @@ public final class Presidency {
                 Advisors.daily(game, data, body, chair, today, rng);
                 sent.addAll(Exposure.daily(game, data, body, pres, chair, today, rng, messages)); // ASM-22
             }
+            if (chair || ExecSeat.seated(game, body, exec)) {
+                sent.addAll(ClubAsks.daily(game, data, body, exec, today, rng, messages)); // POL67-04
+            }
             if (!chair && ExecSeat.seated(game, body, exec)) {
                 LocalDate election = nextElection(game, data, body, pres, today, rng);
                 String sentKey = "invite/" + candidacyKey(body.id(), pres.id(), String.valueOf(election));
@@ -642,7 +649,7 @@ public final class Presidency {
 
     private static Message inviteLetter(SaveGame game, LivingHistoryData data, Body body, Office office,
             LocalDate election, LocalDate today, RandomSource rng, MessageManager messages) {
-        StringBuilder text = new StringBuilder(LanguageModLoader.format("pres_invite_text", body.name(),
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("pres_invite_text", Bodies.nameOf(data, body, today),
                 GameFormat.mediumDate(election)));
         String why = mayStand(game, data, body, office);
         if (why != null) {
@@ -654,7 +661,7 @@ public final class Presidency {
                 text.append("\n").append(BlocVote.forecastText(s, f.options(), Lobby.knowledge(game, s.group().id())));
             }
         }
-        Message m = letter(MSG_INVITE, body.id(), LanguageModLoader.format("pres_invite_title", body.name()),
+        Message m = letter(MSG_INVITE, body.id(), LanguageModLoader.format("pres_invite_title", Bodies.nameOf(data, body, today)),
                 text.toString(), body.id() + "|" + office.id() + "|" + election, today);
         ReplyMarks.mark(m, election.minusDays(1));
         deliver(messages, m);
@@ -662,8 +669,8 @@ public final class Presidency {
     }
 
     private static Message visionLetter(Body body, Office office, LocalDate today, MessageManager messages) {
-        Message m = letter(MSG_VISION, body.id(), LanguageModLoader.format("vision_letter_title", body.name()),
-                LanguageModLoader.format("vision_letter_text", body.name()), body.id() + "|" + office.id(), today);
+        Message m = letter(MSG_VISION, body.id(), LanguageModLoader.format("vision_letter_title", Bodies.nameOf(body, today)),
+                LanguageModLoader.format("vision_letter_text", Bodies.nameOf(body, today)), body.id() + "|" + office.id(), today);
         ReplyMarks.mark(m, today.plusDays(REPLY_DAYS));
         deliver(messages, m);
         return m;
@@ -671,12 +678,12 @@ public final class Presidency {
 
     private static Message agendaLetter(SaveGame game, Body body, Office exec, int season, int slot,
             LocalDate meetingDay, LocalDate today, MessageManager messages) {
-        StringBuilder text = new StringBuilder(LanguageModLoader.format("pres_agenda_text", body.name(),
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("pres_agenda_text", Bodies.nameOf(body, today),
                 GameFormat.mediumDate(meetingDay)));
         for (Question q : pending(game, body.id(), exec.id(), season)) {
             text.append("\n- ").append(LanguageModLoader.getValue(ExecSeat.PREFIX + "_q_" + q.id() + "_title"));
         }
-        Message m = letter(MSG_AGENDA, body.id(), LanguageModLoader.format("pres_agenda_title", body.name()),
+        Message m = letter(MSG_AGENDA, body.id(), LanguageModLoader.format("pres_agenda_title", Bodies.nameOf(body, today)),
                 text.toString(), body.id() + "|" + exec.id() + "|" + season + "|" + slot, today);
         ReplyMarks.mark(m, meetingDay.minusDays(1));
         deliver(messages, m);
@@ -685,9 +692,9 @@ public final class Presidency {
 
     private static Message castingLetter(Body body, String execId, int season, String questionId, int yes, int no,
             int abstain, LocalDate today) {
-        String text = LanguageModLoader.format("pres_casting_text", body.name(),
+        String text = LanguageModLoader.format("pres_casting_text", Bodies.nameOf(body, today),
                 LanguageModLoader.getValue(ExecSeat.PREFIX + "_q_" + questionId + "_title"), yes, no, abstain);
-        Message m = letter(MSG_CASTING, body.id(), LanguageModLoader.format("pres_casting_title", body.name()), text,
+        Message m = letter(MSG_CASTING, body.id(), LanguageModLoader.format("pres_casting_title", Bodies.nameOf(body, today)), text,
                 body.id() + "|" + execId + "|" + season + "|" + questionId, today);
         ReplyMarks.mark(m, today.plusDays(REPLY_DAYS));
         return m;
@@ -702,7 +709,7 @@ public final class Presidency {
         if (vision != null) {
             text.append("\n\n").append(vision);
         }
-        return letter(MSG_OUTCOME, body.id(), LanguageModLoader.format("pres_outcome_title", body.name()),
+        return letter(MSG_OUTCOME, body.id(), LanguageModLoader.format("pres_outcome_title", Bodies.nameOf(data, body, today)),
                 text.toString(), questionId, today);
     }
 

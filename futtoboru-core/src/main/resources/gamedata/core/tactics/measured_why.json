@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "confidence": "medium",
+  "notes": "TAC-WHY (FUT-07 card 27): what the repo's measured paired comparisons say about a tactic step, in data. One row per measured step; a step with no row is shown as 'not yet measured', never with an invented number. Figures are goals a match (gf = goals for, ga = goals against, net = gf - ga) of the step against `versus`; the stars follow the net: inside +-0.10 level (3), +-0.10 to 0.25 a little better/worse (4/2), beyond that clearly (5/1); rows without gf/ga give a `starsBasis`. The measured engine's knobs are placeholders (D30), so the numbers move with the engine; re-run the named dump after an engine change.",
+  "rows": [
+    {
+      "id": "closing-presshigh",
+      "setting": "closing",
+      "step": "pressHigh",
+      "versus": "wait",
+      "engine": "ecs-0.83",
+      "dump": "PressHighReviewDumpTest (CAL-PRESS-B), 300 paired matches",
+      "gf": 0.16,
+      "ga": 0.08,
+      "figures": "Against waiting, 300 paired matches: goals for +0.16 and goals against +0.08 a match (net +0.08, inside the noise of 0.14); a press that is beaten leaves a gap behind it.",
+      "stars": 3,
+      "starsBasis": "net goals a match inside the noise band",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 CAL-PRESS-A and CAL-PRESS-B merges"
+      }
+    },
+    {
+      "id": "closing-gotoman",
+      "setting": "closing",
+      "step": "goToMan",
+      "versus": "wait",
+      "engine": "ecs-0.79",
+      "dump": "CAL-TAC66 paired dump",
+      "gf": -0.04,
+      "ga": 0.02,
+      "figures": "Against waiting, paired matches: goals for -0.04 and goals against +0.02 a match (net -0.06): no measured gain.",
+      "stars": 3,
+      "starsBasis": "net goals a match inside the noise band",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 CAL-TAC66 merge"
+      }
+    },
+    {
+      "id": "tempo-patient",
+      "setting": "tempo",
+      "step": "patient",
+      "versus": "usual",
+      "engine": "ecs-0.80",
+      "dump": "CAL-TAC66-B paired dump",
+      "gf": -0.09,
+      "ga": -0.01,
+      "figures": "Against the usual tempo, paired matches: goals for -0.09 and goals against -0.01 a match (net -0.08): slightly weak, not clearly worse.",
+      "stars": 3,
+      "starsBasis": "net goals a match inside the noise band",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 CAL-TAC66-B merge"
+      }
+    },
+    {
+      "id": "corner-defence-zonal",
+      "setting": "cornerDefence",
+      "step": "zonal",
+      "versus": "asUsual",
+      "engine": "ecs-0.72",
+      "dump": "TAC66-27b corner dump, 300 corners",
+      "figures": "In 300 corners the other side had 49 shots against 81 when defending as usual; seam runs beat a zonal line.",
+      "stars": 4,
+      "starsBasis": "shots from 300 corners cut by about 40 per cent",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 TAC66-27b merge"
+      }
+    },
+    {
+      "id": "corner-defence-man",
+      "setting": "cornerDefence",
+      "step": "man",
+      "versus": "asUsual",
+      "engine": "ecs-0.72",
+      "dump": "TAC66-27b corner dump, 300 corners",
+      "figures": "In 300 corners the other side had 49 shots against 81 when defending as usual; near-post darts beat man for man.",
+      "stars": 4,
+      "starsBasis": "shots from 300 corners cut by about 40 per cent",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 TAC66-27b merge"
+      }
+    },
+    {
+      "id": "corner-nearpost",
+      "setting": "corners",
+      "step": "nearPost",
+      "versus": "farPost",
+      "engine": "ecs-0.69",
+      "dump": "TAC66-27 corner dump, 300 corners",
+      "figures": "In 300 corners the near-post routine won the first contact 48 times, the far-post routine 27.",
+      "starsBasis": "first contacts only, no goals measure",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 TAC66-27 merge"
+      }
+    },
+    {
+      "id": "corner-edge",
+      "setting": "corners",
+      "step": "edge",
+      "engine": "ecs-0.69",
+      "dump": "TAC66-27 corner dump, 300 corners",
+      "figures": "In 300 corners the edge-of-the-box routine made 6 shots from the edge, where no routine made any before.",
+      "starsBasis": "shots only, no goals measure",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 TAC66-27 merge"
+      }
+    },
+    {
+      "id": "interchange-fluid",
+      "setting": "interchange",
+      "step": "fluid",
+      "versus": "holdPlaces",
+      "engine": "ecs-0.68",
+      "dump": "TAC66-26 coverage check, 12 and 30 seeds",
+      "figures": "Places left uncovered: 0.262 against 0.266 for holding places over 12 seeds, 0.265 against 0.266 over 30: no difference beyond noise.",
+      "stars": 3,
+      "starsBasis": "no difference beyond noise",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 TAC66-26 merge"
+      }
+    },
+    {
+      "id": "defence-mixed",
+      "setting": "defence",
+      "step": "mixed",
+      "engine": "ecs-0.78",
+      "dump": "TAC-NE check",
+      "figures": "The backs stand 8.16 m from the man they watch, against 8.54 m before; shots against stayed level.",
+      "stars": 3,
+      "starsBasis": "shots against level",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 TAC-NE merge"
+      }
+    },
+    {
+      "id": "shape-fourtwofour",
+      "setting": "shape",
+      "step": "fourTwoFour",
+      "engine": "ecs-0.78",
+      "dump": "REV-TAC66-AI dump, 300 ECS matches of the 1965-66 First Division",
+      "figures": "Among the three shapes the AI clubs chose in 300 matches (4-2-4 55 per cent, 4-3-3 31, W-M 14) none was dominant: all took 1.36 to 1.40 points a match.",
+      "stars": 3,
+      "starsBasis": "points a match level across shapes",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 REV-TAC66-AI merge"
+      }
+    },
+    {
+      "id": "shape-fourthreethree",
+      "setting": "shape",
+      "step": "fourThreeThree",
+      "engine": "ecs-0.78",
+      "dump": "REV-TAC66-AI dump, 300 ECS matches of the 1965-66 First Division",
+      "figures": "Among the three shapes the AI clubs chose in 300 matches (4-2-4 55 per cent, 4-3-3 31, W-M 14) none was dominant: all took 1.36 to 1.40 points a match.",
+      "stars": 3,
+      "starsBasis": "points a match level across shapes",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 REV-TAC66-AI merge"
+      }
+    },
+    {
+      "id": "shape-wm",
+      "setting": "shape",
+      "step": "wm",
+      "engine": "ecs-0.78",
+      "dump": "REV-TAC66-AI dump, 300 ECS matches of the 1965-66 First Division",
+      "figures": "Among the three shapes the AI clubs chose in 300 matches (4-2-4 55 per cent, 4-3-3 31, W-M 14) none was dominant: all took 1.36 to 1.40 points a match.",
+      "stars": 3,
+      "starsBasis": "points a match level across shapes",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "docs/log/WORKSTATION.md, 2026-12-14 REV-TAC66-AI merge"
+      }
+    }
+  ]
+}

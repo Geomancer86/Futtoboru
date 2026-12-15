@@ -278,7 +278,8 @@ public final class ForeignLeagueManifest {
             for (JsonValue st = c.get("stages") == null ? null : c.get("stages").child; st != null; st = st.next) {
                 stages.add(new ForeignLeagues.Split.Stage(st.getString("kind"), st.getInt("zones", 0),
                         st.getInt("qualify", 0), st.getInt("clubs", 0), st.getInt("position", 0), st.getInt("legs", 1), members(st.get("members")), strings(st.get("pairs")),
-                        st.getString("tie", null), st.getString("venue", null)));
+                        st.getString("tie", null), st.getString("venue", null), strings(st.get("days")),
+                        strings(st.get("grounds"))));
             }
             out.add(new ForeignLeagues.Split.StageBlock(from, Integer.parseInt(c.getString("until", c.getString("from"))),
                     Collections.unmodifiableList(stages)));

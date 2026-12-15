@@ -54,6 +54,7 @@ scripts
 authority.schedule
 continental.cups
 matches.postpone
+matches.strike
 cups.scratch
 alliance.founding
 leagues.founding
@@ -101,9 +102,11 @@ fa-commission
 unrest
 wage.rush
 supporters.petitions
+debt.rescue
 darkgate.lapse
 messages.deliver
 messages.paper
+messages.fixtureClash
 messages.replyMarks
 inbox.delegation
 inbox.trust

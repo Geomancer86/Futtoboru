@@ -26,6 +26,14 @@ class PaperNameInTextTests {
         assertEquals("the Theatre Gazette", paper("Theatre Gazette").inText());
     }
 
+    /** ARG68-02: "the El Gráfico" never; a Spanish article is part of the name */
+    @Test
+    void aSpanishArticleIsTheNamesOwn() {
+        assertEquals("El Gráfico", paper("El Gráfico").inText());
+        assertEquals("La Nación", paper("La Nación").inText());
+        assertEquals("the Clarín", paper("Clarín").inText());
+    }
+
     @Test
     void theLetterReadsTheArticleOnce() throws java.io.IOException {
         java.util.Properties en = new java.util.Properties();

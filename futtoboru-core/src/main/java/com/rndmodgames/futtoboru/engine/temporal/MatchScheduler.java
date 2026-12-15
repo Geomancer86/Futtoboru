@@ -41,8 +41,8 @@ public class MatchScheduler {
      */
     BigDecimal ticketPrice(Club seller, Match match) {
         // FIX-ECORATE: one price for the sale and the gate book's forecast (GatePrice.salePounds)
-        return com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(seller, economyOf(seller, match), match,
-                matchDay(match));
+        return com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(game.getCurrentGame(), seller,
+                economyOf(seller, match), match, matchDay(match));
     }
 
     private java.time.LocalDate matchDay(Match match) {
@@ -127,6 +127,9 @@ public class MatchScheduler {
      *  - Only sell tickets for matches that haven't been played
      *  - Only sell tickets within a reasonable time window before the match (7 days)
      */
+    /** ENG65C-03 (placeholder, D30): an aimed sale's day sells its even share give or take this much */
+    static final double AIM_SPREAD = 0.25;
+
     public void checkClubSheduledMatches(Club club) {
         
         // DAY-PERF: no line per club per day here (every club, every day: noise and a share of the day's cost)
@@ -233,6 +236,11 @@ public class MatchScheduler {
                 if (most > 0) {
                     maxTickets = Math.min(maxTickets, most - currentAttendance);
                 }
+                int leagueAverage = com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.cap(game.getCurrentGame(),
+                        scheduled); // FIX-L4-MISC (L4-07): never above the host's League average
+                if (leagueAverage > 0) {
+                    maxTickets = Math.min(maxTickets, leagueAverage - currentAttendance);
+                }
             }
 
             // CRITICAL FIX: Add null checks to prevent NullPointerException
@@ -267,7 +275,8 @@ public class MatchScheduler {
                 
                 if (scheduled.getMatchType() != null && scheduled.getMatchType() == Match.FRIENDLY_MATCH) {
                     // Friendly matches: a share of a league match's sale, by the club's standing (G-12a, economy.json)
-                    attendanceMultiplier = economyOf(club, scheduled).getFriendlyCrowd();
+                    attendanceMultiplier = economyOf(club, scheduled).getFriendlyCrowd()
+                            * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(game.getCurrentGame(), scheduled); // ARGMD-06
                     baseMinPerDay = 5; // Lower minimum for friendlies
                 }
                 // League and Cup matches use full multiplier (1.0); ALL-01e: an Alliance match its league's share
@@ -293,13 +302,32 @@ public class MatchScheduler {
                     maxPerDay = 1;
                 }
                 
+                // R88-05: a neutral cup tie sells to the crowd the ground will hold, at the day's cup admission
+                int neutralFloor = Math.max(com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.neutralCupDailyFloor(scheduled,
+                        capacity), com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.cupDailyFloor(
+                                game.getCurrentGame(), scheduled, homeClub, currentAttendance, daysUntilMatch)); // ENG65M-04
+                if (neutralFloor > 0) {
+                    maxPerDay = Math.max(maxPerDay, neutralFloor);
+                }
                 // Cap it at max capacity just in case
                 if (maxPerDay > maxTickets) {
                     maxPerDay = maxTickets;
                 }
                 
                 int minPerDay = Math.max((int)(baseMinPerDay * attendanceMultiplier), 1); // At least 1 ticket
+                minPerDay = Math.max(minPerDay, Math.min(neutralFloor, maxPerDay));
                 
+                // ENG65C-03 (D31): a League match or cup tie at the home ground sells its aim, the crowd the day's
+                // sale brings on average, spread evenly over the days left; before it the floor raised each day's least
+                // to an even share of 0.75 of the ground while the most stayed a seventh of it: 1.3-1.4 times the aim
+                int aimed = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.aimedDaily(game.getCurrentGame(),
+                        scheduled, homeClub, currentAttendance, daysUntilMatch, capacity, attendanceMultiplier);
+                if (aimed >= 0) {
+                    minPerDay = daysUntilMatch == 0 ? aimed : (int) (aimed * (1 - AIM_SPREAD));
+                    maxPerDay = daysUntilMatch == 0 ? aimed : (int) Math.ceil(aimed * (1 + AIM_SPREAD));
+                    maxPerDay = Math.max(0, Math.min(maxPerDay, maxTickets));
+                }
+
                 // Ensure minPerDay doesn't exceed maxPerDay
                 if (minPerDay > maxPerDay) {
                     minPerDay = maxPerDay;
@@ -315,8 +343,13 @@ public class MatchScheduler {
                 
                 // Sell tickets: if range is valid, use random; otherwise sell what's available
                 if (minPerDay < maxPerDay) {
-                    randomTickets = Futtoboru.randomOf(game).fork("tickets:" + scheduled.getId() + ":" + currentDate.toLocalDate())
-                            .nextInt(minPerDay, maxPerDay + 1); // +1 because nextInt is exclusive
+                    // ECO88-01 (D31): the day's draw is a share of the day's range, so a crowd factor a shade higher
+                    // sells a shade more. Before it nextInt(min, max + 1) mapped the same draw to an unrelated count
+                    // when the range moved by one ticket: a friendly's result on another engine moved the supporters'
+                    // mood by 0.2% and Preston's 8 Sep 1888 gate from 101 to 117 pounds
+                    double share = Futtoboru.randomOf(game).fork("tickets:" + scheduled.getId() + ":" + currentDate.toLocalDate())
+                            .nextDouble();
+                    randomTickets = Math.min(maxPerDay, minPerDay + (int) (share * (maxPerDay - minPerDay + 1)));
                 } else {
                     // min equals max, sell that amount
                     randomTickets = maxPerDay;
@@ -340,6 +373,8 @@ public class MatchScheduler {
                         randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
                     }
                 }
+                // REV3-09: the days' sales never take the gate past the ground's capacity
+                randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
                 scheduled.setAttendance(scheduled.getAttendance() + randomTickets);
                 
                 // Get ticket price based on match type (v1.0)

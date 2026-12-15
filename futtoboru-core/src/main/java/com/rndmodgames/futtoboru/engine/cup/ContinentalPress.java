@@ -221,7 +221,7 @@ public final class ContinentalPress {
             }
             body.append("\n\n").append(LanguageModLoader.format("cont15_card_strength_line", o.word(),
                     PerceptionStars.text(o.stars())));
-            body.append("\n").append(o.honours());
+            body.append("\n").append(LanguageModLoader.format("cont15_honours_line", o.honours()));
             return post(game, MSG_DRAW, LanguageModLoader.format("cont15_draw_title", c.name(), roundName,
                     o.club().getName()), body.toString(), first.getId(), today, MessagePriority.NORMAL);
         }

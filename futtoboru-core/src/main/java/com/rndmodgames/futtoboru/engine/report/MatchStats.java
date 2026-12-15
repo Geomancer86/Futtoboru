@@ -465,7 +465,9 @@ public final class MatchStats {
         final int[] longFound = new int[2];
         final int[] fairCharges = new int[2];
         final int[] tackles = new int[2];
-        private final PossessionComponent possession;
+        /** FIX-MATCHREV: the ball's possession component is added by the action system at its first tick, so it is found lazily */
+        private final Entity ball;
+        private PossessionComponent possession;
         private final LawsSystem laws;
         private final ActionSystem actions;
         private final ContactSystem contacts;
@@ -485,6 +487,7 @@ public final class MatchStats {
             for (Entity e : world.engine().getEntitiesFor(Families.all(BallComponent.class))) {
                 ball = e;
             }
+            this.ball = ball;
             possession = ball == null ? null : ball.getComponent(PossessionComponent.class);
             laws = world.engine().getSystem(LawsSystem.class);
             actions = world.engine().getSystem(ActionSystem.class);
@@ -503,6 +506,7 @@ public final class MatchStats {
 
         /** A tally fed by hand (tests): {@code teamOf} maps creation indices to sides. */
         Tally(int[] teamOf) {
+            ball = null;
             possession = null;
             laws = null;
             actions = null;
@@ -511,6 +515,9 @@ public final class MatchStats {
         }
 
         public void afterTick() {
+            if (possession == null && ball != null) {
+                possession = ball.getComponent(PossessionComponent.class);
+            }
             if (possession != null && possession.lastTouchTeam >= 0 && possession.lastTouchTeam < 2) {
                 possessionTicks[possession.lastTouchTeam]++;
             }

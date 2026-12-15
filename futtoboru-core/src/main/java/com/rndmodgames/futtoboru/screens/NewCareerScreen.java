@@ -67,6 +67,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.ui.LoadingOverlay;
+import com.rndmodgames.futtoboru.system.newgame.StartRun;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -397,6 +398,12 @@ public class NewCareerScreen implements Screen {
         scroll.setScrollingDisabled(true, false);
         scroll.setOverscroll(false, false);
 
+        startRouteLine = null;
+        if (step == START) {
+            startRouteLine = new WrapLabel("", skin.smallDimStyle);
+            startRouteLine.setName("start-route-line");
+            startRouteLine.setWrap(true);
+        }
         summary = new VisTable();
         summary.setName("summary"); // the layout test finds the "Your career" panel
         summary.setBackground(skin.card);
@@ -405,7 +412,14 @@ public class NewCareerScreen implements Screen {
 
         VisTable body = new VisTable();
         // PT1-02: the step takes the width the summary leaves and never asks for more (no sideways scroll)
-        body.add(scroll).grow().prefWidth(UiTheme.space("none")).top().left().padRight(UiTheme.space("lg"));
+        // the route line (start step only) sits above the scrolling step, so a scrolled club grid never hides it
+        VisTable left = new VisTable();
+        left.top().left();
+        if (startRouteLine != null) {
+            left.add(startRouteLine).growX().minWidth(UiTheme.space("none")).left().padBottom(UiTheme.space("sm")).row();
+        }
+        left.add(scroll).grow().minHeight(UiTheme.space("none")).prefHeight(UiTheme.space("none"));
+        body.add(left).grow().prefWidth(UiTheme.space("none")).top().left().padRight(UiTheme.space("lg"));
         body.add(summary).width(UiTheme.size("newcareer.summary.w")).top();
         // no height of its own: the body takes what the header and footer leave and the step scrolls inside it
         root.add(body).grow().prefHeight(UiTheme.space("none")).padTop(UiTheme.space("lg")).padLeft(marginX)
@@ -1553,7 +1567,7 @@ public class NewCareerScreen implements Screen {
         String id = option.season() == null ? null : option.season().getDataId();
         if (id != null) {
             String key = SEASON_DESC_KEY + id;
-            String worded = LanguageModLoader.getValue(key);
+            String worded = LanguageModLoader.hasValue(key) ? LanguageModLoader.getValue(key) : null; // FIX-FH-ENG: a probe
             if (worded != null && !worded.isEmpty() && !worded.equals(key)) {
                 return worded + books(id);
             }
@@ -1710,7 +1724,7 @@ public class NewCareerScreen implements Screen {
         startPicked = true;
         choices.startDate(startOptions().get(index));
         if (startWhy != null) {
-            startWhy.setText(text(choices.startDate().whyKey()));
+            startWhy.setText(startWhyLine(choices.startDate()));
         }
     }
 
@@ -1896,9 +1910,16 @@ public class NewCareerScreen implements Screen {
         List<Profession> professions = builder.professions();
         if (professions.size() == 1) {
             // D36-9a: one role, no choice to make: the player is the club secretary
-            Label role = new WrapLabel(backgroundName(professions.get(0)), skin.smallDimStyle);
+            // NAC67-10: the role line follows the rung of the chosen club's post (a director tecnico is no secretary)
+            com.rndmodgames.futtoboru.engine.club.StartPost.Card post = builder.startPost(choices);
+            Label role = new WrapLabel(post != null ? post.title() : backgroundName(professions.get(0)),
+                    skin.smallDimStyle);
+            role.setName("start-role-name");
             content.add(role).left().padBottom(UiTheme.space("xs")).row();
-            Label only = new WrapLabel(LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
+            Label only = new WrapLabel(post != null && !com.rndmodgames.futtoboru.engine.club.ClubRoles.BASE
+                    .equals(post.rung()) ? LanguageModLoader.format("new_game_role_post_only", post.title())
+                            : LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
+            only.setName("start-role-line");
             only.setWrap(true);
             shareWidth(content.add(only), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
             professions = java.util.Collections.emptyList();
@@ -1965,7 +1986,7 @@ public class NewCareerScreen implements Screen {
         ShellChoice startChoice = skin.segmented(startLabels, starts.indexOf(choices.startDate()), this::pickStart);
         startChoice.setName("start-dial");
         content.add(startChoice).left().row();
-        startWhy = new WrapLabel(text(choices.startDate().whyKey()), skin.smallDimStyle);
+        startWhy = new WrapLabel(startWhyLine(choices.startDate()), skin.smallDimStyle);
         startWhy.setName("start-why");
         startWhy.setWrap(true);
         shareWidth(content.add(startWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
@@ -2119,6 +2140,15 @@ public class NewCareerScreen implements Screen {
         judged.setName("club-words");
         judged.setWrap(true);
         card.add(judged).colspan(2).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs"));
+        // FIX-ARG67R-C: whether the club itself is an entrant of the year's printed qualifier, and its region's places
+        String entrant = startDay != null ? builder.entrantLine(club, startDay.getYear()) : null;
+        if (entrant != null) {
+            card.row();
+            Label entry = new WrapLabel(entrant, skin.smallDimStyle);
+            entry.setName("club-entrant");
+            entry.setWrap(true);
+            card.add(entry).colspan(2).growX().left().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs"));
+        }
         if (CombinationClubs.isCombinationClub(club.getDataId(), startDay, rule)) {
             // ALL-01f2: a club the Alliance will ask in 1889: tag and why line
             card.row();
@@ -2418,14 +2448,8 @@ public class NewCareerScreen implements Screen {
             line.setWrap(true);
             summary.add(line).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
         }
-        // ARG67-08b (D85): an interior club's road to the top tournament, read from the qualification graph
-        String road = started && !unattached ? builder.routeLine(choices) : null;
-        if (road != null) {
-            Label route = new WrapLabel(road, skin.smallDimStyle);
-            route.setName("start-route-line");
-            route.setWrap(true);
-            summary.add(route).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
-        }
+        // ARG67-08b (D85): the road line sits under the club picker (the summary panel stays short at 1280x720)
+        updateRouteLine(started && !unattached ? builder.routeLine(choices) : null);
         if (started) {
             Label why = new WrapLabel(startWhy(), skin.smallAccentStyle);
             why.setName("uxp21-start-why");
@@ -2433,6 +2457,16 @@ public class NewCareerScreen implements Screen {
             summary.add(why).colspan(2).growX().minWidth(UiTheme.space("none")).left().padTop(UiTheme.space("sm")).row();
         }
         skin.shell(summary);
+    }
+
+    /** the interior club's road to the top tournament, shown in the start step under the unattached box */
+    private Label startRouteLine;
+
+    private void updateRouteLine(String road) {
+        if (startRouteLine != null) {
+            startRouteLine.setText(road != null ? road : "");
+            startRouteLine.invalidateHierarchy();
+        }
     }
 
     private void summaryRow(String key, String value) {
@@ -2607,22 +2641,7 @@ public class NewCareerScreen implements Screen {
         if (choices.startDate() == StartDate.OPENING && !builder.opensAtOpening(choices.season())) {
             choices.startDate(StartDate.APRIL); // POL-14: a season picked after the dial was left alone
         }
-        if (choices.startDate() != StartDate.APRIL) {
-            startInAugust();
-            return;
-        }
-        try {
-            builder.start(choices);
-        } catch (RuntimeException e) {
-            // the window stays open; the log has the details
-            Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", e);
-            startGuard.finish();
-            footerError.setText(text("newcareer_start_failed"));
-            return;
-        }
-        leaving = true;
-        game.getSession().navigation().reset();
-        game.changeScreen(Futtoboru.GAME_SCREEN);
+        startInAugust(); // FIX-LOADING: every start builds off the render thread behind the loading view
     }
 
     /** FIX-START-REENTRY: one start at a time; released on failure (a success leaves the screen) */
@@ -2639,6 +2658,12 @@ public class NewCareerScreen implements Screen {
         return builder.startOptions(choices.season());
     }
 
+    /**
+     * FIX-LOADING: the whole career build (the world's setup, the close season's days, the desk) runs on a worker while the
+     * screen is held and the loading view draws the stage in words, a bar and "Days: 31 of 107"; the render thread only
+     * polls (the screen change and every GL call stay here). Was: the April start froze the render thread with nothing
+     * drawn, the others a footer line the player did not see.
+     */
     private void startInAugust() {
         if (starting) {
             return;
@@ -2648,9 +2673,16 @@ public class NewCareerScreen implements Screen {
         String working = workingLine(choices.startDate(),
                 choices.club() != null ? choices.club().getName() : null, workingTarget());
         footerError.setText(working);
-        choices.progress(new StartProgress() { // FIX-START-HOLIDAY: "Day 31 of 107: 31 Jan 1965" as the days run
+        StartRun run = new StartRun();
+        choices.progress(new StartProgress() {
+            @Override
+            public void stage(String key) {
+                run.stage(key);
+            }
+
             @Override
             public void day(int done, int total, java.time.LocalDate date) {
+                run.day(done, total, date);
                 String line = progressLine(working, done, total, date);
                 Gdx.app.postRunnable(() -> {
                     if (starting && !startCancelled) {
@@ -2661,32 +2693,61 @@ public class NewCareerScreen implements Screen {
 
             @Override
             public boolean cancelled() {
-                return startCancelled;
+                return startCancelled || run.cancelled();
             }
         });
-        Thread worker = new Thread(() -> {
-            RuntimeException failure = null;
+        if (Gdx.gl == null) { // no window (tests): the same build, run at once
+            RuntimeException failed = null;
             try {
                 builder.start(choices);
             } catch (RuntimeException e) {
-                failure = e;
+                failed = e;
             }
-            final RuntimeException failed = failure;
-            Gdx.app.postRunnable(() -> {
-                starting = false;
-                if (failed != null) {
-                    Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
-                    startGuard.finish();
-                    footerError.setText(text("newcareer_start_failed"));
-                    return;
-                }
-                leaving = true;
-                game.getSession().navigation().reset();
-                game.changeScreen(Futtoboru.GAME_SCREEN);
-            });
-        }, "august-start");
+            run.finish();
+            finishStart(failed);
+            return;
+        }
+        final java.util.concurrent.atomic.AtomicReference<RuntimeException> failure = new java.util.concurrent.atomic.AtomicReference<>();
+        Thread worker = new Thread(() -> {
+            try {
+                builder.start(choices);
+            } catch (RuntimeException e) {
+                failure.set(e);
+            } finally {
+                run.finish();
+            }
+        }, "career-start");
         worker.setDaemon(true);
         worker.start();
+        String why = choices.club() != null
+                ? LanguageModLoader.format("start_loading_why", choices.club().getName())
+                : LanguageModLoader.getValue("start_loading_why_world");
+        game.holdScreen(new SaveLoadingView("load_building_world", why, run, () -> {
+            if (!worker.isAlive()) {
+                finishStart(failure.get());
+            }
+        }, stage.getBatch()).onEscape(() -> {
+            startCancelled = true;
+            run.cancel();
+        }));
+    }
+
+    /** FIX-LOADING: the worker is over: back on the render thread, the screen returns and the career opens (or says why not) */
+    private void finishStart(RuntimeException failed) {
+        if (!starting) {
+            return;
+        }
+        starting = false;
+        game.releaseScreen();
+        if (failed != null) {
+            Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
+            startGuard.finish();
+            footerError.setText(text("newcareer_start_failed"));
+            return;
+        }
+        leaving = true;
+        game.getSession().navigation().reset();
+        game.changeScreen(Futtoboru.GAME_SCREEN);
     }
 
     /** FIX-START-HOLIDAY: set by Back/Esc while the start runs (read by the worker before each day) */
@@ -2699,6 +2760,12 @@ public class NewCareerScreen implements Screen {
     }
 
     /** FIX-START-REENTRY: the day the running start takes the club to, from the country's calendar data */
+    /** ARG67R-09: the start's why line with the day it runs to, from the season's own start data */
+    String startWhyLine(StartDate start) {
+        return start.why(choices.season() == null ? null : choices.season().getStartDate(),
+                choices.startingCountry() != null ? choices.startingCountry().getDataId() : null);
+    }
+
     private java.time.LocalDate workingTarget() {
         if (choices.season() == null || choices.season().getStartDate() == null) {
             return null;

@@ -38,7 +38,8 @@ class EcsSideFactorsTest extends BaseTest {
     // INST-PAR (D31): the stats line is T4 now (substitutes used appended); stats hash only, score and snapshot unchanged
     // ENG-SIGHT-b (ecs-0.53): the day's mist now dims far men (snapshot unchanged; score 0-0 -> 0-2)
     // ENG-BATCH (ecs-0.54): measured on the merged tree, ENG-SIGHT-b's score with INST-PAR's T4 stats line (ENG-SPIRITS moves nothing at level)
-    static final String GOLDEN_SETTLED = "0-2|-1121301959|584087617";
+    // FATIGUE-BITE (ecs-0.81): tired men late defend slower and pass looser (engine/ticks.json bite; snapshot unchanged; score 0-2 -> 0-0)
+    static final String GOLDEN_SETTLED = "0-0|-1121301959|969088620";
 
     @Test
     void aSettledManIsReturnedAsHeIs() {

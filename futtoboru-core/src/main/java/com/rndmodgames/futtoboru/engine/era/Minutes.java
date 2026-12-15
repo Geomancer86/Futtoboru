@@ -188,7 +188,7 @@ public final class Minutes {
 
     private static Message livingMinutes(SaveGame game, Body body, LocalDate date, List<Entry> entries,
             EraProfile era) {
-        StringBuilder text = new StringBuilder(LanguageModLoader.format("minutes_intro", body.name(),
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("minutes_intro", Bodies.nameOf(body, date),
                 GameFormat.mediumDate(date)));
         Map<String, LocalDate> dates = EraSchedule.dates(game);
         if (entries.isEmpty()) {
@@ -223,7 +223,7 @@ public final class Minutes {
     }
 
     private static Message ceremonialMinutes(Body body, LocalDate date, String book, EraProfile era) {
-        StringBuilder text = new StringBuilder(LanguageModLoader.format("minutes_intro", body.name(),
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("minutes_intro", Bodies.nameOf(body, date),
                 GameFormat.mediumDate(date)));
         for (String part : book.split(";")) {
             int eq = part.indexOf('=');
@@ -262,7 +262,10 @@ public final class Minutes {
         m.setMessageType(MSG_MINUTES);
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format(titleKey(body.name()), body.name()));
+        // FIX-RED-1214: "Minutes of the The Football Association meeting": the article is the title's own
+        String name = Bodies.nameOf(body, date);
+        String shown = name.startsWith("The ") ? name.substring(4) : name;
+        m.setTitle(LanguageModLoader.format(titleKey(name), shown));
         m.setPlainTextMessage(text);
         m.setMessageTime(date.atStartOfDay());
         m.setActionData(body.id() + "|" + date);
@@ -310,7 +313,7 @@ public final class Minutes {
         boolean custom = Meetings.CUSTOM.equals(outcome);
         StringBuilder text = new StringBuilder(LanguageModLoader.format(
                 failed ? "editorial_failed_body" : custom ? "editorial_custom_body" : "editorial_passed_body",
-                body.name(), law, fmt(e.forWeight()), fmt(e.cast() - e.forWeight())));
+                Bodies.nameOf(body, date), law, fmt(e.forWeight()), fmt(e.cast() - e.forWeight())));
         EraProfile.Event ev = event(era, e.eventId());
         if (ev != null && ev.pressure() != null && PressureLedger.WORDS.contains(ev.pressure())) {
             PressureLedger.Reading r = PressureLedger.reading(ev.pressure(), Meetings.levelOf(game, ev));
@@ -330,7 +333,7 @@ public final class Minutes {
         m.setPriority(MessagePriority.LOW);
         m.setTitle(LanguageModLoader.format(
                 failed ? "editorial_failed_title" : custom ? "editorial_custom_title" : "editorial_passed_title",
-                body.name(), law));
+                Bodies.nameOf(body, date), law));
         m.setPlainTextMessage(text.toString());
         m.setMessageTime(date.atStartOfDay());
         m.setActionData(body.id() + "|" + date);

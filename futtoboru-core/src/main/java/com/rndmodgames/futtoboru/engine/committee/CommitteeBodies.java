@@ -58,6 +58,15 @@ public final class CommitteeBodies {
         return defaultKind(game, club);
     }
 
+    /**
+     * FIX-REV88-C: the bundle key a club reads: {@code <key>_committee} for a club run by a members' committee when
+     * the bundle has it (a President, no chairman or directors), else {@code key} (board and comision clubs unchanged).
+     */
+    public static String wording(SaveGame game, Club club, String key) {
+        return game != null && club != null && MEMBERS_COMMITTEE.equals(kindOf(game, club))
+                && com.rndmodgames.localization.LanguageModLoader.hasValue(key + "_committee") ? key + "_committee" : key;
+    }
+
     private static synchronized Ladder ladder() {
         GameData data = DatabaseLoader.getInstance().getGameData();
         if (data == null) {

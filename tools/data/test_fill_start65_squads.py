@@ -47,7 +47,7 @@ def test_sourced_kept_and_generated_marked_with_v2_positions():
             assert gen_fill.exact_birth(rec)
             assert row["positions"][m]["position"] in f.V2_SLOTS
             assert row["positions"][m]["position"] in validate.POSITIONS
-            assert row["ratings"][m]["tier"] == gen_fill.rating_for(m, f.SEASON, pct[c])["tier"]
+            assert row["ratings"][m]["R"] == gen_fill.rating_for(m, f.SEASON, pct[c])["R"]  # FILL-R
     # batch 13 re-pin: the RP-05/05b/05c fold put real Division 3-4 men where fillers stood (was generated >= 1800)
     # FIX-32B re-pin: SQ6566-DATA put 139 real men (RP-H07/H07b/H08) where 140 fillers stood (1098+1537 -> 1237+1397,
     # 2635 -> 2634 men); DEDUPE65's 6 merges are sourced into sourced (no count change). Was sourced >= 1000, generated >= 1500.
@@ -73,7 +73,7 @@ def test_banding_monotone_div1_over_div4():
     div = {e["id"]: e["participants"] for e in sdoc["editions"]}
 
     def mean_tier(ids):
-        t = [squads[c]["ratings"][m]["tier"] for c in ids for m in squads[c]["players"]
+        t = [squads[c]["ratings"][m]["R"] for c in ids for m in squads[c]["players"]
              if m in squads[c].get("ratings", {}) and squads[c]["ratings"][m]["source"] == gen_fill.BAND_SOURCE]
         return sum(t) / len(t)
 
@@ -99,3 +99,25 @@ def test_every_1965_squad_row_has_the_ground_of_the_setup_file():
     for c in clubs:
         g = squads[c].get("ground")
         assert g and g == setup[c]["ground"] and g in grounds, c
+
+
+def test_fix_sco65a_band_unrated_rates_sourced_men_by_club_strength_and_keeps_sourced_ratings():
+    """FIX-SCO65-A: a sourced man with no rating takes his club's band; a sourced rating is untouched; idempotent."""
+    row = {"club": "x", "players": ["a-1940", "b-1941"], "ratings": {"a-1940": {"R": 0.5, "source": "RAT-E1"}}}
+    assert f.band_unrated(row, 0.9) == 1
+    assert row["ratings"]["a-1940"] == {"R": 0.5, "source": "RAT-E1"}
+    b = row["ratings"]["b-1941"]
+    assert b["source"] == f.UNRATED_SOURCE and gen_fill.rating_is_generated(b)
+    assert b == {**gen_fill.rating_for("b-1941", f.SEASON, 0.9), "source": f.UNRATED_SOURCE}
+    weak = {"club": "y", "players": ["b-1941"]}
+    f.band_unrated(weak, 0.05)
+    assert weak["ratings"]["b-1941"]["R"] <= b["R"]
+    assert f.band_unrated({"club": "z", "players": ["c"]}, None) == 0
+
+
+def test_fix_sco65a_game_pack_has_no_unrated_man_at_a_banded_club():
+    pct = gen_fill.load_strength(f.STRENGTH)
+    for row in _read(f.GAME_SQUADS):
+        if pct.get(row["club"]) is not None:
+            missing = [m for m in row["players"] if m not in (row.get("ratings") or {})]
+            assert not missing, (row["club"], missing)

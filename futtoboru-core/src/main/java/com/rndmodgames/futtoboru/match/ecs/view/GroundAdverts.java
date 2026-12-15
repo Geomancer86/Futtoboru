@@ -177,9 +177,9 @@ public final class GroundAdverts {
 
     // ---- choosing -----------------------------------------------------------------------------------------------
 
-    /** The season a day belongs to, named by the year it starts in (July to June). */
+    /** The season a day belongs to, named by the year it starts in (July to June; the calendar year on a calendar-year career, D80). */
     public static int season(LocalDate day) {
-        return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+        return com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.yearOf(day, java.time.Month.JULY);
     }
 
     /** The seed of one ground's signs in one season: the ground key and the season, mixed. */

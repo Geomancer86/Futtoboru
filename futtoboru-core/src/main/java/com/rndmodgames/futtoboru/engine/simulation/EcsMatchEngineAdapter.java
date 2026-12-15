@@ -271,6 +271,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         com.rndmodgames.futtoboru.system.Log.debug(com.rndmodgames.futtoboru.system.Log.ENGINE_MATCH,
                 "EcsMatchEngineAdapter", "Injuries of " + fixture.matchKey() + ": home "
                         + EcsInjuries.describe(homeHurt) + "; away " + EcsInjuries.describe(awayHurt));
+        ledger(fixture, commands, r.events());
         return new MatchOutcome(r.homeGoals(), r.awayGoals(), homeScorers, awayScorers, homeMinutes, awayMinutes,
                 r.events().encode(),
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
@@ -279,6 +280,31 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r),
                 substitutions(fixture, r.events())) // ER66-09b: the changes on the record, as the instant result's
                 .withSight(r.sight()); // ENG-SIGHT-c: how far each side adapted to the murk
+    }
+
+    /** AI-LEDGER-1: the orders and changes of each side, tallied when a review switches the ledger on */
+    private static void ledger(MatchFixture fixture,
+            List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands,
+            com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log) {
+        if (!com.rndmodgames.futtoboru.engine.report.AiLedger.on()) {
+            return;
+        }
+        ledgerOrders(fixture.home(), fixture.away(), commands);
+        for (com.rndmodgames.futtoboru.data.Substitution s : substitutions(fixture, log)) {
+            com.rndmodgames.futtoboru.engine.report.AiLedger.hit(s.getClubId(),
+                    com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.SUB, 1);
+        }
+    }
+
+    /** AI-LEDGER-1: a shape, style, instruction, plan or step order counts as a reshape for its side's club */
+    static void ledgerOrders(Club home, Club away, List<com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand> commands) {
+        for (com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand c : commands) {
+            if (c.kind() != com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.Kind.SUBSTITUTE
+                    && c.kind() != com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.Kind.TALK) {
+                com.rndmodgames.futtoboru.engine.report.AiLedger.hit(c.side() == Team.HOME ? home : away,
+                        com.rndmodgames.futtoboru.engine.report.AiLedger.Kind.RESHAPE);
+            }
+        }
     }
 
     /**

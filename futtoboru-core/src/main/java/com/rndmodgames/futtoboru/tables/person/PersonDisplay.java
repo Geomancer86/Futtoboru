@@ -55,6 +55,11 @@ public final class PersonDisplay {
         if (game != null && person != null) {
             Club club = person == owner ? game.getCurrentClub()
                     : person.getCurrentClubId() != null ? game.getClubById(person.getCurrentClubId()) : null;
+            if (club == null && person == owner && com.rndmodgames.futtoboru.engine.internationals.NationalJob.holds(game)) {
+                // REV-NAT66: a man with a national post and no club is that side's manager, not a secretary
+                return LanguageModLoader.format("dashboard_national", com.rndmodgames.futtoboru.engine.internationals.CallUps
+                        .countryName(com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(game)));
+            }
             if (club != null && (person == owner || StaffRoles.topPostOf(game, club) == person)) {
                 return RoleTitles.shownFor(game, club, person); // MGR-07b: his own post under a man over him
             }

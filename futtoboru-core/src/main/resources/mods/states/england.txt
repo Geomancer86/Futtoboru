@@ -1,0 +1,15 @@
+# England States v1 (FIX-POL88, placeholder, D30): the historic counties the 1888 clubs sit in; ids per country
+1,Berkshire
+2,Cheshire
+3,Derbyshire
+4,Durham
+5,Kent
+6,Lancashire
+7,Lincolnshire
+8,Middlesex
+9,Nottinghamshire
+10,Staffordshire
+11,Surrey
+12,Sussex
+13,Warwickshire
+14,Yorkshire

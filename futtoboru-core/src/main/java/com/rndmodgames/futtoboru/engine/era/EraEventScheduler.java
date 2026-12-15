@@ -48,11 +48,17 @@ public final class EraEventScheduler {
                 continue; // ER66-08: a club op tells its own news ({@link ClubDissolution})
             }
             game.getAnnouncedEraEvents().add(e.id());
+            if (!reaches(game, e)) {
+                continue; // ARG67R-05 (D80): an event of another country's competitions is not this career's news
+            }
             if (start != null && e.announced().isBefore(start)) {
                 continue; // history before the game began: folded into the baseline, not sent
             }
             if (e.silent()) {
                 continue; // DC-06w2: an engine-only row (a placeholder era boundary) is never news
+            }
+            if (!reachesClub(game, e)) {
+                continue; // REV-SCO65: another country's league rule is no news for this club
             }
             Message m = build(e, today);
             messages.deliverMessage(m);
@@ -63,6 +69,58 @@ public final class EraEventScheduler {
             }
         }
         return out;
+    }
+
+    /**
+     * ARG67R-05: an era event reaches the career when its scope names the player's country (or none), and, scoped to
+     * competitions, when one of them belongs to that country (a continental or unplaced competition reaches everyone).
+     */
+    public static boolean reaches(SaveGame game, EraProfile.Event e) {
+        com.rndmodgames.futtoboru.data.Club mine = game.getCurrentClub();
+        String country = mine == null || mine.getCountry() == null ? null : mine.getCountry().getDataId();
+        if (country == null) {
+            return true;
+        }
+        if (!e.countries().isEmpty() && !e.countries().contains(country)) {
+            return false;
+        }
+        if (e.competitions().isEmpty()) {
+            return true;
+        }
+        for (String c : e.competitions()) {
+            String of = EraRules.competitionScope(c)[0];
+            if (of == null || of.equals(country)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * REV-SCO65: an event scoped to competitions only (the Football League's one substitute) is for the clubs of those
+     * competitions' country; the club's own country or its league's counts. A club-less desk, an event scoped to
+     * countries (news of abroad) or a competition of no known country reaches everyone, as before.
+     */
+    static boolean reachesClub(SaveGame game, EraProfile.Event e) {
+        com.rndmodgames.futtoboru.data.Club club = game.getCurrentClub();
+        if (club == null || !e.countries().isEmpty() || e.competitions().isEmpty()) {
+            return true;
+        }
+        java.util.Set<String> mine = new java.util.HashSet<>();
+        if (club.getCountry() != null && club.getCountry().getDataId() != null) {
+            mine.add(club.getCountry().getDataId());
+        }
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club);
+        if (league != null && league.getCountryDataId() != null) {
+            mine.add(league.getCountryDataId());
+        }
+        for (String c : e.competitions()) {
+            String country = EraRules.competitionScope(c)[0];
+            if (country == null || mine.isEmpty() || mine.contains(country)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** GP-13: the hint's key suffix and the answer's, both optional language keys of an event ({@code <key>.hint.title}) */

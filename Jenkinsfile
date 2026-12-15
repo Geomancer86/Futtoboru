@@ -20,7 +20,7 @@ pipeline {
 
     agent {
         // auto (and null on a job's very first run): the job "Futtoboru Windows" builds on TOSHIBA, every other job on EXECUTOR_BACKUP
-        label "${(params.BUILD_NODE && params.BUILD_NODE != 'auto') ? params.BUILD_NODE : (env.JOB_NAME == 'Futtoboru Windows' ? 'TOSHIBA' : 'EXECUTOR_BACKUP')}"
+        label "${(params.BUILD_NODE && params.BUILD_NODE != 'auto') ? params.BUILD_NODE : ((env.JOB_NAME == 'Futtoboru Windows' || env.JOB_NAME == 'Futtoboru Long' || params.TEST_TIER == 'long') ? 'TOSHIBA' : 'EXECUTOR_BACKUP')}"
     }
 
     parameters {
@@ -36,8 +36,8 @@ pipeline {
         )
         choice(
             name: 'TEST_TIER',
-            choices: ['auto', 'fast', 'slow', 'full', 'smoke', 'daily'],
-            description: 'auto: fast per develop commit, the daily verdict from the cron, full+smoke for main, fast for other branches. smoke = full + the desktop smoke/playthrough. daily = the GATE-01 verdict by hand'
+            choices: ['auto', 'fast', 'slow', 'full', 'smoke', 'daily', 'long'],
+            description: 'auto: fast per develop commit, the daily verdict from the cron, full+smoke for main, fast for other branches. smoke = full + the desktop smoke/playthrough. daily = the GATE-01 verdict by hand. long (SPD-01) = only the @Tag(long) tests (season calibration, CompetitionParity, 1967 headless, ViewerTour; hours), -Xmx3g, runs on TOSHIBA, never part of the VM daily'
         )
         string(name: 'SOAK_SEEDS', defaultValue: '8', description: 'Daily: instant-engine soak seeds (SoakTests)')
         string(name: 'SOAK_SEASONS', defaultValue: '3', description: 'Daily: seasons per instant soak seed')
@@ -92,7 +92,8 @@ pipeline {
         // develop is checked by the nightly cron below (lanes still run their own tests + the nine guards before push)
         pollSCM('')
         // GATE-01 / INF-03: the daily verdict on develop, early morning (TimerTrigger cause -> tier daily)
-        cron(env.BRANCH_NAME ? '' : 'H 3 * * *')
+        // SPD-01 (producer 11 Dec): TOSHIBA runs the @Tag(long) tier nightly in "Futtoboru Long"; its Windows full tier is weekly
+        cron(env.BRANCH_NAME ? '' : (env.JOB_NAME == 'Futtoboru Long' ? 'H 1 * * *' : (env.JOB_NAME == 'Futtoboru Windows' ? 'H 3 * * 0' : 'H 3 * * *')))
     }
 
     options {
@@ -138,7 +139,9 @@ pipeline {
                     env.NIGHTLY = currentBuild.getBuildCauses('hudson.triggers.TimerTrigger$TimerTriggerCause') ? 'true' : 'false'
                     def tier = params.TEST_TIER ?: 'auto'
                     if (tier == 'auto') {
-                        if (env.NIGHTLY == 'true') {
+                        if (env.JOB_NAME == 'Futtoboru Long') {
+                            tier = 'long'
+                        } else if (env.NIGHTLY == 'true') {
                             tier = 'daily'
                         } else if (env.BRANCH == 'main') {
                             tier = 'smoke'
@@ -153,7 +156,7 @@ pipeline {
                     env.TIER = tier
                     // T-02: coverage (JaCoCo) only in the long Jenkins runs, never in the fast tier
                     env.MVN_PROFILES = [fast: '', slow: '-Pslow,coverage', full: '-Pfull,coverage', smoke: '-Pfull,smoke',
-                                        daily: '-Pfull,smoke,coverage'][tier]
+                                        daily: '-Pfull,smoke,coverage', long: '-Plong'][tier]
                     // verdict.py finds the daily runs by the tier word at the end of the display name
                     currentBuild.displayName = "#${env.BUILD_NUMBER} ${env.BRANCH} @ ${env.GIT_COMMIT_SHORT} ${tier}"
                 }
@@ -164,7 +167,7 @@ pipeline {
             steps {
                 // FIX-NIGHTLY: #519 hit 120 min at 1751 tests (single surefire fork, -Pfull,smoke,coverage)
                 // FIX-J520: #520 ran 2109 tests in 240 min (MatchEngineSeasonCalibrationContractTest alone ~150 min, 2,000 ECS matches); performance is not a goal (producer 5 Dec), so the daily stage gets room
-                timeout(time: env.TIER == 'daily' ? 360 : 45, unit: 'MINUTES') {
+                timeout(time: env.TIER == 'long' ? 1200 : (env.TIER == 'daily' ? 360 : 240), unit: 'MINUTES') {
                     script {
                         if (isUnix()) {
                             // libGDX tests need a display on Linux agents: xvfb-run (installed on EXECUTOR_BACKUP)
@@ -180,7 +183,7 @@ pipeline {
                             '''
                         } else {
                             // INF-WIN: the forked test JVM ran out of heap on TOSHIBA (default = 1/4 of its RAM); fix it at 4 GB
-                            bat "mvnw.cmd -B -ntp clean verify ${env.MVN_PROFILES} \"-DargLine=-Xmx4g\""
+                            bat "mvnw.cmd -B -ntp clean verify ${env.MVN_PROFILES} \"-DargLine=-Xmx${env.TIER == 'long' ? '3g' : '4g'}\""
                         }
                     }
                 }

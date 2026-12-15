@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.engine.training;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
-import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
@@ -93,11 +92,8 @@ class TrainingProfilesTest extends BaseTest {
         game.setGameDate(day);
         Training.daily(new TrainingContext(game, DatabaseLoader.getInstance(), application.random(), null), day);
         for (Club c : ContractManager.uniqueClubs(game)) {
-            if (c == game.getCurrentClub()) {
-                assertNull(TrainingProfiles.of(c), "the player's club has none");
-            } else {
-                assertNotNull(TrainingProfiles.of(c), c.getName());
-            }
+            // SHEET-ECS (D31): an untouched player's club trains like its AI self, so it has a profile too
+            assertNotNull(TrainingProfiles.of(c), c.getName());
         }
     }
 

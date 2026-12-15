@@ -1,6 +1,7 @@
 [
  {
   "id": "birmingham-charity-cup",
+  "organiser": "birmingham-county-fa",
   "name": "Birmingham Charity Cup",
   "region": "Birmingham and the Black Country",
   "charity": "the Birmingham hospitals and dispensaries",
@@ -22,6 +23,7 @@
  },
  {
   "id": "wharncliffe-charity-cup",
+  "organiser": "sheffield-and-hallamshire-fa",
   "name": "Wharncliffe Charity Cup",
   "region": "Sheffield and South Yorkshire",
   "charity": "the Sheffield hospitals",
@@ -41,6 +43,7 @@
  },
  {
   "id": "lancashire-charity-cup",
+  "organiser": "lancashire-fa",
   "name": "Lancashire Charity Cup",
   "region": "Lancashire",
   "charity": "the Lancashire infirmaries",
@@ -64,6 +67,7 @@
  },
  {
   "id": "glasgow-charity-cup",
+  "organiser": "glasgow-fa",
   "name": "Glasgow Charity Cup",
   "region": "Glasgow",
   "charity": "the Glasgow hospitals and charities",
@@ -86,6 +90,7 @@
  },
  {
   "id": "east-of-scotland-charity-cup",
+  "organiser": "east-of-scotland-fa",
   "name": "East of Scotland Charity Cup",
   "region": "Edinburgh and the Lothians",
   "charity": "the Edinburgh Royal Infirmary",

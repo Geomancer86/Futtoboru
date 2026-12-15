@@ -70,8 +70,12 @@ public final class InternationalPlay {
             NationalData nat = CallUps.national();
             NationalManagers.Post homeManager = NationalManagers.ensure(game, nat, f.home(), f.date());
             NationalManagers.Post awayManager = NationalManagers.ensure(game, nat, f.away(), f.date());
-            NationalSelection.Squad home = NationalPool.order(game, f.home(), squad(clubs, f, f.home(), NationalManagers.nudge(homeManager, f.home())));
-            NationalSelection.Squad away = NationalPool.order(game, f.away(), squad(clubs, f, f.away(), NationalManagers.nudge(awayManager, f.away())));
+            // FIX-NATREV-B (NATREV-05, NAT-21 Q-NAT-4 A): a side short of men is made up with generated men, as for the
+            // player's own match, so no fixture of the calendar can never be played
+            NationalSelection.Squad home = NationalPool.order(game, f.home(), NationalGenerated.topUp(game, f.home(), f.date(),
+                    squad(clubs, f, f.home(), NationalManagers.nudge(homeManager, f.home()))));
+            NationalSelection.Squad away = NationalPool.order(game, f.away(), NationalGenerated.topUp(game, f.away(), f.date(),
+                    squad(clubs, f, f.away(), NationalManagers.nudge(awayManager, f.away()))));
             if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
                 Log.info(Log.ENGINE_MATCH, "InternationalPlay", "International " + f.id() + " not played: "
                         + home.men().size() + " and " + away.men().size() + " men called up");
@@ -93,12 +97,16 @@ public final class InternationalPlay {
             NationalSelection.Squad home, NationalSelection.Squad away, InternationalMatch.Result r,
             MessageManager messages) {
         NationalRecord.Entry e = new NationalRecord.Entry(f.id(), f.date().toString(), f.competition(), f.venue(),
-                r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
-                names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
+                r.home(), r.away(), r.homeGoals(), r.awayGoals(),
+                withOwnGoals(names(home, r.homeScorerIds()), r.homeGoals()),
+                withOwnGoals(names(away, r.awayScorerIds()), r.awayGoals()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
         game.getNationalRecord().add(e);
         Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
         Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
-        matchFees(game, CallUps.national(), f); // NAT-17: each Association pays its XI's match fees
+        matchFees(game, CallUps.national(), f);
+        matchCosts(game, CallUps.national(), f); // NATARG-04: the trip and the camp of the match
+        matchGate(game, CallUps.national(), f, TournamentPlay.gateHolder(game, f)); // NAT66B-10: the gate share
+        // NAT-17: each Association pays its XI's match fees
         ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
         NationalManagers.result(game, CallUps.national(), e); // NAT-13: the run of results judges a generated manager
         return e;
@@ -120,6 +128,56 @@ public final class InternationalPlay {
         }
     }
 
+    /** NAT66B-10 placeholder (D30): pounds of gate an Association keeps from a match at home (its engine pounds, converted). */
+    static final double HOME_GATE_POUNDS = 6000;
+    /** NAT66B-10 placeholder (D30): pounds of gate the host's Association keeps from a match of a tournament it hosts. */
+    static final double HOST_GATE_POUNDS = 12000;
+
+    /**
+     * NAT66B-10: the gate share the Association of {@code holder} (the home side of a match at home, or the host of a
+     * tournament) keeps: booked to its ledger as income in the row's money; nothing without a row or a holder.
+     */
+    static void matchGate(SaveGame game, NationalData nat, CallUps.Fixture f, String holder) {
+        if (holder == null || f == null) {
+            return;
+        }
+        NationalData.Posts row = NationalBudget.row(holder, f.date());
+        if (row == null || row.currency() == null) {
+            return;
+        }
+        String other = holder.equals(f.home()) ? f.away() : f.home();
+        boolean hosted = TournamentPlay.isTournament(game, f) && !TournamentPlay.calledUp(f);
+        NationalBudget.charge(game, row, holder, f.date(), NationalBudget.GATE, other,
+                NationalBudget.fromPounds(row, hosted ? HOST_GATE_POUNDS : HOME_GATE_POUNDS, f.date()));
+    }
+
+    /** NATARG-04 placeholder (D30): a camp costs this share of the row's near-trip cost, for each match */
+    static final double CAMP_SHARE = 0.5;
+
+    /**
+     * NATARG-04: what a match costs each Association beyond the XI's fees: the away side's trip (a neutral ground
+     * sends both; near or far by continent, the row's rates) and the camp of every match. A friendly or tour the
+     * player arranged paid its trip when it was arranged ({@link NationalFriendlies}). Placeholder rates (D30).
+     */
+    static void matchCosts(SaveGame game, NationalData nat, CallUps.Fixture f) {
+        boolean neutral = TournamentPlay.neutral(game, f);
+        for (String country : new String[] { f.home(), f.away() }) {
+            NationalData.Posts row = NationalBudget.row(country, f.date());
+            if (row == null || row.currency() == null) {
+                continue;
+            }
+            String other = country.equals(f.home()) ? f.away() : f.home();
+            boolean travels = neutral || country.equals(f.away());
+            boolean paid = f.id() != null && f.id().startsWith("arr-") && NationalJob.holds(game, country);
+            if (travels && !paid) {
+                NationalBudget.charge(game, row, country, f.date(), NationalBudget.TRAVEL, other,
+                        NationalBudget.tripCost(row, country, other, f)); // NATARG-17: by band, party and the dated rate
+            }
+            NationalBudget.charge(game, row, country, f.date(), NationalBudget.CAMP, other,
+                    NationalBudget.campCost(row, country, f, CAMP_SHARE));
+        }
+    }
+
     /** The men the selectors called up for {@code f} for {@code country}, best first (the order of the choice). */
     static NationalSelection.Squad squad(List<Club> clubs, CallUps.Fixture f, String country) {
         return squad(clubs, f, country, null);
@@ -135,7 +193,7 @@ public final class InternationalPlay {
                 continue;
             }
             for (Player p : club.getPlayers()) {
-                if (p != null && f.id().equals(p.getCallUpMatch()) && country.equals(NationalSelection.nationality(p))) {
+                if (p != null && p.isCalledFor(f.id()) && country.equals(NationalSelection.nationality(p))) {
                     men.add(new NationalSelection.Chosen(p, club));
                 }
             }
@@ -157,6 +215,20 @@ public final class InternationalPlay {
         return out;
     }
 
+    /** NAT66C-05: the label of a goal no man of the side scored (the engine names no scorer for an own goal). */
+    public static String ownGoal() {
+        return com.rndmodgames.localization.LanguageModLoader.getValue("nat66c_own_goal");
+    }
+
+    /** NAT66C-05: a goal with no scorer is an own goal: the side's list always holds one name per goal. */
+    static List<String> withOwnGoals(List<String> names, int goals) {
+        List<String> out = new ArrayList<>(names);
+        while (out.size() < goals) {
+            out.add(ownGoal());
+        }
+        return out;
+    }
+
     static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
         List<String> out = new ArrayList<>();
         for (Long id : personIds) {
@@ -164,8 +236,7 @@ public final class InternationalPlay {
             for (NationalSelection.Chosen c : squad.men()) {
                 Person person = c.player().getPerson();
                 if (person != null && id.equals(person.getId())) {
-                    String last = person.getLastname();
-                    name = last != null && !last.isBlank() ? last : person.getName();
+                    name = CallUps.fullNameOf(person); // NAT66C-04: the full name, never the surname alone
                     break;
                 }
             }

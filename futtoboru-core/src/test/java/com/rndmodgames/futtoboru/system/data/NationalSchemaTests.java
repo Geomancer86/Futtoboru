@@ -166,7 +166,7 @@ class NationalSchemaTests {
         assertTrue(n.windows("football-association", LocalDate.of(1966, 5, 1)).isEmpty());
         NationalData.SelectionRules r = n.selection("england", LocalDate.of(1966, 7, 23)).rules();
         assertEquals(3, r.perClub());
-        assertNull(r.quota());
+        assertNotNull(r.quota()); // REV-NAT66: England's 1963 selection quota [1,4,4,3] (placeholder)
         assertFalse(r.playerMayRefuse());
         assertEquals("world-cup-1966", n.competition("world-cup-1966").id());
         assertEquals(22, n.competition("world-cup-1966").rules().squad());

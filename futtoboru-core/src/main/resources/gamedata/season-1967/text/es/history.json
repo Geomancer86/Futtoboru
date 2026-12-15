@@ -8,7 +8,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
-      ]
+      ],
+      "historyFrom": [
+        "1932-12-31",
+        "2020-12-31"
+      ],
+      "hookFrom": "2021-12-31"
     },
     "sportivo-barracas": {
       "hook": "Un club de remo convertido en equipo de fútbol cuyo estadio albergó la Copa América de 1921.",
@@ -18,7 +23,12 @@
       ],
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Sportivo_Barracas"
-      ]
+      ],
+      "historyFrom": [
+        "1920-12-31",
+        "1942-12-31"
+      ],
+      "hookFrom": "1921-12-31"
     }
   }
 }

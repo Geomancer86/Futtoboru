@@ -51,6 +51,8 @@ public class Budget implements Serializable {
     private boolean guarantorsCalled;
     /** FIN-OD: the bank wrote that the overdraft limit is near (once until the club is out of debt; optional) */
     private boolean nearWarned;
+    /** R88B-04: the committee's letter that the books carry no wage bill beyond the least wage (once a season) */
+    private boolean wageBareWarned;
 
     public boolean isPlanned() {
         return season != null;
@@ -263,6 +265,14 @@ public class Budget implements Serializable {
 
     public void setGuarantorsCalled(boolean guarantorsCalled) {
         this.guarantorsCalled = guarantorsCalled;
+    }
+
+    public boolean isWageBareWarned() {
+        return wageBareWarned;
+    }
+
+    public void setWageBareWarned(boolean wageBareWarned) {
+        this.wageBareWarned = wageBareWarned;
     }
 
     public boolean isNearWarned() {

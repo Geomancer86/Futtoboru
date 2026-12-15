@@ -36,7 +36,10 @@ class BrazilUruguayNationalDataTests extends BaseTest {
         for (String body : new String[] { "cbd", "auf" }) {
             assertNotNull(N.posts(body, LocalDate.of(1967, 5, 1)), body + " post");
             for (int y = 1965; y <= 1972; y++) {
-                assertTrue(!N.windows(body, LocalDate.of(y, 6, 20)).isEmpty(), body + " window " + y);
+                // NAT-D-BRURU2: windows are drawn round printed match dates, so one fixed day may lie between two of them
+                final int year = y;
+                assertTrue(LocalDate.of(year, 1, 1).datesUntil(LocalDate.of(year + 1, 1, 1)).anyMatch(d -> !N.windows(body, d).isEmpty()),
+                        body + " window " + y);
             }
         }
         assertEquals("Joao Saldanha", N.selection("brazil", LocalDate.of(1969, 8, 1)).person());

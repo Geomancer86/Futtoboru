@@ -1387,8 +1387,23 @@ public class MainGameMenuTable extends VisTable {
         if (busy.busy() || continueGameButton.isDisabled()) {
             return false;
         }
+        // FH-LITE-ENG-a (D31): on a match morning (or a draw, a succession) the day does not simply advance: Home's
+        // button used to play the club's match with no hub and no team sheet check
+        if (!isContinueNow()) {
+            return false;
+        }
         startContinueGame();
         return true;
+    }
+
+    /** FH-LITE-ENG-a: true when the next action is a plain day (no match to preview, draw or succession first) */
+    public boolean isContinueNow() {
+        return ((Futtoboru) game).getGameEngine().getNextGameAction() == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
+    }
+
+    /** FH-LITE-ENG-a: true when the club's match is today and its hub is the next thing to open */
+    public boolean isMatchDayNow() {
+        return ((Futtoboru) game).getGameEngine().getNextGameAction() == FuttoboruGameEngine.MATCH_PREVIEW_ACTION;
     }
 
     private void startContinueGame() {

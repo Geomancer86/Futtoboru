@@ -28,6 +28,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 48700,
+        "landValue": 19900,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
     ]
   },
   {
@@ -52,6 +61,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 48100,
+        "landValue": 19600,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
     ]
   },
   {
@@ -73,6 +91,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 15700,
+        "landValue": 6400,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -124,7 +151,16 @@
         "https://en.wikipedia.org/wiki/Craven_Cottage"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Fulham v Millwall, Division Two. Quote: \"On 8 October 1938, 49,335 spectators watched Fulham play Millwall.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 46500,
+        "landValue": 19000,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "darlington-ground",
@@ -175,7 +211,16 @@
         "https://en.wikipedia.org/wiki/Arsenal_Stadium"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Arsenal v Sunderland, First Division. Quote: \"its largest attendance was 73,295 on 9 March 1935 when Arsenal played Sunderland in the First Division\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 40600,
+        "landValue": 16600,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "highfield-road-coventry",
@@ -196,6 +241,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 47000,
+        "landValue": 19200,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -258,7 +312,16 @@
         "https://en.wikipedia.org/wiki/Leeds_Road"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Huddersfield Town v Arsenal, FA Cup 6th round. Quote: \"The record attendance was 67,037 in a 1-0 FA Cup 6th Round defeat against Arsenal on 27 February 1932.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 27600,
+        "landValue": 11300,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "meadow-lane-1910",
@@ -281,6 +344,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 18900,
+        "landValue": 7700,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -313,7 +385,16 @@
         "https://en.wikipedia.org/wiki/Millmoor"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Rotherham United v Sheffield United. Quote: \"25,170 Rotherham United v Sheffield United; 13 December 1952\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 31900,
+        "landValue": 13000,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "mtk-budapest-ground",
@@ -364,7 +445,16 @@
         "https://en.wikipedia.org/wiki/Ninian_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Wales v England. Quote: \"62,634 (Wales vs England, 17 October 1959)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 16200,
+        "landValue": 6600,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "old-recreation-ground-hanley",
@@ -384,6 +474,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 9200,
+        "landValue": 3800,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -419,7 +518,16 @@
         "https://en.wikipedia.org/wiki/Old_Trafford"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Wolverhampton Wanderers v Grimsby Town, FA Cup semi-final. Quote: \"on 25 March 1939, 76,962 people watched an FA Cup semi-final between Wolverhampton Wanderers and Grimsby Town.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 42700,
+        "landValue": 17400,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "park-avenue-bradford",
@@ -440,6 +548,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 18400,
+        "landValue": 7500,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -502,6 +619,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 29700,
+        "landValue": 12100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },

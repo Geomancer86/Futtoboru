@@ -294,7 +294,7 @@ public final class ContinentalGroups {
         }
         Long winner = null;
         if (PLAYOFF.matcher(match.getBracketPath()).matches()) {
-            winner = playoff(match, stage, start, random);
+            winner = playoff(game, match, stage, start, random);
             Long loser = winner.equals(match.getHomeClubId()) ? match.getAwayClubId() : match.getHomeClubId();
             section.setRows(placeAbove(section.getRows(), winner, loser));
         } else {
@@ -306,13 +306,13 @@ public final class ContinentalGroups {
     }
 
     /** The play-off's winner: the score, else the steps after the play-off (extra time added here, then the coin). */
-    private static Long playoff(Match m, Stage stage, int start, RandomSource random) {
+    private static Long playoff(SaveGame game, Match m, Stage stage, int start, RandomSource random) {
         TieRules rules = stage.playoffRules();
         while (true) {
             List<TieResolver.Played> played = ContinentalCups.played(List.of(m));
             TieResolver.Decision d = TieResolver.resolve(rules, played, null, start, random);
             if (d.kind == TieResolver.Kind.EXTRA_TIME) {
-                ContinentalCups.extraTime(m, random);
+                ContinentalCups.extraTime(game, m, random);
                 continue;
             }
             if (d.kind == TieResolver.Kind.SHOOTOUT) { // ER66-09

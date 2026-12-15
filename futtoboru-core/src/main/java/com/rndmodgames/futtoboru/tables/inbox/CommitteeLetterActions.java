@@ -47,6 +47,7 @@ public final class CommitteeLetterActions {
     public static final String VISION_TEXT_NAME = "pres-vision-text";
     /** ASM-22: the temptation letter's buttons: this + accept / decline */
     public static final String TEMPT_NAME = "asm22-tempt-";
+    public static final String CLEAN_NAME = "asm24-clean-";
     /** ASM-11: the office-conflict letter's buttons: this + take / keep */
     public static final String CONFLICT_NAME = "occ_";
 
@@ -74,6 +75,9 @@ public final class CommitteeLetterActions {
         }
         if (Exposure.owns(letter)) {
             return temptation(game, letter, refresh);
+        }
+        if (com.rndmodgames.futtoboru.engine.era.CleanTools.owns(letter)) {
+            return cleanTool(game, letter, refresh);
         }
         if (Presidency.owns(letter)) {
             return pres(game, letter, refresh);
@@ -110,6 +114,39 @@ public final class CommitteeLetterActions {
         return t;
     }
 
+    /** ASM-24: a clean tool offered to the chair: Adopt / Decline, then what was done in words. */
+    private static VisTable cleanTool(SaveGame game, Message letter, Runnable refresh) {
+        com.rndmodgames.futtoboru.engine.era.CleanTools.Entry e = com.rndmodgames.futtoboru.engine.era.CleanTools
+                .offer(game, letter);
+        if (e == null) {
+            return null;
+        }
+        VisTable t = new VisTable(true);
+        t.setName(TABLE_NAME);
+        if (!com.rndmodgames.futtoboru.engine.era.CleanTools.OPEN.equals(e.status())) {
+            done(t, LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.CleanTools.DONE_KEY + e.status()));
+            return t;
+        }
+        java.time.LocalDate day = game.getGameDate() == null ? e.offered() : game.getGameDate().toLocalDate();
+        String country = Exposure.countryOf(Meetings.data(), e.bodyId(), e.offered());
+        String refusal = com.rndmodgames.futtoboru.engine.era.CleanTools.refusal(game, e.key());
+        if (refusal != null) {
+            done(t, refusal);
+            t.row();
+        }
+        for (boolean yes : new boolean[] { true, false }) {
+            button(t, CLEAN_NAME + (yes ? "adopt" : "decline"), yes ? "asm24_accept" : "asm24_decline", null, () -> {
+                boolean ok = yes
+                        ? com.rndmodgames.futtoboru.engine.era.CleanTools.adopt(game, e.key(), country, day)
+                        : com.rndmodgames.futtoboru.engine.era.CleanTools.decline(game, e.key(), day);
+                if (ok) {
+                    letter.setIsRead(true);
+                }
+            }, refresh);
+        }
+        return t;
+    }
+
     /** ASM-10: the presidency's letters: Stand / Decline for the chair, the meeting's agenda, the casting vote on a tie. */
     private static VisTable pres(SaveGame game, Message letter, Runnable refresh) {
         LivingHistoryData data = Meetings.data();
@@ -133,6 +170,16 @@ public final class CommitteeLetterActions {
             String why = Presidency.mayStand(game, data, body, office);
             if (why != null) {
                 done(t, why);
+                String post = ExecSeat.resignableClubPost(game, data, body, office);
+                if (post != null) { // ASMR-02: the statute forbids both; he may leave the club office to stand
+                    t.row();
+                    done(t, ExecSeat.resignWhy(post, body, game.getGameDate() == null ? null : game.getGameDate().toLocalDate()));
+                    t.row();
+                    button(t, INVITE_NAME + "resign", "pres_resign_club", ExecSeat.resignWhy(post, body,
+                            game.getGameDate() == null ? null : game.getGameDate().toLocalDate()), () -> {
+                        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.resign(game);
+                    }, refresh);
+                }
                 return t;
             }
             for (boolean yes : new boolean[] { true, false }) {

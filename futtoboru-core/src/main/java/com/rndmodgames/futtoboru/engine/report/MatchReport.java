@@ -42,6 +42,11 @@ public final class MatchReport {
 
     /** Variants per template group: the keys are {@code <group>_1 .. <group>_n}. */
     static final Map<String, Integer> VARIANTS = new LinkedHashMap<>();
+    /**
+     * ARGMD-04: groups with a {@code <group>_md_<n>} set in the modern voice (a match under the neutral-linesmen era
+     * rule), with their counts; they live in the English fragments, so they are not in {@link #keys()}.
+     */
+    static final Map<String, Integer> MODERN = new LinkedHashMap<>();
     static {
         for (Situation s : Situation.values()) {
             VARIANTS.put("report_headline_" + s.key, 5);
@@ -74,6 +79,8 @@ public final class MatchReport {
         // E-17: sentences from the ECS events
         VARIANTS.put("report_weather_fine", 3);
         VARIANTS.put("report_weather_rain", 3);
+        VARIANTS.put("report_weather_grey", 2);
+        VARIANTS.put("report_weather_drizzle", 2);
         VARIANTS.put("report_weather_wet", 3);
         VARIANTS.put("report_weather_muddy", 2);
         VARIANTS.put("report_weather_frozen", 2);
@@ -92,8 +99,34 @@ public final class MatchReport {
         VARIANTS.put("report_disputed_lm", 3);
         VARIANTS.put("report_disputed_denied_lm", 2);
         VARIANTS.put("report_voice_crowd_lm", 2);
+        VARIANTS.put("report_voice_flag_ln", 2); // FIX-LEFTOVERS-1213: the same call, neutral linesmen (1965)
         VARIANTS.put("report_voice_flag_lm", 2); // ENG-LINESMEN: a club linesman's flag decided a call
         VARIANTS.put("report_woodwork_post", 2);
+        // ARGMD-04: the modern voice (neutral linesmen, 1965): the same counts as the groups it stands for
+        MODERN.put("report_disputed", 3);
+        MODERN.put("report_disputed_denied", 2);
+        MODERN.put("report_injury_off", 3);
+        MODERN.put("report_injury_passenger", 2);
+        MODERN.put("report_heavy_ball", 2);
+        // FIX-ARGMD-07
+        MODERN.put("report_sent_off", 2);
+        MODERN.put("report_penalty_scored", 2);
+        MODERN.put("report_penalty_saved", 2);
+        MODERN.put("report_penalty_missed", 2);
+        MODERN.put("report_toss_wind_first", 2);
+        MODERN.put("report_toss_wind_later", 2);
+        MODERN.put("report_toss_sun", 2);
+        MODERN.put("report_toss_slope", 2);
+        MODERN.put("report_weather_fine", 3);
+        MODERN.put("report_weather_rain", 3);
+        MODERN.put("report_weather_grey", 2);
+        MODERN.put("report_weather_drizzle", 2);
+        MODERN.put("report_weather_wet", 3);
+        MODERN.put("report_weather_muddy", 2);
+        MODERN.put("report_weather_frozen", 2);
+        MODERN.put("report_half_goalless", 4);
+        MODERN.put("report_half_level", 3);
+        MODERN.put("report_half_lead", 4);
         VARIANTS.put("report_keeper", 3);
         // F-06: the man of the match
         VARIANTS.put("report_motm", 4);
@@ -125,6 +158,8 @@ public final class MatchReport {
     static final int MAX_WORD = 12;
     /** A first goal up to this minute is an early goal. */
     static final int EARLY = 15;
+    /** ARGMD-05: variants of the rivalry sentence ({@code report_derby_<n>}) */
+    static final int DERBY_VARIANTS = 3;
     /** A deciding goal or an equaliser from this minute is a late one. */
     static final int LATE = 75;
     /** Share of matches with a goal (before nets) whose report has a disputed goal. */
@@ -168,9 +203,12 @@ public final class MatchReport {
     private final int halfTimeAway;
     private final int sentences;
     private final boolean disputed;
+    /** ARGMD-05: the sentence that sums the play up (the paper's verdict), for the result letter */
+    private final String verdict;
 
     private MatchReport(String headline, String paragraph, List<GoalLine> goals, boolean minutesKnown,
-            int halfTimeHome, int halfTimeAway, int sentences, boolean disputed) {
+            int halfTimeHome, int halfTimeAway, int sentences, boolean disputed, String verdict) {
+        this.verdict = verdict;
         this.sentences = sentences;
         this.disputed = disputed;
         this.headline = headline;
@@ -181,6 +219,11 @@ public final class MatchReport {
         this.halfTimeAway = halfTimeAway;
     }
 
+    /** ARGMD-05: the one sentence of the paper's verdict on the play (capitalised), for the result letter. */
+    public String getVerdict() {
+        return verdict;
+    }
+
     /** The report of a played match in the game's current language. */
     public static MatchReport of(SaveGame game, Match match) {
         return of(game, match, LanguageModLoader::getValue);
@@ -189,7 +232,8 @@ public final class MatchReport {
     /** @param text the language: key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
         MatchReport report = write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()),
-                MatchFacts.penalties(game, match), MatchOfficials.of(game, match), text);
+                MatchFacts.penalties(game, match), MatchOfficials.of(game, match),
+                com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(game, match), text);
         // SUB-06: who came on, for whom and when (no draw; nothing for a match without substitutions)
         for (String line : SubstituteWords.reportLines(game, match, text)) {
             report = report.withLine(line);
@@ -209,7 +253,7 @@ public final class MatchReport {
 
     private MatchReport withLine(String line) {
         return new MatchReport(headline, paragraph + " " + line, goals, minutesKnown, halfTimeHome, halfTimeAway,
-                sentences, disputed);
+                sentences, disputed, verdict);
     }
 
     public static MatchReport write(MatchFacts facts, Function<String, String> text) {
@@ -230,7 +274,13 @@ public final class MatchReport {
     /** REF-01: with the match's officials, so the umpires' lean names the man (null: "the home umpire"). */
     public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
             MatchOfficials.Crew crew, Function<String, String> text) {
-        return new Writer(facts, toss, penalties, crew, text).write();
+        return write(facts, toss, penalties, crew, null, text);
+    }
+
+    /** ARGMD-05: with the name of the rivalry the two clubs share (null: none), told in the report. */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
+            MatchOfficials.Crew crew, String rivalry, Function<String, String> text) {
+        return new Writer(facts, toss, penalties, crew, rivalry, text).write();
     }
 
     /** Every language key a report can use (for the bundle tests). */
@@ -298,6 +348,17 @@ public final class MatchReport {
         return sentences;
     }
 
+    /** REV88-11: the report's sky word for a dry-ground match, cut as the preview's forecast is (fair, overcast, drizzle, rain). */
+    public static String skyKey(double wetness) {
+        if (wetness >= RAIN_WETNESS) {
+            return "report_weather_rain";
+        }
+        if (wetness >= 0.1) {
+            return "report_weather_drizzle";
+        }
+        return wetness >= 0.03 ? "report_weather_grey" : "report_weather_fine";
+    }
+
     /** True when the report tells of a disputed goal (tests). */
     public boolean hasDisputedGoal() {
         return disputed;
@@ -321,11 +382,21 @@ public final class MatchReport {
         private final MatchOfficials.Crew crew;
         /** ERA-1891-VIEW: a referee on the field and two linesmen (from 1891-92), not two deciding umpires */
         private final boolean linesmen;
+        /** ARGMD-04: the era's neutral linesmen (1965 on): the report speaks in the modern voice */
+        private final boolean modern;
+        /** ARGMD-05: the name of the rivalry the two clubs share, null when none */
+        private final String rivalry;
+        private final RandomSource rivalryRandom;
+        private String verdict;
 
         Writer(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties, MatchOfficials.Crew crew,
-                Function<String, String> text) {
+                String rivalry, Function<String, String> text) {
             this.f = facts;
             this.crew = crew;
+            this.rivalry = rivalry == null || rivalry.isBlank() ? null : rivalry;
+            this.modern = crew != null ? crew.neutral()
+                    : EraRules.officialsNeutral(facts.date(), facts.competitionId(), facts.homeCountry());
+            this.rivalryRandom = RandomSource.seeded(facts.seed()).fork("report-rivalry:" + facts.matchKey());
             this.linesmen = crew != null ? crew.linesmen()
                     : EraRules.refereeOnField(facts.date(), facts.competitionId(), facts.homeCountry());
             this.text = text;
@@ -371,6 +442,10 @@ public final class MatchReport {
             List<String> sentences = new ArrayList<>();
             MatchFacts.Play play = f.play();
             sentences.add(occasion());
+            if (rivalry != null) { // ARGMD-05: the rivalry's name, on its own stream so the others read as before
+                sentences.add(format("report_derby_" + (1 + rivalryRandom.nextInt(DERBY_VARIANTS)), rivalry, f.home(),
+                        f.away()));
+            }
             if (play != null) {
                 sentences.add(weather(play));
             }
@@ -420,7 +495,8 @@ public final class MatchReport {
                 boolean home = pressing(play) > 0;
                 sentences.add(format(variant("report_press"), team(home), team(!home)));
             }
-            sentences.add(play(s, known, winner, loser));
+            verdict = capitalise(play(s, known, winner, loser));
+            sentences.add(verdict);
             boolean disputed = false;
             if (play != null) {
                 for (MatchFacts.Incident i : told) {
@@ -469,7 +545,7 @@ public final class MatchReport {
                 paragraph.append(capitalise(sentence));
             }
             return new MatchReport(capitalise(headline), paragraph.toString(), Collections.unmodifiableList(lines),
-                    known, known ? htH : -1, known ? htA : -1, sentences.size(), disputed);
+                    known, known ? htH : -1, known ? htA : -1, sentences.size(), disputed, verdict);
         }
 
         // ------------------------------------------------------------------------------------- sentences
@@ -524,11 +600,14 @@ public final class MatchReport {
             String other = p.home() ? f.away() : f.home();
             String taker = p.taker() != null ? p.taker() : format("report_a_man_of", side);
             String group = "report_penalty_" + p.result().name().toLowerCase(java.util.Locale.ROOT);
-            return format(group + "_" + (1 + penaltyRandom.nextInt(VARIANTS.get(group))), side, taker, other);
+            int n = VARIANTS.get(group);
+            return format((modern && MODERN.containsKey(group) ? group + "_md" : group) + "_" + (1 + penaltyRandom.nextInt(n)),
+                    side, taker, other);
         }
 
         private String tossVariant(String group) {
-            return group + "_" + (1 + tossRandom.nextInt(VARIANTS.get(group)));
+            int n = VARIANTS.get(group);
+            return (modern && MODERN.containsKey(group) ? group + "_md" : group) + "_" + (1 + tossRandom.nextInt(n));
         }
 
         private String occasion() {
@@ -661,8 +740,8 @@ public final class MatchReport {
                 case WET:
                     return format(variant("report_weather_wet"), f.home(), f.away());
                 default:
-                    return format(variant(play.wetness() >= RAIN_WETNESS ? "report_weather_rain"
-                            : "report_weather_fine"), f.home(), f.away());
+                    // FIX-REV88-E (REV88-11): the report reads the sky the preview forecast names (one set of cuts)
+                    return format(variant(skyKey(play.wetness())), f.home(), f.away());
             }
         }
 
@@ -735,7 +814,8 @@ public final class MatchReport {
                         return format(variant(linesmen ? "report_voice_crowd_lm" : "report_voice_crowd"), f.home(), when);
                     }
                     if (i.detail() == 3) { // ENG-LINESMEN: a club linesman's flag carried the referee
-                        return format(variant("report_voice_flag_lm"), team(i.home()), when);
+                        return format(variant(crew != null && crew.neutral() ? "report_voice_flag_ln" : "report_voice_flag_lm"),
+                                team(i.home()), when);
                     }
                     // REF-01: the home umpire by name (same variant count, so the report's stream is unchanged)
                     return crew == null ? format(variant("report_voice_lean"), f.home(), when)
@@ -882,10 +962,23 @@ public final class MatchReport {
         }
 
         private String variant(String group) {
+            if (modern) {
+                String base = group.endsWith("_lm") ? group.substring(0, group.length() - 3) : group;
+                Integer n = MODERN.get(base);
+                if (n != null) {
+                    return base + "_md_" + (1 + random.nextInt(n));
+                }
+            }
             return group + "_" + (1 + random.nextInt(VARIANTS.get(group)));
         }
 
         private String t(String key) {
+            if (modern && "report_scrimmage".equals(key)) { // ARGMD-04
+                String md = text.apply("report_scrimmage_md");
+                if (md != null && !md.equals("report_scrimmage_md")) {
+                    return md;
+                }
+            }
             String value = text.apply(key);
             return value == null ? key : value;
         }

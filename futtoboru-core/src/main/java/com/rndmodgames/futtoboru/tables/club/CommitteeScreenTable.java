@@ -639,7 +639,8 @@ public class CommitteeScreenTable extends VisTable {
         if (game == null || club == null || now == null) {
             return null;
         }
-        int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(now.toLocalDate());
+        // FIX-REV3-MONEY (REV3-01): the season the chairman's letter and Finances read (the one being prepared)
+        int season = com.rndmodgames.futtoboru.engine.finances.WageBudget.budgetSeason(club, now.toLocalDate());
         java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, club,
                 season, now.toLocalDate());
         if (means == null) {
@@ -650,6 +651,16 @@ public class CommitteeScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, means),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
                         com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)));
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.MeansBasis basis = // FIX-REV3-MONEY (REV3-01)
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.meansBasis(game, club, season, now.toLocalDate());
+        if (basis != null) {
+            line = line + " " + LanguageModLoader.getValue(basis.key());
+        }
+        com.rndmodgames.futtoboru.engine.finances.WageBudget pair = // FIX-REV88-09b: the same pair, in words and stars
+                com.rndmodgames.futtoboru.engine.finances.WageBudget.of(game, club);
+        if (pair != null && pair.over()) {
+            line = line + " " + pair.keepingLine(club);
+        }
         int pct = com.rndmodgames.futtoboru.engine.contracts.WageRelief.grantPercent(club, season);
         return pct <= 0 ? line : line + " " + LanguageModLoader.format("means_grant_line", GameFormat.integer(pct));
     }
@@ -743,7 +754,7 @@ public class CommitteeScreenTable extends VisTable {
         List<String> lines = new ArrayList<>();
         String mood = LanguageModLoader.getValue(
                 CommitteeBodies.confidenceKey(CommitteeBodies.kindOf(game, club), c.getConfidence()));
-        List<String> causes = new ArrayList<>();
+        java.util.Set<String> causes = new java.util.LinkedHashSet<>(); // REV88-11: one line per cause
         for (CommitteeMover m : CommitteeReadout.lately(c)) {
             if (m.isRetainedList()) {
                 continue; // named on its own line below

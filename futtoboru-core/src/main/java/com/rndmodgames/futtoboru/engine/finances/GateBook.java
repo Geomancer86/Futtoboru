@@ -97,7 +97,7 @@ public final class GateBook {
         int capacity = ground.getCapacity();
         int ceiling = capacity;
         // the sale a day: the model's share of the ground, a friendly's own share, the crowd's answer to the price (GATE-01)
-        double share = (friendly ? economy.getFriendlyCrowd() : 1.0) * GatePrice.crowd(game, home, match, economy)
+        double share = (friendly ? economy.getFriendlyCrowd() * FriendlyDraw.factor(game, match) : 1.0) * GatePrice.crowd(game, home, match, economy)
                 * ExhibitionGate.crowdFactorOf(game, match, false) // E-05: the curiosity of a night under the lamps
                 * LeagueGate.crowdFactor(game, match) // ALL-01e: an Alliance match draws its league's share
                 * com.rndmodgames.futtoboru.engine.grounds.KickOffLight.crowdFactor(match); // POL-KICKOFF-LIGHT
@@ -106,12 +106,16 @@ public final class GateBook {
         if (friendly && economy.getFriendlyCrowdMax() > 0) {
             ceiling = Math.min(ceiling, economy.getFriendlyCrowdMax());
         }
+        int leagueAverage = friendly ? FriendlyDraw.cap(game, match) : 0; // FIX-L4-MISC: never above the League's average
+        if (leagueAverage > 0) {
+            ceiling = Math.min(ceiling, leagueAverage);
+        }
         maxPerDay = Math.max(1, Math.min(maxPerDay, ceiling));
         minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
         long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));
         int days = (int) Math.min(SELLING_DAYS, until + 1);
         // FIX-ECORATE: the very price the sale charges (ECO-12's table from 1946, E-05, PRESS-01)
-        BigDecimal admission = GatePrice.salePounds(home, economy, match, day);
+        BigDecimal admission = GatePrice.salePounds(game, home, economy, match, day);
         // GATE-02: the season-ticket holders pass a League gate free, so that many fewer pay on the days left
         int holders = SeasonTickets.holdersAt(home, match);
         int free = holders <= 0 ? 0 : (int) Math.round((double) holders * days / SELLING_DAYS);

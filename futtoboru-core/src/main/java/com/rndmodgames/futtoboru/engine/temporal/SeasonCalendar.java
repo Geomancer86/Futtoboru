@@ -299,6 +299,15 @@ public final class SeasonCalendar {
         return out;
     }
 
+    /** CUP65-07: every day the cup's calendar data names for a tie (round days, both legs, extra tie days) */
+    public java.util.Set<LocalDate> cupDays() {
+        java.util.Set<LocalDate> out = new java.util.TreeSet<>(cupSaturdays());
+        out.addAll(cupSecondLegs().keySet());
+        out.addAll(cupSecondLegs().values());
+        out.addAll(extraTieDays());
+        return out;
+    }
+
     /** START65-11: first-leg day to second-leg day of the cup's two-legged rounds (SF and final; supplementary and QF) */
     public java.util.Map<LocalDate, LocalDate> cupSecondLegs() {
         java.util.Map<LocalDate, LocalDate> out = new java.util.LinkedHashMap<>();
@@ -501,15 +510,35 @@ public final class SeasonCalendar {
      * window are added; when even those run out, Saturdays after the closing.
      */
     public List<LocalDateTime> leagueMatchDays(int count, LocalDate notBefore) {
-        DayOfWeek matchDay = rules.leagueOpens.weekday;
+        return leagueMatchDays(count, notBefore, null);
+    }
+
+    /**
+     * As {@link #leagueMatchDays(int, LocalDate)}, the rounds spread over the days up to {@code closeBy} when that
+     * is earlier than the calendar's closing day (a league format with its own sourced last day, 1967 Primera B: 5
+     * August); null: the calendar's closing day.
+     */
+    public List<LocalDateTime> leagueMatchDays(int count, LocalDate notBefore, LocalDate closeBy) {
+        DayOfWeek matchDay = rules.leagueOpens.matchWeekday != null ? rules.leagueOpens.matchWeekday
+                : rules.leagueOpens.weekday;
         LocalDate from = leagueOpening();
         if (notBefore != null && notBefore.isAfter(from)) {
             from = notBefore.with(TemporalAdjusters.nextOrSame(matchDay));
         }
         LocalDate to = leagueClosing();
+        if (closeBy != null && closeBy.isBefore(to) && closeBy.isAfter(from)) {
+            to = closeBy;
+        }
         Set<LocalDate> blocked = leagueBlockedDates();
 
         List<LocalDate> candidates = new ArrayList<>();
+        if (matchDay != rules.leagueOpens.weekday && !from.getDayOfWeek().equals(matchDay)) {
+            // ARG67R-03: the opening day is as sourced (a Friday); the rounds after it fall on the league's match day
+            if (!blocked.contains(from)) {
+                candidates.add(from);
+            }
+            from = from.with(TemporalAdjusters.next(matchDay));
+        }
         for (LocalDate d = from; !d.isAfter(to); d = d.plusWeeks(1)) {
             if (!blocked.contains(d)) {
                 candidates.add(d);

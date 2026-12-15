@@ -21,6 +21,10 @@ public class ClubMembership implements Serializable {
     public static final int MAX_DUES = 24;
 
     private int socios;
+    /** FIX-ARG67R-14: the socios the pack states for the club (0 = none); its draw is this, moved by stature only */
+    private int sociosStated;
+    /** FIX-ARG67R-14: the club's stature when the stated socios were first read (0 = not yet) */
+    private double statedStature;
     /** the socios a month ago (the trend) */
     private int sociosBefore;
     /** the year*12+month of the last month booked, 0 when never */
@@ -48,6 +52,22 @@ public class ClubMembership implements Serializable {
 
     public void setSocios(int socios) {
         this.socios = socios;
+    }
+
+    public int getSociosStated() {
+        return sociosStated;
+    }
+
+    public void setSociosStated(int sociosStated) {
+        this.sociosStated = sociosStated;
+    }
+
+    public double getStatedStature() {
+        return statedStature;
+    }
+
+    public void setStatedStature(double statedStature) {
+        this.statedStature = statedStature;
     }
 
     public int getSociosBefore() {
@@ -100,6 +120,23 @@ public class ClubMembership implements Serializable {
 
     public void setDirectorsLoans(BigDecimal directorsLoans) {
         this.directorsLoans = directorsLoans;
+    }
+
+    /** ECO-ARG-B: the works the socios proposed to the player's club and no one has answered (null: none) */
+    private BigDecimal worksOffer;
+    private Long worksLetter;
+
+    public BigDecimal getWorksOffer() {
+        return worksOffer;
+    }
+
+    public Long getWorksLetter() {
+        return worksLetter;
+    }
+
+    public void setWorksOffer(BigDecimal offer, Long letter) {
+        this.worksOffer = offer;
+        this.worksLetter = letter;
     }
 
     public BigDecimal getDividendBase() {

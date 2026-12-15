@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.lab;
 
 import java.io.File;
 import java.io.IOException;
+import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.time.LocalDate;
@@ -13,6 +14,8 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
@@ -37,19 +40,24 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * ({@link TacticCandidates}), on the instant result and/or the ECS engine. Every evaluation starts from the same freshly
  * built database and the same match ids and seeds, so a result differs only by the tactic (and the engine's own draws).
  * Candidates are ranked by mean points per round (3-1-0, a lab measure), then goal difference, then goals for; one beats
- * the baseline only outside the noise band ({@value #BAND_SIGMAS} standard errors of the difference).
+ * the baseline only outside the noise band (TAC-LAB-01a: {@value #BAND_SIGMAS} standard errors of the PAIRED per-round
+ * difference: round r of every tactic plays the same seeds, so the difference cancels the shared luck).
  *
  * <p>Output into a folder the caller names (the game's {@code tactics/} folder on a Jenkins run; never the repo):
  * {@code <Club>_<season>_<style>[_<engine>].tactic.json} through {@link TacticFiles}, its {@code .readme.txt},
- * {@code summary.csv} and {@code dominant.txt} (a candidate that beats the baseline outside the band and wins on goal
- * difference against every opponent: a balance bug to fix at once, D31). Everything is labelled {@code uncalibrated}
- * until CAL-66 closes. Deterministic: {@link RandomSource} only, no clock, no timestamps in the files.
+ * {@code summary.csv} and {@code dominant.txt} (TAC-LAB-01a: a candidate that out-points EVERY field side head to head
+ * beyond the noise band: a balance bug to fix at once, D31). A run is labelled {@code uncalibrated} unless its
+ * baseline's goals per game, home-win and draw shares sit inside the CAL-66 band of the club's country and season
+ * ({@code src/test/resources/cal66/bands.json}; no band = uncalibrated). Deterministic: {@link RandomSource} only, no
+ * clock, no timestamps in the files. How to run: TACTICS_MODERN.md §11.
  */
 public final class TacticsLab {
 
     /** The width of the noise band, in standard errors of the points difference (placeholder, D30). */
     public static final double BAND_SIGMAS = 2.0;
-    public static final String UNCALIBRATED = "uncalibrated";
+    public static final String UNCALIBRATED = "uncalibrated", CALIBRATED = "calibrated";
+    /** The CAL-66 band file (test data, D17: never read by game code). */
+    static final String BANDS = "cal66/bands.json";
 
     /**
      * @param season     a season data id ({@code 1888-89}) or a date ({@code 1965-08-14}: the latest season starting on or before it)
@@ -59,8 +67,29 @@ public final class TacticsLab {
      * @param field      opponents (the clubs after the subject that have players)
      * @param engine     {@code instant}, {@code ecs} or {@code both}
      * @param seed       the lab seed: database, candidates and every match derive from it
+     * @param clubs      TAC-LAB-01a: the field by club name (case ignored, in this order, at most {@code field});
+     *                   empty: the first {@code field} clubs of the season with players
      */
-    public record Config(String season, String club, int candidates, int rounds, int field, String engine, long seed) {
+    public record Config(String season, String club, int candidates, int rounds, int field, String engine, long seed,
+            List<String> clubs) {
+        public Config {
+            clubs = clubs == null ? List.of() : List.copyOf(clubs);
+        }
+
+        public Config(String season, String club, int candidates, int rounds, int field, String engine, long seed) {
+            this(season, club, candidates, rounds, field, engine, seed, List.of());
+        }
+
+        /** TAC-LAB-01a: a comma list of club names ("ALL" or blank: none, the default field). */
+        public static List<String> clubList(String text) {
+            List<String> out = new ArrayList<>();
+            for (String c : text == null ? new String[0] : text.split(",")) {
+                if (!c.isBlank() && !"ALL".equalsIgnoreCase(c.strip())) {
+                    out.add(c.strip());
+                }
+            }
+            return out;
+        }
     }
 
     /** One tactic's evaluation: per-round points plus goals, per opponent goal difference. */
@@ -71,8 +100,15 @@ public final class TacticsLab {
         public int goalsFor;
         public int goalsAgainst;
         public final Map<String, Integer> goalDifferenceVs = new LinkedHashMap<>();
+        /** TAC-LAB-01a: per opponent, per round: this side's points minus the opponent's over the two legs. */
+        public final Map<String, double[]> marginVs = new LinkedHashMap<>();
+        /** TAC-LAB-01a: the matches as played (for the CAL-66 check): count, goals, home wins, draws. */
+        public int matches;
+        public int goals;
+        public int homeWins;
+        public int draws;
         public double delta; // mean points minus the baseline's
-        public double band;  // BAND_SIGMAS standard errors of that difference
+        public double band;  // BAND_SIGMAS standard errors of the paired difference
         public boolean beatsBaseline;
         public boolean dominant;
 
@@ -91,12 +127,12 @@ public final class TacticsLab {
         }
 
         double variance() {
-            double m = mean();
-            double s = 0;
-            for (double p : points) {
-                s += (p - m) * (p - m);
-            }
-            return points.length < 2 ? 0 : s / (points.length - 1);
+            return TacticsLab.variance(points);
+        }
+
+        /** TAC-LAB-01a: the spread (standard deviation) of the points per round. */
+        public double spread() {
+            return Math.sqrt(variance());
         }
 
         public int goalDifference() {
@@ -108,6 +144,8 @@ public final class TacticsLab {
     public static final class Run {
         public final String engine;
         public Eval baseline;
+        /** TAC-LAB-01a: {@link #CALIBRATED} when the baseline's numbers sit in the CAL-66 band, else uncalibrated. */
+        public String label = UNCALIBRATED;
         public final List<Eval> ranked = new ArrayList<>();
 
         Run(String engine) {
@@ -150,17 +188,16 @@ public final class TacticsLab {
             run.ranked.add(evaluate(engine, candidates.get(i).getName(), candidates.get(i)));
         }
         for (Eval e : run.ranked) {
-            double diff = e.mean() - run.baseline.mean();
-            double se = Math.sqrt((e.variance() + run.baseline.variance()) / Math.max(1, cfg.rounds()));
-            e.delta = diff;
-            e.band = BAND_SIGMAS * se;
-            e.beatsBaseline = diff > e.band;
-            boolean winsEverywhere = !e.goalDifferenceVs.isEmpty();
-            for (int gd : e.goalDifferenceVs.values()) {
-                winsEverywhere &= gd > 0;
+            double[] diff = new double[e.points.length];
+            for (int r = 0; r < diff.length; r++) {
+                diff[r] = e.points[r] - run.baseline.points[r]; // paired: round r plays the same seeds
             }
-            e.dominant = e.beatsBaseline && winsEverywhere;
+            e.delta = mean(diff);
+            e.band = band(diff);
+            e.beatsBaseline = e.delta > e.band;
+            e.dominant = dominant(e.marginVs.values());
         }
+        run.label = calibration(run.baseline, bandFor(country, year));
         run.ranked.sort(Comparator.<Eval>comparingDouble(e -> -e.mean()).thenComparingInt(e -> -e.goalDifference())
                 .thenComparingInt(e -> -e.goalsFor).thenComparing(e -> e.name));
         return run;
@@ -210,8 +247,16 @@ public final class TacticsLab {
         clubName = subject.getName();
         country = EraRules.countryOf(subject);
         fieldNames = new ArrayList<>();
+        for (String wanted : cfg.clubs()) { // TAC-LAB-01a: the club set named by the run
+            for (Club c : withPlayers) {
+                if (c != subject && c.getName().equalsIgnoreCase(wanted) && !fieldNames.contains(c.getName())
+                        && fieldNames.size() < cfg.field()) {
+                    fieldNames.add(c.getName());
+                }
+            }
+        }
         for (Club c : withPlayers) {
-            if (c != subject && fieldNames.size() < cfg.field()) {
+            if (cfg.clubs().isEmpty() && c != subject && fieldNames.size() < cfg.field()) {
                 fieldNames.add(c.getName());
             }
         }
@@ -270,6 +315,12 @@ public final class TacticsLab {
                     eval.goalsAgainst += ga;
                     eval.points[r] += gf > ga ? 3 : gf == ga ? 1 : 0;
                     eval.goalDifferenceVs.merge(opp.getName(), gf - ga, Integer::sum);
+                    eval.marginVs.computeIfAbsent(opp.getName(), k -> new double[cfg.rounds()])[r] +=
+                            (gf > ga ? 3 : gf == ga ? 1 : 0) - (ga > gf ? 3 : ga == gf ? 1 : 0);
+                    eval.matches++;
+                    eval.goals += gf + ga;
+                    eval.homeWins += m.getHomeGoals() > m.getAwayGoals() ? 1 : 0;
+                    eval.draws += gf == ga ? 1 : 0;
                 }
             }
         }
@@ -285,18 +336,96 @@ public final class TacticsLab {
         throw new IllegalStateException("tactics lab: club vanished " + name);
     }
 
+    // ------------------------------------------------------------------------------------------------- stats
+
+    static double mean(double[] x) {
+        double s = 0;
+        for (double v : x) {
+            s += v;
+        }
+        return x.length == 0 ? 0 : s / x.length;
+    }
+
+    static double variance(double[] x) {
+        double m = mean(x);
+        double s = 0;
+        for (double v : x) {
+            s += (v - m) * (v - m);
+        }
+        return x.length < 2 ? 0 : s / (x.length - 1);
+    }
+
+    /**
+     * TAC-LAB-01a: the noise band of a paired sample: {@value #BAND_SIGMAS} standard errors of its mean; infinite with
+     * fewer than two rounds (one round cannot tell skill from luck).
+     */
+    static double band(double[] paired) {
+        return paired.length < 2 ? Double.POSITIVE_INFINITY
+                : BAND_SIGMAS * Math.sqrt(variance(paired) / paired.length);
+    }
+
+    /**
+     * TAC-LAB-01a (D31/D86): dominant = against EVERY field side the mean per-round points margin (this side's points
+     * minus the opponent's) is above zero beyond its noise band.
+     */
+    static boolean dominant(java.util.Collection<double[]> marginsByOpponent) {
+        boolean all = !marginsByOpponent.isEmpty();
+        for (double[] m : marginsByOpponent) {
+            all &= mean(m) > 0 && mean(m) > band(m);
+        }
+        return all;
+    }
+
+    /**
+     * TAC-LAB-01a: {@link #CALIBRATED} when the baseline's goals per game, home-win and draw shares (percent) sit inside
+     * {@code band} (goalsLo, goalsHi, homeLo, homeHi, drawLo, drawHi); null band or no matches: uncalibrated.
+     */
+    static String calibration(Eval baseline, double[] band) {
+        if (band == null || baseline == null || baseline.matches == 0) {
+            return UNCALIBRATED;
+        }
+        double g = (double) baseline.goals / baseline.matches;
+        double h = 100.0 * baseline.homeWins / baseline.matches;
+        double d = 100.0 * baseline.draws / baseline.matches;
+        return g >= band[0] && g <= band[1] && h >= band[2] && h <= band[3] && d >= band[4] && d <= band[5]
+                ? CALIBRATED : UNCALIBRATED;
+    }
+
+    /** TAC-LAB-01a: the CAL-66 band of {@code country} for the season starting in {@code year}, or null. */
+    static double[] bandFor(String country, int year) {
+        try (InputStream in = TacticsLab.class.getClassLoader().getResourceAsStream(BANDS)) {
+            if (in == null || country == null) {
+                return null;
+            }
+            JsonValue root = new JsonReader().parse(new String(in.readAllBytes(), StandardCharsets.UTF_8));
+            for (JsonValue b = root.get("bands").child; b != null; b = b.next) {
+                if (country.equals(b.getString("country")) && year >= b.getInt("fromSeason")
+                        && year <= b.getInt("toSeason")) {
+                    return new double[] { b.getDouble("goalsLo"), b.getDouble("goalsHi"), b.getDouble("homeLo"),
+                            b.getDouble("homeHi"), b.getDouble("drawLo"), b.getDouble("drawHi") };
+                }
+            }
+        } catch (IOException | RuntimeException ex) {
+            return null;
+        }
+        return null;
+    }
+
     // ------------------------------------------------------------------------------------------------ output
 
     private void write(File outDir, List<Run> runs, boolean tagEngine) throws IOException {
         Files.createDirectories(outDir.toPath());
         StringBuilder csv = new StringBuilder(
-                "engine,rank,name,style,mean_points,goal_difference,goals_for,delta_vs_baseline,band,beats_baseline,dominant,label\n");
-        StringBuilder dominant = new StringBuilder("TACTICS LAB dominant-tactic report (" + UNCALIBRATED + ")\n");
+                "engine,rank,name,style,mean_points,spread,goal_difference,goals_for,delta_vs_baseline,band,beats_baseline,dominant,label\n");
+        StringBuilder dominant = new StringBuilder("TACTICS LAB dominant-tactic report\n");
         dominant.append("club ").append(clubName).append(", season ").append(seasonId).append(", seed ")
                 .append(cfg.seed()).append(", candidates ").append(cfg.candidates()).append(", rounds ")
                 .append(cfg.rounds()).append(", field ").append(String.join("; ", fieldNames)).append('\n');
-        dominant.append("A dominant tactic beats the baseline outside the noise band AND wins on goal difference ")
-                .append("against every opponent: a balance bug (D31), fixed in the engine or data at once.\n");
+        dominant.append("A dominant tactic out-points every field side head to head beyond the noise band ")
+                .append("(paired rounds): a balance bug (D31), fixed in the engine or data at once.\n");
+        for (Run run : runs) {
+            dominant.append(run.engine).append(": ").append(run.label).append('\n');
+        }
         int flagged = 0;
         for (Run run : runs) {
             int rank = 0;
@@ -305,22 +434,26 @@ public final class TacticsLab {
                 String style = TacticCandidates.styleOf(e.tactic, catalogue);
                 bestPerStyle.putIfAbsent(style, e);
                 csv.append(run.engine).append(',').append(++rank).append(',').append(e.name).append(',').append(style)
-                        .append(',').append(f(e.mean())).append(',').append(e.goalDifference()).append(',')
+                        .append(',').append(f(e.mean())).append(',').append(f(e.spread())).append(',')
+                        .append(e.goalDifference()).append(',')
                         .append(e.goalsFor).append(',').append(f(e.delta)).append(',').append(f(e.band)).append(',')
-                        .append(e.beatsBaseline).append(',').append(e.dominant).append(',').append(UNCALIBRATED)
+                        .append(e.beatsBaseline).append(',').append(e.dominant).append(',').append(run.label)
                         .append('\n');
                 if (e.dominant) {
                     flagged++;
                     dominant.append("\nDOMINANT [").append(run.engine).append("] ").append(e.name).append(": ")
                             .append(TacticCandidates.describe(e.tactic, catalogue)).append("\n  mean points ")
                             .append(f(e.mean())).append(" against the baseline's ").append(f(run.baseline.mean()))
-                            .append(" (band +-").append(f(e.band)).append("); goal difference per opponent ")
-                            .append(e.goalDifferenceVs).append('\n');
+                            .append(" (band +-").append(f(e.band)).append("); points margin per round by opponent");
+                    for (Map.Entry<String, double[]> m : e.marginVs.entrySet()) {
+                        dominant.append(' ').append(m.getKey()).append(' ').append(f(mean(m.getValue())));
+                    }
+                    dominant.append('\n');
                 }
             }
             csv.append(run.engine).append(",0,baseline,own,").append(f(run.baseline.mean())).append(',')
-                    .append(run.baseline.goalDifference()).append(',').append(run.baseline.goalsFor).append(",0,0,false,false,")
-                    .append(UNCALIBRATED).append('\n');
+                    .append(f(run.baseline.spread())).append(',').append(run.baseline.goalDifference()).append(',')
+                    .append(run.baseline.goalsFor).append(",0,0,false,false,").append(run.label).append('\n');
             for (Map.Entry<String, Eval> best : bestPerStyle.entrySet()) {
                 writeTactic(outDir, run, best.getKey(), best.getValue(), tagEngine);
             }
@@ -339,12 +472,15 @@ public final class TacticsLab {
         File readme = new File(outDir, fileName.substring(0, fileName.length() - TacticFiles.EXTENSION.length())
                 + ".readme.txt");
         StringBuilder sb = new StringBuilder();
-        sb.append(stem).append(" (").append(UNCALIBRATED).append(")\n\n");
+        sb.append(stem).append(" (").append(run.label).append(")\n\n");
         sb.append("The best '").append(style).append("' tactic tried for ").append(clubName).append(" in ")
                 .append(seasonId).append(" on the ").append(run.engine).append(" engine.\n");
         sb.append("Choices: ").append(TacticCandidates.describe(e.tactic, catalogue)).append('\n');
         sb.append("Mean points a round (3-1-0, ").append(cfg.rounds()).append(" rounds): ").append(f(e.mean()))
-                .append("; the club's own tactic: ").append(f(run.baseline.mean())).append(".\n");
+                .append(" (spread ").append(f(e.spread())).append("); the club's own tactic: ")
+                .append(f(run.baseline.mean())).append(".\n");
+        sb.append(e.dominant ? "DOMINANT: it out-points every field side beyond the noise band (a balance bug, D31).\n"
+                : "");
         sb.append(e.beatsBaseline
                 ? "It beats the club's own tactic by more than the noise band (+-" + f(e.band) + ").\n"
                 : "It does NOT beat the club's own tactic outside the noise band (+-" + f(e.band) + ").\n");

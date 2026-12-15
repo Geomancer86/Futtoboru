@@ -5,11 +5,12 @@
     "fullName": "Preston North End Football Club",
     "founded": 1880,
     "country": "england",
+    "province": "lancashire",
     "origin": "cricket",
     "nicknames": [
       {
         "name": "The Invincibles",
-        "from": 1883,
+        "from": 1889,
         "period": true,
         "sources": [
           "https://en.wikipedia.org/wiki/The_Invincibles_(English_football)"
@@ -40,6 +41,7 @@
     "fullName": "Aston Villa Football Club",
     "founded": 1874,
     "country": "england",
+    "province": "warwickshire",
     "origin": "church",
     "nicknames": [
       {
@@ -72,6 +74,7 @@
     "fullName": "Wolverhampton Wanderers Football Club",
     "founded": 1877,
     "country": "england",
+    "province": "staffordshire",
     "origin": "school",
     "nicknames": [
       {
@@ -113,6 +116,7 @@
     "fullName": "Blackburn Rovers Football Club",
     "founded": 1875,
     "country": "england",
+    "province": "lancashire",
     "origin": "old-boys",
     "nicknames": [
       {
@@ -153,6 +157,7 @@
     "fullName": "Bolton Wanderers Football Club",
     "founded": 1874,
     "country": "england",
+    "province": "lancashire",
     "origin": "church",
     "nicknames": [
       {
@@ -194,6 +199,7 @@
     "fullName": "West Bromwich Albion Football Club",
     "founded": 1878,
     "country": "england",
+    "province": "staffordshire",
     "origin": "works",
     "nicknames": [
       {
@@ -236,6 +242,7 @@
     "fullName": "Accrington Football Club",
     "founded": 1878,
     "country": "england",
+    "province": "lancashire",
     "origin": "other",
     "nicknames": [
       {
@@ -259,6 +266,7 @@
     "fullName": "Everton Football Club",
     "founded": 1878,
     "country": "england",
+    "province": "lancashire",
     "origin": "church",
     "nicknames": [
       {
@@ -301,6 +309,7 @@
     "fullName": "Burnley Football Club",
     "founded": 1882,
     "country": "england",
+    "province": "lancashire",
     "origin": "rugby",
     "nicknames": [
       {
@@ -353,6 +362,7 @@
     "fullName": "Derby County Football Club",
     "founded": 1884,
     "country": "england",
+    "province": "derbyshire",
     "origin": "cricket",
     "rivals": [
       "derby-junction"
@@ -367,6 +377,7 @@
     "fullName": "Notts County Football Club",
     "founded": 1862,
     "country": "england",
+    "province": "nottinghamshire",
     "origin": "other",
     "nicknames": [
       {
@@ -407,6 +418,7 @@
     "fullName": "Stoke City Football Club",
     "founded": 1863,
     "country": "england",
+    "province": "staffordshire",
     "origin": "other",
     "nicknames": [
       {
@@ -447,6 +459,7 @@
     "fullName": "Old Westminsters Football Club",
     "founded": 1880,
     "country": "england",
+    "province": "middlesex",
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
     ]
@@ -457,6 +470,7 @@
     "fullName": "Swifts Football Club",
     "founded": 1871,
     "country": "england",
+    "province": "berkshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Swifts_F.C."
     ],
@@ -468,6 +482,7 @@
     "fullName": "Old Brightonians Football Club",
     "founded": 1881,
     "country": "england",
+    "province": "sussex",
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
     ]
@@ -488,6 +503,7 @@
     "fullName": "Nottingham Forest Football Club",
     "founded": 1865,
     "country": "england",
+    "province": "nottinghamshire",
     "rivals": [
       "notts-county"
     ],
@@ -511,6 +527,7 @@
     "fullName": "Witton Football Club",
     "founded": 1874,
     "country": "england",
+    "province": "lancashire",
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_F.C.",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup"
@@ -523,6 +540,7 @@
     "fullName": "Bootle Football Club",
     "founded": 1879,
     "country": "england",
+    "province": "lancashire",
     "rivals": [
       "everton"
     ],
@@ -536,6 +554,7 @@
     "fullName": "Chatham Town Football Club",
     "founded": 1882,
     "country": "england",
+    "province": "kent",
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C."
     ]
@@ -546,6 +565,7 @@
     "fullName": "South Shore Football Club",
     "founded": 1879,
     "country": "england",
+    "province": "lancashire",
     "sources": [
       "https://en.wikipedia.org/wiki/South_Shore_F.C."
     ]
@@ -556,6 +576,7 @@
     "fullName": "Grimsby Town Football Club",
     "founded": 1878,
     "country": "england",
+    "province": "lincolnshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
     ]
@@ -566,6 +587,7 @@
     "fullName": "Sunderland Albion Football Club",
     "founded": 1888,
     "country": "england",
+    "province": "durham",
     "sources": [
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
     ]
@@ -576,6 +598,7 @@
     "fullName": "Halliwell Football Club",
     "founded": 1877,
     "country": "england",
+    "province": "lancashire",
     "sources": [
       "https://en.wikipedia.org/wiki/Halliwell_F.C."
     ]
@@ -586,6 +609,7 @@
     "fullName": "Crewe Alexandra Football Club",
     "founded": 1877,
     "country": "england",
+    "province": "cheshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
     ]
@@ -596,6 +620,7 @@
     "fullName": "Old Carthusians Football Club",
     "founded": 1876,
     "country": "england",
+    "province": "surrey",
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C."
     ]
@@ -606,6 +631,7 @@
     "fullName": "Derby Junction Football Club",
     "founded": 1870,
     "country": "england",
+    "province": "derbyshire",
     "rivals": [
       "derby-county"
     ],
@@ -619,6 +645,7 @@
     "fullName": "Notts Rangers Football Club",
     "founded": 1868,
     "country": "england",
+    "province": "nottinghamshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C."
     ]
@@ -629,6 +656,7 @@
     "fullName": "Sheffield Wednesday Football Club",
     "founded": 1867,
     "country": "england",
+    "province": "yorkshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
     ]
@@ -639,6 +667,7 @@
     "fullName": "Birmingham St. George's Football Club",
     "founded": 1875,
     "country": "england",
+    "province": "warwickshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
     ]
@@ -649,6 +678,7 @@
     "fullName": "Long Eaton Rangers Football Club",
     "founded": 1881,
     "country": "england",
+    "province": "derbyshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
     ]
@@ -659,6 +689,7 @@
     "fullName": "Small Heath Football Club",
     "founded": 1875,
     "country": "england",
+    "province": "warwickshire",
     "rivals": [
       "aston-villa"
     ],
@@ -697,6 +728,7 @@
     "fullName": "Walsall Football Club",
     "founded": 1888,
     "country": "england",
+    "province": "staffordshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ]
@@ -707,6 +739,7 @@
     "fullName": "Heeley Football Club",
     "founded": 1862,
     "country": "england",
+    "province": "yorkshire",
     "sources": [
       "https://en.wikipedia.org/wiki/Heeley_F.C."
     ]

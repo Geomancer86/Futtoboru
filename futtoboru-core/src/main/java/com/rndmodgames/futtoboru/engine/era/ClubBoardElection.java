@@ -93,6 +93,20 @@ public final class ClubBoardElection {
         return true;
     }
 
+    /**
+     * ASMR-02: the player leaves the club office he holds (board seat or presidency), e.g. to stand for an authority's
+     * chair its statute forbids holding with it. His stand for the club, if any, lapses too. False when he held none.
+     */
+    public static boolean resign(SaveGame game) {
+        Club club = game == null ? null : game.getCurrentClub();
+        if (club == null || NONE.equals(held(game, club))) {
+            return false;
+        }
+        game.getBlocs().remove("clubboard/office/" + bodyId(club));
+        game.getBlocs().remove("clubboard/stand/" + bodyId(club));
+        return true;
+    }
+
     public static void withdraw(SaveGame game) {
         if (game != null && game.getCurrentClub() != null) {
             game.getBlocs().remove("clubboard/stand/" + bodyId(game.getCurrentClub()));
@@ -106,6 +120,16 @@ public final class ClubBoardElection {
             sum += BlocVote.trust(game, bodyId(club), bloc);
         }
         return sum / BLOCS.size();
+    }
+
+    /** PAR-RESCUE: moves the trust of every socios bloc of the club by {@code delta} (kept within 0..1) */
+    public static void shiftTrust(SaveGame game, Club club, double delta) {
+        if (game == null || club == null) {
+            return;
+        }
+        for (String bloc : BLOCS.keySet()) {
+            BlocVote.setTrust(game, bodyId(club), bloc, BlocVote.trust(game, bodyId(club), bloc) + delta);
+        }
     }
 
     /** the office and platform the player stands on, or null */
@@ -219,7 +243,7 @@ public final class ClubBoardElection {
         StringBuilder text = new StringBuilder(won ? LanguageModLoader.format("asm_club_won", club.getName(), post, saved.winner())
                 : LanguageModLoader.format("asm_club_lost", club.getName(), post, saved.winner()));
         for (BlocVote.SavedGroup g : saved.groups()) {
-            text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
+            text.append("\n\n").append(BlocVote.whyText(g, saved.winner(), saved.day()));
         }
         Message m = new Message();
         m.setId(game.nextLetterId());

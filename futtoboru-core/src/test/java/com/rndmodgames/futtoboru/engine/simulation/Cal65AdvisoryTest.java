@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import com.rndmodgames.futtoboru.DumpStamp;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 
 import java.io.IOException;
@@ -52,6 +53,14 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 class Cal65AdvisoryTest extends BaseTest {
 
     private static final long SEED = 1965L;
+
+    private static java.util.Map<String, Object> st65() {
+        java.util.Map<String, Object> m = new java.util.TreeMap<>(DumpStamp.systemSettings());
+        m.put("seed", SEED);
+        m.put("instantRepeats", INSTANT_REPEATS);
+        m.put("ecsCap", ECS_CAP);
+        return m;
+    }
     /** placeholder (CAL-65c): instant replays of every real fixture. */
     private static final int INSTANT_REPEATS = Integer.getInteger("cal65.instantRepeats", 4);
     /** placeholder (CAL-65c): ECS fixtures per league; {@code -Dcal65.ecsCap=0} skips the ECS side. */
@@ -59,6 +68,12 @@ class Cal65AdvisoryTest extends BaseTest {
     private static final boolean ECS_WATCHED = !"unwatched".equals(System.getProperty("cal65.ecsPath", "watched"));
     /** CAL-65f: {@code -Dcal65.only="England first"} plays only the leagues whose label holds this text. */
     private static final String ONLY = System.getProperty("cal65.only", "");
+    /**
+     * CAL-DRIFT: {@code -Dcal65.ai=true} picks every side as an AI club does in a career ({@code AiTactics.choose}: its
+     * identity, the era's shapes, TAC66 roles, set pieces, marker and captain's book), per match; else the committee's
+     * best sheet once per club (the CAL-65 measure).
+     */
+    static final boolean AI = Boolean.getBoolean("cal65.ai");
     private static final String NL = System.lineSeparator();
     /** score-line buckets, winner's goals first: 0-0 .. 3-3, then 4-x and 5+ (the winner's goals). */
     private static final String[] LINES = { "0-0", "1-0", "1-1", "2-0", "2-1", "2-2", "3-0", "3-1", "3-2", "3-3",
@@ -140,7 +155,7 @@ class Cal65AdvisoryTest extends BaseTest {
         System.out.println(report);
         Path target = Path.of("target");
         Files.createDirectories(target);
-        Files.writeString(target.resolve("cal65-screen.txt"), report, StandardCharsets.UTF_8);
+        DumpStamp.write(target.resolve("cal65-screen.txt"), "Cal65AdvisoryTest", st65(), report);
     }
 
     private static void screenRow(StringBuilder b, String league, String run, int games, int mismatches,
@@ -185,18 +200,31 @@ class Cal65AdvisoryTest extends BaseTest {
             if (phase.getValue().keySet().stream().noneMatch(k -> k.contains(ONLY))) {
                 continue;
             }
-            phase(phase.getKey(), phase.getValue(), out, hist);
+            phase(phase.getKey(), phase.getValue(), out, hist, DEFAULT_RUN);
         }
-        String report = out.toString() + hist;
+        String report = out.toString() + hist + (AI ? NL + "AI sheets: " + TALLY + NL : "");
         System.out.println(report);
         Path target = Path.of("target");
         Files.createDirectories(target);
-        Files.writeString(target.resolve("cal65.txt"), report, StandardCharsets.UTF_8);
+        DumpStamp.write(target.resolve("cal65.txt"), "Cal65AdvisoryTest", st65(), report);
     }
 
-    /** One pack load: its leagues' real rows, then instant and ECS on the same pairs. */
-    private static void phase(String startSeason, Map<String, String> leagues, StringBuilder out, StringBuilder hist)
-            throws Exception {
+    /**
+     * CAL-DRIFT: what one measure plays: the leagues whose label holds {@code only}, instant replays of every fixture,
+     * the ECS stride sample per league, AI clubs' sheets ({@link #AI}) and the watched path.
+     */
+    record Run(String only, int instantRepeats, int ecsCap, boolean ai, boolean watched) {
+    }
+
+    static final Run DEFAULT_RUN = new Run(ONLY, INSTANT_REPEATS, ECS_CAP, AI, ECS_WATCHED);
+
+    /**
+     * One pack load: its leagues' real rows, then instant and ECS on the same pairs. @return the ECS sample per league
+     * label (home, away, fouls given, goal events, own goals per match)
+     */
+    static Map<String, List<int[]>> phase(String startSeason, Map<String, String> leagues, StringBuilder out,
+            StringBuilder hist, Run run) throws Exception {
+        Map<String, List<int[]>> ecsByLeague = new LinkedHashMap<>();
         DatabaseLoader.resetDatabaseLoaderInstance();
         DatabaseLoader.chooseStartSeason(startSeason);
         DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(SEED));
@@ -206,7 +234,7 @@ class Cal65AdvisoryTest extends BaseTest {
         PlayerAttributeGenerator attributes = new PlayerAttributeGenerator();
         Map<String, List<Pairing>> real = new LinkedHashMap<>();
         for (Map.Entry<String, String> e : leagues.entrySet()) {
-            if (!e.getKey().contains(ONLY)) {
+            if (!e.getKey().contains(run.only())) {
                 continue;
             }
             List<Pairing> pairs = read(e.getValue(), COMPETITIONS.get(e.getKey()));
@@ -227,6 +255,10 @@ class Cal65AdvisoryTest extends BaseTest {
                         }
                         clubs.put(id, c);
                         sheets.put(id, TeamSelector.bestSheet(c.getId(), TeamSheets.available(c), null));
+                        if (run.ai()) {
+                            com.rndmodgames.futtoboru.engine.team.AiTactics.ensure(c, p.date().atStartOfDay(),
+                                    com.rndmodgames.futtoboru.engine.tactics.ClubIdentities.loadDefault());
+                        }
                     }
                 }
             }
@@ -245,34 +277,39 @@ class Cal65AdvisoryTest extends BaseTest {
                 histRow(hist, e.getKey(), "real", realScores);
 
                 List<Future<int[]>> inst = new ArrayList<>();
-                for (int rep = 0; rep < INSTANT_REPEATS; rep++) {
+                for (int rep = 0; rep < run.instantRepeats(); rep++) {
                     for (int i = 0; i < pairs.size(); i++) {
-                        inst.add(pool.submit(play(pairs.get(i), clubs, sheets, root, "i" + rep + ":" + i, null)));
+                        inst.add(pool.submit(play(pairs.get(i), clubs, sheets, root, "i" + rep + ":" + i, null, run)));
                     }
                 }
                 List<int[]> instScores = collect(inst);
                 row(out, e.getKey(), "instant", instScores.size(), stats(instScores), r);
                 histRow(hist, e.getKey(), "instant", instScores);
 
-                if (ECS_CAP <= 0) {
+                if (run.ecsCap() <= 0) {
                     continue;
                 }
                 List<Pairing> sample = new ArrayList<>();
-                int step = Math.max(1, pairs.size() / ECS_CAP);
-                for (int i = 0; i < pairs.size() && sample.size() < ECS_CAP; i += step) {
+                int step = Math.max(1, pairs.size() / run.ecsCap());
+                for (int i = 0; i < pairs.size() && sample.size() < run.ecsCap(); i += step) {
                     sample.add(pairs.get(i));
                 }
                 List<Future<int[]>> ecsRuns = new ArrayList<>();
                 for (int i = 0; i < sample.size(); i++) {
-                    ecsRuns.add(pool.submit(play(sample.get(i), clubs, sheets, root, "e:" + i, ecs)));
+                    ecsRuns.add(pool.submit(play(sample.get(i), clubs, sheets, root, "e:" + i, ecs, run)));
                 }
                 List<int[]> ecsScores = collect(ecsRuns);
                 row(out, e.getKey(), "ECS", ecsScores.size(), stats(ecsScores), r);
+                double[] ev = events(ecsScores);
+                out.append(String.format(Locale.ROOT, "%-17s ECS fouls given/match %.1f, own goals %.1f%%%n",
+                        e.getKey(), ev[0], ev[1]));
                 histRow(hist, e.getKey(), "ECS", ecsScores);
+                ecsByLeague.put(e.getKey(), ecsScores);
             }
         } finally {
             pool.shutdown();
         }
+        return ecsByLeague;
     }
 
     private static List<int[]> collect(List<Future<int[]>> fs) throws Exception {
@@ -285,17 +322,20 @@ class Cal65AdvisoryTest extends BaseTest {
 
     /** One match on the instant result ({@code ecs == null}) or the ECS engine; the score, home first. */
     private static Callable<int[]> play(Pairing p, Map<String, Club> clubs, Map<String, TeamSheet> sheets,
-            RandomSource root, String tag, EcsMatchEngineAdapter ecs) {
+            RandomSource root, String tag, EcsMatchEngineAdapter ecs, Run run) {
         Club home = clubs.get(p.home());
         Club away = clubs.get(p.away());
         String key = "cal65:" + tag + ":" + p.date() + ":" + p.home() + "-" + p.away();
         MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
         InjuryRules rules = InjuryRules.current();
         RandomSource hurt = root.fork("injuries:" + key);
-        MatchFixture f = new MatchFixture(key, home, away, p.date().atTime(15, 0), weather, false,
-                sheets.get(p.home()), sheets.get(p.away()),
-                MatchInjuries.roll(InstantMatchEngine.onField(sheets.get(p.home()), home), rules, hurt.fork("home")),
-                MatchInjuries.roll(InstantMatchEngine.onField(sheets.get(p.away()), away), rules, hurt.fork("away")),
+        TeamSheet hs = run.ai() ? aiSheet(home, away, p.date().atTime(15, 0), root.fork("ai:home:" + key))
+                : sheets.get(p.home());
+        TeamSheet as = run.ai() ? aiSheet(away, home, p.date().atTime(15, 0), root.fork("ai:away:" + key))
+                : sheets.get(p.away());
+        MatchFixture f = new MatchFixture(key, home, away, p.date().atTime(15, 0), weather, false, hs, as,
+                MatchInjuries.roll(InstantMatchEngine.onField(hs, home), rules, hurt.fork("home")),
+                MatchInjuries.roll(InstantMatchEngine.onField(as, away), rules, hurt.fork("away")),
                 rules, null, p.competition());
         RandomSource rng = root.fork("match:" + key);
         if (ecs == null) {
@@ -306,16 +346,91 @@ class Cal65AdvisoryTest extends BaseTest {
         }
         return () -> {
             MatchOutcome o;
-            if (ECS_WATCHED) {
+            if (run.watched()) {
                 WatchedMatch w = ecs.watch(f, rng);
                 w.playToEnd();
                 o = w.outcome();
             } else {
                 o = ecs.play(f, rng);
             }
-            return new int[] { o.homeGoals(), o.awayGoals() };
+            return withEvents(o);
         };
     }
+
+    /** CAL-DRIFT: home, away, then the fouls given, the goal events and the own goals of the ECS event log. */
+    static int[] withEvents(MatchOutcome o) {
+        int given = 0;
+        int goals = 0;
+        int own = 0;
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log =
+                com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog.decode(o.eventLog());
+        if (log != null) {
+            for (com.rndmodgames.futtoboru.match.ecs.events.MatchEvent e : log.events()) {
+                switch (e.type()) {
+                    case FOUL -> given += e.given() ? 1 : 0;
+                    case GOAL -> {
+                        goals++;
+                        own += e.ownGoal() ? 1 : 0;
+                    }
+                    default -> {
+                    }
+                }
+            }
+        }
+        return new int[] { o.homeGoals(), o.awayGoals(), given, goals, own };
+    }
+
+    /** CAL-DRIFT: fouls given a match and the own-goal share of an ECS sample. */
+    static double[] events(List<int[]> scores) {
+        double fouls = 0;
+        double goals = 0;
+        double own = 0;
+        for (int[] x : scores) {
+            fouls += x[2];
+            goals += x[3];
+            own += x[4];
+        }
+        return new double[] { fouls / Math.max(1, scores.size()), 100 * own / Math.max(1, goals) };
+    }
+
+    /** CAL-DRIFT: the AI club's sheet for the day, as a career picks it (no save: no shape records, no adaptation). */
+    static TeamSheet aiSheet(Club club, Club opponent, java.time.LocalDateTime kickOff, RandomSource rng) {
+        List<Player> fit = TeamSheets.available(club);
+        com.rndmodgames.futtoboru.engine.team.AiTactics.Choice c = com.rndmodgames.futtoboru.engine.team.AiTactics
+                .choose(null, club, opponent, kickOff, fit, TeamSelector.form(fit, rng), rng);
+        TeamSheet sheet = c != null ? c.sheet() : TeamSelector.bestSheet(club.getId(), fit, null);
+        if (!System.getProperty("cal65.aiStrip", "").isBlank() && sheet.hasTactic()) {
+            com.rndmodgames.futtoboru.data.Tactic t = sheet.getTactic().copy();
+            for (String k : new ArrayList<>(t.getSettings().keySet())) {
+                if (STRIP.contains("step:" + k) || STRIP.contains("steps")) {
+                    t.setStep(k, null);
+                }
+            }
+            if (STRIP.contains("roles")) {
+                for (int i = 0; i < 11; i++) {
+                    t.setRole(i, null);
+                }
+            }
+            sheet.applyTactic(t);
+            if (STRIP.contains("book")) {
+                sheet.setCaptainsBook(null);
+            }
+            if (STRIP.contains("takers")) {
+                sheet.setSetPieceTakers(null);
+            }
+        }
+        synchronized (TALLY) {
+            TALLY.merge("shape " + sheet.getShape(), 1, Integer::sum);
+            sheet.getTactic().getSettings().forEach((k, v) -> TALLY.merge(k + "=" + v, 1, Integer::sum));
+            sheet.getTactic().getRoles().values().forEach(v -> TALLY.merge("role " + v, 1, Integer::sum));
+            TALLY.merge("book " + sheet.hasCaptainsBook(), 1, Integer::sum);
+        }
+        return sheet;
+    }
+
+    /** CAL-DRIFT diagnostics: {@code -Dcal65.aiStrip=steps,roles,book,takers,step:<id>} takes parts off the AI sheet. */
+    static final List<String> STRIP = List.of(System.getProperty("cal65.aiStrip", "").split(","));
+    static final Map<String, Integer> TALLY = new java.util.TreeMap<>();
 
     private static void row(StringBuilder b, String league, String source, int games, double[] s, double[] real) {
         b.append(String.format(Locale.ROOT, "%-17s %-8s %6d %7.2f %7.1f %7.1f %7.1f %8.3f", league, source, games, s[0],
@@ -352,7 +467,7 @@ class Cal65AdvisoryTest extends BaseTest {
     }
 
     /** goals/game, home %, draw %, away %, home goal share. */
-    private static double[] stats(List<int[]> scores) {
+    static double[] stats(List<int[]> scores) {
         double n = Math.max(1, scores.size());
         double h = 0;
         double a = 0;
@@ -370,7 +485,7 @@ class Cal65AdvisoryTest extends BaseTest {
     }
 
     /** The finished games of a results file; a blank date is spread over the 1965-66 season. */
-    private static List<Pairing> read(String file, String competition) throws IOException {
+    static List<Pairing> read(String file, String competition) throws IOException {
         Path csv = Path.of("../docs/data/" + file);
         if (!Files.exists(csv)) {
             csv = Path.of("docs/data/" + file);

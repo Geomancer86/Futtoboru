@@ -27,6 +27,8 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
 import com.rndmodgames.futtoboru.engine.tactics.TacticContext;
+import com.rndmodgames.futtoboru.engine.tactics.MeasuredWhy;
+import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 import com.rndmodgames.futtoboru.engine.tactics.TacticWords;
 import com.rndmodgames.futtoboru.engine.tactics.TacticFiles;
@@ -64,9 +66,9 @@ public class TacticSheetScreenTable extends VisTable {
     private static final String TAG = "TacticSheet";
 
     /** Actor names for the headless tests. */
-    public static final String NAME = "tac-sheet", STEP = "tac-step-", LIBRARY = "tac-library",
+    public static final String NAME = "tac-sheet", TRAP = "tac-trap", STEP = "tac-step-", LIBRARY = "tac-library",
             FAMILIARITY = "tac-familiarity", FIT = "tac-fit", COMPLEXITY = "tac-complexity", CAPTAIN = "tac-captain",
-            PLACE = "tac-place-", NOTE_LINE = "tac-note-", DETAIL = "tac-detail", STATUS = "tac-status",
+            PLACE = "tac-place-", NOTE_LINE = "tac-note-", DETAIL = "tac-detail", DETAIL_MEASURED = "tac-detail-measured", STATUS = "tac-status",
             NAME_FIELD = "tac-name", SAVE = "tac-save", SAVE_AS = "tac-save-as", NEW = "tac-new", DELETE = "tac-delete",
             RENAME = "tac-rename", SET_ACTIVE = "tac-set-active", PRESETS = "tac-presets", PRESET_LOAD = "tac-preset-load",
             EXPORT = "tac-export", IMPORT_LIST = "tac-import-list", IMPORT = "tac-import", SETTINGS = "tac-settings",
@@ -94,18 +96,21 @@ public class TacticSheetScreenTable extends VisTable {
     private final VisLabel detailDoes = new WrapLabel("");
     private final VisLabel detailCounter = new WrapLabel("");
     private final VisLabel detailSource = new WrapLabel("");
+    private final VisLabel detailMeasured = new WrapLabel(""); // TAC-WHY
 
     public TacticSheetScreenTable(Futtoboru game) {
         super(true);
         this.game = game;
         setName(NAME);
         // FIX-SPILL: the title wraps too ("Passing game: Dribbling and backing up" is wider than the side column)
-        for (VisLabel l : new VisLabel[] { detailTitle, detailDoes, detailCounter, detailSource }) {
+        for (VisLabel l : new VisLabel[] { detailTitle, detailDoes, detailCounter, detailMeasured, detailSource }) {
             l.setWrap(true);
         }
         detailTitle.setColor(UiTheme.color("text.heading"));
         detailCounter.setColor(UiTheme.color("state.warning"));
         detailSource.setColor(UiTheme.color("text.muted"));
+        detailMeasured.setName(DETAIL_MEASURED);
+        detailMeasured.setColor(UiTheme.color("text.secondary"));
     }
 
     public void setMenuManager(MainMenuManager menu) {
@@ -136,7 +141,7 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     public void updateDynamicComponents() {
-        if (game != null) {
+        if (game != null && game.getSession() != null) {
             save = game.getSession().getGame();
         }
         rebuild();
@@ -219,15 +224,29 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     private void rebuild() {
+        TacticEmptyState.Reason none = TacticEmptyState.reasonFor(save, club);
+        if (none != null) { // TACUI-BLANK: nothing to edit says why, with a way out
+            clearChildren();
+            top().left();
+            add(TacticEmptyState.card(none, menu)).left().colspan(2).growX().row();
+            return;
+        }
+        try {
+            rebuildSheet();
+        } catch (RuntimeException e) { // TACUI-BLANK: a half-built sheet is worse than a line saying so
+            Log.error(Log.UI_MENU, TAG, "tactic sheet could not be built: " + e);
+            clearChildren();
+            top().left();
+            add(TacticEmptyState.card(TacticEmptyState.Reason.UNREADABLE, menu)).left().colspan(2).growX().row();
+        }
+    }
+
+    private void rebuildSheet() {
         // TB-10 (D31): read before clearChildren takes the board off the stage (after it, focus was always lost)
         boolean boardHadFocus = boardPanel != null && getStage() != null
                 && getStage().getKeyboardFocus() == boardPanel;
         clearChildren();
         top().left();
-        if (club == null) {
-            add(TacticActionCard.empty()).left().colspan(2).row(); // UXP-10: no club yet, says so
-            return;
-        }
         Tactic t = editing();
         VisLabel title = new WrapLabel(LanguageModLoader.format("tac_sheet_title", nameOf(t))
                 + (dirty ? " " + LanguageModLoader.getValue("tac_sheet_unsaved") : ""));
@@ -237,6 +256,9 @@ public class TacticSheetScreenTable extends VisTable {
         add(TacticActionCard.of(save, club, menu, dirty, this::save, boardEdit().opposition())).left().colspan(2).growX()
                 .padBottom(UiTheme.space("xs")).row();
         add(libraryBar(t)).left().colspan(2).row();
+        if (modern() && save != null) { // TAC66-30: "Play like..." the famous sides of the date and country
+            add(playLike(t)).left().colspan(2).growX().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        }
         // TB-01 (D90): the eleven on a pitch in the shape being edited (read-only), above the controls
         add(CompetitionUi.dim(LanguageModLoader.getValue("tac_board_title"))).left().colspan(2).row();
         // TB-05: the gauges and the captain's comment right above the pitch, rebuilt after every board move
@@ -419,6 +441,54 @@ public class TacticSheetScreenTable extends VisTable {
         return bar;
     }
 
+    /** TAC66-30: the id of the "Play like..." entry shown */
+    private String likeId;
+
+    private VisTable playLike(Tactic t) {
+        String country = country();
+        boolean national = club != null && com.rndmodgames.futtoboru.engine.internationals.NationalStandIn
+                .isStandIn(club.getId()); // NAT-IDENT: the national desk offers the national sides
+        java.util.List<com.rndmodgames.futtoboru.engine.tactics.PlayLike.Entry> entries =
+                com.rndmodgames.futtoboru.engine.tactics.PlayLike.entries(
+                        com.rndmodgames.futtoboru.engine.tactics.AiLeanings.loadDefault(), today().toLocalDate(),
+                        country, id -> {
+                            if (national) {
+                                for (com.rndmodgames.futtoboru.system.data.NationalData.Side s
+                                        : com.rndmodgames.futtoboru.engine.internationals.CallUps.national().sides()) {
+                                    if (s.id().equals(id)) {
+                                        return new com.rndmodgames.futtoboru.engine.tactics.PlayLike.ClubInfo(
+                                                com.rndmodgames.futtoboru.engine.internationals.CallUps
+                                                        .countryName(s.country()), s.country());
+                                    }
+                                }
+                                return null;
+                            }
+                            for (Club c : save.getAllClubs()) {
+                                if (c != null && id.equals(c.getDataId())) {
+                                    return new com.rndmodgames.futtoboru.engine.tactics.PlayLike.ClubInfo(c.getName(),
+                                            c.getCountry() == null ? null : c.getCountry().getDataId());
+                                }
+                            }
+                            return null;
+                        }, national);
+        return new PlayLikePanel(club, sheet(), t, catalogue, entries, likeId, season(), country, picked -> {
+            likeId = picked;
+            rebuild();
+        }, this::playLike);
+    }
+
+    /** TAC66-30: puts a famous side's shape, instructions and roles on the tactic being edited (still editable) */
+    void playLike(com.rndmodgames.futtoboru.engine.tactics.PlayLike.Entry entry) {
+        Tactic t = editing();
+        com.rndmodgames.futtoboru.engine.tactics.PlayLike.Applied done = com.rndmodgames.futtoboru.engine.tactics.PlayLike
+                .apply(t, entry.identity(), sheet(), com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(club),
+                        season(), country(), catalogue);
+        dirty = !t.equals(TacticLibrary.find(club, selectedId));
+        status = LanguageModLoader.format("tac_like_applied", PlayLikePanel.label(entry),
+                String.valueOf(done.steps() + (done.shape() ? 1 : 0)), String.valueOf(done.roleSlots().size()));
+        rebuild();
+    }
+
     private VisTextButton button(String name, String labelKey, String tipKey, Runnable action) {
         VisTextButton b = new VisTextButton(LanguageModLoader.getValue(labelKey));
         b.setName(name);
@@ -466,6 +536,15 @@ public class TacticSheetScreenTable extends VisTable {
                 label.setWrap(true);
                 col.add(label).left().top().width(UiTheme.size("tactics.label.w"));
                 col.add(notches(t, s, season, maxRow)).left().row();
+                OffsideTrapNote.Note trap = OffsideTrapNote.of(s, t.getShape(), season, country(), anachronism);
+                if (trap != null) { // TACUI-TRAP: the trap named, with what it wins and risks, or why it is not offered
+                    VisLabel line = new WrapLabel(OffsideTrapNote.line(trap));
+                    line.setName(TRAP);
+                    line.setWrap(true);
+                    line.setColor(UiTheme.color(trap.offered() ? "text.secondary" : "text.muted"));
+                    col.add(line).left().colspan(2).width(UiTheme.size("tactics.label.w") + maxRow)
+                            .minWidth(WrapLabel.narrowest()).row();
+                }
             }
         }
         return UiFit.fit(col); // FIX-SPILL: the wrapped labels' column narrows at 960x540
@@ -499,7 +578,8 @@ public class TacticSheetScreenTable extends VisTable {
                 UiTooltips.tipText(b, era.reasonText());
             } else {
                 UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_step", TacticWords.text(step.doesKey(),
-                        modern), TacticWords.text(step.counterKey(), modern)));
+                        modern), TacticWords.text(step.counterKey(), modern)) + "\n"
+                        + MeasuredWhy.loadDefault().line(s.id(), step.id()));
             }
             b.addListener(new ClickListener() {
                 @Override
@@ -552,6 +632,7 @@ public class TacticSheetScreenTable extends VisTable {
         detailDoes.setText(TacticWords.text(step.doesKey(), modern));
         detailCounter.setText(LanguageModLoader.format("tac_sheet_beaten_by",
                 TacticWords.text(step.counterKey(), modern)));
+        detailMeasured.setText(MeasuredWhy.loadDefault().line(step.setting(), step.id()));
         detailSource.setText(step.source() != null ? LanguageModLoader.format("tac_sheet_source", step.source().tag(),
                 step.source().ref()) : "");
     }
@@ -571,6 +652,7 @@ public class TacticSheetScreenTable extends VisTable {
         detail.add(detailTitle).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailDoes).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailCounter).left().width(w - 2 * UiTheme.space("xs")).row();
+        detail.add(detailMeasured).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailSource).left().width(w - 2 * UiTheme.space("xs")).row();
         Setting focus = catalogue.setting(focusSetting);
         showDetail(focus != null ? TacticSheetView.stepOf(t, focus, catalogue) : null);

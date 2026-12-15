@@ -35,6 +35,9 @@ public final class SubstituteBoard implements TacticBoardPanel.Controller {
         void send(int slot, int benchPlace);
     }
 
+    /** the pop-out's ground: the board's own surface, which its light inks ("board.ink*") are made for (FIX-SUBBOARD) */
+    public static final String GROUND = "board.surface";
+
     private final Club club;
     private final TeamSheet sheet;
     private final LocalDate day;

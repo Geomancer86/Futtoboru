@@ -32,6 +32,7 @@ sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
 import fa_qualifying  # noqa: E402
 import fill_squad  # noqa: E402
+import fill_start65_squads  # noqa: E402  FIX-SCO65-A
 import gen_fill  # noqa: E402
 import name_pool  # noqa: E402
 name_pool_mod = name_pool  # reuse_generated has a parameter of the same name as the module
@@ -86,6 +87,39 @@ def names_only_clubs(season_rec: dict, comps: dict, root: Path, carried: dict) -
         target = regional if (comps.get(str(ed.get("competition"))) or {}).get("authority") in bodies else other
         target |= set(ed.get("participants") or [])
     return regional - other
+
+
+# FIX-ARG67R-C (REV88-02 rule): a club's history paragraph and hook show from the latest year the text mentions, so a
+# 1965/1967 career reads no later history. A season ("1989-90", "1923-26") counts from 30 June of its end year, a plain
+# year from 31 December; text with no year is always shown (1888-01-01). Hand-dated future text without a year:
+HAND_DATES = {"inverness-caledonian": "1994-12-31"}  # the hook's "one half of today's Caledonian Thistle"
+_YEAR_RE = re.compile(r"\b(1[89]\d\d|20\d\d)(?:[-/](\d{4}|\d{2}))?\b")
+
+
+def text_date(text: str) -> str:
+    """The date a piece of club history may first be shown: the latest year it mentions (see HAND_DATES above)."""
+    best = ""
+    for m in _YEAR_RE.finditer(text):
+        y, tail = int(m.group(1)), m.group(2)
+        d = f"{y:04d}-12-31"
+        if tail:
+            end = int(tail) if len(tail) == 4 else (y // 100) * 100 + int(tail)
+            if end < y:
+                end += 100
+            if end > y:
+                d = f"{end:04d}-06-30"
+        best = max(best, d)
+    return best or "1888-01-01"
+
+
+def date_history(rid: str, entry: dict) -> dict:
+    """A club entry with historyFrom (per paragraph) and hookFrom filled in where it has none."""
+    if not isinstance(entry, dict) or "history" not in entry or entry.get("historyFrom"):
+        return entry
+    out = dict(entry)
+    out["historyFrom"] = [text_date(p) for p in entry["history"]]
+    out["hookFrom"] = HAND_DATES.get(rid) or text_date(entry.get("hook", ""))
+    return out
 
 
 def _read(path: Path):
@@ -417,12 +451,28 @@ def start_balance(contracts: list, economies: list, club: str, league: bool, men
     friendlies' gates), so 26 keeps a fifth over."""
     band = band_of(contracts, club, league)
     top = next((b.get("seasonWageMax", 0) for b in contracts if b.get("standing") == "league"), 0)
-    floor = next((e.get("startingBalance", 0) for e in economies if e.get("standing") == band.get("standing")), 0)
+    floor = next((e.get("startingBalance", 0) for e in economies if e.get("standing") == band.get("standing") and not e.get("country")), 0)
     mine = band.get("seasonWageMax", 0)
     # WAGE-NOCAP: "none" (no maximum) is not a number: a band without one costs what the League's does
     share = mine / top if isinstance(mine, (int, float)) and isinstance(top, (int, float)) and top else 1
     need = men * LEAGUE_COST_PER_MAN * share
     return int(max(floor, -(-need // 10) * 10))
+
+
+CLOSE_SEASON_RUNNING = 0.5  # ECO-COVER (placeholder, D30): running costs beside the pay to the opening day, as a share of it
+
+
+def cover_balance(balance, wage_bill, start: datetime.date, opening: datetime.date, unit: int = 100):
+    """ECO-COVER (L4-01): a generated opening balance covers the close season: the club's weekly pay (its yearly wage
+    bill / 52, the playing wage all the way: dearer than the summer pay of an English club, so the cover holds) for each
+    week from the start to the League's opening day, plus CLOSE_SEASON_RUNNING of it (placeholder, D30; the same
+    formula as the Java fallback StartingTerms.closeSeasonNeed). A balance above it stands; a sourced balance never
+    comes here. Rounded up to `unit`."""
+    if not wage_bill or opening is None or opening <= start:
+        return balance
+    weeks = -(-(opening - start).days // 7)
+    need = wage_bill / 52.0 * weeks * (1.0 + CLOSE_SEASON_RUNNING)
+    return max(balance, int(-(-need // unit) * unit))
 
 
 def opening_day(season_rec: dict, start: datetime.date) -> datetime.date:
@@ -828,10 +878,10 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> set:
 SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json",
                         "club_setup_ARG67-17.json"],
                "1967": ["club_setup_ARG67-08.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json",
-                        "club_setup_ARG67-17.json"],  # ARG67-08, ARG67-17
+                        "club_setup_ARG67-17.json", "club_setup_ARG67-PRES.json"],  # ARG67-08, ARG67-17, ARG67-PRES-A (sourced presidents, last)
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
-SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
+SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "leagueCrowdAverage", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
 # ER66-06c: proposed files whose clubs join a start season's world in no league, with a squad (generated men) and a
 # ground: the Argentine Nacional's interior clubs of 1967-72 (ArgentineSplitYear.INTERIOR), money from the same rows
 WORLD_FILES = {"1965": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json", "club_setup_ARG67-17.json"],
@@ -1375,9 +1425,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             if p_.is_dir():
                 names_ |= {r.get("name") for r in _read(p_ / "clubs.json") or []
                            if isinstance(r, dict) and not str(r.get("id", "")).startswith("nl65-")}
-        have_club = {r["id"] for r in added["club"]}
         _EXTRA_CLUBS[:] = fa_qualifying.apply(season_rec, league_clubs(season_rec, comps_), names_)
-        added["club"] += [c for c in _EXTRA_CLUBS if c["id"] not in have_club]
+        # FILLER-FLAG: the builder's own generated record wins over a held copy (a new field reaches the pack)
+        fresh = {c["id"] for c in _EXTRA_CLUBS}
+        added["club"] = [r for r in added["club"] if r["id"] not in fresh] + list(_EXTRA_CLUBS)
 
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []
@@ -1473,6 +1524,19 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for f in SETUP_FIELDS + ("manager", "president"):
                 if row.get(f) is not None:
                     sq[f] = row[f]
+            bsrc = row.get("balanceSource")
+            if row.get("balance") is not None and not (isinstance(bsrc, dict) and bsrc.get("kind") == "sourced"):
+                # ECO-COVER: a generated balance opens with the close season in hand; the Java no longer raises it
+                covered = cover_balance(row["balance"], row.get("wageBill"), start, opening_day(season_rec, start))
+                if covered != row["balance"]:
+                    sq["balance"] = covered
+                    row = {**row, "balance": covered}
+            if row.get("wageBill") is not None and not row.get("wageBillSource"):
+                # FIX-NAC67-I: a band's median bill is a placeholder: the Java fits it to what the club's gates carry.
+                # ECO-ARG-MEANS (D31): every generated bill (no wageBillSource) is one, not only the shared median: a
+                # mid club's band bill (Lanus 1965: m$n 21.7M a year on a 29,500 ground) opened over its means and
+                # its committee refused every new wage. A sourced or anchored bill (a wageBillSource) is never marked.
+                sq["wageBillFit"] = "means"
             if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
                 sq.pop("manager", None)
                 sq["managerPost"] = "secretary"
@@ -1484,7 +1548,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             ms = row.get("managerSource")
             if isinstance(ms, dict) and ms.get("kind") == "sourced" and ms.get("note") == "ARG67-COACH":
                 sq["notes"] += (f" ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle "
-                                f"{ms.get('from')} to {ms.get('to')}, {ms.get('confidence')}); the president stays generated.")
+                                f"{ms.get('from')} to {ms.get('to')}, {ms.get('confidence')}); the president "
+                                f"{'is sourced (ARG67-PRES-A)' if (row.get('presidentSource') or {}).get('kind') == 'sourced' else 'stays generated'}.")
             continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "
@@ -1507,6 +1572,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     h = apply_honours(squads, season, staging)  # START65-15: sourced caps and honours, so the famous start famous
     if h["wired"] or h["skipped"] or h["absent"]:
         print(f"honours: {h['wired']} wired; no rating row: {h['skipped']}; not in a squad: {h['absent']}")
+
+    if season == fill_start65_squads.SEASON:  # FIX-SCO65-A (SCO65-05): a sourced man with no rating takes his club's band
+        pct = gen_fill.load_strength(fill_start65_squads.STRENGTH)
+        banded = sum(fill_start65_squads.band_unrated(sq, pct.get(sq.get("club"))) for sq in squads)
+        print(f"banded: {banded} sourced men without a rating (FIX-SCO65-A)")
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
@@ -1604,7 +1674,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for lang in langs:
         own = {}
         for kind in ("club", "person"):
-            entries = {r["id"]: texts[lang][kind][r["id"]] for r in added[kind]
+            entries = {r["id"]: (date_history(r["id"], texts[lang][kind][r["id"]]) if kind == "club"
+                                 else texts[lang][kind][r["id"]]) for r in added[kind]
                        if all(r["id"] in texts[x].get(kind, {}) for x in langs)}
             if entries:
                 own[kind] = entries

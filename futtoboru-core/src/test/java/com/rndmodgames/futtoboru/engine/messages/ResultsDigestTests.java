@@ -142,4 +142,34 @@ class ResultsDigestTests extends BaseTest {
         assertFalse(GameOptions.resultsDigest(), "loaded");
         prefs.prefs.remove(PreferencesManager.GAME_RESULTS_DIGEST_PREF);
     }
+
+    /** FIX-SCO65-B (SCO65-07): another country's league goes to a second sheet, after the career's own country's. */
+    @Test
+    void anotherCountrysResultsGoToASecondSheet() {
+        com.rndmodgames.futtoboru.data.League abroad = new com.rndmodgames.futtoboru.data.League();
+        abroad.setId(world.game.getIdAllocator().nextId());
+        abroad.setName("Abroad League");
+        abroad.setCountryDataId("scotland");
+        world.game.getMainAuthority().getLeagues().add(abroad);
+        com.rndmodgames.futtoboru.data.League own = world.league;
+        own.setCountryDataId(com.rndmodgames.futtoboru.engine.country.CountryContext.home(world.game));
+
+        world.game.setGameDate(SATURDAY.atTime(15, 0));
+        Match a = world.leagueMatch(world.club(2), world.club(3));
+        a.setCompetitionId(own.getId());
+        EngineTestWorld.score(a, 1, 0);
+        recorder.record(a);
+        Match b = world.leagueMatch(world.club(4), world.club(5));
+        b.setCompetitionId(abroad.getId());
+        EngineTestWorld.score(b, 2, 2);
+        recorder.record(b);
+
+        assertFalse(ResultsDigest.elsewhere(world.game, a));
+        assertTrue(ResultsDigest.elsewhere(world.game, b));
+        List<Message> digests = ofType(ResultsDigest.MSG_TYPE);
+        assertEquals(2, digests.size(), "own country's sheet, then the other countries' sheet");
+        assertTrue(digests.get(0).getPlainTextMessage().contains(world.club(2).getName()));
+        assertFalse(digests.get(0).getPlainTextMessage().contains(world.club(4).getName()));
+        assertTrue(digests.get(1).getPlainTextMessage().contains(world.club(4).getName()));
+    }
 }

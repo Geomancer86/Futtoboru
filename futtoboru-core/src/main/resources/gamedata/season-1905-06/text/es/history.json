@@ -6,6 +6,10 @@
         "El 1. FC Pforzheim se fundó el 5 de mayo de 1896. En 1906 ganó el campeonato del Sur de Alemania al vencer al Karlsruher FV y luego derrotó 4-2 al Colonia FC 99 y 4-0 al Union 92 Berlín para llegar a la final nacional.",
         "En Núremberg, el 27 de mayo de 1906, perdió 2-1 ante el VfB Leipzig; Gustav Stöhr marcó su gol. El club se disolvió el 30 de junio de 2010 y pasó a formar parte del 1. CfR Pforzheim."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "2010-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/1._FC_Pforzheim",
         "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship"
@@ -17,6 +21,10 @@
         "El Aberdeen Football Club se formó el 14 de abril de 1903 al fusionarse el viejo Aberdeen (fundado en 1881), el Victoria United y el Orion. El nuevo club se quedó con Pittodrie, que el viejo Aberdeen usó por primera vez en 1899, y lo alquiló hasta comprarlo en 1920.",
         "El primer partido allí fue el 15 de agosto de 1903, empate 1-1 con el Stenhousemuir ante unos 8.000 espectadores. Ganó la Aberdeenshire Cup, fue tercero en la Northern League y entró en la Segunda División de la Liga escocesa en 1904. Vestía de blanco la primera temporada y de rayas negras y doradas desde 1904-05."
       ],
+      "historyFrom": [
+        "1920-12-31",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Aberdeen_F.C."
       ]
@@ -26,6 +34,10 @@
       "history": [
         "El Airdrieonians nació en 1878 como Excelsior y adoptó su nombre en 1881. Se mudó a Broomfield Park en 1892 y entró en la Liga escocesa en 1894.",
         "Ganó la Segunda División en 1902-03. El club original desapareció el 1 de mayo de 2002."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "2002-12-31"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
@@ -37,17 +49,26 @@
         "El Brighton & Hove Albion se fundó el 24 de junio de 1901, primero como Brighton & Hove United y enseguida con su nombre actual, para ocupar el lugar en la Southern League del desaparecido Brighton & Hove Rangers. Jugó primero en el Hove County Ground y desde 1902 en el Goldstone Ground, que también usaba el Hove FC.",
         "Fue tercero en la Segunda División en 1901-02, ascendió tras ganar 5-3 en Watford en abril de 1903 y estuvo en Primera de 1903 a 1910. En 1909-10 ganó el título con 59 puntos, cinco más que el Swindon Town, y después venció al Aston Villa, campeón de la Football League, en el Charity Shield de 1910. No llegó a la Football League hasta 1920."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1920-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
         "https://en.wikipedia.org/wiki/Goldstone_Ground",
         "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League"
-      ]
+      ],
+      "hookFrom": "1910-12-31"
     },
     "clapton-orient": {
       "hook": "Jugadores de críquet de 1881 que se hicieron Clapton Orient y, en 1905, el único club de la Southern League en la Football League.",
       "history": [
         "El club nació en 1881 entre socios del Glyn Cricket Club, muchos antiguos alumnos del Homerton College. Fue Eagle Cricket Club en 1886 y Orient Football Club en 1888, se mudó en 1896 al Whittle's Athletic Ground (Millfields) y añadió Clapton al nombre en 1898.",
         "Tras una temporada en la Segunda División de la Southern League (1904-05, octavo), el Clapton Orient pidió ingresar en la Football League y fue elegido para la Segunda División con un solo voto cuando la liga pasó de 36 a 40 clubes en 1905."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
@@ -59,6 +80,10 @@
       "history": [
         "El Crystal Palace profesional se fundó el 10 de septiembre de 1905 en la Crystal Palace Company, con Edmund Goodman como primer secretario y entrenador y Sydney Bourne como presidente. Existía un club aficionado desde 1861, pero el nuevo equipo no tenía relación con él.",
         "Elegido para la Segunda División de la Southern League, la ganó en 1905-06 (19 victorias y 4 empates en 24 partidos) y subió con el Leyton. En 1909 eliminó al Wolverhampton Wanderers, vigente campeón de Copa, y fue el primer club ajeno a la liga en lograrlo. Entró en la Football League en 1920."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1920-12-31"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
@@ -72,6 +97,11 @@
         "Un club rival, el Olympic, apareció en 1887. En 1890 los dos se fusionaron como Kidderminster Football Club e ingresaron en la Midland League, y en la FA Cup de 1890-91 ganaron cuatro rondas de clasificación. Una eliminatoria de primera ronda en Darwen se perdió 3-1, la protesta fue aceptada y la repetición terminó 13-0.",
         "Con deudas de 369 libras, el club renunció a la liga y se liquidó en marzo de 1891."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01",
+        "1888-01-01"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
         "https://rsssf.org/tablese/engmidlandhist.html"
@@ -82,6 +112,10 @@
       "history": [
         "El Norwich City se formó en una reunión en el Criterion Cafe el 17 de junio de 1902 y jugó su primer partido el 6 de septiembre de 1902 contra el Harwich & Parkeston en Newmarket Road. Eran los Citizens, de azul claro y blanco; una entrevista al entrenador John Bowman en abril de 1905 vinculó por primera vez al club con los canarios, y las camisetas amarillas llegaron hacia 1907-08.",
         "Una comisión de la FA los consideró profesionales en 1905 y los expulsó del fútbol amateur, tras lo cual los eligieron para la Southern League. Una disputa por el alquiler de Newmarket Road, donde el récord fue de 10.366 espectadores contra el Sheffield Wednesday en 1908, los llevó a abrir en septiembre de 1908 The Nest, una cantera abandonada de Rosary Road."
+      ],
+      "historyFrom": [
+        "1908-06-30",
+        "1908-12-31"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Norwich_City_F.C.",
@@ -94,17 +128,26 @@
         "El Argyle FC nació en 1886 (primer partido el 16 de octubre de 1886, derrota 2-0 con el Caxton), se apagó en 1894 y volvió en 1897 dentro del Argyle Athletic Club. En 1901 el Athletic Club alquiló Home Park, un hoyo con pista de ceniza, y llegó el fútbol.",
         "En 1903 el club se hizo plenamente profesional como Plymouth Argyle, con Bob Jack de entrenador, y entró en la Southern League. Ganó su primer partido profesional 2-0 al West Ham United el 1 de septiembre de 1903 y el primero en casa 2-0 al Northampton Town el 5 de septiembre (4.438 espectadores). Fue subcampeón en 1907-08 con 49 puntos."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1908-06-30"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C.",
         "https://en.wikipedia.org/wiki/Home_Park",
         "https://en.wikipedia.org/wiki/1907%E2%80%9308_Southern_Football_League"
-      ]
+      ],
+      "hookFrom": "1908-06-30"
     },
     "port-glasgow-athletic": {
       "hook": "Un club de la ciudad naviera del Clyde que pasó de la Alliance a la Primera División escocesa.",
       "history": [
         "El Port Glasgow Athletic nació en 1878 como Broadfield y adoptó su nombre en 1881. Tras tres traslados se instaló en Clune Park en 1883, y estuvo en la Scottish Football Alliance en 1891-92 y de nuevo en 1893-94.",
         "Ganó la Segunda División en 1901-02 y pasó unos ocho años en Primera. Descendió en 1909-10, no pidió la reelección en 1911 y se disolvió en enero de 1912."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1912-12-31"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C."
@@ -115,6 +158,10 @@
       "history": [
         "El VfB Leipzig se formó el 13 de mayo de 1896 con la sección de fútbol del Allgemeiner Turnverein 1845 Leipzig y se remonta al SC Sportbrüder Leipzig de 1893. El 31 de mayo de 1903, en Altona, venció 7-2 al DFC Praga en la primera final del campeonato alemán.",
         "Volvió a ganar en 1906 (2-1 al 1. FC Pforzheim) y en 1913 (3-1 al Duisburger SV) y perdió las finales de 1911 y 1914, esta última por 3-2 en la prórroga ante el SpVgg Fürth. Entre sus figuras estaban Heinrich Riso, Karl Uhle, Camillo Ugi y el extremo izquierdo Adalbert Friedrich."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1914-12-31"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/VfB_Leipzig",

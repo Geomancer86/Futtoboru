@@ -109,7 +109,7 @@ public final class ClubLevers {
 
     private static CallUps.Fixture fixtureOf(SaveGame game, LocalDate day, Player p) {
         for (CallUps.Fixture f : CallUps.withAi(game, day, CallUps.current())) {
-            if (f.id() != null && f.id().equals(p.getCallUpMatch())) {
+            if (f.id() != null && p.isCalledFor(f.id())) {
                 return f;
             }
         }
@@ -161,7 +161,7 @@ public final class ClubLevers {
 
     private static void apply(Player p, String state) {
         if (GRANTED.equals(state)) {
-            p.setCallUp(null, null);
+            p.dropCallUp(p.getCallUpMatch());
             p.setCallUpActive(false);
         }
         p.setSpareAsk(state);

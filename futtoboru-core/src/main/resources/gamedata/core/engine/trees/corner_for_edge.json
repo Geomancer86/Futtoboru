@@ -1,0 +1,20 @@
+{
+  "id": "corner_for_edge",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-27 (TACTICS_MODERN.md 1): the corners routine `edge`: the near-post and far-post men run in late from the penalty spot to draw the markers, and the corner is lifted back to the best long shot waiting free at the edge of the box for a first-time shot; marked, it goes to the near post. Placeholder (D30).",
+  "when": {"restart": "CORNER_KICK", "side": "for", "routine": "edge"},
+  "taker": {"rating": "cornerKicks", "pool": ["FORWARD", "HALF"], "nearM": 150},
+  "positions": {"edge": [16.0, 6.0], "near-post": [5.5, 2.0], "far-post": [6.0, -3.0]},
+  "assign": {"edge": "best:longShots", "near-post": "best:heading", "far-post": "best:jumping"},
+  "runs": {"near-post": [12.0, -2.0], "far-post": [12.0, 3.0]},
+  "taker_tree": {"seq": [
+    {"act": "goToBall"},
+    {"wait": {"until": "restartReady", "maxS": 6.0}},
+    {"sel": [
+      {"seq": [{"cond": "mateFree:edge"}, {"act": "cornerTo:edge"}]},
+      {"act": "cornerTo:near-post"}
+    ]}
+  ]},
+  "others_tree": {"act": "attackRun"}
+}

@@ -88,13 +88,21 @@
               {
                 "kind": "zones",
                 "zones": 2,
-                "qualify": 2
+                "qualify": 2,
+                "members": [
+                  ["racing-club-avellaneda", "estudiantes-la-plata", "velez-sarsfield", "boca-juniors", "club-atletico-lanus", "quilmes-cricket-club", "club-atletico-huracan", "colon-santa-fe", "newells-old-boys", "argentinos-juniors", "club-atletico-atlanta"],
+                  ["platense", "club-atletico-independiente", "rosario-central", "san-lorenzo-de-almagro", "ferro-carril-oeste", "river-plate-buenos-aires", "gimnasia-y-esgrima-la-plata", "banfield-athletic-club", "club-atletico-union-santa-fe", "deportivo-espanol-buenos-aires", "chacarita-juniors"]
+                ]
               },
               {
-                "kind": "semi-finals"
+                "kind": "semi-finals",
+                "days": ["08-04", "08-03"],
+                "grounds": ["", "boca-juniors"]
               },
               {
-                "kind": "final"
+                "kind": "final",
+                "days": ["08-06"],
+                "grounds": ["san-lorenzo-de-almagro"]
               }
             ],
             "sources": [
@@ -109,13 +117,23 @@
               {
                 "kind": "zones",
                 "zones": 2,
-                "qualify": 2
+                "qualify": 2,
+                "members": [
+                  ["san-lorenzo-de-almagro", "estudiantes-la-plata", "club-atletico-lanus", "racing-club-avellaneda", "boca-juniors", "colon-santa-fe", "newells-old-boys", "banfield-athletic-club", "club-atletico-atlanta", "ferro-carril-oeste", "platense"],
+                  ["velez-sarsfield", "river-plate-buenos-aires", "rosario-central", "club-atletico-huracan", "club-atletico-independiente", "club-atletico-los-andes", "chacarita-juniors", "argentinos-juniors", "quilmes-cricket-club", "gimnasia-y-esgrima-la-plata", "club-atletico-tigre"]
+                ]
               },
               {
-                "kind": "semi-finals"
+                "kind": "semi-finals",
+                "days": ["07-31", "08-01"],
+                "grounds": ["racing-club-avellaneda", "racing-club-avellaneda"],
+                "tie": "extra-time+penalties"
               },
               {
-                "kind": "final"
+                "kind": "final",
+                "days": ["08-04"],
+                "grounds": ["river-plate-buenos-aires"],
+                "tie": "extra-time+penalties"
               }
             ],
             "sources": [
@@ -130,13 +148,23 @@
               {
                 "kind": "zones",
                 "zones": 2,
-                "qualify": 2
+                "qualify": 2,
+                "members": [
+                  ["boca-juniors", "chacarita-juniors", "velez-sarsfield", "club-atletico-independiente", "san-lorenzo-de-almagro", "club-atletico-lanus", "gimnasia-y-esgrima-la-plata", "rosario-central", "banfield-athletic-club", "colon-santa-fe", "club-atletico-atlanta"],
+                  ["racing-club-avellaneda", "river-plate-buenos-aires", "estudiantes-la-plata", "club-atletico-huracan", "platense", "quilmes-cricket-club", "newells-old-boys", "club-atletico-union-santa-fe", "argentinos-juniors", "club-deportivo-moron", "club-atletico-los-andes"]
+                ]
               },
               {
-                "kind": "semi-finals"
+                "kind": "semi-finals",
+                "days": ["07-03", "07-02"],
+                "grounds": ["racing-club-avellaneda", "boca-juniors"],
+                "tie": "extra-time"
               },
               {
-                "kind": "final"
+                "kind": "final",
+                "days": ["07-06"],
+                "grounds": ["racing-club-avellaneda"],
+                "tie": "extra-time"
               }
             ],
             "sources": [

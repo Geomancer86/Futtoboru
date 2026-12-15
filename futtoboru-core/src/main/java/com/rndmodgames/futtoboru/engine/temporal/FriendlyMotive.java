@@ -131,7 +131,8 @@ public final class FriendlyMotive {
         }
         for (Club c : candidates) {
             if (c == null || c == own || c.getId() == null
-                    || (own != null && c.getId().equals(own.getId()))) {
+                    || (own != null && c.getId().equals(own.getId()))
+                    || FriendlyReach.metRecently(own, c, day)) { // ARG68-16: not a club met a few days ago
                 continue;
             }
             double s = score(game, own, c, day, motive);

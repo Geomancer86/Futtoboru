@@ -654,7 +654,7 @@ public final class CandidateSources {
         String who = agent != null ? agent.name() : "";
         post(game, club, now, MSG_AGENT_NAMES, LanguageModLoader.format("recruit_agent_names_title", who,
                 GameFormat.mediumDate(now.toLocalDate())),
-                LanguageModLoader.format("recruit_agent_names_body", lines.toString().trim(), who), List.of());
+                LanguageModLoader.format("recruit_agent_names_body", lines.toString().strip(), who), List.of());
         return paid;
     }
 
@@ -720,7 +720,7 @@ public final class CandidateSources {
                     post(game, club, now, MSG_RELEASED,
                             LanguageModLoader.format("recruit_released_title", ContractCalendar.seasonName(season)),
                             LanguageModLoader.format("recruit_released_body", ContractCalendar.seasonName(season),
-                                    lines.toString().trim()),
+                                    lines.toString().strip()),
                             entries);
                 }
             } else {

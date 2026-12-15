@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * NAT-11b (D88): a generated finals field is decided by its qualifying: the qualifiers, the hosts and the holders play
  * the finals, the draw is made on its dated day from the career's seed, and a save mid-qualifiers continues.
  */
+@Tag("long") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class TournamentDrawTests extends BaseTest {
 
     private static final String QUALIFYING = "world-cup-1970-qualifying";
@@ -92,10 +94,11 @@ class TournamentDrawTests extends BaseTest {
         // NAT-11c: the printed zones: 8 European winners (+ England), 3 South American, one each from the others
         assertEquals(7, winners.stream().filter(w -> q.tables().keySet().stream()
                 .anyMatch(k -> k.startsWith("uefa-") && q.tables().get(k).get(0).country().equals(w))).count());
-        assertTrue(in.containsAll(List.of("mexico", "england", "bulgaria", "brazil", "el-salvador", "morocco", "israel")),
+        assertTrue(in.containsAll(List.of("mexico", "england", "bulgaria", "el-salvador", "morocco", "israel")),
                 "hosts, holders and the sides alone in their printed group or zone");
-        assertTrue(q.tables().keySet().stream().filter(k -> k.startsWith("conmebol-")).count() == 2,
-                "two played South American groups; the third is Brazil's alone");
+        assertTrue(q.tables().keySet().stream().filter(k -> k.startsWith("conmebol-")).count() == 3,
+                "three played South American groups (NAT-FMT-COPA: Paraguay, Colombia and Venezuela are modelled, "
+                        + "so Brazil's group is played)");
     }
 
     @Test

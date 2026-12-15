@@ -227,16 +227,27 @@ class CommitteeReactionTests extends JobGameTestBase {
 
     @Test
     void anAiClubCountersForItsApproachedSecretaryByTheSameRule() {
-        Club derby = aiClub("derby-county");
-        derby.getCommittee().setConfidence(75);
         com.rndmodgames.futtoboru.data.Person man = new com.rndmodgames.futtoboru.data.Person();
         man.setReputation(80);
-        // FIX-RED460: the club starts its first day within the means its votes read (stature seeded, wages refitted)
+        // FIX-RED460: a club starts its first day within the means its votes read (stature seeded, wages refitted).
+        // CAL-GATE88: with the 1888-89 crowds at their sourced size a club over its means is cut to them exactly (Derby,
+        // 3,000 a match, has no room for a rise), so the rule is shown on the founder with the most room in its means
         java.time.LocalDate today = game.getGameDate().toLocalDate();
-        java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, derby,
-                com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(today), today);
-        java.math.BigDecimal bill = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(derby, false);
-        assertTrue(bill.compareTo(means) <= 0, "Derby's first-day bill " + bill + " within its means " + means);
+        int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(today);
+        Club derby = null;
+        BigDecimal room = BigDecimal.ZERO;
+        for (String id : List.of("aston-villa", "wolverhampton-wanderers", "blackburn-rovers", "bolton-wanderers",
+                "west-bromwich-albion", "accrington", "everton", "burnley", "derby-county", "notts-county", "stoke")) {
+            Club c = aiClub(id);
+            BigDecimal r = com.rndmodgames.futtoboru.engine.contracts.StartingTerms.engagingMeans(game, c, season, today)
+                    .subtract(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(c, false));
+            if (r.compareTo(room) > 0) {
+                room = r;
+                derby = c;
+            }
+        }
+        assertTrue(derby != null && room.compareTo(new BigDecimal("2")) > 0, "a founder has room in its means: " + room);
+        derby.getCommittee().setConfidence(75);
         assertTrue(CommitteeReaction.aiCounters(game, derby, man, SMALL), "trusted: it matches and he stays");
         derby.getCommittee().setConfidence(45);
         assertFalse(CommitteeReaction.aiCounters(game, derby, man, SMALL), "a grumbling committee does not");

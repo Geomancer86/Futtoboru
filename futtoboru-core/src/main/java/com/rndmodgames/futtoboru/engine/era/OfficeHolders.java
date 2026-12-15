@@ -173,6 +173,22 @@ public final class OfficeHolders {
         return h;
     }
 
+    /**
+     * ASM-23: a generated man takes the office on {@code today} for a full term, whoever sat in it (a board removed by
+     * the world body's committee). Returns him, or null when the office has no term to give.
+     */
+    static Holder replace(SaveGame game, LivingHistoryData data, Body body, Office office, LocalDate today,
+            RandomSource rng) {
+        Term term = office.termOn(today);
+        if (game == null || term == null || term.years() <= 0 || office.seats() > 1) {
+            return null;
+        }
+        Holder h = crown(game, data, body, generated(data, body, office, today, 9, rng), today,
+                today.plusYears(term.years()));
+        game.getOfficeHolders().put(key(body, office), h.encode());
+        return h;
+    }
+
     /** The start of the term of {@code term} that holds on {@code day} (terms repeat every {@code years} from the row's start). */
     static LocalDate termStart(Term term, LocalDate day) {
         LocalDate start = term.from();
@@ -236,7 +252,7 @@ public final class OfficeHolders {
         Person p = new Person();
         p.setName(first);
         p.setLastname(last);
-        p.setBirthDate(LocalDate.of(birthYear, 7, 1).atStartOfDay());
+        p.setBirthDate(LocalDate.of(birthYear, 7, 1).atStartOfDay()); // SEASON-WINDOW-OK: a birth date, not a season
         p.setCountry(country);
         game.assignId(p);
         game.getAllPersons().add(p);
@@ -434,7 +450,7 @@ public final class OfficeHolders {
         return tally;
     }
 
-    private static Message newsLine(Body body, Office office, LocalDate day, String winner, String old, boolean kept,
+    static Message newsLine(Body body, Office office, LocalDate day, String winner, String old, boolean kept,
             int years) {
         String post = word("gbh_office_", office.id());
         Message m = new Message();
@@ -442,14 +458,20 @@ public final class OfficeHolders {
         m.setMessageType(MSG_ELECTION);
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("asm_election_title", body.name(), post));
-        m.setPlainTextMessage(kept ? LanguageModLoader.format("asm_election_kept", winner, post, body.name(), years, old)
-                : LanguageModLoader.format("asm_election_new", winner, post, body.name(), years, old));
+        m.setTitle(LanguageModLoader.format("asm_election_title", Bodies.nameOf(body, day), post));
+        String key = (kept ? "asm_election_kept" : "asm_election_new") + (years == 1 ? "_one" : "");
+        m.setPlainTextMessage(LanguageModLoader.format(key, winner, post, Bodies.nameOf(body, day), years, old));
         m.setMessageTime(day.atStartOfDay());
         m.setActionData(body.id() + "|" + day);
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
+    }
+
+    /** FIX-POL88 (POL88-05): the word of a need dimension as the era words it (a dated {@code needword} row), else the default */
+    public static String needWord(String dim, java.time.LocalDate day) {
+        String key = Blocs.needWordKey(dim, day);
+        return key != null && !LanguageModLoader.getValue(key).equals(key) ? LanguageModLoader.getValue(key) : word("asm_need_", dim);
     }
 
     /** the bundle word for {@code prefix + id}, else the id (data the bundle does not know yet) */

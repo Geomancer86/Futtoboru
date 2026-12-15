@@ -119,8 +119,8 @@ public class WorldCupScreenTable extends VisTable {
             return; // only round-robins in the data: their tables are the page
         }
         WorldCupView view = WorldCupView.of(cup, today);
-        content.add(prose(view.started() ? LanguageModLoader.format("wc_intro_on", view.opens().toString())
-                : LanguageModLoader.format("wc_intro_before", view.opens().toString()), "text.secondary")).padLeft(pad)
+        content.add(prose(view.started() ? LanguageModLoader.format("wc_intro_on", com.rndmodgames.localization.GameFormat.mediumDate(view.opens()))
+                : LanguageModLoader.format("wc_intro_before", com.rndmodgames.localization.GameFormat.mediumDate(view.opens())), "text.secondary")).padLeft(pad)
                 .row();
         if (view.winner() != null) {
             VisLabel champions = prose(LanguageModLoader.format("wc_champions", CallUps.countryName(view.winner()),
@@ -213,6 +213,9 @@ public class WorldCupScreenTable extends VisTable {
     /** "Your men": the called-up men of the player's club as links, their side, played or not */
     private void yourMen(SaveGame save, WorldCupView view, float pad) {
         Club club = save.getCurrentClub();
+        if (club == null) {
+            return; // REV-NAT66: a desk-only manager has no club men; his squad is named at the national desk
+        }
         VisTable card = NationalUx.card(MEN_NAME, LanguageModLoader.getValue("wc_men"));
         int count = 0;
         if (club != null && club.getPlayers() != null) {
@@ -279,26 +282,32 @@ public class WorldCupScreenTable extends VisTable {
                 }
             }
             int size = table.size();
-            int stars = size < 2 ? 3 : 5 - Math.round((pos - 1) * 4f / (size - 1));
+            int stars = size < 2 || mine.played() == 0 ? 3 : 5 - Math.round((pos - 1) * 4f / (size - 1));
             String word = LanguageModLoader.getValue(FORM_KEYS[stars - 1]);
-            NationalUx.line(card, LanguageModLoader.format("uxp30_wc_stand", side, pos, size, group.name(), mine.points(),
-                    mine.played()) + " " + PerceptionStars.withText(word, PerceptionStars.whole(stars)), "text.primary");
+            // NAT66B-01: before a ball is kicked every side is level: no "3 of 4 with 0 points from 0 played"
+            NationalUx.line(card, (mine.played() == 0 ? LanguageModLoader.format("nat66b_wc_unplayed", side, group.name())
+                    : LanguageModLoader.format("uxp30_wc_stand", side, pos, size, group.name(), mine.points(), mine.played())
+                            + " " + PerceptionStars.withText(word, PerceptionStars.whole(stars))), "text.primary");
             int advance = advancing(view);
             boolean done = table.stream().allMatch(r -> r.played() >= size - 1);
             boolean knockout = view.stages().stream().anyMatch(st -> st.lines().stream().anyMatch(l -> l.home() != null));
             if (advance > 0 && done && knockout) {
                 boolean through = view.stages().stream().anyMatch(st -> st.lines().stream().anyMatch(l -> in(l, country)));
-                NationalUx.line(card, LanguageModLoader.format(through ? "uxp30_wc_through" : "uxp30_wc_out", side),
-                        through ? "state.winner" : "text.secondary");
+                // REV-NAT66: through the groups but beaten in a knockout round: say it went out
+                boolean beaten = through && nextTie(view, country) == null && view.stages().stream()
+                        .flatMap(st -> st.lines().stream()).filter(l -> in(l, country) && l.played())
+                        .reduce((a, b) -> b).map(l -> l.winner() != null && !country.equals(l.winner())).orElse(false);
+                NationalUx.line(card, LanguageModLoader.format(through && !beaten ? "uxp30_wc_through" : "uxp30_wc_out", side),
+                        through && !beaten ? "state.winner" : "text.secondary");
             } else if (advance > 0) {
                 NationalUx.line(card, LanguageModLoader.format("uxp30_wc_need", advance, size - 1 - mine.played(),
-                        LanguageModLoader.getValue(pos <= advance ? "uxp30_wc_need_in" : "uxp30_wc_need_out")),
+                        LanguageModLoader.getValue(pos <= advance || mine.played() == 0 ? "uxp30_wc_need_in" : "uxp30_wc_need_out")),
                         "text.secondary");
             }
             WorldCupView.Line next = nextTie(view, country);
             if (next != null) {
                 String other = country.equals(next.home()) ? next.away() : next.home();
-                VisLabel when = NationalUx.piece(LanguageModLoader.format("uxp30_wc_next", next.date().toString()),
+                VisLabel when = NationalUx.piece(LanguageModLoader.format("uxp30_wc_next", com.rndmodgames.localization.GameFormat.mediumDate(next.date())),
                         "text.primary");
                 when.setName(NEXT_NAME);
                 NationalUx.row(card, when, other == null
@@ -307,6 +316,9 @@ public class WorldCupScreenTable extends VisTable {
                         NationalUx.piece(next.venue() == null ? "" : next.venue(), "text.secondary"));
             }
             why = LanguageModLoader.getValue(post ? "uxp30_wc_why_post" : "uxp30_wc_why_nopost");
+            if (next == null) {
+                why = ""; // REV-NAT66: no tie to name a squad for
+            }
         }
         VisLabel whyLabel = NationalUx.prose(why, "text.secondary");
         whyLabel.setName(WHY_NAME);
@@ -381,7 +393,7 @@ public class WorldCupScreenTable extends VisTable {
             middle = NationalUx.piece(LanguageModLoader.getValue("uxp30_wc_v"), color);
             tail = l.venue() == null ? "" : l.venue();
         }
-        NationalUx.row(out, NationalUx.piece(l.date().toString() + ":", color), home, middle, away,
+        NationalUx.row(out, NationalUx.piece(com.rndmodgames.localization.GameFormat.mediumDate(l.date()) + ":", color), home, middle, away,
                 NationalUx.piece(tail, "text.secondary"));
         out.setName(LINE_NAME + l.id());
         return out;

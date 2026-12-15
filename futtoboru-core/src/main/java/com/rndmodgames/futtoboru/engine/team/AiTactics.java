@@ -225,16 +225,31 @@ public final class AiTactics {
         LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
                 : game != null ? game.getGameDate() : null;
         Club opponent = null;
-        if (game != null && match != null && club.getId() != null) {
-            Long other = club.getId().equals(match.getHomeClubId()) ? match.getAwayClubId() : match.getHomeClubId();
-            opponent = other != null ? game.getClubById(other) : null;
+        Boolean home = null;
+        if (match != null && club.getId() != null) {
+            boolean atHome = club.getId().equals(match.getHomeClubId());
+            // TAC66AI-02: the venue (a neutral ground counts as neither)
+            home = match.getVenue() != null ? null : atHome;
+            if (game != null) {
+                Long other = atHome ? match.getAwayClubId() : match.getHomeClubId();
+                opponent = other != null ? game.getClubById(other) : null;
+            }
         }
-        return choose(game, club, opponent, when, fit, form, rng);
+        return choose(game, club, opponent, home, when, fit, form, rng);
     }
 
     /** As {@link #choose(SaveGame, Match, Club, List, Map, RandomSource)} with the opponent and date given. */
     public static Choice choose(SaveGame game, Club club, Club opponent, LocalDateTime when, List<Player> fit,
             Map<Long, Double> form, RandomSource rng) {
+        return choose(game, club, opponent, null, when, fit, form, rng);
+    }
+
+    /**
+     * As {@link #choose(SaveGame, Club, Club, LocalDateTime, List, Map, RandomSource)} with the venue: {@code home}
+     * true at home, false away, null unknown or neutral (TAC66AI-02).
+     */
+    public static Choice choose(SaveGame game, Club club, Club opponent, Boolean home, LocalDateTime when,
+            List<Player> fit, Map<Long, Double> form, RandomSource rng) {
         Tactic identity = identity(club);
         if (identity == null) {
             return null;
@@ -245,6 +260,13 @@ public final class AiTactics {
         String newPassing = adaptation(game, club, base, when, fit, squad, season);
         if (newPassing != null) {
             base.setStep(Tactic.PASSING, newPassing);
+        }
+        // CAL-DRIFT (D31): the 1880s dribbling game (backers-up, chasers, little passing) is no AI club's game on the
+        // modern sheet; an identity that carries it (bestStyle's pick for a squad of dribblers, older saves) plays the
+        // default passing game there (1965 ECS sides on it scored ~0.6 goals a game fewer)
+        if (Tactic.DRIBBLING_STEP.equals(base.getStep(Tactic.PASSING))
+                && com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, countryOf(club))) {
+            base.setStep(Tactic.PASSING, null);
         }
         // the shape for the men available
         boolean shortSide = fit.size() < TeamShape.SLOTS;
@@ -267,6 +289,8 @@ public final class AiTactics {
         // FIX-SCOT88 (D31): when every shape of the day is losing (one era shape, a 1889 side that loses) none is
         // dropped, else no shape was picked and the side took the field with no men
         List<TeamShape> offered = new ArrayList<>();
+        Map<TeamShape, TeamSheet> sheets = new java.util.EnumMap<>(TeamShape.class);
+        Map<TeamShape, Double> strengths = new java.util.EnumMap<>(TeamShape.class);
         List<TeamShape> notLosing = new ArrayList<>();
         for (TeamShape shape : TeamShape.values()) {
             if (!(keepBase && shape == base.getShape()) && !reshapeCandidate(shape, season, country)) {
@@ -280,6 +304,8 @@ public final class AiTactics {
         for (TeamShape shape : notLosing.isEmpty() ? offered : notLosing) {
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
             double overall = TeamStrength.of(sheet, squad).overall();
+            sheets.put(shape, sheet);
+            strengths.put(shape, overall);
             if (keepBase && shape == base.getShape()) {
                 overall *= 1 + margin;
             }
@@ -287,6 +313,15 @@ public final class AiTactics {
                 best = sheet;
                 bestShape = shape;
                 bestOverall = overall;
+            }
+        }
+        // TAC66AI-02: the situational reshape by the opponent, the venue and the form (modern sheet only)
+        if (best != null && !shortSide) {
+            TeamShape situational = situationalShape(game, club, opponent, home, when, bestShape, strengths, season,
+                    country, AiModern.traitOf(club, modernIdentity), rng);
+            if (situational != bestShape) {
+                bestShape = situational;
+                best = sheets.get(situational);
             }
         }
         Tactic played = base.copy();
@@ -299,7 +334,7 @@ public final class AiTactics {
         }
         // a counter to the opponent's usual way, when the side has the sense for it
         String counter = null;
-        Tactic usual = usualTactic(game, opponent);
+        Tactic usual = usualTactic(game, club, opponent, when);
         if (usual != null && best != null) {
             if (senseAllows(best, squad, rng)) {
                 counter = counter(played, usual, season, TacticCatalogue.loadDefault());
@@ -308,12 +343,136 @@ public final class AiTactics {
         if (best == null) {
             best = new TeamSheet(club.getId(), bestShape, played.legacyStyle());
         }
-        AiModern.roles(played, best, squad, season, country, modernIdentity); // TAC66-16: a role only where a man's skills fit
+        AiModern.roles(club, played, best, squad, season, country, modernIdentity); // TAC66-16: a role only where a man's skills fit
+        AiModern.setPieces(club, played, best, squad, season, country, modernIdentity); // TAC66-27: planned corners and the corner set-up
         best.applyTactic(played);
         best.setClubId(club.getId());
         AiModern.marker(game, club, opponent, modernIdentity, best, squad, season, country); // TAC66-16
         AiModern.book(club, played, best, season, country, modernIdentity); // TAC66-17: the captain's book, chasing and holding steps
         return new Choice(best, played.getId(), newPassing, counter);
+    }
+
+    // ------------------------------------------------------------------------------------ situational reshape
+
+    /**
+     * TAC66AI-02: the shape an AI side plays for this match's situation, from the shapes on offer ({@code strengths},
+     * each shape's eleven): on the modern sheet only, a side whose caution ({@link #caution}) passes the data's
+     * threshold moves one shape more defensive (fewer forwards, more backs: a cautious manager away at a stronger side
+     * drops a forward, or plays a sweeper where the era offers one), one below minus it one more attacking, with a
+     * seeded chance ({@code fork("tactic:reshape")}; no source: only a sure case); never into a shape whose eleven is
+     * more than {@code maxCost} weaker. @return {@code current} when nothing moves it
+     */
+    static TeamShape situationalShape(SaveGame game, Club club, Club opponent, Boolean home, LocalDateTime when,
+            TeamShape current, Map<TeamShape, Double> strengths, int season, String country, String trait,
+            RandomSource rng) {
+        AiLeanings.Reshape r = AiLeanings.loadDefault().reshape();
+        Double ours = strengths.get(current);
+        if (r == null || ours == null || ours <= 0 || strengths.size() < 2
+                || !com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            return current;
+        }
+        double c = caution(r, ours, opponentStrength(game, club, opponent, when), home, formShare(club, when), trait);
+        double over = Math.abs(c) - r.threshold();
+        if (over <= 0) {
+            return current;
+        }
+        double p = Math.min(1, over / r.span());
+        boolean go = rng == null ? p >= 0.5 : rng.fork("tactic:reshape").nextDouble() < p;
+        if (!go) {
+            return current;
+        }
+        int now = defensiveness(current);
+        double floor = maxOf(strengths) * (1 - r.maxCost());
+        TeamShape target = current;
+        int bestGap = Integer.MAX_VALUE;
+        double bestStrength = -1;
+        for (Map.Entry<TeamShape, Double> e : strengths.entrySet()) {
+            int d = defensiveness(e.getKey());
+            int gap = c > 0 ? d - now : now - d;
+            if (gap <= 0 || e.getValue() < floor - 1e-9) {
+                continue;
+            }
+            if (gap < bestGap || gap == bestGap && e.getValue() > bestStrength + 1e-9) {
+                bestGap = gap;
+                bestStrength = e.getValue();
+                target = e.getKey();
+            }
+        }
+        return target;
+    }
+
+    /**
+     * TAC66AI-02: an AI side's caution for a match (above 0 careful, below 0 bold): the opponent's eleven over ours,
+     * the venue (null: neither), the side's recent points share (null: no run yet) and the manager trait's bias.
+     */
+    static double caution(AiLeanings.Reshape r, double ours, double theirs, Boolean home, Double formShare,
+            String trait) {
+        double c = theirs > 0 && ours > 0 ? r.strength() * (theirs / ours - 1) / r.strengthScale() : 0;
+        if (home != null) {
+            c += home ? -r.away() : r.away();
+        }
+        if (formShare != null) {
+            c += r.form() * (0.5 - formShare) * 2;
+        }
+        return c + r.bias(trait);
+    }
+
+    /** Backs (the sweeper among them) less forwards: how defensive a shape is (4-2-4: 0, 4-4-2: 2, 1-4-3-2: 3). */
+    static int defensiveness(TeamShape shape) {
+        int d = 0;
+        for (int slot = 1; slot < TeamShape.SLOTS; slot++) {
+            com.rndmodgames.futtoboru.data.Position.Line line = shape.slot(slot).getLine();
+            d += line == com.rndmodgames.futtoboru.data.Position.Line.BACK ? 1
+                    : line == com.rndmodgames.futtoboru.data.Position.Line.FORWARD ? -1 : 0;
+        }
+        return d;
+    }
+
+    /** The opponent's eleven as it usually lines up (its identity's shape, else the era's usual), 0 when unknown, as
+     * {@code club} reads it (AI-DOUBT: through the player's doubt; exact for its own club). */
+    static double opponentStrength(SaveGame game, Club club, Club opponent, LocalDateTime when) {
+        if (opponent == null) {
+            return 0;
+        }
+        List<Player> fit = RivalView.available(game, club, opponent, when); // AI-DOUBT-B: what is public
+        if (fit.isEmpty()) {
+            return 0;
+        }
+        Tactic t = identity(opponent);
+        int season = when != null ? TacticContext.seasonOf(when) : 1888;
+        TeamShape shape = t != null && t.getShape() != null ? t.getShape()
+                : com.rndmodgames.futtoboru.engine.tactics.TacticEra.usualShape(season, countryOf(opponent));
+        com.rndmodgames.futtoboru.data.ClubStyle style = t != null ? t.legacyStyle()
+                : com.rndmodgames.futtoboru.data.ClubStyle.COMBINATION;
+        TeamSheet sheet = TeamSelector.pick(opponent.getId(), shape, style, fit, null);
+        // AI-DOUBT (D31): a rival's eleven is read through the doubt the player's screens give, not at its true value
+        return com.rndmodgames.futtoboru.engine.recruitment.RivalDoubt.strength(game, club, opponent, "eleven",
+                TeamStrength.of(sheet, byId(fit)).overall());
+    }
+
+    /** The side's points share (a win 1, a draw a half) of its last {@link #RUN} League and cup matches; null: fewer than 3. */
+    static Double formShare(Club club, LocalDateTime when) {
+        List<Match> played = competitive(club, when);
+        if (played.size() < 3) {
+            return null;
+        }
+        List<Match> last = played.subList(Math.max(0, played.size() - RUN), played.size());
+        double pts = 0;
+        for (Match m : last) {
+            boolean home = club.getId().equals(m.getHomeClubId());
+            int us = home ? m.getHomeGoals() : m.getAwayGoals();
+            int them = home ? m.getAwayGoals() : m.getHomeGoals();
+            pts += us > them ? 1 : us == them ? 0.5 : 0;
+        }
+        return pts / last.size();
+    }
+
+    private static double maxOf(Map<TeamShape, Double> strengths) {
+        double m = 0;
+        for (double v : strengths.values()) {
+            m = Math.max(m, v);
+        }
+        return m;
     }
 
     /**
@@ -346,7 +505,60 @@ public final class AiTactics {
     // ---------------------------------------------------------------------------------------------- counters
 
     /**
-     * The opponent's usual tactic: the one its ledger shows most played this season (at least
+     * The opponent's usual tactic as {@code club} can know it (AI-DOUBT-B, D31): once a man of the club has watched the
+     * opponent (the player's own trip, {@link RivalView#scouted}) the exact one, as {@link #usualTactic(SaveGame, Club)};
+     * else only what the papers print of past matches (the shape and passing game of the system its ledger shows most
+     * played this season, at least {@link TacticLedger#MIN_JUDGED} matches), else the opponent's identity shape, else
+     * the era's usual shape. Never the steps and notes of a tactic in force.
+     */
+    static Tactic usualTactic(SaveGame game, Club club, Club opponent, LocalDateTime when) {
+        if (opponent == null) {
+            return null;
+        }
+        if (club == null || RivalView.scouted(game, club, opponent, when)
+                || club.getId() != null && club.getId().equals(opponent.getId())) {
+            return usualTactic(game, opponent);
+        }
+        if (game != null) {
+            Tactic top = ledgerSystem(game, opponent);
+            if (top != null) {
+                return top;
+            }
+        }
+        Tactic id = identity(opponent);
+        if (id != null && id.getShape() != null) {
+            Tactic t = new Tactic("usual", null, id.getShape(), null);
+            if (id.getStep(Tactic.PASSING) != null) {
+                t.setStep(Tactic.PASSING, id.getStep(Tactic.PASSING));
+            }
+            return t;
+        }
+        int season = when != null ? TacticContext.seasonOf(when)
+                : game != null && game.getGameDate() != null ? TacticContext.seasonOf(game.getGameDate()) : 1888;
+        return new Tactic("usual", null, com.rndmodgames.futtoboru.engine.tactics.TacticEra.usualShape(season,
+                countryOf(opponent)), null);
+    }
+
+    /** the shape and passing game of the opponent's most played system this season (public past matches), or null */
+    private static Tactic ledgerSystem(SaveGame game, Club opponent) {
+        List<TacticLedger.Row> rows = TacticLedger.rows(game, opponent);
+        TacticLedger.Row top = null;
+        int season = rows.isEmpty() ? 0 : rows.get(0).season();
+        for (TacticLedger.Row r : rows) {
+            if (r.season() == season && (top == null || r.matches() > top.matches())) {
+                top = r;
+            }
+        }
+        if (top == null || top.matches() < TacticLedger.MIN_JUDGED) {
+            return null;
+        }
+        Tactic t = new Tactic("usual", null, TeamShape.fromLabel(top.shape()), null);
+        t.setStep(Tactic.PASSING, top.passing());
+        return t;
+    }
+
+    /**
+     * The opponent's usual tactic, exact: the one its ledger shows most played this season (at least
      * {@link TacticLedger#MIN_JUDGED} matches), else its tactic in force; null when nothing is known.
      */
     static Tactic usualTactic(SaveGame game, Club opponent) {
@@ -488,7 +700,8 @@ public final class AiTactics {
         String best = null;
         double bestFit = -1;
         for (TacticCatalogue.Step step : passing.steps()) {
-            if (step.id().equals(current) || !step.allowedIn(season)) {
+            if (step.id().equals(current) || !step.allowedIn(season) || Tactic.DRIBBLING_STEP.equals(step.id())
+                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, countryOf(club))) {
                 continue;
             }
             double f = passingFit(step.id(), eleven, squad);

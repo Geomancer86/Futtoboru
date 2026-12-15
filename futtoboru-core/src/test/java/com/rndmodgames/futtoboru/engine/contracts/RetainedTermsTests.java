@@ -45,6 +45,7 @@ public class RetainedTermsTests extends BaseTest {
         world = new EngineTestWorld(application, 4);
         contracts = world.engine.getContractManager();
         mine = world.club(0);
+        mine.getStadium().setCapacity(40000); // ARG68-09: these tests read terms inside the band, not a small club's means
         FollowAdviceTests.squad(world, mine, 12);
         Person owner = new Person();
         owner.setId(world.game.getIdAllocator().nextId());
@@ -60,7 +61,7 @@ public class RetainedTermsTests extends BaseTest {
     }
 
     private BigDecimal asking(Player p) {
-        return ContractTerms.askingWage(p, contracts.bandOf(mine, 1889), APRIL.toLocalDate());
+        return contracts.askingFor(mine, p); // the ask the draft reads: means band + askNear (ENG65MB/MC/C)
     }
 
     @Test

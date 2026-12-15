@@ -93,13 +93,13 @@ class FixArgrev01Tests extends BaseTest {
     void refereesOfThe1960sAreNotTheBritishCommunityOfThe1890s() {
         OfficialsPool ar = OfficialsPool.forCountry("argentina");
         for (Official o : ar.onYear(1965).referees()) {
-            assertTrue(o.id().contains("1960"), o.id());
+            assertTrue(o.id().contains("1960") || o.id().contains("-1965"), o.id());
         }
         for (Official o : ar.onYear(1965).umpires()) {
-            assertTrue(o.id().contains("1960"), o.id());
+            assertTrue(o.id().contains("1960") || o.id().contains("-1965"), o.id());
         }
         for (Official o : ar.onYear(1895).referees()) {
-            assertFalse(o.id().contains("1960"), o.id());
+            assertFalse(o.id().contains("1960") || o.id().contains("-1965"), o.id());
         }
         assertTrue(ar.onYear(1965).referees().size() >= 5);
     }

@@ -37,7 +37,16 @@
         "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Bristol City v Preston North End. Quote: \"43,335 (Bristol City F.C. vs Preston North End F.C., 16 February 1935)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 45400,
+        "landValue": 18500,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "ayresome-park",
@@ -71,7 +80,16 @@
         "https://en.wikipedia.org/wiki/Ayresome_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Middlesbrough v Newcastle United. Quote: \"The highest attendance at the ground (53,802) was set on 27 December 1949\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 19500,
+        "landValue": 8000,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "barrow-ground",
@@ -139,7 +157,16 @@
         "https://en.wikipedia.org/wiki/Brockville_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Falkirk v Celtic. Quote: \"The record attendance at Brockville Park was 23,100 on 21 February 1953 in a match against\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 33000,
+        "landValue": 13500,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "broomfield-park",
@@ -201,6 +228,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 7600,
+        "landValue": 3100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
     ]
   },
   {
@@ -225,6 +261,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 42200,
+        "landValue": 17200,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },
@@ -307,7 +352,16 @@
         "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Aberdeen v Heart of Midlothian, Scottish Cup. Quote: \"13 March 1954, \"when 45,061 spectators turned up for a Scottish Cup match against Hearts.\"\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 26000,
+        "landValue": 10600,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "plymouth-argyle-ground",
@@ -376,7 +430,16 @@
         "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Chelsea v Arsenal, First Division. Quote: \"The stadium's highest official attendance is 82,905, for a league match between Chelsea and Arsenal on 12 October 1935.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 37300,
+        "landValue": 15200,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
+      }
+    ]
   },
   {
     "id": "staple-hill-ground",
@@ -426,6 +489,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "confidence": "placeholder",
+        "value": 7600,
+        "landValue": 3100,
+        "notes": "ENG65C-01b-B (D30): value placeholder, 1.08 pounds a seat of the 1965 capacity (median of the 6 grounds whose 1888 value is carried to 1965 money: anfield, deepdale, ewood-park, racecourse-ground-wrexham, turf-moor, victoria-ground), land 41% of it; no sourced figure for this ground."
       }
     ]
   },

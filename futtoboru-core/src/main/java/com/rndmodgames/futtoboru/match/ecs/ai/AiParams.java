@@ -184,6 +184,21 @@ public final class AiParams {
      * replace the curve with sourced tactics.
      */
     public double coverTightenPerSeasonM = 0.27, coverBehindMinM = 4.0;
+    /**
+     * FIX-FOULS65 (MATCHREV-02, placeholder D30): above 0 the cover man holds his point while a team-mate is nearer the
+     * dribbler (the first defender still on him) instead of lunging or charging as a second man; 0 (the engine's
+     * default, 1888-1945) keeps the B-08 cover man who goes in whenever the carrier comes within reach. The post-war
+     * cover point ({@link #coverBehindMinM} 2.8 m, era/scoring.json) put him within reach of every carrier the first
+     * defender held up: trips and charges from behind doubled (fouls ~25 to ~50 a match). Set by era/scoring.json.
+     */
+    public double coverHoldsBehindMate = 0;
+    /**
+     * FIX-CAL88 (placeholder D30): above 0 a closing-down side's extra chasers hold their places while the ball is in
+     * its own third ({@code AiContext#closingHeldBack}, CAL-TAC66, the 1965 cost of closing:goToMan); 0 (the engine's
+     * default, 1888-1945) lets them go in anywhere. CAL-TAC66 played it in every era and took 1888-89 from 4.44 to 4.93
+     * goals a game (the 1880s sides' closing down was their defence in front of goal). Set by era/scoring.json.
+     */
+    public double closingHoldsBack = 0;
 
     /** CAL-E: {@link #coverBehindM} in the season starting {@code seasonStartYear}. */
     public double coverBehindM(int seasonStartYear) {

@@ -60,6 +60,9 @@ class PreviewBenchLayoutTest extends SaveScreenHarness {
             }
             Vector2 low = mine.localToStageCoordinates(new Vector2(0, 0));
             assertTrue(low.x >= 0 && low.x + mine.getWidth() <= stage().getWidth() + EPS, "inside the window");
+            // GP-04: the trainer's advice sits under our own bench only
+            assertEquals(1, named(com.rndmodgames.futtoboru.tables.squad.BenchAdviceLine.TABLE_NAME).size(),
+                    "the trainer's bench advice, ours only");
             assertFits("preview with a bench");
             noErrors("preview with a bench");
         } finally {

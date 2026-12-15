@@ -232,6 +232,13 @@ public class MatchSimulator {
                             : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.decode(match.getOrders()));
         }
 
+        /** CUP65-04: the record's scorers are the ninety minutes' own, then any extra time's (appended after). */
+        private boolean startsWith(java.util.List<Long> record, java.util.List<Long> played) {
+            return com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.played(match)
+                    ? record.size() >= played.size() && record.subList(0, played.size()).equals(played)
+                    : played.equals(record);
+        }
+
         /** True when the rebuild plays to the saved score, scorers and events (same engine, same data). */
         public boolean matchesRecord() {
             if (!com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION.equals(match.getEngineVersion())) {
@@ -248,8 +255,8 @@ public class MatchSimulator {
                     : match.getHomeGoals() != null && match.getAwayGoals() != null
                             && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals();
             return scoreMatches
-                    && o.homeScorerIds().equals(match.getHomeScorerIds())
-                    && o.awayScorerIds().equals(match.getAwayScorerIds())
+                    && startsWith(match.getHomeScorerIds(), o.homeScorerIds())
+                    && startsWith(match.getAwayScorerIds(), o.awayScorerIds())
                     && java.util.Objects.equals(o.eventLog(), match.getEventLog());
         }
     }
@@ -337,7 +344,8 @@ public class MatchSimulator {
         boolean neutralTie = NeutralVenues.isNeutral(match);
         com.rndmodgames.futtoboru.engine.travel.Travel.atKickOff(travelRules, match, neutralTie, homeClub, awayClub,
                 InstantMatchEngine.onField(awaySheet, awayClub), root.fork("travel:" + matchKey),
-                match.getMatchDateTime(), com.rndmodgames.futtoboru.engine.career.CareerLanguages.tourFactor(currentGame, awayClub, homeClub)); // CAREER-11
+                match.getMatchDateTime(), com.rndmodgames.futtoboru.engine.career.CareerLanguages.tourFactor(currentGame, awayClub, homeClub),
+                awayClub != currentGame.getCurrentClub()); // CAREER-11; FIX-ARGMONEY: an AI club's fare is cut to its means
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
@@ -674,32 +682,171 @@ public class MatchSimulator {
         return (int) (capacity * (0.6 + draw * 0.3) * leagueFactor * groundFactor);
     }
 
+    /** REV3-09 (placeholder, D30): a friendly draws this share of the crowd a league match of the same pairing draws */
+    public static final double FRIENDLY_SHARE = 0.5;
+
+    /**
+     * REV3-09: the gate of a match of {@code type}: a friendly (any non-competitive match) draws {@link #FRIENDLY_SHARE}
+     * of the league gate of the same draw; no gate is ever above the ground's capacity.
+     */
+    public static int gateFor(int capacity, double draw, double leagueFactor, double groundFactor, Match match) {
+        double share = match != null && match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH
+                ? FRIENDLY_SHARE : 1.0;
+        return Math.max(0, Math.min(capacity, (int) (gateFor(capacity, draw, leagueFactor, groundFactor) * share)));
+    }
+
+    /** CUP65-10 (placeholder, D30): a cup semi-final or final at a neutral ground fills this much of it at the least */
+    public static final double NEUTRAL_CUP_FLOOR = 0.85;
+
+    /**
+     * CUP65-10: the gate of a cup match at a neutral ground (semi-final, final): the crowd comes from two towns, so the
+     * ground fills from {@link #NEUTRAL_CUP_FLOOR} of its capacity to full by the day's {@code draw}; never above the
+     * capacity, never below {@code gate}. Any other match keeps {@code gate}.
+     */
+    public static int neutralCupGate(Match match, int capacity, double draw, int gate) {
+        if (match == null || !NeutralVenues.isNeutral(match) || match.getMatchType() == null
+                || match.getMatchType() != Match.CUP_MATCH) {
+            return gate;
+        }
+        int lifted = (int) (capacity * (NEUTRAL_CUP_FLOOR + (1 - NEUTRAL_CUP_FLOOR) * draw));
+        return Math.max(gate, Math.min(capacity, lifted));
+    }
+
+    /** R88-05: the days a ground's tickets are sold over (the day of the match and the 7 before) */
+    public static final int SELLING_DAYS = 8;
+
+    /**
+     * R88-05: the least a neutral cup tie sells a day, so the money booked from the sales matches the crowd
+     * {@link #neutralCupGate} records (before, the sale ran on the home club's ordinary model while the crowd was lifted
+     * to the floor, a semi-final of 21,630 booking the takings of a few hundred). 0 for any other match.
+     */
+    public static int neutralCupDailyFloor(Match match, int capacity) {
+        if (neutralCupGate(match, capacity, 0.0, 0) <= 0) {
+            return 0;
+        }
+        return (int) Math.ceil(capacity * NEUTRAL_CUP_FLOOR / SELLING_DAYS);
+    }
+
+    /**
+     * ENG65M-04 (D31): the least a domestic cup tie (R88B-01: and a League match) sells on each of its remaining sale days, so the money booked
+     * reaches the crowd the result records ({@link #expectedGate}, the middle draw of {@link #gate}): the rest of that
+     * crowd, less the {@code sold} so far, over the days left (the match day counted). Before it the sale ran on the
+     * League model (about 58% of the ground) and only on the days the tie was known, while the result recorded 60-90%
+     * of the ground: an FA Cup tie booked about 0.11 a head against a League gate's 0.15 at a dearer price, a replay
+     * drawn four days out 0.04 (Bournemouth v Brentford, 12,585 recorded and 520 booked). 0 for a League match, a
+     * friendly. ENG65MB-04: a continental and a charity cup tie have it too (the exclusion left their sale at the League model's
+     * 58% against a recorded crowd of 60-90%: 0.139 and 0.07-0.12 a head against the League's 0.207). Any club alike; the price is untouched.
+     *
+     * @param daysLeft whole days to the match (0 on the day)
+     */
+    public static int cupDailyFloor(SaveGame game, Match match, Club home, int sold, long daysLeft) {
+        // R88B-01 (D31): a home League match too: its sale reached 2-4d a head against the 5d asked and similar crowds
+        // booked 2-3x apart; the holders of season tickets come free on the day, so they are not sold
+        boolean league = match != null && match.getMatchType() != null && match.getMatchType() == Match.LEAGUE_MATCH
+                && match.getVenue() == null;
+        if (match == null || home == null || match.getMatchType() == null
+                || (match.getMatchType() != Match.CUP_MATCH && !league)
+                || daysLeft < 0) {
+            return 0;
+        }
+        int free = league ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(home, match) : 0;
+        int rest = expectedGate(game, match, home) - free - Math.max(0, sold);
+        return rest <= 0 ? 0 : (int) Math.ceil(rest / (double) (daysLeft + 1));
+    }
+
+    /**
+     * ENG65C-03: the even share of a League match's or home cup tie's aim still to sell a day ({@code LeagueGate.expectedSale}
+     * of the ground times {@code multiplier}, the day's crowd factors: curve, visitor, price, mood), less the holders who
+     * come free and the {@code sold} so far, over the days left (the match day counted); 0 once reached; -1 for a match
+     * with no aim (a friendly, a neutral ground: their own models).
+     */
+    public static int aimedDaily(SaveGame game, Match match, Club home, int sold, long daysLeft, int capacity,
+            double multiplier) {
+        if (!onSaleModel(match) || home == null || daysLeft < 0) {
+            return -1;
+        }
+        int free = match.getMatchType() == Match.LEAGUE_MATCH
+                ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(home, match) : 0;
+        int aim = (int) Math.min(capacity, com.rndmodgames.futtoboru.engine.finances.LeagueGate.expectedSale(capacity) * multiplier);
+        int rest = aim - free - Math.max(0, sold);
+        return rest <= 0 ? 0 : (int) Math.ceil(rest / (double) (daysLeft + 1));
+    }
+
     /**
      * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
-     * middle draw (75%); 0 when the ground has no capacity.
+     * middle draw (75%); 0 when the ground has no capacity. ENG65C-03: a League or cup match at the home ground shows
+     * the sale's aim ({@link #saleTarget}), the crowd the sale records.
      */
     public static int expectedGate(SaveGame currentGame, Match match, Club homeClub) {
         Stadium ground = groundOf(match, homeClub, NeutralVenues.isNeutral(match));
         if (ground == null || ground.getCapacity() == null) {
             return 0;
         }
-        return gateFor(ground.getCapacity(), 0.5,
+        if (onSaleModel(match)) {
+            return saleTarget(currentGame, match, ground.getCapacity(), 1.0);
+        }
+        return neutralCupGate(match, ground.getCapacity(), 0.5,
+                com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, match, gateFor(ground.getCapacity(), 0.5,
                 com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
-                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match));
+                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)
+                * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, match), match))); // ARGMD-06, L4-07
+    }
+
+    /** ENG65C-03: an unsold League or cup match's drawn crowd runs from this share of the sale's aim to its mirror above */
+    static final double SALE_DRAW_LOW = 0.8;
+
+    /**
+     * ENG65C-03: a League or cup match at the home club's ground: its crowd is what the day's sale brings on average
+     * ({@code LeagueGate.expectedSale} times the crowd factors: on a crowd curve, the home club's own crowd and the
+     * visitor's pull), not 60-90% of the ground times a factor already scaled to that sale. Before it the sale was
+     * floored at 0.75 of the ground times the curve's share, 1.31 times the curve: Blackburn, Fulham and Villa drew
+     * 1.5-2 times their 1965-66 averages. Neutral grounds and friendlies keep their own models.
+     */
+    static boolean onSaleModel(Match match) {
+        return match != null && match.getMatchType() != null && !NeutralVenues.isNeutral(match)
+                && (match.getMatchType() == Match.LEAGUE_MATCH || match.getMatchType() == Match.CUP_MATCH);
+    }
+
+    /** ENG65C-03: the crowd the sale aims at on a ground of {@code capacity}, times {@code draw}; never above the ground */
+    static int saleTarget(SaveGame game, Match match, int capacity, double draw) {
+        double crowd = com.rndmodgames.futtoboru.engine.finances.LeagueGate.expectedSale(capacity)
+                * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(game, match)
+                * com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match) * draw;
+        return Math.max(0, Math.min(capacity, (int) crowd));
     }
 
     /**
-     * FIX-VIEW-CROWD: the gate {@link #apply} records for this match, on its own stream {@code fork("gate:" + key)} (so
+     * FIX-VIEW-CROWD: the gate {@link #apply} records for this match (FIX-AIBUY: the tickets sold, else a draw on its own stream {@code fork("gate:" + key)}, so
      * asking first never changes it): 60-90% of the capacity of the ground played at (P2-14: a neutral venue) times the
      * crowd factors, 1000-5000 without a capacity. The watch screen fills its stands with it before the result is written.
      */
     public int gate(Prepared p) {
+        // FIX-AIBUY: one source of truth: the crowd is what the sale put on the match (tickets sold + the holders come free
+        // on the day), the same count the gate book and the takings are made of; the draw only stands for a match
+        // nobody sold tickets for (an unsold league fixture of a foreign country, a neutral day without a sale)
+        return crowd(p.match.getAttendance(), () -> drawnGate(p));
+    }
+
+    /** FIX-AIBUY: the recorded crowd: the sale's count when there is one, else the draw (not asked for when sold) */
+    public static int crowd(Integer sold, java.util.function.IntSupplier drawn) {
+        return sold != null && sold > 0 ? sold : drawn.getAsInt();
+    }
+
+    /** the old draw: 60-90% of the ground's capacity times the crowd factors, on its own stream */
+    int drawnGate(Prepared p) {
         RandomSource gate = root.fork("gate:" + p.matchKey);
         Stadium ground = groundOf(p.match, p.homeClub, p.neutral);
         if (ground != null && ground.getCapacity() != null) {
-            return gateFor(ground.getCapacity(), gate.nextDouble(),
+            double draw = gate.nextDouble();
+            if (onSaleModel(p.match)) {
+                return saleTarget(currentGame, p.match, ground.getCapacity(), SALE_DRAW_LOW + draw * 2 * (1 - SALE_DRAW_LOW));
+            }
+            return neutralCupGate(p.match, ground.getCapacity(), draw,
+                    com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.capped(currentGame, p.match,
+                    gateFor(ground.getCapacity(), draw,
                     com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, p.match), // ALL-01e
-                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match)); // WEATHER-01
+                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(p.match) // WEATHER-01
+                    * com.rndmodgames.futtoboru.engine.finances.FriendlyDraw.factor(currentGame, p.match), p.match))); // ARGMD-06, L4-07
         }
         return 1000 + gate.nextInt(4000); // default attendance if no stadium data
     }

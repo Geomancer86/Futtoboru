@@ -25,6 +25,13 @@ final class OffBallRole {
     static final double MAN_MARK_TIGHTEN = 0.5;
     /** TAC66-24 (placeholder D30): a man-marker goes with his man no further up than this many metres short of halfway. */
     static final double MAN_MARK_HOME_M = 5.0;
+    /**
+     * TAC-NE (placeholder D30), mixed marking ({@code zonePickUp}): a man who comes within this share of the marking
+     * radius of a back's spot is picked up at {@link #ZONE_PICK_WEIGHT} per unit of the knob: across the pitch always,
+     * along it only when he is behind the line (the back holds the line's depth).
+     */
+    static final double ZONE_PICK_RADIUS = 1.0;
+    static final double ZONE_PICK_WEIGHT = 0.8;
     /** TAC-03 (placeholder D30): the offside line's step, metres per unit of noise, and its beat in ticks. */
     static final double LINE_NOISE_M = 10;
     static final long LINE_BEAT_TICKS = 60;
@@ -342,6 +349,9 @@ final class OffBallRole {
                 }
             }
             boolean stopper = slotDuty != null && slotDuty.marksTight();
+            // TAC-NE mixed marking (the back line): he holds the line and picks up the man who comes into his zone
+            double zonePick = tk.neutral() || stopper || line != Position.Line.BACK ? 0
+                    : Math.max(0, tk.of(TacticKnobs.Knob.ZONE_PICK_UP, tc.slot(slot).position()));
             if (stopper) {
                 dutyRadius *= p.brains.sweeper().stopperRadiusGain(); // TAC65-06: a stopper follows his man further
             }
@@ -354,6 +364,13 @@ final class OffBallRole {
                 c.brain[i].roleTarget = duty;
             } else if (p.roleHolds) {
                 mark = keepMark(i, mark, md, ax, ay);
+            }
+            double pickW = -1; // TAC-NE: across to the man in his zone (and goal-side of one who is behind the line)
+            boolean pickDepth = false;
+            if (zonePick > 0 && mark >= 0
+                    && AiGeometry.dist(ax, ay, pc.x(mark), pc.y(mark)) <= p.markRadiusM * ZONE_PICK_RADIUS) {
+                pickW = Math.min(1, ZONE_PICK_WEIGHT * zonePick);
+                pickDepth = tc.attackSign * (pc.x(mark) - ax) < 0;
             }
             if (mark >= 0) {
                 double gx = -tc.attackSign * c.hl;
@@ -368,6 +385,12 @@ final class OffBallRole {
                     goalSide = p.brains.sweeper().stopperGoalSideM()
                             * (1 - MAN_MARK_TIGHTEN * manMark); // TAC66-24: the man-marker stands tighter
                 }
+                double lapse = c.lapse(i); // CAL-LATE: a tired marker reacts late to his man's run
+                if (lapse > 0) {
+                    double trail = c.bp.biteTrailS * lapse;
+                    manX = c.clampX(manX - pc.vx(mark) * trail);
+                    manY = c.clampY(manY - pc.vy(mark) * trail);
+                }
                 double ux = gx - manX;
                 double uy = -manY;
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
@@ -379,8 +402,15 @@ final class OffBallRole {
                     w = Math.max(w, manMark); // TAC66-24: on his man whatever his marking
                     following = !trapping;
                 }
-                tx = trapping ? ax : ax + (mx - ax) * w; // TAC66-07: stepping up he leaves his man for the line
-                ty = ay + (my - ay) * w;
+                w *= 1 - c.bp.biteMark * lapse; // CAL-LATE: and lets him drift off (marking slack)
+                double wx = w;
+                double wy = w;
+                if (pickW > w) {
+                    wy = pickW; // TAC-NE: he steps across to the man in his zone but keeps the line's depth,
+                    wx = pickDepth ? pickW : w; // unless the man is behind it: then he drops goal-side of him
+                }
+                tx = trapping ? ax : ax + (mx - ax) * wx; // TAC66-07: stepping up he leaves his man for the line
+                ty = ay + (my - ay) * wy;
                 if (following && tc.attackSign * tx > -MAN_MARK_HOME_M) {
                     tx = -tc.attackSign * MAN_MARK_HOME_M; // TAC66-24: he lets his man go into their own half
                 }
@@ -422,7 +452,9 @@ final class OffBallRole {
         boolean sharp = far > recover || danger || trapping // TAC66-07: the step-up is made at speed
                 || following && far > MAN_MARK_CLOSE_M; // TAC66-24: he goes with his man, not at a jog
         double pace = following && far > MAN_MARK_CLOSE_M ? MAN_MARK_PACE : 0.85; // TAC66-24: he races his man
-        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 ? pace * c.athlete[i].topSpeed : c.cruise(i));
+        // CAL-TAC66-B: a presser the ball went past turns and jogs back (no sprint until the window ends)
+        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 && !c.pressBeaten(i) ? pace * c.athlete[i].topSpeed
+                : c.cruise(i));
     }
 
     /**
@@ -784,5 +816,9 @@ final class OffBallRole {
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;
         c.ay = s * y;
+        if (i < c.placeX.length) {
+            c.placeX[i] = c.ax; // TAC66-26: his place as the interchange reads it
+            c.placeY[i] = c.ay;
+        }
     }
 }

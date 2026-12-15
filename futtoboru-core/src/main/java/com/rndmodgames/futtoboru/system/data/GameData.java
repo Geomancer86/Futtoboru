@@ -6,6 +6,7 @@ import java.io.InputStream;
 import java.net.URISyntaxException;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -403,7 +404,7 @@ public class GameData {
         spec("names", "country", "ref:country!", "firstNames", "strs!", "lastNames", "strs!");
         // RG-1a (D75, REGENS.md §6.1): names/<country>.json from tools/data/build_name_pools.py; nothing reads it yet (RG-1b)
         spec("name_pool", "country", "ref:country!", "generatedBy", "str!", "barRule", "str!", "decades",
-                "list:name_decade!", "barred", "strs!", "notes", "str", "female", "list:female_decade");
+                "list:name_decade!", "barred", "strs!", "notes", "str", "female", "list:female_decade", "barredSurnames", "strs");
         // SUCC-12 (D83 Q-1): women's first names per birth decade, a source on each row
         spec("female_decade", "decade", "int!", "source", "str!", "confidence", "enum:confidence!", "firstNames",
                 "weights!", "notes", "str");
@@ -490,7 +491,7 @@ public class GameData {
                 "tie", "enums:tie_rule", "upperPlaces", "nums", "lowerPlaces", "nums", "format", "enum:playoff_format",
                 "groupSize", "int", "qualify", "int", "seasons", "int", "minSeasons", "int", "by", "enum:assign_by",
                 "body", "str", "chairs", "int", "targetSize", "int", "fillFrom", "enums:pyramid_move", "eraKey", "str",
-                "blocking", "bool", "held", "bool",
+                "blocking", "bool", "held", "bool", "competition", "ref:competition",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("competition_format", "from", "seasonkey!", "until", "seasonkey", "entry", "obj:competition_entry",
                 "qualificationDay", "monthday", "venue", "enum:venue_kind", "finalGround", "ref:ground",
@@ -507,7 +508,8 @@ public class GameData {
         spec("stage_block", "from", "seasonkey!", "until", "seasonkey", "kind", "enum:stage_kind!",
                 "rounds", "str", "legs", "int", "draw", "enum:draw_kind", "tie", "enums:tie_rule",
                 "venue", "enum:venue_kind", "groups", "int", "groupSize", "int", "qualify", "int",
-                "order", "enums:table_order", "points", "nums", "draws", "strs", "winners", "strs", // ARG67-28
+                "order", "enums:table_order", "points", "nums", "opens", "monthday", "closes", "monthday",
+                "draws", "strs", "winners", "strs", // ARG67-28
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("tie_block", "from", "seasonkey!", "until", "seasonkey", "rounds", "str", "legs", "int",
                 "tie", "enums:tie_rule!", "awayGoalsFrom", "seasonkey",
@@ -574,10 +576,14 @@ public class GameData {
                 "rivals", "refs:club", "rivalryNames", "list:rivalry_name", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
                 "place", "ref:place",
+                // FIX-ASMR-03 (D89): the province (a slug of mods/states/<country>.txt), read by the bloc "regions"
+                "province", "str",
                 // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
                 "aiOnly", "bool", "stars", "refs:person",
                 // W65-15 (WORLD_1965 Q2): the states the club played for by date, when its successors are ambiguous
-                "stateHistory", "list:club_state");
+                "stateHistory", "list:club_state",
+                // FILLER-FLAG: a generated club the sources do not name (set by the builder that made it)
+                "generated", "bool");
         spec("club_state", "from", "date", "until", "date", "country", "ref:country!");
         // PLACE-01 (D61 F7): a town or city with its population by year (docs/DATA_MODEL.md "Places"); same as validate.py
         spec("place", "id", "str!", "name", "str!", "kind", "enum:place_kind!", "area", "ref:area", "country",
@@ -588,7 +594,7 @@ public class GameData {
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
         spec("rivalry_name", "club", "ref:club!", "name", "str!"); // ARGD-05, same as validate.py
         spec("club_name", "name", "str!", "from", "int!", "to", "int", "rename", "bool", "sources", "strs!");
-        spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
+        spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "historyFrom", "strs", "hookFrom", "date", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
                 "description", "str", "landValue", "num", "ownedByClub", "bool", "annualRent", "num",
@@ -652,7 +658,7 @@ public class GameData {
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("season_history", "id", "str!", "kind", "enum:season_history_kind!", "date", "date", "clubs", "refs:club",
                 "summary", "str!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str",
-                "edition", "str", "points", "int");
+                "edition", "str", "points", "int", "competition", "ref:competition"); // FIX-SCO65-A
         spec("squad_move", "person", "ref:person!", "from", "ref:club!", "to", "ref:club!", "date", "date",
                 "source", "str!");
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
@@ -661,7 +667,7 @@ public class GameData {
                 "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday",
                 // ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' own calendar
                 "body", "str");
-        spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
+        spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday", "matchDay", "enum:weekday",
                 "noMatchOn", "monthdays", "extraDays", "monthdays", "breakFrom", "monthday", "breakTo", "monthday", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
                 "laterDraws", "enum:later_draws!", "drawDaysAfterRound", "int", "final", "obj:day_rule!",
@@ -675,7 +681,7 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
-                "manager", "ref:person", "managerPost", "str", "managerPostUntil", "str", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
+                "manager", "ref:person", "managerPost", "str", "managerPostUntil", "str", "president", "ref:person", "wageBill", "num", "wageBillFit", "str", "subscriptions", "num", "leagueCrowdAverage", "int", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq", "fame", "map:squad_fame");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
@@ -705,11 +711,11 @@ public class GameData {
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         // G-12a: a club standing's money outside its players' wages: starting balance and subscriptions in pounds,
         // admission in pence, shares 0-1 (DATA_MODEL.md)
-        spec("economy", "standing", "enum:club_standing!", "startingBalance", "num!", "leagueAdmissionPence", "num!",
+        spec("economy", "standing", "enum:club_standing!", "country", "str", "startingBalance", "num!", "leagueAdmissionPence", "num!",
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
-                "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
-                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums",
+                "idleFriendlyChance", "num", "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
+                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums", "leagueCrowdCarry", "bool", "wageShare", "num",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
@@ -758,7 +764,7 @@ public class GameData {
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
                 "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
                 "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "from", "int",
-                "until", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "until", "int", "provinces", "strs", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "from", "int", "until", "int", "clubCountries",
                 "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -860,8 +866,8 @@ public class GameData {
                 "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ASM-03 (D89): a bloc rule (a club falls in the bloc when every row of that bloc holds) or a non-voting stakeholder
         spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
-                "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "disposition", "num", "word", "str", "body", "str", "country", "ref:country", "from", "int!", "to", "int",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ASM-15 (D89): the advisors' portfolios, alignment cells, skill range and budget (placeholder numbers, D30)
         spec("advisor_rule", "id", "str!", "type", "str!", "key", "str!", "law", "str", "ethic", "str", "wage", "num",
                 "factor", "num", "lo", "int", "hi", "int", "from", "int!", "to", "int", "confidence",
@@ -870,6 +876,16 @@ public class GameData {
         spec("temptation", "id", "str!", "kind", "str!", "channel", "str!", "gain", "num!", "exposure", "num!",
                 "delayYears", "num", "country", "ref:country", "from", "int!", "to", "int", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ASM-23 (D89): a consequence of exposure (a dated kind, never a person)
+        spec("consequence", "id", "str!", "kind", "str!", "channel", "str", "landed", "int!", "withinYears", "num!",
+                "chance", "num!", "months", "int", "mandateLoss", "int", "cooldownYears", "num", "country",
+                "ref:country", "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "seizeShare", "num", "creditEndsAtStep", "int", "strikeCap", "int", "notes", "str");
+        // ASM-24 (D89): a clean tool of a president (a dated kind, never a person)
+        spec("clean_tool", "id", "str!", "kind", "str!", "channel", "str!", "costMandate", "int!", "exposureCut", "num",
+                "cover", "num!", "paybackMonths", "int!", "paybackMandate", "int!", "paybackTrust", "num", "costPence", "int", "country",
+                "ref:country", "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -880,7 +896,7 @@ public class GameData {
         // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
         spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
                 "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "enum:data_confidence!", "sources", "strs!", "notes", "str", "organiser", "str"); // FIX-SCO65-A
         spec("charity_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to",
                 "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TR-1 (D30): one training tuning number for an era (season start years from..to); `text` for a name (a district)
@@ -905,7 +921,7 @@ public class GameData {
         spec("international_competition", "id", "str!", "name", "str!", "kind", "str!", "from", "int!", "until", "int",
                 "sides", "int!", "groups", "int!", "pointsForWin", "int", "tieBreaks", "strs",
                 "nameHistory", "list:competition_name", "noticeDays", "int", "squad", "int", "players", "int",
-                "quota", "nums", "gain", "nums", "finalReplay", "bool",
+                "quota", "nums", "gain", "nums", "finalReplay", "bool", "knockoutReplay", "bool",
                 // NAT-02: the body (authorities.json id) and the dated format and entry blocks
                 "body", "str", "format", "list:tournament_format", "entry", "list:tournament_entry",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -917,9 +933,13 @@ public class GameData {
                 "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str",
                 // NAT-FMT: a second group stage, the best third-placed sides and the knock-out bracket
                 "secondGroups", "list:tournament_second_group", "bestThirds", "int",
-                "bracket", "list:tournament_bracket");
-        spec("tournament_second_group", "slots", "strs!");
-        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!");
+                "bracket", "list:tournament_bracket",
+                // NAT-FMT-COPA: fixed first-stage groups, home-and-away groups and the gaps between days
+                "firstGroups", "list:tournament_slot_group", "legs", "int", "groupGapDays", "int", "stageGapDays", "int",
+                "group2GapDays", "int", "legGapDays", "int", "playoffGapDays", "int", "closesOnPlayoff", "bool");
+        spec("tournament_second_group", "slots", "strs!", "venue", "str");
+        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!", "legs", "int",
+                "decide", "strs", "playoffVenue", "str", "dayOffset", "int", "venue", "str"); // NAT-FMT-COPA
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",
@@ -935,7 +955,9 @@ public class GameData {
         // NAT-02 (2.3): the dated slots in which a body may play friendlies or tour
         spec("national_window", "id", "str!", "body", "str", "confederation", "str", "from", "date!", "until", "date",
                 "kind", "enum:window_kind!", "months", "nums", "dates", "strs", "assembleDays", "int!",
-                "releaseDays", "int!", "maxMatches", "int", "confidence", "enum:data_confidence!",
+                "releaseDays", "int!", "maxMatches", "int",
+                // FIX-NATREV-B (NATREV-01): travel rule, days (0/absent = the placeholder default of AiWindows)
+                "gapNearDays", "int", "gapFarDays", "int", "freezeDays", "int", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // NAT-02 (2.5): the national job of a body from a day
         spec("national_posts", "id", "str!", "body", "str!", "from", "date!", "until", "date",
@@ -1131,6 +1153,8 @@ public class GameData {
         PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
         PACK_FILES.put("politics/advisors.json", new String[] { "advisor_rule", null });
         PACK_FILES.put("politics/temptations.json", new String[] { "temptation", null });
+        PACK_FILES.put("politics/consequences.json", new String[] { "consequence", null });
+        PACK_FILES.put("politics/clean_tools.json", new String[] { "clean_tool", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -2258,6 +2282,7 @@ public class GameData {
                     || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
                     || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")
                     || f.equals("tactics/eras.json") // TAC66-20: TacticTimeline reads the resource
+                    || f.equals("tactics/measured_why.json") // TAC-WHY: MeasuredWhy reads the resource
                     || f.equals("ui/board_skins.json")) { // TB-11: TacticBoardSkins reads the resource
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
@@ -2627,6 +2652,22 @@ public class GameData {
         return out;
     }
 
+    private static LocalDate date(String iso) {
+        try {
+            return iso == null || iso.isEmpty() ? null : LocalDate.parse(iso);
+        } catch (java.time.format.DateTimeParseException e) {
+            return null;
+        }
+    }
+
+    private static List<LocalDate> dates(JsonValue list) {
+        List<LocalDate> out = new ArrayList<>();
+        for (JsonValue x = list == null ? null : list.child; x != null; x = x.next) {
+            out.add(date(x.asString()));
+        }
+        return out;
+    }
+
     /** Resolves the keys of the text entries after aliases; an unknown key is an error and the entry is dropped. */
     private void resolveTexts() {
         for (PendingText t : pendingTexts) {
@@ -2647,7 +2688,8 @@ public class GameData {
             }
             texts.computeIfAbsent(t.lang, k -> new HashMap<>()).computeIfAbsent(t.kind, k -> new HashMap<>()).put(
                     canonical, new HistoryText(t.entry.getString("hook", null), strings(t.entry.get("history")),
-                            seasons, t.entry.getString("bio", null), strings(t.entry.get("sources"))));
+                            seasons, t.entry.getString("bio", null), strings(t.entry.get("sources")),
+                            dates(t.entry.get("historyFrom")), date(t.entry.getString("hookFrom", null))));
         }
         Map<String, HistoryText> none = new HashMap<>();
         for (Map.Entry<String, Map<String, Map<String, HistoryText>>> lang : texts.entrySet()) {
@@ -3475,7 +3517,7 @@ public class GameData {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");
             }
         }
-        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare" }) {
+        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "idleFriendlyChance", "friendlyGateShare", "domesticGuaranteeShare", "wageShare" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && (v.asDouble() < 0 || v.asDouble() > 1)) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is outside 0-1");
@@ -3586,6 +3628,22 @@ public class GameData {
         case "advisor_rule": // ASM-15
             checkSourced(v, where);
             return;
+        case "clean_tool": // ASM-24: a clean tool; the spec has no person field
+            checkSourced(v, where);
+            for (String f : new String[] { "person", "name", "holder", "personId", "official", "who" }) {
+                if (v.has(f)) {
+                    report.error(where, "a clean tool names no person (`" + f + "`)");
+                }
+            }
+            return;
+        case "consequence": // ASM-23: a kind of consequence; the spec has no person field
+            checkSourced(v, where);
+            for (String f : new String[] { "person", "name", "holder", "personId", "official", "who" }) {
+                if (v.has(f)) {
+                    report.error(where, "a consequence names no person (`" + f + "`)");
+                }
+            }
+            return;
         case "temptation": // ASM-21: an event kind; the spec has no person field, and one found is named in the error
             checkSourced(v, where);
             for (String f : new String[] { "person", "name", "holder", "personId", "official", "who" }) {
@@ -3604,8 +3662,12 @@ public class GameData {
                 if (!v.has("disposition")) {
                     report.error(where, "a stakeholder row needs a disposition");
                 }
-            } else {
-                report.error(where, "type is bloc or stakeholder");
+            } else if ("needword".equals(v.getString("type", ""))) { // FIX-POL88: a dated word (language key) for a need
+                if (!v.has("word")) {
+                    report.error(where, "a needword row needs a word");
+                }
+            } else if (!"question".equals(v.getString("type", "")) && !"outside".equals(v.getString("type", ""))) {
+                report.error(where, "type is bloc, stakeholder, needword, question or outside");
             }
             return;
         case "vice_tuning":

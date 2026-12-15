@@ -111,9 +111,12 @@ public final class SaveCodec {
      * 21: the game holds its optional {@code bidTalks} (the player's bid forms and fee agreements waiting for terms);
      * an older save has none and its bid forms open fresh, SIGN-FIX-04);
      * 22: the game holds its optional {@code signingSteps} (each Signing view's step and a free man's drafted terms);
-     * an older save has none and its views open at the Target step, SIGN-FOLLOW).
+     * an older save has none and its views open at the Target step, SIGN-FOLLOW);
+     * 23: the politics state holds the consequences (removals, suspensions, strikes, bankruptcy steps, court cases);
+     * an older save has none, ASM-23);
+     * 24: the politics state holds the clean tools offered and adopted; an older save has none, ASM-24).
      */
-    public static final int SAVE_VERSION = 22;
+    public static final int SAVE_VERSION = Integer.valueOf(24);
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;

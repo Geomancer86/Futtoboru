@@ -33,7 +33,8 @@ public final class ClubHistoryPanel {
         }
         HistoryFacts facts = new HistoryFacts(session.database().getGameData(),
                 HistoryFacts.dataLanguage(LanguageModLoader.getCurrentLanguage().getId()));
-        HistoryFacts.ClubHistory h = facts.club(club.getDataId());
+        HistoryFacts.ClubHistory h = facts.club(club.getDataId(), game == null || game.getGameDate() == null ? null
+                : game.getGameDate().toLocalDate());
         if (h.isEmpty()) {
             return null;
         }

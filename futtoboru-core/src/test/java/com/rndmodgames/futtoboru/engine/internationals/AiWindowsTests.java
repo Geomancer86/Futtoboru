@@ -74,7 +74,11 @@ class AiWindowsTests extends BaseTest {
     @Test
     void aSourcedFixtureIsNotDoubledAndADayIsDeterministic() {
         AwayWindows w = windows();
-        LocalDate day = LocalDate.of(1889, 5, 10);
+        LocalDate day = LocalDate.of(1889, 5, 1); // FIX-NATREV-B: matches fall on the shared grid of days: the first that holds one
+        while (AiWindows.on(w, RandomSource.seeded(5L), day, List.of(), 1000.0).isEmpty()) {
+            day = day.plusDays(1);
+        }
+        assertEquals(5, day.getMonthValue());
         CallUps.Fixture sourced = new CallUps.Fixture("hc-x", day, "england", "scotland", "", "Home Championship");
         assertTrue(AiWindows.on(w, RandomSource.seeded(5L), day, List.of(sourced), 1000.0).isEmpty(),
                 "both sides already play that day");

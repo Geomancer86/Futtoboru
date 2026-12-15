@@ -173,7 +173,7 @@ public final class CommitteeView {
      */
     public static CommitteeView of(SaveGame g, RandomSource root, Club club, List<PlayerContract> ending, int season,
             LocalDate day) {
-        ContractBand band = ContractManager.bandOf(g, club, season + 1);
+        ContractBand band = StartingTerms.meansBand(g, club, ContractManager.bandOf(g, club, season + 1), season + 1, day);
         List<Player> ranked = new ArrayList<>();
         for (PlayerContract c : ending) {
             Player p = ContractManager.playerOf(club, c);
@@ -201,7 +201,7 @@ public final class CommitteeView {
             if (i >= 11 && rng.nextDouble() < ContractManager.COMMITTEE_WHIM) {
                 release = Release.WHIM;
             }
-            BigDecimal asking = c.isAmateur() ? BigDecimal.ZERO : ContractTerms.askingWage(p, band, day);
+            BigDecimal asking = c.isAmateur() ? BigDecimal.ZERO : StartingTerms.askNear(club, p, band, day);
             BigDecimal wage = null;
             BigDecimal summer = null;
             if (release == null) {

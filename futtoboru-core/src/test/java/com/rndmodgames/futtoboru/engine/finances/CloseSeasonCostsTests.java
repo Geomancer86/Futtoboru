@@ -66,6 +66,18 @@ class CloseSeasonCostsTests extends BaseTest {
     }
 
     @Test
+    void aGroundWithNoValueInTheDataStillCostsUpkeep() {
+        application.setSeed(1888L);
+        NewGameFixture.newGame(application);
+        ExpenseCalculator calculator = new ExpenseCalculator(application);
+        Club derby = DatabaseLoader.getInstance().getClubByDataId("derby-county");
+        derby.getStadium().setValue(BigDecimal.ZERO);
+        ClubExpenses october = calculator.calculateWeeklyExpenses(derby, OCTOBER);
+        assertTrue(october.getStadiumMaintenance().signum() > 0 && october.getPitchMaintenance().signum() > 0,
+                "default ground value stands in: " + october.getStadiumMaintenance());
+    }
+
+    @Test
     void aBudgetPlannedInTheCloseSeasonPricesItsPlayingWeeksAtThePlayingRate() {
         application.setSeed(1888L);
         NewGameFixture.newGame(application);

@@ -105,6 +105,30 @@ public final class LetterTokens {
 
     // ------------------------------------------------------------------------------------------- setting the text
 
+    /**
+     * NAT66C-ROOT: trims whitespace at both ends of letter text but never a link marker. {@code String.trim()} drops every
+     * char up to U+0020, which includes the leading U+0001 of a token, so the letter then showed raw "P:713171Name".
+     * Use this (or {@code strip()}) for every letter body; a guard test bans {@code .trim()} on letter text.
+     */
+    public static String tidy(String marked) {
+        if (marked == null) {
+            return "";
+        }
+        int a = 0;
+        int b = marked.length();
+        while (a < b && isBlank(marked.charAt(a))) {
+            a++;
+        }
+        while (b > a && isBlank(marked.charAt(b - 1))) {
+            b--;
+        }
+        return marked.substring(a, b);
+    }
+
+    private static boolean isBlank(char c) {
+        return c != OPEN && c != CLOSE && (c <= ' ' || Character.isWhitespace(c)) && c != SEP;
+    }
+
     /** the text without its markers (for a title or a log line that cannot link) */
     public static String strip(String marked) {
         return marked == null ? "" : parse(marked, new ArrayList<>(), 0);

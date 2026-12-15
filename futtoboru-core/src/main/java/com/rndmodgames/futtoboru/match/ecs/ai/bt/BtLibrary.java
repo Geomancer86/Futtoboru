@@ -28,8 +28,8 @@ public final class BtLibrary {
     private final List<BtTree> trees;
     /** [restart ordinal][side] -> tree index, -1 none. */
     private final int[][] byRestart = new int[RestartType.values().length][2];
-    /** TAC66-12: [restart ordinal][routine code] -> the restart side's routine tree index, -1 none. */
-    private final int[][] byRoutine = new int[RestartType.values().length][BtLeaves.MAX_ROUTINES + 1];
+    /** TAC66-12: [restart ordinal][side][routine code] -> the side's routine tree index, -1 none (TAC66-27: by side). */
+    private final int[][][] byRoutine = new int[RestartType.values().length][2][BtLeaves.MAX_ROUTINES + 1];
     private final int keeper;
 
     public BtLibrary(List<BtTree> trees) {
@@ -37,8 +37,10 @@ public final class BtLibrary {
         for (int[] row : byRestart) {
             Arrays.fill(row, -1);
         }
-        for (int[] row : byRoutine) {
-            Arrays.fill(row, -1);
+        for (int[][] rows : byRoutine) {
+            for (int[] row : rows) {
+                Arrays.fill(row, -1);
+            }
         }
         int k = -1;
         for (int t = 0; t < this.trees.size(); t++) {
@@ -48,8 +50,8 @@ public final class BtLibrary {
                 prev = k;
                 k = t;
             } else if (tree.routine > 0) {
-                prev = byRoutine[tree.restart][tree.routine];
-                byRoutine[tree.restart][tree.routine] = t;
+                prev = byRoutine[tree.restart][tree.side][tree.routine];
+                byRoutine[tree.restart][tree.side][tree.routine] = t;
             } else {
                 prev = byRestart[tree.restart][tree.side];
                 byRestart[tree.restart][tree.side] = t;
@@ -112,11 +114,12 @@ public final class BtLibrary {
 
     /**
      * TAC66-12: the tree index for a restart and side when the side's tactic picks routine {@code routine} (0: none):
-     * the restart side's routine tree when there is one, else {@link #find(int, int)}.
+     * the side's routine tree when there is one (TAC66-27: the defending side's set-up too), else
+     * {@link #find(int, int)}.
      */
     public int find(int restart, int side, int routine) {
-        if (restart >= 0 && side == BtTree.SIDE_FOR && routine > 0 && routine <= BtLeaves.MAX_ROUTINES) {
-            int t = byRoutine[restart][routine];
+        if (restart >= 0 && routine > 0 && routine <= BtLeaves.MAX_ROUTINES) {
+            int t = byRoutine[restart][side][routine];
             if (t >= 0) {
                 return t;
             }

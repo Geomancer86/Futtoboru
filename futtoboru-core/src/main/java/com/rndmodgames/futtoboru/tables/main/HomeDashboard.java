@@ -171,7 +171,7 @@ public final class HomeDashboard {
                 club != null ? leaguePosition(game, club) : null,
                 club != null ? leagueSlice(game, club) : null,
                 club != null ? club.getClubBalance() : null,
-                club != null ? balanceCue(club) : null,
+                club != null ? balanceCue(game, club) : null,
                 applications, offers);
         if (today != null) {
             built.toAnswer = com.rndmodgames.futtoboru.tables.inbox.InboxData
@@ -398,6 +398,33 @@ public final class HomeDashboard {
      * when it has none yet. The week's direction (net income less outgoings) and the wage bill against income, both
      * as words; the net figure for "Show figures". Read only.
      */
+    /**
+     * FIX-REV3-MONEY (REV3-07): {@link #balanceCue(Club)} with the wage words read as the Finances screen reads them:
+     * the season's wages against its receipts in the one window ({@code FinanceWords.seasonStart}), so Home never says
+     * "well within income" beside a "Ruinous" bill. The last book period's ratio only while the season has no
+     * receipts yet (no opinion on Finances).
+     */
+    public static BalanceCue balanceCue(SaveGame game, Club club) {
+        BalanceCue cue = balanceCue(club);
+        if (cue == null || game == null) {
+            return cue;
+        }
+        com.rndmodgames.futtoboru.engine.finances.FinanceWords.WageBill bill = com.rndmodgames.futtoboru.engine.finances.FinanceWords
+                .of(club, com.rndmodgames.futtoboru.engine.finances.FinanceWords.seasonStart(game, null)).wageBill();
+        if (!bill.known()) {
+            return cue;
+        }
+        return new BalanceCue(cue.trendKey(), cue.trendSign(), cue.periodNet(), wageKeyOf(bill), cue.wageBill());
+    }
+
+    /** the Home words of a Finances wage-bill band: Ruinous or above the receipts "over", Heavy "close", else "within" */
+    static String wageKeyOf(com.rndmodgames.futtoboru.engine.finances.FinanceWords.WageBill bill) {
+        if (bill.share() > 1.0 || bill.band() == 1) {
+            return "dashboard_wages_over";
+        }
+        return bill.band() == 2 ? "dashboard_wages_tight" : "dashboard_wages_within";
+    }
+
     public static BalanceCue balanceCue(Club club) {
         List<FinancialSnapshot> history = nonNull(club.getFinancialHistory());
         if (history.isEmpty()) {

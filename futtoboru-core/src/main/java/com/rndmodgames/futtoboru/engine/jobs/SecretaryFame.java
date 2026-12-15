@@ -134,7 +134,8 @@ public final class SecretaryFame {
         int year = CommitteeManager.seasonOf(game, game.getGameDate());
         Person owner = game.getOwner();
         for (Person p : game.getAllPersons()) {
-            if (p != null && (p == owner || !p.getFameLog().isEmpty())) {
+            if (p != null && (p == owner || !p.getFameLog().isEmpty())
+                    && !(p == owner && com.rndmodgames.futtoboru.engine.internationals.NationalJob.holds(game))) { // REV-NAT66: a national manager is not idle
                 idleMonth(p, year);
             }
         }

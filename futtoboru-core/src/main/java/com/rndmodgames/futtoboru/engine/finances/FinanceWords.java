@@ -95,6 +95,26 @@ public final class FinanceWords {
     }
 
     /**
+     * FIX-REV3-MONEY (REV3-07): the day the running season's books open, the one window every screen judges the
+     * season's wages in (Finances, Home): the game's start in its first season, else the start of the running season.
+     *
+     * @param running the season of the engagements running now ({@code ContractManager.runningSeason}); null: the
+     *                game's own record of it, else the game's start
+     */
+    public static LocalDateTime seasonStart(com.rndmodgames.futtoboru.system.SaveGame save, Integer running) {
+        if (save == null) {
+            return null;
+        }
+        LocalDateTime gameStart = save.getGameStartDate();
+        Integer season = running != null ? running : save.getContractsSeason();
+        if (season != null && gameStart != null
+                && season > com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forDate(gameStart).getStartYear()) {
+            return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.nextSeasonStart(season - 1);
+        }
+        return gameStart != null ? gameStart : save.getGameDate();
+    }
+
+    /**
      * Any club's read-out (the player's or an AI club's): its balance, running costs (the average of its last weekly
      * books, or its weekly wage bill before the first week), and the season's takings, spending and players' wages
      * since {@code seasonStart}.

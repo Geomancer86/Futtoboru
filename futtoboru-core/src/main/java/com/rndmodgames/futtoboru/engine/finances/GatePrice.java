@@ -62,6 +62,9 @@ public final class GatePrice {
         if (match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH) {
             return true;
         }
+        if (com.rndmodgames.futtoboru.engine.season.SplitYear.NAC.equals(match.getBracketPath())) {
+            return true; // FIX-ARGMONEY (BIG67-04): the national stage of a split year is a league match that draws like a Cup tie
+        }
         return match.getMatchDateTime() != null && Holidays.isHoliday(match.getMatchDateTime().toLocalDate());
     }
 
@@ -89,6 +92,45 @@ public final class GatePrice {
                     .divide(BigDecimal.valueOf(100), 6, java.math.RoundingMode.HALF_UP);
         }
         return price;
+    }
+
+    /**
+     * ENG65MB-04: {@link #salePounds(Club, ClubEconomy, Match, LocalDate)} at a ground that is nobody's own (a neutral
+     * venue, a continental tie): the drawn "home" club's own ladder set the price, so a semi-final of two small clubs
+     * sold at a Fourth Division price in a big stadium. The gate there is the dearer of the two clubs' prices (each as
+     * its own ground would charge, the same rule for every club). Any other match: the home club's price alone.
+     */
+    public static BigDecimal salePounds(SaveGame game, Club seller, ClubEconomy economy, Match match, LocalDate day) {
+        BigDecimal price = continentalFloor(seller, economy, match, day, salePounds(seller, economy, match, day));
+        if (game == null || match == null || (match.getVenue() == null && !match.isContinental())
+                || match.getAwayClubId() == null) {
+            return price;
+        }
+        Club away = game.getClubById(match.getAwayClubId());
+        if (away == null || away == seller) {
+            return price;
+        }
+        ClubEconomy theirs = ClubEconomies.of(game, away, day);
+        if (theirs == null) {
+            return price;
+        }
+        return price.max(continentalFloor(away, theirs, match, day, salePounds(away, theirs, match, day)));
+    }
+
+    /**
+     * ENG65MC-03 (D31): a continental tie never sells below the club's own League price: the ties booked 0.153 a head
+     * against the League's 0.207 though their sale volume was covered, the price of a "cup" step on a low ladder
+     * sitting under the dated League table. {@code price} for any other match.
+     */
+    private static BigDecimal continentalFloor(Club club, ClubEconomy economy, Match match, LocalDate day, BigDecimal price) {
+        if (match == null || !match.isContinental() || economy == null) {
+            return price;
+        }
+        BigDecimal league = kindTablePounds(club, economy, Match.LEAGUE_MATCH, false, day);
+        if (league == null) {
+            league = ClubEconomy.pounds(pence(club, economy, Match.LEAGUE_MATCH));
+        }
+        return price.max(league);
     }
 
     /**

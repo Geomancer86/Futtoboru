@@ -335,5 +335,405 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
     ],
     "notes": "Reference only (D17). Every match in docs/data/leaguecup_1965-66.csv."
+  },
+  {
+    "id": "history-honour-first-division-1960-61",
+    "kind": "other",
+    "date": "1961",
+    "clubs": [
+      "tottenham-hotspur"
+    ],
+    "summary": "First Division 1960-61: champions Tottenham Hotspur.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Tottenham Hotspur won the title, their second. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "football-league"
+  },
+  {
+    "id": "history-honour-first-division-1961-62",
+    "kind": "other",
+    "date": "1962",
+    "clubs": [
+      "ipswich-town"
+    ],
+    "summary": "First Division 1961-62: champions Ipswich Town.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Ipswich Town won the title, their first. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "football-league"
+  },
+  {
+    "id": "history-honour-first-division-1962-63",
+    "kind": "other",
+    "date": "1963",
+    "clubs": [
+      "everton"
+    ],
+    "summary": "First Division 1962-63: champions Everton.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Everton won the title, their sixth. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "football-league"
+  },
+  {
+    "id": "history-honour-first-division-1963-64",
+    "kind": "other",
+    "date": "1964",
+    "clubs": [
+      "liverpool"
+    ],
+    "summary": "First Division 1963-64: champions Liverpool.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Liverpool won with 57 points, six ahead of Manchester United. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "football-league"
+  },
+  {
+    "id": "history-honour-first-division-1964-65",
+    "kind": "other",
+    "date": "1965",
+    "clubs": [
+      "newton-heath"
+    ],
+    "summary": "First Division 1964-65: champions Manchester United.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Manchester United won the title, their sixth. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "football-league"
+  },
+  {
+    "id": "history-honour-fa-cup-1960-61",
+    "kind": "other",
+    "date": "1961",
+    "clubs": [
+      "tottenham-hotspur"
+    ],
+    "summary": "FA Cup 1960-61: winners Tottenham Hotspur.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_FA_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Tottenham Hotspur beat Leicester City 2-0 in the final at Wembley. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "fa-cup"
+  },
+  {
+    "id": "history-honour-fa-cup-1961-62",
+    "kind": "other",
+    "date": "1962",
+    "clubs": [
+      "tottenham-hotspur"
+    ],
+    "summary": "FA Cup 1961-62: winners Tottenham Hotspur.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_FA_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Tottenham Hotspur beat Burnley 3-1 in the final at Wembley. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "fa-cup"
+  },
+  {
+    "id": "history-honour-fa-cup-1962-63",
+    "kind": "other",
+    "date": "1963",
+    "clubs": [
+      "newton-heath"
+    ],
+    "summary": "FA Cup 1962-63: winners Manchester United.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_FA_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Manchester United beat Leicester City 3-1 in the final at Wembley. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "fa-cup"
+  },
+  {
+    "id": "history-honour-fa-cup-1963-64",
+    "kind": "other",
+    "date": "1964",
+    "clubs": [
+      "west-ham-united"
+    ],
+    "summary": "FA Cup 1963-64: winners West Ham United.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_FA_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: West Ham United beat Preston North End 3-2 in the final at Wembley. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "fa-cup"
+  },
+  {
+    "id": "history-honour-fa-cup-1964-65",
+    "kind": "other",
+    "date": "1965",
+    "clubs": [
+      "liverpool"
+    ],
+    "summary": "FA Cup 1964-65: winners Liverpool.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_FA_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Liverpool beat Leeds United 2-1 after extra time in the final at Wembley. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "fa-cup"
+  },
+  {
+    "id": "history-honour-scottish-division-one-1960-61",
+    "kind": "other",
+    "date": "1961",
+    "clubs": [
+      "rangers"
+    ],
+    "summary": "Scottish Division One 1960-61: champions Rangers.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Scottish_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Rangers finished first with 51 points. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-league"
+  },
+  {
+    "id": "history-honour-scottish-division-one-1961-62",
+    "kind": "other",
+    "date": "1962",
+    "clubs": [
+      "dundee"
+    ],
+    "summary": "Scottish Division One 1961-62: champions Dundee.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Scottish_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Dundee finished first with 54 points. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-league"
+  },
+  {
+    "id": "history-honour-scottish-division-one-1962-63",
+    "kind": "other",
+    "date": "1963",
+    "clubs": [
+      "rangers"
+    ],
+    "summary": "Scottish Division One 1962-63: champions Rangers.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Scottish_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Rangers finished first with 57 points. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-league"
+  },
+  {
+    "id": "history-honour-scottish-division-one-1963-64",
+    "kind": "other",
+    "date": "1964",
+    "clubs": [
+      "rangers"
+    ],
+    "summary": "Scottish Division One 1963-64: champions Rangers.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Scottish_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Rangers finished first with 55 points. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-league"
+  },
+  {
+    "id": "history-honour-scottish-division-one-1964-65",
+    "kind": "other",
+    "date": "1965",
+    "clubs": [
+      "kilmarnock"
+    ],
+    "summary": "Scottish Division One 1964-65: champions Kilmarnock.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Football_League"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Kilmarnock finished first with 50 points. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-league"
+  },
+  {
+    "id": "history-honour-scottish-cup-1960-61",
+    "kind": "other",
+    "date": "1961",
+    "clubs": [
+      "dunfermline-athletic"
+    ],
+    "summary": "Scottish Cup 1960-61: winners Dunfermline Athletic.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960%E2%80%9361_Scottish_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Dunfermline Athletic beat Celtic 2-0 in the replayed final. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-cup"
+  },
+  {
+    "id": "history-honour-scottish-cup-1961-62",
+    "kind": "other",
+    "date": "1962",
+    "clubs": [
+      "rangers"
+    ],
+    "summary": "Scottish Cup 1961-62: winners Rangers.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961%E2%80%9362_Scottish_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Rangers beat St Mirren 2-0 in the final on 21 April 1962. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-cup"
+  },
+  {
+    "id": "history-honour-scottish-cup-1962-63",
+    "kind": "other",
+    "date": "1963",
+    "clubs": [
+      "rangers"
+    ],
+    "summary": "Scottish Cup 1962-63: winners Rangers.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Scottish_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Rangers beat Celtic 3-0 in the replayed final. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-cup"
+  },
+  {
+    "id": "history-honour-scottish-cup-1963-64",
+    "kind": "other",
+    "date": "1964",
+    "clubs": [
+      "rangers"
+    ],
+    "summary": "Scottish Cup 1963-64: winners Rangers.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Scottish_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Rangers beat Dundee 3-1 in the final on 25 April 1964. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-cup"
+  },
+  {
+    "id": "history-honour-scottish-cup-1964-65",
+    "kind": "other",
+    "date": "1965",
+    "clubs": [
+      "celtic"
+    ],
+    "summary": "Scottish Cup 1964-65: winners Celtic.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Cup"
+    ],
+    "notes": "FIX-REV3-CAREER: page opened 13 Dec 2026, it says: Celtic beat Dunfermline Athletic 3-2 in the final on 24 April 1965 at Hampden Park. A club's honour before the start season (last-honour line, reigning champions' board target). Reference only (D17).",
+    "competition": "scottish-cup"
+  },
+  {
+    "id": "history-league-table-1964-65-first",
+    "kind": "other",
+    "date": "1965",
+    "competition": "football-league",
+    "clubs": [
+      "newton-heath",
+      "leeds-united",
+      "chelsea",
+      "everton",
+      "nottingham-forest",
+      "tottenham-hotspur",
+      "liverpool",
+      "sheffield-wednesday",
+      "west-ham-united",
+      "blackburn-rovers",
+      "stoke",
+      "burnley",
+      "royal-arsenal",
+      "west-bromwich-albion",
+      "sunderland",
+      "aston-villa",
+      "blackpool",
+      "leicester-fosse",
+      "sheffield-united",
+      "fulham",
+      "wolverhampton-wanderers",
+      "small-heath"
+    ],
+    "summary": "Final 1964-65 First Division table (position, club, points): 1 newton-heath 61; 2 leeds-united 61; 3 chelsea 56; 4 everton 49; 5 nottingham-forest 47; 6 tottenham-hotspur 45; 7 liverpool 44; 8 sheffield-wednesday 43; 9 west-ham-united 42; 10 blackburn-rovers 42; 11 stoke 42; 12 burnley 42; 13 royal-arsenal 41; 14 west-bromwich-albion 39; 15 sunderland 37; 16 aston-villa 37; 17 blackpool 35; 18 leicester-fosse 35; 19 sheffield-united 35; 20 fulham 34; 21 wolverhampton-wanderers 30; 22 small-heath 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League"
+    ],
+    "notes": "FIX-SCO65-A (SCO65-03): the season before the 1965-66 start, promoted from the staged R-175 press-1965-manchester-united-first-champions-1964-65 (docs/data/staging/era/events.json, its full table checked in code there). History before the start season (D17): the qualification graph reads it for the 1965-66 continental entries (champion, Fairs Cup city invitations) when the save has played no 1964-65 season."
+  },
+  {
+    "id": "history-league-table-1964-65-scottish-first",
+    "kind": "other",
+    "date": "1965",
+    "competition": "scottish-league",
+    "clubs": [
+      "kilmarnock",
+      "heart-of-midlothian",
+      "dunfermline-athletic",
+      "hibernian",
+      "rangers",
+      "dundee",
+      "clyde",
+      "celtic",
+      "dundee-united",
+      "greenock-morton",
+      "partick-thistle",
+      "aberdeen",
+      "st-johnstone",
+      "motherwell",
+      "st-mirren",
+      "falkirk",
+      "airdrieonians",
+      "third-lanark"
+    ],
+    "summary": "Final 1964-65 Scottish Division One table (position, club, points): 1 kilmarnock 50; 2 heart-of-midlothian 50; 3 dunfermline-athletic 49; 4 hibernian 46; 5 rangers 44; 6 dundee 40; 7 clyde 40; 8 celtic 37; 9 dundee-united 36; 10 greenock-morton 33; 11 partick-thistle 32; 12 aberdeen 32; 13 st-johnstone 29; 14 motherwell 28; 15 st-mirren 24; 16 falkirk 21; 17 airdrieonians 14; 18 third-lanark 7.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
+    ],
+    "notes": "FIX-SCO65-A (SCO65-03): the season before the 1965-66 start, promoted from the staged R-178 press-1965-kilmarnock-scottish-division-one-champions-1964-65 (docs/data/staging/era/events.json, its full table checked in code there). History before the start season (D17): the qualification graph reads it for the 1965-66 continental entries (champion, Fairs Cup city invitations) when the save has played no 1964-65 season."
+  },
+  {
+    "id": "history-fa-cup-final-1964-65",
+    "kind": "other",
+    "date": "1965-05-01",
+    "competition": "fa-cup",
+    "clubs": [
+      "liverpool",
+      "leeds-united"
+    ],
+    "summary": "1964-65 FA Cup final: Liverpool 2-1 Leeds United after extra time, Wembley Stadium, 1 May 1965.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Cup_final"
+    ],
+    "notes": "FIX-SCO65-A: winner first, then the beaten finalist (the Cup Winners' Cup's runner-up fallback), promoted from the staged R-175 fa-1965-cup-final-liverpool-leeds-united. History before the start season (D17)."
+  },
+  {
+    "id": "history-scottish-cup-final-1964-65",
+    "kind": "other",
+    "date": "1965-04-24",
+    "competition": "scottish-cup",
+    "clubs": [
+      "celtic",
+      "dunfermline-athletic"
+    ],
+    "summary": "1964-65 Scottish Cup final: Celtic 3-2 Dunfermline Athletic, Hampden Park, 24 April 1965.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "notes": "FIX-SCO65-A: winner first, then the beaten finalist (the Cup Winners' Cup's runner-up fallback), promoted from the staged R-178 press-1965-0424-scottish-cup-final-celtic-dunfermline. History before the start season (D17)."
   }
 ]

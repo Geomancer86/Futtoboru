@@ -127,7 +127,7 @@ public final class Preseason {
         String ground = club.getStadium() != null && club.getStadium().getName() != null ? club.getStadium().getName()
                 : club.getName();
         Message m = CommitteeManager.letter(game, club, c, MSG_WELCOME, today, "msg_preseason_welcome_title",
-                "msg_preseason_welcome_text", owner(game), members.toString().trim(), ground,
+                "msg_preseason_welcome_text", owner(game), members.toString().strip(), ground,
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club))); // FIX-WAGEBAND65
         LetterTokens.append(m, practiceParagraph(game, club, today)); // LINK-ALL-03: keeps the letter's spans
@@ -223,7 +223,7 @@ public final class Preseason {
      */
     static boolean trainingSettled(Context c) {
         ClubTraining t = c.club().getTraining();
-        return (t != null && (t.isChosen() || t.isSettled()))
+        return (t != null && ((t.isChosen() && !t.isTrainerWeek()) || t.isSettled())) // SHEET-ECS: not the trainer's
                 || com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(c.game(), c.club());
     }
 

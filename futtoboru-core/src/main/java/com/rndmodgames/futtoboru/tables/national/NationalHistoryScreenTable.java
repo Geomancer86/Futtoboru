@@ -86,7 +86,7 @@ public class NationalHistoryScreenTable extends VisTable {
                     NationalUx.side(menuManager, e.home()),
                     NationalUx.piece(e.homeGoals() + "-" + e.awayGoals(), "text.primary"),
                     NationalUx.side(menuManager, e.away()),
-                    NationalUx.piece("(" + competition(e.competition()) + ")", "text.secondary"));
+                    NationalUx.piece("(" + competition(e.competition(), e.day()) + ")", "text.secondary"));
         }
         flow.with(results);
 
@@ -96,7 +96,7 @@ public class NationalHistoryScreenTable extends VisTable {
         }
         for (NationalHistory.Man m : page.capsLeaders()) {
             NationalUx.row(caps, EntityLink.toPlayer(menuManager, m.player(), m.name()), NationalUx.piece(
-                    LanguageModLoader.format(m.caps() == 1 ? "uxp30_hist_cap_one" : "uxp30_hist_caps", m.caps(), m.goals()),
+                    com.rndmodgames.futtoboru.engine.internationals.NationalWords.capsAndGoals(m.caps(), m.goals()),
                     "text.primary"));
         }
         flow.with(caps);
@@ -107,7 +107,7 @@ public class NationalHistoryScreenTable extends VisTable {
         }
         for (NationalHistory.Man m : page.scorers()) {
             NationalUx.row(scorers, EntityLink.toPlayer(menuManager, m.player(), m.name()), NationalUx.piece(
-                    LanguageModLoader.format("uxp30_hist_goals", m.goals(), m.caps()), "text.primary"));
+                    com.rndmodgames.futtoboru.engine.internationals.NationalWords.goalsInCaps(m.goals(), m.caps()), "text.primary"));
         }
         flow.with(scorers);
 
@@ -129,7 +129,7 @@ public class NationalHistoryScreenTable extends VisTable {
             line(lineups, LanguageModLoader.getValue("nat67_printed_note"), "text.secondary");
             for (NationalHistory.Printed p : printed) {
                 line(lineups, LanguageModLoader.format("nat67_printed_line", GameFormat.mediumDate(p.date()),
-                        p.opponent(), competition(p.competition()), String.join(", ", p.xi())), "text.primary");
+                        p.opponent(), competition(p.competition(), p.date()), String.join(", ", p.xi())), "text.primary");
             }
             flow.with(lineups);
         }
@@ -212,10 +212,10 @@ public class NationalHistoryScreenTable extends VisTable {
         return LanguageModLoader.format("uxp30_hist_never", CallUps.countryName(country), name);
     }
 
-    private static String competition(String c) {
+    private static String competition(String c, java.time.LocalDate day) {
         return c == null || c.isBlank() ? LanguageModLoader.getValue("nat_desk_friendly")
                 : AiWindows.KIND_FRIENDLY.equals(c) ? LanguageModLoader.getValue("nat_desk_friendly")
-                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : c;
+                        : AiWindows.KIND_TOUR.equals(c) ? LanguageModLoader.getValue("nat_desk_tour") : NationalUx.competitionName(c, day);
     }
 
     private static VisTable card(String name, String heading) {

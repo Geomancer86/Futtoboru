@@ -38,6 +38,9 @@ MIN_BUCKET = 30
 TOOL = "tools/data/build_name_pools.py"
 BAR_RULE = ("a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is "
             "re-drawn: it is a sourced man's name")
+FAMOUS_COACHES = Path(__file__).resolve().parent / "famous_coach_surnames.json"  # JUJ-07: hand list per country
+OFFICIAL_FILES = ("presidents_*.json", "chairmen_*.json", "afa_officeholders_*.json")  # POL-BAR, in staging/proposed
+OFFICIAL_ID = re.compile(r"(president|chairman|secretary|treasurer|afa)")
 INITIAL = re.compile(r"^\w\.?$")
 NAME = re.compile(r"^[^\W\d_]+(?:['’\- ][^\W\d_]+)*$")
 YEAR = re.compile(r"^(\d{4})")
@@ -92,6 +95,43 @@ def usable(p: dict):
     return c, d, f, l
 
 
+def name_splits(full) -> list:
+    """(first, last) candidates of a printed full name: its first given name with every tail of the other
+    non-initial words ("Santiago Saccol" -> [(Santiago, Saccol)]; "Raul H. Colombo" -> [(Raul, Colombo)])."""
+    if not isinstance(full, str):
+        return []
+    toks = [t for t in full.split() if not INITIAL.match(t) and NAME.match(t)]
+    if len(toks) < 2:
+        return []
+    return [(toks[0], " ".join(toks[i:])) for i in range(1, len(toks))]
+
+
+def official_names(gamedata: Path = GAMEDATA, staging: Path = STAGING) -> list:
+    """POL-BAR (D89): (first, last) of every real president, chairman, secretary and association office-holder in the
+    record, with or without a birth date: people of the packs and staging that hold an office or whose id says so,
+    the name rows of the staged president/chairman files (`proposed/` beside the staging people) and the AFA
+    office-holder people. A generated official never carries one of these full names (`barred`)."""
+    out = []
+    people = pack_people(gamedata) + (read_people(staging) if staging.exists() else [])
+    for p in people:
+        if isinstance(p, dict) and not is_generated(p) and (p.get("office") or OFFICIAL_ID.search(str(p.get("id", "")))):
+            f, l = first_name(p.get("firstName")), last_name(p.get("lastName"))
+            if f and l:
+                out.append((f, l))
+    proposed = staging.parent / "proposed"
+    for pattern in OFFICIAL_FILES:
+        for f in sorted(proposed.glob(pattern)) if proposed.exists() else []:
+            doc = json.loads(f.read_text(encoding="utf-8"))
+            if not isinstance(doc, dict):
+                continue
+            for r in doc.get("rows", []):
+                out.extend(name_splits(r.get("name")))
+            for r in doc.get("people", []):
+                if isinstance(r, dict) and r.get("firstName") and r.get("lastName"):
+                    out.extend(name_splits(f"{r['firstName']} {r['lastName']}"))
+    return out
+
+
 def read_people(path: Path) -> list:
     data = json.loads(path.read_text(encoding="utf-8"))
     return data if isinstance(data, list) else []
@@ -118,6 +158,13 @@ def pack_people(gamedata: Path = GAMEDATA) -> list:
 def read_extras(folder: Path = EXTRA) -> list:
     """The hand-made era pools, file-name order."""
     return [json.loads(f.read_text(encoding="utf-8")) for f in sorted(folder.glob("*.json"))] if folder.exists() else []
+
+
+def read_famous(path: Path = FAMOUS_COACHES) -> dict:
+    """JUJ-07: country -> surnames of famous real coaches (keys starting with _ are comments)."""
+    if not path.exists():
+        return {}
+    return {k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items() if not k.startswith("_")}
 
 
 def read_female(folder: Path = FEMALE) -> list:
@@ -147,10 +194,10 @@ def female_rows(table: dict) -> list:
 
 
 def build(packs: list, staging: list, countries: set, min_people: int = MIN_PEOPLE, min_bucket: int = MIN_BUCKET,
-          extras: list = (), female: list = ()) -> dict:
+          extras: list = (), female: list = (), officials: list = ()) -> dict:
     """country -> name_pool record."""
     buckets = {"packs": defaultdict(list), "staging": defaultdict(list)}
-    everyone = []  # (first, last) of every sourced man, for the bar
+    everyone = list(officials)  # (first, last) of every sourced man (and real office-holder), for the bar
     seen = set()
     for origin, people in (("packs", packs), ("staging", staging)):
         for p in people:
@@ -206,6 +253,9 @@ def build(packs: list, staging: list, countries: set, min_people: int = MIN_PEOP
                 barred.setdefault(full.casefold(), full)
         out[c] = {"country": c, "generatedBy": TOOL, "barRule": BAR_RULE, "decades": rows,
                   "barred": sorted(barred.values(), key=lambda s: (s.casefold(), s))}
+        famous = read_famous().get(c)
+        if famous:  # JUJ-07: surnames a generated trainer never carries
+            out[c]["barredSurnames"] = sorted(set(famous), key=lambda x: (x.casefold(), x))
         for t in female:  # SUCC-12
             if c in t.get("countries", []):
                 out[c]["female"] = female_rows(t)
@@ -233,7 +283,7 @@ def run(gamedata: Path = GAMEDATA, staging: Path = STAGING, check: bool = False,
     countries = {c["id"] for c in read_people(gamedata / "core" / "countries.json")}
     pools = build(pack_people(gamedata), read_people(staging) if staging.exists() else [], countries,
                   min_people=MIN_PEOPLE, min_bucket=MIN_BUCKET, extras=read_extras(extra),
-                  female=read_female())
+                  female=read_female(), officials=official_names(gamedata, staging))
     outdir = gamedata / "core" / "names"
     changed = []
     wanted = {outdir / f"{c}.json": dump(r) for c, r in pools.items()}

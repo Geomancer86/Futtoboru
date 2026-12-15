@@ -46,7 +46,9 @@ class Argentina1965DayOneTests extends BaseTest {
     @Test
     void theAfaPyramidHasItsFourLeaguesWithTheirClubsAndFixtures() {
         assertTrue(run.problems.isEmpty(), run.problems.toString());
-        List<League> leagues = run.game.getMainAuthority().getLeagues();
+        // the main authority also lists the regional Federacion Tucumana (D85 data); the AFA pyramid is the Primera A-D
+        List<League> leagues = run.game.getMainAuthority().getLeagues().stream()
+                .filter(l -> l.getName().startsWith("Argentine Primera")).toList();
         System.out.println("PR13 leagues: " + leagues.stream()
                 .map(l -> l.getName() + "=" + l.getLeagueClubs().size()).toList());
         assertEquals(4, leagues.size(), "Primera A, B, C and D");

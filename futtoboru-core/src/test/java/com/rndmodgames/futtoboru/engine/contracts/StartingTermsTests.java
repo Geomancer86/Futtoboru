@@ -94,6 +94,17 @@ class StartingTermsTests extends BaseTest {
         }
     }
 
+    /** FIX-REV88-09c: the shilling rounding never leaves the cut bill over the means it was cut to */
+    @Test
+    void theCutBillIsWithinTheMeans() {
+        Club c = club(16, 10000, 31); // 16 men at 31s: 24.80 a week
+        BigDecimal means = new BigDecimal("20.61");
+        StartingTerms.cutToMeans(c, means);
+        BigDecimal bill = ContractTerms.wageBill(c, false);
+        assertTrue(bill.compareTo(means) <= 0, "bill " + bill + " means " + means);
+        assertTrue(bill.compareTo(means.subtract(BigDecimal.ONE)) > 0, "within a pound of it: " + bill);
+    }
+
     @Test
     void aSmallGroundCutsItsWagesToItsMeans() {
         ContractBand league = ContractBand.defaults().get(0);
@@ -107,6 +118,19 @@ class StartingTermsTests extends BaseTest {
             assertTrue(ContractBand.shillings(k.getWeeklyWage()) >= StartingTerms.MIN_WAGE_SHILLINGS);
             assertTrue(k.getSummerWage().compareTo(k.getWeeklyWage()) < 0);
         }
+    }
+
+    /** FIX-JUJ-C: a club paying its men all year (52 weeks) has a weekly wage means of 35/52 of a summer-pay club's */
+    @Test
+    void aYearRoundPayerPlansItsWagesOverAYear() {
+        ClubEconomy economy = fourPence();
+        Club seasonal = club(18, 5000, 40);
+        Club yearRound = club(18, 5000, 40);
+        yearRound.setWageScale(BigDecimal.ONE);
+        BigDecimal a = StartingTerms.weeklyMeans(seasonal, 5000, economy, 11);
+        BigDecimal b = StartingTerms.weeklyMeans(yearRound, 5000, economy, 11);
+        double ratio = b.doubleValue() / a.doubleValue();
+        assertEquals(35.0 / 52.0, ratio, 0.01, "year-round " + b + " v seasonal " + a);
     }
 
     /** FIX-AIDEBT2: the means are what the gate counts after GRD-02's leakage, not what was paid; worse gatemen, less */

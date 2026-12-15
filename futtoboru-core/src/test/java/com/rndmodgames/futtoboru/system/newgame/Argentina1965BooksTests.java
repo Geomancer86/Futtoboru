@@ -169,7 +169,14 @@ class Argentina1965BooksTests extends BaseTest {
     @Test
     void theWageBillIsThePacksAndTheSociosAreCounted() {
         BigDecimal week = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(boca, false);
-        BigDecimal expected = pack.wageBill().divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
+        // ECO-ARG-MEANS (D85, D31): Boca's pack bill (33.97M) is a band's placeholder median (squads.json "wageBillFit":
+        // "means", not a sourced bill), so the start cuts it down, never up, to what the ground (at the gate's own dated
+        // price) and the socios' dues carry (PackBooks.fitToMeans, FIX-NAC67-I): 27.38M a year, 526524.65 a week, pinned
+        // here (was the whole pack bill, 653211.54, before the means were reckoned at the real admission price)
+        assertTrue(pack.fitToMeans(), "Boca's bill is the generated placeholder: only that kind is cut to the means");
+        BigDecimal packWeek = pack.wageBill().divide(BigDecimal.valueOf(52), 2, RoundingMode.HALF_UP);
+        assertTrue(week.compareTo(packWeek) < 0, "cut down only, never above the pack's bill: " + week + " vs " + packWeek);
+        BigDecimal expected = new BigDecimal("526524.65");
         assertTrue(week.subtract(expected).abs().compareTo(expected.multiply(new BigDecimal("0.02"))) < 0,
                 "a playing week's pay is the wage bill over 52 weeks: " + week + " vs " + expected);
         assertEquals(58200, pack.socios());
@@ -195,7 +202,7 @@ class Argentina1965BooksTests extends BaseTest {
         assertNotNull(dues, "the 1st of February books the socios' dues");
         assertEquals(LocalDate.of(1965, 2, 1), dues.getDay().toLocalDate());
         int band = MemberClubs.duesBand(boca);
-        BigDecimal expected = BigDecimal.valueOf(100 * MemberClubs.DUES_BAND_SHARES[band])
+        BigDecimal expected = BigDecimal.valueOf(25 * MemberClubs.DUES_BAND_SHARES[band])
                 .multiply(BigDecimal.valueOf(dues.getSocios())).setScale(2, RoundingMode.HALF_UP);
         assertEquals(0, expected.compareTo(dues.getAmount()), "socios x the band's due in m$n: " + dues.getAmount());
         BigDecimal paid = BigDecimal.ZERO;
@@ -257,7 +264,7 @@ class Argentina1965BooksTests extends BaseTest {
         assertEquals(0, ar93.duesTop(), "1891/1893 dues stay in 1888 pence at the price level");
         assertEquals(24, ar93.duesPence());
         assertEquals(0, MemberClubs.row("argentina", LocalDate.of(1960, 1, 1)).duesTop());
-        assertEquals(100, MemberClubs.row("argentina", LocalDate.of(1965, 1, 1)).duesTop());
+        assertEquals(25, MemberClubs.row("argentina", LocalDate.of(1965, 1, 1)).duesTop());
         assertTrue(MemberClubs.row("england", LocalDate.of(1965, 8, 1)) == null, "England has no member row");
     }
 }

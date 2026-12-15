@@ -381,8 +381,11 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
             Person p;
             if (l.member() != null) {
                 locals.remove(l);
-                p = madeUp(l.member().getName(), l.member().getLastname(),
-                        l.member().getBirthYear() != null ? l.member().getBirthYear() : day.getYear() - 45, "gentleman-amateur");
+                int birth = l.member().getBirthYear() != null ? l.member().getBirthYear() : day.getYear() - 45;
+                if (day.getYear() - birth > LOCAL_MAX_AGE) {
+                    return local(); // FIX-SUCC: the age cap holds for the committee too; he stays off the card
+                }
+                p = madeUp(l.member().getName(), l.member().getLastname(), birth, "gentleman-amateur");
                 mark(p, "succession_kind_why_committee", clubName);
                 return p;
             }
@@ -448,7 +451,7 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
             p.setCountry(country);
             p.setCurrentCountry(country);
             p.setBackgroundId(Backgrounds.idOrDefault(background));
-            p.setBirthDate(LocalDateTime.of(birthYear, 1, 1, 0, 0)
+            p.setBirthDate(LocalDateTime.of(birthYear, 1, 1, 0, 0) // SEASON-WINDOW-OK: a birth date, not a season
                     .plusDays(rng.fork("born:" + name + lastname).nextInt(365)));
             p.setReputation(Math.max(0, Math.min(100,
                     Backgrounds.startFame(Backgrounds.of(p)) + Succession.FAME_PER_RANK * rank)));

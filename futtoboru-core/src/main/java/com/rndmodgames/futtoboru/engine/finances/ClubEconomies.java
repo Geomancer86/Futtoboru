@@ -25,12 +25,17 @@ public final class ClubEconomies {
      */
     public static ClubEconomy of(SaveGame game, Club club, LocalDate day) {
         int season = club != null ? ContractCalendar.seasonOf(club, day) : ContractCalendar.seasonOf(day);
-        return ClubEconomy.forStanding(rows(club, season), ContractManager.standingOf(game, club, season)).forClub(club);
+        return ClubEconomy.forStanding(rows(club, season), ContractManager.standingOf(game, club, season), countryId(club)).forClub(club);
     }
 
     /** POL-02: the rows in force in {@code season} (the club's own calendar) for a club of {@code standing} */
     public static ClubEconomy ofSeason(Club club, int season, String standing) {
-        return ClubEconomy.forStanding(rows(club, season), standing).forClub(club);
+        return ClubEconomy.forStanding(rows(club, season), standing, countryId(club)).forClub(club);
+    }
+
+    /** ECO-SCO65: the club's country (data id) for a country's own economy rows, null without one */
+    private static String countryId(Club club) {
+        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
     }
 
     private static java.util.List<ClubEconomy> rows(Club club, int season) {

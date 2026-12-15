@@ -244,6 +244,63 @@ public final class Postponements {
         return out;
     }
 
+    /** ASM-23b: why a league match was put off while the players are on strike ({@link Match#getPostponedWhy()}). */
+    public static final String STRIKE_WHY = "strike";
+    public static final String MSG_STRIKE = "MATCH_STRIKE";
+
+    /**
+     * ASM-23b: while the players of a country are on strike ({@link com.rndmodgames.futtoboru.engine.era.Consequences#strikeCountries})
+     * each League match of its clubs due today is put off by the League's rearranging rule, at most the row's
+     * {@code strikeCap} times per match (then it is played: the fixture is never lost). Every club alike (D31); the
+     * player's club gets a letter with the why when it is one of the two.
+     *
+     * @return the matches put off today
+     */
+    public static List<Match> strikeDaily(SaveGame game, LocalDate today, Consumer<Message> letters) {
+        List<Match> out = new ArrayList<>();
+        if (game == null || today == null || game.getAllClubs() == null) {
+            return out;
+        }
+        java.util.Set<String> countries = com.rndmodgames.futtoboru.engine.era.Consequences.strikeCountries(game, today);
+        if (countries.isEmpty()) {
+            return out;
+        }
+        for (Match match : todaysMatches(game, today)) {
+            Club home = game.getClubById(match.getHomeClubId());
+            Club away = game.getClubById(match.getAwayClubId());
+            String country = home == null || home.getCountry() == null ? null : home.getCountry().getDataId();
+            if (away == null || match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH
+                    || country == null || !countries.contains(country)) {
+                continue;
+            }
+            int before = match.getPostponements() != null ? match.getPostponements() : 0;
+            if (before >= com.rndmodgames.futtoboru.engine.era.Consequences.strikeCap(country, today)) {
+                continue;
+            }
+            LocalDateTime from = match.getMatchDateTime();
+            LocalDate day = postponeFor(game, match, today, STRIKE_WHY);
+            if (day == null) {
+                continue;
+            }
+            out.add(match);
+            Club mine = game.getCurrentClub();
+            if (letters != null && mine != null && (mine.getId().equals(home.getId()) || mine.getId().equals(away.getId()))) {
+                Message m = new Message();
+                m.setCategory(MessageCategory.MATCH);
+                m.setMessageType(MSG_STRIKE);
+                m.setPriority(MessagePriority.NORMAL);
+                m.setTitle(LanguageModLoader.format("msg_postponed_title", name(home), name(away),
+                        GameFormat.mediumDate(from.toLocalDate())));
+                m.setPlainTextMessage(LanguageModLoader.getValue("asm23b_strike_why") + "\n\n"
+                        + LanguageModLoader.format("msg_postponed_league", GameFormat.weekdayDate(day)));
+                m.setIsRead(false);
+                m.setIsDeleted(false);
+                letters.accept(m);
+            }
+        }
+        return out;
+    }
+
     /** WEATHER-01: the factor on a home ground's unfit odds: {@link #DRAINED_UNFIT} with drains and cover, else 1. */
     static double drainFactor(Match match, Club home) {
         return !NeutralVenues.isNeutral(match) && com.rndmodgames.futtoboru.engine.grounds.GroundWorks.built(home,

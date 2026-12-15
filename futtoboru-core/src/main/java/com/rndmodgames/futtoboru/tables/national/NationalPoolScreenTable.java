@@ -233,9 +233,11 @@ public class NationalPoolScreenTable extends VisTable {
                 }
             }
         }
+        String men = com.rndmodgames.localization.GameFormat.plural("uxp30_men", going.size());
+        String how = com.rndmodgames.localization.GameFormat.plural("uxp30_clubs", clubs.size());
         VisLabel cost = NationalUx.prose(mine == 0
-                ? LanguageModLoader.format("uxp30_pool_cost_none", going.size(), clubs.size())
-                : LanguageModLoader.format("uxp30_pool_cost", going.size(), clubs.size(), mine, own.getName()),
+                ? LanguageModLoader.format("uxp30_pool_cost_none", men, how)
+                : LanguageModLoader.format("uxp30_pool_cost", men, how, mine, own.getName()),
                 mine == 0 ? "text.secondary" : "text.primary");
         cost.setName(COST_NAME);
         summary.add(cost).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();

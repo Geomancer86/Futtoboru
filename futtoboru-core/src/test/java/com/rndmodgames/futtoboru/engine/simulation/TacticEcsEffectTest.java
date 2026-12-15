@@ -72,6 +72,7 @@ class TacticEcsEffectTest {
         double passes, lofted, headers, crosses, clears, crossField;
         double keeperPunts, keeperThrows, keeperReach;
         double lineSum, lineN, markSum, markN, widthSum, widthN, chSum, chN, wingSum, wingN;
+        double pressersOwn, pressOwnN, pressersHigh, pressHighN; // CAL-TAC66: by where the ball is
         double pressers, pressN, keeperCharges, rushTicks, fwdCharges, reserveEnd, matches;
         double restartsByBack, restarts;
 
@@ -97,6 +98,14 @@ class TacticEcsEffectTest {
 
         double press() {
             return pressers / pressN;
+        }
+
+        double pressOwnThird() {
+            return pressersOwn / Math.max(1, pressOwnN);
+        }
+
+        double pressUpfield() {
+            return pressersHigh / Math.max(1, pressHighN);
         }
 
         double puntShare() {
@@ -144,8 +153,13 @@ class TacticEcsEffectTest {
     }
 
     private static EcsMatchEngine engine() {
+        return engine(java.util.Map.of());
+    }
+
+    /** The unwatched clock with an era's tuning laid over it (FIX-CAL88: era/scoring.json rows). */
+    private static EcsMatchEngine engine(java.util.Map<String, Double> era) {
         TickProfiles data = TickProfiles.loadDefault();
-        return new EcsMatchEngine(data.apply(new PhysicsParams(), data.unwatched(null)));
+        return new EcsMatchEngine(data.apply(new PhysicsParams(), data.unwatched(null)).withTuning(era));
     }
 
     /** A 2-3-5 of average men; with {@code kicker}, the right back takes corners and throws best of all. */
@@ -178,10 +192,14 @@ class TacticEcsEffectTest {
     }
 
     static Tally play(Tactic home, boolean kicker) {
+        return play(home, kicker, engine());
+    }
+
+    static Tally play(Tactic home, boolean kicker, EcsMatchEngine engine) {
         Tally t = new Tally();
         for (int s = 0; s < SEEDS; s++) {
             String key = "tac03-" + s;
-            EcsMatchEngine.Live live = engine().start(input(key, home, kicker),
+            EcsMatchEngine.Live live = engine.start(input(key, home, kicker),
                     RandomSource.seeded(1888L + s).fork("match:" + key));
             observe(live, t);
         }
@@ -308,6 +326,11 @@ class TacticEcsEffectTest {
                 }
                 if (defending && Math.hypot(ball.x - b.x, ball.y - b.y) < 10) {
                     t.pressers++;
+                    if (s * ball.x < -OWN_THIRD_M) {
+                        t.pressersOwn++;
+                    } else {
+                        t.pressersHigh++;
+                    }
                 }
                 MoveCommand mv = e.getComponent(MoveCommand.class);
                 if (mv != null && mv.charge) {
@@ -325,6 +348,11 @@ class TacticEcsEffectTest {
             }
             if (defending) {
                 t.pressN++;
+                if (s * ball.x < -OWN_THIRD_M) {
+                    t.pressOwnN++;
+                } else {
+                    t.pressHighN++;
+                }
             }
         }
         double reserve = 0;
@@ -376,6 +404,28 @@ class TacticEcsEffectTest {
     @Test
     void combinedMarksTighter() {
         less("defence:combined marker gap (m)", play(tactic("defence:combined"), false).mark(), control.mark());
+    }
+
+    /** CAL-TAC66: the ball this far into a side's own half counts as in its own third (about a third of the pitch). */
+    private static final double OWN_THIRD_M = 17;
+
+    /**
+     * CAL-TAC66: closing down goes to the man up the pitch; in the side's own third its extra man holds his place (he
+     * used to stand as a free second cover man there, a gain without a cost). FIX-CAL88: the post-war rule only
+     * (era/scoring.json sets ai.closingHoldsBack from 1946); before it, as in 1888, he goes in in his own third too.
+     */
+    @Test
+    void goToManClosesDownUpfieldNotInItsOwnThird() {
+        Tally t = play(tactic("closing:goToMan"), false, engine(java.util.Map.of("ai.closingHoldsBack", 1.0)));
+        double upfield = t.pressUpfield() - control.pressUpfield();
+        double own = t.pressOwnThird() - control.pressOwnThird();
+        System.out.println(String.format(Locale.ROOT, "CAL-TAC66 goToMan extra men near the ball: upfield %+.3f, own third %+.3f",
+                upfield, own));
+        assertTrue(upfield > own, "goToMan's extra man near the ball: upfield " + upfield + ", own third " + own);
+        Tally early = play(tactic("closing:goToMan"), false);
+        double ownEarly = early.pressOwnThird() - control.pressOwnThird();
+        System.out.println(String.format(Locale.ROOT, "FIX-CAL88 goToMan before 1946, own third %+.3f", ownEarly));
+        assertTrue(ownEarly > own, "before 1946 goToMan's extra man goes in in his own third: " + ownEarly + " v " + own);
     }
 
     @Test

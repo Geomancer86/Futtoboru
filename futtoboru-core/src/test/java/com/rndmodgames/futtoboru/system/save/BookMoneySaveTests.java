@@ -28,7 +28,6 @@ import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.finances.Amount;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
-import com.rndmodgames.futtoboru.engine.finances.CareerCurrency;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -37,16 +36,19 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
  * ECO-05 + ECO-06 (D73, ECONOMY_1965 §2.5): every club has a book money; a v9 save holds an Argentine club's books in
- * pesos m$n (the D71 engine pounds x 11.45) and the game keeps them in pesos in memory too. The D71 Argentine fixture
+ * pesos m$n (the D71 engine pounds at the dated m$n rate of the save's day; FX-ARG moved 1893 from the era 11.45 to
+ * the exchange table's 16.3296) and the game keeps them in pesos in memory too. The D71 Argentine fixture
  * climbs to v9 with its books converted once (a second load does not convert again, the same figures come back and
- * read as they did before ECO-06), and an English save is the same text after a round trip.
+ * the same pounds survive), and an English save is the same text after a round trip.
  */
 class BookMoneySaveTests {
 
     private static final String ARGENTINA = "saves/v0.6.2_1893_argentina_may.json.gz";
     private static final String ENGLAND = "saves/v0.6.1_1888-89_autumn.json.gz";
     private static final LocalDateTime AT = LocalDateTime.of(2000, 1, 1, 0, 0);
-    private static final BigDecimal PESOS = new BigDecimal("11.45");
+    /** FIX-BOOKSAVE: FX-ARG (17e770461) dated the m$n from 1881; on 1893-05-08 a pound is 16.3296 m$n, not the era 11.45 */
+    private static final BigDecimal PESOS = new BigDecimal("16.3296");
+    private static final java.time.LocalDate SAVE_DAY = java.time.LocalDate.of(1893, 5, 8);
 
     @TempDir
     static Path folder;
@@ -72,6 +74,8 @@ class BookMoneySaveTests {
 
     @Test
     void theV8StepConvertsAnArgentineClubOnceAndLeavesPoundsAlone() {
+        assertEquals(0, PESOS.compareTo(BookMoney.perPound("argentina", "ars-mn", data(),
+                SAVE_DAY)), "the dated m$n rate the saves convert at");
         String text = "{saveVersion:8,game:{gameDate:\"1893-05-08T04:00\"},clubs:["
                 + "{id:1,country:argentina,clubBalance:\"10.00\",committee:{startBalance:\"2\"},"
                 + "playerContracts:[{weeklyExpenses:\"0.10\",relegationWageDrop:\"5\",season:1893}],"
@@ -83,13 +87,13 @@ class BookMoneySaveTests {
         JsonValue ar = tree.get("clubs").child;
         JsonValue sc = ar.next;
         assertEquals("ars-mn", ar.getString("bookCurrency"));
-        assertEquals(0, new BigDecimal("114.5").compareTo(new BigDecimal(ar.getString("clubBalance"))));
-        assertEquals(0, new BigDecimal("22.9").compareTo(new BigDecimal(ar.get("committee").getString("startBalance"))));
+        assertEquals(0, new BigDecimal("163.296").compareTo(new BigDecimal(ar.getString("clubBalance"))));
+        assertEquals(0, new BigDecimal("32.6592").compareTo(new BigDecimal(ar.get("committee").getString("startBalance"))));
         JsonValue contract = ar.get("playerContracts").child;
-        assertEquals(0, new BigDecimal("1.145").compareTo(new BigDecimal(contract.getString("weeklyExpenses"))));
+        assertEquals(0, new BigDecimal("1.63296").compareTo(new BigDecimal(contract.getString("weeklyExpenses"))));
         assertEquals("5", contract.getString("relegationWageDrop"), "a percentage is not money");
         assertEquals(1893, contract.getInt("season"));
-        assertEquals(0, new BigDecimal("1145").compareTo(new BigDecimal(ar.get("budget").getString("expectedGates"))));
+        assertEquals(0, new BigDecimal("1632.96").compareTo(new BigDecimal(ar.get("budget").getString("expectedGates"))));
         assertEquals(Amount.GBP, sc.getString("bookCurrency"));
         assertEquals("10.00", sc.getString("clubBalance"), "a £ club's books are not touched");
 
@@ -162,10 +166,12 @@ class BookMoneySaveTests {
                 assertEquals(e.getValue(), c.getClubBalance(), c.getName() + ": a £ club keeps the same pounds");
                 continue;
             }
-            // ECO-06: the books are pesos in memory, and they read as the D71 career showed its pounds
+            // ECO-06: the books are pesos in memory. FIX-BOOKSAVE: since FX-ARG the desk reads them at the save day's
+            // dated rate, not the era 11.45 the D71 career showed, so the check is that the pounds survive exactly
             assertEquals(0, e.getValue().multiply(PESOS).compareTo(c.getClubBalance()), c.getName() + ": in pesos");
-            assertEquals(CareerCurrency.format(e.getValue(), c.getCountry().getCurrency()),
-                    BookMoney.text(c, c.getClubBalance()), c.getName() + ": the same figure on the desk");
+            assertEquals(0, e.getValue().compareTo(BookMoney.toPounds(c, c.getClubBalance(), SAVE_DAY)),
+                    c.getName() + ": the same pounds back at the day's rate");
+            assertTrue(BookMoney.text(c, c.getClubBalance()).startsWith("m$n "), c.getName() + ": the desk reads m$n");
         }
     }
 

@@ -2,7 +2,7 @@
   {
     "id": "argentine-metropolitano",
     "name": "Metropolitano",
-    "longName": "Campeonato Metropolitano of the Primera Division (Asociacion del Futbol Argentino)",
+    "longName": "Campeonato Metropolitano of the Primera Division (Asociación del Fútbol Argentino)",
     "type": "LEAGUE",
     "country": "argentina",
     "authority": "argentine-association-football-league",
@@ -80,7 +80,7 @@
   {
     "id": "argentine-nacional",
     "name": "Nacional",
-    "longName": "Campeonato Nacional of the Primera Division (Asociacion del Futbol Argentino)",
+    "longName": "Campeonato Nacional of the Primera Division (Asociación del Fútbol Argentino)",
     "type": "LEAGUE",
     "country": "argentina",
     "authority": "argentine-association-football-league",
@@ -137,9 +137,103 @@
     ]
   },
   {
+    "id": "argentine-reclasificatorio",
+    "name": "Reclasificatorio",
+    "longName": "Torneo Reclasificatorio of the Primera Division and Primera B (Asociación del Fútbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-08-13T00:00:00",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html",
+      "https://www.rsssf.org/tablesa/arg68.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+    ],
+    "notes": "FIX-NAC67-E (D85, RB3-ARG67R): the stage that decided promotion and relegation between the Primera and Primera B in 1967 and 1968 (es Wikipedia: no promedios). Ten clubs, one table home and away: the Metropolitano's 9th to 11th of each zone and Primera B's first four (1967: the first two of each of its two zones); the first six play the Primera next year. 1967: 13 August to 23 December (Newell's first; Union and Deportivo Espanol down, Tigre and Los Andes up); 1968: Quilmes first (Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). Who plays it and the places are the pyramid link's (argentina-afa, kind reclassification); the game plays it once both final tables are in (ReclassificationStage), never from the real results (D17).",
+    "table": [
+      {
+        "from": "1967",
+        "until": "1968",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_DIFFERENCE",
+          "GOALS_SCORED",
+          "LOTS"
+        ],
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg67.html"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win (Newell's 23 from 8 wins and 7 draws in 18, RSSSF arg67); the tie-break is not printed (placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "until": "1967",
+        "kind": "groups",
+        "groups": 1,
+        "groupSize": 10,
+        "legs": 2,
+        "qualify": 6,
+        "opens": "08-13",
+        "closes": "12-23",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_DIFFERENCE",
+          "GOALS_SCORED",
+          "LOTS"
+        ],
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg67.html"
+        ],
+        "confidence": "medium",
+        "notes": "One group of ten, home and away (18 matches a club, 90 in all, RSSSF arg67); the first six (qualify) play the Primera. NAC67-20: played 13 August to 23 December 1967, one round a week (RSSSF arg67, staged results_1967_argentina-reclasificacion: round 1 on 13 Aug, round 18 on 23 Dec); the game opens it on `opens` and plays a round a Sunday when the rounds fit by `closes`. Its inputs: the Metropolitano's zones ended in July (final 6 August), so the 9th to 11th are known by 13 August; the real Primera B played two zones of 10 and 11 whose last match was on 5 August (staged results_1967_argentina-b, RB3-ARG66B), so its entrants (the first two of each zone) are known by then. FIX-NAC67-H: the game's Primera B 1967 is those two zones (the stages block of argentine-primera-b), so the stage opens on `opens`; the title play-off of the zones (placeholder days) can put it a few days later."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 1,
+        "groupSize": 10,
+        "legs": 2,
+        "qualify": 6,
+        "opens": "08-02",
+        "closes": "12-07",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_DIFFERENCE",
+          "GOALS_SCORED",
+          "LOTS"
+        ],
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg68.html"
+        ],
+        "confidence": "medium",
+        "notes": "One group of ten, home and away (18 matches a club, 90 in all, RSSSF arg68); the first six (qualify) play the Primera. NAC67-20: played 2 August to 7 December 1968 (RSSSF arg68, staged results_1968_argentina-reclasificatorio: round 1 on 2 Aug, round 18 on 7 Dec); FIX-NAC67-H: the game's Primera B 1968 is one table of one round robin ending 14 July as the real one (staged results_1968_argentina-b), so the stage opens on `opens`."
+      }
+    ]
+  },
+  {
     "id": "argentine-torneo-regional",
     "name": "Torneo Regional",
-    "longName": "Torneo Regional of the Asociacion del Futbol Argentino (the interior leagues qualifier for the Nacional)",
+    "longName": "Torneo Regional of the Asociación del Fútbol Argentino (the interior leagues qualifier for the Nacional)",
     "type": "LEAGUE",
     "country": "argentina",
     "authority": "argentine-association-football-league",
@@ -394,7 +488,7 @@
   {
     "id": "argentine-primera-b",
     "name": "Argentine Primera B",
-    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "longName": "Primera B, the second division of the Asociación del Fútbol Argentino",
     "type": "LEAGUE",
     "country": "argentina",
     "level": 2,
@@ -403,12 +497,42 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
     ],
     "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
-    "authority": "argentine-association-football-league"
+    "authority": "argentine-association-football-league",
+    "stages": [
+      {
+        "from": "1967",
+        "until": "1967",
+        "kind": "groups",
+        "groups": 2,
+        "groupSize": 11,
+        "legs": 2,
+        "qualify": 2,
+        "opens": "03-04",
+        "closes": "08-05",
+        "sources": ["https://www.rsssf.org/tablesa/arg2-67.html"],
+        "confidence": "medium",
+        "notes": "FIX-NAC67-H (D85, RB3-ARG66B): Primera B 1967 was two zones, A of 10 clubs and B of 11, home and away, 4 March to 5 August (RSSSF arg2-67, staged results_1967_argentina-b: 200 matches, first on 4 March, last on 5 August); the first two of each zone (Tigre, Los Andes; Defensores de Belgrano, Almagro) played the Primera's Reclasificatorio (the pyramid link's lowerPlaces, read in each zone), the Defensores v Tigre play-off for the title was on 29 July. The other clubs went on to the Promocional and the Primera B Reclasificacion, which are not played in the game. A world with no sourced zone lists (the data edition's sections) deals its clubs in a snake over the two zones (placeholder, D30); the title play-off is the game's own (placeholder days)."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 1,
+        "groupSize": 19,
+        "legs": 1,
+        "qualify": 4,
+        "opens": "03-09",
+        "closes": "07-14",
+        "sources": ["https://www.rsssf.org/tablesa/arg2-68.html"],
+        "confidence": "medium",
+        "notes": "FIX-NAC67-H (D85, RB3-ARG66B): Primera B 1968 was one table of 19 clubs, each club once against every other (18 rounds, 171 matches), 9 March to 14 July (RSSSF arg2-68, staged results_1968_argentina-b); its first four (Almagro, Nueva Chicago, Union, Moron) played the Primera's Reclasificatorio (the pyramid link's lowerPlaces). The Promocional and the Primera B Reclasificatorio that followed are not played in the game."
+      }
+    ]
   },
   {
     "id": "argentine-primera-c",
     "name": "Argentine Primera C",
-    "longName": "Primera C, the third division of the Asociacion del Futbol Argentino",
+    "longName": "Primera C, the third division of the Asociación del Fútbol Argentino",
     "type": "LEAGUE",
     "country": "argentina",
     "level": 3,
@@ -422,7 +546,7 @@
   {
     "id": "argentine-primera-d",
     "name": "Argentine Primera D (Primera Aficionados)",
-    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociacion del Futbol Argentino",
+    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociación del Fútbol Argentino",
     "type": "LEAGUE",
     "country": "argentina",
     "level": 4,

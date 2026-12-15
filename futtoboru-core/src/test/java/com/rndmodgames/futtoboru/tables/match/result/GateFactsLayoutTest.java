@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.result;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -106,7 +107,7 @@ class GateFactsLayoutTest extends ScreenHarness {
             assertNotNull(fill, "the fill line");
             assertTrue(fill.getText().toString().contains("A full house") && fill.getText().toString().contains("95%"),
                     fill.getText().toString());
-            assertTrue(text(screen).contains(LanguageModLoader.getValue("pmg_gross_label")));
+            assertFalse(text(screen).contains(LanguageModLoader.getValue("pmg_gross_label"))); // FIX-TICKER-GATE: no deduction, one figure
             assertFits(stage, screen, "960x540 home fill");
         } finally {
             stage.dispose();

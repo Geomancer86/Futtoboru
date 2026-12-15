@@ -10,13 +10,16 @@
       "drawPull": 0.0,
       "ecs": {
         "ai.coverBehindMinM": 2.8,
-        "action.diveReachMinM": 0.4,
-        "action.diveReachMaxM": 0.62,
-        "action.awayNoiseGain": 0.6
+        "ai.coverHoldsBehindMate": 1,
+        "ai.closingHoldsBack": 1,
+        "ai.chargeBehindCos": 0.4,
+        "action.diveReachMinM": 0.15,
+        "action.diveReachMaxM": 0.35,
+        "action.awayNoiseGain": 0.7
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45 Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest)."
+      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45; FIX-FOULS65: the cover man holds his tight point while the first defender is on the carrier (coverHoldsBehindMate), not a second man going in (fouls ~50 to ~25 a match) Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest). CAL-DRIFT (ecs-0.75): measured with AI clubs' career sheets (Cal65AdvisoryTest -Dcal65.ai=true, CalDriftBandsTest) after FIX-FOULS65 and TAC66: keepers 0.40/0.62 to 0.15/0.35 (England 1965-66 four divisions 2.95/2.42/2.47/2.19 to ~3.2/3.0/3.0/3.1 goals a game with the passing fix and the division rows; fouls 25-27, own goals 3-6 %). CAL-DRAWS (ecs-0.76): away noise 0.6 to 0.7 (AI sheets, 400 fixtures a division: home wins 48-51.5 % to 52-54 %, real 52-55). FIX-CAL88 (ecs-0.82): closing down holds back in the own third (CAL-TAC66) from here only (ai.closingHoldsBack; before 1946 the extra man goes in anywhere: 1888-89 4.93 to ~4.47 goals a game, real 4.45)."
     },
     {
       "id": "postwar-scotland",
@@ -27,13 +30,13 @@
       "strengthExponent": 2.5,
       "ecs": {
         "ai.coverBehindMinM": 3.5,
-        "action.diveReachMinM": 0.22,
-        "action.diveReachMaxM": 0.45,
+        "action.diveReachMinM": 0.15,
+        "action.diveReachMaxM": 0.35,
         "action.awayNoiseGain": 0.4
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "real 1965-66 Scotland: 3.7 goals a game, draws 16-22%, home wins 51%, home goal share 0.57-0.59; keeps the clock's keeper Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest); docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS: keeps the clock's keeper (engine/ticks.json 0.22/0.45, set here since the rows stack)."
+      "note": "real 1965-66 Scotland: 3.7 goals a game, draws 16-22%, home wins 51%, home goal share 0.57-0.59; keeps the clock's keeper Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest); docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS: keeps the clock's keeper (engine/ticks.json 0.22/0.45, set here since the rows stack). CAL-DRIFT (ecs-0.75): keepers 0.22/0.45 to 0.15/0.35 (AI sheets, Scottish First Division 3.15 to ~3.54)."
     },
     {
       "id": "postwar-argentina",
@@ -60,14 +63,19 @@
       "goals": 0.625,
       "drawPull": 0.25,
       "ecs": {
-        "action.diveReachMinM": 0.39,
-        "action.diveReachMaxM": 0.6,
-        "action.awayNoiseGain": 0.4,
-        "ai.levelAttackMinute": 55
+        "action.diveReachMinM": 0.25,
+        "action.diveReachMaxM": 0.45,
+        "action.awayNoiseGain": 0.5,
+        "ai.levelAttackMinute": 40,
+        "ai.stanceLineM": 8,
+        "action.heartFromGoals": 1,
+        "action.heartGain": 0.25,
+        "action.heartMaxSteps": 3,
+        "ai.wShot": 1.8
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15). ECS (CAL-65f): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 26.7 % to ~23.3 % (real 22.3) at ~3.21 goals a game. ECS (CAL-65g): away noise 0.4 (post-war row 0.6) trims the home edge, home wins 56.3 to ~52.7 % (real 53.0), away 20.3 to ~26.0 % (real 24.7), draws ~21.3 %; keepers 0.39/0.60 hold the goals near 3.35."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15). ECS (CAL-65f): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 26.7 % to ~23.3 % (real 22.3) at ~3.21 goals a game. ECS (CAL-65g): away noise 0.4 (post-war row 0.6) trims the home edge, home wins 56.3 to ~52.7 % (real 53.0), away 20.3 to ~26.0 % (real 24.7), draws ~21.3 %; keepers 0.39/0.60 hold the goals near 3.35. CAL-DRIFT (ecs-0.75): keepers 0.39/0.60 to 0.30/0.50 (AI sheets, 2.93 to ~3.23 goals a game). CAL-DRAWS (ecs-0.76): with AI sheets the First Division still drew 26-29 % (real 22.3) with too few wide wins (5+ 2.6 % v 7.6); the levelled stance alone (from the 40th minute, line 8 m) took ~2 points; a side a goal or more behind plays nervier (action.heartFromGoals 1, heartGain 0.25, the 1888 row's lost heart from three down otherwise): fewer late equalisers. All 462 fixtures: 28.8 % draws, home 53.0 % to 23.4 % / 53.2 % at 2.95 goals a game (0.3 gave 19.3 % draws, home 56.5 %); away noise 0.5; then keepers 0.30/0.50 to 0.25/0.45 and ai.wShot 1.8 for the goals the nerves cost: 3.14 goals, home 51.5 / draws 20.6 / away 27.9 % (real 3.15, 53.0 / 22.3 / 24.7), wins by 5+ 8.0 % (real 7.6)."
     },
     {
       "id": "postwar-football-league-second",
@@ -77,9 +85,12 @@
       "homeAdvantage": 1.34,
       "strengthExponent": 1.6,
       "drawPull": 0.5,
+      "ecs": {
+        "ai.wShot": 1.7
+      },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_second.csv (Cal65AdvisoryTest)."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_second.csv (Cal65AdvisoryTest). CAL-DRAWS (ecs-0.76): ai.wShot 1.7 (AI sheets, 400 fixtures: 2.84 to 3.19 goals a game, real 3.08; home 51.5 / draws 28.3 %, real 52.2 / 27.7)."
     },
     {
       "id": "postwar-football-league-third",
@@ -88,7 +99,10 @@
       "goals": 0.6,
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_third.csv (Cal65AdvisoryTest)."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_third.csv (Cal65AdvisoryTest). CAL-DRIFT (ecs-0.75): ai.wShot 1.6 (AI sheets, 2.78 to ~2.96 goals a game; keeper reach no longer moved it).",
+      "ecs": {
+        "ai.wShot": 1.6
+      }
     },
     {
       "id": "postwar-football-league-fourth",
@@ -97,11 +111,15 @@
       "goals": 0.64,
       "homeAdvantage": 1.25,
       "ecs": {
-        "ai.levelAttackMinute": 55
+        "ai.levelAttackMinute": 55,
+        "ai.wShot": 2.3,
+        "action.heartFromGoals": 1,
+        "action.heartGain": 0.15,
+        "action.heartMaxSteps": 3
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_fourth.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 25.7 to ~23.3 % (real 21.6) at ~3.17 goals a game (3.12 before)."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_fourth.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 25.7 to ~23.3 % (real 21.6) at ~3.17 goals a game (3.12 before). CAL-DRIFT (ecs-0.75): ai.wShot 2.1 (AI sheets, 2.69 at the post-war keeper; 1.8 gave 2.71, 2.4 gave 3.48). CAL-DRAWS (ecs-0.76): a side behind plays nervier (heartFromGoals 1, heartGain 0.15) and wShot 2.3 to keep the goals: all 552 fixtures 3.18 goals, home 51.5 / draws 26.5 % (400 fixtures) to 3.24, 55.4 / 19.6 % (real 3.12, 55.4 / 21.6)."
     },
     {
       "id": "postwar-scottish-league",
@@ -111,12 +129,17 @@
       "strengthExponent": 2.8,
       "drawPull": -0.3,
       "ecs": {
-        "action.diveReachMinM": 0.3,
-        "action.diveReachMaxM": 0.53
+        "action.diveReachMinM": 0.15,
+        "action.diveReachMaxM": 0.35,
+        "ai.levelAttackMinute": 55,
+        "action.heartFromGoals": 1,
+        "action.heartGain": 0.3,
+        "action.heartMaxSteps": 3,
+        "ai.wShot": 2.1
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest). ECS (CAL-65e): Scottish First Division keepers reach further than the clock's (4.01 to ~3.64 goals a game, real 3.69)."
+      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest). ECS (CAL-65e): Scottish First Division keepers reach further than the clock's (4.01 to ~3.64 goals a game, real 3.69). CAL-DRIFT (ecs-0.75): keepers 0.30/0.53 to 0.15/0.35 (AI sheets). CAL-DRAWS (ecs-0.76): a level side goes at them from the 55th minute and a side behind plays nervier (heartFromGoals 1, heartGain 0.3): all 306 fixtures, draws 28.1 % to 19.3 % (real 16.3), home 46.1 to 51.6 % (real 51.3); goals ~3.1 (real 3.69, open). CAL-ET (ecs-0.77): ai.wShot 2.1 (AI sheets, 300 fixtures: 3.11 to 3.68 goals a game, home 52.3 / draws 17.3 / away 30.3 %, real 3.69, 51.3 / 16.3; 1.8 gave 3.43 and 20.3 % draws)."
     },
     {
       "id": "postwar-scottish-league-second",
@@ -126,11 +149,14 @@
       "homeAdvantage": 1.18,
       "drawPull": 0.2,
       "ecs": {
-        "ai.levelAttackMinute": 55
+        "ai.levelAttackMinute": 55,
+        "action.diveReachMinM": 0.08,
+        "action.diveReachMaxM": 0.28,
+        "ai.wShot": 2.55
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws to ~21.3 % (real 21.9, +4.7 points before) at ~3.56 goals a game."
+      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws to ~21.3 % (real 21.9, +4.7 points before) at ~3.56 goals a game. CAL-DRIFT (ecs-0.75): keepers 0.08/0.28 and ai.wShot 2.55 (AI sheets, 2.23 to ~3.7; wShot 2.1 gave 3.06, 2.7 gave 3.93)."
     }
   ]
 }

@@ -475,11 +475,12 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 continue;
             }
             if (cmd.intent == ActionIntent.TACKLE) {
-                d -= lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling); // B-04: the lunging foot
+                d -= tackleReach(i); // B-04: the lunging foot
             } else if (cmd.intent == ActionIntent.HEADER) {
                 // B-11 the aerial duel: won by reach at the meeting tick, not by who stands nearest: each metre of
                 // jump above the ball's height counts as aerialReachWeight metres nearer (body contact: ContactSystem)
                 d -= a.aerialReachWeight * Math.max(0, jumpTop(i) - ball.z);
+                d -= cmd.edgeM; // TAC66-27b: a corner set-up man attacking the ball (0 in open play)
             }
             int at = c++;
             while (at > 0 && candDist[at - 1] > d) {
@@ -576,7 +577,8 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             double dy = ball.y - b.y;
             double d = Math.sqrt(dx * dx + dy * dy);
             double top = a.headMaxZ + (jumpTop(j) - a.headMaxZ) * f + a.duelReachM;
-            if (d <= b.radius + a.headReachM * f + a.duelReachM && ball.z >= a.headMinZ - a.duelReachM
+            // TAC66-27b: a corner set-up man attacking the ball reaches further into the duel (0 in open play)
+            if (d <= b.radius + a.headReachM * f + a.duelReachM + Math.max(0, cmd.edgeM) && ball.z >= a.headMinZ - a.duelReachM
                     && ball.z <= top && d < bestD) {
                 best = j;
                 bestD = d;
@@ -593,6 +595,13 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private boolean outjumps(int j, int i, BallComponent ball) {
         double sj = duelScore(j, ball);
         double si = duelScore(i, ball);
+        // TAC66-27b: a man running in from a planned run takes a zonal man's set jump at the rim of his zone (none in
+        // open play)
+        if (command[i].edgeZone && command[j].runIn || command[j].edgeZone && command[i].runIn) {
+            double t = command[i].edgeZone ? setUpEdge(i) : -setUpEdge(j);
+            si = Math.max(0.1 * a.duelBase, si - t);
+            sj = Math.max(0.1 * a.duelBase, sj + t);
+        }
         return duel.nextDouble() * (si + sj) < sj;
     }
 
@@ -610,8 +619,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         double gap = Math.max(0, Math.sqrt(dx * dx + dy * dy) - b.radius);
         double v = a.duelBase + a.duelJumpW * sk.jumping + a.duelHeadingW * sk.heading * pp.rules.headingReadiness()
                 + a.duelStrengthW * athlete[i].strength01 + a.duelCourageW * sk.courage
-                + a.aerialReachWeight * (Math.max(0, jumpTop(i) - ball.z) - gap);
+                + a.aerialReachWeight * (Math.max(0, jumpTop(i) - ball.z) - gap)
+                + (a.aerialReachWeight + a.setUpDuelW) * command[i].edgeM; // TAC66-27b: 0 in open play
         return Math.max(0.1 * a.duelBase, v);
+    }
+
+    /** TAC66-27b: the duel score a set-up man's edge gives him. */
+    private double setUpEdge(int i) {
+        return (a.aerialReachWeight + a.setUpDuelW) * command[i].edgeM;
     }
 
     /** Horizontal distance to the ball if player {@code i} can do {@code intent} now, else NOT_IN_REACH or ILLEGAL. */
@@ -660,12 +675,14 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                     return NOT_IN_REACH;
                 }
                 double top = a.headMaxZ + (jumpTop(i) - a.headMaxZ) * f;
-                return d <= b.radius + a.headReachM * f && ball.z >= a.headMinZ && ball.z <= top ? d : NOT_IN_REACH;
+                // TAC66-27b: a corner set-up man attacking the ball meets it further out (0 in open play)
+                return d <= b.radius + a.headReachM * f + Math.max(0, command[i].edgeM) && ball.z >= a.headMinZ && ball.z <= top
+                        ? d : NOT_IN_REACH;
             case TACKLE: // B-04: only while lunging, with the longer foot
                 if (poss.held || b.lungeTicks <= 0) {
                     return NOT_IN_REACH;
                 }
-                double lunge = a.footReachM + lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling);
+                double lunge = a.footReachM + tackleReach(i);
                 return d <= b.radius + lunge * f && ball.z <= a.footMaxZ * f ? d : NOT_IN_REACH;
             default: // feet: kicks and touches
                 if (mine) {
@@ -770,6 +787,11 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 }
             } else if (intent == ActionIntent.PASS || intent == ActionIntent.CROSS) {
                 factor *= understandingFactor(i, cmd.targetX, cmd.targetY); // TAC-08: men new to each other
+                factor *= 1 + a.biteNoise * athlete[i].tired(bp); // FATIGUE-BITE: tired legs give the ball away
+                if (athlete[i].interchangeNoise != 0) {
+                    factor *= 1 + athlete[i].interchangeNoise; // TAC66-26: a man in another's place
+                }
+                factor *= 1 + interchangeTargetNoise(i, cmd.targetX, cmd.targetY); // TAC66-26: or to one
             }
             double planMass = ball.startMassKg > 0 ? ball.startMassKg : ball.massKg;
             double d = horizontal(ball, cmd.targetX, cmd.targetY);
@@ -1213,6 +1235,12 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         return 1 + a.heartGain * Math.min(steps, a.heartMaxSteps);
     }
 
+    /** B-04: the lunging foot's extra reach by his tackling; FATIGUE-BITE: shorter as he tires. */
+    private double tackleReach(int i) {
+        return lerp(a.tackleReachMinM, a.tackleReachMaxM, skill[i].tackling)
+                * (1 - a.biteTackleReach * athlete[i].tired(bp));
+    }
+
     /** fatigue x pressure x wet ball x awkward angle x stumble multiplier for player {@code i} aiming at (tx, ty). */
     private double noiseFactor(int i, BallComponent ball, double tx, double ty, double sat) {
         BodyComponent b = body[i];
@@ -1288,6 +1316,31 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             return 1 + a.understandingPassGain * deficit * (combination[t] ? 1 : a.understandingOtherShare);
         }
         return 1 - a.understandingPassLift * u.cohesionSurplus(c);
+    }
+
+    /**
+     * TAC66-26: the pass noise share of the team-mate nearest the target when he plays a place not his own under fluid
+     * interchange (the passer does not know where that man will be); 0 for him at his own place, and for every side
+     * without the setting. No draws.
+     */
+    private double interchangeTargetNoise(int i, double tx, double ty) {
+        BodyComponent b = body[i];
+        int best = -1;
+        double bd = Double.MAX_VALUE;
+        for (int j = 0; j < cached; j++) {
+            BodyComponent o = body[j];
+            if (j == i || o.team != b.team || injury[j] != null && injury[j].isOff()) {
+                continue;
+            }
+            double dx = o.x - tx;
+            double dy = o.y - ty;
+            double d2 = dx * dx + dy * dy;
+            if (d2 < bd) {
+                bd = d2;
+                best = j;
+            }
+        }
+        return best < 0 ? 0 : athlete[best].interchangeNoise;
     }
 
     /** Lace strike and cut on a header (BKP §1.5; rare, anecdotal): draws on the {@code action:lace} fork. */

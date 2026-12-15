@@ -11,6 +11,8 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.engine.tactics.MeasuredWhy;
+import com.rndmodgames.futtoboru.engine.tactics.OffsideTrapNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Step;
@@ -34,7 +36,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class ModernInstructionsPanel extends VisTable {
 
     /** Actor names for the headless tests. */
-    public static final String PICK = "tac-pick-", WHY = "tac-why-", EFFECT = "tac-effect-";
+    public static final String PICK = "tac-pick-", WHY = "tac-why-", EFFECT = "tac-effect-", TRAP = "tac-trap";
 
     /** placeholder (D30): the four cuts of the five effect stars, on the step's summed swing in points of one percent */
     public static final double[] EFFECT_CUTS = { 0.5, 1.5, 3, 5 };
@@ -193,10 +195,19 @@ public class ModernInstructionsPanel extends VisTable {
         stars.add(PerceptionCard.stars(effect(current))).left();
         rows.add(stars).left().top().row();
         VisLabel why = new WrapLabel(LanguageModLoader.format("tac_m_does_cost", TacticWords.text(current.doesKey(),
-                true), TacticWords.text(current.counterKey(), true)));
+                true), TacticWords.text(current.counterKey(), true)) + "\n" // TAC-WHY: the measured line, or "not yet measured"
+                + MeasuredWhy.loadDefault().line(s.id(), current.id()));
         why.setName(WHY + s.id());
         why.setWrap(true);
         why.setColor(UiTheme.color("text.secondary"));
         rows.add(why).left().colspan(3).width(wrap).minWidth(WrapLabel.narrowest()).row();
+        OffsideTrapNote.Note trap = OffsideTrapNote.of(s, tactic.getShape(), season, country, anachronism);
+        if (trap != null) { // TACUI-TRAP: the trap named, with what it wins and risks, or why it is not offered
+            VisLabel line = new WrapLabel(OffsideTrapNote.line(trap));
+            line.setName(TRAP);
+            line.setWrap(true);
+            line.setColor(UiTheme.color(trap.offered() ? "text.secondary" : "text.muted"));
+            rows.add(line).left().colspan(3).width(wrap).minWidth(WrapLabel.narrowest()).row();
+        }
     }
 }

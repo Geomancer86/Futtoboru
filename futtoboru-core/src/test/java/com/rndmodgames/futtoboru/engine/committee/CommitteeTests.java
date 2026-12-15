@@ -182,8 +182,16 @@ class CommitteeTests extends BaseTest {
         c.setConfidence(12);
 
         passDays(7);
+        assertEquals(0, c.getWarnings(), "BIG67-07: low confidence with nothing recent behind it sends no warning");
+        assertEquals(0, letters(CommitteeManager.MSG_WARNING).size());
+        c.setConfidence(12);
+        c.addMovers(java.util.List.of(new com.rndmodgames.futtoboru.data.CommitteeMover(game.getGameDate(),
+                com.rndmodgames.futtoboru.data.CommitteeMover.HEAVY_DEFEAT, false, 5, null)));
+        passDays(7);
         assertEquals(1, c.getWarnings());
         assertEquals(1, letters(CommitteeManager.MSG_WARNING).size());
+        assertTrue(letters(CommitteeManager.MSG_WARNING).get(0).getPlainTextMessage().contains("P.S. What weighs most"),
+                "the warning names what is behind it");
         assertEquals(preston.getId(), owner.getCurrentClubId(), "no dismissal on a first warning");
 
         c.setConfidence(12); // the results stay bad (no matches in this test: the weekly drift would mend it)

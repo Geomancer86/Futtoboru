@@ -212,6 +212,33 @@ public class ContractBand {
     }
 
     /**
+     * BIG67-03: a copy whose season and summer tops stop at {@code cap} but whose spread stays: when the cap falls below
+     * the band's own minimum, {@link #cappedAt} makes minimum and maximum one number and every man asks the same; here
+     * the whole band shrinks by cap / top, so a star still asks more than a reserve (never below {@code floor}, and never
+     * above the cap). The same band when the cap is not below its top.
+     */
+    public ContractBand scaledTo(BigDecimal cap, BigDecimal floor) {
+        if (cap == null || seasonWageMax == null || seasonWageMax.signum() <= 0 || cap.compareTo(seasonWageMax) >= 0) {
+            return this;
+        }
+        double k = cap.doubleValue() / seasonWageMax.doubleValue();
+        ContractBand b = cappedAt(cap);
+        b.seasonWageMin = scaleFloor(seasonWageMin, k, floor, cap);
+        b.seasonWageMax = cap;
+        b.summerWageMax = summerWageMax.min(cap);
+        b.summerWageMin = scaleFloor(summerWageMin, k, floor, b.summerWageMax);
+        return b;
+    }
+
+    private static BigDecimal scaleFloor(BigDecimal v, double k, BigDecimal floor, BigDecimal top) {
+        BigDecimal scaled = ofShillings((int) Math.round(shillings(v) * k));
+        if (floor != null && scaled.compareTo(floor) < 0) {
+            scaled = floor;
+        }
+        return scaled.min(top);
+    }
+
+    /**
      * WAGE-NOCAP: a band whose data gives no maximum ("none") has no number to read as its top: this is a copy whose
      * uncapped maxima are the given tops (pounds a week; the club's own wage band, {@code UncappedWages}), the flags
      * kept. The same band when neither maximum is uncapped.

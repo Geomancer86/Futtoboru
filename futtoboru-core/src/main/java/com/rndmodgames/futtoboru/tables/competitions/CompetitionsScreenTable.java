@@ -159,7 +159,8 @@ public class CompetitionsScreenTable extends VisTable {
                 continue;
             }
             final League leagueForClick = league;
-            int clubCount = (league.getLeagueClubs() != null) ? league.getLeagueClubs().size() : 0;
+            int clubCount = com.rndmodgames.futtoboru.engine.season.SplitYear.playingSize(currentGame, league,
+                    currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null); // NAC67-14
             Competition record = dataCompetition(Leagues.dataIdOf(currentGame, league));
             Country country = league.getCountry() != null ? league.getCountry() : countryOf(record);
             CompetitionListing.Row leagueRow = new CompetitionListing.Row(
@@ -188,6 +189,9 @@ public class CompetitionsScreenTable extends VisTable {
                     if (latestEdition.getParticipantClubs() != null) {
                         participantCount = latestEdition.getParticipantClubs();
                     }
+                }
+                if (CompetitionListing.hasNoEntrants(participantCount)) {
+                    continue; // FIX-REV3-ARG (REV3-06): the Copa Argentina of 1965 has no teams (first played 1969)
                 }
                 Competition record = cup.getAuthorityId() != null || cup.getCountryId() != null ? cup
                     : dataCompetition(cup.getDataId());
@@ -259,6 +263,11 @@ public class CompetitionsScreenTable extends VisTable {
                 LanguageModLoader.getValue("competitions_cup_name"), LanguageModLoader.getValue("competitions_teams"),
                 LanguageModLoader.getValue("competitions_country"));
             addRows(cupTable, shownCups, grouping);
+        }
+
+        VisTable upcoming = upcomingCard(leagues, today); // NAC67-04: a competition of the season not begun yet
+        if (upcoming != null) {
+            cards.with(upcoming);
         }
 
         VisTable leaders = leadersCard(leagues); // RES-04b: who leads each league now
@@ -364,15 +373,45 @@ public class CompetitionsScreenTable extends VisTable {
     private static final int LEADERS_MAX = 8;
 
     /** RES-04b: each league's leader on the game's day (club link, points, games played); null while no game is played */
+    /** NAC67-04: the card of the competitions to come (name, start date, how clubs qualify), or null when none */
+    public static final String UPCOMING_CARD = "competitions-upcoming";
+
+    private VisTable upcomingCard(List<League> leagues, java.time.LocalDate today) {
+        List<CompetitionUpcoming.Row> rows = CompetitionUpcoming.rows(currentGame, leagues, today);
+        if (rows.isEmpty()) {
+            return null;
+        }
+        VisTable card = new VisTable();
+        card.setName(UPCOMING_CARD);
+        card.top().left();
+        card.add(CompetitionUi.heading(LanguageModLoader.getValue("nac67_upcoming_heading"))).growX()
+            .padBottom(UiTheme.space("xs")).row();
+        for (CompetitionUpcoming.Row r : rows) {
+            card.add(new WrapLabel(r.name() + ": " + LanguageModLoader.format("nac67_upcoming_opens",
+                dateFormat().format(r.opens())))).left().growX().minWidth(UiTheme.space("none")).row();
+            WrapLabel why = new WrapLabel(r.why(), UiTheme.style("label.small"));
+            why.setColor(UiTheme.color("text.secondary"));
+            why.setName(DETAIL_PREFIX + r.name());
+            card.add(why).left().growX().minWidth(UiTheme.space("none")).row();
+        }
+        return card;
+    }
+
     private VisTable leadersCard(List<League> leagues) {
         VisTable card = null;
         int shown = 0;
         for (League league : leagues) {
-            if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()
-                    || shown >= LEADERS_MAX) {
+            if (league == null || shown >= LEADERS_MAX) {
                 continue;
             }
-            List<LeagueTableData.Row> table = LeagueTableData.rows(league, currentGame.getCurrentClub());
+            // FIX-NAC67-G (NAC67-19/21): a stage's own table (the Nacional decided, the Reclasificatorio)
+            List<LeagueTableData.Row> table = LeagueTableData.stageRows(currentGame, league, currentGame.getCurrentClub());
+            if (table == null && (league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty())) {
+                continue;
+            }
+            if (table == null) {
+                table = LeagueTableData.rows(league, currentGame.getCurrentClub());
+            }
             if (table.isEmpty()) {
                 continue;
             }
@@ -409,6 +448,9 @@ public class CompetitionsScreenTable extends VisTable {
         List<com.rndmodgames.futtoboru.engine.cup.EuropeHistory.Row> rows =
             com.rndmodgames.futtoboru.engine.cup.EuropeHistory.rows(db.getGameData().continental(),
                 currentGame.getGameDate().toLocalDate());
+        if (!EuropeHistoryCard.offeredTo(currentGame.getCurrentClub())) {
+            return null; // FIX-REV3-ARG (REV3-06): the European cups' finals only where the player's continent has them
+        }
         return EuropeHistoryCard.build(currentGame.getCurrentClub(), rows);
     }
 
@@ -523,7 +565,8 @@ public class CompetitionsScreenTable extends VisTable {
             }
             lastKey = key;
             String league = foreignRows.get(row);
-            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager, details.get(row));
+            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager, details.get(row),
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         }
         com.rndmodgames.futtoboru.ui.UiFit.fit(rows); // W65-14: the fixed columns give way in a 960x540 window
     }
@@ -590,7 +633,7 @@ public class CompetitionsScreenTable extends VisTable {
 
     /** a competition row: the name as a link to its detail screen, the count right, the country, the governing body */
     private static void addRow(VisTable rows, CompetitionListing.Row row, String linkName,
-            com.rndmodgames.futtoboru.menu.MainMenuManager menu, String detail) {
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu, String detail, java.time.LocalDate day) {
         com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(row.name());
         link.setName(linkName);
         link.setListener(url -> row.open().run());
@@ -600,7 +643,7 @@ public class CompetitionsScreenTable extends VisTable {
         rows.add(new WrapLabel(countryText(row.country()))).left().padLeft(UiTheme.space("lg")).padTop(gap);
         // UXP-17: the governing body is a link to its page
         rows.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toAuthority(menu, row.authority(),
-                row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
+                com.rndmodgames.futtoboru.tables.authority.AuthorityNames.on(row.authority(), day)))
             .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
         if (detail != null && !detail.isBlank()) { // UXP-23: your club's place or round, the next date, or why it is not in
             WrapLabel line = new WrapLabel(detail, UiTheme.style("label.small"));

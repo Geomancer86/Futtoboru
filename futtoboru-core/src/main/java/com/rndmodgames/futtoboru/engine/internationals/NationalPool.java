@@ -254,7 +254,7 @@ public final class NationalPool {
                 continue;
             }
             for (Player p : club.getPlayers()) {
-                if (p != null && f.id().equals(p.getCallUpMatch()) && country.equals(NationalSelection.nationality(p))) {
+                if (p != null && p.isCalledFor(f.id()) && country.equals(NationalSelection.nationality(p))) {
                     if (p.isCallUpActive()) {
                         return; // the men have met: too late to change
                     }
@@ -266,17 +266,13 @@ public final class NationalPool {
             return;
         }
         for (Player p : called) {
-            p.setCallUp(null, null);
-            p.setCallUpWindow(null, null);
+            p.dropCallUp(f.id()); // NATARG-13: his other matches stay
         }
         NationalData nat = CallUps.national();
         AwayWindows.Span span = AwayWindows.current().span(f, country);
-        boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
         List<Club> pool = CallUps.withMen(game, NationalCapped.uniqueClubs(game, day));
         for (CallUps.Pick pick : picks(game, pool, f, country, nat, CallUps.managerNudge(game, nat, f, country))) {
-            pick.player().setCallUp(f.date().atStartOfDay(), f.id());
-            pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
-                    matchDayOnly ? null : span.release().atStartOfDay());
+            CallUps.callUp(pick.player(), f, span);
         }
     }
 
@@ -289,6 +285,44 @@ public final class NationalPool {
             }
         }
         return ids;
+    }
+
+    /**
+     * NAT66C-04: the player's named men who are fit and free on the match day but were not in the called-up squad
+     * (named after the letters went, or called by the selectors in their place) join it, so the XI he named is the XI
+     * that plays. Other sides, and a side with no named squad, are returned as they are.
+     */
+    static NationalSelection.Squad withNamed(SaveGame game, String country, LocalDate day, NationalSelection.Squad squad) {
+        NationalSideState state = country.equals(NationalJob.country(game)) ? NationalSideState.peek(game, country) : null;
+        if (state == null || !state.named()) {
+            return squad;
+        }
+        Set<Long> have = new HashSet<>();
+        for (NationalSelection.Chosen c : squad.men()) {
+            have.add(c.player().getId());
+        }
+        List<NationalSelection.Chosen> men = new ArrayList<>(squad.men());
+        List<NationalSelection.Chosen> able = null;
+        for (Long id : ordered(state)) {
+            if (have.contains(id)) {
+                continue;
+            }
+            able = able != null ? able : eligible(game, country, day);
+            for (NationalSelection.Chosen c : able) {
+                if (id.equals(c.player().getId())) {
+                    men.add(c);
+                    have.add(id);
+                    break;
+                }
+            }
+        }
+        return men.size() == squad.men().size() ? squad : new NationalSelection.Squad(men);
+    }
+
+    /** NAT66C-04: the named XI's ids, in the order named (empty with no named side). */
+    static List<Long> namedXi(SaveGame game, String country) {
+        NationalSideState state = NationalSideState.peek(game, country);
+        return state == null || !state.named() ? List.of() : new ArrayList<>(state.xi());
     }
 
     /**

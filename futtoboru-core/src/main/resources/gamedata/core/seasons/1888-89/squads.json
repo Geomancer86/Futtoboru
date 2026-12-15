@@ -2,6 +2,8 @@
   {
     "club": "preston-north-end",
     "ground": "deepdale",
+    "leagueCrowdAverage": 6500,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "fred-dewhurst-1863",
       "george-drummond-1865",
@@ -89,6 +91,8 @@
   {
     "club": "aston-villa",
     "ground": "wellington-road",
+    "leagueCrowdAverage": 5000,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "albert-allen-1867",
       "walter-ashmore-1861",
@@ -184,6 +188,8 @@
   {
     "club": "wolverhampton-wanderers",
     "ground": "dudley-road",
+    "leagueCrowdAverage": 3500,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "harry-wood-1868",
       "john-brodie-1862",
@@ -275,6 +281,7 @@
   {
     "club": "blackburn-rovers",
     "ground": "leamington-road",
+    "leagueCrowdAverage": 5500,
     "players": [
       "willie-almond-1868",
       "herby-arthur-1863",
@@ -300,7 +307,7 @@
       "nat-walton-1867",
       "bernard-whittaker-1865"
     ],
-    "notes": "Leamington Road in 1888-89; Ewood Park only from 1890.",
+    "notes": "Leamington Road in 1888-89; Ewood Park only from 1890. CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "fanTiers": {
       "willie-almond-1868": 1,
       "herby-arthur-1863": 4,
@@ -386,6 +393,8 @@
   {
     "club": "bolton-wanderers",
     "ground": "pikes-lane",
+    "leagueCrowdAverage": 5500,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "james-brogan-1864",
       "kenny-davenport-1862",
@@ -494,6 +503,8 @@
   {
     "club": "west-bromwich-albion",
     "ground": "stoney-lane",
+    "leagueCrowdAverage": 4000,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "billy-bassett-1869",
       "jem-bayliss-1865",
@@ -586,6 +597,8 @@
   {
     "club": "accrington",
     "ground": "thorneyholme-road",
+    "leagueCrowdAverage": 3500,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "billy-barbour-1865",
       "jim-bonar-1866",
@@ -686,6 +699,8 @@
   {
     "club": "everton",
     "ground": "anfield",
+    "leagueCrowdAverage": 8000,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "edgar-chadwick-1869",
       "johnny-holt-1865",
@@ -841,6 +856,8 @@
   {
     "club": "burnley",
     "ground": "turf-moor",
+    "leagueCrowdAverage": 4500,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "dan-friel-1860",
       "john-yates-1861",
@@ -932,6 +949,8 @@
   {
     "club": "derby-county",
     "ground": "racecourse-ground",
+    "leagueCrowdAverage": 3000,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "george-bakewell-1865",
       "ew-bellhouse-1865",
@@ -1038,6 +1057,8 @@
   {
     "club": "notts-county",
     "ground": "trent-bridge",
+    "leagueCrowdAverage": 4000,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "thomas-allin-1865",
       "lf-bailey-1865",
@@ -1172,6 +1193,8 @@
   {
     "club": "stoke",
     "ground": "victoria-ground",
+    "leagueCrowdAverage": 4000,
+    "notes": "CAL-GATE88 (placeholder, D30): leagueCrowdAverage is the club's own League crowd (its following, not a share of the ground), fit to the 1888-89 gate means, test-side (docs/data/results_1888-89.csv, read only by Gate88CheckReviewDumpTest, D17); rounded to the 500.",
     "players": [
       "bill-rowley-1863",
       "wilf-merritt-1865",

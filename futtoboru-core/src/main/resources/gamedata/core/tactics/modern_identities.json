@@ -11,7 +11,7 @@
       "tags": ["pressing", "combative", "short passing"],
       "roles": ["overlap", "ball-winner"],
       "trait": "attacking",
-      "source": {"tag": "M", "ref": "es.wikipedia Juan Jose Pizzuti: 'presion alta' and 'laterales y centrales se proyectaban de a dos a la vez' (Racing 1966, title 1966; TAC-R2b-ARG)"}
+      "source": {"tag": "M", "ref": "es.wikipedia Juan Jose Pizzuti: 'presion alta' and 'laterales y centrales se proyectaban de a dos a la vez' (Racing 1966, title 1966; TAC-R2b-ARG); AI-IDENT: es.wikipedia Racing Club de Avellaneda, 'un juego combativo y dinamico de asociacion' (tag mapping: 'dynamic association' is read as the existing 'short passing')"}
     },
     {
       "club": "estudiantes-la-plata",
@@ -47,10 +47,10 @@
       "from": "1961-07-01",
       "until": "1974-06-30",
       "settings": {"leadPlay": "keepBall"},
-      "tags": ["dossiers", "game management", "tight marking"],
+      "tags": ["dossiers", "game management", "tight marking", "defend a lead"],
       "roles": ["ball-winner", "link"],
       "trait": "cautious",
-      "source": {"tag": "M", "ref": "en.wikipedia Don Revie: 'dour play and playing to defend 1-0 leads', Revie era 1961-74 (TAC-R2)"}
+      "source": {"tag": "M", "ref": "en.wikipedia Don Revie: 'dour play and playing to defend 1-0 leads', Revie era 1961-74 (TAC-R2); AI-IDENT: tag 'defend a lead' (low) from en.wikipedia Don Revie, told his men to 'shut up shop' protecting a 1-0 lead (1968 League Cup final)"}
     },
     {
       "club": "racing-club-avellaneda",
@@ -64,9 +64,9 @@
       "club": "estudiantes-la-plata",
       "from": "1967-01-01",
       "until": "1970-12-31",
-      "shape": "FOUR_FOUR_TWO",
+      "shape": "FOUR_THREE_THREE",
       "settings": {},
-      "source": {"tag": "L", "ref": "placeholder (D30), to be sourced: docs/design/TACTICS_MODERN.md 10.1 and 10.2 (Estudiantes, Zubeldia 1967-70: 4-4-2 / 4-3-3)"}
+      "source": {"tag": "M", "ref": "AI-IDENT: two line-ups agree on three forwards and three midfielders, the label is inferred: Libertadores 1968 final (Poletti; Aguirre Suarez, Madero, Malbernat, Pachame; Medina, Bilardo, Flores; Ribaudo, Conigliaro, Veron) and the 1968 Intercontinental v Manchester United (Poletti; Malbernat, Aguirre Suarez, Madero, Medina; Bilardo, Pachame, Togneri; Ribaudo, Conigliaro, Veron); El Grafico. Replaces the earlier unsourced 4-4-2 guess"}
     },
     {
       "club": "leeds-united",
@@ -83,7 +83,7 @@
       "settings": {"transition": "buildUp"},
       "tags": ["pass and move", "short passing"],
       "trait": "attacking",
-      "source": {"tag": "M", "ref": "en.wikipedia Bill Shankly: \"pass and move\" 1959-74 (TAC-R2); the reading into build-up play is a placeholder (D30)"}
+      "source": {"tag": "M", "ref": "en.wikipedia Bill Shankly: \"pass and move\" 1959-74 (TAC-R2); the reading into build-up play is a placeholder (D30); AI-IDENT: tags confirmed by liverpoolfc.com Shankly history, 'Pass and move, keep it simple'"}
     },
     {
       "club": "celtic",
@@ -93,7 +93,7 @@
       "tags": ["attack first"],
       "roles": ["overlap"],
       "trait": "attacking",
-      "source": {"tag": "M", "ref": "en.wikipedia Tommy Gemmell: overlapping left-back, full-backs forward despite orders for one to stay back (Celtic 1967, Stein; TAC-R2b-EUR)"}
+      "source": {"tag": "M", "ref": "en.wikipedia Tommy Gemmell: overlapping left-back, full-backs forward despite orders for one to stay back (Celtic 1967, Stein; TAC-R2b-EUR); AI-IDENT: tag 'attack first' from Stein's 1967 final quote 'we are going to attack as we have never attacked before' (en.wikipedia 1967 European Cup final)"}
     },
     {
       "club": "celtic",
@@ -119,7 +119,7 @@
       "until": "1968-12-31",
       "shape": "FOUR_THREE_THREE",
       "settings": {},
-      "source": {"tag": "L", "ref": "placeholder (D30), to be sourced: docs/design/TACTICS_MODERN.md 10.1 and 10.2 (San Lorenzo 1968: 4-3-3)"}
+      "source": {"tag": "M", "ref": "AI-IDENT: two 1968 line-ups agree, the label is inferred: Buticce; Villar, Albrecht, Calics, Rosl; Rendo, Cocco, Telch; P. Gonzalez, Veglio, Fischer, and Irusta; Villar, Magliolo, Albrecht, Rosl; Rendo, Cocco, Tojo; Gonzalez, Fischer (Cadena 3 Rodolfo Fischer, El Litoral)"}
     },
     {
       "club": "club-atletico-independiente",
@@ -176,8 +176,8 @@
       "until": "1970-06-30",
       "shape": "FOUR_FOUR_TWO",
       "settings": {},
-      "tags": ["compact"],
-      "source": {"tag": "L", "ref": "placeholder (D30), to be sourced: docs/design/TACTICS_MODERN.md 10.1 and 10.2 (Everton, Catterick: 4-4-2)"}
+      "tags": ["cultured", "attacking"],
+      "source": {"tag": "L", "ref": "placeholder (D30), to be sourced: docs/design/TACTICS_MODERN.md 10.1 and 10.2 (Everton, Catterick: 4-4-2); AI-IDENT: tags from en.wikipedia Harry Catterick, 'upheld Everton's tradition of cultured, attacking football' (low), replacing 'compact'; the shape stays an estimate"}
     },
     {
       "club": "derby-county",
@@ -196,6 +196,26 @@
       "settings": {},
       "tags": ["attacking"],
       "source": {"tag": "L", "ref": "placeholder (D30), to be sourced: docs/design/TACTICS_MODERN.md 10.1 and 10.2 (Benfica, European Cup sides: 4-2-4)"}
+    },
+    {
+      "side": "side-england",
+      "from": "1966-01-01",
+      "until": "1966-12-31",
+      "shape": "FOUR_THREE_THREE",
+      "settings": {"wings": "centre"},
+      "tags": ["narrow, wingless", "wingless", "narrow", "midfield workers"],
+      "roles": ["holding"],
+      "source": {"tag": "M", "ref": "en.wikipedia Alf Ramsey: 'In a distinct break with common practice of the day, he used a narrow formation that led to his England side being dubbed \"The Wingless Wonders\"'; knockout rounds 4-3-1-2 with Nobby Stiles and Bobby Charlton in the centre (NAT-IDENT; the groups' 4-3-3 is the catalogue's nearest shape (4-3-1-2 is not offered), narrow and wingless; the reading into steps is a placeholder, D30)"}
+    },
+    {
+      "side": "side-west-germany",
+      "from": "1972-01-01",
+      "until": "1974-12-31",
+      "shape": "ONE_THREE_THREE_THREE",
+      "settings": {},
+      "tags": ["sweeper", "playmaker midfield"],
+      "roles": ["sweeper", "playmaker"],
+      "source": {"tag": "M", "ref": "en.wikipedia Helmut Schon: 'allowing Franz Beckenbauer to play his preferred role as a sweeper' and 'building the midfield around Gunter Netzer and switching the team's formation to better accommodate his skills' (Euro 1972 and World Cup 1974 sides; NAT-IDENT)"}
     }
   ]
 }

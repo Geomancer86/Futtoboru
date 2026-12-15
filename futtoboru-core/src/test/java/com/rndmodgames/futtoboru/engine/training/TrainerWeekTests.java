@@ -1,0 +1,55 @@
+package com.rndmodgames.futtoboru.engine.training;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDateTime;
+import java.util.List;
+
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.NewGameFixture;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubTraining;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * SHEET-ECS (D31): a player's club whose training the secretary never set trains to the week its trainer picks by the
+ * AI clubs' rule ({@link Training#aiTemplate}), so it trains like its AI self; the pre-season letter still waits for
+ * his word, and a plan he sets is his and is never replaced.
+ */
+class TrainerWeekTests extends BaseTest {
+
+    private void days(SaveGame game, int from, int n) {
+        LocalDateTime day = game.getGameDate();
+        for (int d = from; d < from + n; d++) {
+            Training.daily(new TrainingContext(game, DatabaseLoader.getInstance(), application.random(), null),
+                    day.plusDays(d));
+        }
+    }
+
+    @Test
+    void anUntouchedClubTrainsToTheTrainersWeekAndAPlanThePlayerSetStays() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club mine = game.getCurrentClub();
+        ClubTraining t = Training.of(mine);
+        assertTrue(Training.untouchedMine(game, mine, t), "a new career's training is untouched");
+        days(game, 0, 8); // a Monday comes round
+        assertTrue(t.isTrainerWeek(), "the trainer set the week");
+        assertTrue(t.getTemplate() != null, "by the AI clubs' rule");
+        assertFalse(t.isSettled(), "the secretary has still not set it");
+        // the secretary sets his own week: it stays
+        List<String> plan = List.copyOf(Training.planDays(mine, game.getGameDate().getYear(),
+                TrainingRules.of(DatabaseLoader.getInstance())));
+        Training.setPlan(mine, plan, null);
+        assertFalse(t.isTrainerWeek());
+        assertFalse(Training.untouchedMine(game, mine, t), "his plan is his");
+        days(game, 8, 15);
+        assertNull(t.getTemplate(), "never replaced by the trainer");
+        assertEquals(plan, t.getDays());
+    }
+}

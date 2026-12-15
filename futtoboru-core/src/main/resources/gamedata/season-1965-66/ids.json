@@ -9,7 +9,7 @@
       739999
     ]
   ],
-  "next": 868977,
+  "next": 868983,
   "ids": {
     "continent": {},
     "country": {},
@@ -8940,7 +8940,8 @@
       "norman-smith-1899": 868966,
       "archie-liddell-1927": 868974,
       "bob-murdoch-1909": 868975,
-      "george-baird-1913": 868976
+      "george-baird-1913": 868976,
+      "david-roberts-u": 868982
     },
     "region": {},
     "season": {
@@ -8970,6 +8971,7 @@
     "committee-rule": {},
     "spirits-rule": {},
     "discipline-rule": {},
+    "discipline-body": {},
     "finance-rule": {},
     "advice-rule": {},
     "pool-region": {
@@ -9023,7 +9025,12 @@
       "metropolitan-saturday-final": 867390,
       "western-football-herald": 867391,
       "scottish-saturday-sports-post": 867392,
-      "ulster-football-sun": 867393
+      "ulster-football-sun": 867393,
+      "glasgow-herald": 868977,
+      "the-scotsman": 868978,
+      "sunday-post": 868979,
+      "daily-record": 868980,
+      "evening-times": 868981
     },
     "training-activity": {},
     "training-intensity": {},

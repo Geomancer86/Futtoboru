@@ -91,6 +91,7 @@ def generated_clubs(taken_names: set, count: int | None = None) -> list:
             continue
         used.add(i)
         out.append({"id": f"nl65-{slug(TOWNS[i][0])}", "name": name, "country": "england", "sources": [WIKI, SOURCE],
+                    "generated": True,  # FILLER-FLAG: the game reads this, not the note text
                     "notes": (f"FA-QUAL65: a generated non-League club of the {region} for the 1965-66 FA Cup qualifying "
                               f"rounds (placeholder, D30): the real entrants are not staged; a plain period name, no "
                               f"real club the data holds.")})

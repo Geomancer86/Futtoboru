@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.engine.season.PyramidRollover;
+import com.rndmodgames.futtoboru.engine.season.PyramidSeason;
 import com.rndmodgames.futtoboru.engine.season.Pyramids;
 
 /**
@@ -34,7 +35,26 @@ public final class PyramidWorld {
                 tables.put(e.pyramid().level(), table(e, seed, year));
             }
         }
-        return PyramidRollover.next(Pyramids.linksWithoutLoading(pyramidId), year, tables);
+        List<PyramidSeason.Link> links = new ArrayList<>();
+        for (PyramidSeason.Link l : Pyramids.linksWithoutLoading(pyramidId)) {
+            links.add(unplayed(l));
+        }
+        return PyramidRollover.next(links, year, tables);
+    }
+
+    /**
+     * FIX-RED-1214: a background league plays no reclassification stage, so a link that has one moves a third of its
+     * places each way as plain moves (two of the six of the 1967 and 1968 Reclasificatorio: the printed counts, ER66-06c).
+     */
+    static PyramidSeason.Link unplayed(PyramidSeason.Link l) {
+        PyramidSeason.Mechanism m = l.mechanism("reclassification");
+        if (m == null || m.count() == null) {
+            return l;
+        }
+        int n = m.count() / 3;
+        return new PyramidSeason.Link(l.from(), l.until(), l.upper(), l.lower(),
+                List.of(new PyramidSeason.Mechanism("auto", n, null, null)),
+                List.of(new PyramidSeason.Mechanism("auto", n, null, null)), l.exit());
     }
 
     /** @return the clubs of a level's final table, best first, the title-holder of the manifest at the head */
