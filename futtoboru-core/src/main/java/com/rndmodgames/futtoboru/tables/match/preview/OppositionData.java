@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.report.MatchWhy;
+import com.rndmodgames.futtoboru.engine.team.RivalView;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
@@ -120,6 +121,17 @@ public final class OppositionData {
      */
     public static Card of(ClubJudges judges, Match match, Club opponent, TeamSheet sheet,
             Function<Long, String> clubName, ToIntFunction<Player> fanTier) {
+        return of(judges, match, opponent, sheet, clubName, fanTier, true);
+    }
+
+    /**
+     * OPP-PUBLIC (D31 parity with AI-DOUBT-B): the card as a club that is NOT the opponent reads it. With
+     * {@code exact} false only public absences ({@link RivalView#publicAbsence}) are listed and a why line says
+     * some may be hidden; {@code exact} is true for a club's own side or a rival a man of ours has watched
+     * ({@link RivalView#scouted}).
+     */
+    public static Card of(ClubJudges judges, Match match, Club opponent, TeamSheet sheet,
+            Function<Long, String> clubName, ToIntFunction<Player> fanTier, boolean exact) {
         List<Man> eleven = new ArrayList<>();
         for (MatchPreviewData.Line line : MatchPreviewData.eleven(sheet, opponent)) {
             Perception.Range view = line.player() != null && judges != null ? judges.quality(line.player())
@@ -138,7 +150,7 @@ public final class OppositionData {
         return new Card(opponent.getName(), sheet != null ? sheet.getShape() : null,
                 sheet != null ? sheet.getStyle() : null, eleven, form(MatchPreviewData.recentForm(opponent)), results,
                 why(opponent, last.isEmpty() ? null : last.get(last.size() - 1), clubName),
-                toFear(opponent, season, fanTier), out(opponent), named(opponent, season, fanTier),
+                toFear(opponent, season, fanTier), out(opponent, exact), named(opponent, season, fanTier, exact),
                 OppositionSetup.of(sheet, opponent,
                         match != null && match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
                         id -> opponent.getPlayers() == null ? null : opponent.getPlayers().stream()
@@ -146,14 +158,14 @@ public final class OppositionData {
     }
 
     /** POL-25: the men the fear and out lines name (scorer, favourite, the men out), one entry each, for their links. */
-    static List<Player> named(Club club, String season, ToIntFunction<Player> fanTier) {
+    static List<Player> named(Club club, String season, ToIntFunction<Player> fanTier, boolean exact) {
         List<Player> men = new ArrayList<>();
         for (Named n : fearEntries(club, season, fanTier)) {
             if (!men.contains(n.man())) {
                 men.add(n.man());
             }
         }
-        for (Named n : outEntries(club)) {
+        for (Named n : outEntries(club, exact)) {
             if (!men.contains(n.man())) {
                 men.add(n.man());
             }
@@ -324,23 +336,31 @@ public final class OppositionData {
 
     /** Who cannot play and why ("Ross: injured"); "nobody known to be out" otherwise. */
     static List<Text> out(Club club) {
+        return out(club, true);
+    }
+
+    /** As {@link #out(Club)}; when not {@code exact}, a private absence is left off and a why line says so. */
+    static List<Text> out(Club club, boolean exact) {
         List<Text> out = new ArrayList<>();
-        for (Named n : outEntries(club)) {
+        for (Named n : outEntries(club, exact)) {
             out.add(n.text());
         }
         if (out.isEmpty()) {
             out.add(Text.of("opp_out_none"));
         }
+        if (!exact) {
+            out.add(Text.of("opp_out_private"));
+        }
         return out;
     }
 
-    private static List<Named> outEntries(Club club) {
+    private static List<Named> outEntries(Club club, boolean exact) {
         List<Named> out = new ArrayList<>();
         List<Player> men = new ArrayList<>(TeamSheets.squadById(club).values());
         men.sort(Comparator.comparing(Player::getId));
         for (Player p : men) {
             Availability.Reason r = TeamSheets.reasonOut(p);
-            if (r != Availability.Reason.AVAILABLE) {
+            if (r != Availability.Reason.AVAILABLE && (exact || RivalView.publicAbsence(p, r))) {
                 out.add(new Named(p, Text.of("opp_out_line", TeamSheets.nameOf(p), Text.of(r.labelKey()))));
             }
         }
