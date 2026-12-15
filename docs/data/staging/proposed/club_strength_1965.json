@@ -7,7 +7,7 @@
   "table_slope_per_gd_game": 109.84,
   "division_gaps": [
    {
-    "gap": 90.0,
+    "gap": 130.0,
     "kind": "placeholder",
     "moved_clubs": 2
    },
@@ -28,7 +28,13 @@
    "kind": "anchor",
    "scale": "against the other Copa Libertadores 1965 clubs at 1500; not comparable with the England/Scotland offsets (no cross-continent link, placeholder 0)"
   },
-  "d_placeholder_rating": 1278.8
+  "d_placeholder_rating": 1324.2,
+  "spread_scale": {
+   "argentine-primera-division": 1.0,
+   "argentine-primera-b": 0.648,
+   "argentine-primera-c": 0.459,
+   "argentine-primera-d": 0.395
+  }
  },
  "clubs": [
   {
@@ -97,19 +103,6 @@
    "percentile_league": 76.5
   },
   {
-   "club": "colon-santa-fe",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1707.6,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 93.7,
-   "percentile_league": 100.0
-  },
-  {
    "club": "estudiantes-la-plata",
    "league": "argentine-primera-division",
    "league_label": "Argentina Primera A",
@@ -119,21 +112,8 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 92.4,
+   "percentile_world": 93.7,
    "percentile_league": 70.6
-  },
-  {
-   "club": "quilmes-cricket-club",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1705.9,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 91.1,
-   "percentile_league": 95.5
   },
   {
    "club": "ferro-carril-oeste",
@@ -145,7 +125,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 89.9,
+   "percentile_world": 92.4,
    "percentile_league": 64.7
   },
   {
@@ -158,21 +138,8 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 88.6,
+   "percentile_world": 91.1,
    "percentile_league": 58.8
-  },
-  {
-   "club": "club-deportivo-moron",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1690.6,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 87.3,
-   "percentile_league": 90.9
   },
   {
    "club": "newells-old-boys",
@@ -184,21 +151,8 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 86.1,
+   "percentile_world": 89.9,
    "percentile_league": 52.9
-  },
-  {
-   "club": "club-atletico-los-andes",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1681.0,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 84.8,
-   "percentile_league": 86.4
   },
   {
    "club": "banfield-athletic-club",
@@ -210,7 +164,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 83.5,
+   "percentile_world": 88.6,
    "percentile_league": 47.1
   },
   {
@@ -223,21 +177,8 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 82.3,
+   "percentile_world": 87.3,
    "percentile_league": 41.2
-  },
-  {
-   "club": "all-boys",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1676.4,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 81.0,
-   "percentile_league": 81.8
   },
   {
    "club": "rosario-central",
@@ -249,34 +190,8 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 79.7,
+   "percentile_world": 86.1,
    "percentile_league": 35.3
-  },
-  {
-   "club": "general-mitre-sarandi-1965",
-   "league": "argentine-primera-d",
-   "league_label": "Argentina Primera D",
-   "rating": 1669.7,
-   "games": 7,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-d.csv"
-   ],
-   "percentile_world": 78.5,
-   "percentile_league": 100.0
-  },
-  {
-   "club": "estudiantes-buenos-aires",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1668.6,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 77.2,
-   "percentile_league": 100.0
   },
   {
    "club": "club-atletico-huracan",
@@ -288,7 +203,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 75.9,
+   "percentile_world": 84.8,
    "percentile_league": 29.4
   },
   {
@@ -301,7 +216,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 74.7,
+   "percentile_world": 83.5,
    "percentile_league": 23.5
   },
   {
@@ -314,34 +229,8 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 73.4,
+   "percentile_world": 82.3,
    "percentile_league": 17.6
-  },
-  {
-   "club": "arsenal-de-sarandi",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1651.1,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 72.2,
-   "percentile_league": 77.3
-  },
-  {
-   "club": "club-almagro",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1650.0,
-   "games": 44,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965_argentina-b.csv"
-   ],
-   "percentile_world": 70.9,
-   "percentile_league": 72.7
   },
   {
    "club": "argentinos-juniors",
@@ -353,60 +242,47 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 69.6,
+   "percentile_world": 81.0,
    "percentile_league": 11.8
   },
   {
-   "club": "nueva-chicago",
+   "club": "colon-santa-fe",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1647.2,
+   "rating": 1629.7,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 68.4,
-   "percentile_league": 68.2
+   "percentile_world": 79.7,
+   "percentile_league": 100.0
   },
   {
-   "club": "club-almirante-brown",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1646.0,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 67.1,
-   "percentile_league": 94.1
-  },
-  {
-   "club": "club-atletico-san-telmo",
+   "club": "quilmes-cricket-club",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1643.5,
+   "rating": 1628.6,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 65.8,
-   "percentile_league": 63.6
+   "percentile_world": 78.5,
+   "percentile_league": 95.5
   },
   {
-   "club": "club-atletico-temperley",
+   "club": "club-deportivo-moron",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1638.9,
+   "rating": 1618.7,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 64.6,
-   "percentile_league": 59.1
+   "percentile_world": 77.2,
+   "percentile_league": 90.9
   },
   {
    "club": "gimnasia-y-esgrima-la-plata",
@@ -418,7 +294,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 63.3,
+   "percentile_world": 75.9,
    "percentile_league": 5.9
   },
   {
@@ -431,339 +307,469 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 62.0,
+   "percentile_world": 74.7,
    "percentile_league": 0.0
   },
   {
-   "club": "club-atletico-colegiales-argentina",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1613.7,
-   "games": 34,
-   "method": "table",
+   "club": "club-atletico-los-andes",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1612.4,
+   "games": 44,
+   "method": "results",
    "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
+    "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 60.1,
-   "percentile_league": 85.3
+   "percentile_world": 73.4,
+   "percentile_league": 86.4
   },
   {
-   "club": "lujan-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1613.7,
-   "games": 34,
-   "method": "table",
+   "club": "all-boys",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1609.5,
+   "games": 44,
+   "method": "results",
    "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
+    "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 60.1,
-   "percentile_league": 85.3
+   "percentile_world": 72.2,
+   "percentile_league": 81.8
+  },
+  {
+   "club": "arsenal-de-sarandi",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1593.1,
+   "games": 44,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965_argentina-b.csv"
+   ],
+   "percentile_world": 70.9,
+   "percentile_league": 77.3
+  },
+  {
+   "club": "club-almagro",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1592.4,
+   "games": 44,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965_argentina-b.csv"
+   ],
+   "percentile_world": 69.6,
+   "percentile_league": 72.7
+  },
+  {
+   "club": "nueva-chicago",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1590.6,
+   "games": 44,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965_argentina-b.csv"
+   ],
+   "percentile_world": 68.4,
+   "percentile_league": 68.2
+  },
+  {
+   "club": "club-atletico-san-telmo",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1588.2,
+   "games": 44,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965_argentina-b.csv"
+   ],
+   "percentile_world": 67.1,
+   "percentile_league": 63.6
+  },
+  {
+   "club": "club-atletico-temperley",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1585.2,
+   "games": 44,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965_argentina-b.csv"
+   ],
+   "percentile_world": 65.8,
+   "percentile_league": 59.1
   },
   {
    "club": "club-atletico-union-santa-fe",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1613.2,
+   "rating": 1568.5,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 58.2,
+   "percentile_world": 64.6,
    "percentile_league": 54.5
-  },
-  {
-   "club": "leandro-n-alem-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1610.5,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 57.0,
-   "percentile_league": 76.5
   },
   {
    "club": "deportivo-espanol-buenos-aires",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1607.8,
+   "rating": 1565.0,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 55.7,
+   "percentile_world": 63.3,
    "percentile_league": 50.0
-  },
-  {
-   "club": "fenix-buenos-aires-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1591.1,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 54.4,
-   "percentile_league": 70.6
   },
   {
    "club": "club-atletico-sarmiento-junin",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1586.0,
+   "rating": 1550.9,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 53.2,
+   "percentile_world": 62.0,
    "percentile_league": 45.5
   },
   {
    "club": "club-atletico-defensores-de-belgrano",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1584.2,
+   "rating": 1549.7,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 51.9,
+   "percentile_world": 60.8,
    "percentile_league": 40.9
+  },
+  {
+   "club": "estudiantes-buenos-aires",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1548.2,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 59.5,
+   "percentile_league": 100.0
   },
   {
    "club": "villa-dalmine",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1580.8,
+   "rating": 1547.6,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 50.6,
+   "percentile_world": 58.2,
    "percentile_league": 36.4
   },
   {
    "club": "talleres-remedios-de-escalada",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1576.9,
+   "rating": 1545.1,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 49.4,
+   "percentile_world": 57.0,
    "percentile_league": 31.8
   },
   {
-   "club": "centro-espanol-villa-sarmiento-1965",
-   "league": "argentine-primera-d",
-   "league_label": "Argentina Primera D",
-   "rating": 1575.5,
-   "games": 7,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-d.csv"
-   ],
-   "percentile_world": 48.1,
-   "percentile_league": 95.0
-  },
-  {
-   "club": "liniers-1965",
+   "club": "club-almirante-brown",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1574.9,
+   "rating": 1537.8,
    "games": 34,
    "method": "table",
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 46.8,
-   "percentile_league": 64.7
-  },
-  {
-   "club": "defensores-de-cambaceres-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1571.7,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 45.6,
-   "percentile_league": 58.8
-  },
-  {
-   "club": "pirana-buenos-aires-1965",
-   "league": "argentine-primera-d",
-   "league_label": "Argentina Primera D",
-   "rating": 1559.8,
-   "games": 7,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-d.csv"
-   ],
-   "percentile_world": 44.3,
-   "percentile_league": 90.0
-  },
-  {
-   "club": "flandria-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1549.1,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 43.0,
-   "percentile_league": 52.9
+   "percentile_world": 55.7,
+   "percentile_league": 94.1
   },
   {
    "club": "central-cordoba-rosario",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1545.7,
+   "rating": 1524.8,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 41.8,
+   "percentile_world": 54.4,
    "percentile_league": 27.3
   },
   {
    "club": "club-atletico-tigre",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1544.9,
+   "rating": 1524.3,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 40.5,
+   "percentile_world": 53.2,
    "percentile_league": 22.7
+  },
+  {
+   "club": "club-atletico-colegiales-argentina",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1523.0,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 51.3,
+   "percentile_league": 85.3
+  },
+  {
+   "club": "lujan-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1523.0,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 51.3,
+   "percentile_league": 85.3
   },
   {
    "club": "deportivo-italiano-buenos-aires",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1540.5,
+   "rating": 1521.5,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 39.2,
+   "percentile_world": 48.7,
    "percentile_league": 18.2
+  },
+  {
+   "club": "leandro-n-alem-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1521.5,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 48.7,
+   "percentile_league": 76.5
   },
   {
    "club": "sportivo-dock-sud",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1531.1,
+   "rating": 1515.4,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 38.0,
+   "percentile_world": 46.8,
    "percentile_league": 13.6
   },
   {
    "club": "club-el-porvenir",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1527.7,
+   "rating": 1513.1,
+   "games": 44,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965_argentina-b.csv"
+   ],
+   "percentile_world": 45.6,
+   "percentile_league": 9.1
+  },
+  {
+   "club": "fenix-buenos-aires-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1512.6,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 44.3,
+   "percentile_league": 70.6
+  },
+  {
+   "club": "liniers-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1505.2,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 43.0,
+   "percentile_league": 64.7
+  },
+  {
+   "club": "defensores-de-cambaceres-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1503.7,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 41.8,
+   "percentile_league": 58.8
+  },
+  {
+   "club": "general-mitre-sarandi-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1496.9,
+   "games": 7,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-d.csv"
+   ],
+   "percentile_world": 40.5,
+   "percentile_league": 100.0
+  },
+  {
+   "club": "flandria-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1493.3,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 39.2,
+   "percentile_league": 52.9
+  },
+  {
+   "club": "deportivo-riestra",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1483.0,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 38.0,
+   "percentile_league": 47.1
+  },
+  {
+   "club": "excursionistas-buenos-aires",
+   "league": "argentine-primera-b",
+   "league_label": "Argentina Primera B",
+   "rating": 1473.4,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
    "percentile_world": 36.7,
-   "percentile_league": 9.1
+   "percentile_league": 4.5
   },
   {
-   "club": "deportivo-riestra",
+   "club": "comunicaciones-buenos-aires-1965",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1526.5,
+   "rating": 1472.6,
    "games": 34,
    "method": "table",
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
    "percentile_world": 35.4,
-   "percentile_league": 47.1
-  },
-  {
-   "club": "comunicaciones-buenos-aires-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1503.8,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 34.2,
    "percentile_league": 41.2
   },
   {
    "club": "arsenal-de-llavallol-1965",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1490.9,
+   "rating": 1466.7,
    "games": 34,
    "method": "table",
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 32.9,
+   "percentile_world": 34.2,
    "percentile_league": 35.3
   },
   {
    "club": "barracas-central",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1484.5,
+   "rating": 1463.7,
    "games": 34,
    "method": "table",
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 31.6,
+   "percentile_world": 32.9,
    "percentile_league": 29.4
   },
   {
-   "club": "excursionistas-buenos-aires",
-   "league": "argentine-primera-b",
-   "league_label": "Argentina Primera B",
-   "rating": 1466.3,
-   "games": 44,
-   "method": "results",
+   "club": "centro-espanol-villa-sarmiento-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1459.6,
+   "games": 7,
+   "method": "table",
    "sources": [
-    "docs/data/results_1965_argentina-b.csv"
+    "docs/data/league_table_1965_argentina-d.csv"
+   ],
+   "percentile_world": 31.6,
+   "percentile_league": 95.0
+  },
+  {
+   "club": "pirana-buenos-aires-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1453.4,
+   "games": 7,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-d.csv"
    ],
    "percentile_world": 30.4,
-   "percentile_league": 4.5
+   "percentile_league": 90.0
   },
   {
    "club": "sacachispas-1965",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1461.9,
+   "rating": 1453.3,
    "games": 34,
    "method": "table",
    "sources": [
@@ -776,7 +782,7 @@
    "club": "jj-urquiza-1965",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1432.8,
+   "rating": 1440.0,
    "games": 34,
    "method": "table",
    "sources": [
@@ -789,7 +795,7 @@
    "club": "brown-de-adrogue-1965",
    "league": "argentine-primera-c",
    "league_label": "Argentina Primera C",
-   "rating": 1423.1,
+   "rating": 1435.5,
    "games": 34,
    "method": "table",
    "sources": [
@@ -799,62 +805,62 @@
    "percentile_league": 11.8
   },
   {
-   "club": "luz-y-fuerza-villa-udaondo-1965",
-   "league": "argentine-primera-d",
-   "league_label": "Argentina Primera D",
-   "rating": 1402.9,
-   "games": 7,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-d.csv"
-   ],
-   "percentile_world": 25.3,
-   "percentile_league": 85.0
-  },
-  {
    "club": "argentino-de-quilmes",
    "league": "argentine-primera-b",
    "league_label": "Argentina Primera B",
-   "rating": 1402.8,
+   "rating": 1432.3,
    "games": 44,
    "method": "results",
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 24.1,
+   "percentile_world": 25.3,
    "percentile_league": 0.0
   },
   {
-   "club": "club-atletico-ferrocarril-midland",
+   "club": "porteno-ac-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1410.3,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 24.1,
+   "percentile_league": 5.9
+  },
+  {
+   "club": "luz-y-fuerza-villa-udaondo-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1387.2,
+   "rating": 1391.4,
    "games": 7,
    "method": "table",
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
    "percentile_world": 22.8,
-   "percentile_league": 80.0
+   "percentile_league": 85.0
   },
   {
-   "club": "porteno-ac-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1368.2,
-   "games": 34,
+   "club": "club-atletico-ferrocarril-midland",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1385.2,
+   "games": 7,
    "method": "table",
    "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
+    "docs/data/league_table_1965_argentina-d.csv"
    ],
    "percentile_world": 21.5,
-   "percentile_league": 5.9
+   "percentile_league": 80.0
   },
   {
    "club": "juventud-unida-san-miguel-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1355.9,
+   "rating": 1372.8,
    "games": 7,
    "method": "table",
    "sources": [
@@ -867,7 +873,7 @@
    "club": "club-tristan-suarez",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1340.2,
+   "rating": 1366.6,
    "games": 7,
    "method": "table",
    "sources": [
@@ -880,7 +886,7 @@
    "club": "la-paternal-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1308.8,
+   "rating": 1354.2,
    "games": 7,
    "method": "table",
    "sources": [
@@ -890,211 +896,185 @@
    "percentile_league": 65.0
   },
   {
+   "club": "sportivo-palermo-villa-lynch-1965",
+   "league": "argentine-primera-c",
+   "league_label": "Argentina Primera C",
+   "rating": 1346.6,
+   "games": 34,
+   "method": "table",
+   "sources": [
+    "docs/data/league_table_1965_argentina-c.csv"
+   ],
+   "percentile_world": 16.5,
+   "percentile_league": 0.0
+  },
+  {
    "club": "9-de-julio-merlo-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "atlas-buenos-aires-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "central-argentino-san-martin-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "club-atletico-acassuso",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "defensores-de-almagro-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "defensores-de-corrientes-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "deportivo-paraguayo-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "general-lamadrid-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "general-san-martin-avellaneda-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "ituzaingo-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "juventud-de-bernal-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "macabi-buenos-aires-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   },
   {
    "club": "victoriano-arenas-1965",
    "league": "argentine-primera-d",
    "league_label": "Argentina Primera D",
-   "rating": 1278.8,
+   "rating": 1324.2,
    "games": 0,
    "method": "placeholder",
    "sources": [
     "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
    ],
-   "percentile_world": 8.9,
-   "percentile_league": 30.0
-  },
-  {
-   "club": "sportivo-palermo-villa-lynch-1965",
-   "league": "argentine-primera-c",
-   "league_label": "Argentina Primera C",
-   "rating": 1229.3,
-   "games": 34,
-   "method": "table",
-   "sources": [
-    "docs/data/league_table_1965_argentina-c.csv"
-   ],
-   "percentile_world": 0.0,
-   "percentile_league": 0.0
-  },
-  {
-   "club": "club-atletico-defensores-unidos",
-   "league": "argentine-primera-d",
-   "league_label": "Argentina Primera D",
-   "rating": 1278.8,
-   "games": 0,
-   "method": "placeholder",
-   "sources": [
-    "placeholder: ARG65-07b entrant of the staged 1966 Primera D, no 1965 table row, bottom band of its league (D30)"
-   ],
-   "percentile_world": 8.9,
-   "percentile_league": 30.0
-  },
-  {
-   "club": "pilar-1965",
-   "league": "argentine-primera-d",
-   "league_label": "Argentina Primera D",
-   "rating": 1278.8,
-   "games": 0,
-   "method": "placeholder",
-   "sources": [
-    "placeholder: ARG65-07b entrant of the staged 1966 Primera D, no 1965 table row, bottom band of its league (D30)"
-   ],
-   "percentile_world": 8.9,
+   "percentile_world": 7.6,
    "percentile_league": 30.0
   }
  ]

@@ -154,6 +154,19 @@ def fit_slope(elo: dict[str, float], table: dict[str, float]) -> float:
     return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sxx if sxx else 0.0
 
 
+def spread_scales(within: dict[str, dict[str, float]], top: str) -> dict[str, float]:
+    """Per division: min(1, sd of the top division / sd of this one). A lower division's within-division spread
+    is wider than the top's (few games, no cross-links), so its deviations are scaled down to the top's spread."""
+    def sd(vals: list[float]) -> float:
+        m = sum(vals) / len(vals)
+        return math.sqrt(sum((v - m) ** 2 for v in vals) / len(vals))
+    if top not in within or len(within[top]) < 2:
+        return {k: 1.0 for k in within}
+    sd_top = sd(list(within[top].values()))
+    return {k: (min(1.0, sd_top / sd(list(v.values()))) if len(v) >= 2 and sd(list(v.values())) > 0 else 1.0)
+            for k, v in within.items()}
+
+
 def division_gaps(country: str, divs: list, season: str, slope: float, seasons: list[str] | None = None,
                   placeholders: dict | None = None) -> tuple[list[float], list[str], list[int]]:
     """Per adjacent pair: the mean first-season rating change of moved clubs, or the placeholder.
@@ -386,7 +399,8 @@ ARG_DIVS = [
     ("argentine-primera-c", "results_{s}_argentina-c", "league_table_{s}_argentina-c", "Argentina Primera C"),
     ("argentine-primera-d", "results_{s}_argentina-d", "league_table_{s}_argentina-d", "Argentina Primera D"),
 ]
-ARG_PLACEHOLDER_GAPS = {"argentina": [90.0, 80.0, 70.0]}
+# A-B gap 130: the two 1965->1966 movers (Colon, Quilmes) dropped 131.5 on average (RB3-CLUBSTR65); n=2, so placeholder (D30)
+ARG_PLACEHOLDER_GAPS = {"argentina": [130.0, 80.0, 70.0]}
 ARG_ANCHOR_FILES = ["copalibertadores_1965"]
 ARG_SEASON_FILE = "staging/seasons/{s}/season.json"  # staged edition lists (RP-11), under docs/data
 ARG_EDITION_IDS = {"argentine-primera-division": "argentine-primera-division-{s}", "argentine-primera-b": "argentine-primera-b-{s}",
@@ -435,12 +449,13 @@ def build_argentina(season: str = "1965", extra_d: list[str] | None = None) -> d
     gaps, kinds, counts = division_gaps("argentina", ARG_DIVS, season, slope,
                                         seasons=[str(y - b) for b in (3, 2, 1)] + [season, str(y + 1)],
                                         placeholders=ARG_PLACEHOLDER_GAPS)
+    scales = spread_scales(within, ARG_DIVS[0][0])
     rel, level = {}, 0.0
     for i, (key, *_r) in enumerate(ARG_DIVS):
         if i > 0:
             level -= gaps[i - 1]
         for c, v in within[key].items():
-            rel[c] = ("argentina", START + level + v, key)
+            rel[c] = ("argentina", START + level + v * scales.get(key, 1.0), key)
     anchor = fit_anchor({c: (v[0], v[1]) for c, v in rel.items()}, h, files=ARG_ANCHOR_FILES, countries=["argentina"])
     off, nties = anchor["argentina"]
     rows = []
@@ -481,6 +496,7 @@ def build_argentina(season: str = "1965", extra_d: list[str] | None = None) -> d
                            "scale": "against the other Copa Libertadores 1965 clubs at 1500; not comparable with the "
                                     "England/Scotland offsets (no cross-continent link, placeholder 0)"},
         "d_placeholder_rating": d_floor,
+        "spread_scale": {k: round(v, 3) for k, v in scales.items()},
     }
     return {
         "_comment": ("ARG65-01: proposed club strength Argentina 1965 (A, B, C, D), Elo-style points, Primera A mean "
