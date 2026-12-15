@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "rule": "D108",
+  "links": [
+    {
+      "id": "same-man-mario-pardo-1943",
+      "people": [
+        "mario-pardo-1943",
+        "mario-pardo-gimnasia-y-esgrima-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "low",
+      "evidence": [
+        {
+          "source": "https://www.national-football-teams.com/player/45465/Mario_Pardo.html",
+          "cite": "ARG-SPAN 1965->1967: Mario Pardo, born 1943-06-01 Tandil, Gimnasia y Esgrima La Plata 1963-1967, then Boca 1968-70; Argentina 5 caps 1967-68",
+          "prints": "full birth date + club span covering 1965 and 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historiadeboca.com.ar/partido/gimnasia-lp-1-boca-0-campeonato-1966/1126.html",
+          "cite": "Gimnasia 1-0 Boca, fecha 15, 12 Jun 1966: Mario Pardo in Gimnasia's starting XI (also Anotando Futbol 1966 Gimnasia squad list); gelp.org lists Pardo, Mario among players sold to Boca (1968)",
+          "prints": "a Mario Pardo at Gimnasia in 1966, between the 1965 and 1967 records; no second Mario Pardo at the club",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-CAP65B: only one Mario Pardo is printed at Gimnasia 1963-67; birth 1943-06-01 from national-football-teams (livefutbol 1962/63 squad reportedly agrees via a search snippet, page 403 on fetch). No Gimnasia history page or BDFA (403) read for 1967 itself: low."
+    }
+  ]
+}
