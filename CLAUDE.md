@@ -6,6 +6,16 @@ Futtoboru is a football manager that starts with the 1888-89 Football League.
 Java 17, Maven (`futtoboru-core`, `futtoboru-desktop`), libGDX 1.12 + VisUI.
 Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, see `docs/DATA_MODEL.md`).
 
+## Green first (D111, producer 2026-12-15): wins over every older line below
+1. **Develop red (`jenkins/fast` or `jenkins/data`) = only fixes for the reds merge.** No feature, data or research merges into
+   develop until the latest finished result of both is green. Running lanes finish and push; their branches wait.
+2. **Test before merge.** Jenkins runs the branch, up to date with develop; a red branch does not merge. Until Jenkins posts
+   branch results where the merging machine can read them: the lane's tests plus the ten guards, green on that same tree.
+3. **One code lane per machine** (replaces D57/D94 lane counts and "every slot busy"), one Maven run at a time on BOOK3PRO.
+4. **The per-merge run must finish in under 15 minutes.** Small tests run per merge; a test that builds the game world or plays
+   weeks is `slow` and runs nightly. A named package run always adds `-Pfast` (BUILD.md "Test tiers").
+5. **Jenkins publishes the names of failing tests**, not only the count, so either machine can fix a red.
+
 ## Now (D41, producer 2026-12-01): the December season "The secretary's desk"
 1. **Game-breaking bugs** first, then the bug cards of `docs/design/SEASON_DEC_2026.md` (BUG-01..12).
 2. **Gameplay and QoL lanes** from `docs/design/SEASON_DEC_2026.md` and the short horizon of `docs/design/PARITY_GAPS_PLAN.md`,
@@ -39,7 +49,7 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    Jenkins/Toshiba only, never in lanes; its best tactics go to `<game folder>/tactics/` and `futtoboru-private/tactics/`,
    and any unbeatable tactic it finds is a balance bug (D31).
 11. **D87 (producer 2026-12-09): the release is delayed, no date.** Keep pushing data, seasons, features, QoL and UI toward
-   VISION as planned, every slot busy on both machines; Argentina 1965+ must be top notch in gameplay (D85 first after bugs).
+   VISION as planned (pace: D111); Argentina 1965+ must be top notch in gameplay (D85 first after bugs).
    No playtest jars or human sessions until the producer asks. Save size is not a goal (only freezes are bugs).
 12. **D88 (producer 2026-12-09): playable national sides now** (D44's 1.x item pulled forward), after the D85 cards: a dated
    international calendar as data for every country (qualifiers, continental championships, cups, friendlies, tours, by their
@@ -85,15 +95,13 @@ Never run again what already ran on the same commit. Tests check the code you wr
    30 minutes, then `git revert -m 1` the merge (an owner already landing the fix may hold it).
    Data change: also `python tools/data/validate.py` and the `tools/data` pytest files for the data you touched (by name);
    the full `python -m pytest tools/data` per merge batch is the `jenkins/data` status (was the PM's local run, D74). Docs-only: nothing.
-3. **Push and stop.** No `./mvnw verify` (that is ~600 tests), no `tools/test_level.py --run`, no `-Pslow/-Pfull/smoke`,
+3. **Push and stop** (the merge waits for green, D111). No `./mvnw verify` (that is ~600 tests), no `tools/test_level.py --run`, no `-Pslow/-Pfull/smoke`,
    no season/soak/bot runs, no UI playthrough, no launching the game, no re-test after merging develop, no waiting on Jenkins.
    To build a jar: `./mvnw -B -DskipTests package`.
-4. **PM merges at once, no tests.** If the merge had a code conflict, run step 2's guards on the merged tree, nothing more.
-   The PM merges without waiting and reads the branch's `jenkins/fast` and develop's `jenkins/data` statuses on GitHub
-   when they land (never a local re-run); red → fix lane now (D31). The nightly daily tier still runs as before. Jenkins
-   is on the WS home LAN, but its statuses are on GitHub, so BOOK3PRO reads them from anywhere.
+4. **The PM merges only a green branch onto a green develop (D111).** Read both statuses on GitHub first; pending is not green.
+   Red → fix now (D31), nothing else merges. Jenkins is on the WS home LAN; its statuses are on GitHub, so BOOK3PRO reads them
+   from anywhere. The nightly daily tier still runs as before.
 5. **Long tests** (full, smoke, `PlaythroughIT`, soak) run only on Jenkins, unattended, and once before a 0.x.0 release.
-Push features even if a small bug slips; it gets fixed when found.
 
 ## Briefing a lane (PM)
 The lane reads this file by itself: never paste rules into a brief. A brief is at most 15 lines: item id and goal, the
@@ -115,7 +123,7 @@ determinism. One lane per item, one worktree per lane; no lane over ~45 minutes:
 - Tests: the section "Tests: the whole rule" above is all of it. Never your own wait loop on a build.
 - **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works). Show the producer a build only when they ask.
 - A new test class over 2 s gets `@Tag("slow")`.
-- Each machine merges its own green branches into `develop` (no waiting on the other machine).
+- Each machine merges its own green branches into a green `develop` (D111).
 - **Delete the branch at merge (D49, producer 2026-12-02):** whoever merges a branch into `develop` deletes it on origin
   right after (`git push origin --delete ws/<item>`) and drops the local branch and worktree. Parked or unmerged work keeps
   its branch. There are no per-branch Jenkins jobs: Jenkins builds `develop` only; a branch is checked by hand with
