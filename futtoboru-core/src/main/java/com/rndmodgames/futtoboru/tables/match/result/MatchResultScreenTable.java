@@ -1722,8 +1722,11 @@ public class MatchResultScreenTable extends VisTable {
         if (gate == null) {
             return;
         }
-        addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        boolean deducted = com.rndmodgames.futtoboru.engine.finances.GateFacts.hasDeduction(gate);
+        if (deducted) { // FIX-TICKER-GATE: the gross line only when something comes off it
+            addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        }
         if (gate.levy().signum() > 0) {
             addFact(facts, LanguageModLoader.getValue("pmg_levy_label"),
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.levy()));
@@ -1735,7 +1738,7 @@ public class MatchResultScreenTable extends VisTable {
         }
         WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.take()));
         money.setName(GATE_NAME);
-        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(home ? "pmg_gate_label" : "pmg_take_label"))).left()
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(!home ? "pmg_take_label" : deducted ? "pmg_take_label" : "pmg_gate_label"))).left()
                 .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         facts.add(money).left().padTop(UiTheme.space("xxs")).row();
         String noTake = com.rndmodgames.futtoboru.engine.finances.GateFacts.awayNothingWhyKey(gate, home);

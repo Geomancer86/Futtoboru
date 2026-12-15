@@ -31,6 +31,11 @@ public final class GateFacts {
     private GateFacts() {
     }
 
+    /** FIX-TICKER-GATE: true when a levy or a visitors' share comes off the gross gate (else gross = take) */
+    public static boolean hasDeduction(Facts f) {
+        return f.levy().signum() != 0 || f.visitorsShare().signum() != 0 || f.gross().compareTo(f.take()) != 0;
+    }
+
     private static MatchIncome entry(Club club, Match match) {
         if (club == null || match == null || club.getMatchIncomes() == null) {
             return null;
