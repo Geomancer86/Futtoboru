@@ -768,12 +768,14 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_rating_basis"))).left().width(UiTheme.size("col.label"));
-        if (line.stars() == null) {
-            infoTable.add(new WrapLabel(line.text())).left();
-        } else {
-            infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(line.text(), line.stars(),
-                    null, false)).left();
-        }
+        com.rndmodgames.futtoboru.data.RatingBasis basis = currentPlayer.getRatingBasis();
+        // SEEN-M1: stars made from his club's band read as an estimate
+        com.kotcrab.vis.ui.widget.VisLabel mark = basis != null && basis.kind() == com.rndmodgames.futtoboru.data.RatingBasis.Kind.BAND
+                && com.rndmodgames.futtoboru.ui.RecordMarks.enabled()
+                ? com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_stars_tip") : null;
+        com.badlogic.gdx.scenes.scene2d.Actor shown = line.stars() == null ? new WrapLabel(line.text())
+                : com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(line.text(), line.stars(), null, false);
+        infoTable.add(com.rndmodgames.futtoboru.ui.RecordMarks.beside(shown, mark)).left();
         infoTable.row();
     }
 

@@ -173,6 +173,12 @@ final class FinanceDesk {
      */
     static VisTable strip(Club club, LocalDateTime now, LocalDateTime seasonStart, VisTable balanceBlock,
             WageBudget wages, BigDecimal weeklyBill, FinanceWords.WageBill weekWord) {
+        return strip(club, now, seasonStart, balanceBlock, wages, weeklyBill, weekWord, null);
+    }
+
+    /** SEEN-M1: as above, with the tooltip key of the "estimated" mark of the board's wage figures (null: none) */
+    static VisTable strip(Club club, LocalDateTime now, LocalDateTime seasonStart, VisTable balanceBlock,
+            WageBudget wages, BigDecimal weeklyBill, FinanceWords.WageBill weekWord, String wagesWhyKey) {
         VisTable card = Cards.card();
         card.setName(STRIP);
         float gap = UiTheme.space("lg");
@@ -222,6 +228,9 @@ final class FinanceDesk {
         l.setName(WAGES_LINE);
         l.setColor(UiTheme.color(token));
         w.add(l).left().growX().minWidth(WrapLabel.narrowest()).row();
+        if (wagesWhyKey != null) { // SEEN-M1
+            w.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated(wagesWhyKey)).left().row();
+        }
         card.add(w).top().left().growX().uniformX();
         card.row();
 

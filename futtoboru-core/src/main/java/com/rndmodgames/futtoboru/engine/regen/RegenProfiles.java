@@ -187,7 +187,8 @@ public final class RegenProfiles {
         r.setRoles(roles(person, club, data, cache));
         r.setShape(shape(p));
         double current = Ceiling.currentR(p);
-        Double sourced = p.getRatingBasis() != null ? p.getRatingBasis().r() : null;
+        Double sourced = p.getRatingBasis() != null && p.getRatingBasis().kind() != com.rndmodgames.futtoboru.data.RatingBasis.Kind.BAND
+                ? p.getRatingBasis().r() : null; // SEEN-M1: a club band is no sourced peak
         double peak = sourced != null ? Math.max(current, sourced) : current;
         r.setPeakR(Math.round(peak * 1000) / 1000.0);
         Integer age = person.getBirthDate() != null && day != null ? ContractTerms.age(p, day) : null;

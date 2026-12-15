@@ -13,7 +13,7 @@ public class RatingBasis implements Serializable {
 
     /** how the rating was made */
     public enum Kind {
-        HAND, EVIDENCE, PRIOR
+        HAND, EVIDENCE, PRIOR, BAND
     }
 
     private Kind kind;
@@ -46,6 +46,16 @@ public class RatingBasis implements Serializable {
 
     public static RatingBasis hand() {
         return new RatingBasis(Kind.HAND, null, null, null, null, null, null, false);
+    }
+
+    /** SEEN-M1: a man whose R comes from his club's band, not from evidence (a generated man): an estimate */
+    public static RatingBasis band(double r) {
+        return new RatingBasis(Kind.BAND, r, 0.0, null, null, null, null, false);
+    }
+
+    /** SEEN-M1: @return true when the rating is an estimate (his club's band, or the c = 0 prior), not evidence */
+    public boolean estimated() {
+        return kind == Kind.BAND || kind == Kind.PRIOR;
     }
 
     public static RatingBasis prior(double r) {

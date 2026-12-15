@@ -1,6 +1,12 @@
 package com.rndmodgames.futtoboru.engine.finances;
 
+import java.time.LocalDate;
+
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubEconomy;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -63,6 +69,38 @@ public final class FinanceEstimates {
     public static boolean gate(ClubEconomy economy) {
         return economy == null
                 || Provenance.kind(economy.getConfidence(), economy.getSources()) != Provenance.Kind.SOURCE;
+    }
+
+    /**
+     * SEEN-M1: @return true when a friendly's guarantee (the home club's foreign-visitor figure, scaled by division, or
+     * the visitors' standing figure) rests on an economy row that is not sourced
+     */
+    public static boolean friendlyGuarantee(ClubEconomy economy) {
+        return gate(economy);
+    }
+
+    /** SEEN-M1: @return true when the guarantee read from {@code visitor}'s economy on {@code day} is an estimate */
+    public static boolean friendlyGuarantee(SaveGame game, Club visitor, LocalDate day) {
+        return game != null && visitor != null && day != null
+                && friendlyGuarantee(ClubEconomies.of(game, visitor, day));
+    }
+
+    /**
+     * SEEN-M1: @return true when the wage bill and means the board reads are an estimate: the wage band the club's men
+     * are engaged in, or the economy row the means are reckoned on, is not sourced
+     */
+    public static boolean boardWages(ContractBand band, ClubEconomy economy) {
+        return wageBand(band) || gate(economy);
+    }
+
+    /** SEEN-M1: {@link #boardWages(ContractBand, ClubEconomy)} for {@code club} on the game's day */
+    public static boolean boardWages(SaveGame game, Club club) {
+        if (game == null || club == null || game.getGameDate() == null) {
+            return false;
+        }
+        LocalDate day = game.getGameDate().toLocalDate();
+        return boardWages(ContractManager.bandOf(game, club, ContractCalendar.seasonOf(day)),
+                ClubEconomies.of(game, club, day));
     }
 
     /** the squad note's clause on the opening balance: "balance 63300 gbp is a placeholder", "balance 11646000 ars-mn and ... placeholders" */

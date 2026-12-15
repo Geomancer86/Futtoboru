@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.ui;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
@@ -77,6 +78,54 @@ class EstimateMarksLayoutTest extends ScreenHarness {
                     } finally {
                         stage.dispose();
                     }
+                }
+            }
+        } finally {
+            GameOptions.setRecordMarks(before);
+        }
+    }
+
+    /** SEEN-M1: at 1920x1080 the Finances marks (guarantees, board wages) and a band-made man's stars mark stay on the stage */
+    @Test
+    void theSeenM1MarksFitAt1920x1080AndGoWithTheSwitch() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club mine = game.getCurrentClub();
+        com.rndmodgames.futtoboru.data.Player man = mine.getPlayers().get(0);
+        man.setRatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.band(0.4));
+        float[] size = { 1920, 1080, 1 };
+        boolean before = GameOptions.recordMarks();
+        try {
+            for (boolean on : new boolean[] { true, false }) {
+                GameOptions.setRecordMarks(on);
+                Stage stage = stage();
+                try {
+                    FinancesScreenTable finances = new FinancesScreenTable(application);
+                    finances.updateDynamicComponents();
+                    place(stage, size, finances);
+                    String where = where("finances M1 marks=" + on, size);
+                    for (Actor mark : marks(finances)) {
+                        assertTrue(on, where + ": no marks with the switch off");
+                        assertTrue(bounds(mark)[2] <= stage.getWidth() + EPS, where + ": past the stage");
+                    }
+                    assertFalse(text(finances).contains("record_estimated"), where + ": no raw key");
+                } finally {
+                    stage.dispose();
+                }
+                stage = stage();
+                try {
+                    com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable page =
+                            new com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable(application);
+                    page.updateDynamicComponents(man);
+                    place(stage, size, page);
+                    String where = where("player page band stars marks=" + on, size);
+                    assertEquals(on ? 1 : 0, marks(page).size(), where);
+                    for (Actor mark : marks(page)) {
+                        assertTrue(bounds(mark)[2] <= stage.getWidth() + EPS, where + ": past the stage");
+                    }
+                    assertTrue(text(page).contains(com.rndmodgames.localization.LanguageModLoader.getValue("rat_basis_band")),
+                            where);
+                } finally {
+                    stage.dispose();
                 }
             }
         } finally {

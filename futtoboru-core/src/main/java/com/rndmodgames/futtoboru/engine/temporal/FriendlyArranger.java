@@ -392,7 +392,8 @@ public class FriendlyArranger {
                 + com.rndmodgames.futtoboru.engine.grounds.KickOffLight.letterLine( // POL-KICKOFF-LIGHT
                         com.rndmodgames.futtoboru.engine.grounds.KickOffLight.of(FixtureOffers.atmosphere(), game(),
                                 match), match.getMatchDateTime())
-                + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match)); // FC-01c
+                + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match) // FC-01c
+                + FixtureOffers.guaranteeNote(game(), match, away ? to : from)); // SEEN-M1
         message.setIsRead(false);
         message.setIsDeleted(false);
         com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(message,
