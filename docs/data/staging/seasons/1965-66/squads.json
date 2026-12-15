@@ -5791,7 +5791,7 @@
       "roald-jensen-1943",
       "alan-gordon-1865",
       "eddie-odonnell-1865",
-      "don-kerrigan-1941-2",
+      "don-kerrigan-1941",
       "frank-sharp-1865",
       "drew-mccloy-1940"
     ],
@@ -5801,13 +5801,13 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "don-kerrigan-1941-2": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/Don_Kerrigan"
-      },
       "roald-jensen-1943": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Roald_Jensen"
+      },
+      "don-kerrigan-1941": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Don_Kerrigan"
       }
     },
     "ratings": {
@@ -5901,13 +5901,13 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "don-kerrigan-1941-2": {
-        "R": 0.631,
+      "frank-sharp-1865": {
+        "R": 0.648,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "frank-sharp-1865": {
-        "R": 0.648,
+      "don-kerrigan-1941": {
+        "R": 0.631,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -6039,12 +6039,12 @@
       "jimmy-thomson-1937",
       "pat-wilson-1946",
       "alex-totten-1946",
-      "don-kerrigan-1941",
       "ian-brown-1947",
       "john-lunn-1942",
       "frank-mcfadzean-1932",
       "willie-lorimer-1946",
-      "eddie-hay-1943"
+      "eddie-hay-1943",
+      "bill-gemmell-1946"
     ],
     "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-DUNAT514/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1991-92 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
@@ -6062,6 +6062,10 @@
       },
       "eddie-hay-1943": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "bill-gemmell-1946": {
+        "position": "wing-half",
         "source": "placeholder"
       }
     },
@@ -6150,6 +6154,11 @@
         "R": 0.701,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "bill-gemmell-1946": {
+        "R": 0.644,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "east-end-park"
@@ -6170,7 +6179,7 @@
       "eric-stevenson-1942",
       "willie-wilson-1941",
       "colin-grant-1865",
-      "alan-cousin-1938-2",
+      "alan-cousin-1938",
       "thomson-allan-1946-2",
       "david-hogg-1865",
       "colin-stein-1947-2",
@@ -6273,11 +6282,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "alan-cousin-1938-2": {
-        "R": 0.624,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
       "thomson-allan-1946-2": {
         "R": 0.669,
         "roles": [],
@@ -6295,6 +6299,11 @@
       },
       "jimmy-stevenson-1865-2": {
         "R": 0.631,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alan-cousin-1938": {
+        "R": 0.624,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -6396,7 +6405,6 @@
     "players": [
       "charlie-cooke-1942",
       "andy-penman-1943",
-      "alan-cousin-1938",
       "doug-houston-1943",
       "steve-murray-1944",
       "alex-stuart-1940",
@@ -6413,7 +6421,8 @@
       "sammy-wilson-1936",
       "alex-moir-1944",
       "malcolm-watson-1946",
-      "johnny-crawford-1935"
+      "johnny-crawford-1935",
+      "ronnie-currie-1947"
     ],
     "notes": "RP-07: the men of the club season page squad table https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_F.C._season whose own Wikipedia article prints a full birth date matching; other men of the table have no checked birth and are not staged (see RESEARCH.md). generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 2002-03 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers.",
     "positions": {
@@ -6460,6 +6469,10 @@
       "jocky-scott-1948": {
         "position": "forward",
         "source": "placeholder"
+      },
+      "ronnie-currie-1947": {
+        "position": "centre-half",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -6490,11 +6503,6 @@
       },
       "andy-penman-1943": {
         "R": 0.648,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "alan-cousin-1938": {
-        "R": 0.577,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -6562,6 +6570,11 @@
         "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ronnie-currie-1947": {
+        "R": 0.642,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "dens-park"
@@ -7039,97 +7052,29 @@
   {
     "club": "millwall-athletic",
     "players": [
-      "barry-byrne-1938",
-      "johnny-chalmers-1933",
-      "roy-jones-1933",
-      "thomas-little-1938",
-      "colin-porterfield-1940",
-      "mike-farrimond-1947",
-      "doug-allen-1939",
-      "charlie-hickton-1942",
-      "frank-craven-1940",
-      "alan-meadows-1935",
-      "bill-howe-1933",
-      "bernard-montgomery-1941",
-      "colin-coleman-1943",
-      "terry-smith-1946",
-      "roy-parkin-1942",
-      "colin-temple-1938",
-      "larry-casper-1947",
+      "alan-welsh-1947",
+      "alex-stepney-1942",
+      "barry-rowan-1942",
+      "billy-neil-1944",
+      "brian-adams-1947",
+      "brian-snowdon-1935",
+      "dennis-john-1935",
+      "george-jacks-1946",
+      "harry-cripps-1941",
+      "hugh-curran-1943",
+      "jim-ryan-1942",
+      "john-gilchrist-1939",
+      "john-richardson-1949",
+      "ken-jones-1941",
+      "len-julians-1933",
+      "micky-brown-1944",
+      "terry-mcquade-1941",
       "ron-hitchens-1934",
       "mark-clayton-1935",
       "les-ashworth-1937"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "barry-byrne-1938": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "johnny-chalmers-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "roy-jones-1933": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "thomas-little-1938": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "colin-porterfield-1940": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "mike-farrimond-1947": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "doug-allen-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "charlie-hickton-1942": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "frank-craven-1940": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "alan-meadows-1935": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "bill-howe-1933": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "bernard-montgomery-1941": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "colin-coleman-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "terry-smith-1946": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "roy-parkin-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "colin-temple-1938": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "larry-casper-1947": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "ron-hitchens-1934": {
         "position": "striker",
         "source": "placeholder"
@@ -7144,91 +7089,6 @@
       }
     },
     "ratings": {
-      "barry-byrne-1938": {
-        "R": 0.654,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "johnny-chalmers-1933": {
-        "R": 0.654,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-jones-1933": {
-        "R": 0.658,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "thomas-little-1938": {
-        "R": 0.663,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "colin-porterfield-1940": {
-        "R": 0.695,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-farrimond-1947": {
-        "R": 0.627,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "doug-allen-1939": {
-        "R": 0.642,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "charlie-hickton-1942": {
-        "R": 0.673,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "frank-craven-1940": {
-        "R": 0.638,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-meadows-1935": {
-        "R": 0.695,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bill-howe-1933": {
-        "R": 0.687,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bernard-montgomery-1941": {
-        "R": 0.681,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "colin-coleman-1943": {
-        "R": 0.685,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "terry-smith-1946": {
-        "R": 0.692,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-parkin-1942": {
-        "R": 0.623,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "colin-temple-1938": {
-        "R": 0.676,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "larry-casper-1947": {
-        "R": 0.629,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "ron-hitchens-1934": {
         "R": 0.627,
         "roles": [],
@@ -7262,91 +7122,18 @@
       "keith-sanderson-1940",
       "frank-sibley-1947",
       "peter-springett-1946",
-      "duncan-connelly-1935",
-      "stan-hale-1932",
-      "pop-lea-1947",
-      "robert-pugh-1943",
-      "denis-connelly-1933",
-      "reg-connelly-1934",
-      "alan-jones-1932",
-      "ronnie-flowers-1937"
+      "ian-watson-1944",
+      "john-collins-1942",
+      "colin-moughton-1947",
+      "john-mortimore-1934",
+      "ian-morgan-1946",
+      "billy-mcadams-1934",
+      "brian-taylor-1865",
+      "ray-brady-1937"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
-    "positions": {
-      "duncan-connelly-1935": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "stan-hale-1932": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "pop-lea-1947": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "robert-pugh-1943": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "denis-connelly-1933": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "reg-connelly-1934": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "alan-jones-1932": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ronnie-flowers-1937": {
-        "position": "wing-half",
-        "source": "placeholder"
-      }
-    },
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "positions": {},
     "ratings": {
-      "duncan-connelly-1935": {
-        "R": 0.544,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "stan-hale-1932": {
-        "R": 0.593,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pop-lea-1947": {
-        "R": 0.64,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "robert-pugh-1943": {
-        "R": 0.631,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "denis-connelly-1933": {
-        "R": 0.573,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "reg-connelly-1934": {
-        "R": 0.625,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-jones-1932": {
-        "R": 0.639,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ronnie-flowers-1937": {
-        "R": 0.544,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "les-allen-1937": {
         "R": 0.607,
         "roles": [],
@@ -7413,89 +7200,29 @@
   {
     "club": "scunthorpe-united",
     "players": [
-      "jimmy-tueart-1944",
-      "carlo-wilson-1947",
-      "alan-stobart-1934",
-      "gordon-sheppard-1945",
-      "frank-mcfarland-1942",
-      "jantzen-stephenson-1943",
-      "mike-miller-1935",
-      "peter-cope-1934",
-      "brian-dwight-1939",
-      "gerry-blunstone-1936",
-      "derek-dyson-1939",
-      "bobby-sillett-1933",
-      "mark-bray-1933",
-      "matt-howe-1932",
-      "harry-norman-1937",
+      "barrie-thomas-1937",
+      "barry-mahy-1942",
+      "brian-bedford-1933",
+      "david-sloan-1941",
+      "dick-scott-1941",
+      "frank-barton-1947",
+      "frank-burrows-1944",
+      "freddie-goodwin-1933",
+      "keith-burkinshaw-1935",
+      "mick-ash-1943",
+      "peter-neale-1934",
+      "ray-clemence-1948",
+      "bobby-smith-1944",
+      "geoff-sidebottom-1936",
+      "keith-lindsey-1946",
       "johnny-cummings-1937",
       "brian-trebilcock-1942",
       "tommy-craven-1941",
       "phil-butler-1941",
       "derek-byrne-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "jimmy-tueart-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "carlo-wilson-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "alan-stobart-1934": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "gordon-sheppard-1945": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "frank-mcfarland-1942": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "jantzen-stephenson-1943": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "mike-miller-1935": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "peter-cope-1934": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "brian-dwight-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "gerry-blunstone-1936": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "derek-dyson-1939": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "bobby-sillett-1933": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "mark-bray-1933": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "matt-howe-1932": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "harry-norman-1937": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "johnny-cummings-1937": {
         "position": "centre-half",
         "source": "placeholder"
@@ -7518,81 +7245,6 @@
       }
     },
     "ratings": {
-      "jimmy-tueart-1944": {
-        "R": 0.624,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlo-wilson-1947": {
-        "R": 0.472,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-stobart-1934": {
-        "R": 0.496,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gordon-sheppard-1945": {
-        "R": 0.471,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "frank-mcfarland-1942": {
-        "R": 0.516,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jantzen-stephenson-1943": {
-        "R": 0.604,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-miller-1935": {
-        "R": 0.542,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-cope-1934": {
-        "R": 0.587,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-dwight-1939": {
-        "R": 0.608,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gerry-blunstone-1936": {
-        "R": 0.55,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "derek-dyson-1939": {
-        "R": 0.535,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-sillett-1933": {
-        "R": 0.484,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mark-bray-1933": {
-        "R": 0.552,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "matt-howe-1932": {
-        "R": 0.556,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "harry-norman-1937": {
-        "R": 0.625,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "johnny-cummings-1937": {
         "R": 0.623,
         "roles": [],
@@ -7624,15 +7276,15 @@
   {
     "club": "workington",
     "players": [
-      "terry-miller-1938",
-      "brian-ashworth-1933",
-      "tommy-stepney-1945",
-      "jim-hitchens-1934",
-      "alan-cope-1938",
-      "don-punton-1935",
-      "bob-keeble-1932",
-      "jimmy-shaw-1937",
-      "brian-woodward-1944",
+      "bobby-brown-1931",
+      "brian-tinnion-1948",
+      "clive-middlemass-1944",
+      "david-butler-1945",
+      "geoff-martin-1940",
+      "max-tolson-1945",
+      "tony-geidmintis-1949",
+      "jimmy-moran-1935",
+      "jimmy-tugman-1945",
       "dave-bridges-1943",
       "derek-nicholls-1933",
       "peter-spraggon-1945",
@@ -7645,44 +7297,8 @@
       "phil-morrissey-1944",
       "bobby-haynes-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "terry-miller-1938": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "brian-ashworth-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "tommy-stepney-1945": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "jim-hitchens-1934": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "alan-cope-1938": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "don-punton-1935": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "bob-keeble-1932": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-shaw-1937": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "brian-woodward-1944": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "dave-bridges-1943": {
         "position": "inside-right",
         "source": "placeholder"
@@ -7729,51 +7345,6 @@
       }
     },
     "ratings": {
-      "terry-miller-1938": {
-        "R": 0.548,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-ashworth-1933": {
-        "R": 0.606,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tommy-stepney-1945": {
-        "R": 0.614,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jim-hitchens-1934": {
-        "R": 0.586,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-cope-1938": {
-        "R": 0.593,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "don-punton-1935": {
-        "R": 0.455,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bob-keeble-1932": {
-        "R": 0.615,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jimmy-shaw-1937": {
-        "R": 0.533,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-woodward-1944": {
-        "R": 0.617,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "dave-bridges-1943": {
         "R": 0.599,
         "roles": [],
@@ -7846,9 +7417,9 @@
       "ralph-miller-1941",
       "charlie-rackstraw-1938",
       "ron-newman-1934",
-      "leonard-coates-1942",
-      "tony-joyce-1932",
-      "peter-brown-1943",
+      "bob-moffat-1945",
+      "jimmy-white-1942",
+      "john-omara-1947",
       "colin-legg-1944",
       "mike-court-1940",
       "dave-radford-1940",
@@ -7856,20 +7427,8 @@
       "geoff-robson-1943",
       "len-prentis-1939"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1937-38; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1937-38; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "leonard-coates-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "tony-joyce-1932": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "peter-brown-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "colin-legg-1944": {
         "position": "centre-half",
         "source": "placeholder"
@@ -7896,21 +7455,6 @@
       }
     },
     "ratings": {
-      "leonard-coates-1942": {
-        "R": 0.604,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tony-joyce-1932": {
-        "R": 0.555,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-brown-1943": {
-        "R": 0.525,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "colin-legg-1944": {
         "R": 0.555,
         "roles": [],
@@ -8010,49 +7554,21 @@
       "roger-smart-1943",
       "rod-thomas-1947",
       "john-trollope-1943",
-      "fred-heslop-1943",
-      "bobby-hegan-1945",
-      "gordon-potter-1934",
-      "trevor-bernard-1941",
-      "geoff-kelly-1934",
-      "ian-standen-1936",
-      "barry-hurst-1945",
+      "bruce-walker-1946",
+      "eric-weaver-1943",
+      "jimmy-giles-1946",
+      "jimmy-lawton-1942",
+      "ken-skeen-1942",
+      "tom-hallett-1939",
+      "keith-morgan-1940",
       "reg-schofield-1939",
       "laurie-cummings-1936",
       "ron-thompson-1939",
       "rodney-usher-1941",
       "kevin-harris-1936"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "fred-heslop-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bobby-hegan-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "gordon-potter-1934": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "trevor-bernard-1941": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "geoff-kelly-1934": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ian-standen-1936": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "barry-hurst-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "reg-schofield-1939": {
         "position": "wing-half",
         "source": "placeholder"
@@ -8075,41 +7591,6 @@
       }
     },
     "ratings": {
-      "fred-heslop-1943": {
-        "R": 0.51,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-hegan-1945": {
-        "R": 0.48,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gordon-potter-1934": {
-        "R": 0.449,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "trevor-bernard-1941": {
-        "R": 0.427,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "geoff-kelly-1934": {
-        "R": 0.5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ian-standen-1936": {
-        "R": 0.602,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "barry-hurst-1945": {
-        "R": 0.473,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "reg-schofield-1939": {
         "R": 0.438,
         "roles": [],
@@ -8184,12 +7665,12 @@
       "maurice-evans-1936",
       "dennis-allen-1939",
       "colin-meldrum-1941",
-      "tommy-noble-1947",
-      "bryan-crowe-1935",
-      "roger-howe-1938",
-      "john-addison-1947",
-      "tony-hughes-1933",
-      "eddie-chalmers-1934",
+      "maurice-cook-1931",
+      "mike-dixon-1943",
+      "pat-terry-1933",
+      "peter-silvester-1948",
+      "ron-bayliss-1944",
+      "peter-shreeves-1940",
       "maurice-henry-1937",
       "ray-sillett-1936",
       "alan-keelan-1942",
@@ -8202,32 +7683,8 @@
       "chris-orritt-1938",
       "len-harris-1933"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Reading_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Reading_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "tommy-noble-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bryan-crowe-1935": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "roger-howe-1938": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "john-addison-1947": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "tony-hughes-1933": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "eddie-chalmers-1934": {
-        "position": "striker",
-        "source": "placeholder"
-      },
       "maurice-henry-1937": {
         "position": "full-back",
         "source": "placeholder"
@@ -8274,36 +7731,6 @@
       }
     },
     "ratings": {
-      "tommy-noble-1947": {
-        "R": 0.443,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bryan-crowe-1935": {
-        "R": 0.57,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roger-howe-1938": {
-        "R": 0.58,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-addison-1947": {
-        "R": 0.489,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tony-hughes-1933": {
-        "R": 0.604,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eddie-chalmers-1934": {
-        "R": 0.495,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "maurice-henry-1937": {
         "R": 0.444,
         "roles": [],
@@ -8380,18 +7807,18 @@
   {
     "club": "walsall",
     "players": [
-      "bobby-barnwell-1936",
-      "tommy-dwight-1933",
-      "johnny-brown-1939",
-      "pat-mcnab-1946",
-      "peter-connor-1934",
-      "tony-tambling-1943",
-      "david-radford-1940",
-      "denis-nichols-1946",
-      "richard-pearson-1944",
-      "phil-sharpe-1943",
-      "brian-jackson-1940",
-      "frank-madeley-1941",
+      "clive-ford-1945",
+      "colin-harrison-1946",
+      "colin-taylor-1940",
+      "john-harris-1939",
+      "terry-carling-1939",
+      "geoff-morris-1949",
+      "george-kirby-1933",
+      "graham-sissons-1934",
+      "howard-riley-1938",
+      "micky-evans-1946",
+      "trevor-meath-1944",
+      "trevor-smith-1936",
       "jack-schofield-1939",
       "bill-coddington-1933",
       "albert-clark-1947",
@@ -8402,56 +7829,8 @@
       "kevin-ashurst-1938",
       "allan-clarke-1946"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: allan-clarke-1946 added from fulham (at walsall until the move: Mar 1966 to Fulham; see transfers/anchors.json).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: allan-clarke-1946 added from fulham (at walsall until the move: Mar 1966 to Fulham; see transfers/anchors.json). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "bobby-barnwell-1936": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "tommy-dwight-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "johnny-brown-1939": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "pat-mcnab-1946": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "peter-connor-1934": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "tony-tambling-1943": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "david-radford-1940": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "denis-nichols-1946": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "richard-pearson-1944": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "phil-sharpe-1943": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "brian-jackson-1940": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "frank-madeley-1941": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "jack-schofield-1939": {
         "position": "full-back",
         "source": "placeholder"
@@ -8486,66 +7865,6 @@
       }
     },
     "ratings": {
-      "bobby-barnwell-1936": {
-        "R": 0.484,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tommy-dwight-1933": {
-        "R": 0.573,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "johnny-brown-1939": {
-        "R": 0.533,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-mcnab-1946": {
-        "R": 0.437,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-connor-1934": {
-        "R": 0.473,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tony-tambling-1943": {
-        "R": 0.475,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "david-radford-1940": {
-        "R": 0.525,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "denis-nichols-1946": {
-        "R": 0.58,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "richard-pearson-1944": {
-        "R": 0.501,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "phil-sharpe-1943": {
-        "R": 0.508,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-jackson-1940": {
-        "R": 0.56,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "frank-madeley-1941": {
-        "R": 0.493,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jack-schofield-1939": {
         "R": 0.446,
         "roles": [],
@@ -8598,17 +7917,17 @@
     "club": "shrewsbury-town",
     "players": [
       "eric-brodie-1940",
-      "joe-strong-1939",
-      "alan-saxton-1942",
-      "johnny-foulkes-1932",
-      "roger-upton-1937",
-      "roy-hunt-1937",
-      "laurie-byrne-1938",
-      "mike-hartle-1934",
-      "roy-hill-1933",
-      "len-briggs-1932",
-      "gary-cargill-1946",
-      "gordon-sewell-1936",
+      "alan-boswell-1943",
+      "frank-clarke-1942",
+      "george-boardman-1943",
+      "ken-turner-1941",
+      "lewis-thom-1944",
+      "mike-walker-1945",
+      "peter-broadbent-1933",
+      "ted-hemsley-1943",
+      "john-regan-1944",
+      "pat-wright-1940",
+      "trevor-meredith-1936",
       "roger-parry-1935",
       "francis-smith-1942",
       "terry-collard-1943",
@@ -8618,52 +7937,8 @@
       "don-joyce-1939",
       "jimmy-green-1935"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1891-92; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1891-92; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "joe-strong-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alan-saxton-1942": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "johnny-foulkes-1932": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "roger-upton-1937": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "roy-hunt-1937": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "laurie-byrne-1938": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "mike-hartle-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "roy-hill-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "len-briggs-1932": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "gary-cargill-1946": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "gordon-sewell-1936": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "roger-parry-1935": {
         "position": "left-wing",
         "source": "placeholder"
@@ -8698,61 +7973,6 @@
       }
     },
     "ratings": {
-      "joe-strong-1939": {
-        "R": 0.491,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-saxton-1942": {
-        "R": 0.52,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "johnny-foulkes-1932": {
-        "R": 0.37,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roger-upton-1937": {
-        "R": 0.376,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-hunt-1937": {
-        "R": 0.507,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "laurie-byrne-1938": {
-        "R": 0.443,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-hartle-1934": {
-        "R": 0.455,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-hill-1933": {
-        "R": 0.563,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "len-briggs-1932": {
-        "R": 0.444,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gary-cargill-1946": {
-        "R": 0.531,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gordon-sewell-1936": {
-        "R": 0.558,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "roger-parry-1935": {
         "R": 0.4,
         "roles": [],
@@ -8810,63 +8030,23 @@
       "bobby-ross-1941",
       "graham-taylor-1944",
       "matt-tees-1939",
-      "jack-joyce-1936",
-      "dave-birchenall-1940",
-      "martin-woodfield-1941",
-      "reg-upton-1932",
-      "billy-shellito-1944",
-      "alec-potter-1935",
-      "robert-dobing-1936",
-      "peter-bradley-1945",
-      "alan-vowden-1942",
-      "johnny-mullett-1934",
+      "brian-clifton-1934",
+      "charlie-wright-1938",
+      "david-harney-1947",
+      "john-fielding-1939",
+      "norman-oakley-1939",
+      "ron-foster-1938",
+      "angus-davidson-1948",
+      "brian-hill-1942",
+      "david-garland-1948",
+      "harry-wainman-1947",
       "bobby-fairfax-1947",
       "pat-kirkup-1938",
       "mike-ritchie-1944",
       "fred-towers-1945"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "jack-joyce-1936": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "dave-birchenall-1940": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "martin-woodfield-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "reg-upton-1932": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "billy-shellito-1944": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "alec-potter-1935": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "robert-dobing-1936": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "peter-bradley-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "alan-vowden-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "johnny-mullett-1934": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "bobby-fairfax-1947": {
         "position": "inside-left",
         "source": "placeholder"
@@ -8885,56 +8065,6 @@
       }
     },
     "ratings": {
-      "jack-joyce-1936": {
-        "R": 0.406,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "dave-birchenall-1940": {
-        "R": 0.377,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "martin-woodfield-1941": {
-        "R": 0.378,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "reg-upton-1932": {
-        "R": 0.554,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "billy-shellito-1944": {
-        "R": 0.53,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alec-potter-1935": {
-        "R": 0.431,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "robert-dobing-1936": {
-        "R": 0.393,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-bradley-1945": {
-        "R": 0.471,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-vowden-1942": {
-        "R": 0.468,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "johnny-mullett-1934": {
-        "R": 0.513,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "bobby-fairfax-1947": {
         "R": 0.492,
         "roles": [],
@@ -8999,49 +8129,21 @@
       "bryn-jones-1931",
       "jimmy-mcanearney-1935",
       "brian-owen-1944",
-      "jack-huxford-1939",
-      "mark-sillett-1937",
-      "george-peacock-1941",
-      "chris-chalmers-1932",
-      "joe-coddington-1937",
-      "colin-daniel-1943",
-      "alan-gibson-1943",
+      "alan-williams-1938",
+      "bert-slater-1936",
+      "dave-carr-1937",
+      "johnny-williams-1947",
+      "ken-furphy-1931",
+      "terry-mancini-1942",
+      "sandy-pate-1944",
       "francis-venables-1943",
       "bert-doyle-1944",
       "peter-macedo-1932",
       "johnny-matthews-1939",
       "chris-gates-1941"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Watford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Watford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "jack-huxford-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "mark-sillett-1937": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "george-peacock-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "chris-chalmers-1932": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "joe-coddington-1937": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "colin-daniel-1943": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "alan-gibson-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "francis-venables-1943": {
         "position": "wing-half",
         "source": "placeholder"
@@ -9064,41 +8166,6 @@
       }
     },
     "ratings": {
-      "jack-huxford-1939": {
-        "R": 0.27,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mark-sillett-1937": {
-        "R": 0.366,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "george-peacock-1941": {
-        "R": 0.35,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "chris-chalmers-1932": {
-        "R": 0.375,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "joe-coddington-1937": {
-        "R": 0.412,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "colin-daniel-1943": {
-        "R": 0.365,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-gibson-1943": {
-        "R": 0.459,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "francis-venables-1943": {
         "R": 0.343,
         "roles": [],
@@ -9172,79 +8239,27 @@
     "players": [
       "peter-mcnamee-1935",
       "ollie-conmy-1939",
-      "bobby-venables-1944",
-      "duncan-hughes-1938",
-      "eddie-young-1936",
-      "geoff-galley-1940",
-      "mick-charlton-1932",
-      "mike-ogley-1945",
-      "ian-barnwell-1934",
-      "allan-casper-1944",
-      "peter-wignall-1939",
-      "colin-ford-1943",
-      "peter-mallender-1942",
-      "alan-bradley-1947",
-      "mick-glazier-1946",
+      "frank-rankmore-1939",
+      "gordon-pulley-1936",
+      "graham-birks-1942",
+      "ian-crawford-1934",
+      "jimmy-rooney-1945",
+      "john-byrne-1939",
+      "john-kirkham-1941",
+      "mike-beesley-1942",
+      "peter-deakin-1938",
+      "tommy-ross-1946",
+      "tommy-watson-1943",
+      "vic-crowe-1932",
+      "willie-duff-1935",
       "keith-noble-1942",
       "stephen-shaw-1945",
       "rodney-saul-1944",
       "martin-sharples-1940",
       "cliff-parry-1938"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "bobby-venables-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "duncan-hughes-1938": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "eddie-young-1936": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "geoff-galley-1940": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "mick-charlton-1932": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "mike-ogley-1945": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "ian-barnwell-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "allan-casper-1944": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "peter-wignall-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "colin-ford-1943": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "peter-mallender-1942": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "alan-bradley-1947": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "mick-glazier-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "keith-noble-1942": {
         "position": "wing-half",
         "source": "placeholder"
@@ -9267,71 +8282,6 @@
       }
     },
     "ratings": {
-      "bobby-venables-1944": {
-        "R": 0.499,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "duncan-hughes-1938": {
-        "R": 0.402,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eddie-young-1936": {
-        "R": 0.471,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "geoff-galley-1940": {
-        "R": 0.366,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mick-charlton-1932": {
-        "R": 0.49,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-ogley-1945": {
-        "R": 0.442,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ian-barnwell-1934": {
-        "R": 0.521,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "allan-casper-1944": {
-        "R": 0.399,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-wignall-1939": {
-        "R": 0.453,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "colin-ford-1943": {
-        "R": 0.452,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-mallender-1942": {
-        "R": 0.547,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-bradley-1947": {
-        "R": 0.479,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mick-glazier-1946": {
-        "R": 0.455,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "keith-noble-1942": {
         "R": 0.468,
         "roles": [],
@@ -9383,43 +8333,19 @@
       "john-shuker-1942",
       "rodney-smithson-1943",
       "alan-willey-1941",
-      "geoff-chivers-1940",
-      "john-thwaites-1940",
-      "cliff-prentis-1937",
-      "richie-mannion-1935",
-      "ron-butler-1935",
-      "allan-usher-1943",
+      "bill-calder-1934",
+      "dick-lucas-1948",
+      "john-fahy-1943",
+      "tony-buck-1944",
+      "brian-sherratt-1944",
+      "colin-clarke-1946",
       "stan-macedo-1935",
       "ken-bartley-1940",
       "john-else-1933",
       "gerry-armfield-1935"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "geoff-chivers-1940": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-thwaites-1940": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "cliff-prentis-1937": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "richie-mannion-1935": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "ron-butler-1935": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "allan-usher-1943": {
-        "position": "striker",
-        "source": "placeholder"
-      },
       "stan-macedo-1935": {
         "position": "full-back",
         "source": "placeholder"
@@ -9438,36 +8364,6 @@
       }
     },
     "ratings": {
-      "geoff-chivers-1940": {
-        "R": 0.491,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-thwaites-1940": {
-        "R": 0.565,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "cliff-prentis-1937": {
-        "R": 0.502,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "richie-mannion-1935": {
-        "R": 0.431,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ron-butler-1935": {
-        "R": 0.431,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "allan-usher-1943": {
-        "R": 0.472,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "stan-macedo-1935": {
         "R": 0.393,
         "roles": [],
@@ -9555,38 +8451,18 @@
       "charlie-livesey-1938",
       "bill-cassidy-1940",
       "brian-tawse-1945",
-      "john-singleton-1938",
-      "jim-sharpe-1932",
-      "ian-fenoughty-1942",
-      "stan-parry-1937",
-      "steve-wilkinson-1943",
+      "eddie-magill-1939-2",
+      "jack-bertolini-1934",
+      "jim-oliver-1941",
+      "eric-whitington-1946",
+      "jack-smith-1936",
       "frank-norman-1933",
       "dave-fairfax-1947",
       "johnny-buxton-1934",
       "walter-hughes-1935"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "john-singleton-1938": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jim-sharpe-1932": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "ian-fenoughty-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "stan-parry-1937": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "steve-wilkinson-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "frank-norman-1933": {
         "position": "striker",
         "source": "placeholder"
@@ -9605,31 +8481,6 @@
       }
     },
     "ratings": {
-      "john-singleton-1938": {
-        "R": 0.513,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jim-sharpe-1932": {
-        "R": 0.517,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ian-fenoughty-1942": {
-        "R": 0.439,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "stan-parry-1937": {
-        "R": 0.356,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "steve-wilkinson-1943": {
-        "R": 0.489,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "frank-norman-1933": {
         "R": 0.42,
         "roles": [],
@@ -9724,36 +8575,16 @@
       "lindsay-parsons-1946",
       "david-stone-1942",
       "stuart-taylor-1947",
-      "frank-jackson-1935",
-      "jimmy-matthewson-1939",
-      "stan-quinn-1937",
-      "bob-callaghan-1944",
-      "barry-peters-1942",
+      "gwyn-jones-1935",
+      "joe-davis-1938",
+      "john-brown-1940",
+      "john-petts-1938",
+      "roger-frude-1946",
       "phil-barron-1942",
       "pat-whitefoot-1934"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "frank-jackson-1935": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-matthewson-1939": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "stan-quinn-1937": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "bob-callaghan-1944": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "barry-peters-1942": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "phil-barron-1942": {
         "position": "striker",
         "source": "placeholder"
@@ -9764,31 +8595,6 @@
       }
     },
     "ratings": {
-      "frank-jackson-1935": {
-        "R": 0.368,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jimmy-matthewson-1939": {
-        "R": 0.457,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "stan-quinn-1937": {
-        "R": 0.33,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bob-callaghan-1944": {
-        "R": 0.499,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "barry-peters-1942": {
-        "R": 0.472,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "phil-barron-1942": {
         "R": 0.334,
         "roles": [],
@@ -9881,38 +8687,18 @@
       "brian-purcell-1938",
       "jim-mclaughlin-1940",
       "billy-humphries-1936",
-      "brian-harrington-1934",
-      "ken-williams-1934",
-      "trevor-treharne-1937",
-      "reginald-lloyd-1942",
-      "ollie-lewis-1946",
+      "alan-jones-1945",
+      "albert-harley-1940",
+      "derek-draper-1943",
+      "giorgio-chinaglia-1947",
+      "john-mcguigan-1932",
       "peter-murray-1941",
       "george-woosnam-1936",
       "len-woosnam-1936",
       "keith-roberts-1941"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "brian-harrington-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ken-williams-1934": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "trevor-treharne-1937": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "reginald-lloyd-1942": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "ollie-lewis-1946": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "peter-murray-1941": {
         "position": "striker",
         "source": "placeholder"
@@ -9931,31 +8717,6 @@
       }
     },
     "ratings": {
-      "brian-harrington-1934": {
-        "R": 0.394,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ken-williams-1934": {
-        "R": 0.429,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "trevor-treharne-1937": {
-        "R": 0.458,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "reginald-lloyd-1942": {
-        "R": 0.411,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ollie-lewis-1946": {
-        "R": 0.389,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "peter-murray-1941": {
         "R": 0.495,
         "roles": [],
@@ -10042,13 +8803,13 @@
       "charlie-crickmore-1942",
       "roy-gater-1940",
       "roger-jones-1946",
-      "ken-thompson-1934",
-      "peter-schofield-1937",
-      "peter-bailey-1946",
-      "brian-farmer-1939",
-      "tony-mcgrath-1933",
-      "gordon-anderson-1936",
-      "gordon-oconnell-1936",
+      "alan-oneill-1937",
+      "bob-walker-1942",
+      "dick-keith-1933",
+      "joe-ashworth-1943",
+      "ken-hodgson-1942",
+      "ricky-george-1946",
+      "graham-newton-1942",
       "peter-latcham-1942",
       "barry-dobing-1935",
       "dietmar-glazier-1945",
@@ -10058,36 +8819,8 @@
       "georges-finney-1938",
       "mick-knowles-1943"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "ken-thompson-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "peter-schofield-1937": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "peter-bailey-1946": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "brian-farmer-1939": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "tony-mcgrath-1933": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "gordon-anderson-1936": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "gordon-oconnell-1936": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "peter-latcham-1942": {
         "position": "wing-half",
         "source": "placeholder"
@@ -10122,41 +8855,6 @@
       }
     },
     "ratings": {
-      "ken-thompson-1934": {
-        "R": 0.377,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-schofield-1937": {
-        "R": 0.335,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-bailey-1946": {
-        "R": 0.438,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-farmer-1939": {
-        "R": 0.437,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tony-mcgrath-1933": {
-        "R": 0.428,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gordon-anderson-1936": {
-        "R": 0.309,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gordon-oconnell-1936": {
-        "R": 0.387,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "peter-latcham-1942": {
         "R": 0.333,
         "roles": [],
@@ -10240,35 +8938,19 @@
       "colin-toon-1940",
       "colin-treharne-1937",
       "bill-williams-1942",
-      "johnny-lee-1945",
-      "alec-byrne-1937",
-      "kevin-sharpe-1933",
+      "colin-nelson-1938",
+      "geoff-anderson-1944",
+      "alan-humphreys-1939",
       "rodney-smith-1944",
-      "terry-mulvaney-1940",
+      "albert-cheesebrough-1935",
       "alec-key-1937",
       "bobby-crowe-1939",
       "geoff-upton-1936"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "johnny-lee-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alec-byrne-1937": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "kevin-sharpe-1933": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "rodney-smith-1944": {
         "position": "centre-half",
-        "source": "placeholder"
-      },
-      "terry-mulvaney-1940": {
-        "position": "centre-forward",
         "source": "placeholder"
       },
       "alec-key-1937": {
@@ -10282,31 +8964,15 @@
       "geoff-upton-1936": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "alan-humphreys-1939": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season"
       }
     },
     "ratings": {
-      "johnny-lee-1945": {
-        "R": 0.391,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alec-byrne-1937": {
-        "R": 0.435,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "kevin-sharpe-1933": {
-        "R": 0.341,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "rodney-smith-1944": {
         "R": 0.322,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "terry-mulvaney-1940": {
-        "R": 0.294,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -10394,78 +9060,26 @@
       "jimmy-frizzell-1937",
       "bob-ledger-1937",
       "john-bollands-1935",
-      "terry-greaves-1941",
-      "georges-charnley-1936",
-      "dave-phillips-1946",
-      "don-standen-1932",
-      "johnny-furnell-1935",
-      "alan-key-1932",
-      "lou-usher-1947",
-      "jim-temple-1932",
-      "fred-bernard-1944",
-      "alan-towers-1947",
-      "rodney-belfitt-1943",
-      "pop-chapman-1940",
-      "chris-springett-1938",
+      "albert-quixall-1933",
+      "gerry-mcgowan-1944",
+      "ian-wood-1948",
+      "jimmy-harris-1933",
+      "jimmy-mcilroy-1931",
+      "jimmy-pennington-1939",
+      "ken-branagan-1930",
+      "ronnie-swan-1941",
+      "bill-asprey-1936",
+      "bill-dearden-1944",
+      "dennis-stevens-1933",
+      "ray-holt-1939",
+      "stewart-holden-1942",
       "ronald-peters-1940",
       "tony-bonetti-1943",
       "jimmy-noble-1940",
       "ray-eastham-1933"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "terry-greaves-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "georges-charnley-1936": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "dave-phillips-1946": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "don-standen-1932": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "johnny-furnell-1935": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "alan-key-1932": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "lou-usher-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jim-temple-1932": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "fred-bernard-1944": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "alan-towers-1947": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "rodney-belfitt-1943": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "pop-chapman-1940": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "chris-springett-1938": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "ronald-peters-1940": {
         "position": "wing-half",
         "source": "placeholder"
@@ -10484,71 +9098,6 @@
       }
     },
     "ratings": {
-      "terry-greaves-1941": {
-        "R": 0.278,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "georges-charnley-1936": {
-        "R": 0.373,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "dave-phillips-1946": {
-        "R": 0.242,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "don-standen-1932": {
-        "R": 0.404,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "johnny-furnell-1935": {
-        "R": 0.293,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-key-1932": {
-        "R": 0.298,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "lou-usher-1947": {
-        "R": 0.404,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jim-temple-1932": {
-        "R": 0.355,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fred-bernard-1944": {
-        "R": 0.278,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-towers-1947": {
-        "R": 0.398,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rodney-belfitt-1943": {
-        "R": 0.401,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pop-chapman-1940": {
-        "R": 0.326,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "chris-springett-1938": {
-        "R": 0.348,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "ronald-peters-1940": {
         "R": 0.434,
         "roles": [],
@@ -10592,16 +9141,16 @@
     "players": [
       "tony-bentley-1939",
       "john-mckinven-1941",
-      "ray-neale-1932",
-      "bert-reeves-1943",
-      "brian-singleton-1934",
-      "jimmy-mulvaney-1942",
-      "ray-connelly-1933",
-      "bill-knapp-1936",
-      "ian-else-1939",
-      "ron-lee-1945",
-      "bill-woodward-1942",
-      "les-sharpe-1941",
+      "alan-shires-1948",
+      "bobby-gilfillan-1938",
+      "eddie-firmani-1933",
+      "eddie-may-1943",
+      "ian-mckechnie-1941",
+      "malcolm-slater-1938",
+      "terry-bradbury-1939",
+      "trevor-roberts-1942",
+      "derek-woodley-1942",
+      "mel-slack-1944",
       "steve-towers-1945",
       "bobby-storey-1944",
       "ron-hodgkinson-1934",
@@ -10611,48 +9160,8 @@
       "alan-nichols-1947",
       "bob-spraggon-1941"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "ray-neale-1932": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bert-reeves-1943": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "brian-singleton-1934": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "jimmy-mulvaney-1942": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "ray-connelly-1933": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bill-knapp-1936": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "ian-else-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ron-lee-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "bill-woodward-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "les-sharpe-1941": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "steve-towers-1945": {
         "position": "inside-left",
         "source": "placeholder"
@@ -10687,56 +9196,6 @@
       }
     },
     "ratings": {
-      "ray-neale-1932": {
-        "R": 0.387,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bert-reeves-1943": {
-        "R": 0.314,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-singleton-1934": {
-        "R": 0.255,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jimmy-mulvaney-1942": {
-        "R": 0.28,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ray-connelly-1933": {
-        "R": 0.31,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bill-knapp-1936": {
-        "R": 0.222,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ian-else-1939": {
-        "R": 0.4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ron-lee-1945": {
-        "R": 0.255,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bill-woodward-1942": {
-        "R": 0.331,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "les-sharpe-1941": {
-        "R": 0.336,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "steve-towers-1945": {
         "R": 0.3,
         "roles": [],
@@ -10793,17 +9252,17 @@
   {
     "club": "exeter-city",
     "players": [
-      "len-farmer-1937",
-      "bobby-swan-1937",
-      "colin-holt-1942",
-      "gerry-gibson-1939",
-      "robert-briggs-1934",
-      "peter-burkett-1946",
-      "terry-guthrie-1945",
-      "ron-livermore-1947",
-      "dave-davies-1946",
-      "ron-matthews-1933",
-      "bill-wimshurst-1934",
+      "alan-banks-1938",
+      "bruce-stuckey-1947",
+      "dave-hancock-1938",
+      "dermot-curtis-1932",
+      "george-ley-1946",
+      "george-mclean-1937",
+      "jeffrey-tolchard-1944",
+      "keith-harvey-1934",
+      "wilf-carter-1933",
+      "arnold-mitchell-1929",
+      "bryce-fulton-1935",
       "terry-howshall-1943",
       "nobby-reaney-1942",
       "ray-byrne-1937",
@@ -10814,52 +9273,8 @@
       "john-kettleborough-1932",
       "jeff-halom-1943"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "len-farmer-1937": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bobby-swan-1937": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "colin-holt-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "gerry-gibson-1939": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "robert-briggs-1934": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "peter-burkett-1946": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "terry-guthrie-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ron-livermore-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "dave-davies-1946": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "ron-matthews-1933": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "bill-wimshurst-1934": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "terry-howshall-1943": {
         "position": "left-wing",
         "source": "placeholder"
@@ -10898,61 +9313,6 @@
       }
     },
     "ratings": {
-      "len-farmer-1937": {
-        "R": 0.199,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-swan-1937": {
-        "R": 0.275,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "colin-holt-1942": {
-        "R": 0.264,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gerry-gibson-1939": {
-        "R": 0.277,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "robert-briggs-1934": {
-        "R": 0.211,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "peter-burkett-1946": {
-        "R": 0.34,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "terry-guthrie-1945": {
-        "R": 0.37,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ron-livermore-1947": {
-        "R": 0.194,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "dave-davies-1946": {
-        "R": 0.281,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ron-matthews-1933": {
-        "R": 0.241,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bill-wimshurst-1934": {
-        "R": 0.243,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "terry-howshall-1943": {
         "R": 0.342,
         "roles": [],
@@ -11014,111 +9374,20 @@
       "mel-scott-1939",
       "george-thomson-1936",
       "ian-lawther-1939",
-      "laurie-parr-1935",
-      "ray-peacock-1938",
-      "jeff-finney-1933",
-      "brian-young-1939",
-      "ian-horrey-1945",
-      "ray-charlton-1937",
-      "mick-boyce-1942",
-      "fred-hunter-1943",
-      "reg-dowd-1935",
-      "rod-rimmer-1940"
+      "ron-crisp-1938",
+      "billy-cobb-1940",
+      "eddie-reeve-1947",
+      "barry-thornley-1948",
+      "bobby-ross-1942",
+      "brian-etheridge-1944",
+      "hamish-mackenzie-1945",
+      "tom-curley-1945",
+      "joe-bonson-1865",
+      "mark-lazarus-1938"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
-    "positions": {
-      "laurie-parr-1935": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ray-peacock-1938": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "jeff-finney-1933": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "brian-young-1939": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "ian-horrey-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ray-charlton-1937": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "mick-boyce-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "fred-hunter-1943": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "reg-dowd-1935": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "rod-rimmer-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
-      }
-    },
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): Jimmy Bloomfield (1934-02-15); Hugh McLaughlin (1943-09-02). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "positions": {},
     "ratings": {
-      "laurie-parr-1935": {
-        "R": 0.259,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ray-peacock-1938": {
-        "R": 0.344,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jeff-finney-1933": {
-        "R": 0.381,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-young-1939": {
-        "R": 0.23,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ian-horrey-1945": {
-        "R": 0.364,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ray-charlton-1937": {
-        "R": 0.283,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mick-boyce-1942": {
-        "R": 0.195,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fred-hunter-1943": {
-        "R": 0.244,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "reg-dowd-1935": {
-        "R": 0.376,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rod-rimmer-1940": {
-        "R": 0.303,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "tommy-higginson-1937": {
         "R": 0.206,
         "roles": [],
@@ -11184,121 +9453,21 @@
       "dennis-walker-1944",
       "andy-provan-1944",
       "dave-dunmore-1934",
-      "stan-gould-1943",
-      "alan-punton-1934",
-      "terry-quinn-1938",
-      "eddie-doyle-1941",
-      "alan-gomersall-1947",
-      "ron-nicholson-1946",
-      "fred-kenning-1942",
-      "ronnie-collard-1945",
-      "roy-williams-1933",
-      "mike-saxton-1946",
-      "duncan-mannion-1937"
+      "barry-wealthall-1942",
+      "bobby-cunliffe-1945",
+      "derek-weddle-1935",
+      "eamon-dunphy-1945",
+      "george-hamstead-1946",
+      "gerry-baker-1938-2",
+      "harry-fallon-1942",
+      "ian-burden-1944",
+      "john-pearson-1946",
+      "keith-hague-1946",
+      "ken-boyes-1935"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_York_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
-    "positions": {
-      "stan-gould-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alan-punton-1934": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "terry-quinn-1938": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "eddie-doyle-1941": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "alan-gomersall-1947": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ron-nicholson-1946": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "fred-kenning-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ronnie-collard-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "roy-williams-1933": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "mike-saxton-1946": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "duncan-mannion-1937": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_York_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): Ken Morton (1947-05-19); Peter Popely (1943-04-07). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "positions": {},
     "ratings": {
-      "stan-gould-1943": {
-        "R": 0.159,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-punton-1934": {
-        "R": 0.234,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "terry-quinn-1938": {
-        "R": 0.144,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eddie-doyle-1941": {
-        "R": 0.238,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-gomersall-1947": {
-        "R": 0.224,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ron-nicholson-1946": {
-        "R": 0.177,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fred-kenning-1942": {
-        "R": 0.206,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ronnie-collard-1945": {
-        "R": 0.064,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-williams-1933": {
-        "R": 0.205,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-saxton-1946": {
-        "R": 0.099,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "duncan-mannion-1937": {
-        "R": 0.134,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "barry-jackson-1938": {
         "R": 0.067,
         "roles": [],
@@ -11359,7 +9528,7 @@
       "jim-watton-1936",
       "john-wylie-1936",
       "brian-kelly-1943",
-      "les-robson-1946",
+      "john-nicholson-1936",
       "laurie-sheffield-1939",
       "rodger-chapman-1865",
       "gerry-stokes-1936",
@@ -11373,10 +9542,6 @@
     ],
     "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "les-robson-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "gerry-stokes-1936": {
         "position": "centre-half",
         "source": "placeholder"
@@ -11416,14 +9581,13 @@
       "rodger-chapman-1865": {
         "position": "goalkeeper",
         "source": "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3168"
+      },
+      "john-nicholson-1936": {
+        "position": "centre-half",
+        "source": "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3168"
       }
     },
     "ratings": {
-      "les-robson-1946": {
-        "R": 0.454,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "gerry-stokes-1936": {
         "R": 0.477,
         "roles": [],
@@ -11797,49 +9961,21 @@
       "reg-stratton-1939",
       "bobby-blackwood-1934",
       "peter-bullock-1941",
-      "jimmy-coddington-1932",
+      "barrie-aitchison-1937",
       "ted-phillips-1933",
       "sandy-kennon-1933",
-      "brian-mannion-1933",
+      "david-laitt-1946",
       "brian-hall-1939",
       "arthur-kaye-1933",
-      "harry-strong-1932",
+      "jackie-bell-1939",
       "david-raine-1937",
-      "robert-sharpe-1940",
-      "brian-brown-1937",
-      "roy-hore-1942",
-      "geoff-thwaites-1945"
+      "alan-buck-1946",
+      "john-hornsby-1945",
+      "john-mansfield-1946",
+      "peter-barlow-1950"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. SQGAP-APPLY overflow (squad cap reached, most-used men kept): Ray Price (1944-05-18).",
     "positions": {
-      "jimmy-coddington-1932": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "brian-mannion-1933": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "harry-strong-1932": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "robert-sharpe-1940": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "brian-brown-1937": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "roy-hore-1942": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "geoff-thwaites-1945": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "ted-phillips-1933": {
         "position": "forward",
         "source": "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3163"
@@ -11859,44 +9995,13 @@
       "david-raine-1937": {
         "position": "half-back",
         "source": "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3163"
+      },
+      "alan-buck-1946": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
       }
     },
     "ratings": {
-      "jimmy-coddington-1932": {
-        "R": 0.335,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-mannion-1933": {
-        "R": 0.343,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "harry-strong-1932": {
-        "R": 0.39,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "robert-sharpe-1940": {
-        "R": 0.391,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "brian-brown-1937": {
-        "R": 0.421,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-hore-1942": {
-        "R": 0.453,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "geoff-thwaites-1945": {
-        "R": 0.437,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "john-fowler-1933": {
         "R": 0.399,
         "roles": [],
@@ -13925,7 +12030,7 @@
       "john-ritchie-1944",
       "alex-donald-1948"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): John James (1948-10-24); Paul Bannister (1947-10-11); Roddy Georgeson (1948-07-31); Tommy Morrison (1943-03-06); David Mitchell (1945-08-24); John Nicholson (1936-09-21); John Cummings (1944-05-05); David Ikin (1946-02-18); Alan Johnson (1947-03-13); Malcolm MacKenzie (1950-05-01); Paul Ogden (1946-12-18); Bobby McAlinden (1946-05-22). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): John James (1948-10-24); Paul Bannister (1947-10-11); Roddy Georgeson (1948-07-31); Tommy Morrison (1943-03-06); David Mitchell (1945-08-24); John Cummings (1944-05-05); David Ikin (1946-02-18); Alan Johnson (1947-03-13); Malcolm MacKenzie (1950-05-01); Paul Ogden (1946-12-18); Bobby McAlinden (1946-05-22).",
     "positions": {
       "john-ritchie-1944": {
         "position": "full-back",
@@ -14176,7 +12281,7 @@
       "ted-burgin-1927",
       "paul-crossley-1948"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): Kevin Connor (birth not printed); John Hardman (birth not printed). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): Kevin Connor (birth not printed); John Hardman (birth not printed).",
     "positions": {
       "roy-ridge-1934": {
         "position": "full-back",
@@ -14538,7 +12643,7 @@
       "steve-fleet-1937",
       "stuart-mason-1948"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): David Harding (birth not printed); Haydn Jones (1946-05-08); Ben Hannigan (1943-09-03); Eric Johnson (1944-12-16); John Lloyd (1948-02-15); John Wood (1948-09-09); Cledwyn Roberts (birth not printed); Don Parrish (birth not printed); Johnny Edwards (birth not printed); David Rawlins (birth not printed). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): David Harding (birth not printed); Haydn Jones (1946-05-08); Ben Hannigan (1943-09-03); Eric Johnson (1944-12-16); John Lloyd (1948-02-15); John Wood (1948-09-09); Cledwyn Roberts (birth not printed); Don Parrish (birth not printed); Johnny Edwards (birth not printed); David Rawlins (birth not printed).",
     "positions": {
       "keith-webber-1943": {
         "position": "centre-forward",
@@ -15344,7 +13449,7 @@
       "john-mclaughlin-1936",
       "peter-mccloy-1946",
       "tommy-coakley-1947",
-      "alex-docherty-1943",
+      "john-deans-1946",
       "kit-fraser-1947",
       "bertie-ure-1938",
       "matthew-bryceland-1935",
@@ -15354,10 +13459,6 @@
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1990-91 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "ground": "fir-park",
     "positions": {
-      "alex-docherty-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "kit-fraser-1947": {
         "position": "striker",
         "source": "placeholder"
@@ -15380,11 +13481,6 @@
       }
     },
     "ratings": {
-      "alex-docherty-1943": {
-        "R": 0.553,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "kit-fraser-1947": {
         "R": 0.619,
         "roles": [],
@@ -16200,8 +14296,8 @@
   {
     "club": "ayr-united",
     "players": [
-      "bobby-mcalpine-1941",
-      "johnny-brand-1933",
+      "dick-malone-1947",
+      "alex-mcanespie-1865",
       "alan-quigley-1939",
       "alex-kennedy-1932",
       "george-busby-1943",
@@ -16221,16 +14317,8 @@
       "david-gray-1933",
       "john-melrose-1938"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "bobby-mcalpine-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "johnny-brand-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
       "alan-quigley-1939": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -16305,16 +14393,6 @@
       }
     },
     "ratings": {
-      "bobby-mcalpine-1941": {
-        "R": 0.371,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "johnny-brand-1933": {
-        "R": 0.249,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "alan-quigley-1939": {
         "R": 0.231,
         "roles": [],
@@ -16622,12 +14700,12 @@
   {
     "club": "queen-of-the-south",
     "players": [
-      "alex-brogan-1945",
-      "harry-fraser-1944",
-      "frank-callaghan-1940",
-      "archie-stewart-1945",
-      "john-penman-1945",
-      "willie-rooney-1946",
+      "charlie-dickson-1934",
+      "jim-kerr-1942",
+      "allan-ball-1943",
+      "bobby-shearer-1931",
+      "billy-collings-1940",
+      "iain-mcchesney-1944",
       "tommy-mcgarr-1945",
       "tony-kennedy-1944",
       "alan-burrows-1947",
@@ -16643,32 +14721,8 @@
       "bobby-mcmillan-1938",
       "joe-cunningham-1933"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "alex-brogan-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "harry-fraser-1944": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "frank-callaghan-1940": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "archie-stewart-1945": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "john-penman-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "willie-rooney-1946": {
-        "position": "striker",
-        "source": "placeholder"
-      },
       "tommy-mcgarr-1945": {
         "position": "full-back",
         "source": "placeholder"
@@ -16727,36 +14781,6 @@
       }
     },
     "ratings": {
-      "alex-brogan-1945": {
-        "R": 0.237,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "harry-fraser-1944": {
-        "R": 0.215,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "frank-callaghan-1940": {
-        "R": 0.188,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "archie-stewart-1945": {
-        "R": 0.287,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-penman-1945": {
-        "R": 0.113,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "willie-rooney-1946": {
-        "R": 0.116,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "tommy-mcgarr-1945": {
         "R": 0.3,
         "roles": [],
@@ -16833,11 +14857,11 @@
   {
     "club": "east-fife",
     "players": [
-      "frank-hamilton-1939",
-      "pat-moir-1942",
+      "alan-guild-1947",
+      "willie-rutherford-1945",
       "andy-quigley-1933",
       "davie-sneddon-1938",
-      "jimmy-mcculloch-1946",
+      "henry-mcleish-1948",
       "danny-auld-1933",
       "stevie-plenderleith-1933",
       "maurice-sweenie-1941",
@@ -16854,26 +14878,14 @@
       "hamish-munro-1944",
       "bobby-baker-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "frank-hamilton-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "pat-moir-1942": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
       "andy-quigley-1933": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "davie-sneddon-1938": {
         "position": "centre-half",
-        "source": "placeholder"
-      },
-      "jimmy-mcculloch-1946": {
-        "position": "centre-forward",
         "source": "placeholder"
       },
       "danny-auld-1933": {
@@ -16935,19 +14947,17 @@
       "bobby-baker-1932": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "henry-mcleish-1948": {
+        "position": "half-back",
+        "source": "https://www.clydebankfc.co.uk/matchdetails.php?id=4316"
+      },
+      "alan-guild-1947": {
+        "position": "centre-half",
+        "source": "https://www.clydebankfc.co.uk/matchdetails.php?id=4316"
       }
     },
     "ratings": {
-      "frank-hamilton-1939": {
-        "R": 0.253,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-moir-1942": {
-        "R": 0.187,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "andy-quigley-1933": {
         "R": 0.201,
         "roles": [],
@@ -16955,11 +14965,6 @@
       },
       "davie-sneddon-1938": {
         "R": 0.236,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jimmy-mcculloch-1946": {
-        "R": 0.166,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -17044,13 +15049,13 @@
   {
     "club": "raith-rovers",
     "players": [
-      "gerry-blackwood-1938",
-      "willie-macari-1946",
-      "jackie-boyle-1942",
-      "john-bryce-1946",
-      "jim-macari-1947",
-      "jimmy-mcnab-1945",
-      "craig-kennedy-1946",
+      "bobby-evans-1927",
+      "bobby-reid-1936",
+      "terry-christie-1942",
+      "ian-porterfield-1946",
+      "george-lyall-1947",
+      "pat-gardner-1943",
+      "willie-mclean-1935",
       "jimmy-callaghan-1947",
       "arthur-houston-1942",
       "tommy-polland-1938",
@@ -17065,36 +15070,8 @@
       "bobby-gray-1934",
       "drew-gray-1947"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "gerry-blackwood-1938": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "willie-macari-1946": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "jackie-boyle-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "john-bryce-1946": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "jim-macari-1947": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "jimmy-mcnab-1945": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "craig-kennedy-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "jimmy-callaghan-1947": {
         "position": "wing-half",
         "source": "placeholder"
@@ -17149,41 +15126,6 @@
       }
     },
     "ratings": {
-      "gerry-blackwood-1938": {
-        "R": 0.055,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "willie-macari-1946": {
-        "R": 0.122,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jackie-boyle-1942": {
-        "R": 0.068,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-bryce-1946": {
-        "R": 0.19,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jim-macari-1947": {
-        "R": 0.199,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jimmy-mcnab-1945": {
-        "R": 0.217,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "craig-kennedy-1946": {
-        "R": 0.092,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jimmy-callaghan-1947": {
         "R": 0.193,
         "roles": [],
@@ -17255,9 +15197,9 @@
   {
     "club": "arbroath",
     "players": [
-      "erich-hamilton-1947",
-      "ken-hamilton-1939",
-      "bobby-kay-1945",
+      "john-wilkie-1947",
+      "frank-sandeman-1936",
+      "jim-cant-1865",
       "willie-leggat-1933",
       "eddie-brand-1937",
       "doug-gray-1938",
@@ -17276,20 +15218,8 @@
       "kenneth-gardner-1942",
       "andy-black-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "erich-hamilton-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ken-hamilton-1939": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "bobby-kay-1945": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "willie-leggat-1933": {
         "position": "centre-half",
         "source": "placeholder"
@@ -17360,21 +15290,6 @@
       }
     },
     "ratings": {
-      "erich-hamilton-1947": {
-        "R": 0.042,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ken-hamilton-1939": {
-        "R": 0.078,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-kay-1945": {
-        "R": 0.167,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "willie-leggat-1933": {
         "R": 0.089,
         "roles": [],
@@ -17466,10 +15381,10 @@
   {
     "club": "albion-rovers",
     "players": [
-      "ian-cousin-1935",
-      "jim-gardner-1947",
-      "alex-aird-1943",
-      "archie-higgins-1945",
+      "tony-green-1946",
+      "jimmy-harrower-1935",
+      "kenny-jenkins-1945",
+      "john-jamieson-1944",
       "jimmy-herriot-1936",
       "ian-brand-1934",
       "billy-ohare-1940",
@@ -17487,24 +15402,8 @@
       "max-burns-1938",
       "bobby-baird-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "ian-cousin-1935": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jim-gardner-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "alex-aird-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "archie-higgins-1945": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
       "jimmy-herriot-1936": {
         "position": "centre-forward",
         "source": "placeholder"
@@ -17571,26 +15470,6 @@
       }
     },
     "ratings": {
-      "ian-cousin-1935": {
-        "R": 0.045,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jim-gardner-1947": {
-        "R": 0.088,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alex-aird-1943": {
-        "R": 0.18,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "archie-higgins-1945": {
-        "R": 0.218,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jimmy-herriot-1936": {
         "R": 0.127,
         "roles": [],
@@ -17677,9 +15556,9 @@
   {
     "club": "alloa-athletic",
     "players": [
-      "ernie-oneill-1946",
-      "pat-king-1947",
-      "ronnie-dawson-1943",
+      "tommy-hutchison-1947",
+      "peter-coleman-1944",
+      "peter-smith-1937",
       "archie-rolland-1942",
       "dickie-paterson-1939",
       "jimmy-black-1939",
@@ -17698,20 +15577,8 @@
       "alex-younger-1937",
       "tommy-stein-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "ernie-oneill-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "pat-king-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "ronnie-dawson-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "archie-rolland-1942": {
         "position": "centre-half",
         "source": "placeholder"
@@ -17782,21 +15649,6 @@
       }
     },
     "ratings": {
-      "ernie-oneill-1946": {
-        "R": 0.171,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-king-1947": {
-        "R": 0.167,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ronnie-dawson-1943": {
-        "R": 0.028,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "archie-rolland-1942": {
         "R": 0.125,
         "roles": [],
@@ -17888,10 +15740,10 @@
   {
     "club": "montrose",
     "players": [
-      "dave-ferguson-1933",
-      "bobby-willoughby-1947",
-      "archie-smith-1941",
-      "george-johnston-1943",
+      "bill-ogilvie-1932",
+      "gordon-wallace-1943",
+      "ally-riddle-1941",
+      "maurice-elliott-1942",
       "ralph-walters-1938",
       "peter-johnston-1940",
       "jackie-baker-1933",
@@ -17909,24 +15761,8 @@
       "bert-bone-1942",
       "tommy-young-1941"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "dave-ferguson-1933": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bobby-willoughby-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "archie-smith-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "george-johnston-1943": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
       "ralph-walters-1938": {
         "position": "centre-forward",
         "source": "placeholder"
@@ -17993,26 +15829,6 @@
       }
     },
     "ratings": {
-      "dave-ferguson-1933": {
-        "R": 0.056,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-willoughby-1947": {
-        "R": 0.103,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "archie-smith-1941": {
-        "R": 0.055,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "george-johnston-1943": {
-        "R": 0.068,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "ralph-walters-1938": {
         "R": 0.124,
         "roles": [],
@@ -18099,10 +15915,10 @@
   {
     "club": "cowdenbeath",
     "players": [
-      "kit-boyle-1940",
-      "john-mcparland-1934",
-      "willie-thomson-1939",
-      "alan-napier-1945",
+      "jim-burns-1943",
+      "john-ritchie-1947",
+      "andy-matthew-1932",
+      "bobby-wilson-1943",
       "steve-moncur-1940",
       "don-mcderment-1944",
       "alan-hilley-1933",
@@ -18120,24 +15936,8 @@
       "alan-hamilton-1935",
       "ian-henderson-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "kit-boyle-1940": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-mcparland-1934": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "willie-thomson-1939": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "alan-napier-1945": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
       "steve-moncur-1940": {
         "position": "centre-forward",
         "source": "placeholder"
@@ -18204,26 +16004,6 @@
       }
     },
     "ratings": {
-      "kit-boyle-1940": {
-        "R": 0.143,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-mcparland-1934": {
-        "R": 0.073,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "willie-thomson-1939": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-napier-1945": {
-        "R": 0.07,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "steve-moncur-1940": {
         "R": 0.064,
         "roles": [],
@@ -18310,9 +16090,9 @@
   {
     "club": "berwick-rangers",
     "players": [
-      "tommy-grierson-1933",
-      "walter-kennedy-1946",
-      "jocky-lorimer-1941",
+      "jim-kilgannon-1937",
+      "enoch-gilchrist-1940",
+      "doug-coutts-1942",
       "campbell-martin-1934",
       "arthur-ohare-1940",
       "jim-green-1944",
@@ -18331,20 +16111,8 @@
       "roy-sinclair-1946",
       "bob-miller-1937"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "tommy-grierson-1933": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "walter-kennedy-1946": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "jocky-lorimer-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "campbell-martin-1934": {
         "position": "centre-half",
         "source": "placeholder"
@@ -18415,21 +16183,6 @@
       }
     },
     "ratings": {
-      "tommy-grierson-1933": {
-        "R": 0.132,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "walter-kennedy-1946": {
-        "R": 0.024,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jocky-lorimer-1941": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "campbell-martin-1934": {
         "R": 0.076,
         "roles": [],
@@ -18524,182 +16277,37 @@
       "andy-jardine-1935",
       "hugh-harra-1936",
       "ronnie-curran-1940",
-      "campbell-cooke-1942",
-      "pat-mailey-1940",
-      "ray-cruickshank-1943",
-      "malcolm-munro-1946",
-      "kenneth-murdoch-1940",
-      "fred-clark-1944",
-      "john-shewan-1946",
-      "john-sharkey-1940",
-      "bob-king-1939",
-      "eric-wilson-1941",
-      "dennis-chalmers-1938",
-      "stevie-young-1933",
-      "pat-yeoman-1934",
-      "alex-blackwood-1935",
-      "dave-blacklaw-1932",
-      "bobby-frizzell-1933",
-      "john-brogan-1942"
+      "tommy-govan-1865",
+      "drew-nelson-1865",
+      "andy-crawford-1865",
+      "robert-mcleary-1865",
+      "bobby-johnstone-1865",
+      "jimmy-veitch-1865",
+      "eddie-donnelly-1865",
+      "john-kelly-1865-4",
+      "andy-mcbeth-1943",
+      "john-mccall-1865",
+      "ally-miller-1865",
+      "jim-lynas-1942",
+      "hugh-mcmahon-1865",
+      "billy-muir-1934",
+      "maurice-dunne-1947",
+      "alec-frew-1865",
+      "tommy-reynolds-1865-2"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) SQGAP-APPLY overflow (squad cap reached, most-used men kept): Joe Bryers (birth not printed). SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "ground": "dumbarton-ground-1965",
     "positions": {
-      "campbell-cooke-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "pat-mailey-1940": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "ray-cruickshank-1943": {
+      "andy-crawford-1865": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
       },
-      "malcolm-munro-1946": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "kenneth-murdoch-1940": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "fred-clark-1944": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "john-shewan-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-sharkey-1940": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "bob-king-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "eric-wilson-1941": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "dennis-chalmers-1938": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "stevie-young-1933": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "pat-yeoman-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alex-blackwood-1935": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "dave-blacklaw-1932": {
+      "maurice-dunne-1947": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "bobby-frizzell-1933": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "john-brogan-1942": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
       }
     },
     "ratings": {
-      "campbell-cooke-1942": {
-        "R": 0.037,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-mailey-1940": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ray-cruickshank-1943": {
-        "R": 0.027,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "malcolm-munro-1946": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "kenneth-murdoch-1940": {
-        "R": 0.011,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fred-clark-1944": {
-        "R": 0.012,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-shewan-1946": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-sharkey-1940": {
-        "R": 0.064,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bob-king-1939": {
-        "R": 0.141,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eric-wilson-1941": {
-        "R": 0.044,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "dennis-chalmers-1938": {
-        "R": 0.129,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "stevie-young-1933": {
-        "R": 0.065,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-yeoman-1934": {
-        "R": 0.073,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alex-blackwood-1935": {
-        "R": 0.073,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "dave-blacklaw-1932": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-frizzell-1933": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-brogan-1942": {
-        "R": 0.046,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "andy-jardine-1935": {
         "R": 0.144,
         "roles": [],
@@ -18727,8 +16335,8 @@
       "malky-mackay-1942",
       "millar-hay-1946",
       "eddie-hunter-1943",
-      "jackie-gemmell-1946",
-      "jim-robertson-1932",
+      "john-taylor-1949",
+      "alex-ingram-1945",
       "willie-moore-1944",
       "billy-gemmell-1946",
       "ian-edwards-1945",
@@ -18741,17 +16349,9 @@
       "pat-benson-1940",
       "jim-stanton-1945"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "ground": "queens-park-ground-1965",
     "positions": {
-      "jackie-gemmell-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jim-robertson-1932": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
       "willie-moore-1944": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -18798,16 +16398,6 @@
       }
     },
     "ratings": {
-      "jackie-gemmell-1946": {
-        "R": 0.033,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jim-robertson-1932": {
-        "R": 0.161,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "willie-moore-1944": {
         "R": 0.071,
         "roles": [],
@@ -18903,9 +16493,9 @@
   {
     "club": "third-lanark",
     "players": [
-      "colin-mclean-1940",
-      "bobby-fallon-1943",
-      "hamish-hood-1947",
+      "evan-williams-1943",
+      "tony-connell-1944",
+      "alan-mckay-1943",
       "tommy-thomson-1941",
       "willie-macari-1943",
       "bertie-mcclelland-1933",
@@ -18924,20 +16514,8 @@
       "peter-callaghan-1947",
       "frank-gibson-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "colin-mclean-1940": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bobby-fallon-1943": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "hamish-hood-1947": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "tommy-thomson-1941": {
         "position": "centre-half",
         "source": "placeholder"
@@ -19008,21 +16586,6 @@
       }
     },
     "ratings": {
-      "colin-mclean-1940": {
-        "R": 0.126,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-fallon-1943": {
-        "R": 0.017,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hamish-hood-1947": {
-        "R": 0.072,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "tommy-thomson-1941": {
         "R": 0.0,
         "roles": [],
@@ -19325,7 +16888,7 @@
   {
     "club": "brechin-city",
     "players": [
-      "willie-darling-1946",
+      "les-sneddon-1941",
       "evan-sinclair-1947",
       "max-collins-1932",
       "george-hermiston-1946",
@@ -19346,12 +16909,8 @@
       "andy-crawford-1945",
       "doug-wilson-1945"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "willie-darling-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "evan-sinclair-1947": {
         "position": "wing-half",
         "source": "placeholder"
@@ -19430,11 +16989,6 @@
       }
     },
     "ratings": {
-      "willie-darling-1946": {
-        "R": 0.002,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "evan-sinclair-1947": {
         "R": 0.0,
         "roles": [],
@@ -19536,10 +17090,10 @@
   {
     "club": "east-stirlingshire",
     "players": [
-      "willie-beattie-1932",
-      "bertie-ure-1939",
-      "doug-clark-1947",
-      "pat-ferguson-1943",
+      "jimmy-mcgregor-1943",
+      "pat-waters-1943",
+      "alex-smith-1939",
+      "tom-craig-1865-2",
       "john-gardner-1941",
       "ronnie-stein-1943",
       "john-knox-1945",
@@ -19557,24 +17111,8 @@
       "john-penman-1946",
       "jim-davidson-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "willie-beattie-1932": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bertie-ure-1939": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "doug-clark-1947": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "pat-ferguson-1943": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
       "john-gardner-1941": {
         "position": "centre-forward",
         "source": "placeholder"
@@ -19641,26 +17179,6 @@
       }
     },
     "ratings": {
-      "willie-beattie-1932": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bertie-ure-1939": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "doug-clark-1947": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-ferguson-1943": {
-        "R": 0.109,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "john-gardner-1941": {
         "R": 0.0,
         "roles": [],
@@ -19958,8 +17476,8 @@
   {
     "club": "forfar-athletic",
     "players": [
-      "drew-quinn-1944",
-      "sandy-cameron-1940",
+      "archie-knox-1947",
+      "doug-newlands-1931",
       "quinton-wilson-1946",
       "billy-murdoch-1946",
       "john-foggo-1945",
@@ -19979,16 +17497,8 @@
       "tommy-hamilton-1935",
       "alex-moran-1935"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "drew-quinn-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "sandy-cameron-1940": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
       "quinton-wilson-1946": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -20063,16 +17573,6 @@
       }
     },
     "ratings": {
-      "drew-quinn-1944": {
-        "R": 0.018,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "sandy-cameron-1940": {
-        "R": 0.028,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "quinton-wilson-1946": {
         "R": 0.048,
         "roles": [],

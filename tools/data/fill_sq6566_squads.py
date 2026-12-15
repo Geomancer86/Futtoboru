@@ -383,6 +383,53 @@ def apply_twins(staging: Path, people: dict, rows: dict, in_squads: dict, by_tag
         rep.setdefault("twins", []).append((t["club"], keep, drop, filler))
 
 
+# SQGAP-APPLY-B (D31): one man under two records in two clubs' 1965-66 squads (same name, same full birth date). The older
+# record `keep` (its id is in the staged matches) takes the seat of `drop` at `club`, the club with 1965-66 line-ups; `drop`
+# merges into it (applied dedupe row, the pack aliases the id) and the seat `keep` leaves at `other` is refilled by one
+# generated filler. Neither article dates the move, so no anchor; the other club goes in the note.
+CROSS_TWINS = (
+    {"club": "heart-of-midlothian", "other": "dunfermline-athletic", "keep": "don-kerrigan-1941", "drop": "don-kerrigan-1941-2",
+     "sources": ["https://en.wikipedia.org/wiki/Don_Kerrigan"],
+     "note": "Hearts line-ups on londonhearts.com 13 Nov 1965 to 12 Mar 1966 (six games); his article's infobox lists Hearts and "
+             "Dunfermline Athletic both 1965-1967 with no month, so he stands at Hearts all of 1965-66 (Dunfermline in this note, no anchor)."},
+    {"club": "hibernian", "other": "dundee", "keep": "alan-cousin-1938", "drop": "alan-cousin-1938-2",
+     "sources": ["https://en.wikipedia.org/wiki/Alan_Cousin"],
+     "note": "Hibernian line-ups on londonhearts.com 1 Jan and 21 Feb 1966 and a scorer on the 1965-66 Hibernian season page; his "
+             "article's infobox ends Dundee in 1965 and starts Hibernian in 1965 with no month, so he stands at Hibernian all of 1965-66 (no anchor)."},
+)
+
+
+def apply_cross_twins(staging: Path, people: dict, rows: dict, in_squads: dict, by_tag: dict, drows: list, rep: dict, taken: set, clubs: dict) -> None:
+    for t in CROSS_TWINS:
+        keep, drop, row, other = t["keep"], t["drop"], rows.get(t["club"]), rows.get(t["other"])
+        if row is None or other is None or keep not in people or drop not in people or drop not in row["players"] \
+                or keep not in other["players"]:
+            continue  # absent, or merged by an earlier run
+        k, d = people[keep], people[drop]
+        k["sources"] = list(k["sources"]) + [u for u in list(t["sources"]) + list(d["sources"]) if u not in k["sources"]]
+        k["notes"] = (k.get("notes", "") + f" SQGAP-APPLY-B: same man as {drop} (same name, same birth {k['born']}), who stood in the "
+                      f"{t['club']} squad while this record stood in the {t['other']} squad: {t['note']} The record {drop} is merged "
+                      f"into this one. {d.get('notes', '')}").strip()
+        other["players"] = [m for m in other["players"] if m != keep]
+        for key in ("positions", "ratings"):
+            (other.get(key) or {}).pop(keep, None)
+            v = (row.get(key) or {}).pop(drop, None)
+            if v is not None:
+                row[key][keep] = v
+        row["players"][row["players"].index(drop)] = keep
+        people.pop(drop)
+        in_squads.pop(drop, None)
+        in_squads[keep] = t["club"]
+        for tg, pid in list(by_tag.items()):
+            if pid == drop:
+                by_tag[tg] = keep
+        drows.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": list(t["sources"]), "applied": True,
+                      "notes": f"SQGAP-APPLY-B: same man in two {SEASON} squads ({t['other']}, {t['club']}); {t['note']}"})
+        filler = _refill_one(staging, people, other, t["other"], taken, clubs)
+        in_squads[filler] = t["other"]
+        rep.setdefault("twins", []).append((t["other"], keep, drop, filler))
+
+
 # FIX-DATA-REDS (D31): a BRIT-16 man whose namesake (test_squad_namesakes' rule: one surname, one name or a nickname pair,
 # Jim/James, Willie/William) already stands in his club's squad as a line-up record (no sourced birth) is that man: the
 # research row folds into the line-up record (his id kept: the pack's `-u`, by the rename log), never a second record.
@@ -514,6 +561,7 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     rep = {"clubs": {}, "held": [], "linked": [], "added": [], "retired": {}, "overlaps": []}
     wd_rows = st_read(proposed / "dedupe.json") if (proposed / "dedupe.json").exists() else []
     apply_twins(staging, people, rows, in_squads, by_tag, wd_rows, rep, taken, clubs)
+    apply_cross_twins(staging, people, rows, in_squads, by_tag, wd_rows, rep, taken, clubs)
     allow_path = HERE / "squad_namesakes_allow.json"
     allow_doc = st_read(allow_path) if allow_path.exists() else {}
     allow = list(allow_doc.get("pairs", [])) + list(allow_doc.get("pending", []))
@@ -563,6 +611,8 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
             other = [m for m, c_ in in_squads.items() if c_ != club and m in people and people[m].get("born") == r["born"]
                      and last_ in [fa._plain(t) for t in people[m].get("lastName", "").split()]]
             if other and not r["person_id"]:
+                if r["batch"] == "RB3-SQGAP":  # SQGAP-APPLY-B: Ron Barnes (Torquay, Peterborough): one man, the second club noted
+                    _note_second_club(people[other[0]], club, in_squads[other[0]], r, tag)
                 hold(f"the same man ({other[0]}, same birth date) already stands in the squad of {in_squads[other[0]]}")
                 continue
             # FIX-DATA-REDS: a namesake already in the club's squad (Willie / William Whigham) is this man, never a second record
@@ -729,7 +779,9 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
             while pid in taken:
                 pid, n = f"{base}-{n}", n + 1
             taken.add(pid)
-            seen_note = f" Overlap, NOT linked: {r['note']}" if r["note"] else ""
+            # SQGAP-APPLY-B: a research row's note is his 1965-66 move (Nicholson, Ross), not an unlinked overlap
+            seen_note = (f" Move: {r['note']}." if r["batch"] == "RB3-SQGAP" else
+                         f" Overlap, NOT linked: {r['note']}") if r["note"] else ""
             note = (f"{TAG} ({r['batch']}): '{r['printed']}' named for {club} in 1965-66. Evidence: {r['evidence']}. {bnote}"
                     f"{seen_note} {tag}").strip()
             country = (clubs.get(club) or {}).get("country", "england")

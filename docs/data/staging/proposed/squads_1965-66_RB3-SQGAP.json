@@ -1617,7 +1617,7 @@
     },
     {
       "club": "burslem-port-vale",
-      "count": 17,
+      "count": 16,
       "players": [
         {
           "printed": "Roger Smith",
@@ -1737,18 +1737,6 @@
           "apps": 4,
           "confidence": "unverified",
           "note": "out to Ipswich Town, May 1966, free"
-        },
-        {
-          "printed": "John Nicholson",
-          "born": "1936-09-21",
-          "position": "DF",
-          "evidence": "RB3-SQGAP4: Wikipedia season page 1965-66 Port Vale, squad statistics (Division Four apps/goals) (research confidence low; league apps 4/0; add to start squad | birth from his Wikipedia article (Wikidata) | league_apps = starts)",
-          "sources": [
-            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season"
-          ],
-          "apps": 4,
-          "confidence": "unverified",
-          "note": "out to Doncaster Rovers, Sept 1965, 5000 pounds (Wikipedia Port Vale 1965-66 transfers) | also at doncaster-rovers in 1965-66 (in from Port Vale, Sept 1965 (Wikipedia Port Vale 1965-66 transfers))"
         },
         {
           "printed": "John Cummings",
@@ -1982,7 +1970,7 @@
     },
     {
       "club": "colchester-united",
-      "count": 5,
+      "count": 13,
       "players": [
         {
           "printed": "Ted Phillips",
@@ -2041,6 +2029,94 @@
           ],
           "apps": 1,
           "confidence": "unverified"
+        },
+        {
+          "printed": "Alan Buck",
+          "born": "1946-08-25",
+          "position": "GK",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; Wikidata P54 Colchester span 1964-1968 (Q10558847); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Barrie Aitchison",
+          "born": "1937-11-15",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; Wikidata P54 Colchester span 1964-1966 (Q10555078); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "David Laitt",
+          "born": "1946-11-01",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; Wikidata P54 Colchester span 1965-1966 (Q16107381) (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jackie Bell",
+          "born": "1939-10-17",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Colchester span 1965-1966 (Q6116225); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Hornsby",
+          "born": "1945-08-03",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; Wikidata P54 Colchester span 1965-1966 (Q16106984) (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Mansfield",
+          "born": "1946-09-13",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; Wikidata P54 Colchester span 1964-1969 (Q16107414) (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Barlow",
+          "born": "1950-01-09",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; his own en.wikipedia article infobox club years 1966–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ray Price",
+          "born": "1944-05-18",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season; Wikidata P54 Colchester span 1964-1967 (Q16012495) (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | page table is the squad at 1 Jun 1965 (apps there are career totals, left blank))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
         }
       ]
     },
@@ -2194,7 +2270,7 @@
     },
     {
       "club": "doncaster-rovers",
-      "count": 7,
+      "count": 8,
       "players": [
         {
           "printed": "Laurie Sheffield",
@@ -2240,6 +2316,18 @@
           ],
           "apps": 1,
           "confidence": "unverified"
+        },
+        {
+          "printed": "John Nicholson",
+          "born": "1936-09-21",
+          "position": "ch",
+          "evidence": "RB3-SQGAP4: Wrexham AFC Archive match pages (3168), Division Four 1965-66, line-up with shirt numbers: https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3168 (research confidence low; league apps 1/0; add to start squad | birth from Wikidata exact label, club on his P54 (years not checked) | apps/goals are the 2 league games v Wrexham only (lower bound of starts); position from shirt number)",
+          "sources": [
+            "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3168"
+          ],
+          "apps": 1,
+          "confidence": "unverified",
+          "note": "in from Port Vale, Sept 1965 (Wikipedia Port Vale 1965-66 transfers) | also at burslem-port-vale in 1965-66 (out to Doncaster Rovers, Sept 1965, 5000 pounds (Wikipedia Port Vale 1965-66 transfers))"
         },
         {
           "printed": "Alan Finney",
@@ -3580,6 +3668,3448 @@
             "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=3164"
           ],
           "apps": 1
+        }
+      ]
+    },
+    {
+      "club": "dumbarton",
+      "count": 18,
+      "players": [
+        {
+          "printed": "Drew Nelson",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1964-1967 covers 1965-66 (Q21933501) (research confidence sourced; league apps 35/9; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 35
+        },
+        {
+          "printed": "Bobby Johnstone",
+          "born": null,
+          "position": "MF",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1964-1969 covers 1965-66 (Q21934001) (research confidence sourced; league apps 32/3; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 32
+        },
+        {
+          "printed": "Jimmy Veitch",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 29/11; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 29
+        },
+        {
+          "printed": "Tommy Govan",
+          "born": null,
+          "position": "DF",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1957-1967 covers 1965-66 (Q21934146) (research confidence sourced; league apps 24/0; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 24
+        },
+        {
+          "printed": "John Kelly",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 23/0; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 23
+        },
+        {
+          "printed": "Andy Crawford",
+          "born": null,
+          "position": "GK",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1963-1968 covers 1965-66 (Q21934020) (research confidence sourced; league apps 22/0; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 22
+        },
+        {
+          "printed": "Andy McBeth",
+          "born": "1943-08-30",
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1965-1967 covers 1965-66 (Q21931836) (research confidence sourced; league apps 21/8; add to start squad | birth from Wikidata exact label | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 21,
+          "confidence": "verified",
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "John McCall",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 21/2; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 21,
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "Ally Miller",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 21/4; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 21,
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "Jim Lynas",
+          "born": "1942-11-04",
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1965-1968 covers 1965-66 (Q21932239) (research confidence sourced; league apps 19/10; add to start squad | birth from Wikidata exact label | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 19,
+          "confidence": "verified",
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "Billy Muir",
+          "born": "1934-05-06",
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1965-1966 covers 1965-66 (Q21598283) (research confidence sourced; league apps 18/2; add to start squad | reuse staged id billy-muir-1934 | birth from Wikidata exact label | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 18,
+          "confidence": "verified",
+          "person_id": "billy-muir-1934",
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "Maurice Dunne",
+          "born": "1947-06-19",
+          "position": "GK",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season; Wikidata P54 span 1965-1968 covers 1965-66 (Q21932277) (research confidence sourced; league apps 14/0; add to start squad | birth from Wikidata exact label | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 14,
+          "confidence": "verified",
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "Tommy Reynolds",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 11/4; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 11
+        },
+        {
+          "printed": "Robert McLeary",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 9/1; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 9
+        },
+        {
+          "printed": "Eddie Donnelly",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 6/2; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 6
+        },
+        {
+          "printed": "Hugh McMahon",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 4/1; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 4,
+          "note": "joined Dumbarton in 1965-66 (Wikipedia squad movements: McBeth 26 Jun 1965, McCall 1 Jul 1965, Muir 12 Aug 1965, Dunne 31 Aug 1965, McMahon 2 Oct 1965, Miller 29 Oct 1965, Lynas 14 Jan 1966)"
+        },
+        {
+          "printed": "Alec Frew",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 3/0; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 3
+        },
+        {
+          "printed": "Joe Bryers",
+          "born": null,
+          "position": "DF",
+          "evidence": "RB3-SQGAP5: Wikipedia 1965-66 Dumbarton F.C. season, Player statistics table: https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season (research confidence low; league apps 1/0; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals = Division Two 1965-66 from the table (Wikipedia))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dumbarton_F.C._season"
+          ],
+          "apps": 1
+        }
+      ]
+    },
+    {
+      "club": "berwick-rangers",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Jim Kilgannon",
+          "born": "1937-08-15",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21151518): club span 1965-1968 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Enoch Gilchrist",
+          "born": "1940-12-25",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21933351): club span 1961-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Doug Coutts",
+          "born": "1942-03-03",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q5300382): club span 1965-1969 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "montrose",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Bill Ogilvie",
+          "born": "1932-02-29",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q20641247): club span 1960-1968 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Gordon Wallace",
+          "born": "1943-06-20",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q3773510): club span 1962-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id gordon-wallace-1943 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "gordon-wallace-1943"
+        },
+        {
+          "printed": "Ally Riddle",
+          "born": "1941-06-17",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4733430): club span 1963-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Maurice Elliott",
+          "born": "1942-11-23",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q6793050): club span 1964-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id maurice-elliott-1942 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "maurice-elliott-1942"
+        }
+      ]
+    },
+    {
+      "club": "cowdenbeath",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Jim Burns",
+          "born": "1943-08-10",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q6193940): club span 1962-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "John Ritchie",
+          "born": "1947-06-12",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q6255002): club span 1964-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Andy Matthew",
+          "born": "1932-07-19",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4761001): club span 1962-1969 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Bobby Wilson",
+          "born": "1943-07-23",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4935730): club span 1961-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id bobby-wilson-1943 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "bobby-wilson-1943"
+        }
+      ]
+    },
+    {
+      "club": "queen-of-the-south",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Charlie Dickson",
+          "born": "1934-07-07",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q15081020): club span 1964-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Jim Kerr",
+          "born": "1942-10-03",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q16744990): club span 1959-1971 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Allan Ball",
+          "born": "1943-02-26",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4730468): club span 1963-1982 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Bobby Shearer",
+          "born": "1931-12-29",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q888674): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id bobby-shearer-1931 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "bobby-shearer-1931"
+        },
+        {
+          "printed": "Billy Collings",
+          "born": "1940-06-10",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4912360): club span 1964-1970 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Iain McChesney",
+          "born": "1944-07-29",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q5980540): club span 1960-1981 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "albion-rovers",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Tony Green",
+          "born": "1946-10-13",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q7822486): club span 1964-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id tony-green-1946 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "tony-green-1946"
+        },
+        {
+          "printed": "Jimmy Harrower",
+          "born": "1935-08-18",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q6135640): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Kenny Jenkins",
+          "born": "1945-02-28",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q6391105): club span 1965-1969 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "John Jamieson",
+          "born": "1944-02-19",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21932126): club span 1965-1970 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "ayr-united",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Dick Malone",
+          "born": "1947-08-22",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q5273165): club span 1964-1970 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id dick-malone-1947 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "dick-malone-1947"
+        },
+        {
+          "printed": "Alex McAnespie",
+          "born": null,
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q16246152): club span 1964-1978 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0
+        }
+      ]
+    },
+    {
+      "club": "arbroath",
+      "count": 3,
+      "players": [
+        {
+          "printed": "John Wilkie",
+          "born": "1947-07-01",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q6264035): club span 1965-1970 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Frank Sandeman",
+          "born": "1936-08-28",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q20641439): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Jim Cant",
+          "born": null,
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q16202420): club span 1963-1975 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0
+        }
+      ]
+    },
+    {
+      "club": "motherwell",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Gus Moffat",
+          "born": "1945-10-07",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q5620747): club span 1965-1968 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "John Deans",
+          "born": "1946-07-30",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q3181340): club span 1965-1971 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "east-stirlingshire",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Jimmy McGregor",
+          "born": "1943-05-31",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21931789): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Pat Waters",
+          "born": "1943-05-12",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21932010): club span 1965-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Alex Smith",
+          "born": "1939-12-25",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4717809): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Tom Craig",
+          "born": null,
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21934234): club span 1960-1968 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth not resolved: add by hand before an id is assigned | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0
+        }
+      ]
+    },
+    {
+      "club": "forfar-athletic",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Archie Knox",
+          "born": "1947-05-01",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q357631): club span 1965-1970 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id archie-knox-1947 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "archie-knox-1947"
+        },
+        {
+          "printed": "Doug Newlands",
+          "born": "1931-10-29",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q5300778): club span 1965-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "brechin-city",
+      "count": 1,
+      "players": [
+        {
+          "printed": "Les Sneddon",
+          "born": "1941-07-20",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21932361): club span 1965-1970 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "raith-rovers",
+      "count": 7,
+      "players": [
+        {
+          "printed": "Bobby Evans",
+          "born": "1927-07-16",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q472422): club span 1965-1968 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id bobby-evans-1927 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "bobby-evans-1927"
+        },
+        {
+          "printed": "Bobby Reid",
+          "born": "1936-11-18",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4935498): club span 1963-1973 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Terry Christie",
+          "born": "1942-12-16",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q16197589): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Ian Porterfield",
+          "born": "1946-02-11",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q28740): club span 1964-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id ian-porterfield-1946 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "ian-porterfield-1946"
+        },
+        {
+          "printed": "George Lyall",
+          "born": "1947-05-04",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q20876731): club span 1964-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Pat Gardner",
+          "born": "1943-11-27",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q20985387): club span 1964-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id pat-gardner-1943 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "pat-gardner-1943"
+        },
+        {
+          "printed": "Willie McLean",
+          "born": "1935-04-02",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q8021687): club span 1965-1968 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "falkirk",
+      "count": 1,
+      "players": [
+        {
+          "printed": "Jim Rowan",
+          "born": "1934-06-29",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q20222908): club span 1965-1969 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "east-fife",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Willie Rutherford",
+          "born": "1945-01-19",
+          "position": "FW",
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q8021803): club span 1965-1968 covers 1965-66; no apps printed; East Fife Reserves line-up v Clydebank 26 Feb 1966 (Clydebank FC archive): https://www.clydebankfc.co.uk/matchdetails.php?id=4316 (research confidence sourced; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "https://www.clydebankfc.co.uk/matchdetails.php?id=4316"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Henry McLeish",
+          "born": "1948-06-15",
+          "position": "wh",
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q333820): club span 1964-1969 covers 1965-66; no apps printed; East Fife Reserves line-up v Clydebank 26 Feb 1966 (Clydebank FC archive): https://www.clydebankfc.co.uk/matchdetails.php?id=4316 (research confidence sourced; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "https://www.clydebankfc.co.uk/matchdetails.php?id=4316"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Alan Guild",
+          "born": "1947-03-27",
+          "position": "ch",
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q20631148): club span 1965-1970 covers 1965-66; no apps printed; East Fife Reserves line-up v Clydebank 26 Feb 1966 (Clydebank FC archive): https://www.clydebankfc.co.uk/matchdetails.php?id=4316 (research confidence sourced; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "https://www.clydebankfc.co.uk/matchdetails.php?id=4316"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "alloa-athletic",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Tommy Hutchison",
+          "born": "1947-09-22",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q2708309): club span 1965-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | reuse staged id tommy-hutchison-1947 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "tommy-hutchison-1947"
+        },
+        {
+          "printed": "Peter Coleman",
+          "born": "1944-09-06",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21931807): club span 1965-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Peter Smith",
+          "born": "1937-07-18",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q7176998): club span 1960-1969 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "third-lanark",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Evan Williams",
+          "born": "1943-07-15",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q281722): club span 1964-1966 covers 1965-66; no apps printed; Wikipedia: Third Lanark 1964-66, to Wolves in March 1966 (Wolves Complete History) (research confidence sourced; league apps n/a/n/a; add to start squad | reuse staged id evan-williams-1943 | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "evan-williams-1943",
+          "note": "left Third Lanark for Wolverhampton Wanderers, March 1966 (Express and Star 9 Mar 1966 per Wolves Complete History); a Third Lanark man for the first part of 1965-66"
+        },
+        {
+          "printed": "Tony Connell",
+          "born": "1944-01-27",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q7822094): club span 1963-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Alan McKay",
+          "born": "1943-01-11",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4707288): club span 1963-1967 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "queens-park",
+      "count": 2,
+      "players": [
+        {
+          "printed": "John Taylor",
+          "born": "1949-06-22",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q21997674): club span 1965-1973 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Alex Ingram",
+          "born": "1945-01-02",
+          "position": null,
+          "evidence": "RB3-SQGAP5: Wikidata P54 (Q4717220): club span 1963-1966 covers 1965-66; no apps printed (research confidence low; league apps n/a/n/a; add to start squad | birth from Wikidata exact label | apps/goals not printed by the source)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP5.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "millwall-athletic",
+      "count": 17,
+      "players": [
+        {
+          "printed": "Alan Welsh",
+          "born": "1947-07-09",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1965-1967 (Q4708026); his own en.wikipedia article infobox club years 1965–1967, 1975–1976 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Alex Stepney",
+          "born": "1942-09-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1963-1966 (Q380205); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "alex-stepney-1942"
+        },
+        {
+          "printed": "Barry Rowan",
+          "born": "1942-04-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1967 (Q4864692); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Billy Neil",
+          "born": "1944-11-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1972 (Q20707919); his own en.wikipedia article infobox club years 1964–1972 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Brian Adams",
+          "born": "1947-05-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1966 (Q4962926); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Brian Snowdon",
+          "born": "1935-01-01",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1967 (Q94641838); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dennis John",
+          "born": "1935-01-27",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1962-1966 (Q5258574); his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "George Jacks",
+          "born": "1946-03-14",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1965-1972 (Q5541033); his own en.wikipedia article infobox club years 1965–1972 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Harry Cripps",
+          "born": "1941-04-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1961-1974 (Q10388422); his own en.wikipedia article infobox club years 1961–1974 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Hugh Curran",
+          "born": "1943-09-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1966 (Q5930469); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "hugh-curran-1943"
+        },
+        {
+          "printed": "Jim Ryan",
+          "born": "1942-09-06",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1965-1966 (Q6197932); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Gilchrist",
+          "born": "1939-09-05",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1960-1969 (Q6235325); his own en.wikipedia article infobox club years 1960–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Richardson",
+          "born": "1949-02-05",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1965-1966 (Q17479447); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Jones",
+          "born": "1941-02-09",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1969 (Q6387900); his own en.wikipedia article infobox club years 1964–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Len Julians",
+          "born": "1933-06-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1963-1967 (Q6521839); his own en.wikipedia article infobox club years 1963–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Micky Brown",
+          "born": "1944-04-11",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1964-1967 (Q6838897); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Terry McQuade",
+          "born": "1941-02-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Millwall span 1965-1966 (Q7704793); his own en.wikipedia article infobox club years 1961–1963, 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "scunthorpe-united",
+      "count": 15,
+      "players": [
+        {
+          "printed": "Barrie Thomas",
+          "born": "1937-05-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1964-1966 (Q4863561); his own en.wikipedia article infobox club years 1959–1962, 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Barry Mahy",
+          "born": "1942-01-21",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1963-1967 (Q4864459); his own en.wikipedia article infobox club years 1963–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Brian Bedford",
+          "born": "1933-12-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1966 (Q4963078); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "David Sloan",
+          "born": "1941-10-28",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1963-1967 (Q5239862); his own en.wikipedia article infobox club years 1963–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dick Scott",
+          "born": "1941-12-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1964-1966 (Q18351685); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Frank Barton",
+          "born": "1947-10-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1964-1968 (Q5485215); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Frank Burrows",
+          "born": "1944-01-30",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1968 (Q5485560); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "frank-burrows-1944"
+        },
+        {
+          "printed": "Freddie Goodwin",
+          "born": "1933-06-28",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1964-1966 (Q4151523); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "freddie-goodwin-1933"
+        },
+        {
+          "printed": "Keith Burkinshaw",
+          "born": "1935-06-23",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1968 (Q1467788); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Mick Ash",
+          "born": "1943-09-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1967 (Q6838047); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Neale",
+          "born": "1934-04-09",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1959-1966 (Q7176056); his own en.wikipedia article infobox club years 1959–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ray Clemence",
+          "born": "1948-08-05",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1967 (Q363148); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "ray-clemence-1948"
+        },
+        {
+          "printed": "Bobby Smith",
+          "born": "1944-03-14",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1967 (Q4935589) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Geoff Sidebottom",
+          "born": "1936-12-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1968 (Q5534312) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Keith Lindsey",
+          "born": "1946-11-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Scunthorpe span 1965-1966 (Q6384654) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "exeter-city",
+      "count": 11,
+      "players": [
+        {
+          "printed": "Alan Banks",
+          "born": "1938-10-05",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1963-1966 (Q4706119); his own en.wikipedia article infobox club years 1963–1966, 1967–1973 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bruce Stuckey",
+          "born": "1947-02-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1965-1968 (Q4978333); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dave Hancock",
+          "born": "1938-07-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1964-1966 (Q5228909); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dermot Curtis",
+          "born": "1932-08-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1963-1966 (Q5262795); his own en.wikipedia article infobox club years 1963–1966, 1967–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "George Ley",
+          "born": "1946-04-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1963-1967 (Q5541716); his own en.wikipedia article infobox club years 1963–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "George McLean",
+          "born": "1937-09-16",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1965-1967 (Q17541416); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jeffrey Tolchard",
+          "born": "1944-03-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1965-1966 (Q6176317); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | birth conflict: article 1944-03-07 vs Wikidata 1944-03-17 | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Keith Harvey",
+          "born": "1934-12-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1952-1969 (Q16095645); his own en.wikipedia article infobox club years 1952–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Wilf Carter",
+          "born": "1933-10-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1964-1966 (Q8001650); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Arnold Mitchell",
+          "born": "1929-12-01",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1952-1966 (Q16091261) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Bryce Fulton",
+          "born": "1935-08-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Exeter span 1964-1966 (Q4980679) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "workington",
+      "count": 9,
+      "players": [
+        {
+          "printed": "Bobby Brown",
+          "born": "1931-12-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1956-1967 (Q16091730); his own en.wikipedia article infobox club years 1956–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Brian Tinnion",
+          "born": "1948-06-11",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1965-1968 (Q4965487); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Clive Middlemass",
+          "born": "1944-08-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1963-1970 (Q5134632); his own en.wikipedia article infobox club years 1963–1970 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "David Butler",
+          "born": "1945-03-23",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1964-1971 (Q10479953); his own en.wikipedia article infobox club years 1964–1970 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Geoff Martin",
+          "born": "1940-03-09",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1962-1966 (Q19276741); his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Max Tolson",
+          "born": "1945-07-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1965-1967 (Q2054435); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "max-tolson-1945"
+        },
+        {
+          "printed": "Tony Geidmintis",
+          "born": "1949-07-30",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1964-1976 (Q7822422); his own en.wikipedia article infobox club years 1965–1976 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy Moran",
+          "born": "1935-03-06",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1963-1966 (Q20652621) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Jimmy Tugman",
+          "born": "1945-03-14",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Workington span 1965-1968 (Q16107162) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "oldham-athletic",
+      "count": 13,
+      "players": [
+        {
+          "printed": "Albert Quixall",
+          "born": "1933-08-09",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1964-1966 (Q2635506); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "albert-quixall-1933"
+        },
+        {
+          "printed": "Gerry McGowan",
+          "born": "1944-08-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1966 (Q5552894); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ian Wood",
+          "born": "1948-01-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1979 (Q5983313); his own en.wikipedia article infobox club years 1965–1979 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy Harris",
+          "born": "1933-08-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1964-1966 (Q6200299); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy McIlroy",
+          "born": "1931-10-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1967 (Q1689389); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "jimmy-mcilroy-1931"
+        },
+        {
+          "printed": "Jimmy Pennington",
+          "born": "1939-04-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1966 (Q6201050); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Branagan",
+          "born": "1930-07-27",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1959-1966 (Q6387374); his own en.wikipedia article infobox club years 1959–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ronnie Swan",
+          "born": "1941-01-08",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1964-1966 (Q7366001); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bill Asprey",
+          "born": "1936-09-11",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1967 (Q861920) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Bill Dearden",
+          "born": "1944-02-11",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1963-1966 (Q4908732) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Dennis Stevens",
+          "born": "1933-11-30",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1966 (Q5258980) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "dennis-stevens-1933"
+        },
+        {
+          "printed": "Ray Holt",
+          "born": "1939-10-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1966 (Q7297631) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Stewart Holden",
+          "born": "1942-04-21",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oldham span 1965-1966 (Q7615823) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "shrewsbury-town",
+      "count": 11,
+      "players": [
+        {
+          "printed": "Alan Boswell",
+          "born": "1943-08-08",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1963-1968 (Q4706216); his own en.wikipedia article infobox club years 1963–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Frank Clarke",
+          "born": "1942-07-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1961-1968 (Q5485854); his own en.wikipedia article infobox club years 1961–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "George Boardman",
+          "born": "1943-08-14",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1963-1969 (Q5537062); his own en.wikipedia article infobox club years 1963–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Turner",
+          "born": "1941-04-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1963-1966 (Q6388634); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Lewis Thom",
+          "born": "1944-04-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1965-1966 (Q6537101); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Mike Walker",
+          "born": "1945-11-28",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1964-1966 (Q1933580); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Broadbent",
+          "born": "1933-05-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1965-1966 (Q745998); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "peter-broadbent-1933"
+        },
+        {
+          "printed": "Ted Hemsley",
+          "born": "1943-09-01",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1961-1968 (Q7693286); his own en.wikipedia article infobox club years 1961–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Regan",
+          "born": "1944-06-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1964-1966 (Q10470735) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Pat Wright",
+          "born": "1940-11-17",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1962-1967 (Q7144123) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Trevor Meredith",
+          "born": "1936-12-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Shrewsbury span 1964-1972 (Q7839320) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "walsall",
+      "count": 12,
+      "players": [
+        {
+          "printed": "Clive Ford",
+          "born": "1945-04-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1967 (Q5134566); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Colin Harrison",
+          "born": "1946-03-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1982 (Q5145186); his own en.wikipedia article infobox club years 1964–1982 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Colin Taylor",
+          "born": "1940-08-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1968 (Q5145612); his own en.wikipedia article infobox club years 1958–1963, 1964–1968, 1969–1973 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Harris",
+          "born": "1939-04-03",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1965-1969 (Q6237929); his own en.wikipedia article infobox club years 1965–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Terry Carling",
+          "born": "1939-02-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1966 (Q7704199); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Geoff Morris",
+          "born": "1949-02-08",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1965-1973 (Q5534240) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "George Kirby",
+          "born": "1933-12-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1965-1967 (Q5541357) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Graham Sissons",
+          "born": "1934-05-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1968 (Q5593237) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Howard Riley",
+          "born": "1938-08-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1965-1966 (Q5920742) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "howard-riley-1938"
+        },
+        {
+          "printed": "Micky Evans",
+          "born": "1946-08-03",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1963-1972 (Q6838907) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Trevor Meath",
+          "born": "1944-03-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1969 (Q10558664) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Trevor Smith",
+          "born": "1936-04-13",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Walsall span 1964-1966 (Q7839434) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified",
+          "person_id": "trevor-smith-1936"
+        }
+      ]
+    },
+    {
+      "club": "peterborough-united",
+      "count": 14,
+      "players": [
+        {
+          "printed": "Frank Rankmore",
+          "born": "1939-07-21",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1963-1968 (Q5489150); his own en.wikipedia article infobox club years 1963–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "frank-rankmore-1939"
+        },
+        {
+          "printed": "Gordon Pulley",
+          "born": "1936-09-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1966 (Q5585688); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Graham Birks",
+          "born": "1942-01-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1964-1966 (Q5592673); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ian Crawford",
+          "born": "1934-07-14",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1964-1968 (Q3791470); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "ian-crawford-1934"
+        },
+        {
+          "printed": "Jimmy Rooney",
+          "born": "1945-12-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1967 (Q2470593); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "jimmy-rooney-1945"
+        },
+        {
+          "printed": "John Byrne",
+          "born": "1939-05-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1968 (Q10547770); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Kirkham",
+          "born": "1941-05-13",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1968 (Q6243217); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Mike Beesley",
+          "born": "1942-06-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1967 (Q6846006); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Deakin",
+          "born": "1938-03-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1964-1966 (Q18719370); his own en.wikipedia article infobox club years 1964–1966, 1967–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ron Barnes",
+          "born": "1936-02-21",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1964-1966 (Q7363503); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Tommy Ross",
+          "born": "1946-02-27",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1967 (Q19577700); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | birth conflict: article 1946-02-27 vs Wikidata 1947-02-27 | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Tommy Watson",
+          "born": "1943-08-23",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1965-1968 (Q7819990); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Vic Crowe",
+          "born": "1932-01-31",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1964-1967 (Q387265); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "vic-crowe-1932"
+        },
+        {
+          "printed": "Willie Duff",
+          "born": "1935-02-06",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Peterborough span 1963-1967 (Q8021475); his own en.wikipedia article infobox club years 1963–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "willie-duff-1935"
+        }
+      ]
+    },
+    {
+      "club": "southend-united",
+      "count": 10,
+      "players": [
+        {
+          "printed": "Alan Shires",
+          "born": "1948-06-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1965-1966 (Q16122638); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bobby Gilfillan",
+          "born": "1938-06-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1963-1966 (Q1923350); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Eddie Firmani",
+          "born": "1933-08-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1965-1967 (Q1282776); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "eddie-firmani-1933"
+        },
+        {
+          "printed": "Eddie May",
+          "born": "1943-05-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1965-1968 (Q5336285); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ian McKechnie",
+          "born": "1941-10-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1964-1966 (Q5982319); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Malcolm Slater",
+          "born": "1938-10-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1963-1966 (Q10514882); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | birth conflict: article 1938-10-22 vs Wikidata 1939-10-22 | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Terry Bradbury",
+          "born": "1939-11-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1962-1966 (Q7704136); his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Trevor Roberts",
+          "born": "1942-02-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1965-1970 (Q7839401); his own en.wikipedia article infobox club years 1965–1970 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Derek Woodley",
+          "born": "1942-03-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1962-1967 (Q5262477) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Mel Slack",
+          "born": "1944-03-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Southend span 1965-1969 (Q6810844) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "reading",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Maurice Cook",
+          "born": "1931-12-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Reading span 1965-1966 (Q19832); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Mike Dixon",
+          "born": "1943-10-12",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Reading span 1962-1969 (Q16988815); his own en.wikipedia article infobox club years 1962–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Pat Terry",
+          "born": "1933-10-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Reading span 1964-1967 (Q7144065); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Silvester",
+          "born": "1948-12-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Reading span 1965-1969 (Q1443955); his own en.wikipedia article infobox club years 1965–1969, 1974–1975 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ron Bayliss",
+          "born": "1944-09-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Reading span 1964-1968 (Q7363511); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Shreeves",
+          "born": "1940-11-30",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Reading span 1959-1966 (Q7176927) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "afc-bournemouth",
+      "count": 7,
+      "players": [
+        {
+          "printed": "Alan O'Neill",
+          "born": "1937-11-13",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1964-1966 (Q18640385); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bob Walker",
+          "born": "1942-07-23",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1965-1967 (Q4934292); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dick Keith",
+          "born": "1933-05-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1964-1966 (Q122170); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "dick-keith-1933"
+        },
+        {
+          "printed": "Joe Ashworth",
+          "born": "1943-01-06",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1965-1967 (Q6208402); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Hodgson",
+          "born": "1942-01-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1964-1966 (Q6387806); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ricky George",
+          "born": "1946-06-28",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1965-1966 (Q7332077); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Graham Newton",
+          "born": "1942-12-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bournemouth span 1964-1967 (Q5593097) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "grimsby-town",
+      "count": 10,
+      "players": [
+        {
+          "printed": "Brian Clifton",
+          "born": "1934-03-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1962-1966 (Q4963382); his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Charlie Wright",
+          "born": "1938-12-11",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1963-1966 (Q5085730); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "David Harney",
+          "born": "1947-03-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1962-1967 (Q5234731); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Fielding",
+          "born": "1939-09-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1965-1967 (Q18686127); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Norman Oakley",
+          "born": "1939-06-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1955-1967 (Q27949798); his own en.wikipedia article infobox club years 1955–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ron Foster",
+          "born": "1938-11-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1962-1966 (Q10513654); his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Angus Davidson",
+          "born": "1948-10-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1965-1969 (Q28474396) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Brian Hill",
+          "born": "1942-12-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1960-1967 (Q4964052) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "David Garland",
+          "born": "1948-06-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1965-1967 (Q28528702) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Harry Wainman",
+          "born": "1947-03-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Grimsby span 1963-1977 (Q5673144) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | birth conflict: article 1947-03-22 vs Wikidata 1943-01-01 | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "swindon-town",
+      "count": 8,
+      "players": [
+        {
+          "printed": "Bruce Walker",
+          "born": "1946-08-27",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1965-1968 (Q4978410); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Eric Weaver",
+          "born": "1943-07-01",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1961-1967 (Q5387714); his own en.wikipedia article infobox club years 1961–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy Giles",
+          "born": "1946-04-21",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1965-1968 (Q6200186); his own en.wikipedia article infobox club years 1965–1968 | years2 = 1968–1971 | years3 = 1971–1975 | years4 = 1975–1977 | years5 = 1977–1981 | years6 =1981–1983 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy Lawton",
+          "born": "1942-07-06",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1965-1967 (Q10476716); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Skeen",
+          "born": "1942-03-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1964-1967 (Q6388502); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Tom Hallett",
+          "born": "1939-04-10",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1963-1966 (Q7816060); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Tommy Henderson",
+          "born": "1943-07-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1965-1966 (Q7819514); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "tommy-henderson-1943"
+        },
+        {
+          "printed": "Keith Morgan",
+          "born": "1940-02-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swindon span 1958-1967 (Q16105427) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "watford",
+      "count": 8,
+      "players": [
+        {
+          "printed": "Alan Williams",
+          "born": "1938-06-03",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1965-1966 (Q4708071); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bert Slater",
+          "born": "1936-05-05",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1965-1969 (Q16017578); his own en.wikipedia article infobox club years 1965–1969 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "bert-slater-1936"
+        },
+        {
+          "printed": "Dave Carr",
+          "born": "1937-01-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1965-1966 (Q5228492); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jim McAnearney",
+          "born": "1935-03-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1963-1966 (Q6196718); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Johnny Williams",
+          "born": "1947-03-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1964-1975 (Q10500212); his own en.wikipedia article infobox club years 1964–1975 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Furphy",
+          "born": "1931-05-28",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1964-1968 (Q6387651); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Terry Mancini",
+          "born": "1942-10-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1961-1966 (Q5311372); his own en.wikipedia article infobox club years 1961–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Sandy Pate",
+          "born": "1944-08-15",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Watford span 1965-1967 (Q7417394) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "york-city",
+      "count": 13,
+      "players": [
+        {
+          "printed": "Barry Wealthall",
+          "born": "1942-05-01",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1963-1966 (Q18737058); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bobby Cunliffe",
+          "born": "1945-05-17",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1966 (Q4934904); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Derek Weddle",
+          "born": "1935-12-27",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1964-1966 (Q19578226); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Eamon Dunphy",
+          "born": "1945-08-03",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1966 (Q2321079); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "note": "York City in 1965-66, then Millwall from 1966 (Millwall row dropped)"
+        },
+        {
+          "printed": "George Hamstead",
+          "born": "1946-01-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1964-1966 (Q18705245); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Gerry Baker",
+          "born": "1938-09-16",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1963-1968 (Q5552649); his own en.wikipedia article infobox club years 1963–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Harry Fallon",
+          "born": "1942-04-26",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1968 (Q18719397); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ian Burden",
+          "born": "1944-05-27",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1966 (Q20643624); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Pearson",
+          "born": "1946-10-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1966 (Q20643836); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Keith Hague",
+          "born": "1946-05-25",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1966 (Q20202394); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Boyes",
+          "born": "1935-02-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1955-1966 (Q18926745); his own en.wikipedia article infobox club years 1955–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ken Morton",
+          "born": "1947-05-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1965-1966 (Q6388193); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Peter Popely",
+          "born": "1943-04-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 York City span 1962-1967 (Q18737040); his own en.wikipedia article infobox club years 1962–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "oxford-united",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Bill Calder",
+          "born": "1934-09-28",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oxford United span 1963-1966 (Q4908386); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dick Lucas",
+          "born": "1948-01-22",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oxford United span 1965-1975 (Q21716276); his own en.wikipedia article infobox club years 1965–1975 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Fahy",
+          "born": "1943-05-13",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oxford United span 1964-1966 (Q6232636); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Tony Buck",
+          "born": "1944-08-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oxford United span 1962-1967 (Q7821977); his own en.wikipedia article infobox club years 1962–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Brian Sherratt",
+          "born": "1944-03-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oxford United span 1965-1968 (Q4965277) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Colin Clarke",
+          "born": "1946-04-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Oxford United span 1965-1978 (Q5144987) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "brighton-and-hove-albion",
+      "count": 5,
+      "players": [
+        {
+          "printed": "Eddie Magill",
+          "born": "1939-05-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Brighton span 1965-1968 (Q5336268); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | birth conflict: article 1939-05-07 vs Wikidata 1939-05-17 | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jack Bertolini",
+          "born": "1934-03-21",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Brighton span 1958-1966 (Q16095418); his own en.wikipedia article infobox club years 1958–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jim Oliver",
+          "born": "1941-12-03",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Brighton span 1964-1967 (Q6197285); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Eric Whitington",
+          "born": "1946-09-18",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Brighton span 1964-1968 (Q5387738) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        },
+        {
+          "printed": "Jack Smith",
+          "born": "1936-04-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Brighton span 1964-1966 (Q18645856) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "club": "brentford",
+      "count": 12,
+      "players": [
+        {
+          "printed": "Billy Cobb",
+          "born": "1940-09-29",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1964-1966 (Q16105304); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps 27/7; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 27,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Bobby Ross",
+          "born": "1942-05-18",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; his own en.wikipedia article infobox club years 1966–1972 (research confidence low; league apps 17/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 17,
+          "confidence": "unverified",
+          "note": "Shrewsbury Town to Brentford during 1965-66 (date not found; Brentford infobox says 1966, season page lists 17 league starts) | also at shrewsbury-town in 1965-66 (Shrewsbury Town to Brentford during 1965-66 (date not found; Brentford infobox says 1966, season page lists 17 league starts))"
+        },
+        {
+          "printed": "Brian Etheridge",
+          "born": "1944-03-04",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; his own en.wikipedia article infobox club years 1966–1967 (research confidence sourced; league apps 16/2; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 16,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Tom Curley",
+          "born": "1945-06-11",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1965-1967 (Q18685578); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps 14/2; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 14,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Joe Bonson",
+          "born": null,
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; his own en.wikipedia article infobox club years 1964–1965 (research confidence sourced; league apps 12/1; add to start squad | birth: blank (not found) | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 12,
+          "note": "left mid-season (Brentford page star)"
+        },
+        {
+          "printed": "Ron Crisp",
+          "born": "1938-09-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1965-1966 (Q7363668); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps 10/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 10,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Mark Lazarus",
+          "born": "1938-12-05",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1964-1966 (Q6768522); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps 9/2; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 9,
+          "confidence": "verified",
+          "person_id": "mark-lazarus-1938",
+          "note": "left mid-season (Brentford page star)"
+        },
+        {
+          "printed": "Barry Thornley",
+          "born": "1948-02-11",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1965-1967 (Q18128711); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps 7/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 7,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Eddie Reeve",
+          "born": "1947-12-03",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1965-1968 (Q17466701); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps 2/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 2,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Hamish MacKenzie",
+          "born": "1945-03-11",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1964-1967 (Q18098584); his own en.wikipedia article infobox club years 1964–1967 (research confidence sourced; league apps 2/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 2,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy Bloomfield",
+          "born": "1934-02-15",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; his own en.wikipedia article infobox club years 1952–1954, 1964–1965 (research confidence sourced; league apps 2/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 2,
+          "confidence": "verified",
+          "note": "left mid-season (Brentford page star)"
+        },
+        {
+          "printed": "Hugh McLaughlin",
+          "born": "1943-09-02",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season; Wikidata P54 Brentford span 1961-1966 (Q18057231); his own en.wikipedia article infobox club years 1961–1966 (research confidence sourced; league apps 0/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "mansfield-town",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Colin Nelson",
+          "born": "1938-03-13",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season; Wikidata P54 Mansfield span 1965-1966 (Q5145450); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps 32/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season"
+          ],
+          "apps": 32,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Geoff Anderson",
+          "born": "1944-11-26",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season; Wikidata P54 Mansfield span 1964-1966 (Q5534021); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps 29/9; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season"
+          ],
+          "apps": 29,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Albert Cheesebrough",
+          "born": "1935-01-17",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season; Wikidata P54 Mansfield span 1965-1967 (Q4709919); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps 20/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season"
+          ],
+          "apps": 20,
+          "confidence": "verified",
+          "person_id": "albert-cheesebrough-1935"
+        },
+        {
+          "printed": "Alan Humphreys",
+          "born": "1939-10-18",
+          "position": "GK",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season; Wikidata P54 Mansfield span 1964-1968 (Q4706907); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps 17/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season"
+          ],
+          "apps": 17,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "queens-park-rangers",
+      "count": 9,
+      "players": [
+        {
+          "printed": "Ian Watson",
+          "born": "1944-01-07",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; his own en.wikipedia article infobox club years 1965–1974 (research confidence sourced; league apps 40/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 40,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Collins",
+          "born": "1942-08-10",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; Wikidata P54 Queens Park Rangers span 1959-1966 (Q10387544) (research confidence sourced; league apps 35/18; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 35,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Mark Lazarus",
+          "born": "1938-12-05",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; his own en.wikipedia article infobox club years 1960–1961, 1962–1964, 1966–1967 (research confidence sourced; league apps 28/1; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 28,
+          "confidence": "verified",
+          "person_id": "mark-lazarus-1938"
+        },
+        {
+          "printed": "Ian Morgan",
+          "born": "1946-11-14",
+          "position": "MF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; Wikidata P54 Queens Park Rangers span 1964-1973 (Q5982444) (research confidence sourced; league apps 10/1; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 10,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Mortimore",
+          "born": "1934-09-23",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; Wikidata P54 Queens Park Rangers span 1965-1966 (Q6249568) (research confidence sourced; league apps 10/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 10,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Billy McAdams",
+          "born": "1934-01-20",
+          "position": "FW",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps 6/3; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 6,
+          "confidence": "verified",
+          "person_id": "billy-mcadams-1934"
+        },
+        {
+          "printed": "Brian Taylor",
+          "born": null,
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps 5/0; add to start squad | birth: blank (not found) | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 5
+        },
+        {
+          "printed": "Colin Moughton",
+          "born": "1947-12-30",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; Wikidata P54 Queens Park Rangers span 1965-1968 (Q16116046) (research confidence sourced; league apps 3/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 3,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Ray Brady",
+          "born": "1937-06-03",
+          "position": "DF",
+          "evidence": "RB3-SQGAP6: Wikipedia season page https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season; Wikidata P54 Queens Park Rangers span 1963-1966 (Q7297226) (research confidence sourced; league apps 1/0; add to start squad | birth: article infobox/season page | apps/goals = league starts on the season page (subs not counted))",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season"
+          ],
+          "apps": 1,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "bristol-rovers",
+      "count": 5,
+      "players": [
+        {
+          "printed": "Gwyn Jones",
+          "born": "1935-03-20",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bristol Rovers span 1962-1966 (Q5623785); his own en.wikipedia article infobox club years 1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Joe Davis",
+          "born": "1938-08-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bristol Rovers span 1960-1967 (Q6209395); his own en.wikipedia article infobox club years 1960–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Brown",
+          "born": "1940-07-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bristol Rovers span 1963-1968 (Q10496369); his own en.wikipedia article infobox club years 1963–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John Petts",
+          "born": "1938-10-02",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bristol Rovers span 1965-1970 (Q6252708); his own en.wikipedia article infobox club years 1965–1970 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Roger Frude",
+          "born": "1946-11-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Bristol Rovers span 1963-1967 (Q18808781); his own en.wikipedia article infobox club years 1963–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "new-brompton",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Bob Moffat",
+          "born": "1945-10-07",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Gillingham span 1965-1968 (Q4933427); his own en.wikipedia article infobox club years 1965–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Jimmy White",
+          "born": "1942-06-13",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Gillingham span 1963-1966 (Q6201558); his own en.wikipedia article infobox club years 1963–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "John O'Mara",
+          "born": "1947-03-19",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Gillingham span 1965-1967 (Q10531535); his own en.wikipedia article infobox club years 1965–1967 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "swansea-town",
+      "count": 5,
+      "players": [
+        {
+          "printed": "Alan Jones",
+          "born": "1945-10-06",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swansea span 1964-1968 (Q4706994); his own en.wikipedia article infobox club years 1964–1968 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Albert Harley",
+          "born": "1940-04-17",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swansea span 1965-1966 (Q4710424); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Derek Draper",
+          "born": "1943-05-11",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swansea span 1962-1966 (Q5261927); his own en.wikipedia article infobox club years c.1962–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Giorgio Chinaglia",
+          "born": "1947-01-24",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swansea span 1964-1966 (Q363377); his own en.wikipedia article infobox club years 1964–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified",
+          "person_id": "giorgio-chinaglia-1947"
+        },
+        {
+          "printed": "John McGuigan",
+          "born": "1932-10-29",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Swansea span 1965-1966 (Q18619411); his own en.wikipedia article infobox club years 1965–1966 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        }
+      ]
+    },
+    {
+      "club": "carlisle-united",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Terry Caldwell",
+          "born": "1938-12-05",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Carlisle span 1961-1970 (Q7704188); his own en.wikipedia article infobox club years 1961–1970 (research confidence sourced; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "verified"
+        },
+        {
+          "printed": "Dave Wilson",
+          "born": "1944-10-04",
+          "position": null,
+          "evidence": "RB3-SQGAP6: Wikidata P54 Carlisle span 1965-1967 (Q5230129) (research confidence low; league apps n/a/n/a; add to start squad | birth: article infobox/season page | no per-season apps; Wikidata/infobox span only)",
+          "sources": [
+            "docs/data/staging/squads6566_RB3-SQGAP6.md"
+          ],
+          "apps": 0,
+          "confidence": "unverified"
         }
       ]
     }
