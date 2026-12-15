@@ -34,6 +34,54 @@
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
     },
     {
+      "id": "same-man-agustin-balbuena-1945",
+      "people": [
+        "agustin-balbuena-1945",
+        "agustin-alberto-balbuena-colon-santa-fe-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://en.wikipedia.org/wiki/Agust%C3%ADn_Balbuena",
+          "cite": "ARG-SPAN 1965->1967: en.wikipedia infobox: full name Agustin Alberto Balbuena, born 1945-09-01 Santa Fe, 'Colon de Santa Fe 1964-1969' (birth quoted in agustin-balbuena-1945)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club colon-santa-fe: printed \"Agustín Alberto Balbuena\" (agustin-alberto-balbuena-colon-santa-fe-1967; birth 1945-09-01 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to agustin-balbuena-1945",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (colon-santa-fe), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-agustin-cejas-1945",
+      "people": [
+        "agustin-cejas-1945",
+        "agustin-mario-cejas-racing-club-avellaneda-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas",
+          "cite": "ARG-SPAN 1965->1967: own article: Agustin Mario Cejas, born 1945-03-22 Buenos Aires, 'Racing Club (1962 - 1970)' (birth quoted in agustin-cejas-1945)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club racing-club-avellaneda: printed \"Agustín Mario Cejas\" (agustin-mario-cejas-racing-club-avellaneda-1967; birth 1945-03-22 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to agustin-cejas-1945",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (racing-club-avellaneda), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
       "id": "same-man-agustin-enrique-irusta-1942",
       "people": [
         "agustin-enrique-irusta-1942",
@@ -91,6 +139,30 @@
         }
       ],
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-alberto-jose-poletti-1946",
+      "people": [
+        "alberto-jose-poletti-1946",
+        "alberto-jose-poletti-estudiantes-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Alberto_Poletti",
+          "cite": "ARG-SPAN 1965->1967: own article: Alberto Jose Poletti, born 1946-06-20 Buenos Aires, 'Estudiantes de La Plata (1965-70)' (birth quoted in alberto-jose-poletti-1946)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club estudiantes-la-plata: printed \"Alberto José Poletti\" (alberto-jose-poletti-estudiantes-la-plata-1967; birth 1946-06-20 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to alberto-jose-poletti-1946",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (estudiantes-la-plata), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
     },
     {
       "id": "same-man-alberto-rendo-1940",
@@ -394,10 +466,83 @@
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
     },
     {
+      "id": "same-man-domingo-lejona-1938",
+      "people": [
+        "domingo-lejona-1938",
+        "domingo-hector-lejona-velez-sarsfield-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://en.wikipedia.org/wiki/Domingo_Lejona",
+          "cite": "ARG-SPAN 1965->1967: en.wikipedia infobox: Domingo Hector Lejona, born 1938-02-02 Chascomus, 'years2 1964-1967 Velez Sarsfield' (birth quoted in domingo-lejona-1938)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club velez-sarsfield: printed \"Domingo Héctor Lejona\" (domingo-hector-lejona-velez-sarsfield-1967; birth 1938-02-02 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to domingo-lejona-1938",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (velez-sarsfield), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-edgardo-norberto-andrada-1939",
+      "people": [
+        "edgardo-norberto-andrada-1939",
+        "edgardo-norberto-andrada-rosario-central-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Edgardo_Andrada",
+          "cite": "ARG-SPAN 1965->1967: own article: Edgardo Norberto Andrada, born 1939-01-02 Rosario, 'Rosario Central (1959-1969)' (birth quoted in edgardo-norberto-andrada-1939)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed \"Edgardo Norberto Andrada\" (edgardo-norberto-andrada-rosario-central-1967; birth 1939-01-02 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to edgardo-norberto-andrada-1939",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (rosario-central), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-eduardo-collado-1942",
+      "people": [
+        "eduardo-collado-1942",
+        "eduardo-collado-ferro-carril-oeste-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://laferropedia.com/persona/eduardo-collado-2/",
+          "cite": "ARG-SPAN 1965->1967: Ferropedia campaign table: Ferro Carril Oeste Primera 1964, 1965, 1966, 1967 Metropolitano 21 matches/8 goals, 1967 Nacional 10/2, 1968...; birth 1942-07-31 (birth quoted in eduardo-collado-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club ferro-carril-oeste: printed \"Eduardo Collado\" (eduardo-collado-ferro-carril-oeste-1967; birth 1942-07-31 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to eduardo-collado-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (ferro-carril-oeste), 1967 birth equals the kept record's sourced birth, no second man of the name at the club. Birth in the 1967 record rests on the 1965 AFA print only; the tie is the Ferropedia 1967 campaign row plus the printed full name at the club."
+    },
+    {
       "id": "same-man-eduardo-flores-1944",
       "people": [
         "eduardo-flores-1944",
-        "eduardo-flores-estudiantes-la-plata-1966"
+        "eduardo-flores-estudiantes-la-plata-1966",
+        "eduardo-raul-flores-estudiantes-la-plata-1967"
       ],
       "basis": "two-reads",
       "confidence": "medium",
@@ -413,9 +558,21 @@
           "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club estudiantes-la-plata: printed 'Eduardo Flores' (eduardo-flores-estudiantes-la-plata-1966)",
           "prints": "the full name at the club in 1966; not the tie to eduardo-flores-1944",
           "printsTie": false
+        },
+        {
+          "source": "https://es.wikipedia.org/wiki/Eduardo_Flores",
+          "cite": "ARG-SPAN 1965->1967: own article: Eduardo Raul Flores, born 1944-04-23 La Plata, Estudiantes de La Plata 1962-1972 (also en.wikipedia 'Flores in 1967', M-1967) (birth quoted in eduardo-flores-1944)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club estudiantes-la-plata: printed \"Eduardo Raúl Flores\" (eduardo-raul-flores-estudiantes-la-plata-1967; birth 1944-04-23 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to eduardo-flores-1944",
+          "printsTie": false
         }
       ],
-      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (estudiantes-la-plata), 1967 birth equals the kept record's sourced birth, no second man of the name at the club. EXTENDS the existing row same-man-eduardo-flores-1944 (people: eduardo-flores-1944, eduardo-flores-estudiantes-la-plata-1966): add the 1967 id as third person."
     },
     {
       "id": "same-man-eduardo-restivo-1936",
@@ -616,6 +773,102 @@
         }
       ],
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jorge-ginarte-1940",
+      "people": [
+        "jorge-ginarte-1940",
+        "jorge-ginarte-club-atletico-huracan-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jorge_Ginarte",
+          "cite": "ARG-SPAN 1965->1967: own article: Jorge Ginarte, born 1940-05-16 Buenos Aires, prose: Huracan from 1963 'disputo 5 temporadas', moved to Los Andes in 1968 (birth quoted in jorge-ginarte-1940)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-huracan: printed \"Jorge Ginarte\" (jorge-ginarte-club-atletico-huracan-1967; birth 1940-05-16 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to jorge-ginarte-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (club-atletico-huracan), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-jorge-hector-miranda-1946",
+      "people": [
+        "jorge-hector-miranda-1946",
+        "jorge-hector-miranda-platense-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jorge_Miranda",
+          "cite": "ARG-SPAN 1965->1967: own article: Jorge Hector Miranda, born 1946-03-25 Buenos Aires, 'Platense (1964-1967)' and '(1969-1971)' (birth quoted in jorge-hector-miranda-1946)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club platense: printed \"Jorge Héctor Miranda\" (jorge-hector-miranda-platense-1967; birth 1946-03-25 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to jorge-hector-miranda-1946",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (platense), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-jorge-hugo-fernandez-1942",
+      "people": [
+        "jorge-hugo-fernandez-1942",
+        "jorge-hugo-fernandez-club-atletico-atlanta-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jorge_Hugo_Fern%C3%A1ndez",
+          "cite": "ARG-SPAN 1965->1967: own article: Jorge Hugo Fernandez, born 1942-02-24 Buenos Aires, debut and career at Atlanta until the move to Boca Juniors in 1968 (birth quoted in jorge-hugo-fernandez-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-atlanta: printed \"Jorge Hugo Fernandez\" (jorge-hugo-fernandez-club-atletico-atlanta-1967; birth 1942-02-24 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to jorge-hugo-fernandez-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (club-atletico-atlanta), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-jorge-jose-castiglia-1946",
+      "people": [
+        "jorge-jose-castiglia-1946",
+        "jorge-jose-castiglia-san-lorenzo-de-almagro-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "low",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jorge_Castiglia",
+          "cite": "ARG-SPAN 1965->1967: own article: born 1946-04-22 Buenos Aires, debut club San Lorenzo 1964 (short article, no end year) (birth quoted in jorge-jose-castiglia-1946)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=21",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed \"Jorge José Castiglia\" (jorge-jose-castiglia-san-lorenzo-de-almagro-1967; birth 1946-04-22 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to jorge-jose-castiglia-1946",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (san-lorenzo-de-almagro), 1967 birth equals the kept record's sourced birth, no second man of the name at the club. The article gives no end year at San Lorenzo; the tie is the printed full name at the same club in 1966 and 1967 plus an equal birth."
     },
     {
       "id": "same-man-jose-agustin-mesiano-1942",
@@ -912,6 +1165,30 @@
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
     },
     {
+      "id": "same-man-juan-carlos-lallana-1938",
+      "people": [
+        "juan-carlos-lallana-1938",
+        "juan-carlos-lallana-river-plate-buenos-aires-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Lallana",
+          "cite": "ARG-SPAN 1965->1967: own article: born 1938-12-24 Rosario, River Plate 1964-1967 (en.wikipedia Juan_Lallana infobox agrees: years6 1964-1967 River Plate) (birth quoted in juan-carlos-lallana-1938)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club river-plate-buenos-aires: printed \"Juan Carlos Lallana\" (juan-carlos-lallana-river-plate-buenos-aires-1967; birth 1938-12-24 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to juan-carlos-lallana-1938",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (river-plate-buenos-aires), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
       "id": "same-man-juan-carlos-puntorero-1942",
       "people": [
         "juan-carlos-puntorero-1942",
@@ -979,6 +1256,30 @@
         }
       ],
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-carlos-sarnari-1942",
+      "people": [
+        "juan-carlos-sarnari-1942",
+        "juan-carlos-sarnari-river-plate-buenos-aires-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Carlos_Sarnari",
+          "cite": "ARG-SPAN 1965->1967: own article: Juan Carlos Sarnari, born 1942-01-22 Firmat, 'River Plate (1964-67)' (birth quoted in juan-carlos-sarnari-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club river-plate-buenos-aires: printed \"Juan Carlos Sarnari\" (juan-carlos-sarnari-river-plate-buenos-aires-1967; birth 1942-01-22 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to juan-carlos-sarnari-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (river-plate-buenos-aires), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
     },
     {
       "id": "same-man-juan-carlos-sconfianza-1943",
@@ -1064,6 +1365,30 @@
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
     },
     {
+      "id": "same-man-juan-jose-rodriguez-1937",
+      "people": [
+        "juan-jose-rodriguez-1937",
+        "juan-jose-rodriguez-racing-club-avellaneda-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Yaya_Rodr%C3%ADguez",
+          "cite": "ARG-SPAN 1965->1967: own article (Yaya Rodriguez): Juan Jose Rodriguez, born 1937-01-11 General Galarza, Racing Club through the 1966 title and the 1967 Libertadores/Intercontinental (birth quoted in juan-jose-rodriguez-1937)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club racing-club-avellaneda: printed \"Juan José Rodriguez\" (juan-jose-rodriguez-racing-club-avellaneda-1967; birth 1937-01-11 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to juan-jose-rodriguez-1937",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (racing-club-avellaneda), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
       "id": "same-man-julio-alas-1943",
       "people": [
         "julio-alas-1943",
@@ -1091,7 +1416,8 @@
       "id": "same-man-marcos-conigliaro-1942",
       "people": [
         "marcos-conigliaro-1942",
-        "marcos-conigliaro-estudiantes-la-plata-1966"
+        "marcos-conigliaro-estudiantes-la-plata-1966",
+        "marcos-norberto-conigliaro-estudiantes-la-plata-1967"
       ],
       "basis": "two-reads",
       "confidence": "medium",
@@ -1107,9 +1433,69 @@
           "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club estudiantes-la-plata: printed 'Marcos Conigliaro' (marcos-conigliaro-estudiantes-la-plata-1966)",
           "prints": "the full name at the club in 1966; not the tie to marcos-conigliaro-1942",
           "printsTie": false
+        },
+        {
+          "source": "https://es.wikipedia.org/wiki/Marcos_Conigliaro",
+          "cite": "ARG-SPAN 1965->1967: own article: Marcos Norberto Conigliaro, born 1942-12-09 Quilmes, 'Estudiantes 1965-1970' (en.wikipedia agrees) (birth quoted in marcos-conigliaro-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club estudiantes-la-plata: printed \"Marcos Norberto Conigliaro\" (marcos-norberto-conigliaro-estudiantes-la-plata-1967; birth 1942-12-09 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to marcos-conigliaro-1942",
+          "printsTie": false
         }
       ],
-      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (estudiantes-la-plata), 1967 birth equals the kept record's sourced birth, no second man of the name at the club. EXTENDS the existing row same-man-marcos-conigliaro-1942 (people: marcos-conigliaro-1942, marcos-conigliaro-estudiantes-la-plata-1966): add the 1967 id as third person."
+    },
+    {
+      "id": "same-man-miguel-angel-santoro-1942",
+      "people": [
+        "miguel-angel-santoro-1942",
+        "miguel-angel-santoro-club-atletico-independiente-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Santoro",
+          "cite": "ARG-SPAN 1965->1967: own article: Miguel Angel Santoro Marcote, born 1942-02-27 Sarandi, Independiente goalkeeper through the 1960s titles (1963-1966 listed) (birth quoted in miguel-angel-santoro-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-independiente: printed \"Miguel Ángel Santoro\" (miguel-angel-santoro-club-atletico-independiente-1967; birth 1942-02-27 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to miguel-angel-santoro-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (club-atletico-independiente), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-narciso-horacio-doval-1944",
+      "people": [
+        "narciso-horacio-doval-1944",
+        "narciso-doval-san-lorenzo-de-almagro-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Narciso_Doval",
+          "cite": "ARG-SPAN 1965->1967: own article: Narciso Horacio Doval, born 1944-01-04 Buenos Aires, San Lorenzo '1962-1968 / 1979' (birth quoted in narciso-horacio-doval-1944)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed \"Narciso Doval\" (narciso-doval-san-lorenzo-de-almagro-1967; birth 1944-01-04 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to narciso-horacio-doval-1944",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (san-lorenzo-de-almagro), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
     },
     {
       "id": "same-man-nelson-juan-lopez-1941",
@@ -1141,6 +1527,30 @@
         }
       ],
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-nestor-ruben-togneri-1942",
+      "people": [
+        "nestor-ruben-togneri-1942",
+        "nestor-togneri-platense-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "low",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/N%C3%A9stor_Togneri",
+          "cite": "ARG-SPAN 1965->1967: own article: Nestor Ruben Togneri, born 1942-11-27, prose: Platense 'entre 1957 ... y 1967' (birth quoted in nestor-ruben-togneri-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club platense: printed \"Néstor Togneri\" (nestor-togneri-platense-1967; birth 1942-11-27 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to nestor-ruben-togneri-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (platense), 1967 birth equals the kept record's sourced birth, no second man of the name at the club. Prose span only. The article also lists the M-1967 title under Estudiantes, but the AFA 1967 line-ups print him with 34 starts at Platense; one Togneri at the club in 1965-67."
     },
     {
       "id": "same-man-norberto-claudio-bautista-1940",
@@ -1243,6 +1653,54 @@
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
     },
     {
+      "id": "same-man-oscar-mas-1946",
+      "people": [
+        "oscar-mas-1946",
+        "oscar-mas-river-plate-buenos-aires-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Oscar_M%C3%A1s",
+          "cite": "ARG-SPAN 1965->1967: own article: Oscar Mas, born 1946-10-29 Villa Ballester, 'River Plate (1964-73)' (birth quoted in oscar-mas-1946)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club river-plate-buenos-aires: printed \"Oscar Mas\" (oscar-mas-river-plate-buenos-aires-1967; birth 1946-10-29 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to oscar-mas-1946",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (river-plate-buenos-aires), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-oscar-pianetti-1942",
+      "people": [
+        "oscar-pianetti-1942",
+        "oscar-antonio-pianetti-boca-juniors-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Oscar_Pianetti",
+          "cite": "ARG-SPAN 1965->1967: own article: Oscar Antonio Pianetti Obelar, born 1942-10-01 General Racedo, Boca Juniors 1964-1971 (birth quoted in oscar-pianetti-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club boca-juniors: printed \"Oscar Antonio Pianetti\" (oscar-antonio-pianetti-boca-juniors-1967; birth 1942-10-01 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to oscar-pianetti-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (boca-juniors), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
       "id": "same-man-otto-norberto-sesana-1943",
       "people": [
         "otto-norberto-sesana-1943",
@@ -1303,6 +1761,31 @@
         }
       ],
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-raul-savoy-1940",
+      "people": [
+        "raul-savoy-1940",
+        "raul-savoy-club-atletico-independiente-1865",
+        "raul-armando-savoy-club-atletico-independiente-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Armando_Savoy",
+          "cite": "ARG-SPAN 1965->1967: own article: Raul Armando Savoy, born 1940-11-11 San Antonio de Areco, Independiente 1963-1968 (en.wikipedia Raul_Savoy agrees) (birth quoted in raul-savoy-1940)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-independiente: printed \"Raúl Armando Savoy\" (raul-armando-savoy-club-atletico-independiente-1967; birth 1940-11-11 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to raul-savoy-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (club-atletico-independiente), 1967 birth equals the kept record's sourced birth, no second man of the name at the club. The 1965 squad man is raul-savoy-1940 (AFA 1965 print Raul Savoy, Independiente, placeholder birth); the 1865 id is the Intercontinental Cup 1964 stub of the same man. Kept id = raul-savoy-1940; set its birth 1940-11-11 on promotion."
     },
     {
       "id": "same-man-ricardo-ramon-palma-1945",
@@ -1396,6 +1879,54 @@
         }
       ],
       "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-ruben-alfredo-magdalena-1942",
+      "people": [
+        "ruben-alfredo-magdalena-1942",
+        "ruben-alfredo-magdalena-boca-juniors-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+          "cite": "ARG-SPAN 1965->1967: own article: Ruben Alfredo Magdalena, born 1942-03-30 Llavallol, Boca Juniors 1963-1969 (birth quoted in ruben-alfredo-magdalena-1942)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club boca-juniors: printed \"Rubén Alfredo Magdalena\" (ruben-alfredo-magdalena-boca-juniors-1967; birth 1942-03-30 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to ruben-alfredo-magdalena-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (boca-juniors), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
+    },
+    {
+      "id": "same-man-vicente-de-la-mata-1944",
+      "people": [
+        "vicente-de-la-mata-1944",
+        "vicente-de-la-mata-club-atletico-independiente-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo)",
+          "cite": "ARG-SPAN 1965->1967: own article: born 1944-07-02 Rosario, club table 1961-1970 then 1970-1971 (Independiente) (birth quoted in vicente-de-la-mata-1944)",
+          "prints": "full name + full birth date + club span covering 1967; not the tie to the 1967 id",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-independiente: printed \"Vicente De La Mata\" (vicente-de-la-mata-club-atletico-independiente-1967; birth 1944-07-02 via RB3-ARG67-BIRTHS)",
+          "prints": "the full name at the same club in 1967; not the tie to vicente-de-la-mata-1944",
+          "printsTie": false
+        }
+      ],
+      "note": "RB3-SAMEMAN24: 1965 squad man and the 1967 record are at the same club (club-atletico-independiente), 1967 birth equals the kept record's sourced birth, no second man of the name at the club."
     }
   ]
 }

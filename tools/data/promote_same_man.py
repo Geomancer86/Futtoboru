@@ -2,7 +2,8 @@
 
     python tools/data/promote_same_man.py [--staging DIR] [--root DIR] [--check]
 
-Reads docs/data/staging/same_man_links.json (built by build_same_man_links.py, SAME-MAN-R), keeps only the links that
+Reads docs/data/staging/same_man_links.json (built by build_same_man_links.py, SAME-MAN-R) plus every lane file
+same_man_links_<LANE>.json beside it (same format; a row with an id already there replaces it, keeping the row id), keeps only the links that
 pass the staging schema check (a printed tie, or two reads of different sources; never an inferred link) and writes
 them, unchanged and sorted by id, to gamedata/core/people/same_man_links.json; the core pack.json lists the file.
 GameData and validate.py read it: people[1:] alias onto people[0] when their packs are loaded. --check exits 1 when
@@ -52,8 +53,13 @@ def build(staging: Path = STAGING) -> tuple[dict, list[str]]:
     """The shipped document and the errors of the links left out."""
     data = json.loads((Path(staging) / "same_man_links.json").read_text(encoding="utf-8"))
     errs = list(check_same_man_links(Path(staging)))
+    links = {l.get("id"): l for l in data.get("links", [])}
+    # lane files same_man_links_<LANE>.json (same format): a row replaces the base row of its id (extends it), else adds one
+    for extra in sorted(Path(staging).glob("same_man_links_*.json")):
+        for link in json.loads(extra.read_text(encoding="utf-8")).get("links", []):
+            links[link.get("id")] = link
     seen, keep = set(), []
-    for link in data.get("links", []):
+    for link in links.values():
         bad = link_errors(link)
         if bad or link.get("id") in seen:
             errs.extend(bad)

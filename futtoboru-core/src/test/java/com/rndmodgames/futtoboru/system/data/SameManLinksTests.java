@@ -112,6 +112,19 @@ class SameManLinksTests {
         assertNull(db.getPersons().stream().filter(p -> p == fresh).findFirst().orElse(null), "no second Irusta");
     }
 
+    /** SAME-MAN-24-APPLY: a 1967 start looks Savoy up by the 1967 id: the kept man (the 1865 stub is in no pack, its id is ignored). */
+    @Test
+    void savoyOfTheNewRowsResolvesFrom1967AndTheIntercontinentalStub() {
+        GameData data = GameData.loadDefault();
+        assertFalse(data.getReport().hasErrors(), data.getReport().errorsText());
+        String kept = "raul-savoy-1940";
+        String joined = "raul-armando-savoy-club-atletico-independiente-1967";
+        assertEquals(kept, data.resolve(GameData.PERSON, joined), joined);
+        assertSame(data.get(GameData.PERSON, kept), data.get(GameData.PERSON, joined));
+        assertEquals("1940-11-11", data.get(GameData.PERSON, kept).str("born"));
+        assertEquals(List.of("club-atletico-independiente"), data.squadClubsOf(kept, "1967"), "his 1967 club");
+    }
+
     /** The shipped data with the same-man file holding only these links. */
     private static GameData withLinks(String links) {
         GameData.Source base = new GameData.ClasspathSource("gamedata");
