@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| AI-DOUBT (taken back from B3 next: AI presidents and managers read rivals' money, votes and strength through the same doubt as the player), FIX-TICKER-GATE (D31 from UX-DUP: the result ticker shows Gross gate and Gate money as the same figure when there is no levy or visitors' share), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-DOUBT`, `ws/FIX-TICKER-GATE`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| SPD-03 (dev speed-up: test_level.py --affected also picks tests that read a golden/seed file of a changed package), AI-DOUBT (taken back from B3 next: AI presidents and managers read rivals' money, votes and strength through the same doubt as the player), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/SPD-03`, `ws/AI-DOUBT`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
@@ -190,7 +190,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
 | Card | What | Model | Done when |
 |---|---|---|---|
-| SPD-03 | Affected pins: `tools/test_level.py --affected` also picks tests that read a golden/seed file of a changed package; PM runs guards + the batch's affected tests once on the merged tree before pushing (CLAUDE.md step 4) | sonnet | a re-pin miss like ENG-FOGSTOP is caught before develop |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
