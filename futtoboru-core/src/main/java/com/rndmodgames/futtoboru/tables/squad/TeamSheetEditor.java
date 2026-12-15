@@ -315,7 +315,9 @@ public class TeamSheetEditor extends VisTable {
                         theirs, id -> {
                             Club x = game.getClubById(id);
                             return x != null ? x.getName() : null;
-                        }, p -> com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, other));
+                        }, p -> com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, other),
+                        com.rndmodgames.futtoboru.engine.team.RivalView.scouted(game, club, other,
+                                benchMatch.getMatchDateTime()));
         VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
         card.setName(OPPONENT_NAME);
         card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(

@@ -1086,7 +1086,9 @@ public class MatchPreviewScreenTable extends VisTable {
         return OppositionData.of(judges, match, other, sheet, id -> {
             Club c = save.getClubById(id);
             return c != null ? c.getName() : null;
-        }, p -> FanMeter.tierOf(p, other));
+        }, p -> FanMeter.tierOf(p, other),
+                com.rndmodgames.futtoboru.engine.team.RivalView.scouted(save, mine, other,
+                        match != null ? match.getMatchDateTime() : null));
     }
 
     /**
