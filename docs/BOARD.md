@@ -164,6 +164,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | RAT-TOP50 (FUT-06: top 50 rated men per country in the 1965/1967 starts printed and read once against sources; the famous are the best) | BOOK3PRO | `b3/RAT-TOP50` | 2026-12-15 |
 | RB3-ARG67-BIRTHS (D85 research: sourced birth dates for the real 1967 Argentine men whose births are placeholders (Roma reads 24, Onega 20)) | BOOK3PRO | `b3/RB3-ARG67-BIRTHS` | 2026-12-15 |
+| RB3-ARG67-BIRTHS2 (D85 research, second pass: BDFA + AFA prints for the 637 searchable 1967 men with no birth read) | BOOK3PRO | `b3/RB3-ARG67-BIRTHS2` | 2026-12-15 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
