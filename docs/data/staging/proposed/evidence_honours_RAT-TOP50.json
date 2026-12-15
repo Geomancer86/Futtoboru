@@ -1,0 +1,392 @@
+{
+ "_comment": "RAT-TOP50 (FUT-06): the famous men of the 1965-66 and 1967 starts (1966 World Cup winners and others read too low on the top-50 lists) carry the caps and honours the 1965 start pack already sources for the same man, so ratings_from_evidence rates them like their 1965 selves instead of leaving them at the printed-starts club band. Placeholder weights (D30).",
+ "rows": [
+  {
+   "person": "roberto-oscar-ferreiro-club-atletico-independiente-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "cup-winner"
+    },
+    {
+     "kind": "cup-winner"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Roberto_Ferreiro"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as roberto-ferreiro-1935 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "roberto-hector-zarate-banfield-athletic-club-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Roberto_Z%C3%A1rate"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as roberto-zarate-1932 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "antonio-ubaldo-rattin-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "cup-finalist"
+    },
+    {
+     "kind": "international-trophy"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as antonio-rattin-1937 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "antonio-roma-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "cup-finalist"
+    },
+    {
+     "kind": "international-trophy"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Antonio_Roma"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as antonio-roma-1932 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "silvio-marzolini-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "cup-finalist"
+    },
+    {
+     "kind": "international-trophy"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Silvio_Marzolini"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as silvio-marzolini-1940 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "carmelo-simeone-boca-juniors-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "cup-finalist"
+    },
+    {
+     "kind": "international-trophy"
+    },
+    {
+     "kind": "international-trophy"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Carmelo_Simeone"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as carmelo-simeone-1934 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "ermindo-angel-onega-river-plate-buenos-aires-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "international-trophy"
+    },
+    {
+     "kind": "international-trophy"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Ermindo_Onega"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as ermindo-onega-1940 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "amadeo-raul-carrizo-river-plate-buenos-aires-1967",
+   "season": "1967",
+   "capsTo": 20,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "champion"
+    },
+    {
+     "kind": "international-trophy"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Amadeo_Carrizo"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as amadeo-carrizo-1926 (same full name and club in the AFA 1965 and 1967 line-ups; the article cited is his own). Caps and honours are the 1965 start pack's sourced ones, not newer ones (conservative)."
+  },
+  {
+   "person": "nobby-stiles-1942",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-first-division",
+     "season": "1964-65"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Nobby_Stiles"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: Manchester United 1964-65 champions (infobox honours); no cap counted at the 1965 start."
+  },
+  {
+   "person": "jack-charlton-1935",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-second-division",
+     "season": "1963-64"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Jack_Charlton"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: Leeds 1963-64 Second Division champions (infobox honours)."
+  },
+  {
+   "person": "norman-hunter-1943",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-second-division",
+     "season": "1963-64"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Norman_Hunter"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: Leeds 1963-64 Second Division champions (infobox honours)."
+  },
+  {
+   "person": "billy-bremner-1942",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "football-league-second-division",
+     "season": "1963-64"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Billy_Bremner"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: Leeds 1963-64 Second Division champions (infobox honours)."
+  },
+  {
+   "person": "alan-gilzean-1938",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "scottish-league-first-division",
+     "season": "1961-62"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Alan_Gilzean"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: Dundee 1961-62 Scottish champions (infobox honours)."
+  },
+  {
+   "person": "dave-mackay-1934",
+   "season": "1965-66",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "champion",
+     "competition": "scottish-league-first-division",
+     "season": "1957-58"
+    },
+    {
+     "kind": "champion",
+     "competition": "scottish-league-first-division",
+     "season": "1959-60"
+    },
+    {
+     "kind": "champion",
+     "competition": "football-league-first-division",
+     "season": "1960-61"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "scottish-cup",
+     "season": "1955-56"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "fa-cup",
+     "season": "1960-61"
+    },
+    {
+     "kind": "cup-winner",
+     "competition": "fa-cup",
+     "season": "1961-62"
+    },
+    {
+     "kind": "international-trophy",
+     "competition": "european-cup-winners-cup",
+     "season": "1962-63"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Dave_Mackay"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: Hearts and Tottenham honours as printed in the infobox, the Double captain."
+  },
+  {
+   "person": "luis-artime-club-atletico-independiente-1967",
+   "season": "1967",
+   "capsTo": null,
+   "capsAsOf": null,
+   "honours": [
+    {
+     "kind": "international-trophy"
+    },
+    {
+     "kind": "top-scorer"
+    },
+    {
+     "kind": "top-scorer"
+    }
+   ],
+   "source": [
+    "https://en.wikipedia.org/wiki/Luis_Artime"
+   ],
+   "confidence": "medium",
+   "note": "RAT-TOP50: the same man as luis-artime-1938 (River Plate in the 1965 start, Independiente in 1967; his own article cited); the 1965 start pack's sourced honours, not newer ones."
+  }
+ ]
+}

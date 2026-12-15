@@ -59,7 +59,7 @@ GEN_MAX_TIER = 4
 # FILL-R (D30 placeholder): the banded R is stored (not just its tier), so the club strength order survives above tier 4:
 # R up to GEN_SOFT_FROM is the band itself, above it the band is squeezed so the strongest club's men reach GEN_MAX_R
 # (below 0.8, tier 4) without a flat top: Celtic and Rangers fillers sit above a mid club's.
-GEN_MAX_R = 0.79
+GEN_MAX_R = 0.75  # RAT-TOP50: was 0.79; the weakest evidence men of a top-ten (Celtic 0.775, Artime 1967 0.77) sit above every band man
 GEN_SOFT_FROM = 0.6
 
 
@@ -106,6 +106,19 @@ def banded_r(pid: str, season: str, percentile: float) -> float:
     if r > GEN_SOFT_FROM:
         r = GEN_SOFT_FROM + (r - GEN_SOFT_FROM) * (GEN_MAX_R - GEN_SOFT_FROM) / (1.0 - GEN_SOFT_FROM)
     return round(r, 3)
+
+
+def recap(squads: list) -> int:
+    """RAT-TOP50: clamp every banded or printed-starts band rating of a squad list to GEN_MAX_R (a rule change reaches the men
+    already made, like `reband`; idempotent: only an R above the cap moves). Evidence and hand ratings are never touched."""
+    n = 0
+    for row in squads:
+        for r in (row.get("ratings") or {}).values():
+            if isinstance(r, dict) and r.get("R") is not None and r["R"] > GEN_MAX_R \
+                    and str(r.get("source") or "").startswith(("generated START65-02", "ARG67-RATE")):
+                r["R"] = GEN_MAX_R
+                n += 1
+    return n
 
 
 def reband(row: dict, season: str, percentile) -> int:
