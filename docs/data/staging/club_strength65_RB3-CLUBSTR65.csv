@@ -1,0 +1,83 @@
+club,division_1965,finish_1964,strength_current,strength_proposed,pct_world_current,pct_world_proposed,source
+boca-juniors,Argentina Primera A,A1964 1,1805.5,1805.5,100.0,100.0,docs/data/results_1965_argentina.csv
+river-plate-buenos-aires,Argentina Primera A,A1964 3,1795.3,1795.3,98.7,98.8,docs/data/results_1965_argentina.csv
+velez-sarsfield,Argentina Primera A,A1964 8,1721.5,1721.5,97.5,97.5,docs/data/results_1965_argentina.csv
+racing-club-avellaneda,Argentina Primera A,A1964 7,1719.5,1719.5,96.2,96.3,docs/data/results_1965_argentina.csv
+platense,Argentina Primera A,"B1964 2nd, promoted",1707.9,1707.9,94.9,95.1,docs/data/results_1965_argentina.csv
+estudiantes-la-plata,Argentina Primera A,A1964 14,1707.3,1707.3,92.4,93.8,docs/data/results_1965_argentina.csv
+ferro-carril-oeste,Argentina Primera A,A1964 10,1699.3,1699.3,89.9,92.6,docs/data/results_1965_argentina.csv
+san-lorenzo-de-almagro,Argentina Primera A,A1964 4,1693.9,1693.9,88.6,91.4,docs/data/results_1965_argentina.csv
+newells-old-boys,Argentina Primera A,A1964 16,1681.1,1681.1,86.1,90.1,docs/data/results_1965_argentina.csv
+banfield-athletic-club,Argentina Primera A,A1964 6,1678.7,1678.7,83.5,88.9,docs/data/results_1965_argentina.csv
+club-atletico-independiente,Argentina Primera A,A1964 2,1677.5,1677.5,82.3,87.7,docs/data/results_1965_argentina.csv
+rosario-central,Argentina Primera A,A1964 11,1670.6,1670.6,79.7,86.4,docs/data/results_1965_argentina.csv
+club-atletico-huracan,Argentina Primera A,A1964 9,1668.5,1668.5,75.9,85.2,docs/data/results_1965_argentina.csv
+club-atletico-atlanta,Argentina Primera A,A1964 5,1659.1,1659.1,74.7,84.0,docs/data/results_1965_argentina.csv
+club-atletico-lanus,Argentina Primera A,"B1964 champion, promoted",1657.2,1657.2,73.4,82.7,docs/data/results_1965_argentina.csv
+argentinos-juniors,Argentina Primera A,A1964 15,1647.3,1647.3,69.6,81.5,docs/data/results_1965_argentina.csv
+colon-santa-fe,Argentina Primera B,,1707.6,1629.7,93.7,80.2,docs/data/results_1965_argentina-b.csv
+quilmes-cricket-club,Argentina Primera B,B1964 final round 9,1705.9,1628.6,91.1,79.0,docs/data/results_1965_argentina-b.csv
+club-deportivo-moron,Argentina Primera B,B1964 final round 12,1690.6,1618.7,87.3,77.8,docs/data/results_1965_argentina-b.csv
+gimnasia-y-esgrima-la-plata,Argentina Primera A,A1964 13,1615.7,1615.7,63.3,76.5,docs/data/results_1965_argentina.csv
+chacarita-juniors,Argentina Primera A,A1964 12,1614.3,1614.3,62.0,75.3,docs/data/results_1965_argentina.csv
+club-atletico-los-andes,Argentina Primera B,,1681.0,1612.5,84.8,74.1,docs/data/results_1965_argentina-b.csv
+all-boys,Argentina Primera B,B1964 final round 2=,1676.4,1609.5,81.0,72.8,docs/data/results_1965_argentina-b.csv
+arsenal-de-sarandi,Argentina Primera B,,1651.1,1593.1,72.2,71.6,docs/data/results_1965_argentina-b.csv
+club-almagro,Argentina Primera B,B1964 final round 2=,1650.0,1592.4,70.9,70.4,docs/data/results_1965_argentina-b.csv
+nueva-chicago,Argentina Primera B,B1964 final round 2=,1647.2,1590.6,68.4,69.1,docs/data/results_1965_argentina-b.csv
+club-atletico-san-telmo,Argentina Primera B,,1643.5,1588.2,65.8,67.9,docs/data/results_1965_argentina-b.csv
+club-atletico-temperley,Argentina Primera B,B1964 final round 7,1638.9,1585.2,64.6,66.7,docs/data/results_1965_argentina-b.csv
+club-atletico-union-santa-fe,Argentina Primera B,B1964 final round 8,1613.2,1568.6,58.2,65.4,docs/data/results_1965_argentina-b.csv
+deportivo-espanol-buenos-aires,Argentina Primera B,B1964 final round 2=,1607.8,1565.1,55.7,64.2,docs/data/results_1965_argentina-b.csv
+club-atletico-sarmiento-junin,Argentina Primera B,,1586.0,1550.9,53.2,63.0,docs/data/results_1965_argentina-b.csv
+club-atletico-defensores-de-belgrano,Argentina Primera B,,1584.2,1549.8,51.9,61.7,docs/data/results_1965_argentina-b.csv
+estudiantes-buenos-aires,Argentina Primera C,,1668.6,1548.2,77.2,60.5,docs/data/league_table_1965_argentina-c.csv
+villa-dalmine,Argentina Primera B,,1580.8,1547.6,50.6,59.3,docs/data/results_1965_argentina-b.csv
+talleres-remedios-de-escalada,Argentina Primera B,,1576.9,1545.0,49.4,58.0,docs/data/results_1965_argentina-b.csv
+club-almirante-brown,Argentina Primera C,,1646.0,1537.8,67.1,56.8,docs/data/league_table_1965_argentina-c.csv
+central-cordoba-rosario,Argentina Primera B,B1964 final round 11,1545.7,1524.8,41.8,55.6,docs/data/results_1965_argentina-b.csv
+club-atletico-tigre,Argentina Primera B,,1544.9,1524.3,40.5,54.3,docs/data/results_1965_argentina-b.csv
+club-atletico-colegiales-argentina,Argentina Primera C,,1613.7,1523.0,60.1,52.5,docs/data/league_table_1965_argentina-c.csv
+lujan-1965,Argentina Primera C,,1613.7,1523.0,60.1,52.5,docs/data/league_table_1965_argentina-c.csv
+leandro-n-alem-1965,Argentina Primera C,,1610.5,1521.5,57.0,50.0,docs/data/league_table_1965_argentina-c.csv
+deportivo-italiano-buenos-aires,Argentina Primera B,B1964 final round 10,1540.5,1521.5,39.2,50.0,docs/data/results_1965_argentina-b.csv
+sportivo-dock-sud,Argentina Primera B,,1531.1,1515.4,38.0,48.1,docs/data/results_1965_argentina-b.csv
+club-el-porvenir,Argentina Primera B,,1527.7,1513.2,36.7,46.9,docs/data/results_1965_argentina-b.csv
+fenix-buenos-aires-1965,Argentina Primera C,,1591.1,1512.6,54.4,45.7,docs/data/league_table_1965_argentina-c.csv
+liniers-1965,Argentina Primera C,,1574.9,1505.2,46.8,44.4,docs/data/league_table_1965_argentina-c.csv
+defensores-de-cambaceres-1965,Argentina Primera C,,1571.7,1503.7,45.6,43.2,docs/data/league_table_1965_argentina-c.csv
+general-mitre-sarandi-1965,Argentina Primera D,,1669.7,1496.9,78.5,42.0,docs/data/league_table_1965_argentina-d.csv
+flandria-1965,Argentina Primera C,,1549.1,1493.4,43.0,40.7,docs/data/league_table_1965_argentina-c.csv
+deportivo-riestra,Argentina Primera C,,1526.5,1483.0,35.4,39.5,docs/data/league_table_1965_argentina-c.csv
+excursionistas-buenos-aires,Argentina Primera B,,1466.3,1473.4,30.4,38.3,docs/data/results_1965_argentina-b.csv
+comunicaciones-buenos-aires-1965,Argentina Primera C,,1503.8,1472.6,34.2,37.0,docs/data/league_table_1965_argentina-c.csv
+arsenal-de-llavallol-1965,Argentina Primera C,,1490.9,1466.6,32.9,35.8,docs/data/league_table_1965_argentina-c.csv
+barracas-central,Argentina Primera C,,1484.5,1463.7,31.6,34.6,docs/data/league_table_1965_argentina-c.csv
+centro-espanol-villa-sarmiento-1965,Argentina Primera D,,1575.5,1459.6,48.1,33.3,docs/data/league_table_1965_argentina-d.csv
+pirana-buenos-aires-1965,Argentina Primera D,,1559.8,1453.4,44.3,32.1,docs/data/league_table_1965_argentina-d.csv
+sacachispas-1965,Argentina Primera C,,1461.9,1453.3,29.1,30.9,docs/data/league_table_1965_argentina-c.csv
+jj-urquiza-1965,Argentina Primera C,,1432.8,1440.0,27.8,29.6,docs/data/league_table_1965_argentina-c.csv
+brown-de-adrogue-1965,Argentina Primera C,,1423.1,1435.5,26.6,28.4,docs/data/league_table_1965_argentina-c.csv
+argentino-de-quilmes,Argentina Primera B,,1402.8,1432.3,24.1,27.2,docs/data/results_1965_argentina-b.csv
+porteno-ac-1965,Argentina Primera C,,1368.2,1410.3,21.5,25.9,docs/data/league_table_1965_argentina-c.csv
+luz-y-fuerza-villa-udaondo-1965,Argentina Primera D,,1402.9,1391.4,25.3,24.7,docs/data/league_table_1965_argentina-d.csv
+club-atletico-ferrocarril-midland,Argentina Primera D,,1387.2,1385.2,22.8,23.5,docs/data/league_table_1965_argentina-d.csv
+juventud-unida-san-miguel-1965,Argentina Primera D,,1355.9,1372.8,20.3,22.2,docs/data/league_table_1965_argentina-d.csv
+club-tristan-suarez,Argentina Primera D,,1340.2,1366.6,19.0,21.0,docs/data/league_table_1965_argentina-d.csv
+la-paternal-1965,Argentina Primera D,,1308.8,1354.2,17.7,19.8,docs/data/league_table_1965_argentina-d.csv
+sportivo-palermo-villa-lynch-1965,Argentina Primera C,,1229.3,1346.6,0.0,18.5,docs/data/league_table_1965_argentina-c.csv
+9-de-julio-merlo-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+atlas-buenos-aires-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+central-argentino-san-martin-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+club-atletico-acassuso,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+defensores-de-almagro-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+defensores-de-corrientes-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+deportivo-paraguayo-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+general-lamadrid-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+general-san-martin-avellaneda-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+ituzaingo-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+juventud-de-bernal-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+macabi-buenos-aires-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+victoriano-arenas-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+club-atletico-defensores-unidos,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: ARG65-07b entrant of the staged 1966 Primera D, no 1965 table row, bottom band of its league (D30)"
+pilar-1965,Argentina Primera D,,1278.8,1324.2,8.9,8.6,"placeholder: ARG65-07b entrant of the staged 1966 Primera D, no 1965 table row, bottom band of its league (D30)"
