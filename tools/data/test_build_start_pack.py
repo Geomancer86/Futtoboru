@@ -409,6 +409,30 @@ def test_apply_evidence_fills_placeholders_at_the_named_club_only(tmp_path):
     assert bsp.carries_evidence(squads) and not bsp.carries_evidence([{"positions": {"x": {"source": "placeholder"}}}])
 
 
+def test_the_pos65_sidecar_goes_last_by_its_own_rule_under_the_pack_id(tmp_path):
+    """FIX-ARGBUILD (D31): a rebuild gives what apply_pos65 wrote: the sidecar beats an earlier file on a placeholder,
+    replaces a line-only link `forward`, keeps another sourced slot, and finds a renamed (-1865 -> -u) man."""
+    prop = tmp_path / "proposed"
+    prop.mkdir()
+    wp, lfc, sc = "https://en.wikipedia.org/wiki/A", "https://lfchistory.net/x", "https://www.statscrew.com/y"
+    (prop / "positions_RP-1.json").write_text(json.dumps({"rows": [
+        {"person": "g", "club": "c", "season": "1965-66", "position": "goalkeeper", "source": sc}]}), encoding="utf-8")
+    (prop / bsp.LATE_POSITIONS).write_text(json.dumps({"rows": [
+        {"person": p, "club": "c", "season": "1965-66", "position": pos, "source": lfc, "confidence": "sourced"}
+        for p, pos in (("g", "goalkeeper"), ("f", "centre-forward"), ("h", "half-back"), ("m-u", "right-wing"),
+                       ("v", "half-back"))]}), encoding="utf-8")
+    squads = [{"club": "c", "players": ["g", "f", "h", "m-1865", "v"], "positions": {
+        "g": {"position": "goalkeeper", "source": "placeholder"},
+        "f": {"position": "forward", "source": wp},
+        "v": {"position": "forward", "source": wp}}}]
+    bsp.apply_evidence(squads, "1965-66", tmp_path, {"m-1865": "m-u"})
+    pos = squads[0]["positions"]
+    assert pos["g"] == {"position": "goalkeeper", "source": sc}, "an already-sourced slot stays"
+    assert pos["f"] == {"position": "centre-forward", "source": lfc}, "a line-only forward takes the printed slot"
+    assert pos["v"] == {"position": "forward", "source": wp}, "a line word is never turned into another line"
+    assert pos["h"] == {"position": "half-back", "source": lfc} and pos["m-1865"] == {"position": "right-wing", "source": lfc}
+
+
 def test_the_1891_pack_carries_sourced_positions_and_evidence_ratings():
     squads = json.loads((FOLLOW_91 / "seasons/1891-92/squads.json").read_text(encoding="utf-8"))
     linked = [v for sq in squads for v in sq["positions"].values() if v["source"].startswith("https://")]

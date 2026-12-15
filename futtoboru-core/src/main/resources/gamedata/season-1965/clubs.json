@@ -2592,6 +2592,19 @@
     "province": "santiago-del-estero"
   },
   {
+    "id": "sol-de-mayo-viedma",
+    "name": "Sol de Mayo (Viedma)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo",
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: Viedma, Río Negro. Founded 2 Aug 1920 (es Wikipedia club article).",
+    "fullName": "Club Social y Deportivo Sol de Mayo",
+    "founded": 1920
+  },
+  {
     "id": "sporting-bahia-blanca-1965",
     "name": "Sporting",
     "country": "argentina",
@@ -2886,18 +2899,5 @@
     ],
     "notes": "RP-10: Primera B 1965 and 1966 participant, city Campana as printed. Nothing else read.",
     "province": "buenos-aires"
-  },
-  {
-    "id": "sol-de-mayo-viedma",
-    "name": "Sol de Mayo (Viedma)",
-    "country": "argentina",
-    "origin": "other",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo",
-      "https://www.rsssf.org/tablesa/argint70.html"
-    ],
-    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: Viedma, Río Negro. Founded 2 Aug 1920 (es Wikipedia club article).",
-    "fullName": "Club Social y Deportivo Sol de Mayo",
-    "founded": 1920
   }
 ]

@@ -94,10 +94,6 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "fernando-david-parenti-racing-club-avellaneda-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "miguel-angel-mori-racing-club-avellaneda-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -109,10 +105,6 @@
       "joao-cardoso-racing-club-avellaneda-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "norberto-santiago-raffo-racing-club-avellaneda-1967": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "antonio-manillo-racing-club-avellaneda-1967": {
         "position": "full-back",
@@ -130,24 +122,32 @@
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "lazaro-bouzas-racing-club-avellaneda-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "oscar-pedro-gomez-racing-club-avellaneda-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "julio-peluffo-racing-club-avellaneda-1967": {
+      "fernando-david-parenti-racing-club-avellaneda-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "norberto-santiago-raffo-racing-club-avellaneda-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "lazaro-bouzas-racing-club-avellaneda-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "julio-peluffo-racing-club-avellaneda-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "enrique-ernesto-wolff-racing-club-avellaneda-1967": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "claudio-luiz-racing-club-avellaneda-1967": {
-        "position": "inside-right",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -405,13 +405,13 @@
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "carlos-luis-zibecchi-estudiantes-la-plata-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "hugo-norberto-mateos-estudiantes-la-plata-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "carlos-luis-zibecchi-estudiantes-la-plata-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -637,10 +637,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "osvaldo-lorenzo-biaggio-velez-sarsfield-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "nestor-anibal-sinatra-velez-sarsfield-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -649,17 +645,21 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "orlando-antonio-espeche-velez-sarsfield-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ruben-carlos-zambianchi-velez-sarsfield-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "carlos-bianchi-velez-sarsfield-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "osvaldo-lorenzo-biaggio-velez-sarsfield-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "orlando-antonio-espeche-velez-sarsfield-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ruben-carlos-zambianchi-velez-sarsfield-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -878,10 +878,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "alberto-mario-gonzalez-boca-juniors-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "jose-luis-luna-boca-juniors-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -918,14 +914,6 @@
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "luis-maria-mas-boca-juniors-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "angel-clemente-rojas-boca-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "norberto-menendez-boca-juniors-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -942,16 +930,28 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "luis-salvador-raspo-boca-juniors-1967": {
+      "alberto-mario-gonzalez-boca-juniors-1967": {
         "position": "inside-right",
         "source": "placeholder"
       },
+      "luis-maria-mas-boca-juniors-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "angel-clemente-rojas-boca-juniors-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "luis-salvador-raspo-boca-juniors-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "armando-oscar-ovide-boca-juniors-1967": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "omar-ruben-larrosa-boca-juniors-1967": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -1193,10 +1193,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "ramon-antonio-echenausi-club-atletico-lanus-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "angel-manuel-silva-club-atletico-lanus-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -1217,16 +1213,20 @@
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "roberto-lopez-club-atletico-lanus-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "ernesto-suarez-club-atletico-lanus-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "juan-carlos-rojas-club-atletico-lanus-1967": {
+      "ramon-antonio-echenausi-club-atletico-lanus-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "roberto-lopez-club-atletico-lanus-1967": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-carlos-rojas-club-atletico-lanus-1967": {
+        "position": "right-wing",
         "source": "placeholder"
       },
       "odilio-antonio-reynoso-club-atletico-lanus-1967": {
@@ -1234,7 +1234,7 @@
         "source": "placeholder"
       },
       "ramon-cabrero-club-atletico-lanus-1967": {
-        "position": "left-wing",
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -1450,10 +1450,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "enrique-alberto-cavoli-quilmes-cricket-club-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "luis-felix-leeb-quilmes-cricket-club-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -1509,6 +1505,10 @@
       "miguel-angel-cotton-quilmes-cricket-club-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "enrique-alberto-cavoli-quilmes-cricket-club-1967": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -1751,10 +1751,6 @@
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "omar-sergio-fernandez-club-atletico-huracan-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "miguel-angel-alvarez-club-atletico-huracan-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -1766,18 +1762,6 @@
       "alberto-reinaldo-dopacio-club-atletico-huracan-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "jorge-davino-club-atletico-huracan-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "edgardo-luis-cantu-club-atletico-huracan-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "toribio-ramon-adorno-club-atletico-huracan-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
       },
       "alberto-raul-cabaleiro-club-atletico-huracan-1967": {
         "position": "left-wing",
@@ -1802,6 +1786,22 @@
       "jose-luis-dacunto-club-atletico-huracan-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "omar-sergio-fernandez-club-atletico-huracan-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-davino-club-atletico-huracan-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edgardo-luis-cantu-club-atletico-huracan-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "toribio-ramon-adorno-club-atletico-huracan-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -2041,48 +2041,52 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "adalberto-horacio-marchesi-colon-santa-fe-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "carlos-roberto-schneider-colon-santa-fe-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "ernesto-jose-jauregui-colon-santa-fe-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "miguel-reznik-colon-santa-fe-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
       },
       "juan-carlos-schneider-colon-santa-fe-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "nestor-manfredi-colon-santa-fe-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ayres-moraes-colon-santa-fe-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "carlos-alberto-colman-colon-santa-fe-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "antonio-gaspar-mellit-colon-santa-fe-1967": {
+      "carlos-eligio-ferreyra-colon-santa-fe-1967": {
+        "position": "left-wing",
+        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "adalberto-horacio-marchesi-colon-santa-fe-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ernesto-jose-jauregui-colon-santa-fe-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-reznik-colon-santa-fe-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "nestor-manfredi-colon-santa-fe-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ayres-moraes-colon-santa-fe-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "antonio-gaspar-mellit-colon-santa-fe-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "julio-cesar-giombi-colon-santa-fe-1967": {
-        "position": "left-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "nestor-carlos-labastie-colon-santa-fe-1967": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "vicente-manuel-bustamante-colon-santa-fe-1967": {
@@ -2090,15 +2094,11 @@
         "source": "placeholder"
       },
       "eduardo-flores-gonzalez-colon-santa-fe-1967": {
-        "position": "right-wing",
+        "position": "inside-left",
         "source": "placeholder"
       },
-      "carlos-eligio-ferreyra-colon-santa-fe-1967": {
-        "position": "left-wing",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
       "carlos-alberto-rodriguez-colon-santa-fe-1967": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -2324,17 +2324,9 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "roberto-rodolfo-aguirre-newells-old-boys-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "roque-alberto-avallay-newells-old-boys-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "juan-carlos-ibanez-newells-old-boys-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
       },
       "juan-carlos-gustich-newells-old-boys-1967": {
         "position": "half-back",
@@ -2360,10 +2352,6 @@
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "juan-fernando-sarrachini-newells-old-boys-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "juan-felipe-barroso-newells-old-boys-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -2384,8 +2372,20 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "roberto-rodolfo-aguirre-newells-old-boys-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-carlos-ibanez-newells-old-boys-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-fernando-sarrachini-newells-old-boys-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
       "eduardo-angel-bermudez-newells-old-boys-1967": {
-        "position": "full-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "carlos-arturo-grassini-newells-old-boys-1967": {
@@ -2393,11 +2393,11 @@
         "source": "placeholder"
       },
       "roberto-ramon-antonio-miretto-newells-old-boys-1967": {
-        "position": "right-wing",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "pedro-ventura-veron-newells-old-boys-1967": {
-        "position": "inside-right",
+        "position": "full-back",
         "source": "placeholder"
       },
       "clemente-carlos-nawojczyk-newells-old-boys-1967": {
@@ -2634,10 +2634,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "carlos-alberto-caputo-argentinos-juniors-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "jorge-antonio-coch-argentinos-juniors-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -2662,18 +2658,6 @@
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jose-malleo-argentinos-juniors-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "hugo-amaya-argentinos-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jose-enrique-ocano-argentinos-juniors-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "carlos-alberto-medero-argentinos-juniors-1967": {
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -2686,20 +2670,36 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "antonio-roque-rojas-argentinos-juniors-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "luis-norberto-belvedere-argentinos-juniors-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "hector-eugenio-toublanc-argentinos-juniors-1967": {
+      "carlos-alberto-caputo-argentinos-juniors-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jose-malleo-argentinos-juniors-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "hugo-amaya-argentinos-juniors-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jose-enrique-ocano-argentinos-juniors-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "antonio-roque-rojas-argentinos-juniors-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hector-eugenio-toublanc-argentinos-juniors-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "jose-luis-moran-argentinos-juniors-1967": {
-        "position": "right-wing",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -2915,10 +2915,6 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "rodolfo-antulio-donoso-dominguez-club-atletico-atlanta-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "juan-carlos-puntorero-club-atletico-atlanta-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -2947,17 +2943,9 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "julio-cesar-narvaez-club-atletico-atlanta-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "santiago-rico-club-atletico-atlanta-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "carlos-de-la-iglesia-club-atletico-atlanta-1967": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "horacio-miguel-de-filippo-club-atletico-atlanta-1967": {
         "position": "full-back",
@@ -2966,14 +2954,6 @@
       "juan-de-la-cruz-kairuz-club-atletico-atlanta-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "humberto-lujan-di-julio-club-atletico-atlanta-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "carlos-raul-aguirre-club-atletico-atlanta-1967": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "jose-victor-cittadino-club-atletico-atlanta-1967": {
         "position": "right-wing",
@@ -2987,13 +2967,33 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "eduardo-alberto-lendoiro-club-atletico-atlanta-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "jose-carlos-pazos-club-atletico-atlanta-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "rodolfo-antulio-donoso-dominguez-club-atletico-atlanta-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "julio-cesar-narvaez-club-atletico-atlanta-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "carlos-de-la-iglesia-club-atletico-atlanta-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "humberto-lujan-di-julio-club-atletico-atlanta-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "carlos-raul-aguirre-club-atletico-atlanta-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-alberto-lendoiro-club-atletico-atlanta-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -3233,10 +3233,6 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "ruben-omar-garcia-platense-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "fernando-luis-lavezzi-platense-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -3245,12 +3241,16 @@
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "ruben-omar-garcia-platense-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "roberto-sosa-platense-1967": {
-        "position": "centre-forward",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "jose-maria-gatti-platense-1967": {
-        "position": "full-back",
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -3468,7 +3468,7 @@
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
       "dante-mircoli-club-atletico-independiente-1967": {
-        "position": "inside-left",
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -3697,11 +3697,11 @@
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
       "roberto-artemio-gramajo-rosario-central-1967": {
-        "position": "left-wing",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "hugo-alberto-rosales-rosario-central-1967": {
-        "position": "goalkeeper",
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -3876,14 +3876,6 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jose-rafael-albrecht-san-lorenzo-de-almagro-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "oscar-osvaldo-calics-san-lorenzo-de-almagro-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "alberto-rendo-san-lorenzo-de-almagro-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -3928,14 +3920,6 @@
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jorge-jose-castiglia-san-lorenzo-de-almagro-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "olindo-baudilio-guzman-san-lorenzo-de-almagro-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "luis-maria-silvero-san-lorenzo-de-almagro-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -3948,8 +3932,24 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "jose-rafael-albrecht-san-lorenzo-de-almagro-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oscar-osvaldo-calics-san-lorenzo-de-almagro-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-jose-castiglia-san-lorenzo-de-almagro-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "olindo-baudilio-guzman-san-lorenzo-de-almagro-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
       "ricardo-eugenio-coronel-san-lorenzo-de-almagro-1967": {
-        "position": "goalkeeper",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -4128,10 +4128,6 @@
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=29"
       },
-      "pedro-miguel-sartirana-ferro-carril-oeste-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "miguel-angel-lopez-ferro-carril-oeste-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -4160,14 +4156,6 @@
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "ruben-emilio-fernandez-ferro-carril-oeste-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "angel-horacio-paz-ferro-carril-oeste-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "roberto-anibal-vassallo-ferro-carril-oeste-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -4175,10 +4163,6 @@
       "oscar-jose-ochoaizpur-ferro-carril-oeste-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "raul-ricardo-noguera-ferro-carril-oeste-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
       },
       "reynaldo-silvio-aimonetti-ferro-carril-oeste-1967": {
         "position": "left-wing",
@@ -4204,21 +4188,37 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "juan-carlos-yuliano-ferro-carril-oeste-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "delfin-edmundo-benitez-ferro-carril-oeste-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "roberto-gerardo-somoza-ferro-carril-oeste-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "miguel-angel-vannucci-ferro-carril-oeste-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "pedro-miguel-sartirana-ferro-carril-oeste-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ruben-emilio-fernandez-ferro-carril-oeste-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "angel-horacio-paz-ferro-carril-oeste-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "raul-ricardo-noguera-ferro-carril-oeste-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-carlos-yuliano-ferro-carril-oeste-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "delfin-edmundo-benitez-ferro-carril-oeste-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "roberto-gerardo-somoza-ferro-carril-oeste-1967": {
+        "position": "left-wing",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -4446,10 +4446,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "juan-carlos-lallana-river-plate-buenos-aires-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "oscar-mas-river-plate-buenos-aires-1967": {
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -4457,10 +4453,6 @@
       "carlos-raul-panizo-river-plate-buenos-aires-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "luis-alberto-cubilla-river-plate-buenos-aires-1967": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "ermindo-angel-onega-river-plate-buenos-aires-1967": {
         "position": "half-back",
@@ -4474,14 +4466,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "osvaldo-roman-camargo-river-plate-buenos-aires-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ricardo-ramon-perez-river-plate-buenos-aires-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "alberto-sainz-river-plate-buenos-aires-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -4489,14 +4473,6 @@
       "delem-river-plate-buenos-aires-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "jorge-chaves-river-plate-buenos-aires-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "jose-luis-cruz-river-plate-buenos-aires-1967": {
-        "position": "full-back",
-        "source": "placeholder"
       },
       "roberto-gutierrez-river-plate-buenos-aires-1967": {
         "position": "half-back",
@@ -4517,6 +4493,30 @@
       "ricardo-omar-montivero-river-plate-buenos-aires-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "juan-carlos-lallana-river-plate-buenos-aires-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "luis-alberto-cubilla-river-plate-buenos-aires-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "osvaldo-roman-camargo-river-plate-buenos-aires-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ricardo-ramon-perez-river-plate-buenos-aires-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-chaves-river-plate-buenos-aires-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jose-luis-cruz-river-plate-buenos-aires-1967": {
+        "position": "left-wing",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -4765,10 +4765,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "hector-indolfo-marinelli-gimnasia-y-esgrima-la-plata-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "oscar-tomas-lopez-gimnasia-y-esgrima-la-plata-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -4781,24 +4777,28 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "hugo-horacio-londero-gimnasia-y-esgrima-la-plata-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "carlos-maria-conde-mendez-gimnasia-y-esgrima-la-plata-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "hector-indolfo-marinelli-gimnasia-y-esgrima-la-plata-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hugo-horacio-londero-gimnasia-y-esgrima-la-plata-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
       "jose-luis-gomez-gimnasia-y-esgrima-la-plata-1967": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "jose-osvaldo-pasternak-gimnasia-y-esgrima-la-plata-1967": {
-        "position": "left-wing",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "walter-horacio-durso-gimnasia-y-esgrima-la-plata-1967": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -5020,10 +5020,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "francisco-nicolas-monardez-banfield-athletic-club-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "galdino-merardo-luraschi-banfield-athletic-club-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -5040,20 +5036,24 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jorge-carlos-masalis-banfield-athletic-club-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "jorge-carrascosa-banfield-athletic-club-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "francisco-nicolas-monardez-banfield-athletic-club-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-carlos-masalis-banfield-athletic-club-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
       "juan-jose-lopez-banfield-athletic-club-1967": {
-        "position": "left-wing",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "oscar-enrique-haack-banfield-athletic-club-1967": {
-        "position": "goalkeeper",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "roberto-aldo-salvatierra-banfield-athletic-club-1967": {
@@ -5061,7 +5061,7 @@
         "source": "placeholder"
       },
       "carlos-maria-barrios-banfield-athletic-club-1967": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -5251,17 +5251,9 @@
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=35"
       },
-      "ignacio-santamaria-club-atletico-union-santa-fe-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "oscar-enrique-posenatto-club-atletico-union-santa-fe-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "hugo-d-ambrosio-club-atletico-union-santa-fe-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
       },
       "angel-enrique-cabrol-club-atletico-union-santa-fe-1967": {
         "position": "centre-half",
@@ -5278,10 +5270,6 @@
       "hector-antonio-vitale-club-atletico-union-santa-fe-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "juan-carlos-carotti-club-atletico-union-santa-fe-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
       },
       "orlando-ruiz-club-atletico-union-santa-fe-1967": {
         "position": "centre-forward",
@@ -5315,10 +5303,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "miguel-angel-albarracin-club-atletico-union-santa-fe-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "pedro-enrique-mansilla-club-atletico-union-santa-fe-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -5343,8 +5327,24 @@
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "inocencio-luis-jose-dusso-club-atletico-union-santa-fe-1967": {
+      "ignacio-santamaria-club-atletico-union-santa-fe-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugo-d-ambrosio-club-atletico-union-santa-fe-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-carlos-carotti-club-atletico-union-santa-fe-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-angel-albarracin-club-atletico-union-santa-fe-1967": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "inocencio-luis-jose-dusso-club-atletico-union-santa-fe-1967": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -5593,29 +5593,9 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jose-alberto-paladino-deportivo-espanol-buenos-aires-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "luis-ramos-deportivo-espanol-buenos-aires-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alberto-francisco-catania-deportivo-espanol-buenos-aires-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "mario-roque-ditro-deportivo-espanol-buenos-aires-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "juan-jose-bagnera-deportivo-espanol-buenos-aires-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jose-catanzariti-deportivo-espanol-buenos-aires-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
       },
       "luis-alberto-cassano-deportivo-espanol-buenos-aires-1967": {
         "position": "right-wing",
@@ -5633,16 +5613,36 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "adolfo-ruben-labrut-deportivo-espanol-buenos-aires-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "roberto-oscar-gonzalez-deportivo-espanol-buenos-aires-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "jose-alberto-paladino-deportivo-espanol-buenos-aires-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "luis-ramos-deportivo-espanol-buenos-aires-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alberto-francisco-catania-deportivo-espanol-buenos-aires-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-jose-bagnera-deportivo-espanol-buenos-aires-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jose-catanzariti-deportivo-espanol-buenos-aires-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "adolfo-ruben-labrut-deportivo-espanol-buenos-aires-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "carlos-eduardo-rojas-deportivo-espanol-buenos-aires-1967": {
-        "position": "right-wing",
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -5853,10 +5853,6 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "alfredo-luis-bisio-chacarita-juniors-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "angel-hugo-bargas-chacarita-juniors-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -5889,21 +5885,9 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "luis-pentrelli-chacarita-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jorge-hector-olmedo-chacarita-juniors-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "franco-frassoldatti-chacarita-juniors-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "leonardo-valentin-cajal-chacarita-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "ricardo-francisco-codina-chacarita-juniors-1967": {
         "position": "centre-half",
@@ -5925,14 +5909,6 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "carlos-maria-garcia-cambon-chacarita-juniors-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "carlos-alberto-otano-chacarita-juniors-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "luis-roberto-ghelfi-chacarita-juniors-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -5945,13 +5921,37 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "telmo-francisco-paredes-chacarita-juniors-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "jorge-pedro-cevallos-chacarita-juniors-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "alfredo-luis-bisio-chacarita-juniors-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "luis-pentrelli-chacarita-juniors-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jorge-hector-olmedo-chacarita-juniors-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "leonardo-valentin-cajal-chacarita-juniors-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "carlos-maria-garcia-cambon-chacarita-juniors-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "carlos-alberto-otano-chacarita-juniors-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "telmo-francisco-paredes-chacarita-juniors-1967": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -6197,10 +6197,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "horacio-eduardo-vadell-club-atletico-tigre-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "oscar-alberto-de-buono-club-atletico-tigre-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -6213,12 +6209,16 @@
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
+      "horacio-eduardo-vadell-club-atletico-tigre-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "horacio-enrique-teisaire-club-atletico-tigre-1967": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "carlos-alberto-nadal-club-atletico-tigre-1967": {
-        "position": "inside-left",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -6379,10 +6379,6 @@
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "marcos-raul-verteiko-club-atletico-los-andes-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "carlos-alberto-bulgheroni-club-atletico-los-andes-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -6411,10 +6407,6 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jose-luis-aguirre-club-atletico-los-andes-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "alfredo-benito-cuna-club-atletico-los-andes-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -6431,13 +6423,21 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "edgardo-oscar-elescano-club-atletico-los-andes-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "luis-alberto-fernandez-club-atletico-los-andes-1967": {
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "marcos-raul-verteiko-club-atletico-los-andes-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jose-luis-aguirre-club-atletico-los-andes-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "edgardo-oscar-elescano-club-atletico-los-andes-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -8377,10 +8377,6 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "carlos-alfredo-landriel-club-atletico-defensores-de-belgrano-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "juan-maria-larrea-club-atletico-defensores-de-belgrano-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -8389,10 +8385,6 @@
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "jorge-roberto-dubanced-club-atletico-defensores-de-belgrano-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "eduardo-evaristo-fernandez-club-atletico-defensores-de-belgrano-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -8400,6 +8392,14 @@
       "americo-argentino-gomez-club-atletico-defensores-de-belgrano-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "carlos-alfredo-landriel-club-atletico-defensores-de-belgrano-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-roberto-dubanced-club-atletico-defensores-de-belgrano-1967": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -8603,14 +8603,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "ricardo-daniel-lorenzo-club-almagro-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "juan-jose-etcheverry-club-almagro-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "juan-carlos-doval-club-almagro-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -8618,6 +8610,14 @@
       "abel-fermin-lombardi-club-almagro-1967": {
         "position": "right-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "ricardo-daniel-lorenzo-club-almagro-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-jose-etcheverry-club-almagro-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -19240,10 +19240,6 @@
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=106"
       },
-      "carlos-alcaraz-racing-cordoba-1965-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "carlos-videla-racing-cordoba-1965-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -19268,72 +19264,76 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "roberto-lopez-racing-cordoba-1965-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "adolfo-francisco-soto-racing-cordoba-1965-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "guillermo-ramon-aramayo-racing-cordoba-1965-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "andres-marquez-racing-cordoba-1965-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "osvaldo-jose-grey-racing-cordoba-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "luis-gregorio-ciacia-racing-cordoba-1965-1967": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "jose-solves-racing-cordoba-1965-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
       },
       "armando-salomon-racing-cordoba-1965-1967": {
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "tomas-rodolfo-cuellar-racing-cordoba-1965-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "juan-sarrat-racing-cordoba-1965-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ricardo-castro-racing-cordoba-1965-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "juan-normando-sanchez-racing-cordoba-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ruben-jose-loyola-racing-cordoba-1965-1967": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "jorge-ramon-baez-racing-cordoba-1965-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "sigisfredo-ramon-broin-racing-cordoba-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "mario-roberto-carballo-racing-cordoba-1965-1967": {
+      "carlos-alcaraz-racing-cordoba-1965-1967": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "alberto-molina-racing-cordoba-1965-1967": {
+      "roberto-lopez-racing-cordoba-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "guillermo-ramon-aramayo-racing-cordoba-1965-1967": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "andres-marquez-racing-cordoba-1965-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "osvaldo-jose-grey-racing-cordoba-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-gregorio-ciacia-racing-cordoba-1965-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-solves-racing-cordoba-1965-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "tomas-rodolfo-cuellar-racing-cordoba-1965-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-sarrat-racing-cordoba-1965-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ricardo-castro-racing-cordoba-1965-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "juan-normando-sanchez-racing-cordoba-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ruben-jose-loyola-racing-cordoba-1965-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jorge-ramon-baez-racing-cordoba-1965-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "sigisfredo-ramon-broin-racing-cordoba-1965-1967": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "mario-roberto-carballo-racing-cordoba-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alberto-molina-racing-cordoba-1965-1967": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -20649,25 +20649,9 @@
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=111"
       },
-      "raul-rodriguez-sportivo-guzman-1965-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "castillo-sportivo-guzman-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "serafin-pappa-sportivo-guzman-1965-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "hugo-garcia-sportivo-guzman-1965-1967": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "juan-diaz-sportivo-guzman-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "jose-luis-gutierrez-sportivo-guzman-1965-1967": {
         "position": "half-back",
@@ -20676,10 +20660,6 @@
       "julio-enrique-cansillieri-sportivo-guzman-1965-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "jerez-sportivo-guzman-1965-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
       },
       "juan-carlos-ruotti-sportivo-guzman-1965-1967": {
         "position": "right-wing",
@@ -20693,10 +20673,6 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "santos-ricardo-veliz-sportivo-guzman-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "carlos-romano-sportivo-guzman-1965-1967": {
         "position": "left-wing",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -20705,28 +20681,52 @@
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "ernesto-diaz-sportivo-guzman-1965-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "julio-corvalan-sportivo-guzman-1965-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "raul-morales-sportivo-guzman-1965-1967": {
+      "raul-rodriguez-sportivo-guzman-1965-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "j-c-molina-sportivo-guzman-1965-1967": {
+      "castillo-sportivo-guzman-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugo-garcia-sportivo-guzman-1965-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-diaz-sportivo-guzman-1965-1967": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "roberto-mananejo-sportivo-guzman-1965-1967": {
+      "jerez-sportivo-guzman-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "santos-ricardo-veliz-sportivo-guzman-1965-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "ernesto-diaz-sportivo-guzman-1965-1967": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "julio-corvalan-sportivo-guzman-1965-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "raul-morales-sportivo-guzman-1965-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "j-c-molina-sportivo-guzman-1965-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "roberto-mananejo-sportivo-guzman-1965-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "segundo-a-carrizo-sportivo-guzman-1965-1967": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -21105,14 +21105,6 @@
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=100"
       },
-      "francisco-capdebosc-club-atletico-olimpo-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "angel-alberto-cappa-club-atletico-olimpo-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "juan-adolfo-bazerque-club-atletico-olimpo-1967": {
         "position": "centre-half",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
@@ -21121,21 +21113,9 @@
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
       },
-      "adolfo-garcia-club-atletico-olimpo-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "osvaldo-angel-mosconi-club-atletico-olimpo-1967": {
         "position": "half-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
-      "ruben-biagetti-club-atletico-olimpo-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "salvador-pedro-cicchini-club-atletico-olimpo-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
       },
       "juan-domingo-gerardi-club-atletico-olimpo-1967": {
         "position": "right-wing",
@@ -21144,6 +21124,30 @@
       "hector-alfredo-llorente-club-atletico-olimpo-1967": {
         "position": "centre-forward",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "rady-lezcano-club-atletico-olimpo-1967": {
+        "position": "full-back",
+        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "francisco-capdebosc-club-atletico-olimpo-1967": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "angel-alberto-cappa-club-atletico-olimpo-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "adolfo-garcia-club-atletico-olimpo-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ruben-biagetti-club-atletico-olimpo-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "salvador-pedro-cicchini-club-atletico-olimpo-1967": {
+        "position": "left-wing",
+        "source": "placeholder"
       },
       "oscar-victorio-torices-club-atletico-olimpo-1967": {
         "position": "full-back",
@@ -21177,12 +21181,8 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "rady-lezcano-club-atletico-olimpo-1967": {
-        "position": "full-back",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
       "ruben-alberto-flores-club-atletico-olimpo-1967": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -25104,6 +25104,14 @@
     "president": "angel-guillermo-alegre-1920",
     "wageBillFit": "means",
     "positions": {
+      "hector-saganias-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "centre-half",
+        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "jose-patricio-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "left-wing",
+        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
       "antonio-carott-club-atletico-central-cordoba-santiago-del-estero-1967": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -25116,12 +25124,8 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "hector-saganias-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "centre-half",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
       "juan-carlos-rossi-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "hugo-avila-club-atletico-central-cordoba-santiago-del-estero-1967": {
@@ -25129,7 +25133,7 @@
         "source": "placeholder"
       },
       "alberto-chazarreta-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "centre-forward",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "felipe-gino-del-valle-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967": {
@@ -25137,7 +25141,7 @@
         "source": "placeholder"
       },
       "jorge-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "manuel-reinero-rojas-club-atletico-central-cordoba-santiago-del-estero-1967": {
@@ -25145,7 +25149,7 @@
         "source": "placeholder"
       },
       "victor-exequiel-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "carlos-isaac-perez-club-atletico-central-cordoba-santiago-del-estero-1967": {
@@ -25156,44 +25160,40 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "jose-patricio-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "left-wing",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
-      },
       "carlos-a-taboada-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "marcelo-aranda-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "roger-rene-galvan-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "rene-roberto-taboada-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "miguel-veliz-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "samuel-osvaldo-vizgarra-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "roland-d-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "miguel-veliz-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "samuel-osvaldo-vizgarra-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roland-d-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
       "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "jose-elias-trejo-club-atletico-central-cordoba-santiago-del-estero-1967": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       }
     },
@@ -25236,13 +25236,17 @@
     "president": "mario-orlandini-1902",
     "wageBillFit": "means",
     "positions": {
-      "ramon-alberto-villanueva-chaco-for-ever-1967": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "roberto-augusto-cassiet-chaco-for-ever-1967": {
         "position": "full-back",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "porfirio-caceres-chaco-for-ever-1967": {
+        "position": "left-wing",
+        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      },
+      "ramon-alberto-villanueva-chaco-for-ever-1967": {
+        "position": "goalkeeper",
+        "source": "placeholder"
       },
       "julio-miranda-chaco-for-ever-1967": {
         "position": "half-back",
@@ -25253,32 +25257,28 @@
         "source": "placeholder"
       },
       "julio-argentino-silgueiro-chaco-for-ever-1967": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "antonio-maria-lopez-chaco-for-ever-1967": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "oscar-pyszczek-chaco-for-ever-1967": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "santiago-fernandez-chaco-for-ever-1967": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "julio-cesar-cubillas-chaco-for-ever-1967": {
-        "position": "inside-left",
+      "santiago-fernandez-chaco-for-ever-1967": {
+        "position": "centre-forward",
         "source": "placeholder"
       },
-      "hector-hugo-villagra-chaco-for-ever-1967": {
+      "julio-cesar-cubillas-chaco-for-ever-1967": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "porfirio-caceres-chaco-for-ever-1967": {
-        "position": "left-wing",
-        "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf"
+      "hector-hugo-villagra-chaco-for-ever-1967": {
+        "position": "inside-left",
+        "source": "placeholder"
       },
       "r-ferrari-chaco-for-ever-1967": {
         "position": "goalkeeper",
