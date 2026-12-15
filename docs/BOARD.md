@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| UX-DUP (taken back from B3 next, producer 14 Dec: keep helping till credit or day ends; ScreenUsageTest: a floor card must not repeat a figure already on the screen), HELP-ERA (the "?" panels of the nine playtest-order screens in era and country words), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/UX-DUP`, `ws/HELP-ERA`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| ES-COUNT (taken back from B3 next: count of en_uk keys with no Spanish twin as one number in STATUS), UX-DUP (taken back from B3 next, producer 14 Dec: keep helping till credit or day ends; ScreenUsageTest: a floor card must not repeat a figure already on the screen), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/ES-COUNT`, `ws/UX-DUP`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
@@ -28,7 +28,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | AI-TAC66-ID-RUN | Handed from WS 14 Dec: run the full identity dump on TOSHIBA: `./mvnw -B -pl futtoboru-core -Dtest=AiIdentityReviewDumpTest -Dsurefire.failIfNoSpecifiedTests=false -Daitac.matches=300 test`; watch Leicester (4-3-3 identity, picked 4-2-4 3/3 at n=60) and Arsenal (W-M dropped 8/22): if a club never plays its book, look at RESHAPE_MARGIN 6%. Data note: modern_identities.json dates Leeds/Spurs/Everton 4-4-2 from 1965-07 but eras.json opens 4-4-2 in England from 1966. | B3 next |
 | VIEW-SEEN-GL | Handed from WS 14 Dec: the two viewer faults only a GL frame can show (stud-mark lines in the second half; ground drawn for the recorded crowd, 8 Dec #1/#3): render ViewerShotRegressionTest scenes on a GL-capable executor or one real-match look. Draw-model sheet: futtoboru-private/match-view/view-seen-2026-12-14/. | B3 next |
 | UX-VOICE | FUT-06/07 B3 code card (D96 offered to WS, handed back 14 Dec): one list of the primary-action labels and why lines of UXP-01..31, read for sameness, era words and nagging; fixes in fragments. | B3 next |
-| ES-COUNT | FUT-06/07: count of en_uk keys with no Spanish twin as one number in STATUS (no guard, no translation). | B3 next |
 | AI-DOUBT | FUT-06/07: AI presidents and managers read rivals' money, votes and strength through the same doubt as the player (PerceivedMoney pattern). | B3 next |
 | RB3-ENG66-75-GOALS | Research (D91, from WS CAL-INSTANT-ARG 14 Dec): sourced Football League goals a game, home/draw/away shares for 1966-67 to 1974-75 (First Division at least), so the England 1966-70 and 1971-75 scoring bands and dated era/scoring.json rows stop being placeholders (instant engine reads ~3.2 against unsourced 2.6-3.1 / 2.35-2.85). | B3 next |
 
