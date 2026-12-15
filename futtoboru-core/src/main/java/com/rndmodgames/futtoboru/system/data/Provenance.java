@@ -9,7 +9,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * FILLER-MARK (D57 Q-H3): what the game knows of where a figure or a man comes from, read from the data's own
  * {@code confidence} and {@code sources}, never invented. A man is made up when his record is {@code generated} or a
- * {@link #GUESS} grade (the producer's short-squad fillers). A figure's tooltip ends with one line: "Source: ..." for a
+ * {@link #GUESS} grade with no source (the producer's short-squad fillers; a printed man with a placeholder birth is on record). A figure's tooltip ends with one line: "Source: ..." for a
  * sourced record, "An estimate" for an estimate (or a guess-grade record reasoned from sources), "A guess" for a
  * guess-grade record with none.
  */
@@ -32,8 +32,10 @@ public final class Provenance {
             return false;
         }
         DataRecord r = data.get(GameData.PERSON, personDataId);
+        // ARG67-INT-B (D31): a guess-grade man WITH a source is a real, printed man whose birth is a placeholder (the
+        // builder grades a placeholder birth `placeholder`); only a generated man, or a guess with no source, is made up
         return r != null && (Boolean.TRUE.equals(r.bool("generated", false))
-                || GUESS.equals(r.str("confidence")));
+                || (GUESS.equals(r.str("confidence")) && r.strs("sources").isEmpty()));
     }
 
     /** @return the kind of line for a record of this confidence and these sources */

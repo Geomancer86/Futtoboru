@@ -1,5 +1,89 @@
 [
   {
+    "id": "a-arata-instituto-atletico-central-cordoba-1967",
+    "firstName": "A.",
+    "lastName": "Arata",
+    "born": "1947-04-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Arata\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-arata-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "a-barrone-instituto-atletico-central-cordoba-1967",
+    "firstName": "A.",
+    "lastName": "Barrone",
+    "born": "1945-07-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Barrone\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Mar 4 v AC San Martin (Mendoza) 0-3 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-barrone-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "a-magnani-club-atletico-san-martin-mendoza-1967",
+    "firstName": "A.",
+    "lastName": "Magnani",
+    "born": "1946-07-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Magnani\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Mar 4 v Instituto 3-0 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-magnani-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "a-merlos-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "A.",
+    "lastName": "Merlos",
+    "born": "1947-11-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Merlos\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as agustin-paulino-merlos-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-merlos-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "a-munoz-club-atletico-san-martin-mendoza-1967",
+    "firstName": "A.",
+    "lastName": "Munoz",
+    "born": "1945-12-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Munoz\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Mar 4 v Instituto 3-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-munoz-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "a-pinto-estudiantes-san-luis-1967",
+    "firstName": "A.",
+    "lastName": "Pinto",
+    "born": "1943-03-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Pinto\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-pinto-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "a-quevedo-estudiantes-san-luis-1967",
+    "firstName": "A.",
+    "lastName": "Quevedo",
+    "born": "1940-11-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Quevedo\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-quevedo-estudiantes-san-luis-1967."
+  },
+  {
     "id": "a-rosales-chaco-for-ever-1967",
     "firstName": "A.",
     "lastName": "Rosales",
@@ -10,6 +94,42 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=66"
     ],
     "notes": "RB3-ARG67SQR: printed \"A. ROSALES\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chaco-for-ever, printed pages 66; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-rosales-chaco-for-ever-1967."
+  },
+  {
+    "id": "a-schanz-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "A.",
+    "lastName": "Schanz",
+    "born": "1943-12-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Schanz\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-schanz-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "a-torres-club-atletico-san-martin-mendoza-1967",
+    "firstName": "A.",
+    "lastName": "Torres",
+    "born": "1942-01-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Torres\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v Estudiantes (San Luis) 9-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-torres-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "a-vergara-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "A.",
+    "lastName": "Vergara",
+    "born": "1940-05-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"A.Vergara\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as antonio-segundo-vergara-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder a-vergara-club-sportivo-independiente-rivadavia-1967."
   },
   {
     "id": "abel-alberto-pacheco-san-lorenzo-mar-del-plata-1965-1967",
@@ -554,19 +674,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for central-cordoba-rosario 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
-  },
-  {
-    "id": "alberto-ferrero-1939",
-    "firstName": "Alberto",
-    "lastName": "Ferrero",
-    "born": "1939-03-25",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "alberto-francisco-catania-deportivo-espanol-buenos-aires-1967",
@@ -1292,19 +1399,6 @@
     "notes": "Generated filler for club-atletico-tucuman 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "alfio-coronel-1944",
-    "firstName": "Alfio",
-    "lastName": "Coronel",
-    "born": "1944-05-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "alfio-iglesias-1941",
     "firstName": "Alfio",
     "lastName": "Iglesias",
@@ -1480,19 +1574,6 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
     ],
     "notes": "President of the comision directiva of club-atletico-belgrano in 1967 as printed by https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano ('Alfredo Escuti', 1965 to 1967); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30). Source note: Interior Nacional entrant 1968+. Previous row printed \"Salvador Martínez (1924-1965)\" as is."
-  },
-  {
-    "id": "alfredo-ferreira-1942",
-    "firstName": "Alfredo",
-    "lastName": "Ferreira",
-    "born": "1942-10-26",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "alfredo-fischer-eichler-1944",
@@ -3479,7 +3560,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=67"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Antonio SUAREZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 67, 68; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-suarez-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Antonio SUAREZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 67, 68; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-suarez-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "antonio-ubaldo-rattin-boca-juniors-1967",
@@ -3814,6 +3895,18 @@
     "generated": true
   },
   {
+    "id": "arregui-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Arregui",
+    "born": "1947-06-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Arregui\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder arregui-instituto-atletico-central-cordoba-1967."
+  },
+  {
     "id": "arturo-moreno-1911",
     "firstName": "Arturo",
     "lastName": "Moreno",
@@ -4058,6 +4151,30 @@
     "notes": "Generated filler for club-atletico-acassuso 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "balverdi-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Balverdi",
+    "born": "1939-03-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Balverdi\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 26 v Estudiantes (Rio Cuarto) 0-5 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder balverdi-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "barrera-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Barrera",
+    "born": "1941-04-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Barrera\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder barrera-instituto-atletico-central-cordoba-1967."
+  },
+  {
     "id": "bartolome-fontana-1945",
     "firstName": "Bartolomé",
     "lastName": "Fontana",
@@ -4263,19 +4380,6 @@
     "notes": "RB3-ARG67SQR: printed \"Bernardo GOMEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club racing-cordoba-1965, printed pages 99, 100, 101, 102, 105, 107 ...; 11 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder bernardo-gomez-racing-cordoba-1965-1967."
   },
   {
-    "id": "bernardo-rizzo-1947",
-    "firstName": "Bernardo",
-    "lastName": "Rizzo",
-    "born": "1947-06-23",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "bernardo-rodriguez-1939",
     "firstName": "Bernardo",
     "lastName": "Rodríguez",
@@ -4302,6 +4406,18 @@
     "notes": "Generated filler for liniers-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
   },
   {
+    "id": "bruna-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Bruna",
+    "born": "1945-05-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Bruna\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 4 v Estudiantes (Rio Cuarto) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder bruna-estudiantes-san-luis-1967."
+  },
+  {
     "id": "bruno-lombardi-1947",
     "firstName": "Bruno",
     "lastName": "Lombardi",
@@ -4326,6 +4442,78 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for general-san-martin-avellaneda-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "c-lobera-instituto-atletico-central-cordoba-1967",
+    "firstName": "C.",
+    "lastName": "Lobera",
+    "born": "1941-05-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"C.Lobera\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 22 v Estudiantes (Rio Cuarto) 4-2 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder c-lobera-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "c-lumbia-estudiantes-san-luis-1967",
+    "firstName": "C.",
+    "lastName": "Lumbia",
+    "born": "1939-05-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"C.Lumbia\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder c-lumbia-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "c-ojeda-club-atletico-san-martin-mendoza-1967",
+    "firstName": "C.",
+    "lastName": "Ojeda",
+    "born": "1942-04-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"C.Ojeda\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v Instituto 0-5 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder c-ojeda-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "c-villarroel-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "C.",
+    "lastName": "Villarroel",
+    "born": "1940-08-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"C.Villarroel\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as carlos-ramon-villarroel-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder c-villarroel-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "calderon-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Calderon",
+    "born": "1942-07-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Calderon\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 4 v Estudiantes (Rio Cuarto) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder calderon-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "capellino-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Capellino",
+    "born": "1944-09-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Capellino\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder capellino-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "carlos-a-taboada-club-atletico-central-cordoba-santiago-del-estero-1967",
@@ -4911,19 +5099,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for central-argentino-san-martin-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "carlos-gallo-1946",
-    "firstName": "Carlos",
-    "lastName": "Gallo",
-    "born": "1946-01-18",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "carlos-gimenez-1940",
@@ -5834,6 +6009,30 @@
     "notes": "RB3-ARG67SQR: printed \"Conrado RABBITO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chacarita-juniors, printed pages 5, 7, 9, 11, 13, 15 ...; 25 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder conrado-rabbito-chacarita-juniors-1967."
   },
   {
+    "id": "cortez-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Cortez",
+    "born": "1946-01-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Cortez\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 22 v AC San Martin (Mendoza) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder cortez-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "d-duarte-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "D.",
+    "lastName": "Duarte",
+    "born": "1942-10-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"D.Duarte\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder d-duarte-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
     "id": "daniel-alberto-carnevali-rosario-central-1967",
     "firstName": "Daniel Alberto",
     "lastName": "Carnevali",
@@ -5959,19 +6158,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for andes-talleres-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "daniel-palacios-1943",
-    "firstName": "Daniel",
-    "lastName": "Palacios",
-    "born": "1943-04-22",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "daniel-pazos-1945",
@@ -6319,6 +6505,18 @@
     ],
     "notes": "Generated president of the comision directiva of ituzaingo-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "dilewsky-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Dilewsky",
+    "born": "1941-12-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Dilewsky\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 26 v Estudiantes (Rio Cuarto) 0-5 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder dilewsky-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "dionisio-escobar-1939",
@@ -7210,7 +7408,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=56"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Eduardo MARYLLACK\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 56, 57, 58, 61, 63, 64 ...; 12 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder eduardo-maryllack-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Eduardo MARYLLACK\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 56, 57, 58, 61, 63, 64 ...; 12 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder eduardo-maryllack-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "eduardo-miguel-diaz-figueras-1942",
@@ -7506,19 +7704,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for sacachispas-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
-  },
-  {
-    "id": "elias-pachame-1947",
-    "firstName": "Elías",
-    "lastName": "Pachamé",
-    "born": "1947-01-25",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "elias-tarabini-1943",
@@ -7899,7 +8084,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Enrique Juan REGGI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 14 start; 1 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder enrique-juan-reggi-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Enrique Juan REGGI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 14 start; 1 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder enrique-juan-reggi-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "enrique-minella-1908",
@@ -8391,19 +8576,6 @@
     "notes": "RB3-ARG67SQR: printed \"Ernesto DIAZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club sportivo-guzman-1965, printed pages 101; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder ernesto-diaz-sportivo-guzman-1965-1967."
   },
   {
-    "id": "ernesto-fernandez-1940",
-    "firstName": "Ernesto",
-    "lastName": "Fernández",
-    "born": "1940-04-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "ernesto-freschi-1917",
     "firstName": "Ernesto",
     "lastName": "Freschi",
@@ -8620,6 +8792,18 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for general-lamadrid-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "f-bruno-estudiantes-san-luis-1967",
+    "firstName": "F.",
+    "lastName": "Bruno",
+    "born": "1947-12-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"F.Bruno\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder f-bruno-estudiantes-san-luis-1967."
   },
   {
     "id": "fabian-arambulo-1941",
@@ -9029,6 +9213,18 @@
     ],
     "notes": "Generated director tecnico of club-atletico-general-paz-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "fontanini-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Fontanini",
+    "born": "1946-02-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Fontanini\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder fontanini-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "francisco-allo-san-lorenzo-mar-del-plata-1965-1967",
@@ -9582,6 +9778,18 @@
     "notes": "RB3-ARG67SQR: printed \"Galdino Merardo LURASCHI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club banfield-athletic-club, printed pages 15, 29, 31, 33, 35, 37 ...; 17 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder galdino-merardo-luraschi-banfield-athletic-club-1967."
   },
   {
+    "id": "gardel-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Gardel",
+    "born": "1941-04-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Gardel\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 4 v Estudiantes (Rio Cuarto) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder gardel-estudiantes-san-luis-1967."
+  },
+  {
     "id": "genaro-confesor-1945",
     "firstName": "Genaro",
     "lastName": "Confesor",
@@ -9813,6 +10021,42 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
+  },
+  {
+    "id": "gutierrez-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Gutierrez",
+    "born": "1945-12-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Gutierrez\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder gutierrez-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "h-dileski-instituto-atletico-central-cordoba-1967",
+    "firstName": "H.",
+    "lastName": "Dileski",
+    "born": "1945-05-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"H.Dileski\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Mar 4 v AC San Martin (Mendoza) 0-3 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder h-dileski-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "h-lopez-instituto-atletico-central-cordoba-1967",
+    "firstName": "H.",
+    "lastName": "Lopez",
+    "born": "1941-10-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"H.Lopez\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 22 v Estudiantes (Rio Cuarto) 4-2 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder h-lopez-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "hector-aguirre-1942",
@@ -12199,19 +12443,6 @@
     "notes": "Generated filler for club-atletico-tucuman 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "ismael-roldan-1943",
-    "firstName": "Ismael",
-    "lastName": "Roldán",
-    "born": "1943-12-05",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "ismael-ruiz-1943",
     "firstName": "Ismael",
     "lastName": "Ruiz",
@@ -12225,6 +12456,42 @@
     "notes": "Generated filler for la-paternal-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
   },
   {
+    "id": "j-a-cabral-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "J.A.",
+    "lastName": "Cabral",
+    "born": "1941-12-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.A.Cabral\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as jose-antonio-cabral-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-a-cabral-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "j-c-maidana-club-atletico-san-martin-mendoza-1967",
+    "firstName": "J.C.",
+    "lastName": "Maidana",
+    "born": "1941-02-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.C.Maidana\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 18 v Estudiantes (Rio Cuarto) 3-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-c-maidana-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "j-c-menichetti-club-atletico-san-martin-mendoza-1967",
+    "firstName": "J.C.",
+    "lastName": "Menichetti",
+    "born": "1939-08-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.C.Menichetti\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 23 1967 v Indep. Rivadavia (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-c-menichetti-club-atletico-san-martin-mendoza-1967."
+  },
+  {
     "id": "j-c-molina-sportivo-guzman-1965-1967",
     "firstName": "J.C.",
     "lastName": "Molina",
@@ -12235,6 +12502,102 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=103"
     ],
     "notes": "RB3-ARG67SQR: printed \"J.C. MOLINA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club sportivo-guzman-1965, printed pages 103; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-c-molina-sportivo-guzman-1965-1967."
+  },
+  {
+    "id": "j-crovella-instituto-atletico-central-cordoba-1967",
+    "firstName": "J.",
+    "lastName": "Crovella",
+    "born": "1946-04-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Crovella\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-crovella-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "j-fernandez-estudiantes-san-luis-1967",
+    "firstName": "J.",
+    "lastName": "Fernandez",
+    "born": "1943-02-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Fernandez\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-fernandez-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "j-maldonado-instituto-atletico-central-cordoba-1967",
+    "firstName": "J.",
+    "lastName": "Maldonado",
+    "born": "1939-12-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Maldonado\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 26 v Estudiantes (Rio Cuarto) 0-5 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-maldonado-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "j-mormina-estudiantes-san-luis-1967",
+    "firstName": "J.",
+    "lastName": "Mormina",
+    "born": "1942-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Mormina\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-mormina-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "j-pereyra-instituto-atletico-central-cordoba-1967",
+    "firstName": "J.",
+    "lastName": "Pereyra",
+    "born": "1944-10-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Pereyra\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 22 v Estudiantes (Rio Cuarto) 4-2 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-pereyra-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "j-rocca-instituto-atletico-central-cordoba-1967",
+    "firstName": "J.",
+    "lastName": "Rocca",
+    "born": "1941-02-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Rocca\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Mar 4 v AC San Martin (Mendoza) 0-3 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-rocca-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "j-s-filizzola-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "J.S.",
+    "lastName": "Filizzola",
+    "born": "1946-08-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.S.Filizzola\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as juan-silverio-filizzola-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-s-filizzola-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "j-zapata-instituto-atletico-central-cordoba-1967",
+    "firstName": "J.",
+    "lastName": "Zapata",
+    "born": "1939-06-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"J.Zapata\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder j-zapata-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "jacinto-bustos-1941",
@@ -12614,19 +12977,6 @@
     "notes": "Generated filler for pirana-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
   },
   {
-    "id": "jorge-cardozo-1947",
-    "firstName": "Jorge",
-    "lastName": "Cardozo",
-    "born": "1947-07-12",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "jorge-carlos-masalis-banfield-athletic-club-1967",
     "firstName": "Jorge Carlos",
     "lastName": "Masalis",
@@ -12990,19 +13340,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-tristan-suarez 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
-  },
-  {
-    "id": "jorge-moraes-1942",
-    "firstName": "Jorge",
-    "lastName": "Moraes",
-    "born": "1942-04-19",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "jorge-omar-dominguez-1943",
@@ -14858,19 +15195,6 @@
     "notes": "RB3-ARG67SQR: printed \"José YUDICA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club quilmes-cricket-club, printed pages 4, 6, 8, 35, 36, 38 ...; 21 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-yudica-quilmes-cricket-club-1967."
   },
   {
-    "id": "jose-zarate-1947",
-    "firstName": "José",
-    "lastName": "Zárate",
-    "born": "1947-03-28",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "juan-adolfo-bazerque-club-atletico-olimpo-1967",
     "firstName": "Juan Adolfo",
     "lastName": "Bazerque",
@@ -16001,7 +16325,7 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Juan Humberto PERALTA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 57, 58, 60, 61, 63, 64; 1 substitute; 1 start; 4 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Juan Peralta\" in other line-ups of the club (one man, juan-peralta-club-atletico-san-martin-mendoza-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-humberto-peralta-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Juan Humberto PERALTA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 57, 58, 60, 61, 63, 64; 1 substitute; 1 start; 4 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Juan Peralta\" in other line-ups of the club (one man, juan-peralta-club-atletico-san-martin-mendoza-1967 is merged into this record). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-humberto-peralta-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "juan-jose-bagnera-deportivo-espanol-buenos-aires-1967",
@@ -17236,6 +17560,18 @@
     "notes": "RB3-ARG67SQR: printed \"Justo Ramón Zayas\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 4, 38, 40; 3 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder justo-ramon-zayas-club-atletico-huracan-1967."
   },
   {
+    "id": "l-cortez-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "L.",
+    "lastName": "Cortez",
+    "born": "1946-10-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"L.Cortez\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as luis-armando-cortez-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder l-cortez-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
     "id": "laureano-alberti-1914",
     "firstName": "Laureano",
     "lastName": "Alberti",
@@ -17559,6 +17895,18 @@
     "notes": "Generated filler for club-atletico-defensores-unidos 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "lopez-club-atletico-san-martin-mendoza-1967",
+    "firstName": "",
+    "lastName": "Lopez",
+    "born": "1939-11-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Lopez\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v Instituto 0-5 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder lopez-club-atletico-san-martin-mendoza-1967."
+  },
+  {
     "id": "lorenzo-soler-1944",
     "firstName": "Lorenzo",
     "lastName": "Soler",
@@ -17821,7 +18169,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Luis Angel VIZZO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 64; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luis-angel-vizzo-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Luis Angel VIZZO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 64; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luis-angel-vizzo-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "luis-antonio-felicetti-club-almagro-1967",
@@ -18140,7 +18488,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Luis Gabriel MARQUEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 57, 60, 61, 63, 65; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luis-gabriel-marquez-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Luis Gabriel MARQUEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 57, 60, 61, 63, 65; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luis-gabriel-marquez-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "luis-galeano-1947",
@@ -18812,6 +19160,42 @@
     "notes": "RB3-ARG67SQR: printed \"Luque\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club rosario-central, printed pages 7; 1 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder luque-rosario-central-1967."
   },
   {
+    "id": "m-pereyra-estudiantes-san-luis-1967",
+    "firstName": "M.",
+    "lastName": "Pereyra",
+    "born": "1940-06-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"M.Pereyra\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder m-pereyra-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "m-suarez-estudiantes-san-luis-1967",
+    "firstName": "M.",
+    "lastName": "Suarez",
+    "born": "1939-01-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"M.Suarez\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder m-suarez-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "manavella-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Manavella",
+    "born": "1940-02-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Manavella\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 22 v AC San Martin (Mendoza) 1-1 (substitute)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder manavella-estudiantes-san-luis-1967."
+  },
+  {
     "id": "manuel-a-felices-1917",
     "firstName": "Manuel A.",
     "lastName": "Felices",
@@ -19280,7 +19664,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=56"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Mario Carmelo HERRERA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 56, 57, 58, 60, 61, 63 ...; 13 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder mario-carmelo-herrera-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Mario Carmelo HERRERA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 56, 57, 58, 60, 61, 63 ...; 13 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder mario-carmelo-herrera-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "mario-colombo-1941",
@@ -20077,7 +20461,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Miguel Angel GUZMAN\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder miguel-angel-guzman-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Miguel Angel GUZMAN\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder miguel-angel-guzman-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "miguel-angel-lamas-1947",
@@ -20776,19 +21160,6 @@
     "notes": "Generated filler for comunicaciones-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
   },
   {
-    "id": "miguel-rizzo-1947",
-    "firstName": "Miguel",
-    "lastName": "Rizzo",
-    "born": "1947-09-06",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "miguel-rogel-1946",
     "firstName": "Miguel",
     "lastName": "Rogel",
@@ -20983,19 +21354,6 @@
     "notes": "Generated filler for macabi-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "modesto-muller-1943",
-    "firstName": "Modesto",
-    "lastName": "Müller",
-    "born": "1943-07-24",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "modesto-obdulio-del-rosario-benitez-san-lorenzo-mar-del-plata-1965-1967",
     "firstName": "Modesto Obdulio del Rosario",
     "lastName": "Benitez",
@@ -21062,6 +21420,42 @@
     "notes": "Generated filler for club-sportivo-desamparados 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "montero-club-atletico-san-martin-mendoza-1967",
+    "firstName": "",
+    "lastName": "Montero",
+    "born": "1940-05-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Montero\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v Instituto 0-5 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder montero-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "moyano-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Moyano",
+    "born": "1939-06-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Moyano\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder moyano-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "munoz-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Munoz",
+    "born": "1944-06-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Munoz\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder munoz-estudiantes-san-luis-1967."
+  },
+  {
     "id": "n-alcaraz-chaco-for-ever-1967",
     "firstName": "N.",
     "lastName": "Alcaraz",
@@ -21072,6 +21466,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
     ],
     "notes": "RB3-ARG67SQR: printed \"N. Alcaraz\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chaco-for-ever, printed pages 57, 58, 61, 63, 64, 67; 6 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder n-alcaraz-chaco-for-ever-1967."
+  },
+  {
+    "id": "n-yacomo-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "N.",
+    "lastName": "Yacomo",
+    "born": "1943-07-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"N.Yacomo\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as norberto-hermes-yacomo-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder n-yacomo-club-sportivo-independiente-rivadavia-1967."
   },
   {
     "id": "narciso-castillo-1947",
@@ -22451,6 +22857,42 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for flandria-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
+  },
+  {
+    "id": "o-alvarez-instituto-atletico-central-cordoba-1967",
+    "firstName": "O.",
+    "lastName": "Alvarez",
+    "born": "1945-03-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"O.Alvarez\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder o-alvarez-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "o-dalla-benetta-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "O.",
+    "lastName": "Dalla Benetta",
+    "born": "1940-09-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"O.Dalla Benetta\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 23 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder o-dalla-benetta-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "o-moreno-instituto-atletico-central-cordoba-1967",
+    "firstName": "O.",
+    "lastName": "Moreno",
+    "born": "1947-10-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"O.Moreno\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder o-moreno-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "odilio-antonio-reynoso-club-atletico-lanus-1967",
@@ -23838,19 +24280,6 @@
     "notes": "Generated filler for club-atletico-temperley 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
   },
   {
-    "id": "osvaldo-bouzas-1942",
-    "firstName": "Osvaldo",
-    "lastName": "Bouzas",
-    "born": "1942-10-07",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "osvaldo-cardenas-1942",
     "firstName": "Osvaldo",
     "lastName": "Cárdenas",
@@ -24015,7 +24444,7 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=69"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Osvaldo José LAMELZA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 58, 64, 67, 68, 70 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Osvaldo Lamelza\" in other line-ups of the club (one man, osvaldo-lamelza-club-atletico-san-martin-mendoza-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-jose-lamelza-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Osvaldo José LAMELZA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 58, 64, 67, 68, 70 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Osvaldo Lamelza\" in other line-ups of the club (one man, osvaldo-lamelza-club-atletico-san-martin-mendoza-1967 is merged into this record). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-jose-lamelza-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "osvaldo-jose-loverde-club-atletico-olimpo-1967",
@@ -24119,7 +24548,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Osvaldo Marcelo SOSA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 13 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-marcelo-sosa-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Osvaldo Marcelo SOSA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 13 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-marcelo-sosa-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "osvaldo-mario-perez-ferro-carril-oeste-1967",
@@ -24481,19 +24910,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-deportivo-maipu 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "pascual-vazquez-1942",
-    "firstName": "Pascual",
-    "lastName": "Vázquez",
-    "born": "1942-05-17",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967",
@@ -24996,6 +25412,42 @@
     "notes": "RB3-ARG67SQR: printed \"Pedro Ventura VERON\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club newells-old-boys, printed pages 90; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pedro-ventura-veron-newells-old-boys-1967."
   },
   {
+    "id": "pereira-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Pereira",
+    "born": "1947-04-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Pereira\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 20 v Desamparados/Huracan (SJ) 6-0 (annulled) (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pereira-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "picco-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Picco",
+    "born": "1942-02-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Picco\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 4 v Estudiantes (Rio Cuarto) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder picco-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "pintos-estudiantes-san-luis-1967",
+    "firstName": "",
+    "lastName": "Pintos",
+    "born": "1944-09-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Pintos\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 20 v Desamparados/Huracan (SJ) 6-0 (annulled) (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pintos-estudiantes-san-luis-1967."
+  },
+  {
     "id": "porfirio-caceres-chaco-for-ever-1967",
     "firstName": "Porfirio",
     "lastName": "Caceres",
@@ -25086,6 +25538,18 @@
     "notes": "Generated filler for fenix-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
   },
   {
+    "id": "r-alvarez-instituto-atletico-central-cordoba-1967",
+    "firstName": "R.",
+    "lastName": "Alvarez",
+    "born": "1945-01-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Alvarez\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-alvarez-instituto-atletico-central-cordoba-1967."
+  },
+  {
     "id": "r-ferrari-chaco-for-ever-1967",
     "firstName": "R.",
     "lastName": "Ferrari",
@@ -25098,6 +25562,18 @@
     "notes": "RB3-ARG67SQR: printed \"R. Ferrari\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chaco-for-ever, printed pages 55, 56, 60, 65, 66, 68 ...; 8 bench GK (A.S.); 1 substitute. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-ferrari-chaco-for-ever-1967."
   },
   {
+    "id": "r-funes-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "R.",
+    "lastName": "Funes",
+    "born": "1945-03-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Funes\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as ricardo-funes-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-funes-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
     "id": "r-h-guzman-sportivo-guzman-1965-1967",
     "firstName": "R.H.",
     "lastName": "Guzmán",
@@ -25108,6 +25584,126 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99"
     ],
     "notes": "RB3-ARG67SQR: printed \"R.H. Guzmán\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club sportivo-guzman-1965, printed pages 99, 100, 101, 102, 103, 104 ...; 13 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-h-guzman-sportivo-guzman-1965-1967."
+  },
+  {
+    "id": "r-jardel-estudiantes-san-luis-1967",
+    "firstName": "R.",
+    "lastName": "Jardel",
+    "born": "1945-12-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Jardel\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-jardel-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "r-lopez-club-sportivo-independiente-rivadavia-1967",
+    "firstName": "R.",
+    "lastName": "Lopez",
+    "born": "1942-03-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Lopez\" in a 1967 RSSSF line-up of club-sportivo-independiente-rivadavia, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v AC San Martin (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. Possibly the same man as roberto-eulogio-lopez-club-sportivo-independiente-rivadavia-1968 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-lopez-club-sportivo-independiente-rivadavia-1967."
+  },
+  {
+    "id": "r-lopez-instituto-atletico-central-cordoba-1967",
+    "firstName": "R.",
+    "lastName": "Lopez",
+    "born": "1946-05-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Lopez\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 26 v Estudiantes (Rio Cuarto) 0-5 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-lopez-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "r-lucero-estudiantes-san-luis-1967",
+    "firstName": "R.",
+    "lastName": "Lucero",
+    "born": "1943-11-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Lucero\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-lucero-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "r-marcucci-club-atletico-san-martin-mendoza-1967",
+    "firstName": "R.",
+    "lastName": "Marcucci",
+    "born": "1942-07-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Marcucci\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 27 v Desamparados/Huracan (SJ) 8-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-marcucci-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "r-olmedo-instituto-atletico-central-cordoba-1967",
+    "firstName": "R.",
+    "lastName": "Olmedo",
+    "born": "1940-03-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Olmedo\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-olmedo-instituto-atletico-central-cordoba-1967."
+  },
+  {
+    "id": "r-perez-suarez-club-atletico-san-martin-mendoza-1967",
+    "firstName": "R.",
+    "lastName": "Perez Suarez",
+    "born": "1939-05-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Perez Suarez\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Mendoza 1967 championship playoff Nov 18 1967 v Indep. Rivadavia (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-perez-suarez-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "r-piccolo-club-atletico-san-martin-mendoza-1967",
+    "firstName": "R.",
+    "lastName": "Piccolo",
+    "born": "1941-07-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Piccolo\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 8 v Estudiantes (Rio Cuarto) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-piccolo-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "r-sosa-estudiantes-san-luis-1967",
+    "firstName": "R.",
+    "lastName": "Sosa",
+    "born": "1941-06-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Sosa\" in a 1967 RSSSF line-up of estudiantes-san-luis, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v AC San Martin (Mendoza) 1-9 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-sosa-estudiantes-san-luis-1967."
+  },
+  {
+    "id": "r-troiano-club-atletico-san-martin-mendoza-1967",
+    "firstName": "R.",
+    "lastName": "Troiano",
+    "born": "1939-07-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"R.Troiano\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Jan 27 v Desamparados/Huracan (SJ) 8-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder r-troiano-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "rady-lezcano-club-atletico-olimpo-1967",
@@ -27035,7 +27631,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Roberto Antonio MOLINA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-antonio-molina-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Roberto Antonio MOLINA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-antonio-molina-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "roberto-arean-1941",
@@ -27546,7 +28142,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Roberto José LORCA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 60, 64, 65, 66, 67, 68 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-jose-lorca-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Roberto José LORCA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 60, 64, 65, 66, 67, 68 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-jose-lorca-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "roberto-jose-santiago-quilmes-cricket-club-1967",
@@ -28047,19 +28643,6 @@
     "notes": "RB3-ARG-COACH: director tecnico of argentinos-juniors, printed \"DT: Roberto Resquín\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-resquin-argentinos-juniors-coach."
   },
   {
-    "id": "roberto-ribaudo-1943",
-    "firstName": "Roberto",
-    "lastName": "Ribaudo",
-    "born": "1943-12-15",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "roberto-rodolfo-aguirre-newells-old-boys-1967",
     "firstName": "Roberto Rodolfo",
     "lastName": "Aguirre",
@@ -28273,7 +28856,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Roberto TROYANO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-troyano-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Roberto TROYANO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-troyano-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "roberto-vazquez-1942",
@@ -28365,6 +28948,18 @@
     ],
     "notes": "Generated president of the comision directiva of central-argentino-san-martin-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "roca-instituto-atletico-central-cordoba-1967",
+    "firstName": "",
+    "lastName": "Roca",
+    "born": "1945-12-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"Roca\" in a 1967 RSSSF line-up of instituto-atletico-central-cordoba, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 10 v AC San Martin (Mendoza) 5-0 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roca-instituto-atletico-central-cordoba-1967."
   },
   {
     "id": "rodolfo-anibal-viegas-deportivo-espanol-buenos-aires-1967",
@@ -29131,19 +29726,6 @@
     "notes": "Generated filler for nueva-chicago 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
   },
   {
-    "id": "roque-antonio-willington-1946",
-    "firstName": "Roque Antonio",
-    "lastName": "Willington",
-    "born": "1946-12-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "roque-buttice-1941",
     "firstName": "Roque",
     "lastName": "Buttice",
@@ -29384,7 +29966,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Rubén Angel AMBROGGI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 58, 64, 68, 69 ...; 8 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder ruben-angel-ambroggi-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Rubén Angel AMBROGGI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 58, 64, 68, 69 ...; 8 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder ruben-angel-ambroggi-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "ruben-arambulo-1942",
@@ -29970,7 +30552,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Rubén Oscar ALTOLAGUIRRE\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 64, 66, 67, 68, 69 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder ruben-oscar-altolaguirre-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Rubén Oscar ALTOLAGUIRRE\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 64, 66, 67, 68, 69 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder ruben-oscar-altolaguirre-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "ruben-osvaldo-carretto-argentinos-juniors-1967",
@@ -30191,6 +30773,18 @@
     "notes": "Generated filler for sportivo-barracas 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "s-spadano-club-atletico-san-martin-mendoza-1967",
+    "firstName": "S.",
+    "lastName": "Spadano",
+    "born": "1939-03-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"S.Spadano\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 8 v Estudiantes (Rio Cuarto) 1-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder s-spadano-club-atletico-san-martin-mendoza-1967."
+  },
+  {
     "id": "sabino-fogel-1912",
     "firstName": "Sabino",
     "lastName": "Fógel",
@@ -30263,7 +30857,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Salvador NOGUERA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 64, 66, 67 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder salvador-noguera-club-atletico-san-martin-mendoza-1967."
+    "notes": "RB3-ARG67SQR: printed \"Salvador NOGUERA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 64, 66, 67 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder salvador-noguera-club-atletico-san-martin-mendoza-1967."
   },
   {
     "id": "salvador-palma-1943",
@@ -30914,19 +31508,6 @@
     "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
   },
   {
-    "id": "silvio-escobar-1942",
-    "firstName": "Silvio",
-    "lastName": "Escobar",
-    "born": "1942-11-18",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
     "id": "silvio-ferrero-1947",
     "firstName": "Silvio",
     "lastName": "Ferrero",
@@ -31350,6 +31931,18 @@
     "notes": "Generated filler for talleres-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "v-legrotaglie-club-atletico-san-martin-mendoza-1967",
+    "firstName": "V.",
+    "lastName": "Legrotaglie",
+    "born": "1939-10-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tablesa/amistad67.html"
+    ],
+    "notes": "ARG67-INT: printed \"V.Legrotaglie\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v Estudiantes (San Luis) 9-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder v-legrotaglie-club-atletico-san-martin-mendoza-1967."
+  },
+  {
     "id": "valentin-mura-1942",
     "firstName": "Valentín",
     "lastName": "Mura",
@@ -31476,19 +32069,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for argentinos-del-norte-salta-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "vicente-duarte-1945",
-    "firstName": "Vicente",
-    "lastName": "Duarte",
-    "born": "1945-03-13",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated filler for instituto-atletico-central-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
     "id": "vicente-libonatti-1905",
@@ -32332,162 +32912,6 @@
     "firstName": "Luis",
     "lastName": "Fernández",
     "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "nestor-valentino-1940",
-    "firstName": "Néstor",
-    "lastName": "Valentino",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "agustin-sandoval-1942",
-    "firstName": "Agustín",
-    "lastName": "Sandoval",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "nestor-dalmao-1940",
-    "firstName": "Néstor",
-    "lastName": "Dalmao",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "enrique-daniel-collazo-1935",
-    "firstName": "Enrique Daniel",
-    "lastName": "Collazo",
-    "born": "1935",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "antonio-etchegaray-1939",
-    "firstName": "Antonio",
-    "lastName": "Etchegaray",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jose-sesana-1940",
-    "firstName": "José",
-    "lastName": "Sesana",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "narciso-duarte-1942",
-    "firstName": "Narciso",
-    "lastName": "Duarte",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "alberto-nielsen-1949",
-    "firstName": "Alberto",
-    "lastName": "Nielsen",
-    "born": "1949",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ruben-colombo-1948",
-    "firstName": "Rubén",
-    "lastName": "Colombo",
-    "born": "1948",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "benicio-quiroga-1948",
-    "firstName": "Benicio",
-    "lastName": "Quiroga",
-    "born": "1948",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "roberto-juarez-1942",
-    "firstName": "Roberto",
-    "lastName": "Juárez",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "nestor-ramirez-1940",
-    "firstName": "Néstor",
-    "lastName": "Ramírez",
-    "born": "1940",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -39775,266 +40199,6 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Policial"
     ],
     "notes": "Generated man for atletico-policial-catamarca 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jorge-santamaria-1947",
-    "firstName": "Jorge",
-    "lastName": "Santamaría",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "angel-sabella-1947",
-    "firstName": "Ángel",
-    "lastName": "Sabella",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "antonio-moraes-1945",
-    "firstName": "Antonio",
-    "lastName": "Moraes",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "norberto-rabbito-1939",
-    "firstName": "Norberto",
-    "lastName": "Rabbito",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "miguel-pastorini-1944",
-    "firstName": "Miguel",
-    "lastName": "Pastorini",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "armando-garcia-1948",
-    "firstName": "Armando",
-    "lastName": "García",
-    "born": "1948",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "luis-ortiz-1944",
-    "firstName": "Luis",
-    "lastName": "Ortiz",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "norberto-errea-1939",
-    "firstName": "Norberto",
-    "lastName": "Errea",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "roberto-arean-1946",
-    "firstName": "Roberto",
-    "lastName": "Areán",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "benicio-russo-1943",
-    "firstName": "Benicio",
-    "lastName": "Russo",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "rodolfo-anselmo-navarro-paviato-1942",
-    "firstName": "Rodolfo Anselmo",
-    "lastName": "Navarro Paviato",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "rodolfo-mariotti-1939",
-    "firstName": "Rodolfo",
-    "lastName": "Mariotti",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "francisco-puntorero-1943",
-    "firstName": "Francisco",
-    "lastName": "Puntorero",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "pedro-pablo-llanos-1946",
-    "firstName": "Pedro Pablo",
-    "lastName": "Llanos",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "rolando-reynoso-1941",
-    "firstName": "Rolando",
-    "lastName": "Reynoso",
-    "born": "1941",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "miguel-carranza-1949",
-    "firstName": "Miguel",
-    "lastName": "Carranza",
-    "born": "1949",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "alberto-bedogni-1949",
-    "firstName": "Alberto",
-    "lastName": "Bedogni",
-    "born": "1949",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "juan-bulla-1940",
-    "firstName": "Juan",
-    "lastName": "Bulla",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "oscar-toledo-1935",
-    "firstName": "Oscar",
-    "lastName": "Toledo",
-    "born": "1935",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "angel-bedogni-1940",
-    "firstName": "Ángel",
-    "lastName": "Bedogni",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes"
-    ],
-    "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "cayetano-roma-1942",
