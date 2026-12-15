@@ -27,7 +27,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | WK-01b | Handed from WS 14 Dec (week end): the 1965 week number by letter kind: add Talleres 1967 and a per-kind column to the probe; run on the Jenkins long tier; result into STATUS. | B3 next |
 | AI-TAC66-ID-RUN | Handed from WS 14 Dec: run the full identity dump on TOSHIBA: `./mvnw -B -pl futtoboru-core -Dtest=AiIdentityReviewDumpTest -Dsurefire.failIfNoSpecifiedTests=false -Daitac.matches=300 test`; watch Leicester (4-3-3 identity, picked 4-2-4 3/3 at n=60) and Arsenal (W-M dropped 8/22): if a club never plays its book, look at RESHAPE_MARGIN 6%. Data note: modern_identities.json dates Leeds/Spurs/Everton 4-4-2 from 1965-07 but eras.json opens 4-4-2 in England from 1966. | B3 next |
 | VIEW-SEEN-GL | Handed from WS 14 Dec: the two viewer faults only a GL frame can show (stud-mark lines in the second half; ground drawn for the recorded crowd, 8 Dec #1/#3): render ViewerShotRegressionTest scenes on a GL-capable executor or one real-match look. Draw-model sheet: futtoboru-private/match-view/view-seen-2026-12-14/. | B3 next |
-| RB3-ENG66-75-GOALS | Research (D91, from WS CAL-INSTANT-ARG 14 Dec): sourced Football League goals a game, home/draw/away shares for 1966-67 to 1974-75 (First Division at least), so the England 1966-70 and 1971-75 scoring bands and dated era/scoring.json rows stop being placeholders (instant engine reads ~3.2 against unsourced 2.6-3.1 / 2.35-2.85). | B3 next |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
@@ -166,6 +165,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | BRIT-16d (FUT-06/D107 research, fourth pass: the last 14 1965-66 Div 2 / Scottish Div 1 clubs under 16 + Aberdeen births) | BOOK3PRO | `b3/BRIT-16d` | 2026-12-14 |
 | POS-65-APPLY (D107: sourced positions from POS-65 (Argentina 1967) and POS-65B (England 1965-66) over pack placeholders) | BOOK3PRO | `b3/POS-65-APPLY` | 2026-12-15 |
+| OPP-PUBLIC (D31 parity: the players opposition card shows only public or watched absences, as the AI does since AI-DOUBT-B) | BOOK3PRO | `b3/OPP-PUBLIC` | 2026-12-15 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
