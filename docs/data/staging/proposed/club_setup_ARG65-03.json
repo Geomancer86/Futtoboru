@@ -101,7 +101,7 @@
       "confidence": "three-pages-agree"
     },
     "ground": "boca-juniors-ground",
-    "capacity": 61500,
+    "capacity": 60000,
     "floodlights": true,
     "balance": 11646000,
     "wageBill": 33967000,
@@ -330,7 +330,7 @@
       "confidence": "single-source"
     },
     "ground": "estudiantes-la-plata-ground",
-    "capacity": 61500,
+    "capacity": 28000,
     "floodlights": true,
     "balance": 13011000,
     "wageBill": 37947000,

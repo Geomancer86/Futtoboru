@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -17,6 +18,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * GP-15: a Boca 1965 career's letters read in Argentine words ("key@argentina" overrides); the same key reads English
  * under an English club, and a key with no override falls back to its own text.
  */
+@Tag("slow")
 class Gp15CountryWordsTests extends BaseTest {
 
     @Test

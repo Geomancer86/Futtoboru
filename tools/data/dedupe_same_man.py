@@ -25,6 +25,9 @@ when all four hold, else a near-miss that is listed, never linked:
       the old record's Wikidata birth is legacy provenance only, never the evidence;
   (3) exactly ONE candidate record, and no second squad man matches that record;
   (4) a candidate that ALSO stands in a squad of a DIFFERENT club in a season overlapping the squad man's season is a near-miss.
+A pair that gamedata/core/people/same_man_links.json already joins (either direction; D108, the kept man stays and
+GameData.applySameMan aliases the other) is skipped: no drop is proposed, cross-season identity there is promote_same_man's. With a links file in force (the core pack has one), rule 2 never drops: its other pairs are only
+LISTED, as candidates for a links-file row (build_same_man_links.py / promote_same_man.py); packs without a links file keep the drop.
 The older record (the candidate) is kept, the squad man's id is aliased (the pack build writes it, the number kept). Rule 2 is APPLIED
 for season-1965 (Argentina, ARG-DEDUPE65) and for season-1965-66 (a 1965-66 man at an Argentine club too: ARG-DEDUPE65 rebuilds both packs); other seasons' pairs are only LISTED (`listed` in the report, "would link" on the command line).
 """
@@ -42,6 +45,7 @@ sys.path.insert(0, str(HERE))
 import staging as st  # noqa: E402
 
 STAGING = HERE.parent.parent / "docs" / "data" / "staging"
+CORE_LINKS = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "core" / "people" / "same_man_links.json"
 CORE_CLUBS = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "core" / "clubs.json"
 SEASONS = ("1965-66", "1965")
 TAG = "DEDUPE65"
@@ -182,8 +186,20 @@ def _overlap(a: str, b: str) -> bool:
     return a0 <= b1 and b0 <= a1
 
 
-def evaluate_cross(people: dict, squadmen: dict, mem: dict, article, skip=frozenset()) -> tuple:
-    """Rule 2 (DEDUPE-XSEASON). (links, near_misses) shaped like `evaluate`; `skip`: squad men rule 1 already linked."""
+def joined_pairs(path) -> set:
+    """Every unordered pair of ids that a same_man_links.json row joins (D108); empty when the file is missing."""
+    if not path or not Path(path).exists():
+        return set()
+    out = set()
+    for row in _read(Path(path)).get("links", []):
+        ids = row.get("people", [])
+        out |= {frozenset((a, b)) for i, a in enumerate(ids) for b in ids[i + 1:]}
+    return out
+
+
+def evaluate_cross(people: dict, squadmen: dict, mem: dict, article, skip=frozenset(), joined=frozenset()) -> tuple:
+    """Rule 2 (DEDUPE-XSEASON). (links, near_misses) shaped like `evaluate`; `skip`: squad men rule 1 already linked;
+    `joined`: pairs a same_man_links.json row already joins (D108: GameData.applySameMan aliases them, so no drop is proposed)."""
     by_key: dict = {}
     for p in people.values():
         if _FULL.match(str(p.get("born"))):
@@ -196,7 +212,7 @@ def evaluate_cross(people: dict, squadmen: dict, mem: dict, article, skip=frozen
             continue
         for o in by_key.get((fold(p["lastName"]), p["born"]), []):
             nm = name_match(p, o)
-            if o["id"] == m or nm is None:
+            if o["id"] == m or nm is None or frozenset((m, o["id"])) in joined:
                 continue
             stands = [(s, c) for (s, c) in mem.get(o["id"], ()) if not c.startswith("(")]
             if not stands:
@@ -261,7 +277,7 @@ def article_url(staging: Path, drop: dict):
     return None
 
 
-def apply(staging: Path = STAGING, write: bool = True) -> dict:
+def apply(staging: Path = STAGING, write: bool = True, links_file=None) -> dict:
     people_list = _read(staging / "people.json")
     people = {p["id"]: p for p in people_list}
     paths = {s: staging / "seasons" / s / "squads.json" for s in SEASONS if (staging / "seasons" / s / "squads.json").exists()}
@@ -275,13 +291,15 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     art_of = lambda p: article_url(staging, p)  # noqa: E731
     links, near = evaluate(people, squadmen, mem, _clubs(staging), art_of)
     links = [(k, d, nm, 1) for k, d, nm in links]
-    links2, near2 = evaluate_cross(people, squadmen, mem, art_of, skip={d for _k, d, _n, _r in links})
+    lf = links_file if links_file is not None else (CORE_LINKS if staging == STAGING else None)
+    has_links = bool(lf) and Path(lf).exists()
+    links2, near2 = evaluate_cross(people, squadmen, mem, art_of, skip={d for _k, d, _n, _r in links}, joined=joined_pairs(lf))
     pairs2 = {(k, d) for k, d, _n in links2}
     near = [n for n in near if (n[1], n[0]) not in pairs2]
     near += near2
 
     def apply_rule2(d: str) -> bool:
-        return squadmen[d][0] in RULE2_APPLY
+        return squadmen[d][0] in RULE2_APPLY and not has_links  # D108: with a links file, cross-season identity is a links row, never a drop
     listed = [(k, d, nm) for k, d, nm in links2 if not apply_rule2(d)]
     links += [(k, d, nm, 2) for k, d, nm in links2 if apply_rule2(d)]
     dpath = staging / "proposed" / "dedupe.json"
@@ -340,7 +358,7 @@ def main(argv=None) -> int:
     for keep, drop in rep["linked"]:
         print(f"  linked {drop} -> {keep}")
     for keep, drop, nm in rep["listed"]:
-        print(f"  would link (listed only, not applied) {drop} -> {keep} ({nm})")
+        print(f"  would link (listed only: a same_man_links row for promote_same_man, or a drop in a pack without links) {drop} -> {keep} ({nm})")
     for m, o, why, nm in rep["near"]:
         print(f"  near-miss {m} / {o} ({nm}): {why}")
     return 0

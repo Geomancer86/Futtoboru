@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.regex.Pattern;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * GP-15b: Committee/Transfers screen keys and the letters of months 2-6 of a Boca 1965 career read in Argentine words;
  * English clubs keep their own words and a key with no override falls back to its own text.
  */
+@Tag("slow")
 class Gp15bCountryWordsTests extends BaseTest {
 
     private static final Pattern ENGLISH_BOARD = Pattern.compile("(?i)\\b(committee|board|chairman)\\b");

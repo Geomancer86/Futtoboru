@@ -103,6 +103,11 @@ def replace(staging: Path = fill_squad.STAGING, hold: str = HOLD, write: bool = 
                    for p in held_people if p["id"] not in pairs]
     for h in held_rows:
         h["players"] = list(dict.fromkeys(pairs.get(m, m) for m in h["players"]))
+    # FIX-ARG-REDS: the researched births (ARG67-BIRTHS-APPLY) ride on top of the held men, so a second run compares like with like
+    import apply_arg67_births as births  # noqa: E402
+    if (staging / births.CSV).is_file():
+        ids = {p["id"] for p in held_people}
+        births.apply(held_people, [r for r in births.rows(staging) if r["person_id"] in ids])
     for p in held_people:
         old = by_id.get(p["id"])
         if old is None:

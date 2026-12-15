@@ -1,0 +1,9 @@
+club,season,field,value,unit,as_of,confidence,url,note
+liverpool,1964-65,agmReport,not found,GBP,1965-06,none,https://playupliverpool.com/tag/agm,site's AGM tag lists 1964 then 1968 (no 1965 or 1966 AGM post); balance-sheet tag page 1 shows none for 1963-67
+liverpool,1965-66,agmReport,not found,GBP,1966-06,none,https://playupliverpool.com/tag/agm,no 1966 AGM post on the site's tag list; Echo 1966 AGM not reachable by search either
+liverpool,1966-67,shareCapital,12000,GBP,1966-11-30,low,https://playupliverpool.com/1966/11/30/everton-own-40-of-liverpools-shares/,Daily Mail 30 Nov 1966 via search summary only (page not fetched): Everton holders own 40 pct of Liverpool's 12000 capital (4760 vs directors' 2341); context not a balance
+everton,1964-65,playersWages,76687,GBP,1965-07-06,sourced,https://bluecorrespondent.co.uk/1965-66/july1965.html,Liverpool Echo 6 Jul 1965 (already the game's anchor); neighbour club comparison only
+everton,1964-65,seasonTicketIncome,78572,GBP,1965-07-06,sourced,https://bluecorrespondent.co.uk/1965-66/july1965.html,same report; Liverpool 1963-64 season tickets were 63000 (RB3-BAL67)
+liverpool,1965-66,openingBalanceGame,75400,GBP,2026-12-15,low,docs/data/staging/proposed/club_setup_START65-06.json,game value: generated placeholder 0.25 x wage bill + 2 GBP a seat x Division 1 factor 1.0; no sourced cash figure exists
+liverpool,1965-66,wageBillGame,94700,GBP,2026-12-15,low,docs/data/staging/proposed/club_setup_START65-06.json,game value: 22 players x weekly band (leading 5040-20160 pence) x 52 x Division 1 wage factor 0.84 x jitter
+liverpool,1965-66,membersMoneyGame,97000,GBP,2026-12-15,low,docs/data/staging/proposed/club_setup_START65-06.json,game value: estimate wage bill x 1.02 (Everton 78572 / 76687 ratio)

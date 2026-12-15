@@ -176,3 +176,23 @@ def test_every_1965_edition_participant_has_a_row():
     ph = [c for c in d["clubs"] if c["method"] == "placeholder"]
     assert len(ph) == 13 and all(c["rating"] == floor and c["games"] == 0 for c in ph)
     assert floor < min(c["rating"] for c in d["clubs"] if c["league"] == "argentine-primera-d" and c["method"] == "table")
+
+
+def test_spread_scales_cap_lower_divisions_to_the_top_sd():
+    within = {"top": {"a": -50.0, "b": 50.0}, "low": {"c": -100.0, "d": 100.0}, "calm": {"e": -10.0, "f": 10.0}}
+    s = cs.spread_scales(within, "top")
+    assert s["top"] == 1.0 and abs(s["low"] - 0.5) < 1e-9 and s["calm"] == 1.0  # never scaled up
+
+
+def test_argentina_1965_strength_gap_and_cap_rule():
+    """CLUB-STR65-APPLY: A unchanged, no B/C/D club beats the A median, Colon and Quilmes sit about 17th-18th (1966 history)."""
+    d = cs.build_argentina("1965")
+    assert d["params"]["division_gaps"][0] == {"gap": 130.0, "kind": "placeholder", "moved_clubs": 2}
+    rows = sorted(d["clubs"], key=lambda r: -r["rating"])
+    a = sorted(r["rating"] for r in rows if r["league"] == "argentine-primera-division")
+    median = (a[8] + a[9]) / 2
+    assert all(r["rating"] < median for r in rows if r["league"] != "argentine-primera-division")
+    rank = {r["club"]: i for i, r in enumerate(rows, 1)}
+    assert rank["colon-santa-fe"] in (17, 18) and rank["quilmes-cricket-club"] in (17, 18)
+    by = {r["club"]: r["rating"] for r in rows}
+    assert by["boca-juniors"] == 1805.5 and by["club-atletico-lanus"] == 1657.2 and by["platense"] == 1707.9

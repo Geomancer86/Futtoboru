@@ -37,7 +37,7 @@ def test_shipped_file_is_the_promoted_staging_file():
     assert promote_same_man.main(["--check"]) == 0
     doc, errs = promote_same_man.build()
     assert errs == []
-    assert len(doc["links"]) == 38
+    assert len(doc["links"]) == 59
     irusta = next(l for l in doc["links"] if l["id"] == "same-man-agustin-enrique-irusta-1942")
     assert irusta["people"][0] == "agustin-enrique-irusta-1942"
     assert "agustin-enrique-irusta-san-lorenzo-de-almagro-1967" in irusta["people"]
