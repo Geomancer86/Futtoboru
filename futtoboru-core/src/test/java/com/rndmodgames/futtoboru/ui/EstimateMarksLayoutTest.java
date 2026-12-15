@@ -133,6 +133,28 @@ class EstimateMarksLayoutTest extends ScreenHarness {
         }
     }
 
+    /** SEEN-M1: the note the offer and counter-reply letters carry follows the economy's confidence and the switch */
+    @Test
+    void theGuaranteeNoteFollowsTheEconomyAndTheSwitch() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club visitor = game.getCurrentClub();
+        com.rndmodgames.futtoboru.data.Match match = new com.rndmodgames.futtoboru.data.Match();
+        match.setMatchDateTime(game.getGameDate().plusDays(14));
+        boolean estimated = com.rndmodgames.futtoboru.engine.finances.FinanceEstimates.friendlyGuarantee(game, visitor,
+                match.getMatchDateTime().toLocalDate());
+        String note = " " + com.rndmodgames.localization.LanguageModLoader.getValue("fixture_offer_guarantee_estimated");
+        boolean before = GameOptions.recordMarks();
+        try {
+            GameOptions.setRecordMarks(true);
+            assertEquals(estimated ? note : "",
+                    com.rndmodgames.futtoboru.engine.temporal.FixtureOffers.guaranteeNote(game, match, visitor));
+            GameOptions.setRecordMarks(false);
+            assertEquals("", com.rndmodgames.futtoboru.engine.temporal.FixtureOffers.guaranteeNote(game, match, visitor));
+        } finally {
+            GameOptions.setRecordMarks(before);
+        }
+    }
+
     @Test
     void theFinancesScreenMarksItsPlaceholderLinesOnlyWithTheSwitchOn() {
         NewGameFixture.newGame(application);

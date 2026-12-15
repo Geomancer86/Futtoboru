@@ -1080,7 +1080,8 @@ public class FriendlyArranger {
         String body = agreed ? LanguageModLoader.getValue("fixture_counter_agreed_body")
                 : LanguageModLoader.getValue("fixture_counter_refused_body");
         LetterTokens.set(message, fill(body, LetterTokens.club(from), date, ground, agreed
-                ? FixtureOffers.describe(match.getFriendlyTerms())
+                ? FixtureOffers.describe(match.getFriendlyTerms()) + FixtureOffers.guaranteeNote(game(), match, // SEEN-M1
+                        to.getId().equals(match.getHomeClubId()) ? from : to)
                 : LanguageModLoader.getValue(reasonKey != null ? reasonKey : Reason.TOO_LATE.key)));
         message.setIsRead(false);
         message.setIsDeleted(false);
