@@ -43,7 +43,7 @@ TAG = "SQ6566-DATA"
 STAGING = fill_squad.STAGING
 FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json",
          "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json", "squads_1965-66_RP-ENG65D1.json",
-         "squads_1965-66_RP-ENG65D2.json", "squads_1965-66_RP-H09.json")
+         "squads_1965-66_RP-ENG65D2.json", "squads_1965-66_RP-H09.json", "squads_1965-66_BRIT-16.json")
 ENG_BATCHES = ("RP-ENG65D1", "RP-ENG65D2", "RP-H09")  # the files whose men UPGRADE a same-club line-up record (rule A)
 # PM rulings that keep a file's man out (the research files stay as fetched): (club, printed) -> reason
 SKIP_MEN = {("everton", "Mike Trebilcock"): "ENG65D1: not added to Everton, he arrives there by his dated anchor "
@@ -440,7 +440,15 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
             if not (r["batch"] in ENG_BATCHES and by_tag[tag] in people and _is_lineup(people[by_tag[tag]])):
                 continue
         key = (fa._plain(r["printed"].split()[0]), fa._plain(r["printed"].split()[-1]))
-        if key in placed and placed[key] != club:
+        brit = r["batch"] == "BRIT-16"
+        if brit:  # BRIT-16 rows carry a full birth date: only a same-surname man with the SAME date at another club blocks (not the bare name)
+            last_ = fa._plain(r["printed"].split()[-1])
+            other = [m for m, c_ in in_squads.items() if c_ != club and m in people and people[m].get("born") == r["born"]
+                     and last_ in [fa._plain(t) for t in people[m].get("lastName", "").split()]]
+            if other and not r["person_id"]:
+                hold(f"the same man ({other[0]}, same birth date) already stands in the squad of {in_squads[other[0]]}")
+                continue
+        elif key in placed and placed[key] != club:
             hold(f"the same name is already placed at {placed[key]} (his earlier line-up): not kept at two clubs")
             continue
         slot, band = slot_band(r["position"])
@@ -513,7 +521,9 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
                 hold(f"linked record {pid_ex} stands in the squad of {in_squads[pid_ex]}")
                 rep["overlaps"].append((club, r["printed"], pid_ex, "in another squad"))
                 continue
-            if not (_FULL.match(str(ex.get("born"))) and ex["born"] == r["born"]) or cname.lower() not in str(ex.get("notes", "")).lower() \
+            # BRIT-16: the research row names the staged man and the same full birth date is the same-man check (his notes need not name the club)
+            if not (_FULL.match(str(ex.get("born"))) and ex["born"] == r["born"]) \
+                    or (cname.lower() not in str(ex.get("notes", "")).lower() and not brit) \
                     or ex.get("confidence") in ("placeholder", "generated"):
                 hold(f"{pid_ex}: no same full sourced birth date with his club named in the record: not linked, not added")
                 rep["overlaps"].append((club, r["printed"], pid_ex, "no club in record"))

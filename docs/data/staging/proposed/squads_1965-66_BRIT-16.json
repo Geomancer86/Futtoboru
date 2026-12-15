@@ -1,0 +1,1963 @@
+{
+  "batch": "BRIT-16",
+  "season": "1965-66",
+  "clubs": [
+    {
+      "club": "aberdeen",
+      "count": 9,
+      "players": [
+        {
+          "printed": "Jorgen Ravn",
+          "born": "1940-06-03",
+          "position": "striker",
+          "evidence": "BRIT-16: en.wikipedia 1965-66_Aberdeen_F.C._season squad table (13/3); en.wikipedia Jorgen_Ravn (born 3 June 1940; career table 13 apps 3 goals 1965-66) (confidence sourced; league apps 13/3)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jorgen_Ravn"
+          ]
+        },
+        {
+          "printed": "John Ogston",
+          "born": "1939-01-15",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia 1965-66_Aberdeen_F.C._season (1/0); en.wikipedia John_Ogston (born 15 Jan 1939 Aberdeen; Aberdeen 1958-66) (confidence sourced; league apps 1/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Ogston"
+          ]
+        },
+        {
+          "printed": "Ernie McGarr",
+          "born": "1944-03-09",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia 1965-66_Aberdeen_F.C._season (0 apps; in the squad table) (confidence low; league apps 0/0)",
+          "sources": [
+            "docs/data/staging/RESEARCH_BRIT_16.md"
+          ],
+          "person_id": "ernie-mcgarr-1944"
+        },
+        {
+          "printed": "Tom White",
+          "born": "1939-08-12",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia 1965-66_Aberdeen_F.C._season squad table (14/4); en.wikipedia Tom_White_(footballer,_born_1939) (born 12 Aug 1939; Aberdeen 1965-66 spell 14 apps 4 goals) (confidence sourced; league apps 14/4)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tom_White_(footballer,_born_1939)"
+          ]
+        },
+        {
+          "printed": "Leif Mortensen",
+          "born": "1940-08-16",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Leif_Mortensen_(footballer) (infobox: Aberdeen 1964-1966; also in en.wikipedia 1965-66_Aberdeen_F.C._season squad table (1/0); closes the born-blank row; two reads) (confidence sourced; league apps 1/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Leif_Mortensen_(footballer)"
+          ]
+        },
+        {
+          "printed": "Jimmy Smith",
+          "born": "1947-01-20",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Jimmy_Smith_(footballer,_born_1947) (infobox: Aberdeen 1965-1969; also in en.wikipedia 1965-66_Aberdeen_F.C._season squad table (7/1); closes the born-blank row; two reads) (confidence sourced; league apps 7/1)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jimmy_Smith_(footballer,_born_1947)"
+          ],
+          "person_id": "jimmy-smith-1947"
+        },
+        {
+          "printed": "Dave Millar",
+          "born": "1945-03-01",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Dave_Millar (infobox: Aberdeen 1965-1968; also in en.wikipedia 1965-66_Aberdeen_F.C._season squad table (6/0); closes the born-blank row; two reads) (confidence sourced; league apps 6/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_Millar"
+          ]
+        },
+        {
+          "printed": "John McCormick",
+          "born": "1936-07-18",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia John_McCormick_(footballer,_born_1936) (infobox: Aberdeen 1964-1965; season table 5/0 but infobox Aberdeen spell 1964-65 (then Crystal Palace 1965-73): conflict; same man as the Palace row; closes the born-blank row; one read) (confidence low; league apps 5/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_McCormick_(footballer,_born_1936)"
+          ]
+        },
+        {
+          "printed": "Ian Burns",
+          "born": "1939-04-19",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Ian_Burns_(footballer) (infobox: Aberdeen 1957-1965; season table 2/0 but infobox Aberdeen spell 1957-65 (Brechin 1966-70): conflict; closes the born-blank row; one read) (confidence low; league apps 2/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ian_Burns_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "bury",
+      "count": 12,
+      "players": [
+        {
+          "printed": "Eddie Colquhoun",
+          "born": "1945-03-29",
+          "position": null,
+          "evidence": "BRIT-16: national-football-teams.com club 731 1965_1 (35/2) (confidence low; league apps 35/2)",
+          "sources": [
+            "docs/data/staging/RESEARCH_BRIT_16.md"
+          ],
+          "person_id": "eddie-colquhoun-1945"
+        },
+        {
+          "printed": "Ray Pointer",
+          "born": "1936-10-10",
+          "position": "striker",
+          "evidence": "BRIT-16: national-football-teams.com (19/17); en.wikipedia Ray_Pointer (19 league apps 17 goals) (confidence sourced; league apps 19/17)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ray_Pointer"
+          ],
+          "person_id": "ray-pointer-1936",
+          "note": "Burnley to Bury 1965 (year only, no day)"
+        },
+        {
+          "printed": "David Knowles",
+          "born": "1941-04-11",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia David_Knowles (infobox: 1964-1966 at Bury, career 1 apps/0 goals) (confidence low; league apps 1/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Knowles"
+          ]
+        },
+        {
+          "printed": "Jackie Maltby",
+          "born": "1939-07-31",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Jackie_Maltby (infobox: 1965-1967 at Bury, career 57 apps/8 goals) (confidence low; league apps 57/8)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jackie_Maltby"
+          ]
+        },
+        {
+          "printed": "Jim Beardall",
+          "born": "1946-10-18",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Jim_Beardall (infobox: 1964-1967 at Bury) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jim_Beardall"
+          ]
+        },
+        {
+          "printed": "George Kerr",
+          "born": "1943-01-09",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia George_Kerr (infobox: 1965-1966 at Bury, career 15 apps/2 goals) (confidence low; league apps 15/2)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/George_Kerr"
+          ]
+        },
+        {
+          "printed": "Gordon Atherton",
+          "born": "1934-06-18",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Gordon_Atherton (infobox: 1965-1966 at Bury, career 7 apps/0 goals) (confidence low; league apps 7/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gordon_Atherton"
+          ]
+        },
+        {
+          "printed": "Neil Ramsbottom",
+          "born": "1946-02-25",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia Neil_Ramsbottom (infobox: 1965-1971 at Bury) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Neil_Ramsbottom"
+          ]
+        },
+        {
+          "printed": "Ronnie Bird",
+          "born": "1941-12-27",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Ronnie_Bird (infobox: 1965-1966 at Bury, career 13 apps/3 goals) (confidence low; league apps 13/3)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronnie_Bird"
+          ]
+        },
+        {
+          "printed": "Tommy Henderson",
+          "born": "1943-07-25",
+          "position": "winger",
+          "evidence": "BRIT-16: en.wikipedia Tommy_Henderson (infobox: 1965-1966 at Bury, career 7 apps/1 goals) (confidence low; league apps 7/1)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tommy_Henderson"
+          ],
+          "person_id": "tommy-henderson-1943"
+        },
+        {
+          "printed": "Hugh Tinney",
+          "born": "1944-05-14",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Hugh_Tinney (infobox: 1961-1966 at Bury) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hugh_Tinney"
+          ],
+          "person_id": "hugh-tinney-1944"
+        },
+        {
+          "printed": "Jim Clunie",
+          "born": "1933-09-04",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Jim_Clunie (infobox: 1965 at Bury, career 10 apps/0 goals); spell printed as 1965 only, may have left during 1965-66 (confidence low; league apps 10/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jim_Clunie"
+          ],
+          "person_id": "jim-clunie-1933"
+        }
+      ]
+    },
+    {
+      "club": "portsmouth",
+      "count": 15,
+      "players": [
+        {
+          "printed": "Alex Wilson",
+          "born": "1933-10-29",
+          "position": "full back",
+          "evidence": "BRIT-16: national-football-teams.com club 669 (37/1); en.wikipedia Alex_Wilson_(footballer_born_1933) (born 29 Oct 1933; Portsmouth 1949-67) (confidence sourced; league apps 37/1)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alex_Wilson_(footballer_born_1933)"
+          ],
+          "person_id": "alex-wilson-1933"
+        },
+        {
+          "printed": "Brian Lewis",
+          "born": "1943-01-26",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Brian_Lewis_(footballer) (infobox: 1963-1967 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Brian_Lewis_(footballer)"
+          ]
+        },
+        {
+          "printed": "Dennis Edwards",
+          "born": "1937-01-19",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Dennis_Edwards_(footballer) (infobox: 1965-1968 at Portsmouth); arrival date within 1965 not read (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dennis_Edwards_(footballer)"
+          ]
+        },
+        {
+          "printed": "Derek Gamblin",
+          "born": "1943-04-07",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Derek_Gamblin (infobox: 1965-1966 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Derek_Gamblin"
+          ]
+        },
+        {
+          "printed": "Frank Haydock",
+          "born": "1940-11-29",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Frank_Haydock (infobox: 1965-1969 at Portsmouth); arrival date within 1965 not read (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Frank_Haydock"
+          ]
+        },
+        {
+          "printed": "Harry Harris",
+          "born": "1933-11-02",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Harry_Harris_(footballer) (infobox: 1958-1971 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Harry_Harris_(footballer)"
+          ]
+        },
+        {
+          "printed": "John McClelland",
+          "born": "1935-03-05",
+          "position": "winger",
+          "evidence": "BRIT-16: en.wikipedia John_McClelland_(footballer,_born_1935) (infobox: 1963-1968 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_McClelland_(footballer,_born_1935)"
+          ]
+        },
+        {
+          "printed": "John Milkins",
+          "born": "1944-01-03",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia John_Milkins (infobox: 1961-1974 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Milkins"
+          ]
+        },
+        {
+          "printed": "Johnny Gordon",
+          "born": "1931-09-11",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Johnny_Gordon (infobox: 1961-1967 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Johnny_Gordon"
+          ]
+        },
+        {
+          "printed": "Ray Hiron",
+          "born": "1943-07-22",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Ray_Hiron (infobox: 1964-1975 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ray_Hiron"
+          ]
+        },
+        {
+          "printed": "Ron Tindall",
+          "born": "1935-09-23",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Ron_Tindall (infobox: 1964-1969 at Portsmouth) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ron_Tindall"
+          ]
+        },
+        {
+          "printed": "Tony Barton",
+          "born": "1937-04-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Tony_Barton_(footballer) (infobox: Portsmouth 1961-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tony_Barton_(footballer)"
+          ]
+        },
+        {
+          "printed": "John Armstrong",
+          "born": "1936-09-05",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia John_Armstrong_(footballer,_born_1936) (infobox: Portsmouth 1963-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Armstrong_(footballer,_born_1936)"
+          ]
+        },
+        {
+          "printed": "Bobby Campbell",
+          "born": "1937-04-23",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Bobby_Campbell_(English_footballer) (infobox: Portsmouth 1961-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bobby_Campbell_(English_footballer)"
+          ]
+        },
+        {
+          "printed": "Vince Radcliffe",
+          "born": "1945-06-09",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Vince_Radcliffe (infobox: Portsmouth 1963-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Vince_Radcliffe"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "carlisle-united",
+      "count": 13,
+      "players": [
+        {
+          "printed": "Chris Balderstone",
+          "born": "1940-11-16",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Chris_Balderstone (infobox: 1965-1975 at Carlisle United) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Balderstone"
+          ]
+        },
+        {
+          "printed": "Eric Welsh",
+          "born": "1942-05-01",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Eric_Welsh_(footballer) (infobox: 1965-1969 at Carlisle United); 11v11 search snippet lists Welsh in the 1966 (1965-66) squad (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eric_Welsh_(footballer)"
+          ]
+        },
+        {
+          "printed": "Ron Simpson",
+          "born": "1934-02-25",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Ron_Simpson_(English_footballer) (infobox: 1965-1966 at Carlisle United); 11v11 snippet puts him in the 1965 list (1964-65?): season label conflict (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ron_Simpson_(English_footballer)"
+          ]
+        },
+        {
+          "printed": "Willie Carlin",
+          "born": "1940-10-06",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Willie_Carlin (infobox: 1964-1967 at Carlisle United) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Willie_Carlin"
+          ]
+        },
+        {
+          "printed": "Frank Large",
+          "born": "1940-01-26",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Frank_Large (infobox: 1964-1966 at Carlisle United); may have left during 1965-66, date not read (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Frank_Large"
+          ]
+        },
+        {
+          "printed": "Joe Livingstone",
+          "born": "1942-06-18",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Joe_Livingstone (infobox: 1962-1966 at Carlisle United) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Joe_Livingstone"
+          ]
+        },
+        {
+          "printed": "Mike Green",
+          "born": "1946-09-08",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Mike_Green_(footballer,_born_1946) (infobox: 1964-1968 at Carlisle United) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mike_Green_(footballer,_born_1946)"
+          ]
+        },
+        {
+          "printed": "Brian Heslop",
+          "born": "1947-08-04",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Brian_Heslop (infobox: 1965-1967 at Carlisle United) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Brian_Heslop"
+          ]
+        },
+        {
+          "printed": "Dave Wilson",
+          "born": "1944-10-04",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Dave_Wilson_(footballer,_born_1944) (infobox: 1965-1967 at Carlisle United); 11v11 search snippet lists Wilson in the 1966 (1965-66) squad (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_Wilson_(footballer,_born_1944)"
+          ],
+          "person_id": "david-wilson-1944"
+        },
+        {
+          "printed": "Stan Harland",
+          "born": "1940-06-19",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Stan_Harland (infobox: 1964-1966 at Carlisle United) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stan_Harland"
+          ],
+          "person_id": "stan-harland-1940"
+        },
+        {
+          "printed": "George McVitie",
+          "born": "1948-09-07",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia George_McVitie (infobox: Carlisle United 1965-1970 / 1976-1981; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/George_McVitie"
+          ]
+        },
+        {
+          "printed": "Hugh Neil",
+          "born": "1936-10-02",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Hugh_Neil (infobox: Carlisle United 1961-1969; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hugh_Neil"
+          ]
+        },
+        {
+          "printed": "Peter McConnell",
+          "born": "1937-03-03",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Peter_McConnell_(footballer) (infobox: Carlisle United 1962-1969; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peter_McConnell_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "ipswich-town",
+      "count": 8,
+      "players": [
+        {
+          "printed": "Gerry Baker",
+          "born": "1938-04-11",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Gerry_Baker_(footballer,_born_1938) (infobox: 1963-1967 at Ipswich Town, career 38 apps/11 goals); national-football-teams.com Ipswich 1965/66 table 38/11 (confidence sourced; league apps 38/11)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerry_Baker_(footballer,_born_1938)"
+          ],
+          "person_id": "gerry-baker-1938"
+        },
+        {
+          "printed": "Joe Broadfoot",
+          "born": "1940-03-04",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia List_of_Ipswich_Town_F.C._players (infobox: 1963-1968 at Ipswich Town); list page 1963-1968, 115 career apps (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._players"
+          ],
+          "person_id": "joe-broadfoot-1940"
+        },
+        {
+          "printed": "Dave Harper",
+          "born": "1938-09-29",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Dave_Harper_(footballer) (infobox: Ipswich Town 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_Harper_(footballer)"
+          ]
+        },
+        {
+          "printed": "Eddie Spearritt",
+          "born": "1947-01-31",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Eddie_Spearritt (infobox: Ipswich Town 1965-69; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eddie_Spearritt"
+          ]
+        },
+        {
+          "printed": "Jack Bolton",
+          "born": "1941-10-26",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Jack_Bolton (infobox: Ipswich Town 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jack_Bolton"
+          ]
+        },
+        {
+          "printed": "John Colrain",
+          "born": "1937-02-04",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Colrain (infobox: Ipswich Town 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Colrain"
+          ]
+        },
+        {
+          "printed": "Ken Thompson",
+          "born": "1945-03-01",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ken_Thompson_(footballer,_born_1945) (infobox: Ipswich Town 1962-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ken_Thompson_(footballer,_born_1945)"
+          ]
+        },
+        {
+          "printed": "Roy Walsh",
+          "born": "1947-01-15",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Roy_Walsh_(footballer) (infobox: Ipswich Town 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Roy_Walsh_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "clapton-orient",
+      "count": 15,
+      "players": [
+        {
+          "printed": "Colin Flatt",
+          "born": "1940-01-30",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Colin_Flatt (infobox: Leyton Orient 1965-66 33/8, born 30 Jan 1940); 11v11 Leyton Orient 1965-66 squad lists him (confidence sourced; league apps 33/8)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Colin_Flatt"
+          ]
+        },
+        {
+          "printed": "Reg Davies",
+          "born": "1933-10-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Reg_Davies_(footballer,_born_1933) (infobox: Orient 1965-66 16/0); 11v11 Leyton Orient 1965-66 squad lists him (confidence sourced; league apps 16/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Reg_Davies_(footballer,_born_1933)"
+          ]
+        },
+        {
+          "printed": "Vic Rouse",
+          "born": "1936-03-16",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Vic_Rouse_(footballer,_born_1936) (infobox: Orient 1965-67); 11v11 Leyton Orient 1965-66 squad lists him (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Vic_Rouse_(footballer,_born_1936)"
+          ],
+          "person_id": "vic-rouse-1936"
+        },
+        {
+          "printed": "Adrian Thorne",
+          "born": "1937-08-02",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Adrian_Thorne (infobox: Leyton Orient 1965-66 2/0; one read) (confidence low; league apps 2/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Adrian_Thorne"
+          ]
+        },
+        {
+          "printed": "Gordon Ferry",
+          "born": "1943-12-22",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Gordon_Ferry (infobox: Leyton Orient 1965-66 42/0; one read) (confidence low; league apps 42/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gordon_Ferry"
+          ]
+        },
+        {
+          "printed": "John Smith",
+          "born": "1939-01-04",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Smith_(footballer,_born_1939) (infobox: Leyton Orient 1965-66 39/3; born date matches; one read) (confidence low; league apps 39/3)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1939)"
+          ]
+        },
+        {
+          "printed": "Tony Nicholas",
+          "born": "1938-04-16",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Tony_Nicholas (infobox: Leyton Orient 1965-66 9/2; one read) (confidence low; league apps 9/2)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tony_Nicholas"
+          ]
+        },
+        {
+          "printed": "David Webb",
+          "born": "1946-04-09",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia David_Webb_(footballer,_born_1946) (infobox: Orient 1963-66; spell ends 1966 so may leave mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Webb_(footballer,_born_1946)"
+          ],
+          "person_id": "david-webb-1946"
+        },
+        {
+          "printed": "Dick Le Flem",
+          "born": "1942-07-12",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Dick_Le_Flem (infobox: Orient 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dick_Le_Flem"
+          ]
+        },
+        {
+          "printed": "George O'Brien",
+          "born": "1935-11-22",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia George_O'Brien_(footballer,_born_1935) (infobox: Orient to 1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/George_O'Brien_(footballer,_born_1935)"
+          ]
+        },
+        {
+          "printed": "Harry Gregory",
+          "born": "1943-10-23",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Harry_Gregory_(footballer,_born_1943) (infobox: Orient 1962-66; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Harry_Gregory_(footballer,_born_1943)"
+          ]
+        },
+        {
+          "printed": "Jimmy McGeorge",
+          "born": "1945-06-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Jimmy_McGeorge (infobox: Orient 1964-66; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jimmy_McGeorge"
+          ]
+        },
+        {
+          "printed": "Malcolm Musgrove",
+          "born": "1933-07-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Malcolm_Musgrove (infobox: Orient 1962-66; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Malcolm_Musgrove"
+          ]
+        },
+        {
+          "printed": "Terry McDonald",
+          "born": "1938-11-12",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Terry_McDonald_(footballer) (infobox: Orient 1959-66; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Terry_McDonald_(footballer)"
+          ]
+        },
+        {
+          "printed": "Terry Price",
+          "born": "1945-10-11",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Terry_Price_(footballer) (infobox: Orient 1964-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Terry_Price_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "rotherham-united",
+      "count": 13,
+      "players": [
+        {
+          "printed": "Bobby Williams",
+          "born": "1940-02-17",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Bobby_Williams_(footballer,_born_1940) (infobox: Rotherham United 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bobby_Williams_(footballer,_born_1940)"
+          ]
+        },
+        {
+          "printed": "Chris Rabjohn",
+          "born": "1945-03-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Chris_Rabjohn (infobox: Rotherham United 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Chris_Rabjohn"
+          ]
+        },
+        {
+          "printed": "Dave Chambers",
+          "born": "1947-06-06",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Dave_Chambers_(footballer) (infobox: Rotherham United 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_Chambers_(footballer)"
+          ]
+        },
+        {
+          "printed": "Gordon Morritt",
+          "born": "1942-02-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Gordon_Morritt (infobox: Rotherham United 1961-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gordon_Morritt"
+          ]
+        },
+        {
+          "printed": "John Bennett",
+          "born": "1949-05-15",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Bennett_(footballer,_born_1949) (infobox: Rotherham United 1965-66 1/0; one read) (confidence low; league apps 1/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Bennett_(footballer,_born_1949)"
+          ]
+        },
+        {
+          "printed": "John Hellawell",
+          "born": "1943-12-20",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Hellawell (infobox: Rotherham United 1965-66 10/3; spell ends 1966, may be mid-season; one read) (confidence low; league apps 10/3)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Hellawell"
+          ]
+        },
+        {
+          "printed": "Keith Pring",
+          "born": "1943-03-11",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Keith_Pring (infobox: Rotherham United 1964-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Keith_Pring"
+          ],
+          "person_id": "keith-pring-1943-2"
+        },
+        {
+          "printed": "Kevin Fallon",
+          "born": "1948-12-03",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Kevin_Fallon (infobox: Rotherham United 1965-67 0/0; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kevin_Fallon"
+          ]
+        },
+        {
+          "printed": "Mick Harrity",
+          "born": "1946-10-05",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Mick_Harrity (infobox: Rotherham United 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mick_Harrity"
+          ]
+        },
+        {
+          "printed": "Owen Simpson",
+          "born": "1943-09-18",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Owen_Simpson (infobox: Rotherham United 1964-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Owen_Simpson"
+          ]
+        },
+        {
+          "printed": "Peter Madden",
+          "born": "1934-10-31",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Peter_Madden_(footballer) (infobox: Rotherham United 1955-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peter_Madden_(footballer)"
+          ]
+        },
+        {
+          "printed": "Rod Jones",
+          "born": "1945-09-23",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Rod_Jones_(English_footballer) (infobox: Rotherham United 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Rod_Jones_(English_footballer)"
+          ]
+        },
+        {
+          "printed": "Roy Massey",
+          "born": "1943-09-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Roy_Massey_(footballer) (infobox: Rotherham United 1964-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Roy_Massey_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "preston-north-end",
+      "count": 7,
+      "players": [
+        {
+          "printed": "Alec Ashworth",
+          "born": "1939-10-01",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Alec_Ashworth (infobox: Preston North End 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alec_Ashworth"
+          ],
+          "person_id": "alec-ashworth-1939"
+        },
+        {
+          "printed": "Brian Greenhalgh",
+          "born": "1947-02-20",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Brian_Greenhalgh (infobox: Preston North End 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Brian_Greenhalgh"
+          ]
+        },
+        {
+          "printed": "Dave Wilson",
+          "born": "1942-12-24",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Dave_Wilson_(footballer,_born_1942) (infobox: Preston North End 1960-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_Wilson_(footballer,_born_1942)"
+          ],
+          "person_id": "dave-wilson-1942"
+        },
+        {
+          "printed": "Jim Smith",
+          "born": "1937-10-16",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Jim_Smith_(footballer,_born_1937) (infobox: Preston North End 1956-69; born date matches; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jim_Smith_(footballer,_born_1937)"
+          ],
+          "person_id": "jim-smith-1937"
+        },
+        {
+          "printed": "John Donnelly",
+          "born": "1936-12-17",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Donnelly_(footballer,_born_1936) (infobox: Preston North End 1962-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Donnelly_(footballer,_born_1936)"
+          ]
+        },
+        {
+          "printed": "Ron Selway",
+          "born": "1946-03-19",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ron_Selway (infobox: Preston North End 1965-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ron_Selway"
+          ]
+        },
+        {
+          "printed": "Willie Watt",
+          "born": "1946-06-06",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Willie_Watt_(footballer,_born_1946) (infobox: Preston North End 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Willie_Watt_(footballer,_born_1946)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "crystal-palace",
+      "count": 14,
+      "players": [
+        {
+          "printed": "Billy Stack",
+          "born": "1948-01-17",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Billy_Stack (infobox: Crystal Palace 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Billy_Stack"
+          ]
+        },
+        {
+          "printed": "Brian Whitehouse",
+          "born": "1935-09-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Brian_Whitehouse (infobox: Crystal Palace 1963-66; spell ends 1966, may be mid-season (Orient 1966-68); one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Brian_Whitehouse"
+          ]
+        },
+        {
+          "printed": "Charlie Woods",
+          "born": "1941-03-18",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Charlie_Woods_(footballer) (infobox: Crystal Palace 1964-66; spell ends 1966; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Charlie_Woods_(footballer)"
+          ]
+        },
+        {
+          "printed": "Danny Light",
+          "born": "1948-07-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Danny_Light (infobox: Crystal Palace 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Danny_Light"
+          ]
+        },
+        {
+          "printed": "David Burnside",
+          "born": "1939-12-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia David_Burnside_(footballer) (infobox: Crystal Palace 1964-66; spell ends 1966; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Burnside_(footballer)"
+          ]
+        },
+        {
+          "printed": "Derek Kevan",
+          "born": "1935-03-06",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Derek_Kevan (infobox: Crystal Palace 1965-66; one 1965-66 season at Palace; one read) (confidence low; league apps 21/5)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Derek_Kevan"
+          ],
+          "person_id": "derek-kevan-1935"
+        },
+        {
+          "printed": "Ernie Yard",
+          "born": "1941-05-03",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ernie_Yard (infobox: Crystal Palace 1965-66; one 1965-66 season at Palace; one read) (confidence low; league apps 37/3)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ernie_Yard"
+          ]
+        },
+        {
+          "printed": "Frank Parsons",
+          "born": "1947-10-29",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Frank_Parsons_(English_footballer) (infobox: Crystal Palace 1965-70; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Frank_Parsons_(English_footballer)"
+          ]
+        },
+        {
+          "printed": "Ian Lawson",
+          "born": "1939-03-24",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ian_Lawson_(footballer,_born_1939) (infobox: Crystal Palace 1965-66; one 1965-66 season at Palace; one read) (confidence low; league apps 17/6)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ian_Lawson_(footballer,_born_1939)"
+          ]
+        },
+        {
+          "printed": "John McCormick",
+          "born": "1936-07-18",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_McCormick_(footballer,_born_1936) (infobox: Crystal Palace 1965-73; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_McCormick_(footballer,_born_1936)"
+          ]
+        },
+        {
+          "printed": "Keith Smith",
+          "born": "1940-09-15",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Keith_Smith_(English_footballer) (infobox: Crystal Palace 1964-66; spell ends 1966; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Keith_Smith_(English_footballer)"
+          ]
+        },
+        {
+          "printed": "Paul Cutler",
+          "born": "1946-06-18",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Paul_Cutler_(footballer) (infobox: Crystal Palace 1964-66; spell ends 1966; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Paul_Cutler_(footballer)"
+          ]
+        },
+        {
+          "printed": "Roy Hodgson",
+          "born": "1947-08-09",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Roy_Hodgson (infobox: Crystal Palace 1965-66; 1965-66 0 apps; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Roy_Hodgson"
+          ]
+        },
+        {
+          "printed": "Tony Millington",
+          "born": "1943-06-05",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Tony_Millington (infobox: Crystal Palace 1964-66; spell ends 1966; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tony_Millington"
+          ],
+          "person_id": "tony-millington-1943"
+        }
+      ]
+    },
+    {
+      "club": "dundee-united",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Benny Rooney",
+          "born": "1943-05-03",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Benny_Rooney (infobox: Dundee United 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Benny_Rooney"
+          ],
+          "person_id": "benny-rooney-1943"
+        },
+        {
+          "printed": "Finn Seemann",
+          "born": "1944-10-18",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Finn_Seemann (infobox: Dundee United 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Finn_Seemann"
+          ]
+        },
+        {
+          "printed": "Hugh McLeish",
+          "born": "1948-06-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Hugh_McLeish (infobox: Dundee United 1965-67; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hugh_McLeish"
+          ]
+        },
+        {
+          "printed": "Lennart Wing",
+          "born": "1935-08-07",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Lennart_Wing (infobox: Dundee United 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lennart_Wing"
+          ]
+        },
+        {
+          "printed": "Mogens Berg",
+          "born": "1944-06-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Mogens_Berg (infobox: Dundee United 1964-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mogens_Berg"
+          ]
+        },
+        {
+          "printed": "Ronnie McFall",
+          "born": "1947-10-03",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ronnie_McFall (infobox: Dundee United 1965-67; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ronnie_McFall"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "kilmarnock",
+      "count": 7,
+      "players": [
+        {
+          "printed": "Billy Dickson",
+          "born": "1945-04-08",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Billy_Dickson_(footballer) (infobox: Kilmarnock 1964-74; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Billy_Dickson_(footballer)"
+          ],
+          "person_id": "billy-dickson-1945"
+        },
+        {
+          "printed": "Brien McIlroy",
+          "born": "1939-07-28",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Brien_McIlroy (infobox: Kilmarnock 1960-69; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Brien_McIlroy"
+          ]
+        },
+        {
+          "printed": "Gerry Queen",
+          "born": "1945-01-15",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Gerry_Queen (infobox: Kilmarnock 1965-69; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerry_Queen"
+          ]
+        },
+        {
+          "printed": "Hugh Brown",
+          "born": "1940-11-06",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Hugh_Brown_(footballer,_born_1940) (infobox: Kilmarnock 1958-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hugh_Brown_(footballer,_born_1940)"
+          ],
+          "person_id": "hugh-brown-1940"
+        },
+        {
+          "printed": "Jackie McGrory",
+          "born": "1941-11-15",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Jackie_McGrory (infobox: Kilmarnock 1960-73; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jackie_McGrory"
+          ],
+          "person_id": "jackie-mcgrory-1941"
+        },
+        {
+          "printed": "Joe Mason",
+          "born": "1940-08-17",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Joe_Mason_(footballer,_born_1940) (infobox: Kilmarnock 1961-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Joe_Mason_(footballer,_born_1940)"
+          ]
+        },
+        {
+          "printed": "Eric Murray",
+          "born": "1941-12-12",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Eric_Murray_(footballer) (infobox: Kilmarnock 1960-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eric_Murray_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "motherwell",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Andy Weir",
+          "born": "1937-11-15",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Andy_Weir_(footballer) (infobox: Motherwell 1957-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andy_Weir_(footballer)"
+          ],
+          "person_id": "andy-weir-1937"
+        },
+        {
+          "printed": "John McLaughlin",
+          "born": "1936-11-13",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_McLaughlin_(footballer,_born_1936) (infobox: Motherwell 1965-66; one 1965-66 season (18/4); one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_McLaughlin_(footballer,_born_1936)"
+          ],
+          "person_id": "john-mclaughlin-1936"
+        },
+        {
+          "printed": "Peter McCloy",
+          "born": "1946-11-16",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Peter_McCloy (infobox: Motherwell 1964-70; one read); same man as staging peter-mccloy-1946 (Wikidata 16 Nov 1946; Wikipedia prints 26 Nov: birth-day conflict) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peter_McCloy"
+          ],
+          "person_id": "peter-mccloy-1946"
+        },
+        {
+          "printed": "Tommy Coakley",
+          "born": "1947-05-21",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Tommy_Coakley (infobox: Motherwell 1963-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tommy_Coakley"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "charlton-athletic",
+      "count": 10,
+      "players": [
+        {
+          "printed": "Alan Campbell",
+          "born": "1948-01-21",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Alan_Campbell_(Scottish_footballer) (infobox: Charlton Athletic 1965-70; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alan_Campbell_(Scottish_footballer)"
+          ]
+        },
+        {
+          "printed": "Cliff Myers",
+          "born": "1946-09-23",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Cliff_Myers (infobox: Charlton Athletic 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cliff_Myers"
+          ]
+        },
+        {
+          "printed": "Ian King",
+          "born": "1937-05-27",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ian_King_(footballer) (infobox: Charlton Athletic 1965-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ian_King_(footballer)"
+          ],
+          "person_id": "ian-king-1937"
+        },
+        {
+          "printed": "John Keirs",
+          "born": "1947-08-14",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Keirs (infobox: Charlton Athletic 1965-71; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Keirs"
+          ]
+        },
+        {
+          "printed": "John Snedden",
+          "born": "1942-02-03",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Snedden (infobox: Charlton Athletic 1965-66; one 1965-66 season (Orient 1966-68); one read) (confidence low; league apps 20/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Snedden"
+          ]
+        },
+        {
+          "printed": "Ken Jones",
+          "born": "1936-01-02",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ken_Jones_(Welsh_footballer,_born_1936) (infobox: Charlton Athletic 1964-66, spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ken_Jones_(Welsh_footballer,_born_1936)"
+          ],
+          "person_id": "ken-jones-1936"
+        },
+        {
+          "printed": "Les Surman",
+          "born": "1947-11-23",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Les_Surman (infobox: Charlton Athletic 1964-66, spell ends 1966, may be mid-season; 1 app in spell; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Les_Surman"
+          ]
+        },
+        {
+          "printed": "Mick Rose",
+          "born": "1943-07-22",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Mick_Rose (infobox: Charlton Athletic 1963-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mick_Rose"
+          ]
+        },
+        {
+          "printed": "Ray Harford",
+          "born": "1945-06-01",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ray_Harford (infobox: Charlton Athletic 1964-66, spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ray_Harford"
+          ]
+        },
+        {
+          "printed": "Stewart Scullion",
+          "born": "1946-04-18",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Stewart_Scullion (infobox: Charlton Athletic 1964-66, spell ends 1966, may be mid-season; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stewart_Scullion"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "wolverhampton-wanderers",
+      "count": 13,
+      "players": [
+        {
+          "printed": "Bob Hatton",
+          "born": "1947-04-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Bob_Hatton (infobox: Wolverhampton Wanderers 1964-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bob_Hatton"
+          ]
+        },
+        {
+          "printed": "Dave MacLaren",
+          "born": "1934-06-12",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Dave_MacLaren (infobox: Wolverhampton Wanderers 1965-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_MacLaren"
+          ]
+        },
+        {
+          "printed": "Ernie Hunt",
+          "born": "1943-03-17",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ernie_Hunt (infobox: Wolverhampton Wanderers 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ernie_Hunt"
+          ]
+        },
+        {
+          "printed": "Freddie Goodwin",
+          "born": "1944-01-04",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Freddie_Goodwin_(footballer,_born_1944) (infobox: Wolverhampton Wanderers 1961-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Freddie_Goodwin_(footballer,_born_1944)"
+          ]
+        },
+        {
+          "printed": "Graham Hawkins",
+          "born": "1946-03-05",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Graham_Hawkins (infobox: Wolverhampton Wanderers 1964-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Graham_Hawkins"
+          ]
+        },
+        {
+          "printed": "Joe Wilson",
+          "born": "1937-07-06",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Joe_Wilson_(footballer,_born_1937) (infobox: Wolverhampton Wanderers 1964-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1937)"
+          ]
+        },
+        {
+          "printed": "John Holsgrove",
+          "born": "1945-09-25",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Holsgrove (infobox: Wolverhampton Wanderers 1965-71; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Holsgrove"
+          ]
+        },
+        {
+          "printed": "Ken Knighton",
+          "born": "1944-02-20",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ken_Knighton (infobox: Wolverhampton Wanderers 1960-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ken_Knighton"
+          ]
+        },
+        {
+          "printed": "Les Wilson",
+          "born": "1947-07-10",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Les_Wilson_(soccer) (infobox: Wolverhampton Wanderers 1964-71; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Les_Wilson_(soccer)"
+          ]
+        },
+        {
+          "printed": "Mickey Evans",
+          "born": "1947-06-04",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Mickey_Evans_(footballer,_born_1947) (infobox: Wolverhampton Wanderers 1964-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mickey_Evans_(footballer,_born_1947)"
+          ]
+        },
+        {
+          "printed": "Pat Buckley",
+          "born": "1946-08-12",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Pat_Buckley_(footballer) (infobox: Wolverhampton Wanderers 1964-68; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pat_Buckley_(footballer)"
+          ]
+        },
+        {
+          "printed": "Phil Parkes",
+          "born": "1947-07-14",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Phil_Parkes_(footballer,_born_1947) (infobox: Wolverhampton Wanderers 1964-78; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Phil_Parkes_(footballer,_born_1947)"
+          ],
+          "person_id": "phil-parkes-1947"
+        },
+        {
+          "printed": "Ray Gaston",
+          "born": "1946-12-22",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Ray_Gaston (infobox: Wolverhampton Wanderers 1965-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps 0/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ray_Gaston"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "falkirk",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Andy Haddock",
+          "born": "1946-05-05",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Andy_Haddock (infobox: Falkirk 1965-66; one 1965-66 season; one read) (confidence low; league apps 9/0)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andy_Haddock"
+          ]
+        },
+        {
+          "printed": "Craig Brown",
+          "born": "1940-07-01",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Craig_Brown_(footballer,_born_1940) (infobox: Falkirk 1965-67; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Craig_Brown_(footballer,_born_1940)"
+          ]
+        },
+        {
+          "printed": "Harry Kirk",
+          "born": "1944-08-25",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Harry_Kirk (infobox: Falkirk 1965-66; one 1965-66 season; one read) (confidence low; league apps 5/1)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Harry_Kirk"
+          ]
+        },
+        {
+          "printed": "Jim Rowan",
+          "born": "1935-07-27",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Jim_Rowan (infobox: Falkirk 1965-69; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jim_Rowan"
+          ]
+        },
+        {
+          "printed": "John Lambie",
+          "born": "1941-03-19",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia John_Lambie_(footballer,_born_1941) (infobox: Falkirk 1958-69; one read); same man as staging john-lambie-1941 (Wikidata 19 Mar 1941; Wikipedia infobox 2 Mar 1941: birth-day conflict; one read of the Falkirk spell) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Lambie_(footballer,_born_1941)"
+          ],
+          "person_id": "john-lambie-1941"
+        },
+        {
+          "printed": "Willie Whigham",
+          "born": "1939-10-09",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Willie_Whigham (infobox: Falkirk 1960-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Willie_Whigham"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "cardiff-city",
+      "count": 6,
+      "players": [
+        {
+          "printed": "David Houston",
+          "born": "1948-07-07",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia David_Houston_(footballer) (infobox: Cardiff City 1965-1967; also in the squad list of en.wikipedia 1965-66_Cardiff_City_F.C._season; two reads) (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Houston_(footballer)"
+          ]
+        },
+        {
+          "printed": "David Summerhayes",
+          "born": "1947-03-21",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia David_Summerhayes (infobox: Cardiff City 1965-1968; also in the squad list of en.wikipedia 1965-66_Cardiff_City_F.C._season; two reads) (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Summerhayes"
+          ]
+        },
+        {
+          "printed": "George Andrews",
+          "born": "1942-04-23",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia George_Andrews_(footballer) (infobox: Cardiff City 1965-1967; also in the squad list of en.wikipedia 1965-66_Cardiff_City_F.C._season; two reads) (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/George_Andrews_(footballer)"
+          ]
+        },
+        {
+          "printed": "Terry Harkin",
+          "born": "1941-09-14",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Terry_Harkin (infobox: Cardiff City 1965-1966; one 1965-66 season; spell ends 1966, may be mid-season; also in the squad list of en.wikipedia 1965-66_Cardiff_City_F.C._season; two reads) (confidence sourced; league apps 20/10)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Terry_Harkin"
+          ]
+        },
+        {
+          "printed": "George Johnston",
+          "born": "1947-03-21",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia George_Johnston_(footballer,_born_1947) (infobox: Cardiff City 1964-1967; also in the squad list of en.wikipedia 1965-66_Cardiff_City_F.C._season; two reads) (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/George_Johnston_(footballer,_born_1947)"
+          ]
+        },
+        {
+          "printed": "John Charles",
+          "born": "1931-12-27",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia John_Charles (infobox: Cardiff City 1963-1966; spell ends 1966, may be mid-season; also in the squad list of en.wikipedia 1965-66_Cardiff_City_F.C._season; two reads) (confidence sourced; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Charles"
+          ],
+          "person_id": "john-charles-1931"
+        }
+      ]
+    },
+    {
+      "club": "plymouth-argyle",
+      "count": 5,
+      "players": [
+        {
+          "printed": "Tony Book",
+          "born": "1934-09-04",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Tony_Book (infobox: Plymouth Argyle 1964-1966; spell ends 1966 (Manchester City from 1966); one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tony_Book"
+          ],
+          "person_id": "tony-book-1934"
+        },
+        {
+          "printed": "Andy Nelson",
+          "born": "1935-07-05",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Andy_Nelson_(footballer) (infobox: Plymouth Argyle 1965-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Andy_Nelson_(footballer)"
+          ]
+        },
+        {
+          "printed": "Cliff Jackson",
+          "born": "1941-09-03",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Cliff_Jackson_(footballer) (infobox: Plymouth Argyle 1963-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cliff_Jackson_(footballer)"
+          ]
+        },
+        {
+          "printed": "David Corbett",
+          "born": "1940-04-15",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia David_Corbett_(footballer,_born_1940) (infobox: Plymouth Argyle 1962-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David_Corbett_(footballer,_born_1940)"
+          ]
+        },
+        {
+          "printed": "John Leiper",
+          "born": "1938-06-26",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia John_Leiper (infobox: Plymouth Argyle 1961-1968 / 1970-1971; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Leiper"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "middlesbrough",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Stan Anderson",
+          "born": "1933-02-27",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Stan_Anderson (infobox: Middlesbrough 1965-1966; one 1965-66 season (player-manager); one read) (confidence low; league apps 21/2)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Stan_Anderson"
+          ],
+          "person_id": "stan-anderson-1933"
+        },
+        {
+          "printed": "Don Masson",
+          "born": "1946-08-26",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Don_Masson (infobox: Middlesbrough 1964-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Don_Masson"
+          ],
+          "person_id": "don-masson-1946"
+        },
+        {
+          "printed": "Geoff Butler",
+          "born": "1946-09-26",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Geoff_Butler (infobox: Middlesbrough 1965-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Geoff_Butler"
+          ]
+        },
+        {
+          "printed": "Alex Smith",
+          "born": "1944-02-06",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Alex_Smith_(footballer,_born_1944) (infobox: Middlesbrough 1961-1972; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alex_Smith_(footballer,_born_1944)"
+          ]
+        },
+        {
+          "printed": "Eddie Connachan",
+          "born": "1935-08-27",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia Eddie_Connachan (infobox: Middlesbrough 1963-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eddie_Connachan"
+          ],
+          "person_id": "eddie-connachan-1935"
+        },
+        {
+          "printed": "Jimmy Lawson",
+          "born": "1947-12-11",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Jimmy_Lawson_(English_footballer) (infobox: Middlesbrough 1965-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jimmy_Lawson_(English_footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "coventry-city",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Allan Harris",
+          "born": "1942-12-28",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Allan_Harris (infobox: Coventry City 1964-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Allan_Harris"
+          ],
+          "person_id": "allan-harris-1942"
+        },
+        {
+          "printed": "Dudley Roberts",
+          "born": "1945-10-16",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Dudley_Roberts (infobox: Coventry City 1963-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dudley_Roberts"
+          ]
+        },
+        {
+          "printed": "Pat Morrissey",
+          "born": "1948-02-23",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Pat_Morrissey (infobox: Coventry City 1965-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pat_Morrissey"
+          ]
+        },
+        {
+          "printed": "John Mitten",
+          "born": "1941-03-30",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia John_Mitten (infobox: Coventry City 1963-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Mitten"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "norwich-city",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Mike Sutton",
+          "born": "1944-10-05",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Mike_Sutton_(footballer) (infobox: Norwich City 1962-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mike_Sutton_(footballer)"
+          ]
+        },
+        {
+          "printed": "Don Heath",
+          "born": "1944-12-26",
+          "position": null,
+          "evidence": "BRIT-16: en.wikipedia Don_Heath (infobox: Norwich City 1964-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Don_Heath"
+          ],
+          "person_id": "don-heath-1944"
+        },
+        {
+          "printed": "Geoff Barnard",
+          "born": "1946-03-23",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia Geoff_Barnard (infobox: Norwich City 1963-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Geoff_Barnard"
+          ]
+        },
+        {
+          "printed": "Steve Deere",
+          "born": "1948-03-31",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Steve_Deere (infobox: Norwich City 1964-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Steve_Deere"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "dunfermline-athletic",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Alex Totten",
+          "born": "1946-02-12",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Alex_Totten (infobox: Dunfermline Athletic 1965-1969; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alex_Totten"
+          ]
+        },
+        {
+          "printed": "John Lunn",
+          "born": "1942-12-09",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia John_Lunn_(footballer) (infobox: Dunfermline Athletic 1963-1972; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Lunn_(footballer)"
+          ]
+        },
+        {
+          "printed": "Don Kerrigan",
+          "born": "1941-05-07",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Don_Kerrigan (infobox: Dunfermline Athletic 1965-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Don_Kerrigan"
+          ],
+          "person_id": "don-kerrigan-1941"
+        }
+      ]
+    },
+    {
+      "club": "bolton-wanderers",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Graham Rowe",
+          "born": "1945-08-28",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Graham_Rowe (infobox: Bolton Wanderers 1963-1971; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Graham_Rowe"
+          ],
+          "person_id": "graham-rowe-1945"
+        },
+        {
+          "printed": "Dennis Butler",
+          "born": "1944-06-24",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Dennis_Butler (infobox: Bolton Wanderers 1959-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dennis_Butler"
+          ]
+        },
+        {
+          "printed": "John Napier",
+          "born": "1946-09-23",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia John_Napier_(footballer) (infobox: Bolton Wanderers 1963-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Napier_(footballer)"
+          ]
+        },
+        {
+          "printed": "Alex Smith",
+          "born": "1938-10-29",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia Alex_Smith_(footballer,_born_1938) (infobox: Bolton Wanderers 1962-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Alex_Smith_(footballer,_born_1938)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "bristol-city",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Charlie Drury",
+          "born": "1937-07-04",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Charles_Drury_(footballer) (infobox: Bristol City 1964-1968; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Charles_Drury_(footballer)"
+          ]
+        },
+        {
+          "printed": "Peter Hooper",
+          "born": "1933-02-02",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Peter_Hooper_(footballer) (infobox: Bristol City 1963-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peter_Hooper_(footballer)"
+          ]
+        },
+        {
+          "printed": "Trevor Jacobs",
+          "born": "1946-11-28",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Trevor_Jacobs_(footballer) (infobox: Bristol City 1965-1972; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Trevor_Jacobs_(footballer)"
+          ]
+        },
+        {
+          "printed": "Richard Davis",
+          "born": "1943-11-14",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Richard_Davis_(footballer) (infobox: Bristol City 1965-1969; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Richard_Davis_(footballer)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "st-johnstone",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Jim Kerray",
+          "born": "1935-12-02",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Jim_Kerray (infobox: St Johnstone 1964-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jim_Kerray"
+          ]
+        },
+        {
+          "printed": "Ian Cowan",
+          "born": "1944-11-27",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Ian_Cowan (infobox: St Johnstone 1965-1966; one 1965-66 season; one read) (confidence low; league apps 21/2)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ian_Cowan"
+          ]
+        },
+        {
+          "printed": "Jim Richmond",
+          "born": "1932-10-13",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Jim_Richmond (infobox: St Johnstone 1963-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jim_Richmond"
+          ]
+        },
+        {
+          "printed": "Neil Duffy",
+          "born": "1937-03-07",
+          "position": "FW",
+          "evidence": "BRIT-16: en.wikipedia Neil_Duffy_(footballer,_born_1937) (infobox: St Johnstone 1964-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Neil_Duffy_(footballer,_born_1937)"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "st-mirren",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Kenny Aird",
+          "born": "1947-04-13",
+          "position": "MF",
+          "evidence": "BRIT-16: en.wikipedia Kenny_Aird (infobox: St Mirren 1965-1967; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Kenny_Aird"
+          ],
+          "person_id": "kenny-aird-1947"
+        },
+        {
+          "printed": "Cammy Murray",
+          "born": "1944-06-20",
+          "position": "DF",
+          "evidence": "BRIT-16: en.wikipedia Cammy_Murray (infobox: St Mirren 1962-1972; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cammy_Murray"
+          ]
+        },
+        {
+          "printed": "Pat Liney",
+          "born": "1936-07-14",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia Pat_Liney (infobox: St Mirren 1963-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pat_Liney"
+          ]
+        },
+        {
+          "printed": "Denis Connaghan",
+          "born": "1945-01-09",
+          "position": "GK",
+          "evidence": "BRIT-16: en.wikipedia Denis_Connaghan (infobox: St Mirren 1964-1971; one read) (confidence low; league apps spell/n/a)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Denis_Connaghan"
+          ],
+          "person_id": "denis-connaghan-1945"
+        }
+      ]
+    }
+  ]
+}
