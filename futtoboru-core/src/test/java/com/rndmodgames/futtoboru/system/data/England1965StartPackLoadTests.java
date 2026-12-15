@@ -111,6 +111,6 @@ class England1965StartPackLoadTests {
         // ARG65-07b: + the two 1966 Primera D affiliates; ER66-06c (1542f834e): + the 12 Nacional interior clubs (94);
         // ARG67-NAC-DATA (9b56e0b49) 102; ARG67-19 (7f5cf7b5b) 123; ARG67-17 (d15862bc0) 166; ARG67-27 (6a2e244a6,
         // aaba2a989) 173, the same pin as Argentina1967PackLoadTests
-        assertEquals(173, data.records("squad", "1965").size());
+        assertEquals(174, data.records("squad", "1965").size()); // ARG67-28: + Sol de Mayo (Viedma), landed beside FIX-ENG65LOAD
     }
 }
