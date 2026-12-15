@@ -42,16 +42,26 @@ ESTIMATE = {("racing-club-avellaneda-ground", "1967-11-01"): "estimate (en Racin
             ("boca-juniors-ground", "1970-08-25"): "conflict: 50,500 (es Intercontinental 1970) v 60,000 (es Estadio Alberto J. Armando), not a floor"}
 CONFLICT_GROUNDS = {"estudiantes-la-plata-ground": "55,000 (21 May 1969) against 'up to 28,000, mostly standing' (en Hirschi): conflict kept, nothing floors"}
 CROWD_NOTE = {
-    "boca-juniors-ground": "The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which stays 61,500; the undated infobox 'record 57,395' stays unused.",
+    "boca-juniors-ground": "The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which is 60,000 (RB3-CAP65: two reads agree on the 1953 third tier); the undated infobox 'record 57,395' stays unused.",
     "river-plate-buenos-aires-ground": "Floor is the dated 99,739 (18 May 1966, v Peñarol); the 1965 semi-final crowds at the Monumental were neutral-venue matches.",
     "club-atletico-independiente-ground": "Largest dated crowd 80,000 (12 Aug 1964), already the H03ARG floor; the capacity is higher and stays.",
     "racing-club-avellaneda-ground": "120,000 v Celtic (1 Nov 1967) is an estimate, not a floor; the 99,148 floor of GROUNDS-ARG-DATA1 stands.",
-    "estudiantes-la-plata-ground": "Dated crowds up to 45,000 (24 Apr 1968) are staged, but the ground carries the 55,000 / 28,000 conflict: nothing is floored.",
+    "estudiantes-la-plata-ground": "Dated crowds up to 45,000 (24 Apr 1968) are staged, but the ground carries the 55,000 / 28,000 conflict: nothing is floored; the 1965 capacity is the low 28,000 of RB3-CAP65.",
 }
 
 # pack gid -> spec (key: research row id). Fields: name, opened (year), desc, lights, works [(date, kind, name, conf)],
 # caps [(from, capacity, conf, why)], note.
 SPECS = {
+    "boca-juniors-ground": dict(key="boca-juniors-ground", sources=[
+            "https://www.tiempodesanjuan.com/deportes/2020/5/25/la-bombonera-cumple-80-anos-el-curioso-origen-de-su-apodo-los-grandes-hitos-records-286322.html",
+            "https://buenosaires.gob.ar/gcaba_historico/estadio-del-club-atletico-boca-juniors"],
+        caps=[(1953, 60000, M, "60,000 after the 1953 third tier, unchanged to 1996 (two reads agree on 1953; 1965-67 inferred; RB3-CAP65). The 1996 boxes (57,000 today) are not 1965 data")],
+        note=CROWD_NOTE["boca-juniors-ground"]),
+    "estudiantes-la-plata-ground": dict(key="estudiantes-la-plata-ground", sources=[
+            "https://www.diariodecuyo.com.ar/noticias/un-gigante-sin-casa-propia-880894.html",
+            "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"],
+        caps=[(1965, 28000, L, "old wooden-stand 1 y 57 held about 28,000 (two reads, both undated; es wp later 23,200 after a fence/seating cut, undated; RB3-CAP65). Hosted Estudiantes 2-2 Boca on 2 May 1965 (gate $2,779,660: the ECON-ANCHOR65 anchor)")],
+        note=CROWD_NOTE["estudiantes-la-plata-ground"]),
     "argentinos-juniors-ground": dict(key="argentinos-juniors-ground", name="Estadio Asociación Atlética Argentinos Juniors", opened=1940,
         desc="Villa General Mitre (La Paternal).",
         note="Named 'Estadio AA Argentinos Juniors' 1940-1983 (es infobox, read twice); opened 27 Apr 1940 v Barracas Central 2-1 (ground rented in 1939, construction began). No capacity, lights or record printed for the 1960s-70s; the generated capacity stays. The 10,000 of 1925-37 belongs to the earlier ground."),
@@ -217,6 +227,7 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
         row = rows[spec["key"]]
         srcs = list(row.get("sources") or [])
         led.touch(gid, g, "sources")
+        srcs += [u for u in spec.get("sources", []) if u not in srcs]
         for s in srcs:
             if s not in g["sources"]:
                 g["sources"].append(s)

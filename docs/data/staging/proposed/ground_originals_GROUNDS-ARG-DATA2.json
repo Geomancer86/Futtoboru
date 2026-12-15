@@ -33,7 +33,10 @@
         "https://www.rsssf.org/tablesa/arg65.html",
         "https://en.wikipedia.org/wiki/La_Bombonera",
         "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
-      ]
+      ],
+      "capacityHistory": null,
+      "capacity": 61500,
+      "setupCapacity": 61500
     },
     "central-cordoba-rosario-ground": {
       "sources": [
@@ -131,7 +134,10 @@
       "sources": [
         "https://www.rsssf.org/tablesa/arg65.html",
         "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
-      ]
+      ],
+      "capacityHistory": null,
+      "capacity": 61500,
+      "setupCapacity": 61500
     },
     "excursionistas-buenos-aires-ground": {
       "sources": [
