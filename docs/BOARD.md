@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-FAST-591 (D31: Jenkins fast #591 red on 59d1e9db1, 28 of 6953 failed; B3 second session d8892145) | BOOK3PRO | `b3/FIX-FAST-591` | 2026-12-15 |
 | SQGAP-APPLY-B (apply RB3-SQGAP5 (Scotland) + RB3-SQGAP6 (25 English clubs) into the 1965-66 pack; John Nicholson placed at Doncaster) | BOOK3PRO | `b3/SQGAP-APPLY-B` | 2026-12-15 |
-| RB3-LFC-AGM2 (research: Liverpool 1968 AGM page (1966-67 comparisons) + /tag/balance-sheet pages 2-5 on playupliverpool.com, after the 429 hour) | BOOK3PRO | `b3/RB3-LFC-AGM2` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
