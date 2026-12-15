@@ -309,6 +309,20 @@ public final class FixtureOffers {
         }
     }
 
+    /**
+     * SEEN-M1: a short note on the offer letter when the guarantee rests on an economy the data does not source (none
+     * with the "Show record marks" switch off); the visitors' economy is the one the sum is read from.
+     */
+    public static String guaranteeNote(com.rndmodgames.futtoboru.system.SaveGame game, Match match,
+            com.rndmodgames.futtoboru.data.Club visitor) {
+        if (!com.rndmodgames.futtoboru.ui.RecordMarks.enabled() || match == null || match.getMatchDateTime() == null
+                || !com.rndmodgames.futtoboru.engine.finances.FinanceEstimates.friendlyGuarantee(game, visitor,
+                        match.getMatchDateTime().toLocalDate())) {
+            return "";
+        }
+        return " " + LanguageModLoader.getValue("fixture_offer_guarantee_estimated");
+    }
+
     /** The terms as text, from the language bundle ("a guarantee of £5.00"). */
     public static String describe(FriendlyTerms terms) {
         if (terms == null) {

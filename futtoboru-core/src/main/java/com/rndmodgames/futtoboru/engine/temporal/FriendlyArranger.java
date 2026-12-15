@@ -392,7 +392,8 @@ public class FriendlyArranger {
                 + com.rndmodgames.futtoboru.engine.grounds.KickOffLight.letterLine( // POL-KICKOFF-LIGHT
                         com.rndmodgames.futtoboru.engine.grounds.KickOffLight.of(FixtureOffers.atmosphere(), game(),
                                 match), match.getMatchDateTime())
-                + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match)); // FC-01c
+                + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match) // FC-01c
+                + FixtureOffers.guaranteeNote(game(), match, away ? to : from)); // SEEN-M1
         message.setIsRead(false);
         message.setIsDeleted(false);
         com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(message,
@@ -1079,7 +1080,8 @@ public class FriendlyArranger {
         String body = agreed ? LanguageModLoader.getValue("fixture_counter_agreed_body")
                 : LanguageModLoader.getValue("fixture_counter_refused_body");
         LetterTokens.set(message, fill(body, LetterTokens.club(from), date, ground, agreed
-                ? FixtureOffers.describe(match.getFriendlyTerms())
+                ? FixtureOffers.describe(match.getFriendlyTerms()) + FixtureOffers.guaranteeNote(game(), match, // SEEN-M1
+                        to.getId().equals(match.getHomeClubId()) ? from : to)
                 : LanguageModLoader.getValue(reasonKey != null ? reasonKey : Reason.TOO_LATE.key)));
         message.setIsRead(false);
         message.setIsDeleted(false);

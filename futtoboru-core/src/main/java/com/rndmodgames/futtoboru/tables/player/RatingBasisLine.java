@@ -39,6 +39,10 @@ public final class RatingBasisLine {
             }
             return new Line(text, RatingProfile.stars(basis.r(), basis.confidence()));
         }
+        if (basis.kind() == RatingBasis.Kind.BAND) { // SEEN-M1: made from his club's band: stars as wide as the prior's
+            return !own || basis.r() == null ? null
+                    : new Line(LanguageModLoader.getValue("rat_basis_band"), RatingProfile.stars(basis.r(), 0.0));
+        }
         // the c = 0 prior (or an evidence row with no counted fact): no record found, his club's reserve level
         String text = LanguageModLoader.getValue("rat_basis_prior");
         if (!own) {

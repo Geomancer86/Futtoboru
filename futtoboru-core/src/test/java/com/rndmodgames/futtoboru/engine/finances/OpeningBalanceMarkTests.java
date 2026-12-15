@@ -17,6 +17,7 @@ class OpeningBalanceMarkTests extends BaseTest {
     @AfterAll
     static void finish() {
         DatabaseLoader.resetDatabaseLoaderInstance();
+        DatabaseLoader.chooseStartSeason(null); // SEEN-M1: the start season chosen here must not leak to the next class
     }
 
     @Test

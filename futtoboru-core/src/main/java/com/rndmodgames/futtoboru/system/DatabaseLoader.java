@@ -1643,8 +1643,11 @@ public class DatabaseLoader {
     public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
         GameData.Evidence ev = rating.evidence();
         // FILL-R: a generated man's banded R has no confidence and no counted facts: no evidence line (as his tier had)
-        if (!rating.continuous() || ev == null && rating.confidence() == null) {
+        if (!rating.continuous()) {
             return com.rndmodgames.futtoboru.data.RatingBasis.hand();
+        }
+        if (ev == null && rating.confidence() == null) { // SEEN-M1: his club's band, an estimate
+            return com.rndmodgames.futtoboru.data.RatingBasis.band(rating.r());
         }
         return new com.rndmodgames.futtoboru.data.RatingBasis(com.rndmodgames.futtoboru.data.RatingBasis.Kind.EVIDENCE,
                 rating.r(), rating.confidence(), ev == null ? null : ev.leagueApps(),

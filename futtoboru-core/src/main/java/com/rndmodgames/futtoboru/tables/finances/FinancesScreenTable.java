@@ -139,6 +139,10 @@ public class FinancesScreenTable extends VisTable {
                     + (wages.basisKey() != null ? " " + LanguageModLoader.getValue(wages.basisKey()) : ""));
             budget.setName(WAGE_BUDGET_NAME);
             page.add(budget).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
+            String boardWhy = boardWagesMark(club); // SEEN-M1
+            if (boardWhy != null) {
+                page.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated(boardWhy)).left().padLeft(gap).row();
+            }
             VisLabel keeping = WrapLabel.wrapped(wages.keepingLine(club)); // FIX-REV88-09b: words and stars
             keeping.setName(WAGE_KEEPING_NAME);
             keeping.setColor(UiTheme.color(wages.over() ? "state.negative" : "state.positive"));
@@ -227,10 +231,11 @@ public class FinancesScreenTable extends VisTable {
         // G-13: friendly guarantees, season and month; then the season's whole income
         LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
         VisTable ledger = new VisTable(true);
+        String guaranteeWhy = guaranteeMark(club); // SEEN-M1: the guarantee is a game estimate where the economy is
         guaranteeRow(ledger, "finances_guarantees_received", FriendlyGuarantee.received(club, getCurrentSeasonStart()),
-                FriendlyGuarantee.received(club, monthStart), "state.positive");
+                FriendlyGuarantee.received(club, monthStart), "state.positive", guaranteeWhy);
         guaranteeRow(ledger, "finances_guarantees_paid", FriendlyGuarantee.paid(club, getCurrentSeasonStart()),
-                FriendlyGuarantee.paid(club, monthStart), "state.negative");
+                FriendlyGuarantee.paid(club, monthStart), "state.negative", guaranteeWhy);
         // BUG-09: the prize money and the members' subscriptions (season)
         plainRow(ledger, "finances_income_prize", club.getSeasonPrizeIncome());
         plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club), gateMark(club)); // SEEN-67
@@ -331,7 +336,8 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel,
                 estimateMark(FinanceEstimates.fares(gameData()), "record_estimated_fares_tip"));
         BigDecimal guaranteesPaid = FriendlyGuarantee.paid(club, getCurrentSeasonStart());
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_guarantees"), guaranteesPaid);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_guarantees"), guaranteesPaid,
+                guaranteeMark(club)); // SEEN-M1
         // MONEY-EVENTS-b: a loan repayment is an expense line of its own
         BigDecimal loanRepaid = com.rndmodgames.futtoboru.engine.finances.MoneyEvents.repaidSince(club,
                 getCurrentSeasonStart());
@@ -396,7 +402,7 @@ public class FinancesScreenTable extends VisTable {
         com.rndmodgames.futtoboru.engine.finances.WageBudget wages = com.rndmodgames.futtoboru.engine.finances.WageBudget
                 .of(currentGame, club);
         head.add(FinanceDesk.strip(club, currentGame.getGameDate(), getCurrentSeasonStart(), balanceBlock(club), wages,
-                ContractTerms.wageBill(club, false), reading.wageBill())).left().growX().row();
+                ContractTerms.wageBill(club, false), reading.wageBill(), boardWagesMark(club))).left().growX().row();
         return head;
     }
 
@@ -1246,9 +1252,24 @@ public class FinancesScreenTable extends VisTable {
         return sum;
     }
 
-    /** G-13: one guarantee row: label, season amount, month amount. */
-    private void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken) {
-        t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
+    /** SEEN-M1: the tooltip key of the "estimated" mark of the friendly guarantee lines, or null */
+    private String guaranteeMark(Club club) {
+        return currentGame == null || currentGame.getGameDate() == null ? null
+                : estimateMark(FinanceEstimates.friendlyGuarantee(currentGame, club,
+                        currentGame.getGameDate().toLocalDate()), "record_estimated_guarantee_tip");
+    }
+
+    /** SEEN-M1: the tooltip key of the "estimated" mark of the wage bill as the board reads it, or null */
+    private String boardWagesMark(Club club) {
+        return estimateMark(FinanceEstimates.boardWages(currentGame, club), "record_estimated_board_wages_tip");
+    }
+
+    /** SEEN-M1: a guarantee row with the quiet "estimated" mark beside its label when {@code whyKey} is not null */
+    private void guaranteeRow(VisTable t, String key, BigDecimal season, BigDecimal month, String colorToken,
+            String whyKey) {
+        VisLabel label = com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key);
+        t.add(whyKey == null ? label : com.rndmodgames.futtoboru.ui.RecordMarks.beside(label,
+                com.rndmodgames.futtoboru.ui.RecordMarks.estimated(whyKey))).left().minWidth(UiTheme.size("col.xwide"));
         amount(t, season, season.signum() != 0 ? colorToken : null);
         VisLabel monthLabel = Cards.tinted(LanguageModLoader.format("finances_guarantees_month", books(month)),
                 month.signum() != 0 ? colorToken : "text.secondary");

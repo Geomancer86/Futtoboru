@@ -375,6 +375,11 @@ public class CommitteeScreenTable extends VisTable {
         if (meansLine != null) {
             card.add(Cards.prose(meansLine, "text.secondary")).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest())
                     .padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm")).row();
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.enabled()
+                    && com.rndmodgames.futtoboru.engine.finances.FinanceEstimates.boardWages(currentGame, club)) { // SEEN-M1
+                card.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_board_wages_tip")).colspan(2)
+                        .left().padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm")).row();
+            }
         }
         // GRD-01a: close-season ground works, each a motion of its own (the same vote, the same minute book)
         Cards.sectionKey(card, "ground_works_heading", 2);
