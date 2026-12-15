@@ -745,12 +745,20 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
     wpath = proposed / "withdrawn.json"
     wd = _read(wpath) if wpath.exists() else {}
     taken = set(people) | other_ids | retired | set(wd.get("person") or {})
+    in_squads = {pid: r["club"] for r in squads for pid in r["players"]}
+    # FIX-ARG-REDS: a man of another season's staged squads only (a 1967 record whose births research cites the same
+    # article, ARG67-BIRTHS-APPLY) is never the 1965 man's link: the 1965 squad keeps its own record (D108 joins the two).
+    later = set()
+    for f in (staging / "seasons").glob("*/squads.json"):
+        if f.parent.name != SEASON:
+            later |= {pid for r in _read(f) for pid in r.get("players") or []}
     by_url = {}
     for p in people.values():
+        if p["id"] in later and p["id"] not in in_squads:
+            continue
         for s in p.get("sources") or []:
             by_url.setdefault(_url_key(s), p["id"])
     overlaps = _overlaps(proposed)
-    in_squads = {pid: r["club"] for r in squads for pid in r["players"]}
     rep = {"clubs": {}, "held": [], "linked": [], "added": [], "retired": {}}
 
     def sourced(row):
