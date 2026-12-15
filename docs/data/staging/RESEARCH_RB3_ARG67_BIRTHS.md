@@ -18,3 +18,10 @@ Clubs not reached by a search pass: every club except the hand reads; the interi
 
 Code lane applies: for `sourced` and `low` rows set `born` to the csv birth and keep `confidence` placeholder-to-low per the sourced/low column
 (never `sourced` on one read); leave `none` rows alone. Roma and Ermindo Onega are in. Next research: BDFA and AFA prints for the 637 searchable men.
+
+## Second pass (RB3-ARG67-BIRTHS2)
+- BDFA refuses scripts: Cloudflare 403 on the search (buscar.asp), every player page (jugadores-*.html) and season/club-year pages, also through WebFetch. The open club page (clubese-*, historico-*) lists only all-time top players and the current squad, no 1967 squad.
+- Other squad pages found: ESPN, Soccerway, fichajes, Cancha Llena (current squads only); 11v11 and national-football-teams (national sides / no births). The AFA 1967 print (historical-lineups.com) gives full names in lineups but no births.
+- Scripted es/en Wikipedia pass (search by full name, accept only if the page text has the birth, 1967 and the club): about 20 men tried across Argentinos, Atlanta, Newell's, Boca, Banfield (about 15 s per man, stopped, one hit).
+- New reads: 1 low (Ediberto Luis Righi, Banfield, 1934-07-04, es Wikipedia "Edilberto Righi", spelling differs). Sourced 0 new, upgrades 0, disagreements 0.
+- Clubs not reached: all but the few men above; the 636 other searchable men stay `none`. Next: a source with 1967 squads and births (club history books, El Grafico squad photos with ages) or a BDFA export obtained by the producer.
