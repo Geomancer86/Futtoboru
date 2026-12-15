@@ -1,0 +1,25 @@
+club,name,person_id_or_new,born,position,league_apps,league_goals,kind,move,source,confidence,code_lane_action
+aberdeen,Jorgen Ravn,new (jorgen-ravn-1940),1940-06-03,FW striker,13,3,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season squad table (13/3); en.wikipedia Jorgen_Ravn (born 3 June 1940; career table 13 apps 3 goals 1965-66),sourced,add new person (Denmark) and to Aberdeen start squad
+aberdeen,John Ogston,new (john-ogston-1939),1939-01-15,GK,1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season (1/0); en.wikipedia John_Ogston (born 15 Jan 1939 Aberdeen; Aberdeen 1958-66),sourced,add new person and to Aberdeen start squad
+aberdeen,Ernie McGarr,ernie-mcgarr-1944,1944-03-09,GK,0,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season (0 apps; in the squad table),low,person already in staging people; add to Aberdeen squad (squad filler)
+aberdeen,Dave Bennett,dave-bennett-1938,1938-11-21,DF,11,0,in_pack,,en.wikipedia 1965-66_Aberdeen_F.C._season,sourced,none (already in pack squad)
+aberdeen,Dave Smith,dave-smith-1943,1943-11-14,MF left-sided,34,3,in_pack,,en.wikipedia 1965-66_Aberdeen_F.C._season; en.wikipedia Dave_Smith (born 14 Nov 1943),sourced,none (already in pack squad)
+aberdeen,John McCormick,not found (same-man check open),,DF,5,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read before adding
+aberdeen,Hugh Stewart,not found,,DF (not labelled in table),1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Ian Burns,not found,,MF,2,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Leif Mortensen,not found,,MF,1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read (Danish)
+aberdeen,Tony Fraser,not found,,MF,1,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Tommy White,not found,,FW,14,4,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Jimmy Smith,not found,,FW,7,1,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read; two Aberdeen Jimmy Smiths exist in the era
+aberdeen,Dave Millar,not found,,FW,6,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,Sandy Finnie,not found,,FW,3,2,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read
+aberdeen,George Scott,not found,,FW,2,1,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,needs birth year read; pack has generated Bertie Scott (not the same man)
+aberdeen,Jimmy Noble,not found,,MF,0,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,0 apps; filler
+aberdeen,Pat Wilson,not found,,MF,0,0,missing_start,,en.wikipedia 1965-66_Aberdeen_F.C._season,low,0 apps; filler
+bury,Eddie Colquhoun,eddie-colquhoun-1945,1945-03-29,CB,35,2,missing_start,,national-football-teams.com club 731 1965_1 (35/2),low,person already in staging people; add to Bury squad (one read; second read open)
+bury,Ray Pointer,ray-pointer-1936,1936-10-10,CF striker,19,17,missing_start,"Burnley to Bury 1965 (year only, no day)",national-football-teams.com (19/17); en.wikipedia Ray_Pointer (19 league apps 17 goals),sourced,person already in staging people; add to Bury squad; arrival date unknown so start squad
+bury,Alec Lindsay,alec-lindsay-1948,1948-02-27,LB,17,4,in_pack,,national-football-teams.com,low,none
+bury,Ray Parry,ray-parry-1936,1936-01-19,M,37,6,in_pack,,national-football-teams.com,low,none
+bury,Colin Bell,colin-bell-1946,1946-02-26,AM,30,10,in_pack,,national-football-teams.com,low,none
+portsmouth,Alex Wilson,alex-wilson-1933,1933-10-29,DF full back,37,1,missing_start,,national-football-teams.com club 669 (37/1); en.wikipedia Alex_Wilson_(footballer_born_1933) (born 29 Oct 1933; Portsmouth 1949-67),sourced,person already in staging people; add to Portsmouth squad
+portsmouth,Mick Mills,REJECT,1949-01-04,LB,0,0,reject,,national-football-teams.com lists him at Portsmouth 1965-66 with 0 apps,low,do NOT add: Mills was an Ipswich player from 1965; the site row looks wrong
