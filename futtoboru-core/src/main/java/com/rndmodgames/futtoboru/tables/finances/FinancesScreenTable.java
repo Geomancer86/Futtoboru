@@ -233,7 +233,7 @@ public class FinancesScreenTable extends VisTable {
                 FriendlyGuarantee.paid(club, monthStart), "state.negative");
         // BUG-09: the prize money and the members' subscriptions (season)
         plainRow(ledger, "finances_income_prize", club.getSeasonPrizeIncome());
-        plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club));
+        plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club), gateMark(club)); // SEEN-67
         // ECO-15: a member club's socio dues, booked monthly
         BigDecimal dues = com.rndmodgames.futtoboru.engine.finances.MemberClubs.duesSince(club, getCurrentSeasonStart());
         if (dues.signum() != 0 || memberRow(club) != null) {
@@ -594,7 +594,14 @@ public class FinancesScreenTable extends VisTable {
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
         balanceLabel.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.MONEY); // QOL2-U5: lowercase s and d
         balanceLabel.setColor(UiTheme.color(stateToken(balance)));
-        left.add(balanceLabel).left();
+        // SEEN-67 (D30): the opening balance is a placeholder in the start packs; the quiet mark stays beside it
+        if (com.rndmodgames.futtoboru.ui.RecordMarks.enabled()
+                && FinanceEstimates.openingBalance(gameData(), club.getDataId())) {
+            left.add(balanceLabel).left().row();
+            left.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_balance_tip")).left();
+        } else {
+            left.add(balanceLabel).left();
+        }
         poundLine(left, "finance-pound-line", balance);
         // ARG-PLAY-4 (D71 Q3): a paper-money country's gold premium of the day, "Gold at 3.2"
         java.time.LocalDate today = currentGame == null || currentGame.getGameDate() == null ? null
@@ -1197,6 +1204,20 @@ public class FinancesScreenTable extends VisTable {
     /** BUG-09: a season-income row: label and amount */
     private void plainRow(VisTable t, String key, BigDecimal season) {
         t.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left().minWidth(UiTheme.size("col.xwide"));
+        amount(t, season, season.signum() != 0 ? "state.positive" : null);
+        t.row();
+    }
+
+    /** SEEN-67: a plain row with the quiet "estimated" mark beside its label when {@code whyKey} is not null */
+    private void plainRow(VisTable t, String key, BigDecimal season, String whyKey) {
+        if (whyKey == null) {
+            plainRow(t, key, season);
+            return;
+        }
+        VisTable cell = new VisTable();
+        cell.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(Cards.tinted(LanguageModLoader.getValue(key), "text.secondary"), key)).left();
+        cell.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated(whyKey)).left().padLeft(UiTheme.space("xs"));
+        t.add(cell).left().minWidth(UiTheme.size("col.xwide"));
         amount(t, season, season.signum() != 0 ? "state.positive" : null);
         t.row();
     }
