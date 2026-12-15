@@ -47,7 +47,9 @@ def test_printed_men_are_new_records_with_no_join():
                 continue  # the short printed form, merged into its long form (BIG67-01)
             rec = people[m]
             assert rec["notes"].startswith(rep.MARK) and not rec.get("generated"), m
-            assert rec["id"].endswith("-1967") and rec["confidence"] == "placeholder", m
+            # ARG67-BIRTHS-APPLY (a63bd1ffc): a researched birth lifts him to unverified (one read) or verified (two)
+            want = "placeholder" if "RB3-ARG67-BIRTHS:" not in rec["notes"] else ("verified", "unverified")
+            assert rec["id"].endswith("-1967") and rec["confidence"] in (want if isinstance(want, tuple) else (want,)), m
 
 
 def test_a_second_run_changes_nothing():

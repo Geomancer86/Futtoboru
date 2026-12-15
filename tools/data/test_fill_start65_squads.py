@@ -57,7 +57,9 @@ def test_sourced_kept_and_generated_marked_with_v2_positions():
     # 21 men and no filler left, so Villa has 22: 2632 -> 2633 (cbe4e75c9, the only commit that changed the man count).
     # BRIT-16-APPLY re-pin (9b213287a): 196 real men of BRIT-16 replaced generated fillers (148 new persons, 32 linked), 1450 sourced +
     # 1183 generated now (was generated >= 1350).
-    assert sourced >= 1400 and generated >= 1150 and sourced + generated == 2633
+    # SQGAP-APPLY (dca61f88b, 268 fillers) + SQGAP-APPLY-B (dcc0a6889, 282 fillers) re-pin: real men of RB3-SQGAP2..6 replaced
+    # fillers: 1994 sourced + 639 generated now (was sourced >= 1400, generated >= 1150); the man count stays 2633.
+    assert sourced >= 1950 and generated >= 600 and sourced + generated == 2633
 
 
 def test_no_other_season_men_added():
