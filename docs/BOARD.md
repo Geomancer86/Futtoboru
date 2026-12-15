@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| AI-DOUBT-B (D31 from AI-DOUBT: the AI reads an opponent's usual tactic and fit/injured list exactly, the player only through watching and scouting; Adaptations.wealth ranks on true rival balances), SPD-03 (dev speed-up: test_level.py --affected also picks tests that read a golden/seed file of a changed package), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-DOUBT-B`, `ws/SPD-03`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| AI-DOUBT-B (D31 from AI-DOUBT: the AI reads an opponent's usual tactic and fit/injured list exactly, the player only through watching and scouting; Adaptations.wealth ranks on true rival balances), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-DOUBT-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
