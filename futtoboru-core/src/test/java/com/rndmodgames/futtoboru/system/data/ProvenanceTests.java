@@ -34,7 +34,8 @@ class ProvenanceTests {
         DataRecord filler = null;
         DataRecord recorded = null;
         for (DataRecord r : data.all(GameData.PERSON)) {
-            if (filler == null && Provenance.GUESS.equals(r.str("confidence"))) {
+            if (filler == null && (Boolean.TRUE.equals(r.bool("generated", false))
+                    || Provenance.GUESS.equals(r.str("confidence")) && r.strs("sources").isEmpty())) {
                 filler = r;
             }
             if (recorded == null && !Provenance.GUESS.equals(r.str("confidence")) && !r.strs("sources").isEmpty()
@@ -54,7 +55,8 @@ class ProvenanceTests {
     void theCoreFillersAreTheEightyTwoGuesses() {
         long marked = data.all(GameData.PERSON).stream().filter(r -> Provenance.madeUp(data, r.id())).count();
         long guesses = data.all(GameData.PERSON).stream()
-                .filter(r -> Provenance.GUESS.equals(r.str("confidence")) || Boolean.TRUE.equals(r.bool("generated", false)))
+                .filter(r -> Provenance.GUESS.equals(r.str("confidence")) && r.strs("sources").isEmpty()
+                        || Boolean.TRUE.equals(r.bool("generated", false)))
                 .count();
         assertEquals(guesses, marked);
         assertTrue(marked > 0);

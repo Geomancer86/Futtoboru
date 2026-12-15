@@ -16495,208 +16495,232 @@
   {
     "club": "instituto-atletico-central-cordoba",
     "players": [
-      "roberto-ribaudo-1943",
-      "roque-antonio-willington-1946",
-      "miguel-rizzo-1947",
-      "silvio-escobar-1942",
-      "jorge-cardozo-1947",
-      "alfredo-ferreira-1942",
-      "alfio-coronel-1944",
-      "osvaldo-bouzas-1942",
-      "alberto-ferrero-1939",
-      "jorge-moraes-1942",
-      "ernesto-fernandez-1940",
-      "carlos-gallo-1946",
-      "pascual-vazquez-1942",
-      "vicente-duarte-1945",
-      "ismael-roldan-1943",
-      "jose-zarate-1947",
-      "daniel-palacios-1943",
-      "modesto-muller-1943",
-      "elias-pachame-1947",
-      "bernardo-rizzo-1947"
+      "o-alvarez-instituto-atletico-central-cordoba-1967",
+      "r-alvarez-instituto-atletico-central-cordoba-1967",
+      "a-arata-instituto-atletico-central-cordoba-1967",
+      "arregui-instituto-atletico-central-cordoba-1967",
+      "balverdi-instituto-atletico-central-cordoba-1967",
+      "barrera-instituto-atletico-central-cordoba-1967",
+      "a-barrone-instituto-atletico-central-cordoba-1967",
+      "capellino-instituto-atletico-central-cordoba-1967",
+      "j-crovella-instituto-atletico-central-cordoba-1967",
+      "h-dileski-instituto-atletico-central-cordoba-1967",
+      "dilewsky-instituto-atletico-central-cordoba-1967",
+      "fontanini-instituto-atletico-central-cordoba-1967",
+      "gutierrez-instituto-atletico-central-cordoba-1967",
+      "c-lobera-instituto-atletico-central-cordoba-1967",
+      "h-lopez-instituto-atletico-central-cordoba-1967",
+      "r-lopez-instituto-atletico-central-cordoba-1967",
+      "j-maldonado-instituto-atletico-central-cordoba-1967",
+      "o-moreno-instituto-atletico-central-cordoba-1967",
+      "moyano-instituto-atletico-central-cordoba-1967",
+      "r-olmedo-instituto-atletico-central-cordoba-1967",
+      "j-pereyra-instituto-atletico-central-cordoba-1967",
+      "roca-instituto-atletico-central-cordoba-1967",
+      "j-rocca-instituto-atletico-central-cordoba-1967",
+      "j-zapata-instituto-atletico-central-cordoba-1967"
     ],
-    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30).",
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG67-08c: no sourced 1967 line-up squad: the carried-forward men of ARG67-08 stay (placeholder, D30). ARG67-INT-B: 24 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game.",
     "positions": {
-      "roberto-ribaudo-1943": {
+      "o-alvarez-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-alvarez-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-arata-instituto-atletico-central-cordoba-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "balverdi-instituto-atletico-central-cordoba-1967": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "roque-antonio-willington-1946": {
-        "position": "full-back",
-        "source": "placeholder"
+      "barrera-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "miguel-rizzo-1947": {
-        "position": "half-back",
-        "source": "placeholder"
+      "capellino-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "silvio-escobar-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
+      "j-crovella-instituto-atletico-central-cordoba-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "jorge-cardozo-1947": {
-        "position": "inside-right",
-        "source": "placeholder"
+      "h-dileski-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "alfredo-ferreira-1942": {
-        "position": "half-back",
-        "source": "placeholder"
+      "dilewsky-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "alfio-coronel-1944": {
-        "position": "centre-forward",
-        "source": "placeholder"
+      "gutierrez-instituto-atletico-central-cordoba-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "osvaldo-bouzas-1942": {
-        "position": "full-back",
-        "source": "placeholder"
+      "c-lobera-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "alberto-ferrero-1939": {
-        "position": "inside-left",
-        "source": "placeholder"
+      "h-lopez-instituto-atletico-central-cordoba-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "jorge-moraes-1942": {
-        "position": "half-back",
-        "source": "placeholder"
+      "r-lopez-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "ernesto-fernandez-1940": {
-        "position": "left-wing",
-        "source": "placeholder"
+      "o-moreno-instituto-atletico-central-cordoba-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "carlos-gallo-1946": {
+      "moyano-instituto-atletico-central-cordoba-1967": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "pascual-vazquez-1942": {
-        "position": "full-back",
-        "source": "placeholder"
+      "r-olmedo-instituto-atletico-central-cordoba-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "vicente-duarte-1945": {
-        "position": "half-back",
-        "source": "placeholder"
+      "j-pereyra-instituto-atletico-central-cordoba-1967": {
+        "position": "goalkeeper",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "ismael-roldan-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
+      "roca-instituto-atletico-central-cordoba-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "jose-zarate-1947": {
-        "position": "inside-right",
-        "source": "placeholder"
+      "j-rocca-instituto-atletico-central-cordoba-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       },
-      "daniel-palacios-1943": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "modesto-muller-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "elias-pachame-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bernardo-rizzo-1947": {
-        "position": "inside-left",
-        "source": "placeholder"
+      "j-zapata-instituto-atletico-central-cordoba-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
       }
     },
     "ratings": {
-      "roberto-ribaudo-1943": {
-        "R": 0.033,
+      "o-alvarez-instituto-atletico-central-cordoba-1967": {
+        "R": 0.069,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "roque-antonio-willington-1946": {
-        "R": 0.073,
+      "r-alvarez-instituto-atletico-central-cordoba-1967": {
+        "R": 0.037,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "miguel-rizzo-1947": {
+      "a-arata-instituto-atletico-central-cordoba-1967": {
+        "R": 0.087,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "arregui-instituto-atletico-central-cordoba-1967": {
         "R": 0.0,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "silvio-escobar-1942": {
-        "R": 0.067,
+      "balverdi-instituto-atletico-central-cordoba-1967": {
+        "R": 0.062,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "jorge-cardozo-1947": {
+      "barrera-instituto-atletico-central-cordoba-1967": {
+        "R": 0.099,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-barrone-instituto-atletico-central-cordoba-1967": {
+        "R": 0.016,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "capellino-instituto-atletico-central-cordoba-1967": {
         "R": 0.0,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "alfredo-ferreira-1942": {
+      "j-crovella-instituto-atletico-central-cordoba-1967": {
         "R": 0.0,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "alfio-coronel-1944": {
-        "R": 0.035,
+      "h-dileski-instituto-atletico-central-cordoba-1967": {
+        "R": 0.031,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "osvaldo-bouzas-1942": {
+      "dilewsky-instituto-atletico-central-cordoba-1967": {
         "R": 0.0,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "alberto-ferrero-1939": {
+      "fontanini-instituto-atletico-central-cordoba-1967": {
+        "R": 0.09,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "gutierrez-instituto-atletico-central-cordoba-1967": {
         "R": 0.0,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "jorge-moraes-1942": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ernesto-fernandez-1940": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-gallo-1946": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pascual-vazquez-1942": {
-        "R": 0.02,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "vicente-duarte-1945": {
-        "R": 0.009,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ismael-roldan-1943": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jose-zarate-1947": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "daniel-palacios-1943": {
-        "R": 0.023,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "modesto-muller-1943": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "elias-pachame-1947": {
+      "c-lobera-instituto-atletico-central-cordoba-1967": {
         "R": 0.071,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "bernardo-rizzo-1947": {
-        "R": 0.006,
+      "h-lopez-instituto-atletico-central-cordoba-1967": {
+        "R": 0.066,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-lopez-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-maldonado-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "o-moreno-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "moyano-instituto-atletico-central-cordoba-1967": {
+        "R": 0.083,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-olmedo-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-pereyra-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roca-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-rocca-instituto-atletico-central-cordoba-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-zapata-instituto-atletico-central-cordoba-1967": {
+        "R": 0.047,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -19856,10 +19880,146 @@
       "alberto-ricardo-perez-suarez-club-atletico-san-martin-mendoza-1967",
       "juan-manuel-chacon-club-atletico-san-martin-mendoza-1967",
       "sergio-abel-vazquez-club-atletico-san-martin-mendoza-1967",
-      "antonio-suarez-club-atletico-san-martin-mendoza-1967"
+      "antonio-suarez-club-atletico-san-martin-mendoza-1967",
+      "v-legrotaglie-club-atletico-san-martin-mendoza-1967",
+      "lopez-club-atletico-san-martin-mendoza-1967",
+      "a-magnani-club-atletico-san-martin-mendoza-1967",
+      "j-c-maidana-club-atletico-san-martin-mendoza-1967",
+      "r-marcucci-club-atletico-san-martin-mendoza-1967",
+      "j-c-menichetti-club-atletico-san-martin-mendoza-1967",
+      "montero-club-atletico-san-martin-mendoza-1967",
+      "a-munoz-club-atletico-san-martin-mendoza-1967",
+      "c-ojeda-club-atletico-san-martin-mendoza-1967",
+      "r-perez-suarez-club-atletico-san-martin-mendoza-1967",
+      "r-piccolo-club-atletico-san-martin-mendoza-1967",
+      "s-spadano-club-atletico-san-martin-mendoza-1967",
+      "a-torres-club-atletico-san-martin-mendoza-1967",
+      "r-troiano-club-atletico-san-martin-mendoza-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching).",
-    "ground": "club-atletico-san-martin-mendoza-ground"
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 15 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-INT-B: 37 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game.",
+    "ground": "club-atletico-san-martin-mendoza-ground",
+    "positions": {
+      "v-legrotaglie-club-atletico-san-martin-mendoza-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "lopez-club-atletico-san-martin-mendoza-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-marcucci-club-atletico-san-martin-mendoza-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "j-c-menichetti-club-atletico-san-martin-mendoza-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "montero-club-atletico-san-martin-mendoza-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-munoz-club-atletico-san-martin-mendoza-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "c-ojeda-club-atletico-san-martin-mendoza-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-perez-suarez-club-atletico-san-martin-mendoza-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "r-piccolo-club-atletico-san-martin-mendoza-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "s-spadano-club-atletico-san-martin-mendoza-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-torres-club-atletico-san-martin-mendoza-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-troiano-club-atletico-san-martin-mendoza-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      }
+    },
+    "ratings": {
+      "v-legrotaglie-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "lopez-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-magnani-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.095,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-c-maidana-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.088,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-marcucci-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-c-menichetti-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.046,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "montero-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.034,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-munoz-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.008,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "c-ojeda-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.026,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-perez-suarez-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.053,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-piccolo-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.043,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "s-spadano-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.09,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-torres-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.048,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-troiano-club-atletico-san-martin-mendoza-1967": {
+        "R": 0.052,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    }
   },
   {
     "club": "huracan-las-heras-mendoza",
@@ -21337,5 +21497,337 @@
       }
     },
     "ground": "gutierrez-sport-club-mendoza-ground"
+  },
+  {
+    "club": "club-sportivo-independiente-rivadavia",
+    "players": [
+      "j-a-cabral-club-sportivo-independiente-rivadavia-1967",
+      "l-cortez-club-sportivo-independiente-rivadavia-1967",
+      "o-dalla-benetta-club-sportivo-independiente-rivadavia-1967",
+      "d-duarte-club-sportivo-independiente-rivadavia-1967",
+      "j-s-filizzola-club-sportivo-independiente-rivadavia-1967",
+      "r-funes-club-sportivo-independiente-rivadavia-1967",
+      "r-lopez-club-sportivo-independiente-rivadavia-1967",
+      "a-merlos-club-sportivo-independiente-rivadavia-1967",
+      "a-schanz-club-sportivo-independiente-rivadavia-1967",
+      "a-vergara-club-sportivo-independiente-rivadavia-1967",
+      "c-villarroel-club-sportivo-independiente-rivadavia-1967",
+      "n-yacomo-club-sportivo-independiente-rivadavia-1967"
+    ],
+    "notes": "ARG67-INT-B: 12 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game. ARG67-INT-B: 12 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game.",
+    "positions": {
+      "j-a-cabral-club-sportivo-independiente-rivadavia-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "l-cortez-club-sportivo-independiente-rivadavia-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "o-dalla-benetta-club-sportivo-independiente-rivadavia-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "d-duarte-club-sportivo-independiente-rivadavia-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "j-s-filizzola-club-sportivo-independiente-rivadavia-1967": {
+        "position": "goalkeeper",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "r-funes-club-sportivo-independiente-rivadavia-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "r-lopez-club-sportivo-independiente-rivadavia-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "a-merlos-club-sportivo-independiente-rivadavia-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "a-schanz-club-sportivo-independiente-rivadavia-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "a-vergara-club-sportivo-independiente-rivadavia-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "c-villarroel-club-sportivo-independiente-rivadavia-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      },
+      "n-yacomo-club-sportivo-independiente-rivadavia-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/arg-mendoza67.html"
+      }
+    },
+    "ratings": {
+      "j-a-cabral-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "l-cortez-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.052,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "o-dalla-benetta-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "d-duarte-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-s-filizzola-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.08,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-funes-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.047,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-lopez-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.022,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-merlos-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-schanz-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.078,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-vergara-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.061,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "c-villarroel-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.082,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "n-yacomo-club-sportivo-independiente-rivadavia-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    }
+  },
+  {
+    "club": "estudiantes-san-luis",
+    "players": [
+      "bruna-estudiantes-san-luis-1967",
+      "f-bruno-estudiantes-san-luis-1967",
+      "calderon-estudiantes-san-luis-1967",
+      "cortez-estudiantes-san-luis-1967",
+      "j-fernandez-estudiantes-san-luis-1967",
+      "gardel-estudiantes-san-luis-1967",
+      "r-jardel-estudiantes-san-luis-1967",
+      "r-lucero-estudiantes-san-luis-1967",
+      "c-lumbia-estudiantes-san-luis-1967",
+      "manavella-estudiantes-san-luis-1967",
+      "j-mormina-estudiantes-san-luis-1967",
+      "munoz-estudiantes-san-luis-1967",
+      "pereira-estudiantes-san-luis-1967",
+      "m-pereyra-estudiantes-san-luis-1967",
+      "picco-estudiantes-san-luis-1967",
+      "a-pinto-estudiantes-san-luis-1967",
+      "pintos-estudiantes-san-luis-1967",
+      "a-quevedo-estudiantes-san-luis-1967",
+      "r-sosa-estudiantes-san-luis-1967",
+      "m-suarez-estudiantes-san-luis-1967"
+    ],
+    "notes": "ARG67-INT-B: 20 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game. ARG67-INT-B: 20 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game.",
+    "positions": {
+      "bruna-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "f-bruno-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "calderon-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "cortez-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "j-fernandez-estudiantes-san-luis-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "gardel-estudiantes-san-luis-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-jardel-estudiantes-san-luis-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-lucero-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "c-lumbia-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "munoz-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "pereira-estudiantes-san-luis-1967": {
+        "position": "goalkeeper",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "m-pereyra-estudiantes-san-luis-1967": {
+        "position": "goalkeeper",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "picco-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-pinto-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "pintos-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-quevedo-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-sosa-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "m-suarez-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      }
+    },
+    "ratings": {
+      "bruna-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "f-bruno-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "calderon-estudiantes-san-luis-1967": {
+        "R": 0.044,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "cortez-estudiantes-san-luis-1967": {
+        "R": 0.004,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-fernandez-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "gardel-estudiantes-san-luis-1967": {
+        "R": 0.039,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-jardel-estudiantes-san-luis-1967": {
+        "R": 0.055,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-lucero-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "c-lumbia-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "manavella-estudiantes-san-luis-1967": {
+        "R": 0.075,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-mormina-estudiantes-san-luis-1967": {
+        "R": 0.079,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "munoz-estudiantes-san-luis-1967": {
+        "R": 0.092,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pereira-estudiantes-san-luis-1967": {
+        "R": 0.065,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "m-pereyra-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "picco-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-pinto-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pintos-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-quevedo-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-sosa-estudiantes-san-luis-1967": {
+        "R": 0.086,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "m-suarez-estudiantes-san-luis-1967": {
+        "R": 0.064,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    }
   }
 ]
