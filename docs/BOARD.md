@@ -168,6 +168,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
 | BRIT-16c (FUT-06/D107 research, third pass: 1965-66 Div 2 / Scottish Div 1 clubs one at a time, Orient first) | BOOK3PRO | `b3/BRIT-16c` | 2026-12-14 |
 | FIX-TUC65 (D31 develop red: RegionalLeaguesTests, federacion-tucumana-primera 1965 is no longer names only since ARG67-27) | BOOK3PRO | `b3/FIX-TUC65` | 2026-12-14 |
+| BRIT-16d (FUT-06/D107 research, fourth pass: the last 14 1965-66 Div 2 / Scottish Div 1 clubs under 16 + Aberdeen births) | BOOK3PRO | `b3/BRIT-16d` | 2026-12-14 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
