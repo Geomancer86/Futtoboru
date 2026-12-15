@@ -166,7 +166,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG-CAP2 | Argentine grounds 1973-89 (Primera + Nacional clubs): dated capacities, openings, rebuilds (1978 World Cup works), ground moves and shared grounds as printed, with largest dated crowds from the MATCHDAY files as lower bounds; RB3-ARG-CAP shape; stop on 403; no Wikidata | merged (research c920a1446) | 32 grounds researched, 21 capacities (4 differs), 1978 works, ground moves 1973-89 |
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
-| BRIT-16 (FUT-06/D107 research: English Second Division + Scottish Division One 1965-66 squads to 16 real men each) | BOOK3PRO | `b3/BRIT-16` | 2026-12-14 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
