@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| AI-DOUBT-B (D31 from AI-DOUBT: the AI reads an opponent's usual tactic and fit/injured list exactly, the player only through watching and scouting; Adaptations.wealth ranks on true rival balances), FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/AI-DOUBT-B`, `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
+| FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | ARG67-28 merge (PM: the b3 branch is 3 days behind; 10 conflicts, ids re-assigned, packs rebuilt; landing now) | BOOK3PRO (speed-up session) | `b3/ARG67-28` | 2026-12-14 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
@@ -24,6 +24,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| OPP-PUBLIC | From WS AI-DOUBT-B 14 Dec (D31 parity, the other way): the player's opposition card (OppositionData.outEntries) lists every man out for any reason; the AI now sees only public absences (match injuries, 21+ days, suspensions, bans, call-ups) unless it watched them (RivalView). Give the player the same public/watched limit, with a why line ('the papers do not print a training knock'). | B3 next |
 | WK-01b | Handed from WS 14 Dec (week end): the 1965 week number by letter kind: add Talleres 1967 and a per-kind column to the probe; run on the Jenkins long tier; result into STATUS. | B3 next |
 | AI-TAC66-ID-RUN | Handed from WS 14 Dec: run the full identity dump on TOSHIBA: `./mvnw -B -pl futtoboru-core -Dtest=AiIdentityReviewDumpTest -Dsurefire.failIfNoSpecifiedTests=false -Daitac.matches=300 test`; watch Leicester (4-3-3 identity, picked 4-2-4 3/3 at n=60) and Arsenal (W-M dropped 8/22): if a club never plays its book, look at RESHAPE_MARGIN 6%. Data note: modern_identities.json dates Leeds/Spurs/Everton 4-4-2 from 1965-07 but eras.json opens 4-4-2 in England from 1966. | B3 next |
 | VIEW-SEEN-GL | Handed from WS 14 Dec: the two viewer faults only a GL frame can show (stud-mark lines in the second half; ground drawn for the recorded crowd, 8 Dec #1/#3): render ViewerShotRegressionTest scenes on a GL-capable executor or one real-match look. Draw-model sheet: futtoboru-private/match-view/view-seen-2026-12-14/. | B3 next |
