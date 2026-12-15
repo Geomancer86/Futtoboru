@@ -279,7 +279,7 @@
       "ediberto-righi-1936",
       "nelson-juan-lopez-1941",
       "adolfo-vazquez-1936",
-      "norberto-santiago-raffo-1939",
+      "norberto-raffo-1939",
       "oscar-villano-1865",
       "luis-maidana-1865",
       "ezequiel-llanos-1865",
@@ -299,10 +299,6 @@
       "nelson-juan-lopez-1941": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Nelson_Juan_L%C3%B3pez"
-      },
-      "norberto-santiago-raffo-1939": {
-        "position": "forward",
-        "source": "https://es.wikipedia.org/wiki/Norberto_Raffo"
       },
       "oscar-calics-1939": {
         "position": "full-back",
@@ -375,6 +371,10 @@
       "oscar-alvarez-1865": {
         "position": "half-back",
         "source": "placeholder"
+      },
+      "norberto-raffo-1939": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Norberto_Raffo"
       }
     },
     "ratings": {},
@@ -1150,7 +1150,7 @@
       "carlos-jose-minoian-1939",
       "walter-davoine-1935-2",
       "beny-guagliardi-1865",
-      "hector-edelmiro-antonio-1929",
+      "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
       "guillermo-escalada-piriz-1936",
       "pedro-galeano-1865",
       "eduardo-restivo-1936",
@@ -1173,10 +1173,6 @@
       "carlos-jose-minoian-1939": {
         "position": "goalkeeper",
         "source": "https://es.wikipedia.org/wiki/Carlos_Minoian"
-      },
-      "hector-edelmiro-antonio-1929": {
-        "position": "inside-left",
-        "source": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio"
       },
       "walter-davoine-1935-2": {
         "position": "full-back",
@@ -1249,6 +1245,10 @@
       "carlos-figueroa-1865": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach": {
+        "position": "inside-left",
+        "source": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio"
       }
     },
     "ratings": {},

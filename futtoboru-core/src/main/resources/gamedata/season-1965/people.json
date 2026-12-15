@@ -9229,7 +9229,7 @@
     "generated": true
   },
   {
-    "id": "hector-edelmiro-antonio-1929",
+    "id": "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
     "firstName": "Héctor Edelmiro",
     "lastName": "Antonio",
     "born": "1929-07-09",
@@ -9237,9 +9237,11 @@
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=41",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=23",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Héctor Antonio' in the AFA 1965 first-division line-ups of gimnasia-y-esgrima-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio: full name as on the article 'Héctor Edelmiro Antonio', born 1929-07-09 at Chivilcoy, Buenos Aires, position as printed 'delantero (entreala izquierdo)', club span quoted 'Gimnasia y Esgrima La Plata (1962-1966)'. Research note: article full name has a middle name ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (gimnasia-y-esgrima-la-plata, printed 'Héctor Antonio', 11 starts and 0 substitute appearances as printed; PDF pages 7, 9, 11, 13, 33, 34; RP-ARG65S)."
+    "notes": "RB3-ARG-COACH: director tecnico of gimnasia-y-esgrima-la-plata, printed \"DT: Héctor Edelmiro Antonio\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). RB3-ARG67-BIRTHS: birth 1929-07-09, low (one read); replaces the generated placeholder birth. DEDUPE65: merged the same man hector-edelmiro-antonio-1929 (placed at gimnasia-y-esgrima-la-plata in 1965): same name, same full birth date 1929-07-09. Birth source: https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Héctor Antonio' in the AFA 1965 first-division line-ups of gimnasia-y-esgrima-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio: full name as on the article 'Héctor Edelmiro Antonio', born 1929-07-09 at Chivilcoy, Buenos Aires, position as printed 'delantero (entreala izquierdo)', club span quoted 'Gimnasia y Esgrima La Plata (1962-1966)'. Research note: article full name has a middle name ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (gimnasia-y-esgrima-la-plata, printed 'Héctor Antonio', 11 starts and 0 substitute appearances as printed; PDF pages 7, 9, 11, 13, 33, 34; RP-ARG65S)."
   },
   {
     "id": "hector-fabbri-1939",
@@ -18140,6 +18142,21 @@
     "notes": "Generated filler for club-atletico-colegiales-argentina 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
   },
   {
+    "id": "norberto-raffo-1939",
+    "firstName": "Norberto",
+    "lastName": "Raffo",
+    "born": "1939-04-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Norberto_Raffo",
+      "https://en.wikipedia.org/wiki/Norberto_Raffo",
+      "https://query.wikidata.org/sparql",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg. DEDUPE65: merged the same man norberto-santiago-raffo-1939 (placed at banfield-athletic-club in 1965): same name (names differ in print: 'Norberto Santiago' / 'Norberto', same surname), same full birth date 1939-04-27. Birth source: https://es.wikipedia.org/wiki/Norberto_Raffo (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Norberto Raffo' in the AFA 1965 first-division line-ups of banfield-athletic-club (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Norberto_Raffo: full name as on the article 'Norberto Santiago Raffo', born 1939-04-27 at Avellaneda, Argentina, position as printed 'delantero', club span quoted 'Banfield \"1961 - 1966\"'. Research note: URL from es Banfield category ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Norberto Raffo', 30 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S)."
+  },
+  {
     "id": "norberto-rinaldi-1941",
     "firstName": "Norberto",
     "lastName": "Rinaldi",
@@ -18203,19 +18220,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for flandria-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
-  },
-  {
-    "id": "norberto-santiago-raffo-1939",
-    "firstName": "Norberto Santiago",
-    "lastName": "Raffo",
-    "born": "1939-04-27",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Norberto_Raffo",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Printed 'Norberto Raffo' in the AFA 1965 first-division line-ups of banfield-athletic-club (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Norberto_Raffo: full name as on the article 'Norberto Santiago Raffo', born 1939-04-27 at Avellaneda, Argentina, position as printed 'delantero', club span quoted 'Banfield \"1961 - 1966\"'. Research note: URL from es Banfield category ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (banfield-athletic-club, printed 'Norberto Raffo', 30 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S)."
   },
   {
     "id": "norberto-santillan-1943",
