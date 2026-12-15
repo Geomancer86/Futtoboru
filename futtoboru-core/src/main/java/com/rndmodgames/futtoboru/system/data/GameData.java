@@ -1212,6 +1212,8 @@ public class GameData {
     private final Map<String, Map<String, String>> seenIds = new HashMap<>();
     /** kind -> lower-case old id -> new id. */
     private final Map<String, Map<String, String>> aliases = new HashMap<>();
+    /** SAME-MAN-B (D108): the links of {@code people/same_man_links.json}, applied once after every pack is read. */
+    private final List<SameManLink> sameManLinks = new ArrayList<>();
     /** spec name -> live records in load order (squads, names, modifiers...). */
     private final Map<String, List<DataRecord>> bySpec = new HashMap<>();
     private final List<String> packs = new ArrayList<>();
@@ -2080,6 +2082,7 @@ public class GameData {
         readMods(mods);
         buildEra();
         buildContinental();
+        applySameMan();
         checkAliases();
         resolveReferences();
         resolveTexts();
@@ -2258,6 +2261,10 @@ public class GameData {
             String[] parts = f.split("/");
             if (f.equals("aliases.json")) {
                 readAliases(data, where);
+                continue;
+            }
+            if (f.equals(SAME_MAN_FILE)) {
+                readSameMan(data, where); // SAME-MAN-B (D108): applied by applySameMan after every pack
                 continue;
             }
             if (f.equals("ids.json")) {
@@ -2745,6 +2752,128 @@ public class GameData {
                     continue;
                 }
                 aliases.get(kind.name).put(a.name.toLowerCase(), a.asString());
+            }
+        }
+    }
+
+    /** SAME-MAN-B (D108): the file of same-man links (a pack file, read like {@code aliases.json}). */
+    public static final String SAME_MAN_FILE = "people/same_man_links.json";
+
+    /** SAME-MAN-B (D108): one same man: {@code people[0]} is the kept record, the rest alias onto it. */
+    record SameManLink(String id, List<String> people, String where) {
+    }
+
+    /**
+     * SAME-MAN-B (D108): reads {@code {version, rule, links: [{id, people, basis, confidence, note, evidence}]}}. A
+     * link is built only from a printed tie ({@code basis} printed-tie, a read with {@code printsTie}) or two reads of
+     * different sources ({@code basis} two-reads); a link that is neither is an error and left out.
+     */
+    private void readSameMan(JsonValue data, String where) {
+        JsonValue links = data.isObject() ? data.get("links") : null;
+        if (links == null || !links.isArray()) {
+            report.error(where, "expected an object with a `links` list");
+            return;
+        }
+        Set<String> seen = new HashSet<>();
+        int i = 0;
+        for (JsonValue l = links.child; l != null; l = l.next, i++) {
+            String w = where + ".links[" + i + "]";
+            String id = l.isObject() ? l.getString("id", null) : null;
+            JsonValue people = l.isObject() ? l.get("people") : null;
+            if (id == null || !seen.add(id)) {
+                report.error(w, id == null ? "a link needs an id" : "duplicate link `" + id + "`");
+                continue;
+            }
+            List<String> ps = new ArrayList<>();
+            for (JsonValue x = people == null || !people.isArray() ? null : people.child; x != null; x = x.next) {
+                if (x.isString() && !ps.contains(x.asString().toLowerCase())) {
+                    ps.add(x.asString().toLowerCase());
+                }
+            }
+            if (people == null || !people.isArray() || ps.size() < 2 || ps.size() != people.size) {
+                report.error(w, "link `" + id + "` needs two or more distinct person ids");
+                continue;
+            }
+            String basis = l.getString("basis", "");
+            JsonValue ev = l.get("evidence");
+            Set<String> sources = new HashSet<>();
+            boolean tie = false;
+            boolean evOk = ev != null && ev.isArray() && ev.size > 0;
+            for (JsonValue e = evOk ? ev.child : null; e != null; e = e.next) {
+                JsonValue pt = e.isObject() ? e.get("printsTie") : null;
+                if (!e.isObject() || e.getString("source", null) == null || pt == null || !pt.isBoolean()) {
+                    evOk = false;
+                    break;
+                }
+                sources.add(e.getString("source"));
+                tie |= pt.asBoolean();
+            }
+            if (!evOk) {
+                report.error(w, "link `" + id + "`: each evidence read needs source and printsTie");
+            } else if ("printed-tie".equals(basis) ? !tie : !"two-reads".equals(basis) || sources.size() < 2) {
+                report.error(w, "link `" + id + "`: needs a printed tie or two reads of different sources (never"
+                        + " inferred)");
+            } else {
+                sameManLinks.add(new SameManLink(id, ps, w));
+            }
+        }
+    }
+
+    /**
+     * SAME-MAN-B (D108): every link whose dropped ids stand in the loaded packs folds them onto its kept record: the
+     * dropped records leave the live ids and alias to the kept one (like {@code aliases.json}), so a squad, contract
+     * or text that names him reaches one man, and the dropped ids keep their numbers through the alias. A link whose
+     * ids stand in one club's squad of one season, or whose kept id no loaded pack holds, is an error and not applied;
+     * a link with no dropped id loaded does nothing. Links are never inferred.
+     */
+    private void applySameMan() {
+        List<DataRecord> squads = records("squad", null);
+        for (SameManLink link : sameManLinks) {
+            String kept = resolve(PERSON, link.people().get(0));
+            List<DataRecord> dropped = new ArrayList<>();
+            for (String p : link.people().subList(1, link.people().size())) {
+                String c = resolve(PERSON, p);
+                if (c != null && !c.equals(kept) && ids.get(PERSON).get(c) != null
+                        && !dropped.contains(ids.get(PERSON).get(c))) {
+                    dropped.add(ids.get(PERSON).get(c));
+                }
+            }
+            if (dropped.isEmpty()) {
+                continue;
+            }
+            if (kept == null) {
+                report.error(link.where(), "link `" + link.id() + "`: kept person `" + link.people().get(0)
+                        + "` is in no loaded pack");
+                continue;
+            }
+            Set<String> man = new HashSet<>();
+            man.add(kept);
+            for (DataRecord d : dropped) {
+                man.add(d.id().toLowerCase());
+            }
+            String clash = null;
+            for (DataRecord sq : squads) {
+                JsonValue players = sq.json.get("players");
+                Set<String> here = new HashSet<>();
+                for (JsonValue x = players == null ? null : players.child; x != null; x = x.next) {
+                    String c = x.isString() ? resolve(PERSON, x.asString()) : null;
+                    if (c != null && man.contains(c)) {
+                        here.add(c);
+                    }
+                }
+                if (here.size() > 1) {
+                    clash = sq.json.getString("club", "?") + " " + sq.season + ": " + new TreeSet<>(here);
+                    break;
+                }
+            }
+            if (clash != null) {
+                report.error(link.where(), "link `" + link.id() + "`: two of its ids stand in one squad (" + clash
+                        + "), so they are two men");
+                continue;
+            }
+            for (DataRecord d : dropped) {
+                kill(d);
+                aliases.get(PERSON).put(d.id().toLowerCase(), kept);
             }
         }
     }

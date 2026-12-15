@@ -33,6 +33,11 @@ futtoboru-core/src/main/resources/gamedata/
     grounds.json             stadiums: capacity, value, rent, description, sources; optional history (GRD-01)
     people.json              every real person once: firstName, lastName, born, country, confidence, sources
     aliases.json             old id -> new id, per kind, kept forever
+    people/same_man_links.json  SAME-MAN-B (D108, core only): {links: [{id, people, basis, confidence, note,
+                             evidence}]}, written from docs/data/staging/ by tools/data/promote_same_man.py; a link is a
+                             printed tie or two reads of different sources, never inferred. When a pack holding
+                             people[1:] is loaded, those records fold onto people[0] (an alias each, numbers kept);
+                             error: two of its ids in one club's squad of one season, or people[0] in no loaded pack
     ids.json                 data id -> runtime number, per kind, append-only (P2-5)
     seasons/1888-89/
       season.json            start, countries, editions (league + cup, with participants), calendar (P2-14)

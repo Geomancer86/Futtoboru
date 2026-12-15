@@ -399,11 +399,27 @@ public class DatabaseLoader {
                     persons.set(i, saved);
                 }
             }
+            java.util.Set<Long> dataNumbers = new java.util.HashSet<>();
             for (Map.Entry<String, Person> e : personsByDataId.entrySet()) {
+                dataNumbers.add(e.getValue().getId());
                 Person saved = personsById.get(e.getValue().getId());
                 if (saved != null) {
                     e.setValue(saved);
                 }
+            }
+            // SAME-MAN-B (D108): a saved man whose number is no data person's any more (a same-man link dropped his
+            // record) binds by his data id, through the alias, to the kept man, when no saved person holds that one
+            for (Person saved : gamePersons) {
+                if (saved.getDataId() == null || dataNumbers.contains(saved.getId())) {
+                    continue;
+                }
+                String kept = canonical(GameData.PERSON, saved.getDataId());
+                Person fresh = personsByDataId.get(kept);
+                if (fresh == null || fresh == saved || personsById.containsKey(fresh.getId())) {
+                    continue;
+                }
+                replace(persons, fresh, saved);
+                personsByDataId.put(kept, saved);
             }
             for (Competition competition : gameCompetitions) {
                 for (int i = 0; i < competitions.size(); i++) {
