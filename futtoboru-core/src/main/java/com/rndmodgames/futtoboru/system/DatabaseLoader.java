@@ -287,6 +287,21 @@ public class DatabaseLoader {
         holder().startSeasonChoice = seasonDataId;
     }
 
+    /**
+     * TEST-LEAK-SEASON: drops a start-season choice (and the world built for it) so the next load is the default one;
+     * {@link #resetDatabaseLoaderInstance()} alone leaves the choice. Called by the test extension after each class.
+     * Returns true when a choice was dropped. No effect when none is set.
+     */
+    public static synchronized boolean resetStartSeasonChoice() {
+        DatabaseLoader db = current;
+        if (db == null || db.startSeasonChoice == null) {
+            return false;
+        }
+        db.startSeasonChoice = null;
+        resetDatabaseLoaderInstance();
+        return true;
+    }
+
     /** START-89: the start season the database was (or will be) built for: its start state's season data id */
     public String getStartSeason() {
         return gameData != null ? gameData.startSeason() : startSeasonChoice;
