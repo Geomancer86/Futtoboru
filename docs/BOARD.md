@@ -167,6 +167,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | FIX-TUC65 (D31 develop red: RegionalLeaguesTests, federacion-tucumana-primera 1965 is no longer names only since ARG67-27) | BOOK3PRO | `b3/FIX-TUC65` | 2026-12-14 |
 | BRIT-16d (FUT-06/D107 research, fourth pass: the last 14 1965-66 Div 2 / Scottish Div 1 clubs under 16 + Aberdeen births) | BOOK3PRO | `b3/BRIT-16d` | 2026-12-14 |
 | ARG67-INT-B (D85: real interior men from ARG67-INT into the 1967 squads (part-real), filler men marked generated) | BOOK3PRO | `b3/ARG67-INT-B` | 2026-12-14 |
+| POS-65-APPLY (D107: sourced positions from POS-65 (Argentina 1967) and POS-65B (England 1965-66) over pack placeholders) | BOOK3PRO | `b3/POS-65-APPLY` | 2026-12-15 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
