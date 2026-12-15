@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-RAFFO65 (D31: the pending DEDUPE65 same-man pair norberto-santiago-raffo-1939 / norberto-raffo-1939 in the 1965 Argentina squad) | BOOK3PRO | `b3/FIX-RAFFO65` | 2026-12-15 |
 | RB3-CLUBSTR65 (D85 research: 1965 Argentine club strength, Primera B v Primera A (Colon, Quilmes sit in the A top 8; their fillers outrank real men)) | BOOK3PRO | `b3/RB3-CLUBSTR65` | 2026-12-15 |
-| FIX-FAST-591 (D31: Jenkins fast #591 red on 59d1e9db1, 28 of 6953 failed; B3 second session d8892145) | BOOK3PRO | `b3/FIX-FAST-591` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
