@@ -37,8 +37,8 @@
         "source": "https://en.wikipedia.org/wiki/Andy_Rankin"
       },
       "fred-pickering-1941": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/Fred_Pickering"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "graham-muir-1945": {
         "position": "full-back",
@@ -49,40 +49,40 @@
         "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
       },
       "gordon-west-1943": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "goalkeeper",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "tommy-wright-1944": {
         "position": "right-wing",
         "source": "placeholder"
       },
       "brian-labone-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "brian-harris-1935": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alex-scott-1936": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alex-young-1937": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "colin-harvey-1944": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "derek-temple-1938": {
         "position": "left-wing",
         "source": "placeholder"
       },
       "jimmy-gabriel-1940": {
-        "position": "goalkeeper",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "john-hurst-1947": {
         "position": "full-back",
@@ -459,8 +459,8 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-SHEWE286/y-1965"
       },
       "colin-dobson-1940": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-SHEWE286/y-1965"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "howard-wilkinson-1943": {
         "position": "forward",
@@ -480,15 +480,15 @@
       },
       "wilf-smith-1946": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "don-megson-1936": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "peter-eustace-1944": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "sam-ellis-1946": {
         "position": "inside-right",
@@ -496,7 +496,7 @@
       },
       "gerry-young-1936": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "graham-pugh-1948": {
         "position": "centre-forward",
@@ -588,12 +588,12 @@
         "source": "https://en.wikipedia.org/wiki/Ron_Yeats"
       },
       "roger-hunt-1938": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ian-st-john-1938": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alf-arrowsmith-1942": {
         "position": "forward",
@@ -613,31 +613,31 @@
       },
       "chris-lawler-1943": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "gerry-byrne-1938": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "tommy-smith-1945": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ian-callaghan-1942": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "gordon-milne-1937": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "willie-stevenson-1939": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "peter-thompson-1942": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "thomas-lowry-1945": {
         "position": "half-back",
@@ -1544,8 +1544,8 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
       "bill-foulkes-1932": {
-        "position": "half-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "nobby-stiles-1942": {
         "position": "half-back",
@@ -1556,16 +1556,16 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
       "john-aston-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "george-best-1946": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "bobby-charlton-1937": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "john-connelly-1938": {
         "position": "forward",
@@ -1576,8 +1576,8 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
       "denis-law-1940": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "jimmy-ryan-u": {
         "position": "forward",
@@ -1803,8 +1803,8 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
       "harry-burrows-1941": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "peter-dobing-1938": {
         "position": "forward",
@@ -1875,8 +1875,8 @@
         "source": "placeholder"
       },
       "maurice-setters-1936-2": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "john-woodward-u": {
         "position": "right-wing",
@@ -2622,8 +2622,8 @@
     "ground": "highbury",
     "positions": {
       "joe-baker-1940": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "tony-burns-1944": {
         "position": "goalkeeper",
@@ -2654,8 +2654,8 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
       },
       "david-court-1944": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ian-ure-1939": {
         "position": "half-back",
@@ -2670,24 +2670,24 @@
         "source": "placeholder"
       },
       "terry-neill-1942": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "don-howe-1935-2": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "billy-mccullough-1935": {
         "position": "full-back",
         "source": "placeholder"
       },
       "peter-storey-1945": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "frank-mclintock-1939": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "george-armstrong-1944": {
         "position": "left-wing",
@@ -2706,8 +2706,8 @@
         "source": "placeholder"
       },
       "alan-skirton-u": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     },
     "ratings": {
@@ -2921,7 +2921,7 @@
       },
       "mike-tindall-1941": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "bobby-park-u": {
         "position": "inside-left",
@@ -3247,8 +3247,8 @@
     "president": "harry-reynolds-1896",
     "positions": {
       "jim-storrie-1940": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "billy-bremner-1942": {
         "position": "half-back",
@@ -3267,24 +3267,24 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965"
       },
       "peter-lorimer-1946": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alan-peacock-1937": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "jack-charlton-1935": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "johnny-giles-1940": {
         "position": "half-back",
         "source": "placeholder"
       },
       "norman-hunter-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "mike-o-grady-1942": {
         "position": "full-back",
@@ -3295,8 +3295,8 @@
         "source": "placeholder"
       },
       "willie-bell-1937": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "terry-hibbitt-1947": {
         "position": "left-wing",
@@ -3315,8 +3315,8 @@
         "source": "placeholder"
       },
       "paul-reaney-1944": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "don-weston-1936": {
         "position": "half-back",
@@ -3481,8 +3481,8 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-BURFC518/y-1965"
       },
       "willie-morgan-1944": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-BURFC518/y-1965"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "harry-thomson-1940": {
         "position": "goalkeeper",
@@ -3493,24 +3493,24 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-BURFC518/y-1965"
       },
       "willie-irvine-1943": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "gordon-harris-1940": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alex-elder-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ralph-coates-1946": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "brian-oneil-1944": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "les-latcham-1942": {
         "position": "centre-forward",
@@ -3521,8 +3521,8 @@
         "source": "placeholder"
       },
       "brian-miller-1937": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ian-towers-1940": {
         "position": "half-back",
@@ -3550,7 +3550,7 @@
       },
       "sammy-todd-1945": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -3726,8 +3726,8 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965"
       },
       "tommy-robson-1944": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "peter-houseman-1945": {
         "position": "forward",
@@ -3738,28 +3738,28 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965"
       },
       "george-graham-1944": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "terry-venables-1943": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "peter-osgood-1947": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "bert-murray-1942": {
         "position": "inside-right",
         "source": "placeholder"
       },
       "ron-harris-1944": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "john-hollins-1946": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "jim-thomson-1946": {
         "position": "full-back",
@@ -3778,16 +3778,16 @@
         "source": "placeholder"
       },
       "john-boyle-1946": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "eddie-mccreadie-1940": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "marvin-hinton-1940": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -3938,20 +3938,20 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965"
       },
       "tony-brown-1945": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "clive-clark-1940": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ray-crawford-1936": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "bobby-hope-1943": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "dick-sheppard-1945": {
         "position": "goalkeeper",
@@ -3962,16 +3962,16 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965"
       },
       "john-kaye-1940": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "bobby-cram-1939": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "graham-lovett-1947": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ray-wilson-1947": {
         "position": "inside-right",
@@ -3982,8 +3982,8 @@
         "source": "placeholder"
       },
       "doug-fraser-1941": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "campbell-crawford-1943": {
         "position": "full-back",
@@ -4010,12 +4010,12 @@
         "source": "placeholder"
       },
       "ray-fairfax-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "stan-jones-1938": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -4177,8 +4177,8 @@
     "president": "tommy-gillies-1916",
     "positions": {
       "jackie-sinclair-1943": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-LEICI134/y-1965"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "peter-shilton-1949": {
         "position": "goalkeeper",
@@ -4193,8 +4193,8 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-LEICI134/y-1965"
       },
       "derek-dougan-1938": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "mike-stringfellow-1943": {
         "position": "half-back",
@@ -4210,7 +4210,7 @@
       },
       "graham-cross-1943": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "thomas-sweenie-1945": {
         "position": "centre-forward",
@@ -4221,12 +4221,12 @@
         "source": "placeholder"
       },
       "john-sjoberg-1941": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "bobby-roberts-1940": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "malcolm-clarke-1944": {
         "position": "left-wing",
@@ -4261,8 +4261,8 @@
         "source": "placeholder"
       },
       "richie-norman-1935": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -4479,12 +4479,12 @@
         "source": "placeholder"
       },
       "jimmy-robertson-1944": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "dave-mackay-1934": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "derek-possee-1946": {
         "position": "centre-forward",
@@ -4492,7 +4492,7 @@
       },
       "cyril-knowles-1944": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "keith-weller-1946": {
         "position": "inside-left",
@@ -4507,8 +4507,8 @@
         "source": "placeholder"
       },
       "laurie-brown-1937": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alan-mullery-1941": {
         "position": "half-back",
@@ -4713,16 +4713,16 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-SHEUN282/y-1965"
       },
       "mick-jones-1945": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "alan-birchenall-1945": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "inside-left",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "gil-reece-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "thomas-fenoughty-1941": {
         "position": "inside-right",
@@ -4733,12 +4733,12 @@
         "source": "placeholder"
       },
       "ken-mallender-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "keith-kettleborough-1935": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "tony-wagstaff-1944": {
         "position": "inside-left",
@@ -4746,11 +4746,11 @@
       },
       "reg-matthewson-1939": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "len-badger-1945": {
-        "position": "left-wing",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "cec-coldwell-1929": {
         "position": "full-back",
@@ -4773,12 +4773,12 @@
         "source": "placeholder"
       },
       "david-munks-1947": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "joe-shaw-1928": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -4961,20 +4961,20 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-BLAFC299/y-1965"
       },
       "des-horne-1939": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-BLAFC299/y-1965"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "tony-waiters-1937": {
         "position": "goalkeeper",
         "source": "https://www.statscrew.com/worldfootball/stats/t-BLAFC299/y-1965"
       },
       "alan-ball-1945": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ray-charnley-1935": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "centre-forward",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "leslie-lea-1942": {
         "position": "right-wing",
@@ -4986,7 +4986,7 @@
       },
       "john-green-1939": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "neil-turner-1942": {
         "position": "centre-forward",
@@ -5001,8 +5001,8 @@
         "source": "placeholder"
       },
       "jimmy-armfield-1935": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "glyn-james-1941": {
         "position": "left-wing",
@@ -5229,8 +5229,8 @@
         "source": "placeholder"
       },
       "john-mcgrath-1938": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "kit-napier-1943": {
         "position": "inside-left",
@@ -5253,8 +5253,8 @@
         "source": "placeholder"
       },
       "frank-clark-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "david-craig-1944": {
         "position": "inside-right",
@@ -5425,8 +5425,8 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965"
       },
       "chris-crowe-1939": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965"
+        "position": "right-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "david-stainwright-1948": {
         "position": "forward",
@@ -5466,11 +5466,11 @@
       },
       "peter-hindley-1944": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "henry-newton-1944": {
-        "position": "inside-left",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "david-wilson-1944": {
         "position": "half-back",
@@ -5501,12 +5501,12 @@
         "source": "placeholder"
       },
       "bob-mckinlay-1932": {
-        "position": "centre-forward",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "jeff-whitefoot-1933": {
-        "position": "full-back",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -5665,8 +5665,8 @@
     "president": "syd-collings-1901",
     "positions": {
       "george-mulhall-1936": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-SUNAF825/y-1965"
+        "position": "left-wing",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "nick-sharkey-1943": {
         "position": "forward",
@@ -5693,8 +5693,8 @@
         "source": "placeholder"
       },
       "george-herd-1936": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "inside-right",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "allan-gauden-1944": {
         "position": "inside-right",
@@ -5741,8 +5741,8 @@
         "source": "placeholder"
       },
       "len-ashurst-1939": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -5952,8 +5952,8 @@
         "source": "placeholder"
       },
       "john-dempsey-1946": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "centre-half",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "robert-drake-1943": {
         "position": "left-wing",
@@ -5985,7 +5985,7 @@
       },
       "george-cohen-1939": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://lfchistory.net/season-archive/games/7"
       }
     }
   },
@@ -6218,8 +6218,8 @@
         "source": "placeholder"
       },
       "billy-wilson-1946": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://lfchistory.net/season-archive/games/7"
       },
       "ronnie-clayton-1934": {
         "position": "half-back",
