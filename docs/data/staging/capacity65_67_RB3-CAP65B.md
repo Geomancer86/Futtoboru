@@ -21,7 +21,7 @@ Game values below these figures (Independiente, Huracan, San Lorenzo near 60,000
 mario-pardo-1943 and mario-pardo-gimnasia-y-esgrima-la-plata-1967: national-football-teams prints one Mario Pardo, b. 1943-06-01 Tandil,
 Gimnasia 1963-67, Boca 1968-70, Argentina 5 caps 1967-68. historiadeboca puts a Mario Pardo in Gimnasia's XI on 12 Jun 1966 (fecha 15);
 Anotando Futbol lists him in the 1966 squad; gelp.org lists him among players sold to Boca. No second Pardo at the club.
-The birth has a second read only through a search snippet of livefutbol (403). Row in `same_man_links_RB3-CAP65B.json` (confidence low).
+The birth has a second read only through a search snippet of livefutbol (403). Row in `proposed_low_same_man_links_RB3-CAP65B.json (one read: renamed so promote_same_man skips it until a second read)` (confidence low).
 
 ## Gaps (no 1960s figure found)
 Velez, Banfield, Lanus, Chacarita, Atlanta, Platense, Argentinos (Tabacman page 404), Ferro, Union, Estudiantes beyond CAP65's 28,000/23,200;
