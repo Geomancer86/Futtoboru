@@ -7315,6 +7315,62 @@ def load_json(path: Path, rep: Report, where: str):
     return None
 
 
+SAME_MAN_FILE = "people/same_man_links.json"
+
+
+def check_same_man(files, ids, aliases, squads_by_season, rep) -> None:
+    """SAME-MAN-B (D108), the rules GameData.applySameMan follows: a link is a printed tie or two reads of different
+    sources (never inferred); a link with a dropped id loaded needs its kept id loaded, and no two of its ids may stand
+    in one club's squad of one season (they would be two men). Links outside the loaded packs are ignored."""
+    for data, where in files:
+        links = data.get("links") if isinstance(data, dict) else None
+        if not isinstance(links, list):
+            rep.error(where, "expected an object with a `links` list")
+            continue
+        seen = set()
+        for i, l in enumerate(links):
+            w = f"{where}.links[{i}]"
+            lid = l.get("id") if isinstance(l, dict) else None
+            if not isinstance(lid, str) or lid in seen:
+                rep.error(w, "a link needs an id" if not isinstance(lid, str) else f"duplicate link `{lid}`")
+                continue
+            seen.add(lid)
+            people = l.get("people")
+            if (not isinstance(people, list) or len(people) < 2 or not all(isinstance(p, str) for p in people)
+                    or len({p.lower() for p in people}) != len(people)):
+                rep.error(w, f"link `{lid}` needs two or more distinct person ids")
+                continue
+            ev = l.get("evidence")
+            if (not isinstance(ev, list) or not ev
+                    or any(not isinstance(e, dict) or not e.get("source") or not isinstance(e.get("printsTie"), bool)
+                           for e in ev)):
+                rep.error(w, f"link `{lid}`: each evidence read needs source and printsTie")
+                continue
+            basis = l.get("basis")
+            ok = (any(e["printsTie"] for e in ev) if basis == "printed-tie"
+                  else basis == "two-reads" and len({e["source"] for e in ev}) >= 2)
+            if not ok:
+                rep.error(w, f"link `{lid}`: needs a printed tie or two reads of different sources (never inferred)")
+                continue
+            kept = resolve("person", people[0], aliases, ids)
+            dropped = {c for c in (resolve("person", p, aliases, ids) for p in people[1:]) if c and c != kept}
+            if not dropped:
+                continue
+            if kept is None:
+                rep.error(w, f"link `{lid}`: kept person `{people[0]}` is in no loaded pack")
+                continue
+            man = dropped | {kept}
+            for sid, squads in squads_by_season.items():
+                for sq in squads:
+                    if not isinstance(sq, dict):
+                        continue
+                    here = {resolve("person", p, aliases, ids) for p in sq.get("players") or [] if isinstance(p, str)}
+                    clash = here & man
+                    if len(clash) > 1:
+                        rep.error(w, f"link `{lid}`: two of its ids stand in one squad ({sq.get('club')} {sid}: "
+                                     f"{sorted(clash)}), so they are two men")
+
+
 class Scan:
     """Everything read from the packs: records with ids in load order, aliases, registries."""
 
@@ -7370,6 +7426,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_lamps: list[tuple[object, str]] = []
     era_scoring: list[tuple[object, str]] = []
     era_positions: list[tuple[object, str]] = []
+    same_man: list[tuple[object, str]] = []  # SAME-MAN-B (D108): people/same_man_links.json of every pack
     era_exh: list[tuple[object, str]] = []
     era_occ: list[tuple[object, str]] = []
     continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
@@ -7465,6 +7522,9 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
+                continue
+            if f == SAME_MAN_FILE:
+                same_man.append((data, where))
                 continue
             if parts[0] == "continental":
                 if len(parts) != 2 or not f.endswith(".json"):
@@ -7645,6 +7705,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
         check_adverts(json.loads(adverts_file.read_text(encoding="utf-8")), "gfx/adverts.json", era_atmo, rep)
     check_occasions(era_occ, rep, refs)
 
+    check_same_man(same_man, ids, aliases, squads_by_season, rep)
     # aliases: an old id must be gone, its target must exist
     for kind, table in aliases.items():
         for old, new in table.items():

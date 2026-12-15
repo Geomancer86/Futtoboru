@@ -873,13 +873,13 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CurrencyChecks.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/EraProfile.java` | 58, 84 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 135, 177, 198, 249, 624, 696, 803, 858, 861, 871, 959, 1032, 1602, 1603, 1607, 1760, 3181, 3185, 3186, 3200, 3330, 3366, 3610, 4472, 4626, 4628, 4629, 4661, 4662 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 135, 177, 198, 249, 624, 696, 803, 858, 861, 871, 959, 1032, 1604, 1605, 1609, 1762, 3310, 3314, 3315, 3329, 3459, 3495, 3739, 4601, 4755, 4757, 4758, 4790, 4791 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Ladder.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 217, 224 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/NationalData.java` | 33, 71, 529 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 12, 24, 35, 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/RecruitmentData.java` | 173 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 569, 1272, 1599, 2078, 2181, 2280, 2404, 2433, 2477, 2492, 2496, 2499, 2596 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 585, 1288, 1615, 2094, 2197, 2296, 2420, 2449, 2493, 2508, 2512, 2515, 2612 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/GameOptions.java` | 306 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/NamePool.java` | 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/generators/PlayerFame.java` | 15, 22, 30, 32, 33, 35 |

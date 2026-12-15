@@ -1,0 +1,1401 @@
+{
+  "version": 1,
+  "rule": "D108",
+  "links": [
+    {
+      "id": "same-man-adolfo-alberto-bielli-1940",
+      "people": [
+        "adolfo-alberto-bielli-1940",
+        "adolfo-alberto-bielli-rosario-central-1967",
+        "adolfo-alberto-bielli-rosario-central-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Adolfo_Bielli",
+          "cite": "own article: full name, birth 1940-06-15, club span 'Rosario Central (1965-1968)' (quoted in adolfo-alberto-bielli-1940)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed 'Adolfo Alberto BIELLI' (adolfo-alberto-bielli-rosario-central-1967)",
+          "prints": "the full name at the club in 1967; not the tie to adolfo-alberto-bielli-1940",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=63",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club rosario-central: printed 'Adolfo Alberto BIELLI' (adolfo-alberto-bielli-rosario-central-1968)",
+          "prints": "the full name at the club in 1968; not the tie to adolfo-alberto-bielli-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-agustin-enrique-irusta-1942",
+      "people": [
+        "agustin-enrique-irusta-1942",
+        "agustin-enrique-irusta-san-lorenzo-de-almagro-1967",
+        "agustin-enrique-irusta-san-lorenzo-de-almagro-1968",
+        "agustin-enrique-irusta-san-lorenzo-de-almagro-1969",
+        "agustin-enrique-irusta-san-lorenzo-de-almagro-1970",
+        "agustin-enrique-irusta-san-lorenzo-de-almagro-1971",
+        "agustin-enrique-irusta-san-lorenzo-de-almagro-1972"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Agust%C3%ADn_Irusta_(futbolista)",
+          "cite": "own article: full name, birth 1942-07-19, club span 'San Lorenzo de Almagro | 1963-1976' (quoted in agustin-enrique-irusta-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed 'Agustín Enrique Irusta' (agustin-enrique-irusta-san-lorenzo-de-almagro-1967)",
+          "prints": "the full name at the club in 1967; not the tie to agustin-enrique-irusta-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club san-lorenzo-de-almagro: printed 'Agustín Enrique IRUSTA' (agustin-enrique-irusta-san-lorenzo-de-almagro-1968)",
+          "prints": "the full name at the club in 1968; not the tie to agustin-enrique-irusta-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club san-lorenzo-de-almagro: printed 'Agustín Enrique Irusta' (agustin-enrique-irusta-san-lorenzo-de-almagro-1969)",
+          "prints": "the full name at the club in 1969; not the tie to agustin-enrique-irusta-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club san-lorenzo-de-almagro: printed 'Agustín Enrique Irusta' (agustin-enrique-irusta-san-lorenzo-de-almagro-1970)",
+          "prints": "the full name at the club in 1970; not the tie to agustin-enrique-irusta-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=8",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1971 line-ups, club san-lorenzo-de-almagro: printed 'Agustín Enrique Irusta' (agustin-enrique-irusta-san-lorenzo-de-almagro-1971)",
+          "prints": "the full name at the club in 1971; not the tie to agustin-enrique-irusta-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1972.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1972 line-ups, club san-lorenzo-de-almagro: printed 'Agustín Enrique IRUSTA' (agustin-enrique-irusta-san-lorenzo-de-almagro-1972)",
+          "prints": "the full name at the club in 1972; not the tie to agustin-enrique-irusta-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-alberto-rendo-1940",
+      "people": [
+        "alberto-rendo-1940",
+        "alberto-rendo-san-lorenzo-de-almagro-1967",
+        "alberto-rendo-san-lorenzo-de-almagro-1968",
+        "alberto-rendo-san-lorenzo-de-almagro-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Alberto_Rendo",
+          "cite": "own article: full name, birth 1940-01-03, club span 'San Lorenzo de Almagro (1965-1969)' (quoted in alberto-rendo-1940)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed 'Alberto RENDO' (alberto-rendo-san-lorenzo-de-almagro-1967)",
+          "prints": "the full name at the club in 1967; not the tie to alberto-rendo-1940",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club san-lorenzo-de-almagro: printed 'Alberto RENDO' (alberto-rendo-san-lorenzo-de-almagro-1968)",
+          "prints": "the full name at the club in 1968; not the tie to alberto-rendo-1940",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club san-lorenzo-de-almagro: printed 'Alberto RENDO' (alberto-rendo-san-lorenzo-de-almagro-1969)",
+          "prints": "the full name at the club in 1969; not the tie to alberto-rendo-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-alfio-basile-1943",
+      "people": [
+        "alfio-basile-1943",
+        "alfio-basile-racing-club-avellaneda-1967",
+        "alfio-basile-racing-club-avellaneda-1968",
+        "alfio-basile-racing-club-avellaneda-1969",
+        "alfio-basile-racing-club-avellaneda-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Alfio_Basile",
+          "cite": "own article: full name, birth 1943-11-01, club span 'Racing Club | Argentina | 1964-1970' (quoted in alfio-basile-1943)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club racing-club-avellaneda: printed 'Alfio BASILE' (alfio-basile-racing-club-avellaneda-1967)",
+          "prints": "the full name at the club in 1967; not the tie to alfio-basile-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club racing-club-avellaneda: printed 'Alfio BASILE' (alfio-basile-racing-club-avellaneda-1968)",
+          "prints": "the full name at the club in 1968; not the tie to alfio-basile-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club racing-club-avellaneda: printed 'Alfio BASILE' (alfio-basile-racing-club-avellaneda-1969)",
+          "prints": "the full name at the club in 1969; not the tie to alfio-basile-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club racing-club-avellaneda: printed 'Alfio BASILE' (alfio-basile-racing-club-avellaneda-1970)",
+          "prints": "the full name at the club in 1970; not the tie to alfio-basile-1943",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-angel-clemente-rojas-1944-2",
+      "people": [
+        "angel-clemente-rojas-1944-2",
+        "angel-clemente-rojas-boca-juniors-1967",
+        "angel-clemente-rojas-boca-juniors-1968",
+        "angel-clemente-rojas-boca-juniors-1969",
+        "angel-clemente-rojas-boca-juniors-1970",
+        "angel-clemente-rojas-boca-juniors-1971"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/%C3%81ngel_Clemente_Rojas",
+          "cite": "own article: full name, birth 1944-08-28, club span 'Boca Juniors | Argentina | 1963-1971' (quoted in angel-clemente-rojas-1944-2)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=14",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club boca-juniors: printed 'Ángel Clemente ROJAS' (angel-clemente-rojas-boca-juniors-1967)",
+          "prints": "the full name at the club in 1967; not the tie to angel-clemente-rojas-1944-2",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club boca-juniors: printed 'Ángel Clemente ROJAS' (angel-clemente-rojas-boca-juniors-1968)",
+          "prints": "the full name at the club in 1968; not the tie to angel-clemente-rojas-1944-2",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club boca-juniors: printed 'Ángel Clemente ROJAS' (angel-clemente-rojas-boca-juniors-1969)",
+          "prints": "the full name at the club in 1969; not the tie to angel-clemente-rojas-1944-2",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club boca-juniors: printed 'Ángel Clemente ROJAS' (angel-clemente-rojas-boca-juniors-1970)",
+          "prints": "the full name at the club in 1970; not the tie to angel-clemente-rojas-1944-2",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=21",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1971 line-ups, club boca-juniors: printed 'Ángel Clemente ROJAS' (angel-clemente-rojas-boca-juniors-1971)",
+          "prints": "the full name at the club in 1971; not the tie to angel-clemente-rojas-1944-2",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-angel-manuel-silva-1942",
+      "people": [
+        "angel-manuel-silva-1942",
+        "angel-manuel-silva-club-atletico-lanus-1967",
+        "angel-manuel-silva-club-atletico-lanus-1968",
+        "angel-manuel-silva-club-atletico-lanus-1969",
+        "angel-manuel-silva-club-atletico-lanus-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/%C3%81ngel_Silva",
+          "cite": "own article: full name, birth 1942-03-05, club span 'Lanús: 1964-1970 (career table)' (quoted in angel-manuel-silva-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-lanus: printed 'Ángel Manuel SILVA' (angel-manuel-silva-club-atletico-lanus-1967)",
+          "prints": "the full name at the club in 1967; not the tie to angel-manuel-silva-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club club-atletico-lanus: printed 'Ángel Manuel SILVA' (angel-manuel-silva-club-atletico-lanus-1968)",
+          "prints": "the full name at the club in 1968; not the tie to angel-manuel-silva-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club club-atletico-lanus: printed 'Ángel Manuel SILVA' (angel-manuel-silva-club-atletico-lanus-1969)",
+          "prints": "the full name at the club in 1969; not the tie to angel-manuel-silva-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club club-atletico-lanus: printed 'Ángel Manuel SILVA' (angel-manuel-silva-club-atletico-lanus-1970)",
+          "prints": "the full name at the club in 1970; not the tie to angel-manuel-silva-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-carlos-angel-biasutto-1946",
+      "people": [
+        "carlos-angel-biasutto-1946",
+        "carlos-angel-biasutto-club-atletico-atlanta-1967",
+        "carlos-angel-biasutto-club-atletico-atlanta-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Carlos_Biasutto",
+          "cite": "own article: full name, birth 1946-02-22, club span 'Atlanta \"1965-1968\"; text \"entre 1965 y 1968\"' (quoted in carlos-angel-biasutto-1946)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-atlanta: printed 'Carlos Ángel BIASUTTO' (carlos-angel-biasutto-club-atletico-atlanta-1967)",
+          "prints": "the full name at the club in 1967; not the tie to carlos-angel-biasutto-1946",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club club-atletico-atlanta: printed 'Carlos Ángel BIASUTTO' (carlos-angel-biasutto-club-atletico-atlanta-1968)",
+          "prints": "the full name at the club in 1968; not the tie to carlos-angel-biasutto-1946",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-daniel-alberto-willington-1942",
+      "people": [
+        "daniel-alberto-willington-1942",
+        "daniel-alberto-willington-velez-sarsfield-1967",
+        "daniel-alberto-willington-velez-sarsfield-1968",
+        "daniel-alberto-willington-velez-sarsfield-1969",
+        "daniel-alberto-willington-velez-sarsfield-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Daniel_Willington",
+          "cite": "own article: full name, birth 1942-09-01, club span 'Vélez Sarsfield | 1962-1971' (quoted in daniel-alberto-willington-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club velez-sarsfield: printed 'Daniel Alberto WILLINGTON' (daniel-alberto-willington-velez-sarsfield-1967)",
+          "prints": "the full name at the club in 1967; not the tie to daniel-alberto-willington-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club velez-sarsfield: printed 'Daniel Alberto WILLINGTON' (daniel-alberto-willington-velez-sarsfield-1968)",
+          "prints": "the full name at the club in 1968; not the tie to daniel-alberto-willington-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club velez-sarsfield: printed 'Daniel Alberto WILLINGTON' (daniel-alberto-willington-velez-sarsfield-1969)",
+          "prints": "the full name at the club in 1969; not the tie to daniel-alberto-willington-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club velez-sarsfield: printed 'Daniel Alberto WILLINGTON' (daniel-alberto-willington-velez-sarsfield-1970)",
+          "prints": "the full name at the club in 1970; not the tie to daniel-alberto-willington-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-dante-mircoli-1947",
+      "people": [
+        "dante-mircoli-1947",
+        "dante-mircoli-club-atletico-independiente-1967",
+        "dante-mircoli-club-atletico-independiente-1968",
+        "dante-mircoli-club-atletico-independiente-1969",
+        "dante-mircoli-club-atletico-independiente-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Dante_Mircoli",
+          "cite": "own article: full name, birth 1947-03-12, club span 'Independiente \"1965-1970\"' (quoted in dante-mircoli-1947)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=48",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-independiente: printed 'Dante MIRCOLI' (dante-mircoli-club-atletico-independiente-1967)",
+          "prints": "the full name at the club in 1967; not the tie to dante-mircoli-1947",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=7",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club club-atletico-independiente: printed 'Dante MIRCOLI' (dante-mircoli-club-atletico-independiente-1968)",
+          "prints": "the full name at the club in 1968; not the tie to dante-mircoli-1947",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club club-atletico-independiente: printed 'Dante MIRCOLI' (dante-mircoli-club-atletico-independiente-1969)",
+          "prints": "the full name at the club in 1969; not the tie to dante-mircoli-1947",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club club-atletico-independiente: printed 'Dante MIRCOLI' (dante-mircoli-club-atletico-independiente-1970)",
+          "prints": "the full name at the club in 1970; not the tie to dante-mircoli-1947",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-eduardo-flores-1944",
+      "people": [
+        "eduardo-flores-1944",
+        "eduardo-flores-estudiantes-la-plata-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Eduardo_Flores",
+          "cite": "own article: full name, birth 1944-04-23, club span 'infobox Estudiantes de La Plata (1962-1972); career section \"1962-1971 Estudiantes de La Plata\"' (quoted in eduardo-flores-1944)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club estudiantes-la-plata: printed 'Eduardo Flores' (eduardo-flores-estudiantes-la-plata-1966)",
+          "prints": "the full name at the club in 1966; not the tie to eduardo-flores-1944",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-eduardo-restivo-1936",
+      "people": [
+        "eduardo-restivo-1936",
+        "eduardo-restivo-gimnasia-y-esgrima-la-plata-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Eduardo_Restivo",
+          "cite": "own article: full name, birth 1936-12-17, club span 'Gimnasia La Plata \"1965-1966\"; text \"En 1965 se trasladó a Gimnasia La Plata, estando allí hasta el año 1966\"' (quoted in eduardo-restivo-1936)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=52",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club gimnasia-y-esgrima-la-plata: printed 'Eduardo Restivo' (eduardo-restivo-gimnasia-y-esgrima-la-plata-1966)",
+          "prints": "the full name at the club in 1966; not the tie to eduardo-restivo-1936",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-enrique-jose-topini-1938",
+      "people": [
+        "enrique-jose-topini-1938",
+        "enrique-jose-topini-platense-1966",
+        "enrique-jose-topini-platense-1967",
+        "enrique-jose-topini-platense-1968",
+        "enrique-jose-topini-platense-1969",
+        "enrique-jose-topini-platense-1970",
+        "enrique-jose-topini-platense-1971"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Enrique_Topini",
+          "cite": "own article: full name, birth 1938-05-10, club span 'Platense \"1959-1973\" (table)' (quoted in enrique-jose-topini-1938)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club platense: printed 'Enrique José Topini' (enrique-jose-topini-platense-1966)",
+          "prints": "the full name at the club in 1966; not the tie to enrique-jose-topini-1938",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club platense: printed 'Enrique José Topini' (enrique-jose-topini-platense-1967)",
+          "prints": "the full name at the club in 1967; not the tie to enrique-jose-topini-1938",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club platense: printed 'Enrique José TOPINI' (enrique-jose-topini-platense-1968)",
+          "prints": "the full name at the club in 1968; not the tie to enrique-jose-topini-1938",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club platense: printed 'Enrique José TOPINI' (enrique-jose-topini-platense-1969)",
+          "prints": "the full name at the club in 1969; not the tie to enrique-jose-topini-1938",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club platense: printed 'Enrique José TOPINI' (enrique-jose-topini-platense-1970)",
+          "prints": "the full name at the club in 1970; not the tie to enrique-jose-topini-1938",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1971 line-ups, club platense: printed 'Enrique José TOPINI' (enrique-jose-topini-platense-1971)",
+          "prints": "the full name at the club in 1971; not the tie to enrique-jose-topini-1938",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-enry-juan-barale-1941",
+      "people": [
+        "enry-juan-barale-1941",
+        "enry-juan-barale-estudiantes-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Enry_Barale",
+          "cite": "own article: full name, birth 1941-11-16, club span 'Estudiantes de La Plata | 1965-1968' (quoted in enry-juan-barale-1941)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club estudiantes-la-plata: printed 'Enry Juan BARALE' (enry-juan-barale-estudiantes-la-plata-1967)",
+          "prints": "the full name at the club in 1967; not the tie to enry-juan-barale-1941",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-felipe-ribaudo-1940",
+      "people": [
+        "felipe-ribaudo-1940",
+        "felipe-ribaudo-ferro-carril-oeste-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Felipe_Ribaudo",
+          "cite": "own article: full name, birth 1940-09-01, club span 'infobox Ferro Carril Oeste (1960-1966); text \"Volvió a Ferro en 1964 para quedarse hasta 1967\"' (quoted in felipe-ribaudo-1940)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club ferro-carril-oeste: printed 'Felipe Ribaudo' (felipe-ribaudo-ferro-carril-oeste-1966)",
+          "prints": "the full name at the club in 1966; not the tie to felipe-ribaudo-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-hector-rodolfo-veira-1946",
+      "people": [
+        "hector-rodolfo-veira-1946",
+        "hector-rodolfo-veira-san-lorenzo-de-almagro-1967",
+        "hector-rodolfo-veira-san-lorenzo-de-almagro-1968",
+        "hector-rodolfo-veira-san-lorenzo-de-almagro-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Veira",
+          "cite": "own article: full name, birth 1946-05-29, club span 'San Lorenzo | Argentina | 1963-1969' (quoted in hector-rodolfo-veira-1946)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed 'Héctor Rodolfo VEIRA' (hector-rodolfo-veira-san-lorenzo-de-almagro-1967)",
+          "prints": "the full name at the club in 1967; not the tie to hector-rodolfo-veira-1946",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club san-lorenzo-de-almagro: printed 'Héctor Rodolfo VEIRA' (hector-rodolfo-veira-san-lorenzo-de-almagro-1968)",
+          "prints": "the full name at the club in 1968; not the tie to hector-rodolfo-veira-1946",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club san-lorenzo-de-almagro: printed 'Héctor Rodolfo VEIRA' (hector-rodolfo-veira-san-lorenzo-de-almagro-1969)",
+          "prints": "the full name at the club in 1969; not the tie to hector-rodolfo-veira-1946",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jaime-donald-martinoli-1940",
+      "people": [
+        "jaime-donald-martinoli-1940",
+        "jaime-donald-martinoli-racing-club-avellaneda-1967",
+        "jaime-donald-martinoli-racing-club-avellaneda-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jaime_Martinoli",
+          "cite": "own article: full name, birth 1940-10-05, club span 'infobox Racing Club (1965 - 1968); text debut 18 May 1965' (quoted in jaime-donald-martinoli-1940)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club racing-club-avellaneda: printed 'Jaime Donald MARTINOLI' (jaime-donald-martinoli-racing-club-avellaneda-1967)",
+          "prints": "the full name at the club in 1967; not the tie to jaime-donald-martinoli-1940",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=20",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club racing-club-avellaneda: printed 'Jaime Donald MARTINOLI' (jaime-donald-martinoli-racing-club-avellaneda-1968)",
+          "prints": "the full name at the club in 1968; not the tie to jaime-donald-martinoli-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jose-agustin-mesiano-1942",
+      "people": [
+        "jose-agustin-mesiano-1942",
+        "jose-agustin-mesiano-rosario-central-1967",
+        "jose-agustin-mesiano-rosario-central-1968",
+        "jose-agustin-mesiano-rosario-central-1969",
+        "jose-agustin-mesiano-rosario-central-1970",
+        "jose-agustin-mesiano-rosario-central-1971",
+        "jose-agustin-mesiano-rosario-central-1972"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Agust%C3%ADn_Mesiano",
+          "cite": "own article: full name, birth 1942-05-01, club span 'Rosario Central | Argentina | 1965-1972' (quoted in jose-agustin-mesiano-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed 'José Agustín MESIANO' (jose-agustin-mesiano-rosario-central-1967)",
+          "prints": "the full name at the club in 1967; not the tie to jose-agustin-mesiano-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club rosario-central: printed 'José Agustín MESIANO' (jose-agustin-mesiano-rosario-central-1968)",
+          "prints": "the full name at the club in 1968; not the tie to jose-agustin-mesiano-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club rosario-central: printed 'José Agustín MESIANO' (jose-agustin-mesiano-rosario-central-1969)",
+          "prints": "the full name at the club in 1969; not the tie to jose-agustin-mesiano-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club rosario-central: printed 'José Agustín MESIANO' (jose-agustin-mesiano-rosario-central-1970)",
+          "prints": "the full name at the club in 1970; not the tie to jose-agustin-mesiano-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1971 line-ups, club rosario-central: printed 'José Agustín MESIANO' (jose-agustin-mesiano-rosario-central-1971)",
+          "prints": "the full name at the club in 1971; not the tie to jose-agustin-mesiano-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1972.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1972 line-ups, club rosario-central: printed 'José Agustín MESIANO' (jose-agustin-mesiano-rosario-central-1972)",
+          "prints": "the full name at the club in 1972; not the tie to jose-agustin-mesiano-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jose-casares-1938",
+      "people": [
+        "jose-casares-1938",
+        "jose-casares-rosario-central-1966",
+        "jose-casares-rosario-central-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Casares_(futbolista)",
+          "cite": "own article: full name, birth 1938-10-15, club span 'Rosario Central (1960-1967)' (quoted in jose-casares-1938)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club rosario-central: printed 'José Casares' (jose-casares-rosario-central-1966)",
+          "prints": "the full name at the club in 1966; not the tie to jose-casares-1938",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed 'José CASARES' (jose-casares-rosario-central-1967)",
+          "prints": "the full name at the club in 1967; not the tie to jose-casares-1938",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jose-malleo-1944",
+      "people": [
+        "jose-malleo-1944",
+        "jose-malleo-argentinos-juniors-1966",
+        "jose-malleo-argentinos-juniors-1967",
+        "jose-malleo-argentinos-juniors-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Malleo",
+          "cite": "own article: full name, birth 1944-01-29, club span 'Argentinos Juniors infobox 1965-1968, clubs table 1965-1969; text \"en cuatro temporadas (1965-1968)\"' (quoted in jose-malleo-1944)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=16",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club argentinos-juniors: printed 'José Malleo' (jose-malleo-argentinos-juniors-1966)",
+          "prints": "the full name at the club in 1966; not the tie to jose-malleo-1944",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club argentinos-juniors: printed 'José MALLEO' (jose-malleo-argentinos-juniors-1967)",
+          "prints": "the full name at the club in 1967; not the tie to jose-malleo-1944",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club argentinos-juniors: printed 'José MALLEO' (jose-malleo-argentinos-juniors-1968)",
+          "prints": "the full name at the club in 1968; not the tie to jose-malleo-1944",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jose-rafael-albrecht-1941",
+      "people": [
+        "jose-rafael-albrecht-1941",
+        "jose-rafael-albrecht-san-lorenzo-de-almagro-1967",
+        "jose-rafael-albrecht-san-lorenzo-de-almagro-1968",
+        "jose-rafael-albrecht-san-lorenzo-de-almagro-1969",
+        "jose-rafael-albrecht-san-lorenzo-de-almagro-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Rafael_Albrecht",
+          "cite": "own article: full name, birth 1941-08-23, club span 'club table: San Lorenzo \"1963-1970\"; text: \"lo incorporó en 1963\", \"entre 1963 y 1970\"' (quoted in jose-rafael-albrecht-1941)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed 'José Rafael ALBRECHT' (jose-rafael-albrecht-san-lorenzo-de-almagro-1967)",
+          "prints": "the full name at the club in 1967; not the tie to jose-rafael-albrecht-1941",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club san-lorenzo-de-almagro: printed 'José Rafael ALBRECHT' (jose-rafael-albrecht-san-lorenzo-de-almagro-1968)",
+          "prints": "the full name at the club in 1968; not the tie to jose-rafael-albrecht-1941",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club san-lorenzo-de-almagro: printed 'José Rafael ALBRECHT' (jose-rafael-albrecht-san-lorenzo-de-almagro-1969)",
+          "prints": "the full name at the club in 1969; not the tie to jose-rafael-albrecht-1941",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club san-lorenzo-de-almagro: printed 'José Rafael ALBRECHT' (jose-rafael-albrecht-san-lorenzo-de-almagro-1970)",
+          "prints": "the full name at the club in 1970; not the tie to jose-rafael-albrecht-1941",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-jose-yudica-1936",
+      "people": [
+        "jose-yudica-1936",
+        "jose-yudica-platense-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Yudica",
+          "cite": "own article: full name, birth 1936-02-26, club span 'Platense: 1965-1966 (infobox table)' (quoted in jose-yudica-1936)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club platense: printed 'José Yudica' (jose-yudica-platense-1966)",
+          "prints": "the full name at the club in 1966; not the tie to jose-yudica-1936",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-carlos-cardenas-1945",
+      "people": [
+        "juan-carlos-cardenas-1945",
+        "juan-carlos-cardenas-racing-club-avellaneda-1967",
+        "juan-carlos-cardenas-racing-club-avellaneda-1968",
+        "juan-carlos-cardenas-racing-club-avellaneda-1969",
+        "juan-carlos-cardenas-racing-club-avellaneda-1970",
+        "juan-carlos-cardenas-racing-club-avellaneda-1971",
+        "juan-carlos-cardenas-racing-club-avellaneda-1972"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas",
+          "cite": "own article: full name, birth 1945-07-25, club span 'infobox Racing Club 1962-1972; Clubes section Racing Club 1964-1972' (quoted in juan-carlos-cardenas-1945)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club racing-club-avellaneda: printed 'Juan Carlos CARDENAS' (juan-carlos-cardenas-racing-club-avellaneda-1967)",
+          "prints": "the full name at the club in 1967; not the tie to juan-carlos-cardenas-1945",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club racing-club-avellaneda: printed 'Juan Carlos CARDENAS' (juan-carlos-cardenas-racing-club-avellaneda-1968)",
+          "prints": "the full name at the club in 1968; not the tie to juan-carlos-cardenas-1945",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=9",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club racing-club-avellaneda: printed 'Juan Carlos CARDENAS' (juan-carlos-cardenas-racing-club-avellaneda-1969)",
+          "prints": "the full name at the club in 1969; not the tie to juan-carlos-cardenas-1945",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club racing-club-avellaneda: printed 'Juan Carlos CARDENAS' (juan-carlos-cardenas-racing-club-avellaneda-1970)",
+          "prints": "the full name at the club in 1970; not the tie to juan-carlos-cardenas-1945",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1971 line-ups, club racing-club-avellaneda: printed 'Juan Carlos CARDENAS' (juan-carlos-cardenas-racing-club-avellaneda-1971)",
+          "prints": "the full name at the club in 1971; not the tie to juan-carlos-cardenas-1945",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1972.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1972 line-ups, club racing-club-avellaneda: printed 'Juan Carlos CARDENAS' (juan-carlos-cardenas-racing-club-avellaneda-1972)",
+          "prints": "the full name at the club in 1972; not the tie to juan-carlos-cardenas-1945",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-carlos-carone-1942",
+      "people": [
+        "juan-carlos-carone-1942",
+        "juan-carlos-carone-velez-sarsfield-1967",
+        "juan-carlos-carone-velez-sarsfield-1968",
+        "juan-carlos-carone-velez-sarsfield-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Carone",
+          "cite": "own article: full name, birth 1942-05-18, club span 'Vélez Sarsfield | Argentina | 1964-1969' (quoted in juan-carlos-carone-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club velez-sarsfield: printed 'Juan Carlos CARONE' (juan-carlos-carone-velez-sarsfield-1967)",
+          "prints": "the full name at the club in 1967; not the tie to juan-carlos-carone-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=25",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club velez-sarsfield: printed 'Juan Carlos CARONE' (juan-carlos-carone-velez-sarsfield-1968)",
+          "prints": "the full name at the club in 1968; not the tie to juan-carlos-carone-1942",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club velez-sarsfield: printed 'Juan Carlos CARONE' (juan-carlos-carone-velez-sarsfield-1969)",
+          "prints": "the full name at the club in 1969; not the tie to juan-carlos-carone-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-carlos-puntorero-1942",
+      "people": [
+        "juan-carlos-puntorero-1942",
+        "juan-carlos-puntorero-club-atletico-atlanta-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Carlos_Puntorero",
+          "cite": "own article: full name, birth 1942-02-21, club span 'Club Atlético Atlanta \"1962 - 1967\"; text \"jugó seis temporadas entre 1962 y 1967\"' (quoted in juan-carlos-puntorero-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-atlanta: printed 'Juan Carlos PUNTORERO' (juan-carlos-puntorero-club-atletico-atlanta-1967)",
+          "prints": "the full name at the club in 1967; not the tie to juan-carlos-puntorero-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-carlos-rulli-1937",
+      "people": [
+        "juan-carlos-rulli-1937",
+        "juan-carlos-rulli-racing-club-avellaneda-1967",
+        "juan-carlos-rulli-racing-club-avellaneda-1968",
+        "juan-carlos-rulli-racing-club-avellaneda-1969",
+        "juan-carlos-rulli-racing-club-avellaneda-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Carlos_Rulli",
+          "cite": "own article: full name, birth 1937-04-11, club span 'club table: Racing Club \"1965-1970\"; text: incorporated by Racing \"en 1965\"' (quoted in juan-carlos-rulli-1937)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club racing-club-avellaneda: printed 'Juan Carlos RULLI' (juan-carlos-rulli-racing-club-avellaneda-1967)",
+          "prints": "the full name at the club in 1967; not the tie to juan-carlos-rulli-1937",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club racing-club-avellaneda: printed 'Juan Carlos RULLI' (juan-carlos-rulli-racing-club-avellaneda-1968)",
+          "prints": "the full name at the club in 1968; not the tie to juan-carlos-rulli-1937",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club racing-club-avellaneda: printed 'Juan Carlos RULLI' (juan-carlos-rulli-racing-club-avellaneda-1969)",
+          "prints": "the full name at the club in 1969; not the tie to juan-carlos-rulli-1937",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club racing-club-avellaneda: printed 'Juan Carlos RULLI' (juan-carlos-rulli-racing-club-avellaneda-1970)",
+          "prints": "the full name at the club in 1970; not the tie to juan-carlos-rulli-1937",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-carlos-sconfianza-1943",
+      "people": [
+        "juan-carlos-sconfianza-1943",
+        "juan-carlos-sconfianza-san-lorenzo-de-almagro-1967",
+        "juan-carlos-sconfianza-san-lorenzo-de-almagro-1968",
+        "juan-carlos-sconfianza-san-lorenzo-de-almagro-1969",
+        "juan-carlos-sconfianza-san-lorenzo-de-almagro-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Carlos_Sconfianza",
+          "cite": "own article: full name, birth 1943-07-13, club span 'club table: San Lorenzo de Almagro \"1963-1970\"; text: debut 4 August 1963, \"siete años\"' (quoted in juan-carlos-sconfianza-1943)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=11",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club san-lorenzo-de-almagro: printed 'Juan Carlos SCONFIANZA' (juan-carlos-sconfianza-san-lorenzo-de-almagro-1967)",
+          "prints": "the full name at the club in 1967; not the tie to juan-carlos-sconfianza-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club san-lorenzo-de-almagro: printed 'Juan Carlos SCONFIANZA' (juan-carlos-sconfianza-san-lorenzo-de-almagro-1968)",
+          "prints": "the full name at the club in 1968; not the tie to juan-carlos-sconfianza-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club san-lorenzo-de-almagro: printed 'Juan Carlos SCONFIANZA' (juan-carlos-sconfianza-san-lorenzo-de-almagro-1969)",
+          "prints": "the full name at the club in 1969; not the tie to juan-carlos-sconfianza-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=6",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club san-lorenzo-de-almagro: printed 'Juan Carlos SCONFIANZA' (juan-carlos-sconfianza-san-lorenzo-de-almagro-1970)",
+          "prints": "the full name at the club in 1970; not the tie to juan-carlos-sconfianza-1943",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-juan-jose-de-mario-1941",
+      "people": [
+        "juan-jose-de-mario-1941",
+        "juan-jose-de-mario-club-atletico-lanus-1967",
+        "juan-jose-de-mario-club-atletico-lanus-1968",
+        "juan-jose-de-mario-club-atletico-lanus-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_De_Mario",
+          "cite": "own article: full name, birth 1941-09-29, club span 'CA Lanús | Argentina | 1964-1969' (quoted in juan-jose-de-mario-1941)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=8",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club club-atletico-lanus: printed 'Juan José DE MARIO' (juan-jose-de-mario-club-atletico-lanus-1967)",
+          "prints": "the full name at the club in 1967; not the tie to juan-jose-de-mario-1941",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club club-atletico-lanus: printed 'Juan José DE MARIO' (juan-jose-de-mario-club-atletico-lanus-1968)",
+          "prints": "the full name at the club in 1968; not the tie to juan-jose-de-mario-1941",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club club-atletico-lanus: printed 'Juan José DE MARIO' (juan-jose-de-mario-club-atletico-lanus-1969)",
+          "prints": "the full name at the club in 1969; not the tie to juan-jose-de-mario-1941",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-julio-alas-1943",
+      "people": [
+        "julio-alas-1943",
+        "julio-alas-boca-juniors-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Julio_Alas",
+          "cite": "own article: full name, birth 1943-07-19, club span 'clubs table: Boca Juniors \"1964 - 1967\"; text \"Jugó para el club hasta 1967\"' (quoted in julio-alas-1943)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=8",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club boca-juniors: printed 'Julio ALAS' (julio-alas-boca-juniors-1967)",
+          "prints": "the full name at the club in 1967; not the tie to julio-alas-1943",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-marcos-conigliaro-1942",
+      "people": [
+        "marcos-conigliaro-1942",
+        "marcos-conigliaro-estudiantes-la-plata-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Marcos_Conigliaro",
+          "cite": "own article: full name, birth 1942-12-09, club span 'Estudiantes de La Plata | 1965-1970' (quoted in marcos-conigliaro-1942)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=3",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club estudiantes-la-plata: printed 'Marcos Conigliaro' (marcos-conigliaro-estudiantes-la-plata-1966)",
+          "prints": "the full name at the club in 1966; not the tie to marcos-conigliaro-1942",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-nelson-juan-lopez-1941",
+      "people": [
+        "nelson-juan-lopez-1941",
+        "nelson-juan-lopez-banfield-athletic-club-1967",
+        "nelson-juan-lopez-banfield-athletic-club-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Nelson_Juan_L%C3%B3pez",
+          "cite": "own article: full name, birth 1941-06-24, club span 'Banfield \"1964-1968\"' (quoted in nelson-juan-lopez-1941)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club banfield-athletic-club: printed 'Nelson Juan LOPEZ' (nelson-juan-lopez-banfield-athletic-club-1967)",
+          "prints": "the full name at the club in 1967; not the tie to nelson-juan-lopez-1941",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club banfield-athletic-club: printed 'Nelson Juan LOPEZ' (nelson-juan-lopez-banfield-athletic-club-1968)",
+          "prints": "the full name at the club in 1968; not the tie to nelson-juan-lopez-1941",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-norberto-claudio-bautista-1940",
+      "people": [
+        "norberto-claudio-bautista-1940",
+        "norberto-claudio-bautista-rosario-central-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista",
+          "cite": "own article: full name, birth 1940-12-30, club span 'Rosario Central 1959-1967 (119 apps)' (quoted in norberto-claudio-bautista-1940)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=13",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed 'Norberto Claudio BAUTISTA' (norberto-claudio-bautista-rosario-central-1967)",
+          "prints": "the full name at the club in 1967; not the tie to norberto-claudio-bautista-1940",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-norberto-menendez-1936-2",
+      "people": [
+        "norberto-menendez-1936-2",
+        "norberto-menendez-1936"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Norberto_Men%C3%A9ndez",
+          "cite": "own article: full name Norberto Menendez, born 1936-12-14 at Buenos Aires (quoted in norberto-menendez-1936-2)",
+          "prints": "name + full birth date; not the tie to the other id",
+          "printsTie": false
+        },
+        {
+          "source": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads",
+          "cite": "1958 World Cup squad of Argentina, Norberto Menendez, birth date 14 December 1936, club Boca Juniors (as printed, quoted in norberto-menendez-1936)",
+          "prints": "name + full birth date + club; not the tie to the other id",
+          "printsTie": false
+        }
+      ],
+      "note": "BIRTH-EQ: two documents print the same full birth date; both place him at Boca Juniors (A 1965 AFA print, B 1966 squad record); es article not Wikidata"
+    },
+    {
+      "id": "same-man-omar-wehbe-1944",
+      "people": [
+        "omar-wehbe-1944",
+        "omar-wehbe-velez-sarsfield-1966",
+        "omar-wehbe-velez-sarsfield-1967",
+        "omar-wehbe-velez-sarsfield-1968",
+        "omar-wehbe-velez-sarsfield-1969",
+        "omar-wehbe-velez-sarsfield-1970"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Omar_Wehbe",
+          "cite": "own article: full name, birth 1944-08-15, club span 'Vélez Sarsfield \"1965 - 1970\"; debut 19 December 1965' (quoted in omar-wehbe-1944)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=25",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1966 line-ups, club velez-sarsfield: printed 'Omar Wehbe' (omar-wehbe-velez-sarsfield-1966)",
+          "prints": "the full name at the club in 1966; not the tie to omar-wehbe-1944",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club velez-sarsfield: printed 'Omar WEHBE' (omar-wehbe-velez-sarsfield-1967)",
+          "prints": "the full name at the club in 1967; not the tie to omar-wehbe-1944",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=61",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club velez-sarsfield: printed 'Omar WEHBE' (omar-wehbe-velez-sarsfield-1968)",
+          "prints": "the full name at the club in 1968; not the tie to omar-wehbe-1944",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club velez-sarsfield: printed 'Omar WEHBE' (omar-wehbe-velez-sarsfield-1969)",
+          "prints": "the full name at the club in 1969; not the tie to omar-wehbe-1944",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=22",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1970 line-ups, club velez-sarsfield: printed 'Omar WEHBE' (omar-wehbe-velez-sarsfield-1970)",
+          "prints": "the full name at the club in 1970; not the tie to omar-wehbe-1944",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-otto-norberto-sesana-1943",
+      "people": [
+        "otto-norberto-sesana-1943",
+        "otto-norberto-sesana-rosario-central-1967",
+        "otto-norberto-sesana-rosario-central-1968",
+        "otto-norberto-sesana-rosario-central-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Otto_Sesana",
+          "cite": "own article: full name, birth 1943-07-16, club span 'Rosario Central (1963-1969)' (quoted in otto-norberto-sesana-1943)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed 'Otto Norberto SESANA' (otto-norberto-sesana-rosario-central-1967)",
+          "prints": "the full name at the club in 1967; not the tie to otto-norberto-sesana-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club rosario-central: printed 'Otto Norberto SESANA' (otto-norberto-sesana-rosario-central-1968)",
+          "prints": "the full name at the club in 1968; not the tie to otto-norberto-sesana-1943",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club rosario-central: printed 'Otto Norberto SESANA' (otto-norberto-sesana-rosario-central-1969)",
+          "prints": "the full name at the club in 1969; not the tie to otto-norberto-sesana-1943",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-raul-horacio-madero-1939",
+      "people": [
+        "raul-horacio-madero-1939",
+        "raul-horacio-madero-estudiantes-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Horacio_Madero",
+          "cite": "own article: full name, birth 1939-05-21, club span 'Estudiantes de La Plata | 1963 - 1969' (quoted in raul-horacio-madero-1939)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club estudiantes-la-plata: printed 'Raúl Horacio MADERO' (raul-horacio-madero-estudiantes-la-plata-1967)",
+          "prints": "the full name at the club in 1967; not the tie to raul-horacio-madero-1939",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-ricardo-ramon-palma-1945",
+      "people": [
+        "ricardo-ramon-palma-1945",
+        "ricardo-ramon-palma-rosario-central-1967",
+        "ricardo-ramon-palma-rosario-central-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Ricardo_Palma_(futbolista)",
+          "cite": "own article: full name, birth 1945-08-01, club span 'Rosario Central \"1964-1968\"' (quoted in ricardo-ramon-palma-1945)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=9",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club rosario-central: printed 'Ricardo Ramón PALMA' (ricardo-ramon-palma-rosario-central-1967)",
+          "prints": "the full name at the club in 1967; not the tie to ricardo-ramon-palma-1945",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club rosario-central: printed 'Ricardo Ramón PALMA' (ricardo-ramon-palma-rosario-central-1968)",
+          "prints": "the full name at the club in 1968; not the tie to ricardo-ramon-palma-1945",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-roberto-domingo-rogel-1944",
+      "people": [
+        "roberto-domingo-rogel-1944",
+        "roberto-domingo-rogel-gimnasia-y-esgrima-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Roberto_Rogel",
+          "cite": "own article: full name, birth 1944-07-20, club span 'Gimnasia y Esgrima (LP) \"1963-1967\"' (quoted in roberto-domingo-rogel-1944)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club gimnasia-y-esgrima-la-plata: printed 'Roberto Domingo ROGEL' (roberto-domingo-rogel-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "the full name at the club in 1967; not the tie to roberto-domingo-rogel-1944",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    },
+    {
+      "id": "same-man-roberto-jesus-puppo-1937",
+      "people": [
+        "roberto-jesus-puppo-1937",
+        "roberto-jesus-puppo-argentinos-juniors-1967",
+        "roberto-jesus-puppo-argentinos-juniors-1968",
+        "roberto-jesus-puppo-argentinos-juniors-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://es.wikipedia.org/wiki/Roberto_Puppo",
+          "cite": "own article: full name, birth 1937-01-15, club span 'Argentinos Juniors: 1962-1969' (quoted in roberto-jesus-puppo-1937)",
+          "prints": "name + full birth date + club span; not the tie to the other ids",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1967 line-ups, club argentinos-juniors: printed 'Roberto Jesús PUPPO' (roberto-jesus-puppo-argentinos-juniors-1967)",
+          "prints": "the full name at the club in 1967; not the tie to roberto-jesus-puppo-1937",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1968 line-ups, club argentinos-juniors: printed 'Roberto Jesús PUPPO' (roberto-jesus-puppo-argentinos-juniors-1968)",
+          "prints": "the full name at the club in 1968; not the tie to roberto-jesus-puppo-1937",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5",
+          "cite": "AFA Cronicas y Estadisticas 1a Division 1969 line-ups, club argentinos-juniors: printed 'Roberto Jesús PUPPO' (roberto-jesus-puppo-argentinos-juniors-1969)",
+          "prints": "the full name at the club in 1969; not the tie to roberto-jesus-puppo-1937",
+          "printsTie": false
+        }
+      ],
+      "note": "ARG-SPAN: the article's span covers each season of the AFA print below; one man at the club by that name"
+    }
+  ]
+}
