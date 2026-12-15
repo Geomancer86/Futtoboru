@@ -404,6 +404,58 @@ def java_rows():
     return out
 
 
+NOTE_WORDS = {"balance": "balance", "wageBill": "wage bill", "subscriptions": "members money", "foreignGuarantee": "foreign guarantee"}
+
+
+def club_report(pack, season, club):
+    """SEEN-67: the placeholder numbers one club's career meets, read from its pack (data only, no club id in code).
+
+    Returns [(screen, field, how_many, example)] ranked by how many figures the secretary reads; only unsourced ones.
+    """
+    base = GD / pack
+    sq = next(x for x in load(base / "seasons" / season / "squads.json") if x["club"] == club)
+    people = {p["id"]: p for p in load(base / "people.json")}
+    notes = sq.get("notes", "")
+    rows = []
+    for fld, screen in (("balance", "Finances: bank balance"), ("wageBill", "Finances: wage bill, every contract wage"),
+                        ("subscriptions", "Finances: members' money"), ("foreignGuarantee", "Friendly offers: guarantee")):
+        if sq.get(fld) is not None and re.search(r"%s [0-9.]+[^.;]*placeholder" % NOTE_WORDS[fld], notes):
+            rows.append((screen, fld, 1, sq[fld]))
+    men = [people.get(pid) for pid in sq["players"]]
+    gen = sum(1 for m in men if m and m.get("generated"))
+    born = sum(1 for m in men if m and m.get("confidence") in UNSOURCED)
+    r = sq.get("ratings", {})
+    rate = sum(1 for v in r.values() if "placeholder" in v.get("source", "") or "generated" in v.get("source", ""))
+    if rate:
+        rows.append(("Squad list, player card: rating stars", "ratings", rate, "%d of %d men" % (rate, len(sq["players"]))))
+    pos = sum(1 for v in sq.get("positions", {}).values() if v.get("source") == "placeholder")
+    if pos:
+        rows.append(("Squad list: position", "positions", pos, "%d of %d men" % (pos, len(sq["players"]))))
+    if born:
+        rows.append(("Player card: birth date, age", "people.born", born, "%d of %d men" % (born, len(men))))
+    if gen:
+        rows.append(("Player card: whole man generated", "people", gen, "%d men" % gen))
+    for post in ("manager", "president"):
+        m = people.get(sq.get(post))
+        if m and m.get("confidence") in UNSOURCED:
+            rows.append(("Staff and committee pages: " + post, post, 1, m["id"]))
+    gid = sq.get("ground")
+    for gf in (base / "grounds.json", GD / "core/grounds.json", GD / "season-1965/grounds.json"):
+        g = next((x for x in load(gf) if x.get("id") == gid), None) if gf.exists() else None
+        if g:
+            ch = [h for h in g.get("capacityHistory", []) if unsourced(h)]
+            if ch or "placeholder" in (g.get("notes") or ""):
+                rows.append(("Club page and ground card: capacity", "capacity", 1, (ch[-1] if ch else g)["capacity"] if ch else g.get("capacity")))
+            if any(unsourced(t) for t in g.get("tenureHistory", [])):
+                rows.append(("Ground card: value, land, rent", "tenureHistory", 1, "owned, value generated"))
+            break
+    for fname, screen in (("economy.json", "Finances: gates, admission, friendlies"), ("contracts.json", "Contract screen: wage band")):
+        row = next((x for x in load(base / "seasons" / season / fname) if x.get("standing") == "league"), None)
+        if row and unsourced(row):
+            rows.append((screen, fname, 1, "league row is placeholder"))
+    return sorted(rows, key=lambda x: -x[2])
+
+
 AREA_ORDER = ["economy", "contracts", "grounds", "people", "staff", "laws", "stature", "fans", "morale", "training",
               "health", "committee", "competitions", "career"]
 
@@ -432,6 +484,11 @@ def render(rows):
 
 
 def main(argv):
+    if "--club" in argv:  # SEEN-67: --club <pack> <season> <club>
+        i = argv.index("--club")
+        for screen, fld, n, ex in club_report(*argv[i + 1:i + 4]):
+            print("%-50s %-16s n=%-3d %s" % (screen, fld, n, ex))
+        return 0
     rows = build()
     text = render(rows)
     if "--check" in argv:

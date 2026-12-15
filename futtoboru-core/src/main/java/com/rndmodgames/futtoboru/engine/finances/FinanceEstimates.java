@@ -65,6 +65,27 @@ public final class FinanceEstimates {
                 || Provenance.kind(economy.getConfidence(), economy.getSources()) != Provenance.Kind.SOURCE;
     }
 
+    /** the squad note's clause on the opening balance: "balance 63300 gbp is a placeholder", "balance 11646000 ars-mn and ... placeholders" */
+    private static final java.util.regex.Pattern BALANCE_GUESS = java.util.regex.Pattern
+            .compile("balance [0-9.]+ \\S+[^.;]*placeholder");
+
+    /**
+     * SEEN-67: @return true when the club's opening bank balance is a guess: its squad record of the start pack names the
+     * balance a placeholder in its notes (the balance field itself has no confidence of its own)
+     */
+    public static boolean openingBalance(GameData data, String clubDataId) {
+        if (data == null || clubDataId == null) {
+            return false;
+        }
+        String club = data.resolve(GameData.CLUB, clubDataId);
+        for (DataRecord sq : data.records("squad", null)) {
+            if (club != null && club.equals(sq.ref("club")) && sq.str("notes") != null) {
+                return BALANCE_GUESS.matcher(sq.str("notes")).find();
+            }
+        }
+        return false;
+    }
+
     private static boolean anyEstimated(GameData data, String... ids) {
         if (data == null) {
             return false;

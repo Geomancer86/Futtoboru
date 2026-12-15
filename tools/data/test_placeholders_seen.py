@@ -33,3 +33,14 @@ def test_rows_ranked_and_short():
     assert any("squads.json" in f and n == "foreignGuarantee (per club)" for f, n in fields)
     assert any(r["field"] == "secretary-wage" for r in rows)
 
+
+
+def test_club_report_boca_1967_and_liverpool_1965():
+    """SEEN-67: the per-club report reads any pack and club; money and rating placeholders are in both careers."""
+    boca = ps.club_report("season-1967", "1967", "boca-juniors")
+    live = ps.club_report("season-1965-66", "1965-66", "liverpool")
+    for rows in (boca, live):
+        fields = {r[1] for r in rows}
+        assert {"balance", "ratings", "capacity"} <= fields
+        assert [r[2] for r in rows] == sorted((r[2] for r in rows), reverse=True)
+    assert any(r[1] == "wageBill" for r in live)
