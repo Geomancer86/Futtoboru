@@ -289,7 +289,7 @@ public final class AiModern {
         ClubJudges judges = game != null ? ClubJudges.of(game, club, RandomSource.seeded(SEED)) : null;
         Player top = null;
         double topValue = -1, second = -1;
-        for (Player p : TeamSheets.available(opponent)) {
+        for (Player p : RivalView.available(game, club, opponent, null)) { // AI-DOUBT-B: what is public
             if (p.getId() == null || p.getPosition() == Position.GOALKEEPER) {
                 continue;
             }

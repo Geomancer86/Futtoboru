@@ -48,12 +48,15 @@ public final class Adaptations {
         int below = 0;
         int n = 0;
         double mine = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue();
+        // AI-DOUBT-B (D31): the rivals' balances are read through the doubt the player's screens show, not as the books say
+        // (the club's own balance is exact)
         for (Club c : game.getAllClubs()) {
             if (c == null || c.getId() == null || !seen.add(c.getId())) {
                 continue;
             }
             n++;
-            double b = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(c).doubleValue();
+            double b = com.rndmodgames.futtoboru.engine.recruitment.RivalDoubt.money(game, club, c, "balance",
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(c)).doubleValue();
             if (b < mine) {
                 below++;
             }

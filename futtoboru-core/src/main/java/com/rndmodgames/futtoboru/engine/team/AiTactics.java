@@ -334,7 +334,7 @@ public final class AiTactics {
         }
         // a counter to the opponent's usual way, when the side has the sense for it
         String counter = null;
-        Tactic usual = usualTactic(game, opponent);
+        Tactic usual = usualTactic(game, club, opponent, when);
         if (usual != null && best != null) {
             if (senseAllows(best, squad, rng)) {
                 counter = counter(played, usual, season, TacticCatalogue.loadDefault());
@@ -434,7 +434,7 @@ public final class AiTactics {
         if (opponent == null) {
             return 0;
         }
-        List<Player> fit = TeamSheets.available(opponent);
+        List<Player> fit = RivalView.available(game, club, opponent, when); // AI-DOUBT-B: what is public
         if (fit.isEmpty()) {
             return 0;
         }
@@ -505,7 +505,60 @@ public final class AiTactics {
     // ---------------------------------------------------------------------------------------------- counters
 
     /**
-     * The opponent's usual tactic: the one its ledger shows most played this season (at least
+     * The opponent's usual tactic as {@code club} can know it (AI-DOUBT-B, D31): once a man of the club has watched the
+     * opponent (the player's own trip, {@link RivalView#scouted}) the exact one, as {@link #usualTactic(SaveGame, Club)};
+     * else only what the papers print of past matches (the shape and passing game of the system its ledger shows most
+     * played this season, at least {@link TacticLedger#MIN_JUDGED} matches), else the opponent's identity shape, else
+     * the era's usual shape. Never the steps and notes of a tactic in force.
+     */
+    static Tactic usualTactic(SaveGame game, Club club, Club opponent, LocalDateTime when) {
+        if (opponent == null) {
+            return null;
+        }
+        if (club == null || RivalView.scouted(game, club, opponent, when)
+                || club.getId() != null && club.getId().equals(opponent.getId())) {
+            return usualTactic(game, opponent);
+        }
+        if (game != null) {
+            Tactic top = ledgerSystem(game, opponent);
+            if (top != null) {
+                return top;
+            }
+        }
+        Tactic id = identity(opponent);
+        if (id != null && id.getShape() != null) {
+            Tactic t = new Tactic("usual", null, id.getShape(), null);
+            if (id.getStep(Tactic.PASSING) != null) {
+                t.setStep(Tactic.PASSING, id.getStep(Tactic.PASSING));
+            }
+            return t;
+        }
+        int season = when != null ? TacticContext.seasonOf(when)
+                : game != null && game.getGameDate() != null ? TacticContext.seasonOf(game.getGameDate()) : 1888;
+        return new Tactic("usual", null, com.rndmodgames.futtoboru.engine.tactics.TacticEra.usualShape(season,
+                countryOf(opponent)), null);
+    }
+
+    /** the shape and passing game of the opponent's most played system this season (public past matches), or null */
+    private static Tactic ledgerSystem(SaveGame game, Club opponent) {
+        List<TacticLedger.Row> rows = TacticLedger.rows(game, opponent);
+        TacticLedger.Row top = null;
+        int season = rows.isEmpty() ? 0 : rows.get(0).season();
+        for (TacticLedger.Row r : rows) {
+            if (r.season() == season && (top == null || r.matches() > top.matches())) {
+                top = r;
+            }
+        }
+        if (top == null || top.matches() < TacticLedger.MIN_JUDGED) {
+            return null;
+        }
+        Tactic t = new Tactic("usual", null, TeamShape.fromLabel(top.shape()), null);
+        t.setStep(Tactic.PASSING, top.passing());
+        return t;
+    }
+
+    /**
+     * The opponent's usual tactic, exact: the one its ledger shows most played this season (at least
      * {@link TacticLedger#MIN_JUDGED} matches), else its tactic in force; null when nothing is known.
      */
     static Tactic usualTactic(SaveGame game, Club opponent) {
