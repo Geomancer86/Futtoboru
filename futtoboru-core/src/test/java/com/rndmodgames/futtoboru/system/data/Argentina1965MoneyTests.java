@@ -8,8 +8,8 @@ import org.junit.jupiter.api.Test;
 /**
  * H-13 (D82 Q-6): the Argentine 1965 start pack's economy.json and contracts.json are on the m$n scale, not England's
  * 1888 pence. Engine units stay pounds (BookMoney turns them into m$n at about 482 m$n a pound in 1965, so one pence is
- * about 2 m$n): the anchor is the printed gate of Estudiantes 2-2 Boca (2 May 1965), $ 2.779.660, over the pack's
- * 61,500 capacity = about 45 m$n a head.
+ * about 2 m$n): the anchor is the printed gate of Estudiantes 2-2 Boca (2 May 1965), $ 2.779.660, over the capacity
+ * of its 1 y 57 ground, 28,000 (RB3-CAP65, low) = about 99 m$n a head, an upper bound (ECON-ANCHOR65).
  */
 class Argentina1965MoneyTests {
 
@@ -18,11 +18,11 @@ class Argentina1965MoneyTests {
     private static final double M_N_PER_SHILLING = 172.0 * 2.8 / 20.0;
 
     @Test
-    void leagueAdmissionReadsAbout45PesosNotPence() {
+    void leagueAdmissionReadsAbout99PesosNotPence() {
         GameData data = GameData.loadDefault();
         DataRecord league = row(data, "economy", "league");
         double pesos = league.decimal("leagueAdmissionPence").doubleValue() * M_N_PER_PENCE;
-        assertEquals(2779660.0 / 61500.0, pesos, 1.0, "the anchor gate over the capacity, in m$n: " + pesos);
+        assertEquals(2779660.0 / 28000.0, pesos, 1.0, "the anchor gate over the capacity, in m$n: " + pesos);
         assertEquals("placeholder", league.str("confidence"));
         assertTrue(league.str("notes").contains("2.779.660"), "the anchor is named in the note");
         assertTrue(league.str("notes").contains("PLACEHOLDER"));

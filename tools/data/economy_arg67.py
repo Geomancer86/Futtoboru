@@ -29,22 +29,30 @@ def ratio() -> float:
     return rows[FX_1965]["perPivot"] / rows[FX_1967]["perPivot"]
 
 
+def eco_head(staging: Path) -> float:
+    """m$n a head of the 1965 League admission (economy_arg65's anchor, read from the staged row)."""
+    import economy_arg65
+    eco = json.loads((staging / "1965" / "economy.json").read_text(encoding="utf-8"))
+    return next(r for r in eco if r["standing"] == "league")["leagueAdmissionPence"] * economy_arg65.mn_per_pence()
+
+
 def _r(x):
     return round(x, 4) if isinstance(x, (int, float)) else x
 
 
-def _note(kind: str, k: float, old: str) -> str:
+def _note(kind: str, k: float, old: str, head: int) -> str:
     return (f"ARG67-MONEY-A (D31, D30): Argentina 1967; the {kind} of the 1965 Argentine row held at the same m$n (placeholder). Units "
             f"are the engine's pounds (BookMoney turns them into m$n at the dated rate): 1965 values x {k:.5f} = 172 / 350 m$n per "
             f"US$ (fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13: the 13 Mar 1967 devaluation, held to 1970), the sterling par being 2.8 "
-            f"US$ on both days. So a 1967 League ticket reads the same m$n as the 1965 one, about 45 m$n (anchor: Estudiantes 2-2 Boca "
-            f"gate, 2 May 1965); until the 13 Mar 1967 devaluation the day's rate is lower and the same figure reads fewer m$n. No 1967 "
+            f"US$ on both days. So a 1967 League ticket reads the same m$n as the 1965 one, about {head} m$n (anchor: Estudiantes 2-2 Boca "
+            f"gate, 2 May 1965, over the capacity of its 1 y 57 ground, an upper bound: ECON-ANCHOR65); until the 13 Mar 1967 devaluation the day's rate is lower and the same figure reads fewer m$n. No 1967 "
             f"Argentine price, wage or dues figure is staged (RES-ARG-MONEY2: none found), and the 1888 English rows no longer leak. "
             f"Inherited 1965 note: {old}")
 
 
 def build(staging: Path = STAGING):
     k = ratio()
+    head = round(eco_head(staging))
     out = {}
     eco = json.loads((staging / "1965" / "economy.json").read_text(encoding="utf-8"))
     for r in eco:
@@ -52,7 +60,7 @@ def build(staging: Path = STAGING):
             r[f] = _r(r[f] * k)
         r["admissionSteps"] = [_r(x * k) for x in r["admissionSteps"]]
         r["sources"] = list(r["sources"]) + ["futtoboru-core/src/main/resources/gamedata/core/exchange_rates.json: fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13"]
-        r["notes"] = _note("money fields", k, r["notes"])
+        r["notes"] = _note("money fields", k, r["notes"], head)
     out["economy.json"] = eco
     con = json.loads((staging / "1965" / "contracts.json").read_text(encoding="utf-8"))
     con = [r for r in con if r.get("country") != "scotland"]  # the 1965 file's Scottish band is no Argentine row
@@ -60,7 +68,7 @@ def build(staging: Path = STAGING):
         for f in CONTRACT_MONEY:
             r[f] = _r(r[f] * k)
         r["sources"] = list(r.get("sources", [])) + ["futtoboru-core/src/main/resources/gamedata/core/exchange_rates.json: fx-ars-mn-1965-01-01, fx-ars-mn-1967-03-13"]
-        r["notes"] = _note("wage bands (shillings a week) and amateur expenses", k, r.get("notes", ""))
+        r["notes"] = _note("wage bands (shillings a week) and amateur expenses", k, r.get("notes", ""), head)
     out["contracts.json"] = con
     return out
 

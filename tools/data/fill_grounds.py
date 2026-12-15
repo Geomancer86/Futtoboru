@@ -60,7 +60,8 @@ RP30 = "grounds_1965_RP-30.json"
 # H03-DATA (RP-H03/RP-H03B): later sourced rows in the same shape; a non-null field overrides the RP-30 row's (Clyde at
 # Shawfield, St Mirren at Love Street, the dated Portman Road / Gigg Lane capacities)
 RP30_EXTRA = ("grounds_1965_H03-DATA.json",
-              "grounds_1965_SCOT65-DATA.json")  # SCOT65-DATA: the 19 Scottish Division Two clubs' `<club>-ground-1965` records
+              "grounds_1965_SCOT65-DATA.json",
+              "grounds_1965_CAP65.json")  # ECON-ANCHOR65: Anfield 54,082 (the 4 May 1965 gate), low  # SCOT65-DATA: the 19 Scottish Division Two clubs' `<club>-ground-1965` records
 ROW_MARK = "(START65-05 ground)"
 SRC65 = "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
 # band, min percentile_world, capacity centre, floodlight chance (bands 1-2 always on)
@@ -120,7 +121,11 @@ def capacity_step65(row: dict) -> dict:
     """FIX-CAP65: the 1965 `capacityHistory` step of a club_setup row: generated -> `placeholder` (D30), sourced -> its sources."""
     src = row.get("capacitySource") or {}
     if src.get("kind") == "sourced" and src.get("sources"):
-        return {"from": CAP_FROM65, "capacity": row["capacity"], "confidence": "estimate", "sources": list(src["sources"])}
+        step = {"from": CAP_FROM65, "capacity": row["capacity"], "confidence": src.get("confidence", "estimate"),
+                "sources": list(src["sources"])}
+        if src.get("notes"):
+            step["notes"] = src["notes"]
+        return step
     return {"from": CAP_FROM65, "capacity": row["capacity"], "confidence": "placeholder", "sources": [SRC65],
             "notes": f"FIX-CAP65: START65-05 strength-band estimate (band {row.get('band')}) for the 1965-66 start."}
 
@@ -216,6 +221,8 @@ def fill_1965(staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.COR
             gsrc = {"kind": "generated", "confidence": "placeholder", "sources": [SRC65]}
         if isinstance(r.get("capacity"), int) and r["capacity"] > 0:
             cap, csrc = r["capacity"], {"kind": "sourced", "sources": list(r.get("sources") or [])}
+            if r.get("confidence"):  # ECON-ANCHOR65: a capacity read once is `low`, not the default `estimate`
+                csrc.update(confidence=r["confidence"], notes=r.get("note", ""))
         else:
             cap, csrc = cap_gen, {"kind": "generated", "confidence": "placeholder", "band": band, "sources": [SRC65]}
         fl = _lights_from(r)

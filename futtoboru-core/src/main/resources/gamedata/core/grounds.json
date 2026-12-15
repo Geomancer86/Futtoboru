@@ -281,12 +281,13 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 43500,
-        "confidence": "placeholder",
+        "capacity": 54082,
+        "confidence": "low",
         "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+          "https://en.wikipedia.org/wiki/Anfield",
+          "https://www.worldfootball.net/venues/anfield-liverpool/1965/2"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+        "notes": "RB3-CAP65: no 1965 capacity is printed; the gate of 54,082 (v Inter Milan, European Cup semi-final, 4 May 1965) is a floor, so 54,082 stands (low). The record 61,905 (v Wolves, 2 Feb 1952) is a crowd, not a capacity, and the game has no standing-capacity notion."
       }
     ],
     "recordGate": {
