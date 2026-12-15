@@ -164,6 +164,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | BRIT-16-APPLY (FUT-06/D107: BRIT-16 research men into the 1965-66 Div 2 / Scottish Div 1 start squads via staging + build_start_pack) | BOOK3PRO | `b3/BRIT-16-APPLY` | 2026-12-15 |
 | RAT-TOP50 (FUT-06: top 50 rated men per country in the 1965/1967 starts printed and read once against sources; the famous are the best) | BOOK3PRO | `b3/RAT-TOP50` | 2026-12-15 |
+| FIX-ARGBUILD (D31 develop red: test_built_files_match_builder, a rebuild of the Argentina 1965/1967 packs changes shipped files) | BOOK3PRO | `b3/FIX-ARGBUILD` | 2026-12-15 |
 
 ## WS bug queue: REV65-R3 review (2026-12-13; D31 bugs first)
 | Card | What | Size |
