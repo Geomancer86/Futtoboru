@@ -23026,11 +23026,11 @@
       "andy-haddock-1946",
       "craig-brown-1940",
       "harry-kirk-1944",
-      "jim-rowan-1935",
-      "willie-whigham-1939",
       "george-brodie-1936",
       "johnny-knox-1932",
-      "tommy-mcnab-1943"
+      "tommy-mcnab-1943",
+      "jimmy-bennett-1934",
+      "jim-yeats-1934"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers. ARG65-04: balance 23900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 14600 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "ground": "brockville-park",
@@ -23047,6 +23047,14 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
+      "jimmy-bennett-1934": {
+        "position": "centre-half",
+        "source": "placeholder"
+      },
+      "jim-yeats-1934": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
       "doug-moran-1934": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players"
@@ -23060,59 +23068,51 @@
         "source": "placeholder"
       },
       "john-markie-1944": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "ian-rae-1933": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "william-murdoch-morrison-whigham-u": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-ian-hunter-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "james-rowan-u": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "billy-fulton-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "john-lambie-u": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "jim-mcmanus-u": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "victor-mckinney-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "andy-haddock-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "craig-brown-1940": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "harry-kirk-1944": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jim-rowan-1935": {
+      "william-murdoch-morrison-whigham-u": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-ian-hunter-u": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-rowan-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "willie-whigham-1939": {
-        "position": "centre-forward",
+      "billy-fulton-u": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-lambie-u": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jim-mcmanus-u": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "victor-mckinney-u": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andy-haddock-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "craig-brown-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "harry-kirk-1944": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -23192,6 +23192,16 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
+      "jimmy-bennett-1934": {
+        "R": 0.645,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jim-yeats-1934": {
+        "R": 0.608,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "andy-haddock-1946": {
         "R": 0.632,
         "roles": [],
@@ -23204,16 +23214,6 @@
       },
       "harry-kirk-1944": {
         "R": 0.61,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jim-rowan-1935": {
-        "R": 0.623,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "willie-whigham-1939": {
-        "R": 0.65,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
@@ -24406,11 +24406,11 @@
       "ian-cowan-u",
       "ian-mcphee-u",
       "jim-richmond-1932",
-      "jim-kerray-1935",
       "tommy-shewan-1944",
       "bob-mcfadzean-1937",
       "jackie-wilson-1943",
-      "david-mulhall-1937"
+      "david-mulhall-1937",
+      "hugh-quinn-1932"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_St_Johnstone_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers. ARG65-04: balance 26100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 12600 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "ground": "st-johnstone-ground-1965",
@@ -24431,67 +24431,67 @@
         "position": "striker",
         "source": "placeholder"
       },
-      "willie-coburn-1941": {
+      "hugh-quinn-1932": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "willie-coburn-1941": {
+        "position": "half-back",
         "source": "placeholder"
       },
       "ron-mckinven-1936": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "michael-mcvitie-u": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "charlie-mcfadyen-u": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "bill-mccarry-u": {
-        "position": "inside-right",
+        "position": "full-back",
         "source": "placeholder"
       },
       "willie-renton-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "gordon-whitelaw-u": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "james-kerray-u": {
+      "gordon-whitelaw-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "alastair-murray-littlejohn-u": {
+      "james-kerray-u": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "neil-duffy-u": {
+      "alastair-murray-littlejohn-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "bobby-kemp-u": {
+      "neil-duffy-u": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "andrew-johnston-michie-u": {
+      "bobby-kemp-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ian-cowan-u": {
+      "andrew-johnston-michie-u": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "ian-mcphee-u": {
+      "ian-cowan-u": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jim-richmond-1932": {
+      "ian-mcphee-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "jim-kerray-1935": {
+      "jim-richmond-1932": {
         "position": "centre-forward",
         "source": "placeholder"
       }
@@ -24587,13 +24587,13 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
+      "hugh-quinn-1932": {
+        "R": 0.407,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "jim-richmond-1932": {
         "R": 0.401,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
-      },
-      "jim-kerray-1935": {
-        "R": 0.589,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }

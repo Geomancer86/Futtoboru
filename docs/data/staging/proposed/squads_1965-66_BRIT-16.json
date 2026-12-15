@@ -1469,6 +1469,9 @@
           "evidence": "BRIT-16: en.wikipedia Jim_Rowan (infobox: Falkirk 1965-69; one read) (confidence low; league apps spell/n/a)",
           "sources": [
             "https://en.wikipedia.org/wiki/Jim_Rowan"
+          ],
+          "namesake_of": [
+            "james-rowan-1865"
           ]
         },
         {
@@ -1488,6 +1491,9 @@
           "evidence": "BRIT-16: en.wikipedia Willie_Whigham (infobox: Falkirk 1960-66; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
           "sources": [
             "https://en.wikipedia.org/wiki/Willie_Whigham"
+          ],
+          "namesake_of": [
+            "william-murdoch-morrison-whigham-1865"
           ]
         }
       ]
@@ -1884,6 +1890,9 @@
           "evidence": "BRIT-16: en.wikipedia Jim_Kerray (infobox: St Johnstone 1964-1966; spell ends 1966, may be mid-season; one read) (confidence low; league apps spell/n/a)",
           "sources": [
             "https://en.wikipedia.org/wiki/Jim_Kerray"
+          ],
+          "namesake_of": [
+            "james-kerray-1865"
           ]
         },
         {
@@ -1893,6 +1902,9 @@
           "evidence": "BRIT-16: en.wikipedia Ian_Cowan (infobox: St Johnstone 1965-1966; one 1965-66 season; one read) (confidence low; league apps 21/2)",
           "sources": [
             "https://en.wikipedia.org/wiki/Ian_Cowan"
+          ],
+          "namesake_of": [
+            "ian-cowan-1865"
           ]
         },
         {
@@ -1911,6 +1923,9 @@
           "evidence": "BRIT-16: en.wikipedia Neil_Duffy_(footballer,_born_1937) (infobox: St Johnstone 1964-1967; one read) (confidence low; league apps spell/n/a)",
           "sources": [
             "https://en.wikipedia.org/wiki/Neil_Duffy_(footballer,_born_1937)"
+          ],
+          "namesake_of": [
+            "neil-duffy-1865"
           ]
         }
       ]

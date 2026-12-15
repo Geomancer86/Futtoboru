@@ -376,6 +376,75 @@ def apply_twins(staging: Path, people: dict, rows: dict, in_squads: dict, by_tag
         rep.setdefault("twins", []).append((t["club"], keep, drop, filler))
 
 
+# FIX-DATA-REDS (D31): a BRIT-16 man whose namesake (test_squad_namesakes' rule: one surname, one name or a nickname pair,
+# Jim/James, Willie/William) already stands in his club's squad as a line-up record (no sourced birth) is that man: the
+# research row folds into the line-up record (his id kept: the pack's `-u`, by the rename log), never a second record.
+def _sourced_birth(p: dict):
+    if p.get("generated") is True or p.get("confidence") in ("placeholder", "generated"):
+        return None
+    return p["born"] if _FULL.match(str(p.get("born"))) else None
+
+
+def brit_namesakes(first: str, last: str, born, row: dict, people: dict, skip: str = None) -> list:
+    """The non-generated men of the squad `row` the BRIT-16 man (first, last, born) is a namesake of and whose sourced birth
+    does not differ from his (two differing sourced births are two men, as the squad-namesake guard reads them)."""
+    out = []
+    for m in row["players"]:
+        p = people.get(m)
+        if m == skip or not p or p.get("generated") is True or not names.same_name((first, last), (p["firstName"], p["lastName"])):
+            continue
+        b = _sourced_birth(p)
+        if b and _FULL.match(str(born or "")) and b != born:
+            continue
+        out.append(m)
+    return out
+
+
+def _fold_brit(keep: dict, born, conf: str, sources: list, note: str, tags: list) -> None:
+    """The research man's birth, confidence and sources go to the kept line-up record; his tag too (a re-run finds it applied)."""
+    if not _sourced_birth(keep) and _FULL.match(str(born or "")):
+        keep["born"], keep["confidence"] = born, conf
+    keep["sources"] = [u for u in sources if u not in keep["sources"]] + list(keep["sources"])
+    keep["notes"] = (keep.get("notes", "") + " " + note + "".join(" " + t for t in tags if t not in keep.get("notes", ""))).strip()
+
+
+def apply_brit_namesakes(staging: Path, people: dict, rows: dict, in_squads: dict, by_tag: dict, drows: list, rep: dict,
+                         taken: set, clubs: dict, allow: list) -> None:
+    """A BRIT-16 man added beside his own line-up record (one man twice, the guard's nickname pair) merges into that record:
+    applied dedupe row (the pack aliases the BRIT id, number kept), the freed slot refilled by one generated filler."""
+    for club, row in rows.items():
+        for drop in list(row["players"]):
+            d = people.get(drop)
+            if not d or "(BRIT-16)" not in (d.get("notes") or "") or d.get("generated") is True:
+                continue
+            cands = [m for m in brit_namesakes(d["firstName"], d["lastName"], d.get("born"), row, people, skip=drop)
+                     if not _sourced_birth(people[m]) and not any({m, drop} == set(x["ids"]) for x in allow)]
+            if len(cands) != 1:
+                continue
+            keep = cands[0]
+            k = people[keep]
+            pos = row.setdefault("positions", {})
+            if drop in pos and keep not in pos:
+                pos[keep] = pos[drop]
+            note = (f"FIX-DATA-REDS: same man as the BRIT-16 record {drop} ({d['firstName']} {d['lastName']}, born {d.get('born')}, "
+                    f"{club} in 1965-66 on his own article), merged into this line-up record; birth, confidence and source from it.")
+            _fold_brit(k, d.get("born"), d.get("confidence", "unverified"), d["sources"], note, re.findall(r"\{SQ6566 [^}]+\}", d.get("notes") or ""))
+            row["players"] = [m for m in row["players"] if m != drop]
+            for key in ("positions", "ratings"):
+                (row.get(key) or {}).pop(drop, None)
+            people.pop(drop)
+            in_squads.pop(drop, None)
+            for tg, pid in list(by_tag.items()):
+                if pid == drop:
+                    by_tag[tg] = keep
+            drows.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": list(d["sources"])[:2], "applied": True,
+                          "notes": f"FIX-DATA-REDS: one man twice in the {club} squad of {SEASON} under a nickname pair "
+                                   f"({k['firstName']} / {d['firstName']} {d['lastName']}): the BRIT-16 record folds into the line-up record."})
+            filler = _refill_one(staging, people, row, club, taken, clubs)
+            in_squads[filler] = club
+            rep.setdefault("twins", []).append((club, keep, drop, filler))
+
+
 def _tag(club: str, printed: str) -> str:
     return "{SQ6566 " + f"{club} {printed}" + "}"
 
@@ -402,6 +471,10 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     rep = {"clubs": {}, "held": [], "linked": [], "added": [], "retired": {}, "overlaps": []}
     wd_rows = st_read(proposed / "dedupe.json") if (proposed / "dedupe.json").exists() else []
     apply_twins(staging, people, rows, in_squads, by_tag, wd_rows, rep, taken, clubs)
+    allow_path = HERE / "squad_namesakes_allow.json"
+    allow_doc = st_read(allow_path) if allow_path.exists() else {}
+    allow = list(allow_doc.get("pairs", [])) + list(allow_doc.get("pending", []))
+    apply_brit_namesakes(staging, people, rows, in_squads, by_tag, wd_rows, rep, taken, clubs, allow)
     placed = {}  # (first word, surname) of a man added or linked -> club (the same man never joins two clubs)
     for tg, pid in by_tag.items():
         c, _, printed = tg[len("{SQ6566 "):-1].partition(" ")
@@ -447,6 +520,27 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
                      and last_ in [fa._plain(t) for t in people[m].get("lastName", "").split()]]
             if other and not r["person_id"]:
                 hold(f"the same man ({other[0]}, same birth date) already stands in the squad of {in_squads[other[0]]}")
+                continue
+            # FIX-DATA-REDS: a namesake already in the club's squad (Willie / William Whigham) is this man, never a second record
+            nk = brit_namesakes(r["first"], r["last"], r["born"], row, people)
+            if len(nk) > 1:
+                hold(f"near-miss: {len(nk)} namesakes in the club's squad ({', '.join(nk)}), not added")
+                rep["near"].append((club, r["printed"], nk))
+                continue
+            if nk:
+                k = people[nk[0]]
+                if all(u in k["sources"] for u in r["sources"]):
+                    continue  # folded by an earlier run
+                _fold_brit(k, r["born"], "unverified", list(r["sources"]),
+                           f"FIX-DATA-REDS: the BRIT-16 row '{r['printed']}' (born {r['born']}, {club} in 1965-66) is this man "
+                           f"(a namesake of the squad, the squad-namesake rule): folded in, no second record.", [tag])
+                by_tag[tag] = nk[0]
+                slot, _band = slot_band(r["position"])
+                if slot and nk[0] not in row.setdefault("positions", {}):
+                    row["positions"][nk[0]] = {"position": slot, "source": r["sources"][-1] if r["sources"] else "placeholder"}
+                placed[key] = club
+                cs["linked"] += 1
+                rep["linked"].append((club, r["printed"], nk[0]))
                 continue
         elif key in placed and placed[key] != club:
             hold(f"the same name is already placed at {placed[key]} (his earlier line-up): not kept at two clubs")
