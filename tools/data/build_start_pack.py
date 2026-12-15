@@ -706,17 +706,26 @@ def _follow_merges(d: dict, merged: dict) -> dict:
     return d
 
 
-def apply_evidence(squads: list, season: str, staging: Path) -> dict:
+# FIX-ARGBUILD (D31): the POS-65-APPLY sidecar is read last, by apply_pos65's own rule (a sourced printed slot also
+# replaces a line-only link position, never another sourced one), so a rebuild gives what apply_pos65 wrote into the pack
+LATE_POSITIONS = "positions_POS-65.json"
+
+
+def apply_evidence(squads: list, season: str, staging: Path, renames: dict | None = None) -> dict:
     """POS-91: carry the season's proposed evidence into its squads: a position from `proposed/positions_*.json` (the
     first file in name order wins per man, as ratings_from_evidence reads them) whose source is a link replaces a
     `placeholder` position (never a sourced one); an evidence rating from `proposed/ratings_RAT-E1.json` (R, confidence,
     roles and the counted facts of the merged evidence rows, RAT-E8) is added where the squad has no rating. A row
     counts only at the club it names. Men in HELD stay as staged. Men with no row
-    keep their generated, labelled values (D65)."""
+    keep their generated, labelled values (D65). LATE_POSITIONS goes last, keyed by the pack's id (`renames`: staged id
+    -> pack id, the rename logs), by apply_pos65.replaceable."""
+    import apply_pos65
     import ratings_from_evidence as rfe
     prop = staging / "proposed"
     pos: dict = {}
     for f in sorted(prop.glob("positions_*.json")):
+        if f.name == LATE_POSITIONS:
+            continue
         for r in rfe._rows(rfe._load(f, [])):
             if isinstance(r, dict) and r.get("season") == season and r.get("person") and r.get("position") \
                     and _is_url(r.get("source")) \
@@ -763,6 +772,21 @@ def apply_evidence(squads: list, season: str, staging: Path) -> dict:
                 n["ratings"] += 1
         if ratings:
             sq["ratings"] = ratings
+    late = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / LATE_POSITIONS, []))
+            if isinstance(r, dict) and r.get("season") == season and r.get("person") and r.get("position")
+            and r.get("confidence") == "sourced" and _is_url(r.get("source"))}
+    for sq in squads if late else []:
+        positions = sq.setdefault("positions", {})
+        for pid in sq.get("players") or []:
+            row = late.get(((renames or {}).get(pid, pid), sq.get("club")))
+            if row is None or pid in HELD.get(season, ()):
+                continue
+            cur = positions.get(pid) or {"source": fill_squad.SOURCE_PLACEHOLDER}
+            if cur.get("position") == row["position"] and cur.get("source") != fill_squad.SOURCE_PLACEHOLDER:
+                continue
+            if apply_pos65.replaceable(cur, row["position"]):
+                positions[pid] = {"position": row["position"], "source": row["source"]}
+                n["positions"] += 1
     return n
 
 
@@ -1567,7 +1591,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if evidence is None:  # POS-91: a rebuild keeps carrying the evidence a pack already carries
         evidence = carries_evidence(prev_squads)
     if evidence:
-        print("evidence: " + ", ".join(f"{v} {k}" for k, v in apply_evidence(squads, season, staging).items()))
+        print("evidence: " + ", ".join(f"{v} {k}" for k, v in apply_evidence(squads, season, staging, logged).items()))
 
     h = apply_honours(squads, season, staging)  # START65-15: sourced caps and honours, so the famous start famous
     if h["wired"] or h["skipped"] or h["absent"]:

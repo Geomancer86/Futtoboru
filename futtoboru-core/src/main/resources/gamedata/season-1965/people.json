@@ -14172,6 +14172,19 @@
     "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
   },
   {
+    "id": "julio-gamarra-1918",
+    "firstName": "Julio",
+    "lastName": "Gamarra",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "julio-garcia-perez-1921",
     "firstName": "Julio",
     "lastName": "García Pérez",
@@ -16905,6 +16918,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'Miguel Vidal' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Vidal_(futbolista,_1934): full name as on the article 'Miguel Ángel Vidal', born 1934-08-17 at Buenos Aires, Argentina, position as printed 'defensor', club span quoted 'infobox Racing Club (1965); body text says he moved to Racing in 1965'. Research note: surfaced in es category Futbolistas del Club Atlético Huracán (Huracán 1958-1964); printed Miguel, article Miguel Ángel (short form); article title carries '(futbolista, 1934)' ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Miguel Vidal', 21 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 14, 17; RP-ARG65S)."
+  },
+  {
+    "id": "miguel-cardoso-1911",
+    "firstName": "Miguel",
+    "lastName": "Cardoso",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "miguel-franco-1942",
@@ -49592,32 +49618,6 @@
       "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano"
     ],
     "notes": "Generated man for rosario-puerto-belgrano-punta-alta 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "julio-gamarra-1918",
-    "firstName": "Julio",
-    "lastName": "Gamarra",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint70.html"
-    ],
-    "notes": "Generated director tecnico of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "miguel-cardoso-1911",
-    "firstName": "Miguel",
-    "lastName": "Cardoso",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint70.html"
-    ],
-    "notes": "Generated president of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "pedro-luna-1941",
