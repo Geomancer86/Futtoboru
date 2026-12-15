@@ -108,19 +108,6 @@ def banded_r(pid: str, season: str, percentile: float) -> float:
     return round(r, 3)
 
 
-def recap(squads: list) -> int:
-    """RAT-TOP50: clamp every banded or printed-starts band rating of a squad list to GEN_MAX_R (a rule change reaches the men
-    already made, like `reband`; idempotent: only an R above the cap moves). Evidence and hand ratings are never touched."""
-    n = 0
-    for row in squads:
-        for r in (row.get("ratings") or {}).values():
-            if isinstance(r, dict) and r.get("R") is not None and r["R"] > GEN_MAX_R \
-                    and str(r.get("source") or "").startswith(("generated START65-02", "ARG67-RATE")):
-                r["R"] = GEN_MAX_R
-                n += 1
-    return n
-
-
 def reband(row: dict, season: str, percentile) -> int:
     """FILL-R: re-band every banded filler of a squad row (a rating whose source is BAND_SOURCE) to the club's current
     strength, so a rebuilt rating rule reaches the men already made. Sourced ratings are never touched. Returns the count."""

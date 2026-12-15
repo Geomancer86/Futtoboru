@@ -60810,7 +60810,6 @@
    "evidence": [
     "R-702:norman-hunter-1943:1965-66",
     "https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965",
-    "https://en.wikipedia.org/wiki/Norman_Hunter",
     "https://en.wikipedia.org/wiki/Norman_Hunter_(footballer)"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
@@ -63495,18 +63494,18 @@
    "position": "half-back",
    "pool": "half",
    "P": 0.7908,
-   "F": 0.35,
+   "F": 0.7,
    "confidence": 1.0,
-   "R": 0.7355,
-   "tier": 4,
+   "R": 0.8384,
+   "tier": 5,
    "keyCentres": {
-    "passing": 16.36,
-    "stamina": 16.36,
-    "tackling": 16.36,
-    "teamwork": 16.36,
-    "endurance": 16.36
+    "passing": 17.38,
+    "stamina": 17.38,
+    "tackling": 17.38,
+    "teamwork": 17.38,
+    "endurance": 17.38
    },
-   "otherCentre": 12.86,
+   "otherCentre": 13.88,
    "draw": 2,
    "roles": [
     "tireless-runner"
@@ -69572,23 +69571,23 @@
    "pool": "half",
    "P": 0.7656,
    "F": 1.0,
-   "confidence": 0.8,
-   "R": 0.9092,
+   "confidence": 0.9,
+   "R": 0.9158,
    "tier": 5,
    "keyCentres": {
-    "passing": 18.09,
-    "stamina": 17.09,
-    "tackling": 18.09,
-    "teamwork": 18.59,
-    "endurance": 17.09
+    "passing": 18.16,
+    "stamina": 17.16,
+    "tackling": 18.16,
+    "teamwork": 18.66,
+    "endurance": 17.16
    },
-   "otherCentre": 14.59,
+   "otherCentre": 14.66,
    "draw": 2,
    "roles": [
     "tireless-runner"
    ],
    "age": 30,
-   "starsSpread": 0.8,
+   "starsSpread": 0.65,
    "subscores": {
     "A": 0.7979,
     "O": 0.8298
@@ -71788,7 +71787,7 @@
    "subscores": {},
    "evidence": [
     "R-702:roberto-hector-zarate-banfield-athletic-club-1967:1967",
-    "https://en.wikipedia.org/wiki/Roberto_Z%C3%A1rate"
+    "https://en.wikipedia.org/wiki/Roberto_Zárate"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
   },
@@ -71848,7 +71847,7 @@
    "subscores": {},
    "evidence": [
     "R-702:antonio-ubaldo-rattin-boca-juniors-1967:1967",
-    "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+    "https://en.wikipedia.org/wiki/Antonio_Rattín"
    ],
    "method": "RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights"
   },
@@ -71919,18 +71918,18 @@
    "position": "centre-forward",
    "pool": "forward",
    "P": null,
-   "F": 0.85,
+   "F": 1.0,
    "confidence": 0.5,
-   "R": 0.7696,
-   "tier": 4,
+   "R": 0.856,
+   "tier": 5,
    "keyCentres": {
-    "speed": 13.7,
-    "longShots": 16.7,
-    "heading": 16.7,
-    "acceleration": 13.7,
-    "positioning": 17.7
+    "speed": 14.56,
+    "longShots": 17.56,
+    "heading": 17.56,
+    "acceleration": 14.56,
+    "positioning": 18.56
    },
-   "otherCentre": 13.2,
+   "otherCentre": 14.06,
    "draw": 2,
    "roles": [],
    "age": 102,

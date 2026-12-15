@@ -145,6 +145,91 @@
             "cup-winner"
           ]
         }
+      },
+      "miguel-angel-santoro-1942": {
+        "R": 0.717,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-navarro-1933": {
+        "R": 0.665,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-decaria-1939": {
+        "R": 0.72,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "david-acevedo-1937": {
+        "R": 0.694,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-guzman-1941": {
+        "R": 0.691,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-bernao-1941": {
+        "R": 0.656,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-mura-1942": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-suarez-1938-2": {
+        "R": 0.694,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roque-avallay-1945": {
+        "R": 0.698,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-paflik-u": {
+        "R": 0.654,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-mori-1943": {
+        "R": 0.706,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "vicente-de-la-mata-1944": {
+        "R": 0.706,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-ruben-toriani-1937": {
+        "R": 0.649,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "felix-arambulo-1942-2": {
+        "R": 0.648,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "dante-mircoli-1947": {
+        "R": 0.674,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "tomas-rolan-barrios-1936": {
+        "R": 0.662,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-elbio-pavoni-cuneo-1943": {
+        "R": 0.648,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "club-atletico-independiente-ground",
@@ -263,7 +348,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "osmar-abel-miguelucci-1941": {
+        "R": 0.617,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-anselmo-ramos-1938": {
+        "R": 0.634,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-jesus-puppo-1937": {
+        "R": 0.631,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-antonio-coch-recalde-1947": {
+        "R": 0.631,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-malleo-1944": {
+        "R": 0.638,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-diez-1942": {
+        "R": 0.6,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-ulrich-u": {
+        "R": 0.671,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "abel-vieitez-u": {
+        "R": 0.664,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "galdino-luraschi-u": {
+        "R": 0.607,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "marcelo-etchegaray-1935": {
+        "R": 0.63,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-perez-u": {
+        "R": 0.653,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "modesto-benitez-u": {
+        "R": 0.614,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-mariotti-1935-2": {
+        "R": 0.621,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hugo-dambrosio-u": {
+        "R": 0.639,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-stanich-u": {
+        "R": 0.673,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-valentino-u": {
+        "R": 0.605,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "marcos-cominelli-u": {
+        "R": 0.662,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-ocano-u": {
+        "R": 0.61,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-storti-u": {
+        "R": 0.619,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-jorge-navarro-u": {
+        "R": 0.62,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "argentinos-juniors-ground",
     "currency": "ars-mn",
     "balance": 11377400,
@@ -395,6 +581,101 @@
             "champion"
           ]
         }
+      },
+      "oscar-calics-1939": {
+        "R": 0.722,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "mario-chaldu-1942": {
+        "R": 0.662,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ediberto-righi-1936": {
+        "R": 0.677,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nelson-juan-lopez-1941": {
+        "R": 0.652,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "adolfo-vazquez-1936": {
+        "R": 0.685,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "norberto-santiago-raffo-1939": {
+        "R": 0.665,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-villano-u": {
+        "R": 0.709,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-maidana-u": {
+        "R": 0.704,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ezequiel-llanos-u": {
+        "R": 0.682,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "anacleto-peano-u": {
+        "R": 0.701,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "francisco-bayo-u": {
+        "R": 0.654,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "julio-san-lorenzo-1934": {
+        "R": 0.66,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "francisco-monardez-u": {
+        "R": 0.714,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-meites-u": {
+        "R": 0.697,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "pedro-soma-u": {
+        "R": 0.665,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rodolfo-blazquez-u": {
+        "R": 0.686,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "dardo-migoni-u": {
+        "R": 0.723,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-masalis-1945": {
+        "R": 0.661,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-alvarez-u": {
+        "R": 0.724,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "banfield-athletic-club-ground",
@@ -619,6 +900,71 @@
             "champion"
           ]
         }
+      },
+      "alberto-gonzalez-1941": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-errea-1939": {
+        "R": 0.714,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-maria-silvero-1931": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-manuel-davino-1945": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-pianetti-1942": {
+        "R": 0.719,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "angel-clemente-rojas-1944-2": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ernesto-grillo-1929": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oreste-osmar-corbatta-1936": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "julio-alas-1943": {
+        "R": 0.736,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "norberto-menendez-1936-2": {
+        "R": 0.728,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alcides-vicente-silveira-montero-1938": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ayres-moraes-u": {
+        "R": 0.723,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-alfredo-magdalena-1942": {
+        "R": 0.749,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "boca-juniors-ground",
@@ -742,7 +1088,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "luis-leeb-u": {
+        "R": 0.538,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-cordero-u": {
+        "R": 0.608,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "pedro-rafael-confesor-1945": {
+        "R": 0.629,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-rambert-1942": {
+        "R": 0.628,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jesus-roldan-u": {
+        "R": 0.532,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "david-carmelo-inigo-1934": {
+        "R": 0.607,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "antonio-laginestra-1943": {
+        "R": 0.599,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-sanguinetti-u": {
+        "R": 0.619,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-ferro-u": {
+        "R": 0.609,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-blanco-1938": {
+        "R": 0.615,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "angel-nardiello-u": {
+        "R": 0.613,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hernando-seijo-u": {
+        "R": 0.621,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alfredo-gil-u": {
+        "R": 0.617,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-biaggio-u": {
+        "R": 0.609,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "andres-bertolotti-1943": {
+        "R": 0.543,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "conrado-rabbito-u": {
+        "R": 0.626,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-yubatti-u": {
+        "R": 0.614,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-ubaldo-traverso-u": {
+        "R": 0.589,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rodolfo-almada-u": {
+        "R": 0.63,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-maggiolo-u": {
+        "R": 0.644,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "chacarita-juniors-ground",
     "currency": "ars-mn",
     "balance": 11134200,
@@ -859,7 +1306,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "oscar-alejo-claria-1933": {
+        "R": 0.652,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "francisco-isaac-andrade-casaboza-1936": {
+        "R": 0.654,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-timoteo-griguol-1934": {
+        "R": 0.692,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-marcelo-salomone-martinez-1944": {
+        "R": 0.667,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-luna-1940": {
+        "R": 0.688,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-puntorero-1942": {
+        "R": 0.639,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-hugo-fernandez-1942": {
+        "R": 0.644,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hugo-zarich-1940": {
+        "R": 0.689,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "santiago-rico-u": {
+        "R": 0.685,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-dominguez-u": {
+        "R": 0.673,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-vassallo-u": {
+        "R": 0.623,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-angel-biasutto-1946": {
+        "R": 0.662,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-sanchez-u": {
+        "R": 0.691,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-villegas-u": {
+        "R": 0.619,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-allende-u": {
+        "R": 0.655,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-vignale-u": {
+        "R": 0.661,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "sigifredo-collazo-u": {
+        "R": 0.661,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-zarate-u": {
+        "R": 0.647,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rodolfo-nunez-u": {
+        "R": 0.677,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "antonio-cabrera-1943": {
+        "R": 0.679,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "club-atletico-atlanta-ground",
     "currency": "ars-mn",
     "balance": 11753600,
@@ -985,6 +1533,101 @@
         "evidence": {
           "caps": 7
         }
+      },
+      "carlos-adolfo-buttice-1942": {
+        "R": 0.636,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-ginarte-1940": {
+        "R": 0.625,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-angel-loayza-rios-1940": {
+        "R": 0.651,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eladio-zarate-leon-1942": {
+        "R": 0.624,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-hornes-u": {
+        "R": 0.676,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "sebastian-humberto-viberti-irazoki-1944": {
+        "R": 0.64,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-devoto-u": {
+        "R": 0.645,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-poncio-u": {
+        "R": 0.629,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "federico-horster-u": {
+        "R": 0.684,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ernesto-jauregui-u": {
+        "R": 0.651,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-dopacio-u": {
+        "R": 0.622,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-ramon-navarro-paviato-1942": {
+        "R": 0.691,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "tito-gomez-u": {
+        "R": 0.67,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-brookes-u": {
+        "R": 0.651,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-arganaraz-u": {
+        "R": 0.654,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-cabaleiro-u": {
+        "R": 0.679,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hugo-tedesco-1947": {
+        "R": 0.675,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-moina-u": {
+        "R": 0.664,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "justo-ramon-zayas-u": {
+        "R": 0.697,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "club-atletico-huracan-ground",
@@ -1112,6 +1755,101 @@
         "evidence": {
           "caps": 11
         }
+      },
+      "rolando-irusta-1938": {
+        "R": 0.665,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "norberto-americo-menutti-1943": {
+        "R": 0.63,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "francisco-bravo-u": {
+        "R": 0.637,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-hector-guidi-1930-2": {
+        "R": 0.668,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "bernardo-acosta-miranda-1944": {
+        "R": 0.62,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-jose-de-mario-1941": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ramon-armando-cabrero-muniz-1947": {
+        "R": 0.672,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "angel-manuel-silva-1942": {
+        "R": 0.671,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-avalos-u": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rogelio-tedesco-u": {
+        "R": 0.651,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "fernando-david-parenti-1941": {
+        "R": 0.676,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "mario-deglinnocenti-u": {
+        "R": 0.684,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-paz-u": {
+        "R": 0.651,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-iglesias-u": {
+        "R": 0.679,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "abel-da-graca-u": {
+        "R": 0.658,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-caceres-u": {
+        "R": 0.673,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eduardo-cueto-u": {
+        "R": 0.64,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "mario-noli-u": {
+        "R": 0.624,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "melchor-sabella-u": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "club-atletico-lanus-ground",
@@ -1238,9 +1976,104 @@
     },
     "ratings": {
       "osvaldo-zapata-1937": {
-        "R": 0.75,
+        "R": 0.725,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-jose-poletti-1946": {
+        "R": 0.705,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-miguel-malbernat-candela-1944": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-salvador-bilardo-digiano-1938": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "marcos-conigliaro-1942": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-ramon-veron-1944-2": {
+        "R": 0.705,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-pachame-1944-2": {
+        "R": 0.741,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eduardo-flores-1944": {
+        "R": 0.726,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-horacio-madero-1939": {
+        "R": 0.708,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-bedogni-1944": {
+        "R": 0.706,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-cheves-u": {
+        "R": 0.738,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-santiago-u": {
+        "R": 0.689,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "enrique-cavoli-u": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "enry-juan-barale-1941": {
+        "R": 0.747,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "manuel-castillo-u": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "andres-avelino-u": {
+        "R": 0.714,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "francisco-escos-u": {
+        "R": 0.744,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hugo-spadaro-u": {
+        "R": 0.716,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-alberto-oleynicky-u": {
+        "R": 0.739,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-angel-lopez-elhall-1942": {
+        "R": 0.702,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "estudiantes-la-plata-ground",
@@ -1359,7 +2192,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "julio-etchevest-1939": {
+        "R": 0.711,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "sergio-de-gioia-1937": {
+        "R": 0.676,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-beron-1932": {
+        "R": 0.688,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "antonio-hector-garabal-bogni-1934": {
+        "R": 0.684,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "felipe-ribaudo-1940": {
+        "R": 0.721,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-mogaburu-1933": {
+        "R": 0.691,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-angel-tojo-1943": {
+        "R": 0.712,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eduardo-collado-1942": {
+        "R": 0.684,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-leonardi-1939": {
+        "R": 0.693,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-pastorini-1941": {
+        "R": 0.694,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roque-marapodi-1929": {
+        "R": 0.743,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rodolfo-piazza-u": {
+        "R": 0.683,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "angel-marcos-1943": {
+        "R": 0.74,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-fernandez-1940": {
+        "R": 0.735,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-luppo-1944": {
+        "R": 0.692,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-orrego-u": {
+        "R": 0.676,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-m-rodriguez-1944": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-carrasco-u": {
+        "R": 0.693,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "lionel-daversa-u": {
+        "R": 0.678,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-diaz-u": {
+        "R": 0.688,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "ferro-carril-oeste-ground",
     "currency": "ars-mn",
     "balance": 17382500,
@@ -1476,7 +2410,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "carlos-jose-minoian-1939": {
+        "R": 0.555,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "walter-davoine-1935-2": {
+        "R": 0.635,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "beny-guagliardi-u": {
+        "R": 0.616,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-edelmiro-antonio-1929": {
+        "R": 0.609,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "guillermo-escalada-piriz-1936": {
+        "R": 0.623,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "pedro-galeano-u": {
+        "R": 0.638,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eduardo-restivo-1936": {
+        "R": 0.621,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-domingo-rogel-1944": {
+        "R": 0.633,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-americo-spedaletti-gonzalez-1947": {
+        "R": 0.619,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "andres-martin-u": {
+        "R": 0.608,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-trebucq-1945": {
+        "R": 0.624,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-marchetta-u": {
+        "R": 0.543,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "antonio-rosl-1944": {
+        "R": 0.58,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-ciacia-u": {
+        "R": 0.622,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "lucas-carro-u": {
+        "R": 0.622,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-gonzalez-u": {
+        "R": 0.616,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "mario-pardo-1943": {
+        "R": 0.572,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alfredo-sosa-u": {
+        "R": 0.558,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-di-placido-u": {
+        "R": 0.602,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-figueroa-u": {
+        "R": 0.644,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "gimnasia-y-esgrima-la-plata-ground",
     "currency": "ars-mn",
     "balance": 12128800,
@@ -1607,6 +2642,101 @@
             "international-trophy"
           ]
         }
+      },
+      "roberto-aguirre-1942": {
+        "R": 0.68,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alfredo-gironacci-u": {
+        "R": 0.672,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-fernando-sarrachini-donati-1946": {
+        "R": 0.676,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hernan-ramirez-u": {
+        "R": 0.662,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "salvador-scoppa-u": {
+        "R": 0.674,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "joao-cardoso-u": {
+        "R": 0.727,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-nemina-u": {
+        "R": 0.691,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-de-los-santos-u": {
+        "R": 0.695,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "daniel-musante-u": {
+        "R": 0.704,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-ferrero-u": {
+        "R": 0.702,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eladio-rodriguez-u": {
+        "R": 0.723,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-oficialdegui-u": {
+        "R": 0.717,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-grassini-u": {
+        "R": 0.683,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-vargas-u": {
+        "R": 0.727,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "raul-soligo-u": {
+        "R": 0.677,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-vizzo-u": {
+        "R": 0.675,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "angel-cabrera-1939": {
+        "R": 0.716,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-carranza-u": {
+        "R": 0.666,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "segundo-molina-u": {
+        "R": 0.692,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "newells-old-boys-ground",
@@ -1725,7 +2855,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "enrique-jose-topini-1938": {
+        "R": 0.742,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-ruben-togneri-1942": {
+        "R": 0.721,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-yudica-1936": {
+        "R": 0.742,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "enzo-enrique-gennoni-1943": {
+        "R": 0.717,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-hector-miranda-1946": {
+        "R": 0.729,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-murua-1935-2": {
+        "R": 0.717,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-schneider-1939": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "olindo-guzman-u": {
+        "R": 0.717,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "silvio-ruiz-u": {
+        "R": 0.742,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-scardulla-u": {
+        "R": 0.725,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "leonardo-mansueto-u": {
+        "R": 0.712,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "orlando-garro-u": {
+        "R": 0.707,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "adalberto-marchesi-u": {
+        "R": 0.731,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-martinez-u": {
+        "R": 0.738,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-hurt-u": {
+        "R": 0.722,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-rojas-u": {
+        "R": 0.713,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "victor-alarcon-u": {
+        "R": 0.738,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "enrique-oliveri-u": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "francisco-javier-geronimo-u": {
+        "R": 0.727,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "horacio-medina-u": {
+        "R": 0.726,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "platense-ground",
     "currency": "ars-mn",
     "balance": 16507400,
@@ -1863,6 +3094,96 @@
         "evidence": {
           "caps": 8
         }
+      },
+      "roberto-perfumo-1942": {
+        "R": 0.717,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-pastoriza-1942": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "agustin-cejas-1945": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alfio-basile-1943": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-rulli-1937": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-cardenas-1945": {
+        "R": 0.73,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jaime-donald-martinoli-1940": {
+        "R": 0.729,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-pentrelli-1932-2": {
+        "R": 0.719,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "norberto-anido-1933-2": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "angel-hugo-bargas-1946": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ruben-osvaldo-diaz-figueras-1946": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-carrizo-u": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-jose-rodriguez-1937": {
+        "R": 0.739,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-castillo-u": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-angel-vidal-1934": {
+        "R": 0.734,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "benicio-ferreira-1941": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-vazquez-1940": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "lazaro-bouzas-u": {
+        "R": 0.704,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "racing-club-avellaneda-ground",
@@ -1997,7 +3318,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-jose-bruno-1940": {
-        "R": 0.75,
+        "R": 0.748,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2007,7 +3328,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hilario-gutierrez-1944": {
-        "R": 0.741,
+        "R": 0.711,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -2105,6 +3426,51 @@
             "top-scorer"
           ]
         }
+      },
+      "jorge-solari-1941": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-sarnari-1942": {
+        "R": 0.71,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hugo-gatti-1944": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-mas-1946": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-sainz-1937": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eduardo-grispo-u": {
+        "R": 0.726,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roberto-matosas-postiglione-1940": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "mario-bonczuk-1939": {
+        "R": 0.723,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-alberto-cubilla-almeida-1940": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "river-plate-buenos-aires-ground",
@@ -2243,7 +3609,108 @@
         "source": "placeholder"
       }
     },
-    "ratings": {},
+    "ratings": {
+      "edgardo-norberto-andrada-1939": {
+        "R": 0.675,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "julio-cortes-1941": {
+        "R": 0.652,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "norberto-claudio-bautista-1940": {
+        "R": 0.684,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "otto-norberto-sesana-1943": {
+        "R": 0.71,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "aldo-pedro-poy-1945": {
+        "R": 0.711,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "carlos-alberto-bulla-1943": {
+        "R": 0.7,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-ramon-palma-1945": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-manfredi-1942": {
+        "R": 0.654,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "domingo-pausides-aranda-1937": {
+        "R": 0.692,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-fortunato-gimenez-1937": {
+        "R": 0.672,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "antonio-andres-manillo-1942": {
+        "R": 0.663,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "adolfo-alberto-bielli-1940": {
+        "R": 0.659,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-borgogno-u": {
+        "R": 0.69,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-casares-1938": {
+        "R": 0.688,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "miguel-angel-raimondo-1943-2": {
+        "R": 0.668,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "martin-roberto-canseco-1935": {
+        "R": 0.662,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ernesto-humberto-juarez-1934": {
+        "R": 0.708,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "roque-palacios-u": {
+        "R": 0.661,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-hipolito-u": {
+        "R": 0.689,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-agustin-mesiano-1942": {
+        "R": 0.677,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      }
+    },
     "ground": "rosario-central-ground",
     "currency": "ars-mn",
     "balance": 14779000,
@@ -2385,6 +3852,96 @@
             "international-trophy"
           ]
         }
+      },
+      "agustin-enrique-irusta-1942": {
+        "R": 0.744,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rolando-jorge-gramari-1943": {
+        "R": 0.674,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alberto-rendo-1940": {
+        "R": 0.69,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "narciso-horacio-doval-1944": {
+        "R": 0.673,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-rodolfo-veira-1946": {
+        "R": 0.737,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "oscar-enrique-posenatto-dekimpe-1942": {
+        "R": 0.705,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "victorio-francisco-casa-1943": {
+        "R": 0.712,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "fernando-jose-arean-1942": {
+        "R": 0.733,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-rafael-albrecht-1941": {
+        "R": 0.711,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-sconfianza-1943": {
+        "R": 0.676,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-carotti-1942": {
+        "R": 0.736,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ignacio-santamaria-u": {
+        "R": 0.678,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-carlos-magliolo-1943": {
+        "R": 0.728,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "hector-nielsen-u": {
+        "R": 0.68,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jorge-jose-castiglia-1946": {
+        "R": 0.722,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "rodolfo-jose-fischer-eichler-1944": {
+        "R": 0.702,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-crocci-u": {
+        "R": 0.735,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ernesto-biondi-u": {
+        "R": 0.716,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "san-lorenzo-de-almagro-ground",
@@ -2524,6 +4081,101 @@
             "international-trophy"
           ]
         }
+      },
+      "roberto-canosa-u": {
+        "R": 0.74,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-gregorio-gallo-coronel-1945": {
+        "R": 0.718,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "norberto-conde-1931": {
+        "R": 0.726,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "daniel-alberto-willington-1942": {
+        "R": 0.714,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "juan-carlos-carone-1942": {
+        "R": 0.73,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-gilberto-subiat-1942": {
+        "R": 0.737,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "omar-wehbe-1944": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "iselino-santos-ovejero-maya-1945": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "jose-marin-u": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "ricardo-cielinski-u": {
+        "R": 0.74,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-recupero-u": {
+        "R": 0.71,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "julio-dalmao-1940-2": {
+        "R": 0.725,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "armando-mareque-u": {
+        "R": 0.737,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alfredo-gonzalez-u": {
+        "R": 0.746,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "horacio-avalos-u": {
+        "R": 0.74,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "luis-atela-u": {
+        "R": 0.747,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "eduardo-curia-u": {
+        "R": 0.732,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "osvaldo-fernandez-u": {
+        "R": 0.705,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "domingo-lejona-1938": {
+        "R": 0.72,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "velez-sarsfield-ground",
@@ -2644,99 +4296,104 @@
     },
     "ratings": {
       "jose-perez-1938": {
-        "R": 0.664,
+        "R": 0.651,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mario-olivera-1943": {
-        "R": 0.68,
+        "R": 0.663,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "raul-alberto-benitez-1940": {
-        "R": 0.695,
+        "R": 0.675,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-leone-1943": {
-        "R": 0.696,
+        "R": 0.675,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "amadeo-costa-1942": {
-        "R": 0.696,
+        "R": 0.675,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "juan-carlos-kovacevich-1943": {
-        "R": 0.721,
+        "R": 0.696,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-lucero-1938": {
-        "R": 0.661,
+        "R": 0.648,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fermin-caceres-1942": {
-        "R": 0.745,
+        "R": 0.715,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pascual-acosta-1944": {
-        "R": 0.709,
+        "R": 0.686,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "lazaro-molina-1941": {
-        "R": 0.73,
+        "R": 0.703,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-hugo-ponce-1939": {
-        "R": 0.728,
+        "R": 0.701,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mauricio-quiroga-1941": {
-        "R": 0.68,
+        "R": 0.663,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "tomas-russo-1939": {
-        "R": 0.69,
+        "R": 0.671,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "francisco-carrizo-1937": {
-        "R": 0.678,
+        "R": 0.661,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-sosa-1937": {
-        "R": 0.699,
+        "R": 0.678,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roque-bertoni-1939": {
-        "R": 0.682,
+        "R": 0.665,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "elias-orellana-1941": {
-        "R": 0.729,
+        "R": 0.702,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-ernesto-lucero-1941": {
-        "R": 0.716,
+        "R": 0.692,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-nunez-1944": {
-        "R": 0.687,
+        "R": 0.669,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-medina-1940": {
+        "R": 0.712,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "all-boys-ground",
@@ -2857,102 +4514,102 @@
     },
     "ratings": {
       "gabriel-luna-1942": {
-        "R": 0.674,
+        "R": 0.658,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "faustino-vega-1937": {
-        "R": 0.672,
+        "R": 0.657,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hilario-flores-1939": {
-        "R": 0.616,
+        "R": 0.613,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alfredo-marcelo-muller-1940": {
-        "R": 0.665,
+        "R": 0.651,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-luis-ferrero-1944": {
-        "R": 0.611,
+        "R": 0.609,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "oscar-alfredo-lombardi-1940": {
-        "R": 0.612,
+        "R": 0.609,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hector-ferrari-1938": {
-        "R": 0.617,
+        "R": 0.614,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hugo-armando-acosta-1939": {
-        "R": 0.693,
+        "R": 0.673,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hugo-armando-benitez-1943": {
-        "R": 0.631,
+        "R": 0.624,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hugo-armando-olivera-1939": {
-        "R": 0.654,
+        "R": 0.643,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "emilio-maldonado-1945": {
-        "R": 0.655,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "oscar-alfredo-bravo-1940": {
-        "R": 0.659,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-calvo-1943": {
-        "R": 0.695,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "angel-antonio-bianchi-1945": {
-        "R": 0.662,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "isidro-barrionuevo-1942": {
-        "R": 0.64,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "dante-ernesto-villalba-1942": {
         "R": 0.644,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
+      "oscar-alfredo-bravo-1940": {
+        "R": 0.646,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-calvo-1943": {
+        "R": 0.675,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-antonio-bianchi-1945": {
+        "R": 0.649,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "isidro-barrionuevo-1942": {
+        "R": 0.632,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "dante-ernesto-villalba-1942": {
+        "R": 0.634,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "jose-luis-crespo-1938": {
-        "R": 0.698,
+        "R": 0.678,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "juan-lombardi-1940": {
-        "R": 0.617,
+        "R": 0.613,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ignacio-marino-1937": {
-        "R": 0.648,
+        "R": 0.638,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ignacio-diaz-1938": {
-        "R": 0.635,
+        "R": 0.628,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -3293,102 +4950,102 @@
     },
     "ratings": {
       "nestor-guerrero-1939": {
-        "R": 0.692,
+        "R": 0.672,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "atilio-valdez-1939": {
-        "R": 0.628,
+        "R": 0.622,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "leopoldo-tapia-1945": {
-        "R": 0.624,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "antonio-rafael-garcia-1945": {
-        "R": 0.699,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tomas-campos-1942": {
-        "R": 0.702,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pascual-echeverria-1940": {
-        "R": 0.68,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fermin-luna-1943": {
-        "R": 0.623,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "miguel-angel-olivera-1939": {
-        "R": 0.647,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-daniel-zubiria-1939": {
-        "R": 0.702,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eduardo-miguel-dominguez-1942": {
-        "R": 0.671,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "teodoro-rizzo-1943": {
-        "R": 0.631,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "salvador-ibarra-1938": {
-        "R": 0.7,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "honorio-romano-1939": {
-        "R": 0.662,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rodolfo-mancini-1943": {
-        "R": 0.624,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "raul-alberto-heredia-1940": {
-        "R": 0.626,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "leopoldo-lucero-1938": {
-        "R": 0.661,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ruben-dario-lombardi-1945": {
-        "R": 0.612,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "luis-suarez-1938": {
-        "R": 0.66,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "raul-conti-1941": {
         "R": 0.619,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
+      "antonio-rafael-garcia-1945": {
+        "R": 0.678,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "tomas-campos-1942": {
+        "R": 0.68,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pascual-echeverria-1940": {
+        "R": 0.664,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "fermin-luna-1943": {
+        "R": 0.618,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-angel-olivera-1939": {
+        "R": 0.637,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ricardo-daniel-zubiria-1939": {
+        "R": 0.68,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-miguel-dominguez-1942": {
+        "R": 0.656,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "teodoro-rizzo-1943": {
+        "R": 0.625,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "salvador-ibarra-1938": {
+        "R": 0.679,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "honorio-romano-1939": {
+        "R": 0.649,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-mancini-1943": {
+        "R": 0.619,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-alberto-heredia-1940": {
+        "R": 0.62,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "leopoldo-lucero-1938": {
+        "R": 0.648,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-dario-lombardi-1945": {
+        "R": 0.609,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-suarez-1938": {
+        "R": 0.647,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-conti-1941": {
+        "R": 0.615,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "nestor-luna-1943": {
-        "R": 0.661,
+        "R": 0.648,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -3729,79 +5386,104 @@
     },
     "ratings": {
       "jorge-omar-barbieri-1938": {
-        "R": 0.75,
+        "R": 0.743,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "walter-hernan-romero-1942": {
-        "R": 0.723,
+        "R": 0.697,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pedro-pablo-crespo-1942": {
-        "R": 0.75,
+        "R": 0.726,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jorge-castro-1939": {
-        "R": 0.75,
+        "R": 0.747,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alberto-ruben-pereyra-1944": {
-        "R": 0.722,
+        "R": 0.696,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramon-eduardo-escobar-1938": {
-        "R": 0.75,
+        "R": 0.74,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "nestor-fabian-juarez-1944": {
-        "R": 0.75,
+        "R": 0.726,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ovidio-mena-1938": {
-        "R": 0.75,
+        "R": 0.74,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-angel-sanchez-1944": {
-        "R": 0.75,
+        "R": 0.745,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bruno-ferrari-1941": {
-        "R": 0.75,
+        "R": 0.719,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "francisco-silva-1945": {
-        "R": 0.75,
+        "R": 0.744,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-ernesto-santillan-1944": {
-        "R": 0.75,
+        "R": 0.74,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ismael-martinez-1937": {
-        "R": 0.75,
+        "R": 0.745,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-perez-1943": {
-        "R": 0.75,
+        "R": 0.749,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fabian-cano-1941": {
-        "R": 0.75,
+        "R": 0.728,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-tremonti-1938": {
+        "R": 0.719,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alfredo-obberti-1945": {
+        "R": 0.735,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "agustin-balbuena-1945": {
+        "R": 0.705,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "nestor-cardoso-1935": {
+        "R": 0.715,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
+      },
+      "alejo-medina-1941": {
+        "R": 0.75,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "colon-santa-fe-ground",
@@ -3977,7 +5659,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "leopoldo-ruiz-1940": {
-        "R": 0.607,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -3987,7 +5669,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "domingo-gutierrez-1945": {
-        "R": 0.602,
+        "R": 0.601,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4150,7 +5832,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-miguel-ferreyra-1939": {
-        "R": 0.604,
+        "R": 0.603,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4170,12 +5852,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-angel-carrizo-1945": {
-        "R": 0.617,
+        "R": 0.613,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-juarez-1940": {
-        "R": 0.614,
+        "R": 0.611,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4190,17 +5872,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "anibal-bustos-1938": {
-        "R": 0.623,
+        "R": 0.618,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-luis-herrera-1937": {
-        "R": 0.606,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-crespo-1945": {
-        "R": 0.607,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4210,7 +5892,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-vega-1937": {
-        "R": 0.609,
+        "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4225,7 +5907,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "nestor-fabian-videla-1938": {
-        "R": 0.606,
+        "R": 0.604,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -4358,102 +6040,102 @@
     },
     "ratings": {
       "ramon-eduardo-escobar-1939": {
-        "R": 0.75,
+        "R": 0.719,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-angel-ferreyra-1940": {
-        "R": 0.75,
+        "R": 0.729,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "aldo-iturralde-1942": {
-        "R": 0.739,
+        "R": 0.71,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-oyarzun-1939": {
-        "R": 0.699,
+        "R": 0.678,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "antonio-rafael-ibarra-1945": {
-        "R": 0.698,
+        "R": 0.677,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "isidro-arias-1942": {
-        "R": 0.745,
+        "R": 0.714,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "rodolfo-sandoval-1937": {
-        "R": 0.74,
+        "R": 0.711,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-medina-1941": {
-        "R": 0.748,
+        "R": 0.717,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gregorio-caceres-1943": {
-        "R": 0.682,
+        "R": 0.665,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ruben-bianchi-1944": {
-        "R": 0.75,
+        "R": 0.733,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "juan-carlos-gallo-1941": {
-        "R": 0.685,
+        "R": 0.667,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-juarez-1939": {
-        "R": 0.684,
+        "R": 0.667,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-miguel-de-luca-1945": {
-        "R": 0.707,
+        "R": 0.684,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "orlando-cattaneo-1938": {
-        "R": 0.737,
+        "R": 0.708,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-alberto-barrios-1944": {
-        "R": 0.715,
+        "R": 0.691,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "raul-alberto-greco-1938": {
-        "R": 0.693,
+        "R": 0.673,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-daniel-torres-1941": {
-        "R": 0.739,
+        "R": 0.71,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "anibal-ernesto-peralta-1939": {
-        "R": 0.693,
+        "R": 0.674,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "honorio-barrios-1941": {
-        "R": 0.702,
+        "R": 0.68,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gregorio-rios-1938": {
-        "R": 0.75,
+        "R": 0.72,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -5448,102 +7130,102 @@
     },
     "ratings": {
       "gregorio-weber-1938": {
-        "R": 0.75,
+        "R": 0.726,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-luis-fernandez-1941": {
-        "R": 0.712,
+        "R": 0.688,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "edgardo-diaz-1942": {
-        "R": 0.691,
+        "R": 0.672,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "amadeo-valdez-1942": {
-        "R": 0.73,
+        "R": 0.703,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jacinto-villalba-1940": {
-        "R": 0.732,
+        "R": 0.704,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alberto-videla-1944": {
-        "R": 0.685,
+        "R": 0.667,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alfredo-fontana-1937": {
-        "R": 0.707,
+        "R": 0.684,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pascual-paz-1944": {
-        "R": 0.736,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "anibal-juarez-1941": {
-        "R": 0.75,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "valentin-navarro-1940": {
         "R": 0.707,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "osvaldo-crespo-1943": {
-        "R": 0.698,
+      "anibal-juarez-1941": {
+        "R": 0.721,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "raul-gallardo-1939": {
-        "R": 0.731,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "walter-carrizo-1940": {
+      "valentin-navarro-1940": {
         "R": 0.685,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
+      "osvaldo-crespo-1943": {
+        "R": 0.677,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-gallardo-1939": {
+        "R": 0.703,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "walter-carrizo-1940": {
+        "R": 0.667,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "ramon-eduardo-vidal-1945": {
-        "R": 0.675,
+        "R": 0.66,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "francisco-ortiz-1943": {
-        "R": 0.736,
+        "R": 0.707,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-angel-petrovic-1945": {
-        "R": 0.674,
+        "R": 0.658,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mario-prieto-1941": {
-        "R": 0.713,
+        "R": 0.689,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "marcelo-vega-1941": {
-        "R": 0.742,
+        "R": 0.712,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bartolome-olivera-1942": {
-        "R": 0.75,
+        "R": 0.727,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "enrique-petrovic-1937": {
-        "R": 0.714,
+        "R": 0.69,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -5671,22 +7353,22 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mario-ibarra-1937": {
-        "R": 0.685,
+        "R": 0.667,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roque-ferrari-1943": {
-        "R": 0.613,
+        "R": 0.61,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hector-hugo-villalba-1942": {
-        "R": 0.675,
+        "R": 0.659,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "cayetano-conti-1943": {
-        "R": 0.629,
+        "R": 0.623,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5696,62 +7378,62 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-ernesto-campos-1944": {
-        "R": 0.634,
+        "R": 0.627,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "oscar-alfredo-luna-1943": {
-        "R": 0.618,
+        "R": 0.614,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "carlos-alberto-maldonado-1942": {
-        "R": 0.664,
+        "R": 0.651,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "horacio-luis-perez-1945": {
-        "R": 0.62,
+        "R": 0.615,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "julio-cesar-vidal-1937": {
-        "R": 0.608,
+        "R": 0.606,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "anibal-ernesto-navarro-1939": {
-        "R": 0.607,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "nicolas-weber-1944": {
-        "R": 0.674,
+        "R": 0.658,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "faustino-gatti-1944": {
-        "R": 0.639,
+        "R": 0.631,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-giordano-1943": {
-        "R": 0.687,
+        "R": 0.669,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "orlando-garcia-1942": {
-        "R": 0.659,
+        "R": 0.647,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramon-eduardo-montenegro-1944": {
-        "R": 0.62,
+        "R": 0.616,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-rios-1941": {
-        "R": 0.618,
+        "R": 0.614,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5761,7 +7443,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-oscar-palacios-1937": {
-        "R": 0.61,
+        "R": 0.608,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -5884,57 +7566,57 @@
     },
     "ratings": {
       "domingo-ramon-rios-1945": {
-        "R": 0.75,
+        "R": 0.723,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-alberto-moretti-1944": {
-        "R": 0.75,
+        "R": 0.747,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "teodoro-moretti-1939": {
-        "R": 0.74,
+        "R": 0.71,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-paez-1937": {
-        "R": 0.75,
+        "R": 0.739,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hector-hugo-molina-1944": {
-        "R": 0.75,
+        "R": 0.729,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alberto-ruben-iglesias-1943": {
-        "R": 0.75,
+        "R": 0.734,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-alvarez-1941": {
-        "R": 0.75,
+        "R": 0.732,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bartolome-toledo-1938": {
-        "R": 0.75,
+        "R": 0.733,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "sergio-novak-1943": {
-        "R": 0.703,
+        "R": 0.681,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fermin-diaz-1941": {
-        "R": 0.712,
+        "R": 0.688,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-hugo-marino-1939": {
-        "R": 0.75,
+        "R": 0.725,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5944,27 +7626,27 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-antonio-conti-1937": {
-        "R": 0.719,
+        "R": 0.694,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "julio-cano-1941": {
-        "R": 0.729,
+        "R": 0.702,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-oscar-barrionuevo-1943": {
-        "R": 0.75,
+        "R": 0.72,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bernardo-cabrera-1942": {
-        "R": 0.743,
+        "R": 0.713,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-calvo-1937": {
-        "R": 0.75,
+        "R": 0.73,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -5974,12 +7656,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jacinto-romero-1942": {
-        "R": 0.713,
+        "R": 0.689,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gerardo-videla-1941": {
-        "R": 0.735,
+        "R": 0.706,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -6102,37 +7784,37 @@
     },
     "ratings": {
       "horacio-correa-1941": {
-        "R": 0.641,
+        "R": 0.632,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "faustino-villalba-1937": {
-        "R": 0.672,
+        "R": 0.657,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-cuello-1943": {
-        "R": 0.65,
+        "R": 0.64,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "atilio-santiago-sanchez-1939": {
-        "R": 0.653,
+        "R": 0.642,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "aldo-sandoval-1944": {
-        "R": 0.653,
+        "R": 0.642,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "domingo-ramon-barrionuevo-1940": {
-        "R": 0.633,
+        "R": 0.626,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "elias-iturralde-1940": {
-        "R": 0.637,
+        "R": 0.629,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6142,17 +7824,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roque-mansilla-1941": {
-        "R": 0.65,
+        "R": 0.64,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramiro-mendizabal-1937": {
-        "R": 0.635,
+        "R": 0.628,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alfredo-arias-1939": {
-        "R": 0.645,
+        "R": 0.636,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6162,7 +7844,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "atilio-gatti-1938": {
-        "R": 0.654,
+        "R": 0.643,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6172,17 +7854,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-jose-rodriguez-1945": {
-        "R": 0.64,
+        "R": 0.632,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "vicente-fernandez-1943": {
-        "R": 0.64,
+        "R": 0.632,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "faustino-giordano-1944": {
-        "R": 0.624,
+        "R": 0.619,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6192,12 +7874,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-coronel-1940": {
-        "R": 0.649,
+        "R": 0.639,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-luis-schmidt-1945": {
-        "R": 0.629,
+        "R": 0.623,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -6330,7 +8012,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "amadeo-martinez-1938": {
-        "R": 0.611,
+        "R": 0.609,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6350,12 +8032,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-daniel-costa-1943": {
-        "R": 0.609,
+        "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mario-alfredo-diaz-1942": {
-        "R": 0.607,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6390,7 +8072,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "rodolfo-anselmo-herrera-1941": {
-        "R": 0.613,
+        "R": 0.61,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6400,17 +8082,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ubaldo-russo-1938": {
-        "R": 0.615,
+        "R": 0.611,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "osvaldo-ariel-lucero-1939": {
-        "R": 0.604,
+        "R": 0.603,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bernardo-diaz-1944": {
-        "R": 0.612,
+        "R": 0.609,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6756,7 +8438,7 @@
     },
     "ratings": {
       "norberto-luis-ferreyra-1945": {
-        "R": 0.627,
+        "R": 0.622,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6766,12 +8448,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-luis-torres-1941": {
-        "R": 0.664,
+        "R": 0.651,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "edgardo-aguirre-1943": {
-        "R": 0.626,
+        "R": 0.621,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6781,7 +8463,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ruben-dario-iglesias-1945": {
-        "R": 0.63,
+        "R": 0.624,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6796,7 +8478,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "delfor-russo-1939": {
-        "R": 0.636,
+        "R": 0.628,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6806,7 +8488,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "genaro-caceres-1937": {
-        "R": 0.646,
+        "R": 0.636,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6821,12 +8503,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "carlos-bravo-1940": {
-        "R": 0.623,
+        "R": 0.618,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "elias-palacios-1938": {
-        "R": 0.65,
+        "R": 0.639,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -6849,6 +8531,11 @@
         "R": 0.595,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-tarabini-1941": {
+        "R": 0.626,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "club-atletico-temperley-ground",
@@ -7187,7 +8874,7 @@
     },
     "ratings": {
       "nicolas-herrera-1938": {
-        "R": 0.605,
+        "R": 0.604,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7207,7 +8894,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "cayetano-rodriguez-1939": {
-        "R": 0.622,
+        "R": 0.617,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7217,17 +8904,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ismael-greco-1938": {
-        "R": 0.633,
+        "R": 0.626,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mauricio-arias-1938": {
-        "R": 0.609,
+        "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-godoy-1939": {
-        "R": 0.634,
+        "R": 0.627,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7237,7 +8924,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-bruno-1942": {
-        "R": 0.635,
+        "R": 0.627,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7267,12 +8954,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "orlando-salinas-1943": {
-        "R": 0.614,
+        "R": 0.611,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "oscar-alfredo-casas-1940": {
-        "R": 0.604,
+        "R": 0.603,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7498,6 +9185,11 @@
         "R": 0.564,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "reynaldo-aimonetti-1943": {
+        "R": 0.554,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       }
     },
     "ground": "villa-dalmine-ground",
@@ -7618,17 +9310,17 @@
     },
     "ratings": {
       "pedro-pablo-garcia-1940": {
-        "R": 0.66,
+        "R": 0.648,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-alberto-soler-1941": {
-        "R": 0.637,
+        "R": 0.629,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "carlos-alberto-cardozo-1942": {
-        "R": 0.605,
+        "R": 0.604,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7638,37 +9330,37 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "miguel-torres-1943": {
-        "R": 0.672,
+        "R": 0.657,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hilario-sandoval-1939": {
-        "R": 0.655,
+        "R": 0.644,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "osvaldo-ariel-rizzo-1941": {
-        "R": 0.679,
+        "R": 0.662,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "walter-caceres-1945": {
-        "R": 0.671,
+        "R": 0.656,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "aldo-muller-1938": {
-        "R": 0.618,
+        "R": 0.614,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "enrique-suarez-1942": {
-        "R": 0.636,
+        "R": 0.628,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "oscar-morales-1939": {
-        "R": 0.61,
+        "R": 0.608,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7678,12 +9370,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "edgardo-videla-1939": {
-        "R": 0.673,
+        "R": 0.658,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "leopoldo-calvo-1943": {
-        "R": 0.607,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7693,7 +9385,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jorge-omar-rios-1938": {
-        "R": 0.657,
+        "R": 0.645,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -7703,17 +9395,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "faustino-santana-1937": {
-        "R": 0.656,
+        "R": 0.645,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dionisio-de-luca-1944": {
-        "R": 0.608,
+        "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-montenegro-1942": {
-        "R": 0.622,
+        "R": 0.617,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -7836,102 +9528,102 @@
     },
     "ratings": {
       "leopoldo-ayala-1940": {
-        "R": 0.672,
+        "R": 0.657,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-gutierrez-1939": {
-        "R": 0.723,
+        "R": 0.697,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-luis-garcia-1944": {
-        "R": 0.714,
+        "R": 0.69,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "vicente-tolosa-1942": {
-        "R": 0.649,
+        "R": 0.638,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "salvador-ferrer-1937": {
-        "R": 0.719,
+        "R": 0.694,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gregorio-bianchi-1942": {
-        "R": 0.643,
+        "R": 0.634,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hilario-nieva-1944": {
-        "R": 0.685,
+        "R": 0.667,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "walter-avila-1940": {
-        "R": 0.711,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gabriel-bazan-1940": {
-        "R": 0.713,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "armando-herrera-1945": {
-        "R": 0.675,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mario-alfredo-ortiz-1943": {
-        "R": 0.657,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "victor-molina-1937": {
-        "R": 0.636,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "marcelo-gutierrez-1944": {
-        "R": 0.685,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "primo-sosa-1939": {
-        "R": 0.703,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "domingo-vera-1938": {
-        "R": 0.657,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "isidro-rinaldi-1941": {
-        "R": 0.639,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "silvio-novak-1938": {
         "R": 0.688,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
+      "gabriel-bazan-1940": {
+        "R": 0.689,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-herrera-1945": {
+        "R": 0.66,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-alfredo-ortiz-1943": {
+        "R": 0.645,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "victor-molina-1937": {
+        "R": 0.629,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "marcelo-gutierrez-1944": {
+        "R": 0.667,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "primo-sosa-1939": {
+        "R": 0.681,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "domingo-vera-1938": {
+        "R": 0.645,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "isidro-rinaldi-1941": {
+        "R": 0.631,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "silvio-novak-1938": {
+        "R": 0.669,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "sergio-ortiz-1941": {
-        "R": 0.657,
+        "R": 0.645,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jorge-rivero-1942": {
-        "R": 0.677,
+        "R": 0.661,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "eduardo-arias-1939": {
-        "R": 0.636,
+        "R": 0.629,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -8069,7 +9761,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-oscar-quiroga-1943": {
-        "R": 0.648,
+        "R": 0.638,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8104,7 +9796,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "domingo-ramon-petrovic-1942": {
-        "R": 0.624,
+        "R": 0.619,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8119,12 +9811,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-luis-gonzalez-1944": {
-        "R": 0.637,
+        "R": 0.629,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "norberto-palacios-1939": {
-        "R": 0.607,
+        "R": 0.605,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8139,7 +9831,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "angel-nunez-1938": {
-        "R": 0.631,
+        "R": 0.625,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8149,7 +9841,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "osvaldo-ariel-cisneros-1944": {
-        "R": 0.633,
+        "R": 0.626,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -8287,7 +9979,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-valdez-1942": {
-        "R": 0.62,
+        "R": 0.616,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8302,7 +9994,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-juarez-1937": {
-        "R": 0.615,
+        "R": 0.612,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8337,7 +10029,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roque-vazquez-1941": {
-        "R": 0.61,
+        "R": 0.608,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8352,7 +10044,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-rodriguez-1945": {
-        "R": 0.608,
+        "R": 0.606,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8495,7 +10187,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "horacio-luis-ferreyra-1938": {
-        "R": 0.605,
+        "R": 0.604,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8535,12 +10227,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ismael-vidal-1942": {
-        "R": 0.646,
+        "R": 0.636,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gabriel-gomez-1942": {
-        "R": 0.634,
+        "R": 0.627,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8550,7 +10242,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roque-antonio-ortiz-1943": {
-        "R": 0.616,
+        "R": 0.613,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8570,17 +10262,17 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "delfor-torres-1940": {
-        "R": 0.621,
+        "R": 0.616,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alberto-avila-1937": {
-        "R": 0.609,
+        "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bruno-pereyra-1939": {
-        "R": 0.631,
+        "R": 0.625,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8936,7 +10628,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "victor-aguirre-1943": {
-        "R": 0.61,
+        "R": 0.608,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8951,12 +10643,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "silvio-silva-1940": {
-        "R": 0.617,
+        "R": 0.613,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "oscar-alfredo-godoy-1937": {
-        "R": 0.605,
+        "R": 0.604,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8986,7 +10678,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "orlando-romano-1940": {
-        "R": 0.628,
+        "R": 0.622,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -9006,7 +10698,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "emilio-rivero-1941": {
-        "R": 0.628,
+        "R": 0.622,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -9016,12 +10708,12 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-flores-1945": {
-        "R": 0.609,
+        "R": 0.607,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pedro-villalba-1942": {
-        "R": 0.627,
+        "R": 0.621,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -13722,102 +15414,102 @@
     },
     "ratings": {
       "ramon-novak-1945": {
-        "R": 0.694,
+        "R": 0.674,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "osvaldo-ariel-russo-1937": {
-        "R": 0.731,
+        "R": 0.703,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pedro-costa-1941": {
-        "R": 0.7,
+        "R": 0.679,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "armando-jose-ferrero-1945": {
-        "R": 0.648,
+        "R": 0.638,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "vicente-fabbri-1943": {
-        "R": 0.7,
+        "R": 0.679,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "horacio-luis-barrionuevo-1941": {
-        "R": 0.676,
+        "R": 0.66,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ernesto-martinez-1939": {
-        "R": 0.647,
+        "R": 0.637,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "raul-rodriguez-1945": {
-        "R": 0.678,
+        "R": 0.661,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gabriel-cattaneo-1938": {
-        "R": 0.713,
+        "R": 0.689,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bruno-nunez-1938": {
-        "R": 0.645,
+        "R": 0.636,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "humberto-vega-1937": {
-        "R": 0.716,
+        "R": 0.692,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bernardo-ferrer-1944": {
-        "R": 0.73,
+        "R": 0.702,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ernesto-toledo-1942": {
-        "R": 0.671,
+        "R": 0.656,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gerardo-santana-1940": {
-        "R": 0.715,
+        "R": 0.691,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "alfredo-santillan-1938": {
-        "R": 0.696,
+        "R": 0.676,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ricardo-soler-1941": {
-        "R": 0.665,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "eduardo-miguel-ricci-1942": {
         "R": 0.651,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
+      "eduardo-miguel-ricci-1942": {
+        "R": 0.64,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "eduardo-moreno-1942": {
-        "R": 0.669,
+        "R": 0.654,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "oscar-mancini-1941": {
-        "R": 0.681,
+        "R": 0.664,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "atilio-alvarez-1937": {
-        "R": 0.679,
+        "R": 0.662,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
