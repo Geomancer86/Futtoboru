@@ -371,7 +371,7 @@ public final class AiTactics {
                 || !com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
             return current;
         }
-        double c = caution(r, ours, opponentStrength(opponent, when), home, formShare(club, when), trait);
+        double c = caution(r, ours, opponentStrength(game, club, opponent, when), home, formShare(club, when), trait);
         double over = Math.abs(c) - r.threshold();
         if (over <= 0) {
             return current;
@@ -428,8 +428,9 @@ public final class AiTactics {
         return d;
     }
 
-    /** The opponent's eleven as it usually lines up (its identity's shape, else the era's usual), 0 when unknown. */
-    static double opponentStrength(Club opponent, LocalDateTime when) {
+    /** The opponent's eleven as it usually lines up (its identity's shape, else the era's usual), 0 when unknown, as
+     * {@code club} reads it (AI-DOUBT: through the player's doubt; exact for its own club). */
+    static double opponentStrength(SaveGame game, Club club, Club opponent, LocalDateTime when) {
         if (opponent == null) {
             return 0;
         }
@@ -444,7 +445,9 @@ public final class AiTactics {
         com.rndmodgames.futtoboru.data.ClubStyle style = t != null ? t.legacyStyle()
                 : com.rndmodgames.futtoboru.data.ClubStyle.COMBINATION;
         TeamSheet sheet = TeamSelector.pick(opponent.getId(), shape, style, fit, null);
-        return TeamStrength.of(sheet, byId(fit)).overall();
+        // AI-DOUBT (D31): a rival's eleven is read through the doubt the player's screens give, not at its true value
+        return com.rndmodgames.futtoboru.engine.recruitment.RivalDoubt.strength(game, club, opponent, "eleven",
+                TeamStrength.of(sheet, byId(fit)).overall());
     }
 
     /** The side's points share (a win 1, a draw a half) of its last {@link #RUN} League and cup matches; null: fewer than 3. */

@@ -295,7 +295,9 @@ public final class AiModern {
             }
             // TAC66AI-07: a man the club's own eyes have not seen counts at one flat default there, so no star could ever
             // stand out; the league's reputation of him (his public ability) stands in for the unseen (placeholder, D30)
-            double v = judges != null && judges.quality(p).seen() ? judges.ability(p) : ContractTerms.ability(p);
+            double v = judges != null && judges.quality(p).seen() ? judges.ability(p)
+                    : com.rndmodgames.futtoboru.engine.recruitment.RivalDoubt.strength(game, club, opponent,
+                            "danger:" + p.getId(), ContractTerms.ability(p));
             if (v > topValue) {
                 second = topValue;
                 topValue = v;

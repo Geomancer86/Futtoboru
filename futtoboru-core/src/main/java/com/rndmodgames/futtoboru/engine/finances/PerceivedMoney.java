@@ -45,7 +45,7 @@ public final class PerceivedMoney {
     }
 
     /** @return the viewer's doubt (half-width share) about this club's money */
-    static double spread(SaveGame game, Club viewer, Club club) {
+    public static double spread(SaveGame game, Club viewer, Club club) {
         double base;
         com.rndmodgames.futtoboru.data.League mine = viewer == null ? null : Leagues.of(game, viewer);
         if (mine != null && mine == Leagues.of(game, club)) {
