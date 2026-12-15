@@ -10362,20 +10362,6 @@
     "notes": "Generated filler for gutierrez-sport-club-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
-    "firstName": "Héctor Edelmiro",
-    "lastName": "Antonio",
-    "born": "1929-07-09",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=41",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=23",
-      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio"
-    ],
-    "notes": "RB3-ARG-COACH: director tecnico of gimnasia-y-esgrima-la-plata, printed \"DT: Héctor Edelmiro Antonio\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). RB3-ARG67-BIRTHS: birth 1929-07-09, low (one read); replaces the generated placeholder birth."
-  },
-  {
     "id": "hector-emilio-lazzarini-club-atletico-atlanta-1967",
     "firstName": "Héctor Emilio",
     "lastName": "Lazzarini",

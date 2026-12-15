@@ -23650,5 +23650,25 @@
     ],
     "applied": true,
     "notes": "FIX-DATA-REDS: one man twice in the st-johnstone squad of 1965-66 under a nickname pair (James / Jim Kerray): the BRIT-16 record folds into the line-up record."
+  },
+  {
+    "keep": "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
+    "drop": "hector-edelmiro-antonio-1929",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1929-07-09); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only gimnasia-y-esgrima-la-plata, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "norberto-raffo-1939",
+    "drop": "norberto-santiago-raffo-1939",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Norberto_Raffo"
+    ],
+    "notes": "DEDUPE65: same man (variant name, same full birth date 1939-04-27); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Norberto_Raffo, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only banfield-athletic-club, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
   }
 ]

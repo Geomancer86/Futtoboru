@@ -468,7 +468,7 @@
       "ediberto-righi-1936",
       "nelson-juan-lopez-1941",
       "adolfo-vazquez-1936",
-      "norberto-santiago-raffo-1939",
+      "norberto-raffo-1939",
       "oscar-villano-u",
       "luis-maidana-u",
       "ezequiel-llanos-u",
@@ -488,10 +488,6 @@
       "nelson-juan-lopez-1941": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Nelson_Juan_L%C3%B3pez"
-      },
-      "norberto-santiago-raffo-1939": {
-        "position": "forward",
-        "source": "https://es.wikipedia.org/wiki/Norberto_Raffo"
       },
       "oscar-calics-1939": {
         "position": "full-back",
@@ -564,6 +560,10 @@
       "oscar-alvarez-u": {
         "position": "half-back",
         "source": "placeholder"
+      },
+      "norberto-raffo-1939": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Norberto_Raffo"
       }
     },
     "ratings": {
@@ -607,8 +607,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "norberto-santiago-raffo-1939": {
-        "R": 0.665,
+      "norberto-raffo-1939": {
+        "R": 0.659,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
@@ -2309,7 +2309,7 @@
       "carlos-jose-minoian-1939",
       "walter-davoine-1935-2",
       "beny-guagliardi-u",
-      "hector-edelmiro-antonio-1929",
+      "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
       "guillermo-escalada-piriz-1936",
       "pedro-galeano-u",
       "eduardo-restivo-1936",
@@ -2332,10 +2332,6 @@
       "carlos-jose-minoian-1939": {
         "position": "goalkeeper",
         "source": "https://es.wikipedia.org/wiki/Carlos_Minoian"
-      },
-      "hector-edelmiro-antonio-1929": {
-        "position": "inside-left",
-        "source": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio"
       },
       "walter-davoine-1935-2": {
         "position": "full-back",
@@ -2408,6 +2404,10 @@
       "carlos-figueroa-u": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach": {
+        "position": "inside-left",
+        "source": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio"
       }
     },
     "ratings": {
@@ -2426,8 +2426,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
-      "hector-edelmiro-antonio-1929": {
-        "R": 0.609,
+      "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach": {
+        "R": 0.537,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14); a sourced man with no rating of his own (FIX-SCO65-A)"
       },
