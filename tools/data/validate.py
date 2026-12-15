@@ -582,6 +582,9 @@ SPECS = {
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
+                # FIX-TUC65: true = the listed clubs are a sourced sample, not the league's full list: the edition
+                # stays history/names only even when every listed club is in the world
+                "namesOnly": ("bool", False),
                 # VAL-03 (SEASON_PACKS §2): a cup edition's entry rule (a rule; `participants` stays start state/reference)
                 "format": ("obj:cup_format", False),
                 # RS-01: a division played in regional sections (each its own round robin and table; the clubs of

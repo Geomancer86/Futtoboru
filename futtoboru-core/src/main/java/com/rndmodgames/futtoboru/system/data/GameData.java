@@ -639,7 +639,7 @@ public class GameData {
                 "startAt", "str");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
-                "format", "obj:cup_format",
+                "format", "obj:cup_format", "namesOnly", "bool", // FIX-TUC65: the listed clubs are a sample, never a full list
                 // RS-01: a division in regional sections and how its champion is decided (engine/season/LeagueSections)
                 "sections", "list:league_section", "sectionOutcome", "obj:section_outcome");
         spec("league_section", "id", "str!", "name", "str!", "clubs", "refs:club!", "notes", "str");

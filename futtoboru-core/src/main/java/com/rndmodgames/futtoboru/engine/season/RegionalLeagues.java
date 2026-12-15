@@ -240,8 +240,8 @@ public final class RegionalLeagues {
      */
     public static boolean namesOnly(GameData data, String competition, int year, Predicate<String> inWorld) {
         DataRecord e = editionFor(data, competition, year);
-        if (e == null) {
-            return true;
+        if (e == null || e.bool("namesOnly", false)) {
+            return true; // FIX-TUC65: the data says the listed clubs are a sample, never the league's full list
         }
         for (String club : e.refs("participants")) {
             if (inWorld == null || !inWorld.test(club)) {
@@ -393,7 +393,7 @@ public final class RegionalLeagues {
                 }
             }
             DataRecord edition = running == null ? null : editionFor(data, d.competition(), year);
-            if (edition == null) {
+            if (edition == null || edition.bool("namesOnly", false)) {
                 continue; // names only (or not running that season)
             }
             List<String> missing = new ArrayList<>();

@@ -190,6 +190,7 @@
       "id": "federacion-tucumana-primera-1965",
       "competition": "federacion-tucumana-primera",
       "name": "1965 Federación Tucumana (Tucumán)",
+      "namesOnly": true,
       "participants": [
         "club-atletico-tucuman",
         "sportivo-guzman-1965",

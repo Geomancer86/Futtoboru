@@ -68,6 +68,8 @@ class RegionalLeaguesTests {
         }
         assertEquals(5, editions, "Santa Fe, Rosario, Mar del Plata and Mendoza name no club without a squad");
         assertEquals(List.of("club-atletico-tucuman"), shipped.get("club", "club-atletico-san-martin-tucuman").refs("rivals"));
+        // FIX-TUC65: Sportivo Guzman has a 1965 squad, yet the Tucumana list is a sample (namesOnly flag), not played
+        assertTrue(withSquads.contains("sportivo-guzman-1965"));
     }
 
     @Test
