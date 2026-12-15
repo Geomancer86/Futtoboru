@@ -1,0 +1,10 @@
+{
+  "norberto-menendez-1936-2|norberto-menendez-1936": {
+    "confidence": "medium",
+    "note": "BIRTH-EQ: two documents print the same full birth date; both place him at Boca Juniors (A 1965 AFA print, B 1966 squad record); es article not Wikidata",
+    "evidence": [
+      {"source": "https://es.wikipedia.org/wiki/Norberto_Men%C3%A9ndez", "cite": "own article: full name Norberto Menendez, born 1936-12-14 at Buenos Aires (quoted in norberto-menendez-1936-2)", "prints": "name + full birth date; not the tie to the other id", "printsTie": false},
+      {"source": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads", "cite": "1958 World Cup squad of Argentina, Norberto Menendez, birth date 14 December 1936, club Boca Juniors (as printed, quoted in norberto-menendez-1936)", "prints": "name + full birth date + club; not the tie to the other id", "printsTie": false}
+    ]
+  }
+}
