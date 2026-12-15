@@ -40,7 +40,7 @@ SPECS = {
     # ---- RES-ARG-GROUNDS-A ----
     "boca-juniors-ground": dict(key="boca-juniors-ground", desc="La Bombonera.",
         lights=("1953", M, "lighting completed with the third tier in 1953 (en La Bombonera, read twice; the club decided it in 1949, es: third tier begun 1951)"),
-        note="Boca played at the Ferro Carril Oeste ground during the building, 1938-40 (en, two reads). The 49,000 total (37,538 seats, 2,780 boxes, 8,682 standing) and the 57,395 record are undated: unused."),
+        note="Boca played at the Ferro Carril Oeste ground during the building, 1938-40 (en, two reads). The 49,000 total (37,538 seats, 2,780 boxes, 8,682 standing) and the 57,395 record are undated: unused; the capacity is 60,000 (RB3-CAP65, fill_arg_grounds2)."),
     "river-plate-buenos-aires-ground": dict(key="river-plate-buenos-aires-ground", desc="El Monumental, Núñez.",
         note="Capacity 90,000 after the 1958 works (en) against 30,000 (es), neither dated to 1965-72: unused. Record 100,000 on 17 Aug 1975 is after the pack. No floodlight date printed."),
     "racing-club-avellaneda-ground": dict(key="racing-club-avellaneda-ground", desc="El Cilindro, Avellaneda.",
@@ -60,7 +60,7 @@ SPECS = {
         note="Named Jorge Newbery until 23 Sep 1967 (es, one read); first match 7 Sep 1947, official inauguration 11 Nov 1949. 'Nominal 80,000' undated: unused."),
     "estudiantes-la-plata-ground": dict(key="estudiantes-la-plata-ground", desc="Estadio de 1 y 57, La Plata.",
         lights=("1937", M, "a new lighting system made it the first major ground in Argentina for night games (en Hirschi, read twice)"),
-        note="The official stand burnt in 1960. Capacity: en 'up to 28,000, mostly standing' (1907-2005) against 55,000 at the 21 May 1969 Libertadores final (es): the conflict is kept, neither is used (staged as a conflict row)."),
+        note="The official stand burnt in 1960. Capacity: en 'up to 28,000, mostly standing' (1907-2005) against 55,000 at the 21 May 1969 Libertadores final (es): the conflict is kept as a crowd row and nothing floors; the 1965 capacity is the low 28,000 (RB3-CAP65, fill_arg_grounds2)."),
     "gimnasia-y-esgrima-la-plata-ground": dict(key="gimnasia-y-esgrima-la-plata-ground", desc="El Bosque, La Plata.",
         note="Wooden stand collapsed in a derby in 1959; seats on the midfield stand from the late 1940s (en, one read). No capacity for the 1960s."),
     "newells-old-boys-ground": dict(key="newells-old-boys-ground", desc="El Coloso del Parque, Parque Independencia, Rosario.",

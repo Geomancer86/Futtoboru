@@ -204,7 +204,7 @@
         "https://es.wikipedia.org/wiki/Copa_Libertadores_1971"
       ],
       "confidence": "medium",
-      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Dated crowds up to 45,000 (24 Apr 1968) are staged, but the ground carries the 55,000 / 28,000 conflict: nothing is floored. 55,000 (21 May 1969) against 'up to 28,000, mostly standing' (en Hirschi): conflict kept, nothing floors.",
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Dated crowds up to 45,000 (24 Apr 1968) are staged, but the ground carries the 55,000 / 28,000 conflict: nothing is floored; the 1965 capacity is the low 28,000 of RB3-CAP65. 55,000 (21 May 1969) against 'up to 28,000, mostly standing' (en Hirschi): conflict kept, nothing floors.",
       "conflict": true
     },
     {
@@ -244,7 +244,7 @@
         "https://es.wikipedia.org/wiki/Copa_Intercontinental_1970"
       ],
       "confidence": "medium",
-      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which stays 61,500; the undated infobox 'record 57,395' stays unused."
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which is 60,000 (RB3-CAP65: two reads agree on the 1953 third tier); the undated infobox 'record 57,395' stays unused."
     }
   ]
 }

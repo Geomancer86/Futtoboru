@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-FAMOUS-SCO (jenkins/data #62: test_famous_are_famous[scotland] top-10 men with no caps/honours, likely FILL-R banded R),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-FAMOUS-SCO` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-FAST-591 (D31: Jenkins fast #591 red on 59d1e9db1, 28 of 6953 failed; B3 second session d8892145) | BOOK3PRO | `b3/FIX-FAST-591` | 2026-12-15 |
-| ECON-ANCHOR65 (D31/D85: 1965 Argentine admission anchor divided the 1 y 57 gate by the Bombonera capacity; fix the anchor (~100 m$n), Estudiantes 1 y 57 ~28,000, Bombonera 60,000, Anfield above the 54,082 1965 gate) | BOOK3PRO | `b3/ECON-ANCHOR65` | 2026-12-15 |
 | RB3-SQGAP4 (research: 1965-66 Division Four/Three squads with few real men via the Wrexham AFC Archive method (Rochdale, Halifax, Oldham, Newport, Notts County, Chesterfield...) + a second read for SQGAP3 births) | BOOK3PRO | `b3/RB3-SQGAP4` | 2026-12-15 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
