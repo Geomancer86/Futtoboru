@@ -21,6 +21,8 @@ REPO = HERE.parent.parent
 STAGING = REPO / "docs" / "data" / "staging"
 ROOT = REPO / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
 FILE = "people/same_man_links.json"
+# NATARG-10: a lane whose kept men stand in a season pack ships in that pack: core alone would not hold them
+PACK_OF_LANE = {"NATARG10": "season-1967"}
 
 sys.path.insert(0, str(HERE))
 from validate_staging import check_same_man_links  # noqa: E402
@@ -49,13 +51,15 @@ def link_errors(link: dict) -> list[str]:
     return errs
 
 
-def build(staging: Path = STAGING) -> tuple[dict, list[str]]:
+def build(staging: Path = STAGING, pack: str = "core") -> tuple[dict, list[str]]:
     """The shipped document and the errors of the links left out."""
     data = json.loads((Path(staging) / "same_man_links.json").read_text(encoding="utf-8"))
     errs = list(check_same_man_links(Path(staging)))
-    links = {l.get("id"): l for l in data.get("links", [])}
+    links = {l.get("id"): l for l in data.get("links", [])} if pack == "core" else {}
     # lane files same_man_links_<LANE>.json (same format): a row replaces the base row of its id (extends it), else adds one
     for extra in sorted(Path(staging).glob("same_man_links_*.json")):
+        if PACK_OF_LANE.get(extra.stem[len("same_man_links_"):], "core") != pack:
+            continue
         for link in json.loads(extra.read_text(encoding="utf-8")).get("links", []):
             links[link.get("id")] = link
     seen, keep = set(), []
@@ -74,9 +78,9 @@ def text(doc: dict) -> str:
     return json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
 
 
-def list_in_manifest(root: Path) -> bool:
-    """Adds the file to core/pack.json `files` (after aliases.json); True when it changed."""
-    p = Path(root) / "core" / "pack.json"
+def list_in_manifest(root: Path, pack: str = "core") -> bool:
+    """Adds the file to the pack's pack.json `files` (after aliases.json); True when it changed."""
+    p = Path(root) / pack / "pack.json"
     raw = p.read_text(encoding="utf-8")
     m = json.loads(raw)
     if FILE in m["files"]:
@@ -93,19 +97,25 @@ def main(argv=None) -> int:
     ap.add_argument("--root", type=Path, default=ROOT)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args(argv)
-    doc, errs = build(a.staging)
-    for e in errs:
-        print("left out:", e)
-    out = Path(a.root) / "core" / FILE
-    if a.check:
-        same = out.is_file() and out.read_text(encoding="utf-8") == text(doc)
-        print("same-man links up to date" if same else f"{out} differs from staging: run promote_same_man.py")
-        return 0 if same else 1
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(text(doc), encoding="utf-8", newline="\n")
-    listed = list_in_manifest(a.root)
-    print(f"wrote {len(doc['links'])} links to {out}" + (" (listed in core/pack.json)" if listed else ""))
-    return 0
+    code = 0
+    for pack in ["core", *sorted(set(PACK_OF_LANE.values()))]:
+        doc, errs = build(a.staging, pack)
+        for e in errs:
+            print("left out:", e)
+        if pack != "core" and not doc["links"]:
+            continue
+        out = Path(a.root) / pack / FILE
+        if a.check:
+            same = out.is_file() and out.read_text(encoding="utf-8") == text(doc)
+            print(f"{pack} same-man links up to date" if same
+                  else f"{out} differs from staging: run promote_same_man.py")
+            code = code if same else 1
+            continue
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(text(doc), encoding="utf-8", newline="\n")
+        listed = list_in_manifest(a.root, pack)
+        print(f"wrote {len(doc['links'])} links to {out}" + (f" (listed in {pack}/pack.json)" if listed else ""))
+    return code
 
 
 if __name__ == "__main__":

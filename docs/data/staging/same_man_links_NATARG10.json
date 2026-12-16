@@ -1,0 +1,2671 @@
+{
+  "version": 1,
+  "rule": "D108",
+  "links": [
+    {
+      "id": "same-man-cap-abel-vieitez-u",
+      "people": [
+        "abel-vieitez-u",
+        "nat-abel-omar-vieitez-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Abel Omar Vieitez (nat-abel-omar-vieitez-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Abel Vieitez, squad of argentinos-juniors 1965 (abel-vieitez-u)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-agustin-cejas-1945",
+      "people": [
+        "agustin-cejas-1945",
+        "nat-agustin-mario-cejas-racing-club-avellaneda-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Agustín Mario Cejas (nat-agustin-mario-cejas-racing-club-avellaneda-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Agustín Mario Cejas, squad of racing-club-avellaneda 1967 (agustin-mario-cejas-racing-club-avellaneda-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-alberto-gonzalez-1941",
+      "people": [
+        "alberto-gonzalez-1941",
+        "alberto-mario-gonzalez-boca-juniors-1967",
+        "nat-alberto-gonzalez-boca-juniors-1966",
+        "nat-alberto-mario-gonzalez-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Mario González (nat-alberto-gonzalez-boca-juniors-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Mario González (nat-alberto-mario-gonzalez-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Alberto González, squad of boca-juniors 1965 (alberto-gonzalez-1941)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Alberto Mario Gonzalez, squad of boca-juniors 1967 (alberto-mario-gonzalez-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-alberto-pompeo-tardivo-colon-santa-fe-1967",
+      "people": [
+        "alberto-pompeo-tardivo-colon-santa-fe-1967",
+        "nat-alberto-pompeo-tardivo-colon-santa-fe-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Pompeo Tardivo (nat-alberto-pompeo-tardivo-colon-santa-fe-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Alberto Pompeo Tardivo, squad of colon-santa-fe 1967 (alberto-pompeo-tardivo-colon-santa-fe-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-alberto-rendo-1940",
+      "people": [
+        "alberto-rendo-1940",
+        "nat-alberto-rendo-argentina-1965",
+        "nat-alberto-rendo-san-lorenzo-de-almagro-1968",
+        "nat-alberto-rendo-san-lorenzo-de-almagro-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Rendo (nat-alberto-rendo-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Rendo (nat-alberto-rendo-san-lorenzo-de-almagro-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Rendo (nat-alberto-rendo-san-lorenzo-de-almagro-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Alberto Rendo, squad of san-lorenzo-de-almagro 1965 (alberto-rendo-1940)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-alberto-sainz-1937",
+      "people": [
+        "alberto-sainz-1937",
+        "alberto-sainz-river-plate-buenos-aires-1967",
+        "nat-alberto-sainz-river-plate-buenos-aires-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alberto Sainz (nat-alberto-sainz-river-plate-buenos-aires-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Alberto Sainz, squad of river-plate-buenos-aires 1965 (alberto-sainz-1937)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=25",
+          "cite": "Alberto Sainz, squad of river-plate-buenos-aires 1967 (alberto-sainz-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-alfio-basile-1943",
+      "people": [
+        "alfio-basile-1943",
+        "nat-alfio-basile-racing-club-avellaneda-1968",
+        "nat-alfio-basile-racing-club-avellaneda-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alfio Basile (nat-alfio-basile-racing-club-avellaneda-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alfio Basile (nat-alfio-basile-racing-club-avellaneda-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Alfio Basile, squad of racing-club-avellaneda 1967 (alfio-basile-racing-club-avellaneda-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-alfredo-rojas-1937",
+      "people": [
+        "alfredo-rojas-1937",
+        "alfredo-hugo-rojas-boca-juniors-1967",
+        "nat-alfredo-rojas-argentina-1965",
+        "nat-alfredo-rojas-boca-juniors-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alfredo Rojas (nat-alfredo-rojas-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Alfredo Rojas (nat-alfredo-rojas-boca-juniors-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Alfredo Rojas, squad of boca-juniors 1965 (alfredo-rojas-1937)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Alfredo Hugo Rojas, squad of boca-juniors 1967 (alfredo-hugo-rojas-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-andres-arturo-bertolotti-quilmes-cricket-club-1967",
+      "people": [
+        "andres-arturo-bertolotti-quilmes-cricket-club-1967",
+        "nat-andres-arturo-bertolotti-quilmes-cricket-club-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Andrés Arturo Bertolotti (nat-andres-arturo-bertolotti-quilmes-cricket-club-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Andrés Arturo Bertolotti, squad of quilmes-cricket-club 1967 (andres-arturo-bertolotti-quilmes-cricket-club-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-angel-alberto-marcos-chacarita-juniors-1967",
+      "people": [
+        "angel-alberto-marcos-chacarita-juniors-1967",
+        "nat-angel-alberto-marcos-chacarita-juniors-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ángel Alberto Marcos (nat-angel-alberto-marcos-chacarita-juniors-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=21",
+          "cite": "Ángel Alberto Marcos, squad of chacarita-juniors 1967 (angel-alberto-marcos-chacarita-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-angel-clemente-rojas-1944-2",
+      "people": [
+        "angel-clemente-rojas-1944-2",
+        "nat-angel-clemente-rojas-argentina-1965",
+        "nat-angel-rojas-boca-juniors-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ángel Clemente Rojas (nat-angel-clemente-rojas-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ángel Clemente Rojas (nat-angel-rojas-boca-juniors-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Ángel Clemente Rojas, squad of boca-juniors 1965 (angel-clemente-rojas-1944-2)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-angel-manuel-silva-1942",
+      "people": [
+        "angel-manuel-silva-1942",
+        "nat-angel-manuel-silva-club-atletico-lanus-1967",
+        "nat-angel-manuel-silva-club-atletico-lanus-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ángel Manuel Silva (nat-angel-manuel-silva-club-atletico-lanus-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ángel Manuel Silva (nat-angel-manuel-silva-club-atletico-lanus-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+          "cite": "Ángel Manuel Silva, squad of club-atletico-lanus 1967 (angel-manuel-silva-club-atletico-lanus-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-anibal-tarabini-1941",
+      "people": [
+        "anibal-tarabini-1941",
+        "roberto-anibal-tarabini-club-atletico-independiente-1967",
+        "nat-anibal-tarabini-argentina-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Aníbal Tarabini (nat-anibal-tarabini-argentina-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+          "cite": "Aníbal Tarabini, squad of club-atletico-temperley 1965 (anibal-tarabini-1941)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Roberto Aníbal Tarabini, squad of club-atletico-independiente 1967 (roberto-anibal-tarabini-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-antonio-oscar-laginestra-quilmes-cricket-club-1967",
+      "people": [
+        "antonio-oscar-laginestra-quilmes-cricket-club-1967",
+        "nat-antonio-oscar-laginestra-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Oscar Laginestra (nat-antonio-oscar-laginestra-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Antonio Oscar Laginestra, squad of quilmes-cricket-club 1967 (antonio-oscar-laginestra-quilmes-cricket-club-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-antonio-rattin-1937",
+      "people": [
+        "antonio-rattin-1937",
+        "antonio-ubaldo-rattin-boca-juniors-1967",
+        "nat-antonio-rattin-argentina-1965",
+        "nat-antonio-rattin-boca-juniors-1966",
+        "nat-antonio-ubaldo-rattin-boca-juniors-1967",
+        "nat-antonio-ubaldo-rattin-boca-juniors-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Rattín (nat-antonio-rattin-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Rattín (nat-antonio-rattin-boca-juniors-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Ubaldo Rattin (nat-antonio-ubaldo-rattin-boca-juniors-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Ubaldo Rattin (nat-antonio-ubaldo-rattin-boca-juniors-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Antonio Rattín, squad of boca-juniors 1965 (antonio-rattin-1937)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Antonio Ubaldo Rattin, squad of boca-juniors 1967 (antonio-ubaldo-rattin-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-antonio-roma-1932",
+      "people": [
+        "antonio-roma-1932",
+        "antonio-roma-boca-juniors-1967",
+        "nat-antonio-roma-argentina-1965",
+        "nat-antonio-roma-boca-juniors-1966",
+        "nat-antonio-roma-boca-juniors-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Roma (nat-antonio-roma-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Roma (nat-antonio-roma-boca-juniors-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Roma (nat-antonio-roma-boca-juniors-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Antonio Roma, squad of boca-juniors 1965 (antonio-roma-1932)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Antonio Roma, squad of boca-juniors 1967 (antonio-roma-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-antonio-rosl-1944",
+      "people": [
+        "antonio-rosl-1944",
+        "antonio-rosl-gimnasia-y-esgrima-la-plata-1967",
+        "nat-antonio-rosl-gimnasia-y-esgrima-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Antonio Rosl (nat-antonio-rosl-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Antonio Rosl, squad of gimnasia-y-esgrima-la-plata 1965 (antonio-rosl-1944)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=9",
+          "cite": "Antonio Rosl, squad of gimnasia-y-esgrima-la-plata 1967 (antonio-rosl-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-armando-oscar-ovide-boca-juniors-1967",
+      "people": [
+        "armando-oscar-ovide-boca-juniors-1967",
+        "nat-armando-oscar-ovide-boca-juniors-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Armando Oscar Ovide (nat-armando-oscar-ovide-boca-juniors-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71",
+          "cite": "Armando Oscar Ovide, squad of boca-juniors 1967 (armando-oscar-ovide-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-aurelio-jose-pascuttini-rosario-central-1967",
+      "people": [
+        "aurelio-jose-pascuttini-rosario-central-1967",
+        "nat-jose-pascuttini-argentina-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Pascuttini (nat-jose-pascuttini-argentina-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=7",
+          "cite": "Aurelio José Pascuttini, squad of rosario-central 1967 (aurelio-jose-pascuttini-rosario-central-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-carlos-adolfo-buttice-1942",
+      "people": [
+        "carlos-adolfo-buttice-1942",
+        "carlos-adolfo-buttice-san-lorenzo-de-almagro-1967",
+        "nat-carlos-adolfo-buttice-san-lorenzo-de-almagro-1968",
+        "nat-carlos-buttice-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Carlos Adolfo Buttice (nat-carlos-adolfo-buttice-san-lorenzo-de-almagro-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Carlos Buttice (nat-carlos-buttice-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Carlos Adolfo Buttice, squad of club-atletico-huracan 1965 (carlos-adolfo-buttice-1942)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Carlos Adolfo Buttice, squad of san-lorenzo-de-almagro 1967 (carlos-adolfo-buttice-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-carlos-pachame-1944-2",
+      "people": [
+        "carlos-pachame-1944-2",
+        "carlos-oscar-pachame-estudiantes-la-plata-1967",
+        "nat-carlos-oscar-pachame-estudiantes-la-plata-1969",
+        "nat-carlos-pachame-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Carlos Pachamé (nat-carlos-oscar-pachame-estudiantes-la-plata-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Carlos Pachamé (nat-carlos-pachame-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Carlos Pachamé, squad of estudiantes-la-plata 1965 (carlos-pachame-1944-2)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Carlos Oscar Pachame, squad of estudiantes-la-plata 1967 (carlos-oscar-pachame-estudiantes-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-daniel-alberto-willington-1942",
+      "people": [
+        "daniel-alberto-willington-1942",
+        "nat-daniel-willington-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Daniel Willington (nat-daniel-willington-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Daniel Alberto Willington, squad of velez-sarsfield 1967 (daniel-alberto-willington-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-daniel-german-onega-river-plate-buenos-aires-1967",
+      "people": [
+        "daniel-german-onega-river-plate-buenos-aires-1967",
+        "nat-daniel-german-onega-river-plate-buenos-aires-1969",
+        "nat-daniel-onega-argentina-1967",
+        "nat-daniel-onega-river-plate-buenos-aires-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Daniel Germán Onega (nat-daniel-german-onega-river-plate-buenos-aires-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Daniel Onega (nat-daniel-onega-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Daniel Onega (nat-daniel-onega-river-plate-buenos-aires-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Daniel Germán Onega, squad of river-plate-buenos-aires 1967 (daniel-german-onega-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-david-acevedo-1937",
+      "people": [
+        "david-acevedo-1937",
+        "david-acevedo-club-atletico-independiente-1967",
+        "nat-david-acevedo-club-atletico-independiente-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: David Acevedo (nat-david-acevedo-club-atletico-independiente-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "David Acevedo, squad of club-atletico-independiente 1965 (david-acevedo-1937)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=9",
+          "cite": "David Acevedo, squad of club-atletico-independiente 1967 (david-acevedo-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-edgardo-norberto-andrada-1939",
+      "people": [
+        "edgardo-norberto-andrada-1939",
+        "nat-edgardo-norberto-andrada-rosario-central-1968",
+        "nat-edgardo-norberto-andrada-rosario-central-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Edgardo Norberto Andrada (nat-edgardo-norberto-andrada-rosario-central-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Edgardo Norberto Andrada (nat-edgardo-norberto-andrada-rosario-central-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Edgardo Norberto Andrada, squad of rosario-central 1967 (edgardo-norberto-andrada-rosario-central-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-eduardo-lujan-manera-estudiantes-la-plata-1967",
+      "people": [
+        "eduardo-lujan-manera-estudiantes-la-plata-1967",
+        "nat-eduardo-lujan-manera-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Eduardo Luján Manera (nat-eduardo-lujan-manera-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Eduardo Luján Manera, squad of estudiantes-la-plata 1967 (eduardo-lujan-manera-estudiantes-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-enzo-enrique-gennoni-rosario-central-1967",
+      "people": [
+        "enzo-enrique-gennoni-rosario-central-1967",
+        "nat-enzo-gennoni-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Enzo Gennoni (nat-enzo-gennoni-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Enzo Enrique Gennoni, squad of rosario-central 1967 (enzo-enrique-gennoni-rosario-central-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-ermindo-onega-1940",
+      "people": [
+        "ermindo-onega-1940",
+        "ermindo-angel-onega-river-plate-buenos-aires-1967",
+        "nat-ermindo-angel-onega-river-plate-buenos-aires-1967",
+        "nat-ermindo-onega-argentina-1965",
+        "nat-ermindo-onega-river-plate-buenos-aires-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ermindo Ángel Onega (nat-ermindo-angel-onega-river-plate-buenos-aires-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ermindo Onega (nat-ermindo-onega-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Ermindo Onega (nat-ermindo-onega-river-plate-buenos-aires-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Ermindo Onega, squad of river-plate-buenos-aires 1965 (ermindo-onega-1940)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=7",
+          "cite": "Ermindo Ángel Onega, squad of river-plate-buenos-aires 1967 (ermindo-angel-onega-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-federico-jorge-sacchi-1936",
+      "people": [
+        "federico-jorge-sacchi-1936",
+        "nat-federico-sacchi-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Federico Sacchi (nat-federico-sacchi-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Federico Sacchi, squad of boca-juniors 1965 (federico-jorge-sacchi-1936)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-hector-alberto-ostua-club-atletico-lanus-1967",
+      "people": [
+        "hector-alberto-ostua-club-atletico-lanus-1967",
+        "nat-hector-alberto-ostua-club-atletico-lanus-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Héctor Alberto Ostua (nat-hector-alberto-ostua-club-atletico-lanus-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Héctor Alberto Ostua, squad of club-atletico-lanus 1967 (hector-alberto-ostua-club-atletico-lanus-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-hector-casimiro-yazalde-club-atletico-independiente-1967",
+      "people": [
+        "hector-casimiro-yazalde-club-atletico-independiente-1967",
+        "nat-hector-casimiro-yazalde-club-atletico-independiente-1969",
+        "nat-hector-yazalde-argentina-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Héctor Casimiro Yazalde (nat-hector-casimiro-yazalde-club-atletico-independiente-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Héctor Yazalde (nat-hector-yazalde-argentina-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=41",
+          "cite": "Héctor Casimiro Yazalde, squad of club-atletico-independiente 1967 (hector-casimiro-yazalde-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-hector-rodolfo-veira-1946",
+      "people": [
+        "hector-rodolfo-veira-1946",
+        "nat-hector-veira-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Héctor Veira (nat-hector-veira-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Héctor Rodolfo Veira, squad of san-lorenzo-de-almagro 1967 (hector-rodolfo-veira-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-hugo-gatti-1944",
+      "people": [
+        "hugo-gatti-1944",
+        "hugo-orlando-gatti-river-plate-buenos-aires-1967",
+        "nat-hugo-orlando-gatti-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Hugo Orlando Gatti (nat-hugo-orlando-gatti-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Hugo Gatti, squad of river-plate-buenos-aires 1965 (hugo-gatti-1944)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Hugo Orlando Gatti, squad of river-plate-buenos-aires 1967 (hugo-orlando-gatti-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-hugo-tedesco-1947",
+      "people": [
+        "hugo-tedesco-1947",
+        "hugo-angel-tedesco-club-atletico-huracan-1967",
+        "nat-hugo-angel-tedesco-club-atletico-huracan-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Hugo Ángel Tedesco (nat-hugo-angel-tedesco-club-atletico-huracan-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Hugo Tedesco, squad of club-atletico-huracan 1965 (hugo-tedesco-1947)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Hugo Ángel Tedesco, squad of club-atletico-huracan 1967 (hugo-angel-tedesco-club-atletico-huracan-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-iselin-santos-ovejero-velez-sarsfield-1967",
+      "people": [
+        "iselin-santos-ovejero-velez-sarsfield-1967",
+        "nat-iselin-santos-ovejero-velez-sarsfield-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Iselín Santos Ovejero (nat-iselin-santos-ovejero-velez-sarsfield-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Iselín Santos Ovejero, squad of velez-sarsfield 1967 (iselin-santos-ovejero-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jorge-hugo-fernandez-1942",
+      "people": [
+        "jorge-hugo-fernandez-1942",
+        "nat-jorge-hugo-fernandez-club-atletico-atlanta-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Jorge Hugo Fernandez (nat-jorge-hugo-fernandez-club-atletico-atlanta-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Jorge Hugo Fernandez, squad of club-atletico-atlanta 1967 (jorge-hugo-fernandez-club-atletico-atlanta-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jorge-masalis-1945",
+      "people": [
+        "jorge-masalis-1945",
+        "jorge-carlos-masalis-banfield-athletic-club-1967",
+        "nat-jorge-carlos-masalis-banfield-athletic-club-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Jorge Carlos Masalis (nat-jorge-carlos-masalis-banfield-athletic-club-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Jorge Masalis, squad of banfield-athletic-club 1965 (jorge-masalis-1945)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=35",
+          "cite": "Jorge Carlos Masalis, squad of banfield-athletic-club 1967 (jorge-carlos-masalis-banfield-athletic-club-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jorge-solari-1941",
+      "people": [
+        "jorge-solari-1941",
+        "jorge-raul-solari-river-plate-buenos-aires-1967",
+        "nat-jorge-raul-solari-river-plate-buenos-aires-1968",
+        "nat-jorge-solari-argentina-1967",
+        "nat-jorge-solari-river-plate-buenos-aires-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Jorge Raúl Solari (nat-jorge-raul-solari-river-plate-buenos-aires-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Jorge Solari (nat-jorge-solari-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Jorge Solari (nat-jorge-solari-river-plate-buenos-aires-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Jorge Solari, squad of river-plate-buenos-aires 1965 (jorge-solari-1941)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Jorge Raúl Solari, squad of river-plate-buenos-aires 1967 (jorge-raul-solari-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-agustin-mesiano-1942",
+      "people": [
+        "jose-agustin-mesiano-1942",
+        "nat-jose-agustin-mesiano-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Agustín Mesiano (nat-jose-agustin-mesiano-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "José Agustín Mesiano, squad of rosario-central 1965 (jose-agustin-mesiano-1942)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-demetrio-solorzano-velez-sarsfield-1967",
+      "people": [
+        "jose-demetrio-solorzano-velez-sarsfield-1967",
+        "nat-jose-demetrio-solorzano-velez-sarsfield-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Demetrio Solorzano (nat-jose-demetrio-solorzano-velez-sarsfield-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "José Demetrio Solorzano, squad of velez-sarsfield 1967 (jose-demetrio-solorzano-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-diez-1942",
+      "people": [
+        "jose-diez-1942",
+        "nat-jose-enrique-diez-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Enrique Diez (nat-jose-enrique-diez-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "José Diez, squad of argentinos-juniors 1965 (jose-diez-1942)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-leonardi-1939",
+      "people": [
+        "jose-leonardi-1939",
+        "jose-bernabe-leonardi-ferro-carril-oeste-1967",
+        "nat-jose-bernabe-leonardi-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Bernabe Leonardi (nat-jose-bernabe-leonardi-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "José Leonardi, squad of ferro-carril-oeste 1965 (jose-leonardi-1939)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "José Bernabé Leonardi, squad of ferro-carril-oeste 1967 (jose-bernabe-leonardi-ferro-carril-oeste-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-luna-1940",
+      "people": [
+        "jose-luna-1940",
+        "nat-jose-luis-luna-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Luis Luna (nat-jose-luis-luna-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "José Luna, squad of club-atletico-atlanta 1965 (jose-luna-1940)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-miguel-marin-velez-sarsfield-1967",
+      "people": [
+        "jose-miguel-marin-velez-sarsfield-1967",
+        "nat-miguel-marin-argentina-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Miguel Marín (nat-miguel-marin-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "José Miguel Marin, squad of velez-sarsfield 1967 (jose-miguel-marin-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-rafael-albrecht-1941",
+      "people": [
+        "jose-rafael-albrecht-1941",
+        "nat-rafael-albrecht-argentina-1965",
+        "nat-rafael-albrecht-san-lorenzo-de-almagro-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Rafael Albrecht (nat-rafael-albrecht-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Rafael Albrecht (nat-rafael-albrecht-san-lorenzo-de-almagro-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "José Rafael Albrecht, squad of san-lorenzo-de-almagro 1967 (jose-rafael-albrecht-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-ramos-delgado-1935",
+      "people": [
+        "jose-ramos-delgado-1935",
+        "nat-jose-ramos-delgado-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Ramos Delgado (nat-jose-ramos-delgado-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "José Ramos Delgado, squad of river-plate-buenos-aires 1965 (jose-ramos-delgado-1935)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-jose-varacka-1932",
+      "people": [
+        "jose-varacka-1932",
+        "nat-jose-varacka-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: José Varacka (nat-jose-varacka-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "José Varacka, squad of river-plate-buenos-aires 1965 (jose-varacka-1932)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-carlos-cardenas-1945",
+      "people": [
+        "juan-carlos-cardenas-1945",
+        "nat-juan-carlos-cardenas-racing-club-avellaneda-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Cardenas (nat-juan-carlos-cardenas-racing-club-avellaneda-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Juan Carlos Cardenas, squad of racing-club-avellaneda 1967 (juan-carlos-cardenas-racing-club-avellaneda-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-carlos-carone-1942",
+      "people": [
+        "juan-carlos-carone-1942",
+        "nat-juan-carlos-carone-velez-sarsfield-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Carone (nat-juan-carlos-carone-velez-sarsfield-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Juan Carlos Carone, squad of velez-sarsfield 1967 (juan-carlos-carone-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-carlos-lallana-1938",
+      "people": [
+        "juan-carlos-lallana-1938",
+        "nat-juan-carlos-lallana-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Lallana (nat-juan-carlos-lallana-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Juan Carlos Lallana, squad of river-plate-buenos-aires 1965 (juan-carlos-lallana-1938)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-carlos-rulli-1937",
+      "people": [
+        "juan-carlos-rulli-1937",
+        "nat-juan-carlos-rulli-racing-club-avellaneda-1967",
+        "nat-juan-carlos-rulli-racing-club-avellaneda-1968",
+        "nat-juan-carlos-rulli-racing-club-avellaneda-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Rulli (nat-juan-carlos-rulli-racing-club-avellaneda-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Rulli (nat-juan-carlos-rulli-racing-club-avellaneda-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Rulli (nat-juan-carlos-rulli-racing-club-avellaneda-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Juan Carlos Rulli, squad of racing-club-avellaneda 1967 (juan-carlos-rulli-racing-club-avellaneda-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-carlos-sarnari-1942",
+      "people": [
+        "juan-carlos-sarnari-1942",
+        "nat-juan-carlos-sarnari-river-plate-buenos-aires-1967",
+        "nat-juan-sarnari-river-plate-buenos-aires-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Sarnari (nat-juan-carlos-sarnari-river-plate-buenos-aires-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Carlos Sarnari (nat-juan-sarnari-river-plate-buenos-aires-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Juan Carlos Sarnari, squad of river-plate-buenos-aires 1967 (juan-carlos-sarnari-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-miguel-echecopar-estudiantes-la-plata-1967",
+      "people": [
+        "juan-miguel-echecopar-estudiantes-la-plata-1967",
+        "nat-juan-miguel-echecopar-estudiantes-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Miguel Echecopar (nat-juan-miguel-echecopar-estudiantes-la-plata-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Juan Miguel Echecopar, squad of estudiantes-la-plata 1967 (juan-miguel-echecopar-estudiantes-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-juan-ramon-veron-estudiantes-la-plata-1967",
+      "people": [
+        "juan-ramon-veron-estudiantes-la-plata-1967",
+        "nat-juan-ramon-veron-estudiantes-la-plata-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Juan Ramón Verón (nat-juan-ramon-veron-estudiantes-la-plata-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Juan Ramón Veron, squad of estudiantes-la-plata 1967 (juan-ramon-veron-estudiantes-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-luis-artime-1938",
+      "people": [
+        "luis-artime-1938",
+        "luis-artime-club-atletico-independiente-1967",
+        "nat-luis-artime-argentina-1965",
+        "nat-luis-artime-club-atletico-independiente-1966",
+        "nat-luis-artime-club-atletico-independiente-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Artime (nat-luis-artime-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Artime (nat-luis-artime-club-atletico-independiente-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Artime (nat-luis-artime-club-atletico-independiente-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Luis Artime, squad of river-plate-buenos-aires 1965 (luis-artime-1938)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Luis Artime, squad of club-atletico-independiente 1967 (luis-artime-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-luis-gregorio-gallo-coronel-1945",
+      "people": [
+        "luis-gregorio-gallo-coronel-1945",
+        "luis-gregorio-gallo-velez-sarsfield-1967",
+        "nat-luis-gregorio-gallo-velez-sarsfield-1967",
+        "nat-luis-gregorio-gallo-velez-sarsfield-1968",
+        "nat-luis-gregorio-gallo-velez-sarsfield-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Gregorio Gallo (nat-luis-gregorio-gallo-velez-sarsfield-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Gregorio Gallo (nat-luis-gregorio-gallo-velez-sarsfield-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Gregorio Gallo (nat-luis-gregorio-gallo-velez-sarsfield-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Luis Gregorio Gallo Coronel, squad of velez-sarsfield 1965 (luis-gregorio-gallo-coronel-1945)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Luis Gregorio Gallo, squad of velez-sarsfield 1967 (luis-gregorio-gallo-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-luis-medina-1940",
+      "people": [
+        "luis-medina-1940",
+        "nat-luis-medina-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Luis Medina (nat-luis-medina-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://es.wikipedia.org/wiki/Luis_Medina",
+          "cite": "Luis Medina, squad of all-boys 1965 (luis-medina-1940)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-mario-chaldu-1942",
+      "people": [
+        "mario-chaldu-1942",
+        "nat-mario-chaldu-argentina-1965",
+        "nat-mario-chaldu-san-lorenzo-de-almagro-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Mario Chaldú (nat-mario-chaldu-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Mario Chaldú (nat-mario-chaldu-san-lorenzo-de-almagro-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Mario Chaldú, squad of banfield-athletic-club 1965 (mario-chaldu-1942)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-mario-pardo-1943",
+      "people": [
+        "mario-pardo-1943",
+        "mario-pardo-gimnasia-y-esgrima-la-plata-1967",
+        "nat-mario-pardo-gimnasia-y-esgrima-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Mario Pardo (nat-mario-pardo-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Mario Pardo, squad of gimnasia-y-esgrima-la-plata 1965 (mario-pardo-1943)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Mario Pardo, squad of gimnasia-y-esgrima-la-plata 1967 (mario-pardo-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-miguel-angel-brindisi-club-atletico-huracan-1967",
+      "people": [
+        "miguel-angel-brindisi-club-atletico-huracan-1967",
+        "nat-miguel-angel-brindisi-club-atletico-huracan-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Miguel Ángel Brindisi (nat-miguel-angel-brindisi-club-atletico-huracan-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=102",
+          "cite": "Miguel Ángel Brindisi, squad of club-atletico-huracan 1967 (miguel-angel-brindisi-club-atletico-huracan-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-miguel-angel-lopez-ferro-carril-oeste-1967",
+      "people": [
+        "miguel-angel-lopez-ferro-carril-oeste-1967",
+        "nat-miguel-angel-lopez-ferro-carril-oeste-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Miguel Ángel Lopez (nat-miguel-angel-lopez-ferro-carril-oeste-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Miguel Ángel Lopez, squad of ferro-carril-oeste 1967 (miguel-angel-lopez-ferro-carril-oeste-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-miguel-angel-santoro-1942",
+      "people": [
+        "miguel-angel-santoro-1942",
+        "nat-miguel-angel-santoro-argentina-1965",
+        "nat-miguel-angel-santoro-club-atletico-independiente-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Miguel Ángel Santoro (nat-miguel-angel-santoro-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Miguel Ángel Santoro (nat-miguel-angel-santoro-club-atletico-independiente-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Miguel Ángel Santoro, squad of club-atletico-independiente 1965 (miguel-angel-santoro-1942)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-narciso-horacio-doval-1944",
+      "people": [
+        "narciso-horacio-doval-1944",
+        "nat-narciso-doval-san-lorenzo-de-almagro-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Narciso Doval (nat-narciso-doval-san-lorenzo-de-almagro-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Narciso Doval, squad of san-lorenzo-de-almagro 1967 (narciso-doval-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-nelson-juan-lopez-1941",
+      "people": [
+        "nelson-juan-lopez-1941",
+        "nat-nelson-juan-lopez-banfield-athletic-club-1967",
+        "nat-nelson-juan-lopez-banfield-athletic-club-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Nelson Juan Lopez (nat-nelson-juan-lopez-banfield-athletic-club-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Nelson Juan Lopez (nat-nelson-juan-lopez-banfield-athletic-club-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Nelson Juan Lopez, squad of banfield-athletic-club 1967 (nelson-juan-lopez-banfield-athletic-club-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-nestor-anibal-sinatra-velez-sarsfield-1967",
+      "people": [
+        "nestor-anibal-sinatra-velez-sarsfield-1967",
+        "nat-nestor-anibal-sinatra-velez-sarsfield-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Néstor Aníbal Sinatra (nat-nestor-anibal-sinatra-velez-sarsfield-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=22",
+          "cite": "Néstor Aníbal Sinatra, squad of velez-sarsfield 1967 (nestor-anibal-sinatra-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-norberto-raffo-1939",
+      "people": [
+        "norberto-raffo-1939",
+        "norberto-santiago-raffo-racing-club-avellaneda-1967",
+        "nat-norberto-raffo-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Norberto Raffo (nat-norberto-raffo-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Norberto Raffo, squad of banfield-athletic-club 1965 (norberto-raffo-1939)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10",
+          "cite": "Norberto Santiago Raffo, squad of racing-club-avellaneda 1967 (norberto-santiago-raffo-racing-club-avellaneda-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-omar-wehbe-1944",
+      "people": [
+        "omar-wehbe-1944",
+        "nat-omar-wehbe-velez-sarsfield-1967",
+        "nat-omar-wehbe-velez-sarsfield-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Omar Wehbe (nat-omar-wehbe-velez-sarsfield-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Omar Wehbe (nat-omar-wehbe-velez-sarsfield-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Omar Wehbe, squad of velez-sarsfield 1967 (omar-wehbe-velez-sarsfield-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-oscar-calics-1939",
+      "people": [
+        "oscar-calics-1939",
+        "oscar-osvaldo-calics-san-lorenzo-de-almagro-1967",
+        "nat-oscar-calics-san-lorenzo-de-almagro-1966",
+        "nat-oscar-osvaldo-calics-san-lorenzo-de-almagro-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Calics (nat-oscar-calics-san-lorenzo-de-almagro-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Osvaldo Calics (nat-oscar-osvaldo-calics-san-lorenzo-de-almagro-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Oscar Calics, squad of banfield-athletic-club 1965 (oscar-calics-1939)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Oscar Osvaldo Calics, squad of san-lorenzo-de-almagro 1967 (oscar-osvaldo-calics-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-oscar-mas-1946",
+      "people": [
+        "oscar-mas-1946",
+        "nat-oscar-mas-argentina-1965",
+        "nat-oscar-mas-river-plate-buenos-aires-1966",
+        "nat-oscar-mas-river-plate-buenos-aires-1967",
+        "nat-oscar-mas-river-plate-buenos-aires-1968",
+        "nat-oscar-mas-river-plate-buenos-aires-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Más (nat-oscar-mas-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Más (nat-oscar-mas-river-plate-buenos-aires-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Mas (nat-oscar-mas-river-plate-buenos-aires-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Mas (nat-oscar-mas-river-plate-buenos-aires-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Mas (nat-oscar-mas-river-plate-buenos-aires-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Oscar Más, squad of river-plate-buenos-aires 1965 (oscar-mas-1946)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-oscar-miguel-malbernat-candela-1944",
+      "people": [
+        "oscar-miguel-malbernat-candela-1944",
+        "nat-oscar-malbernat-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Malbernat (nat-oscar-malbernat-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Oscar Miguel Malbernat Candela, squad of estudiantes-la-plata 1965 (oscar-miguel-malbernat-candela-1944)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-oscar-miguel-malbernat-estudiantes-la-plata-1967",
+      "people": [
+        "oscar-miguel-malbernat-estudiantes-la-plata-1967",
+        "nat-oscar-miguel-malbernat-estudiantes-la-plata-1968",
+        "nat-oscar-miguel-malbernat-estudiantes-la-plata-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Malbernat (nat-oscar-miguel-malbernat-estudiantes-la-plata-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Malbernat (nat-oscar-miguel-malbernat-estudiantes-la-plata-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Oscar Miguel Malbernat, squad of estudiantes-la-plata 1967 (oscar-miguel-malbernat-estudiantes-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-oscar-pianetti-1942",
+      "people": [
+        "oscar-pianetti-1942",
+        "nat-oscar-pianetti-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Oscar Pianetti (nat-oscar-pianetti-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+          "cite": "Oscar Antonio Pianetti, squad of boca-juniors 1967 (oscar-antonio-pianetti-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967",
+      "people": [
+        "pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967",
+        "nat-pedro-alexi-gonzalez-san-lorenzo-de-almagro-1968",
+        "nat-pedro-alexi-gonzalez-san-lorenzo-de-almagro-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Pedro Alexi Gonzalez (nat-pedro-alexi-gonzalez-san-lorenzo-de-almagro-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Pedro Alexi Gonzalez (nat-pedro-alexi-gonzalez-san-lorenzo-de-almagro-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=41",
+          "cite": "Pedro Alexi Gonzalez, squad of san-lorenzo-de-almagro 1967 (pedro-alexi-gonzalez-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-raul-bernao-1941",
+      "people": [
+        "raul-bernao-1941",
+        "raul-emilio-bernao-club-atletico-independiente-1967",
+        "nat-raul-bernao-argentina-1965",
+        "nat-raul-emilio-bernao-club-atletico-independiente-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Raúl Bernao (nat-raul-bernao-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Raúl Emilio Bernao (nat-raul-emilio-bernao-club-atletico-independiente-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Raúl Bernao, squad of club-atletico-independiente 1965 (raul-bernao-1941)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Raúl Emilio Bernao, squad of club-atletico-independiente 1967 (raul-emilio-bernao-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-raul-horacio-madero-1939",
+      "people": [
+        "raul-horacio-madero-1939",
+        "nat-raul-horacio-madero-estudiantes-la-plata-1968",
+        "nat-raul-horacio-madero-estudiantes-la-plata-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Raúl Horacio Madero (nat-raul-horacio-madero-estudiantes-la-plata-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Raúl Horacio Madero (nat-raul-horacio-madero-estudiantes-la-plata-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10",
+          "cite": "Raúl Horacio Madero, squad of estudiantes-la-plata 1967 (raul-horacio-madero-estudiantes-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-raul-savoy-1940",
+      "people": [
+        "raul-savoy-1940",
+        "nat-raul-armando-savoy-argentina-1967",
+        "nat-raul-armando-savoy-club-atletico-independiente-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Raúl Armando Savoy (nat-raul-armando-savoy-argentina-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Raúl Armando Savoy (nat-raul-armando-savoy-club-atletico-independiente-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Raúl Armando Savoy, squad of club-atletico-independiente 1967 (raul-armando-savoy-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-roberto-domingo-rogel-1944",
+      "people": [
+        "roberto-domingo-rogel-1944",
+        "nat-roberto-domingo-rogel-gimnasia-y-esgrima-la-plata-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Domingo Rogel (nat-roberto-domingo-rogel-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Roberto Domingo Rogel, squad of gimnasia-y-esgrima-la-plata 1967 (roberto-domingo-rogel-gimnasia-y-esgrima-la-plata-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-roberto-ferreiro-1935",
+      "people": [
+        "roberto-ferreiro-1935",
+        "roberto-oscar-ferreiro-club-atletico-independiente-1967",
+        "nat-roberto-ferreiro-argentina-1965",
+        "nat-roberto-ferreiro-club-atletico-independiente-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Ferreiro (nat-roberto-ferreiro-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Ferreiro (nat-roberto-ferreiro-club-atletico-independiente-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Roberto Ferreiro, squad of club-atletico-independiente 1965 (roberto-ferreiro-1935)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Roberto Oscar Ferreiro, squad of club-atletico-independiente 1967 (roberto-oscar-ferreiro-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-roberto-jaime-zywica-river-plate-buenos-aires-1967",
+      "people": [
+        "roberto-jaime-zywica-river-plate-buenos-aires-1967",
+        "nat-roberto-jaime-zywica-river-plate-buenos-aires-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Jaime Zywica (nat-roberto-jaime-zywica-river-plate-buenos-aires-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=9",
+          "cite": "Roberto Jaime Zywica, squad of river-plate-buenos-aires 1967 (roberto-jaime-zywica-river-plate-buenos-aires-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-roberto-perfumo-1942",
+      "people": [
+        "roberto-perfumo-1942",
+        "roberto-alfredo-perfumo-racing-club-avellaneda-1967",
+        "nat-roberto-alfredo-perfumo-racing-club-avellaneda-1967",
+        "nat-roberto-alfredo-perfumo-racing-club-avellaneda-1968",
+        "nat-roberto-alfredo-perfumo-racing-club-avellaneda-1969",
+        "nat-roberto-perfumo-racing-club-avellaneda-1966"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Alfredo Perfumo (nat-roberto-alfredo-perfumo-racing-club-avellaneda-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Alfredo Perfumo (nat-roberto-alfredo-perfumo-racing-club-avellaneda-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Alfredo Perfumo (nat-roberto-alfredo-perfumo-racing-club-avellaneda-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Perfumo (nat-roberto-perfumo-racing-club-avellaneda-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Roberto Perfumo, squad of racing-club-avellaneda 1965 (roberto-perfumo-1942)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Roberto Alfredo Perfumo, squad of racing-club-avellaneda 1967 (roberto-alfredo-perfumo-racing-club-avellaneda-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-roberto-rodolfo-aguirre-newells-old-boys-1967",
+      "people": [
+        "roberto-rodolfo-aguirre-newells-old-boys-1967",
+        "nat-roberto-rodolfo-aguirre-newells-old-boys-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roberto Rodolfo Aguirre (nat-roberto-rodolfo-aguirre-newells-old-boys-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Roberto Rodolfo Aguirre, squad of newells-old-boys 1967 (roberto-rodolfo-aguirre-newells-old-boys-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-rodolfo-jose-fischer-san-lorenzo-de-almagro-1967",
+      "people": [
+        "rodolfo-jose-fischer-san-lorenzo-de-almagro-1967",
+        "nat-rodolfo-jose-fischer-san-lorenzo-de-almagro-1968",
+        "nat-rodolfo-jose-fischer-san-lorenzo-de-almagro-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Rodolfo José Fischer (nat-rodolfo-jose-fischer-san-lorenzo-de-almagro-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Rodolfo José Fischer (nat-rodolfo-jose-fischer-san-lorenzo-de-almagro-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Rodolfo José Fischer, squad of san-lorenzo-de-almagro 1967 (rodolfo-jose-fischer-san-lorenzo-de-almagro-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-roque-alberto-avallay-newells-old-boys-1967",
+      "people": [
+        "roque-alberto-avallay-newells-old-boys-1967",
+        "nat-roque-alberto-avallay-newells-old-boys-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Roque Alberto Avallay (nat-roque-alberto-avallay-newells-old-boys-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Roque Alberto Avallay, squad of newells-old-boys 1967 (roque-alberto-avallay-newells-old-boys-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-ruben-jose-sune-boca-juniors-1967",
+      "people": [
+        "ruben-jose-sune-boca-juniors-1967",
+        "nat-ruben-jose-sune-boca-juniors-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Rubén José Suñe (nat-ruben-jose-sune-boca-juniors-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=8",
+          "cite": "Rubén José Suñe, squad of boca-juniors 1967 (ruben-jose-sune-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-ruben-omar-sanchez-boca-juniors-1967",
+      "people": [
+        "ruben-omar-sanchez-boca-juniors-1967",
+        "nat-ruben-omar-sanchez-boca-juniors-1968"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Rubén Omar Sánchez (nat-ruben-omar-sanchez-boca-juniors-1968)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Rubén Omar Sánchez, squad of boca-juniors 1967 (ruben-omar-sanchez-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-sebastian-humberto-viberti-irazoki-1944",
+      "people": [
+        "sebastian-humberto-viberti-irazoki-1944",
+        "sebastian-humberto-viberti-club-atletico-huracan-1967",
+        "nat-sebastian-humberto-viberti-club-atletico-huracan-1967"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Sebastián Humberto Viberti (nat-sebastian-humberto-viberti-club-atletico-huracan-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Sebastián Humberto Viberti Irazoki, squad of club-atletico-huracan 1965 (sebastian-humberto-viberti-irazoki-1944)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Sebastián Humberto Viberti, squad of club-atletico-huracan 1967 (sebastian-humberto-viberti-club-atletico-huracan-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-silvio-marzolini-1940",
+      "people": [
+        "silvio-marzolini-1940",
+        "silvio-marzolini-boca-juniors-1967",
+        "nat-silvio-marzolini-argentina-1965",
+        "nat-silvio-marzolini-boca-juniors-1966",
+        "nat-silvio-marzolini-boca-juniors-1967",
+        "nat-silvio-marzolini-boca-juniors-1969"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Silvio Marzolini (nat-silvio-marzolini-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Silvio Marzolini (nat-silvio-marzolini-boca-juniors-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Silvio Marzolini (nat-silvio-marzolini-boca-juniors-1967)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Silvio Marzolini (nat-silvio-marzolini-boca-juniors-1969)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+          "cite": "Silvio Marzolini, squad of boca-juniors 1965 (silvio-marzolini-1940)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+          "cite": "Silvio Marzolini, squad of boca-juniors 1967 (silvio-marzolini-boca-juniors-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    },
+    {
+      "id": "same-man-cap-vicente-de-la-mata-1944",
+      "people": [
+        "vicente-de-la-mata-1944",
+        "nat-vicente-de-la-mata-club-atletico-independiente-1966",
+        "nat-vicente-de-la-mata-ii-argentina-1965"
+      ],
+      "basis": "two-reads",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Vicente de la Mata II (nat-vicente-de-la-mata-club-atletico-independiente-1966)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://albicelestes.com/",
+          "cite": "Argentina line-ups: Vicente de la Mata II (nat-vicente-de-la-mata-ii-argentina-1965)",
+          "prints": "his name and his club beside the cap; not the tie to the squad record",
+          "printsTie": false
+        },
+        {
+          "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+          "cite": "Vicente De La Mata, squad of club-atletico-independiente 1967 (vicente-de-la-mata-club-atletico-independiente-1967)",
+          "prints": "the same name at the club that season; not the tie to the cap record",
+          "printsTie": false
+        }
+      ],
+      "note": "NATARG-10: the one man of that name at the club the national line-ups print beside his cap"
+    }
+  ]
+}
