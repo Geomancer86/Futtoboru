@@ -742,7 +742,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/MethodArrivals.java` | 21, 23, 35, 42, 54, 58 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/RivalTrainingNews.java` | 25, 32, 34, 54 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/SessionLead.java` | 36, 40, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/Training.java` | 195, 1100, 1343, 1346 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/Training.java` | 195, 1103, 1346, 1349 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingGrids.java` | 26, 30, 32, 34, 36, 38, 40, 42, 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingMethods.java` | 31, 45, 49, 51, 54, 56, 58, 60, 62, 64, 112, 122, 127, 179, 449, 451, 461 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingProfiles.java` | 28, 37, 39, 41, 44, 48, 52, 55 |
@@ -877,7 +877,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 135, 177, 198, 249, 624, 696, 803, 858, 861, 871, 959, 1032, 1614, 1615, 1619, 1772, 3320, 3324, 3325, 3339, 3469, 3505, 3749, 4611, 4765, 4767, 4768, 4800, 4801 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Ladder.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 217, 224 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/NationalData.java` | 33, 71, 529 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/NationalData.java` | 33, 71, 557 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 12, 24, 35, 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/RecruitmentData.java` | 173 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 600, 1303, 1630, 2119, 2222, 2321, 2445, 2474, 2518, 2533, 2537, 2540, 2637 |
