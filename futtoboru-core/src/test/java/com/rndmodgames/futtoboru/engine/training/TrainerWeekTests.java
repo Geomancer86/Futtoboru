@@ -75,4 +75,19 @@ class TrainerWeekTests extends BaseTest {
         days(game, 15, 7);
         assertNull(IndividualTraining.workOf(mine, man), "the player stopped it: it does not come back");
     }
+
+    /** SHEET-METHODS (D31): the table, the baths and the drink rule too, until the player picks or clears a method */
+    @Test
+    void anUntouchedClubsTrainerSetsTheMethodsUntilThePlayerDoes() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club mine = game.getCurrentClub();
+        ClubTraining t = Training.of(mine);
+        int year = game.getGameDate().getYear();
+        days(game, 0, 8);
+        assertFalse(t.getRegime().isEmpty(), "the trainer set what he advises");
+        assertEquals(List.of(), TrainingMethods.changesHeWouldMake(game, mine, year), "and would change nothing");
+        TrainingMethods.clear(mine);
+        days(game, 8, 8);
+        assertTrue(t.getRegime().isEmpty(), "the player cleared them: they stay cleared");
+    }
 }

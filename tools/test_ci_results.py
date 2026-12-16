@@ -30,7 +30,7 @@ def test_names_and_messages_without_machine_details(tmp_path):
             '<testcase classname="a.b.OneTest" name="broken"><failure message="expected 1 in /opt/build/x/y.txt or D:\\work\\z '
             'from http://192.0.2.4:8080/job at 192.0.2.4&#10;more">stack</failure></testcase></testsuite>')
     _report(tmp_path, "CutTest", "<testsuite><testcase")
-    run, bad, files = c.collect(tmp_path)
+    run, bad, files, probes = c.collect(tmp_path)
     assert (run, files) == (2, 2)
     assert [b[0] for b in bad] == ["a.b.CutTest", "OneTest.broken"]
     message = bad[1][1]
@@ -52,6 +52,15 @@ def test_each_build_is_one_commit_and_the_work_tree_is_untouched(tmp_path):
     assert _git(bare, "ls-tree", "--name-only", c.BRANCH).split() == ["daily.md", "fast.md"]
     fast = _git(bare, "show", f"{c.BRANCH}:fast.md")
     assert "fast #3: FAILURE" in fast and "- `OneTest.broken`: no" in fast
+
+
+def test_measurements_are_published_with_the_names(tmp_path):
+    _report(tmp_path, "ProbeTest", '<testsuite><testcase classname="a.b.ProbeTest" name="x"><system-out>noise\nPROBE club place 3 of 18'
+            '</system-out></testcase><system-out>PROBE club place 3 of 18\nPROBE club place 4 of 18</system-out></testsuite>')
+    run, bad, files, probes = c.collect(tmp_path)
+    assert probes == ["PROBE club place 3 of 18", "PROBE club place 4 of 18"] and not bad
+    body = c.text("long", 1, "abc", "SUCCESS", run, bad, files, probes)
+    assert "    PROBE club place 4 of 18" in body and "noise" not in body
 
 
 def test_a_stopped_build_says_so():

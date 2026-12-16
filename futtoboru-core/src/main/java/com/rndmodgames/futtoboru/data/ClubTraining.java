@@ -35,6 +35,8 @@ public class ClubTraining implements Serializable {
     private Boolean trainerWeek;
     /** SHEET-INDIV: true once the player set or stopped a man's own work: the trainer then leaves them to him (null = no) */
     private Boolean ownIndividual;
+    /** SHEET-METHODS: who set the club's methods last: true the trainer, false the player, null neither (an older save too) */
+    private Boolean trainerRegime;
     /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
     private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
@@ -95,17 +97,22 @@ public class ClubTraining implements Serializable {
         this.chosen = chosen;
     }
 
-    /**
-     * Playtest 4 Dec (sitting 3, bug 5): true once the secretary settled the week in any way: his own plan, a template,
-     * the week handed back to the trainer, the grid edited. The pre-season letter "The training of the men" is answered
-     * by any of these, not only by a hand-made plan (optional: an older save reads null).
-     */
+    /** SHEET-INDIV: see {@link #ownIndividual} */
     public boolean isOwnIndividual() {
         return Boolean.TRUE.equals(ownIndividual);
     }
 
     public void setOwnIndividual(boolean ownIndividual) {
         this.ownIndividual = ownIndividual ? Boolean.TRUE : null;
+    }
+
+    /** SHEET-METHODS: the methods are the trainer's to set: he set them last, or nobody ever did */
+    public boolean isTrainerRegime() {
+        return trainerRegime != null ? trainerRegime : getRegime().isEmpty();
+    }
+
+    public void setTrainerRegime(boolean trainerRegime) {
+        this.trainerRegime = trainerRegime;
     }
 
     public boolean isTrainerWeek() {
@@ -116,6 +123,11 @@ public class ClubTraining implements Serializable {
         this.trainerWeek = trainerWeek ? Boolean.TRUE : null;
     }
 
+    /**
+     * Playtest 4 Dec (sitting 3, bug 5): true once the secretary settled the week in any way: his own plan, a template,
+     * the week handed back to the trainer, the grid edited. The pre-season letter "The training of the men" is answered
+     * by any of these, not only by a hand-made plan (optional: an older save reads null).
+     */
     public boolean isSettled() {
         return Boolean.TRUE.equals(settled);
     }

@@ -268,6 +268,7 @@ public final class TrainingMethods {
         }
         ClubTraining t = Training.of(club);
         t.getRegime().put(m.kind(), m.id());
+        t.setTrainerRegime(false); // SHEET-METHODS: his own from now on
         t.setRegimeLapsed(false);
         return true;
     }
@@ -275,6 +276,7 @@ public final class TrainingMethods {
     /** The regime goes back to the neutral methods. */
     public static void clear(Club club) {
         Training.of(club).getRegime().clear();
+        Training.of(club).setTrainerRegime(false); // SHEET-METHODS: none, by his word
     }
 
     // ---------------------------------------------------------------------------------------------- the trainer
@@ -535,13 +537,29 @@ public final class TrainingMethods {
         }
     }
 
+    /**
+     * SHEET-METHODS (D31): an untouched player's club: its trainer sets the methods as an AI club's does ({@link #aiSet}:
+     * its profile and purse), until the player picks or clears one. Without it his men never had the table, the baths and the drink
+     * rule every rival's had, and their condition stood points lower all season.
+     */
+    static void trainerSet(SaveGame game, Club club, int year) {
+        ClubTraining t = Training.of(club);
+        if (!t.isTrainerRegime()) {
+            return;
+        }
+        aiSet(game, club, year);
+        t.setTrainerRegime(true);
+    }
+
     /** @return the kinds in which the club's regime is not what the trainer would advise (his Monday note) */
     public static List<String> changesHeWouldMake(SaveGame game, Club club, int year) {
         List<String> out = new ArrayList<>();
         if (StaffRoles.trainerOf(game, club) == null) {
             return out;
         }
-        Map<String, String> advice = adviceFor(game, club, year);
+        // SHEET-METHODS: methods he set himself are judged as he chose them (he never argues with his own work)
+        boolean his = Training.of(club).isTrainerRegime() && !Training.of(club).getRegime().isEmpty();
+        Map<String, String> advice = adviceFor(game, club, year, his ? TrainingProfiles.of(club) : null);
         for (String kind : KINDS) {
             if (!methodOf(club, kind, year).id().equals(advice.get(kind))) {
                 out.add(kind);

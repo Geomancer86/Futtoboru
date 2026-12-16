@@ -5,6 +5,8 @@ GATE-NAMES (D111 rule 5): the failing tests of a Jenkins build, by name, where b
     python tools/ci_results.py publish --tier daily --build 12 --sha abc123 --result FAILURE [--root .] [--remote origin]
     python tools/ci_results.py show [--tier daily]          the last published results (needs only git)
 
+A test's output lines that start with "PROBE " (measurements only Jenkins can run) are published with them.
+
 `publish` reads the surefire/failsafe XML reports under --root and commits `<tier>.md` to the branch `ci-results` (made on
 first use, one commit per build, never forced). Jenkinsfile calls it at the end of every develop build; GH_USER/GH_PASS in
 the environment are the push rights. This repo is public: only test names and a short message without paths, addresses
@@ -36,8 +38,8 @@ def clean(message):
 
 
 def collect(root):
-    """(tests run, [(class.method, message)]) of every report under root; a broken report is itself a failure."""
-    run, bad = 0, []
+    """(tests run, [(class.method, message)], reports, PROBE lines) under root; a broken report is itself a failure."""
+    run, bad, probes = 0, [], []
     files = sorted(p for d in ("surefire-reports", "failsafe-reports") for p in Path(root).glob(f"*/target/{d}/TEST-*.xml"))
     for path in files:
         try:
@@ -45,6 +47,8 @@ def collect(root):
         except ET.ParseError:
             bad.append((path.stem.replace("TEST-", ""), "report cut short: the test process died or was stopped in this class"))
             continue
+        for out in suite.iter("system-out"):
+            probes += [clean(x) for x in (out.text or "").splitlines() if x.startswith("PROBE ")]
         for case in suite.iter("testcase"):
             run += 1
             problem = case.find("failure")
@@ -55,16 +59,18 @@ def collect(root):
                 if case.get("name"):
                     name += "." + case.get("name")
                 bad.append((clean(name), clean(problem.get("message") or problem.text)))
-    return run, bad, len(files)
+    return run, bad, len(files), list(dict.fromkeys(probes))
 
 
-def text(tier, build, sha, result, run, bad, files):
+def text(tier, build, sha, result, run, bad, files, probes=()):
     out = [f"# {tier} #{build}: {result}", "", f"develop @ {sha}: {run} tests in {files} classes, {len(bad)} failed", ""]
     out += [f"- `{name}`: {message}" for name, message in bad[:MAX_LISTED]]
     if len(bad) > MAX_LISTED:
         out.append(f"- and {len(bad) - MAX_LISTED} more")
     if not bad and result != "SUCCESS":
         out.append("- no failing test: the build stopped for another reason (time limit, compile error, a later stage)")
+    if probes:
+        out += ["", "## Measurements", "", *(f"    {x}" for x in probes[:MAX_LISTED])]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -125,8 +131,8 @@ def main(argv=None):
     if a.action == "show":
         show(a.root, a.remote, a.tier)
         return 0
-    run, bad, files = collect(a.root)
-    body = text(a.tier, a.build, a.sha, a.result, run, bad, files)
+    run, bad, files, probes = collect(a.root)
+    body = text(a.tier, a.build, a.sha, a.result, run, bad, files, probes)
     print(body)
     publish(a.root, a.remote, a.tier, body, f"{a.tier} #{a.build}: {a.result}, {len(bad)} failed ({a.sha})")
     return 0

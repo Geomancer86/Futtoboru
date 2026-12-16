@@ -457,15 +457,19 @@ pipeline {
             script {
                 // GATE-NAMES (D111 rule 5): the failing tests of a develop build, by name, on the branch ci-results
                 // (`python tools/ci_results.py show`), so either machine can fix a red. Advisory: never changes the result.
-                if (isUnix() && env.BRANCH == 'develop' && !env.BRANCH_NAME && env.TIER) {
+                if (env.BRANCH == 'develop' && !env.BRANCH_NAME && env.TIER) {
                     catchError(buildResult: null, stageResult: null, message: 'failing test names not published (advisory)') {
                         withCredentials([usernamePassword(credentialsId: 'GITHUB_GEOMANCER86', usernameVariable: 'GH_USER', passwordVariable: 'GH_PASS')]) {
                             withEnv(["CI_RESULT=${currentBuild.currentResult}"]) {
-                                sh '''
-                                    set +x
-                                    python3 tools/ci_results.py publish --tier "$TIER" --build "$BUILD_NUMBER" \
-                                        --sha "$GIT_COMMIT_SHORT" --result "$CI_RESULT"
-                                '''
+                                if (isUnix()) {
+                                    sh '''
+                                        set +x
+                                        python3 tools/ci_results.py publish --tier "$TIER" --build "$BUILD_NUMBER" \
+                                            --sha "$GIT_COMMIT_SHORT" --result "$CI_RESULT"
+                                    '''
+                                } else { // TOSHIBA: "Futtoboru Long" (tier long) and "Futtoboru Windows" (full)
+                                    bat '@python tools/ci_results.py publish --tier %TIER% --build %BUILD_NUMBER% --sha %GIT_COMMIT_SHORT% --result %CI_RESULT%'
+                                }
                             }
                         }
                     }
