@@ -104,6 +104,30 @@ public final class TransferBudget {
         }
     }
 
+    /**
+     * FIX-COUNCIL-REFUND (D31): {@link #settle} taken back, for a move agreed on {@code agreed} that was never made. A
+     * purse of a later football year started afresh and is left alone.
+     */
+    public static void unsettle(SaveGame game, Club buyer, Club seller, BigDecimal feePounds, java.time.LocalDateTime agreed,
+            GameData data) {
+        if (game == null || game.getGameDate() == null || feePounds == null || agreed == null) {
+            return;
+        }
+        int season = CommitteeManager.footballYear(game.getGameDate());
+        if (CommitteeManager.footballYear(agreed) != season) {
+            return;
+        }
+        if (buyer != null && purse(game, buyer, data) != null) {
+            BoardBook b = buyer.getBoard();
+            b.setPurseSpent(b.getPurseSpent().subtract(feePounds).max(BigDecimal.ZERO));
+        }
+        if (seller != null && purse(game, seller, data) != null) {
+            BoardBook b = seller.getBoard();
+            double share = BoardTraits.number(data, "request", "sale-share", season, 0.5);
+            b.setPurseBack(b.getPurseBack().subtract(feePounds.multiply(BigDecimal.valueOf(share))).max(BigDecimal.ZERO));
+        }
+    }
+
     /** the AI weekly bid chance is scaled by this for the club's manager trait (data; 1 when none) */
     public static double bidRate(SaveGame game, Club club, GameData data) {
         String trait = BoardTraits.managerOf(club);

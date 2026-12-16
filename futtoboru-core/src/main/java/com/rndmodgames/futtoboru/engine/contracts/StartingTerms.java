@@ -144,7 +144,8 @@ public final class StartingTerms {
             top = payScaleTop(club); // ENG65MB-02: an uncapped band's top is a tier figure, not a wage: the club's own best man is the scale
         }
         BigDecimal floor = ContractBand.ofShillings(minWageShillings(club));
-        if (top != null && ContractTerms.wageBill(club, false).compareTo(means) <= 0) {
+        if (top != null) {
+            BigDecimal average = capPounds;
             // ENG65MB-02: and when the band asks more of this squad than the pack pays it (Celtic: a 107 star, the rest on
             // 35-47, every ask at 1.5 times the wage), the whole band shrinks by what the squad is paid over what it asks,
             // so the asks fall to the pay scale; the spread stays (never below MIN_ASK_SCALE of the best man's wage)
@@ -160,9 +161,27 @@ public final class StartingTerms {
             if (low != null) {
                 floor = floor.max(low);
             }
+            double carried = carriedShare(ContractTerms.wageBill(club, false), means);
+            if (carried < 1.0) {
+                // FIX-MEANS-CLIFF (D31): a bill a little over the means dropped the cap straight to the average (Lincoln:
+                // means 34, bill 38.65, its best men offered half their wage), while a bill a little under kept them
+                // whole. The same cap now shrinks by the share of the bill the means carry, never below that average
+                BigDecimal least = average.min(capPounds);
+                capPounds = scaled(capPounds, carried).max(least);
+                floor = scaled(floor, carried).max(ContractBand.ofShillings(minWageShillings(club))).min(capPounds);
+            }
         }
         return capPounds.compareTo(band.getSeasonWageMax()) >= 0 ? band
                 : band.scaledTo(capPounds, floor); // BIG67-03: the spread stays
+    }
+
+    /** FIX-MEANS-CLIFF: the share of the wage bill the club's means carry: 1 for a bill within them */
+    static double carriedShare(BigDecimal bill, BigDecimal means) {
+        return bill == null || bill.compareTo(means) <= 0 ? 1.0 : means.doubleValue() / bill.doubleValue();
+    }
+
+    private static BigDecimal scaled(BigDecimal pounds, double share) {
+        return ContractBand.ofShillings((int) Math.floor(ContractBand.shillings(pounds) * share));
     }
 
     /** ENG65MC-01: the least a man of unchanged standing asks, as a share of his own going wage (placeholder, D30) */

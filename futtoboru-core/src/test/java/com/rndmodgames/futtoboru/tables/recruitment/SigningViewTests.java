@@ -137,6 +137,14 @@ class SigningViewTests extends ScreenHarness {
         return findMan(buyer, false);
     }
 
+    /** his club could field its side without him: it refuses the bid otherwise */
+    private static boolean spared(Club seller, Player p) {
+        List<Player> rest = new ArrayList<>(seller.getPlayers());
+        rest.remove(p);
+        return com.rndmodgames.futtoboru.engine.team.ClubShape.canField(
+                com.rndmodgames.futtoboru.engine.team.ClubShape.of(seller), rest);
+    }
+
     /** a man another club would sell at a price we can pay: at home, or ({@code abroad}) at a club of another country */
     private Player findMan(Club buyer, boolean abroad) {
         for (Club seller : ContractManager.uniqueClubs(game)) {
@@ -149,7 +157,12 @@ class SigningViewTests extends ScreenHarness {
             men.sort((a, b) -> Long.compare(a.getId(), b.getId()));
             for (Player p : men) {
                 if (p.getPerson() == null || !TransferGates.allowed(p, seller, buyer, today())
-                        || (seller.getPlayers().size() < 20 && men.indexOf(p) < 14)) {
+                        // the FA Council refuses one such registration in five (CouncilRefundTests): not this man's
+                        || !com.rndmodgames.futtoboru.engine.recruitment.Registrations.councilConsents(
+                                Futtoboru.randomOf(app), p.getId(), buyer.getId(),
+                                com.rndmodgames.futtoboru.engine.recruitment.CandidatePools.poolSeason(game, today()))
+                        || (seller.getPlayers().size() < 20 && men.indexOf(p) < 14)
+                        || !spared(seller, p)) {
                     continue;
                 }
                 AskingPrice.Ask ask = AskingPrice.answer(game, seller, p, today().atTime(10, 0));

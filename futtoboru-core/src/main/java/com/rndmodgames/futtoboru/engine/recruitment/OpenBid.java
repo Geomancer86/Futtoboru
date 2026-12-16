@@ -291,6 +291,7 @@ public final class OpenBid {
             Shortlists.pay(buyer, Shortlists.pounds(terms.getSigningOnPence()), now,
                     com.rndmodgames.futtoboru.data.ClubExpenses::setAdministrativeExpenses);
             talk.setDone(true);
+            talk.setSigningOnPaid(terms.getSigningOnPence());
             talk.setTermsAnswer(LanguageModLoader.format("signfix_terms_done", name, Signings.terms(terms)));
             Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME, LanguageModLoader.format("signfix_title_done", name),
                     talk.getTermsAnswer(), man, seller);
@@ -361,6 +362,34 @@ public final class OpenBid {
         game.getRegistrations().add(r);
         Poaching.move(game, seller, buyer, p, r, now);
         return true;
+    }
+
+    /**
+     * FIX-COUNCIL-REFUND (D31): the Council refused the registration {@code r} of a man whose fee was agreed here: he
+     * stays, so both clubs' purses are as they were, the signing-on present comes back and the talks are over (the
+     * Signing view said "done" for ever). The fee itself passes only at the move. An approach that never went through
+     * {@link #register} (a close-season one) spent no purse and gets none back. Every club alike.
+     */
+    static void refused(SaveGame game, Registration r, Club buyer, Club seller, Player p, LocalDateTime now) {
+        BidTalk talk = BidTalks.find(game, buyer, p);
+        boolean mine = talk != null && talk.isDone();
+        Approach a = null;
+        for (Approach x : game.getApproaches()) {
+            if (p.getId().equals(x.getPlayer()) && buyer.getId().equals(x.getClub())
+                    && seller.getId().equals(x.getOwnClub()) && Approach.LEFT.equals(x.getStatus())) {
+                a = x;
+            }
+        }
+        if (a != null && a.getFeePence() != null && a.getFeePence() > 0 && (mine || a.isOffer())) {
+            TransferBudget.unsettle(game, buyer, seller, Shortlists.pounds(a.getFeePence()), r.getSigned(),
+                    DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null);
+        }
+        if (mine) {
+            if (talk.getSigningOnPaid() != null && talk.getSigningOnPaid() > 0) {
+                Shortlists.receiveBooks(buyer, Shortlists.pounds(talk.getSigningOnPaid()), now, null);
+            }
+            game.getBidTalks().remove(talk);
+        }
     }
 
     /** @return {@code pence} stepped by {@code percent} of {@code ask}, whole pounds, at least a pound */

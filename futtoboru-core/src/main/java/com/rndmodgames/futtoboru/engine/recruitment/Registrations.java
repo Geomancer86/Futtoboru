@@ -382,13 +382,12 @@ public final class Registrations {
             boolean ok = true;
             String why = null; // WHY-AUDIT: the Council's letter gives the reason of a refusal
             if (r.isConsent()) {
-                RandomSource rng = root.fork("recruit:council:" + r.getPlayer() + ":" + r.getClub() + ":" + r.getSeason());
-                ok = rng.nextDouble() >= COUNCIL_REFUSES;
+                ok = councilConsents(root, r.getPlayer(), r.getClub(), r.getSeason());
                 why = ok ? null : COUNCIL_WHY_SECOND;
             }
             Club from = r.getFromClub() != null ? game.getClubById(r.getFromClub()) : null;
             if (ok && from != null && from.getPlayers().contains(p) && !club.getPlayers().contains(p)
-                    && !Poaching.canLose(from, p)) {
+                    && !Poaching.canStillLose(game, from, p)) {
                 // FIX-APPLICANTS (D31): close-season approaches allowed at eleven-plus men, then each consented move
                 // went through at the approval and left the old club with ten on 1 September (Linfield 1889, the
                 // player's club). The same for every club: one that can no longer spare him objects, the Council
@@ -412,12 +411,19 @@ public final class Registrations {
                 p.setRegistrationDue(null);
                 if (club.getPlayers().contains(p) && (from == null || !from.getPlayers().contains(p))) {
                     Signings.release(game, club, p);
+                } else if (from != null && r.isConsent()) {
+                    OpenBid.refused(game, r, club, from, p, now);
                 }
             }
             if (r.isConsent()) {
                 councilLetter(game, club, from, p, why, now);
             }
         }
+    }
+
+    /** @return the FA Council's draw on a man's second registration of the season: the same whenever it is asked */
+    public static boolean councilConsents(RandomSource root, Long player, Long club, Integer season) {
+        return root.fork("recruit:council:" + player + ":" + club + ":" + season).nextDouble() >= COUNCIL_REFUSES;
     }
 
     /** WHY-AUDIT: bundle keys of why the Council refuses its consent (a second registration; the old club cannot spare him). */

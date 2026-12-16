@@ -35,6 +35,8 @@ public class BidTalk implements Serializable {
     private Integer wagePence;
     /** his last answer to terms, in words */
     private String termsAnswer;
+    /** FIX-COUNCIL-REFUND: the signing-on present paid when he agreed (engine pence), back if the Council refuses; or null */
+    private Integer signingOnPaid;
 
     public BidTalk() {
     }
@@ -135,6 +137,14 @@ public class BidTalk implements Serializable {
 
     public void setWagePence(Integer wagePence) {
         this.wagePence = wagePence;
+    }
+
+    public Integer getSigningOnPaid() {
+        return signingOnPaid;
+    }
+
+    public void setSigningOnPaid(Integer signingOnPaid) {
+        this.signingOnPaid = signingOnPaid;
     }
 
     public String getTermsAnswer() {
