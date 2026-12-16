@@ -11,6 +11,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -42,6 +43,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * dead ball when the season's rule allows it (INJURY 1965, ANY 1967, none before), within the limit, taking over the
  * departing man's slot; the same seed gives the same hash.
  */
+@Tag("slow") // D111: 2.8 s, over the 2 s of a per-merge test
 class SubstitutionSystemTests {
 
     private static final EraProfile ERA = EraProfile.loadDefault();

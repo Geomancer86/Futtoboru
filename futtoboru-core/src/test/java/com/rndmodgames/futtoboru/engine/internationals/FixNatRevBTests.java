@@ -10,6 +10,7 @@ import java.util.Comparator;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FIX-NATREV-B: AI tours and friendlies keep to the travel rule (NATREV-01), the national history counts the record's
  * scorers (NATREV-04), and a side with no men in data is made up with generated men so its fixture is played (NATREV-05).
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FixNatRevBTests extends BaseTest {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

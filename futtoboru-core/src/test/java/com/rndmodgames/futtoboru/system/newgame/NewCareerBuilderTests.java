@@ -14,6 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * U-20e: a new career started headless through {@link NewCareerBuilder} (what the New career screen's Start career
  * calls), the same game as the old NewGameOverviewScreen steps for the same seed, and the manager form's checks.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class NewCareerBuilderTests extends BaseTest {
 
     private static final long SEED = 1888L;

@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** GRD-03a: who owns the ground: the landlord, the rent rise at renewal, negotiate, buy, a patron's loan, a search, AI. */
+@Tag("slow") // D111: 59 s, over the 2 s of a per-merge test
 class GroundLeasesTests extends BaseTest {
 
     private static final LocalDateTime MAY = LocalDateTime.of(1889, 5, 20, 4, 0);

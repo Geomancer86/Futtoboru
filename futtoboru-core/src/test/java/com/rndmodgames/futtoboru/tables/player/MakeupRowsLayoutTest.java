@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.tables.player;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** VH-3a, headless: the player page shows the judges' words on constitution and temper (never a number), fitting every size. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class MakeupRowsLayoutTest extends ScreenHarness {
 
     @Test

@@ -2,11 +2,13 @@ package com.rndmodgames.futtoboru.engine.messages;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** DC-03c: England's press is marked in the data, and a country with no paper of its own still reads it (Scotland has its own since FIX-SCO65-C). */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PressDefaultTests {
 
     @Test

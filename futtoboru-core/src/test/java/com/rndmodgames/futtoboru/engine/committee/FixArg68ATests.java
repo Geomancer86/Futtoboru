@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** FIX-ARG68-A (ARG68-01/05/06/07/08): the season turn's letters, names, papers and digest */
+@Tag("slow") // D111: 33 s, over the 2 s of a per-merge test
 class FixArg68ATests extends BaseTest {
 
     private SaveGame game;

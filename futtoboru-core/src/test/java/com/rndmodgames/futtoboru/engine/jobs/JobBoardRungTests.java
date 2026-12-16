@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -24,6 +25,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * in words; no manager's post before England reaches that rung; a secretary's application one rung up is taken, two
  * rungs up refused (with the reason) unless he has the name for it.
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class JobBoardRungTests extends JobGameTestBase {
 
     @Test

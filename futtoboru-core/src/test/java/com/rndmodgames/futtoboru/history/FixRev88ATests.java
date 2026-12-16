@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.training.AwayVenues;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
 
 /** FIX-REV88-A: club history, training-trip examples and the pre-season place line follow the game date. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FixRev88ATests {
 
     private static GameData DATA = GameData.loadDefault();

@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * before G-03 (its matches have no minutes) still loads and its matches get a report without minutes; the inbox
  * result keeps the id of its match.
  */
+@Tag("slow") // D111: 12 s, over the 2 s of a per-merge test
 class GoalMinutesSaveTests {
 
     @BeforeAll

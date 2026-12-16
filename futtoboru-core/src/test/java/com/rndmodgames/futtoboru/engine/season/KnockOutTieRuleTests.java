@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Match;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * FIX-KO-TIES: a level knock-out match of the zoned Nacional is played out as the stage's tie rule says (extra time,
  * kicks from the mark, a replay), never a coin; goals-for / table leaves the club higher in the table.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class KnockOutTieRuleTests {
 
     private static final long HOME = 1L;

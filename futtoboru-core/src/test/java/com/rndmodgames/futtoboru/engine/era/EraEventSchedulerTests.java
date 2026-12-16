@@ -10,6 +10,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.stream.Collectors;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 
 /** G-11: era events reach the inbox on their announcement day, once. */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class EraEventSchedulerTests extends BaseTest {
 
     private static List<Message> era(SaveGame game) {

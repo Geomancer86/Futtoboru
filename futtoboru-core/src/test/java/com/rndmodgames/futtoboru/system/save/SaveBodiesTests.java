@@ -17,6 +17,7 @@ import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -40,6 +41,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * exactly the leagues it saw before, in the same order, and saves again to the same text; a second body and its league
  * survive a save and load.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class SaveBodiesTests {
 
     private static final String OLD_SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";

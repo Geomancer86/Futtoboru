@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 
 /** FIX-REV3-CAREER: REV3-10 tenure from the first season served, REV3-11 sourced honours, REV3-13 distinct names. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FixRev3CareerTests extends BaseTest {
 
     @Test

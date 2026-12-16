@@ -10,6 +10,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.localization.BundleFragments;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** FIX-NAC67-D: NAC67-05/06/07/09/10/12, one check per card on the data and the calls the cards changed. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FixNac67DTests extends BaseTest {
 
     @Test

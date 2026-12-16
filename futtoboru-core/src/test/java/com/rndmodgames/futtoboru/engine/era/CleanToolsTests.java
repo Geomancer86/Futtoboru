@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Message;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * (and taken by AI presidents by trait); a clean president who uses them is re-elected in the test world where a
  * corrupt one with exposure is not (seeded).
  */
+@Tag("slow") // D111: 2.1 s, over the 2 s of a per-merge test
 class CleanToolsTests {
 
     private static final String BODY = "assoc";

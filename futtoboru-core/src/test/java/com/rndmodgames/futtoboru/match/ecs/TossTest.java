@@ -12,9 +12,11 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchEnd;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import java.util.EnumSet;
 import java.util.Set;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /** E-23: the seeded toss: winner chooses ends, the loser kicks off, ends change at the break. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TossTest {
 
     private static EcsMatchEngine.Live live(long seed) {

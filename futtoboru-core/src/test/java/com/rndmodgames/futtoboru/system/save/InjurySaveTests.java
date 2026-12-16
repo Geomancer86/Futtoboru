@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * G-02 and saves: a player's injury and a match's injuries are optional fields (no saveVersion bump). They survive a
  * save and load; the v1 fixture save (made before G-02) loads with every man fit.
  */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class InjurySaveTests {
 
     @BeforeAll

@@ -11,6 +11,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * G-13: AI clubs invite the manager's club by letter (Accept / Decline, lapses two days before the match) and the
  * visitors of every friendly, the player's or between AI clubs, are paid their guarantee once (economy.json).
  */
+@Tag("slow") // D111: 28 s, over the 2 s of a per-merge test
 public class FriendlyInvitationTests extends BaseTest {
 
     /** Mondays of the 1888 playing season from 3 Sep, until an AI club has written to the manager's club. */

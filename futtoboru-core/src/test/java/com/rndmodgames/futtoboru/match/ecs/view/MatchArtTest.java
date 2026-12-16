@@ -6,12 +6,14 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 
 /** The code-generated pitch (P1/A1/SL1) and skyline (K1): deterministic, era markings, slope, wrap. */
+@Tag("slow") // D111: 2.9 s, over the 2 s of a per-merge test
 class MatchArtTest {
 
     static final PitchGeometry PITCH = new PitchGeometry(PitchParams.defaults1888());

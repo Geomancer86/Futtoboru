@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.tables.player;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** RG-7, headless: a regen's page tells whose cloth he is cut from, in words and stars (no number); others show nothing. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class RegenPageLayoutTest extends ScreenHarness {
 
     private static final float[][] PAGE_SIZES = { { 1280, 720, 1 }, { 960, 540, 1 } };

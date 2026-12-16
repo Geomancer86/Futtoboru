@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -16,6 +17,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * ARG-PLAY-6 (D71): the Argentina 1893 pack declares its level in {@code pack.json} (L2, with sources), loads with no
  * data error, and every club of its season has a squad of 16 or more men (real men first, then D65 generated fillers).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ArgentinaPackL2Tests {
 
     private static final String SEASON = "1893";

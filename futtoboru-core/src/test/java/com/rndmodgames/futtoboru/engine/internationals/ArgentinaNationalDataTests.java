@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-D-ARG-FIX (D88 + D85): Argentina's 1965-72 fixtures, competitions, manager rows and the 1966 tour window as data. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class ArgentinaNationalDataTests extends BaseTest {
 
     private static GameData DATA = GameData.loadDefault();

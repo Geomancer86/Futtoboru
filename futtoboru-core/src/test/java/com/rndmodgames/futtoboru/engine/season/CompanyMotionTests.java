@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.grounds.LimitedCompanies;
 
 /** GRD-03c: the limited-company proposal is a motion on the annual meeting's agenda, voted with its other business. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CompanyMotionTests extends BaseTest {
 
     private static final LocalDateTime NOW = AnnualMeetingTests.NOW;

@@ -14,6 +14,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonValue;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** SUCC-05 (D83): the marriage letter is the player's choice; children keep the data's spacing and cap; save 14. */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class FamilyLifeTests extends BaseTest {
 
     private static SaveGame bachelorGame(LocalDate born, LocalDate today) {

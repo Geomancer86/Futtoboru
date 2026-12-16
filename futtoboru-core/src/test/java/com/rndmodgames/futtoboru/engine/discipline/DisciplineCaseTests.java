@@ -13,6 +13,7 @@ import java.time.DayOfWeek;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** DIS-01: a fine is income and lowers spirits; left out is one match; a second offence is a repeat; AI clubs answer alike. */
+@Tag("slow") // D111: 32 s, over the 2 s of a per-merge test
 class DisciplineCaseTests extends BaseTest {
 
     private SaveGame game;

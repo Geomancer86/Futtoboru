@@ -12,6 +12,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** W-09: the two hazards (crowd and ground collapse, club collapse) on small fixture worlds. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class HazardsTests {
 
     private static final LocalDate DAY = LocalDate.of(1889, 3, 1);

@@ -9,6 +9,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * POL-02: the GroundRent and StartingTerms estimates read the dated economy rows (the 1888 row in 1888, the 1965 row in
  * 1965, the earlier row between rows), through the one reader {@link ClubEconomies}, for the player's club and the AI's.
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class DatedEconomyRowsTests {
 
     private static final BigDecimal SUBS_1888 = BigDecimal.valueOf(40);

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** FIX-NAT66B: knock-out wording, round-robin champions, one fixture set for the Home Championship, the gate share. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FixNat66BTests extends BaseTest {
 
     private static GameData DATA = GameData.loadDefault();

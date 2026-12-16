@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** GRD-03b: the limited company (vote, shares, directors, patron seat, debt) and the move of ground. */
+@Tag("slow") // D111: 69 s, over the 2 s of a per-merge test
 class GroundCompanyMoveTests extends BaseTest {
 
     private static final LocalDateTime JUNE = LocalDateTime.of(1889, 6, 5, 4, 0);

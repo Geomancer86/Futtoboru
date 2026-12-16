@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FLU-01: the influenza waves (data, dated regions), every club struck alike, never below eleven fit, the player's
  * letters with the why line, the influenza fit-again letter, and the same seed giving the same.
  */
+@Tag("slow") // D111: 35 s, over the 2 s of a per-merge test
 class InfluenzaTests extends BaseTest {
 
     private static final LocalDate LANCS_1889 = LocalDate.of(1889, 12, 30);

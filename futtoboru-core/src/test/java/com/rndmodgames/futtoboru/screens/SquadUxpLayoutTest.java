@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -32,6 +33,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * an availability filter narrows it to the injured or the unregistered and, empty, offers "Show everyone"; men's names
  * are EntityLinks; nothing clips. The 1965 and 1967 careers are in {@code SquadUxpCareersTest}.
  */
+@Tag("slow") // D111: 17 s, over the 2 s of a per-merge test
 class SquadUxpLayoutTest extends SaveScreenHarness {
 
     private static final int[][] WINDOWS = { { 1920, 1080 }, { 2560, 1440 }, { 3840, 2160 }, { 1280, 720 } };

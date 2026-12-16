@@ -12,6 +12,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * for one is paid by the Association (the wage is on the side's slot), the budget row caps what it will pay, an AI side
  * fills its posts by the same short list, and the physio and doctor cut a called-up man's injury days.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 public class NationalStaffTests extends BaseTest {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

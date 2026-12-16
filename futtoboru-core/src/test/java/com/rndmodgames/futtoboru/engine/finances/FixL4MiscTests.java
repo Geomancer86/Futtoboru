@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-L4-MISC (L4-07): a friendly never draws above the host's average League gate. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FixL4MiscTests extends BaseTest {
 
     @Test

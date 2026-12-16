@@ -16,6 +16,7 @@ import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * country climb to v13 with England's (the only country that could be missing), and a new save round-trips its
  * countries to the same text.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class CountrySaveTests {
 
     private static final String OLD_SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";

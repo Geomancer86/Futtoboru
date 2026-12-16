@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * {@code places.json} gives {@link Place}s, the population of a year (or nothing), and the club link; the club link must
  * resolve; and a club's link changes nothing else (seeded loads equal with and without places).
  */
+@Tag("slow") // D111: 27 s, over the 2 s of a per-merge test
 class PlaceTests extends BaseTest {
 
     private static final String PLACES = "[{\"id\": \"preston\", \"name\": \"Preston\", \"kind\": \"town\","

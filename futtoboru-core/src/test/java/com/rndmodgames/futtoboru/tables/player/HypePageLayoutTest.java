@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -21,6 +22,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * RG-9, headless: under the Likeness rows a man's page shows the talk about him his club can hear (who said it, the
  * next {label}, a word and its stars, never a number); the talk of another club's staff is not heard.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class HypePageLayoutTest extends ScreenHarness {
 
     private static final float[][] PAGE_SIZES = { { 1280, 720, 1 }, { 960, 540, 1 } };

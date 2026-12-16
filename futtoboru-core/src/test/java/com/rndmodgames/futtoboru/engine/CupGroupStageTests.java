@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
  * sections drawn the same for the same seed, every section match a fixture of both clubs on a group day, a recorded
  * match moving its section's table (a draw is never replayed), the section winners going on.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CupGroupStageTests extends BaseTest {
 
     static final List<LocalDate> DAYS = List.of(LocalDate.of(1965, 8, 14), LocalDate.of(1965, 8, 18),

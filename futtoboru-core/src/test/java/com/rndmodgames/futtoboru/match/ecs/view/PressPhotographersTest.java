@@ -11,6 +11,7 @@ import java.time.LocalTime;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.Surface;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-PRESSMEN: the count rule, the flash at the goal that scored, the style by era, determinism, the smoke. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PressPhotographersTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

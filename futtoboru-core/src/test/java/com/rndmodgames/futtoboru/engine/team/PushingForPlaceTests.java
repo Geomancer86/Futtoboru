@@ -10,6 +10,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.messages.InboxBudget;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** GP-10: the trainer names the men pushing for a place; AI committees prefer them a little. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PushingForPlaceTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 10, 15);

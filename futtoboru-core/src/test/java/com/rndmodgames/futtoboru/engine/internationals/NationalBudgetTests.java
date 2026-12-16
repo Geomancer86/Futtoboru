@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * cap (Q-NAT-6 A) refuses the next man or trip once the year's money is gone and says why; 1 January books the whole
  * year's wages; the shipped data has a budget row for every body from 1900.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 public class NationalBudgetTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1889, 3, 4);

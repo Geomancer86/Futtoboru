@@ -9,6 +9,7 @@ import java.lang.reflect.Proxy;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * at 1280x720 and at 2560x1440, and choosing a mode fills a legal eleven and stamps the mode on the sheet. A read-only
  * sheet has no picker.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class TeamSheetModeLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

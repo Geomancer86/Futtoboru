@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * Irish League is founded by its data on 14 March 1890 as an AI league (as the Scottish League, SCO-1890): its eight
  * founders enter the world that day and play 1890-91 on Ireland's calendar (6 September 1890 to 25 April 1891).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class IrishLeagueFoundingTests extends BaseTest {
 
     static final String IRISH = "irish-league";

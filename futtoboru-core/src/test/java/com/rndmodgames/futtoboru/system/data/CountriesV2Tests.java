@@ -7,11 +7,13 @@ import java.time.LocalDate;
 import java.util.Arrays;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Country;
 
 /** W65-01: countries v2 (dated states, names by date, successors, calendar), the same rules as validate.py. */
+@Tag("slow") // D111: 2.9 s, over the 2 s of a per-merge test
 class CountriesV2Tests {
 
     private static final List<CountryName> GERMANY = Arrays.asList(

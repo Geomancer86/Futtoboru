@@ -11,6 +11,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Message;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** GP-16: the one-time help line of a letter kind: the data, the first and second showing, and every key's words. */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class LetterHelpTest {
 
     private static Message letter(String type) {

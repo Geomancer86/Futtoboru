@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** D36-9b: the Job Board lists secretary posts only; AI clubs open and fill no other post; old managers stay. */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class JobBoardSecretaryOnlyTests extends JobGameTestBase {
 
     @Test

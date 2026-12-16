@@ -10,6 +10,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * posts, an Argentine (the player or an AI man alike, D31) may not be appointed at an English club and the advert says
  * why; an Englishman may; without the rule (the shipped data) everyone may.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class ForeignCoachEraTests extends BaseTest {
 
     @AfterEach

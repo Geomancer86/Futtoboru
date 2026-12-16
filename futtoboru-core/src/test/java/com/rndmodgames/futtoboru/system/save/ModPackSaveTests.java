@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.ModPacks;
  * MOD-01b (D56): a mod data pack's club is in a new world, a save made with the pack lists it and loads again with
  * it installed; without it the load gives a clear "missing pack" result, never a crash.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class ModPackSaveTests extends BaseTest {
 
     private static final long SEED = 1888L;

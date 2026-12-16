@@ -12,6 +12,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.engine.era.Meetings;
  * the career's country first among the bodies with their dated name, start labels from the season's data, letters only
  * for the player's own bodies, the league's own match days, country-dated law lines.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class FixArg67rATests extends BaseTest {
 
     static Career1965 run;

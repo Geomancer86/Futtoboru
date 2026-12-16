@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /** MOR-01b part 1: spirits in words, and the trainer's note names the lowest and the best. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class SpiritsWordsTests extends BaseTest {
 
     @Test

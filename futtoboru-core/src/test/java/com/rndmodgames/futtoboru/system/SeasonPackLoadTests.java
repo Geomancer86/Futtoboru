@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * data, the later season gives rules only (its calendar) and none of its start state (squads, editions, League
  * members) reaches play (D17).
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class SeasonPackLoadTests extends BaseTest {
 
     private static final long SEED = 1888L;

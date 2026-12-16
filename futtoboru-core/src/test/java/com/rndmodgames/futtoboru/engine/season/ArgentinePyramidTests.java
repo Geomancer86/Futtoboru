@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.era.PostwarRules.Relegation;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * C2-18c (D73): the Argentine pyramid of the shipped data (Primera, B, C, D from 1965) and its calendar-year rollover
  * with the sourced moves: promotion with no relegation in 1965 and 1966 (the Primera 18 clubs to 20).
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class ArgentinePyramidTests {
 
     private static Pyramids.Pyramid afa;

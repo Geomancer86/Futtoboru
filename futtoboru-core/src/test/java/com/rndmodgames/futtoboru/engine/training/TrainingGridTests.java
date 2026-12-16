@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * afternoon; a hard AI club walks twice a day in a cup week, others never; the trainer's standing order (TRAIN-AUTO)
  * fills the grid from his template; grids survive a save, and a save without them trains to its template's grid.
  */
+@Tag("slow") // D111: 46 s, over the 2 s of a per-merge test
 class TrainingGridTests extends BaseTest {
 
     private static final List<String> WALKS = List.of("walking", "walking", "walking", "walking", "walking", "rest");

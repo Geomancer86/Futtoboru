@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.newgame.LeagueDetail.Source;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetail.Value;
 
 /** LD-03 (D73): the league-detail resolver: pack, preset tier and country rows, start country, override. */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class LeagueDetailTests {
 
     private static GameData data;

@@ -18,6 +18,7 @@ import java.util.stream.Stream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * community pool ({@code officials/argentina.json}); England (and every country with no press or pool of its own) is
  * unchanged; nothing in the game switches the language for a country (English by default, Spanish by the setting).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class ArgentinePressAndOfficialsTests {
 
     private static final String ARGENTINA = "argentina";

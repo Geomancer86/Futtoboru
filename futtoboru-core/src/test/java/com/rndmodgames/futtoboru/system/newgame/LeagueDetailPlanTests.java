@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * {@code country:level=word} overrides (the playable dial only where it differs), the checks, and the round trip
  * through the save's world options into the LD-03 resolver.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class LeagueDetailPlanTests {
 
     private static DetailPresets presets;

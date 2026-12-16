@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -13,6 +14,7 @@ import com.rndmodgames.futtoboru.data.jobs.TrainerSearch;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-ARG68-C ARG68-17: a club changes its trainer at most once a year; the chances are those of a sane turnover. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class FixArg68CTrainerTests {
 
     @Test

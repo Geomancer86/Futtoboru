@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * REF-01: every match the simulator plays, two AI clubs' included, records its officials' names at the whistle, the
  * same men the fixture names; a match from an older save (no record) still has its officials.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class OfficialsRecordedGameTest extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 9, 8, 15, 30);

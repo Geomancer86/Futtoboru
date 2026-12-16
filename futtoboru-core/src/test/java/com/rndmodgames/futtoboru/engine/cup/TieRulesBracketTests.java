@@ -10,6 +10,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
 
 /** C2-10: a cup on dated tie rules is played through {@link CupBracketManager} (two legs, replays, the coin). */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TieRulesBracketTests extends BaseTest {
 
     private EngineTestWorld world;

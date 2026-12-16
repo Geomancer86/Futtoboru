@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
  * English amateur's favour) and a weak man not, an AI club's man alike, away on the match day only, the letter with
  * its why line, the team sheet naming why, and the same world giving the same men.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class CallUpsTests extends BaseTest {
 
     private static final LocalDate OVAL = LocalDate.of(1889, 4, 13);

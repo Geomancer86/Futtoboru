@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.Random;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * E-05 S10: a total lamp failure abandons the match at its minute, on the instant result and on the ECS engine, and
  * records it as abandoned. A match without a plan is untouched (no abandoned minute, the same draws).
  */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 public class ExhibitionAbandonTests extends BaseTest {
 
     private static final int MINUTE = 30;

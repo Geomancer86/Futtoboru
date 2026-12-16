@@ -13,6 +13,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -38,6 +39,7 @@ import com.rndmodgames.futtoboru.system.Log;
  * neighbours, the save round trip, the match recorder's hook, and a seeded season: a settled eleven comes to "play by
  * instinct" while a rotated one stays low.
  */
+@Tag("slow") // D111: 42 s, over the 2 s of a per-merge test
 class CohesionTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 9, 8, 15, 0);

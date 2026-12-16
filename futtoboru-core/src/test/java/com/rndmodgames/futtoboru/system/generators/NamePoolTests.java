@@ -14,6 +14,7 @@ import java.util.Map;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonValue;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * RG-1b (D75, REGENS.md §6.1, §11): generated names come from the country's pool for the man's birth decade
  * ({@code core/names/<country>.json}), weighted, never a sourced man's barred full name, and deterministically.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class NamePoolTests {
 
     private static final Map<String, NamePool> POOLS = new HashMap<>();

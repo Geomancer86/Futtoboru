@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Input;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 
 /** TB-02: the board is editable by drag and by keyboard; every move writes the team sheet; refusals say why; undo. */
+@Tag("slow") // D111: 24 s, over the 2 s of a per-merge test
 class TacticBoardEditTest extends ScreenHarness {
 
     private static final float[][] SIZES_3 = { { 1280, 720, 1 }, { 1920, 1080, 1.5f }, { 2560, 1440, 2 } };

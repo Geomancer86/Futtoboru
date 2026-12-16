@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
  * SUCC-07: the voluntary hand-over. At any age; before 60 the legacy pays a share, said in a why line; the old man's
  * fate is the player's pick; nothing changes until he takes a man.
  */
+@Tag("slow") // D111: 26 s, over the 2 s of a per-merge test
 class HandoverTests extends JobGameTestBase {
 
     private RandomSource root;

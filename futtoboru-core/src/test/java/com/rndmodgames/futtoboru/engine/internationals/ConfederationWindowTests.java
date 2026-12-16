@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * window; a side with its own rows keeps them; a side with no confederation is a data error. The fictional-country
  * case of the nightly TestlandSeasonTest, as a fast unit test here: a side with only a confederation gets windows.
  */
+@Tag("slow") // D111: 20 s, over the 2 s of a per-merge test
 class ConfederationWindowTests extends BaseTest {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

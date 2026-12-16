@@ -12,6 +12,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.generators.RatingProfile;
  * what we know of 1888-89 afterwards: Preston's eleven among the League's three strongest (Stoke's lower-half check was dropped in RAT-02; the
  * brief asked for the bottom four; the sourced ratings give 7th of 12, see RATINGS_1888-89.md). Run with {@code -Dfuttoboru.ratings=off} to print the ranking of the generated squads instead.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class SquadRatingsTests extends BaseTest {
 
     private static final List<String> LEAGUE = Arrays.asList("preston-north-end", "aston-villa",

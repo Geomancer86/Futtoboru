@@ -17,6 +17,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -55,6 +56,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * library's New / Save as / Rename / Delete / Put in force; a preset loads as a copy; a file exported and imported
  * comes back the same.
  */
+@Tag("slow") // D111: 12 s, over the 2 s of a per-merge test
 class TacticSheetScreenTest extends BaseTest {
 
     private static final float EPS = 0.5f;

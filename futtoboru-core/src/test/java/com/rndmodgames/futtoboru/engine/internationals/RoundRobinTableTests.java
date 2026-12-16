@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-10: the table of a round-robin international tournament, its points and tie-breaks from the data, a shared title. */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class RoundRobinTableTests extends BaseTest {
 
     static final String HC = "british-home-championship";

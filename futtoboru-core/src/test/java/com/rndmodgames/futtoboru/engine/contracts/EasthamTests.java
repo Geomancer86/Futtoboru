@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets;
  * stays on his terms, may appeal, and a seeded tribunal fixes his fee. Every club alike (D31); before 1963 nothing
  * changes.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class EasthamTests extends BaseTest {
 
     private EngineTestWorld world;

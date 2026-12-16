@@ -14,6 +14,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.Function;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * day (a {@code windows.json} row of his country's body), back after; a league whose selection row stops for an
  * international keeps those days free; a country with no stopping row schedules exactly as before.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class AwayWindowTests extends BaseTest {
 
     private static final LocalDate OVAL = LocalDate.of(1889, 4, 13);

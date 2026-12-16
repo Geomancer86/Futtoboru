@@ -8,6 +8,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.ContractBand;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * START65-15 (GAFFER-26 item 3): the sourced caps and honours of the 1965-66 and 1965 packs reach RG-2's PlayerFame, so
  * the England '66 squad and the Argentine stars start famous and the generated men do not.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class Start65FameTests {
 
     /** fame of every man of a season's squads, the way the loader scores him (League band, rating or fame table);

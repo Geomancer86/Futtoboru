@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * weekly per-club steps (tickets, attribute drift, weekly expenses and snapshots) ran twice for them. Saves made
  * before the fix are cleaned on load.
  */
+@Tag("slow") // D111: 17 s, over the 2 s of a per-merge test
 class NewGameClubsTests extends BaseTest {
 
     private static final LocalDateTime SAVED_AT = LocalDateTime.of(2000, 1, 1, 0, 0);

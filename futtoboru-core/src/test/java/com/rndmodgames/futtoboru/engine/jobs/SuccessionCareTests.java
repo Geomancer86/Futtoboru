@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.CommitteeMover;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 
 /** SUCC-11: the old man on the committee backs his successor; the doctor's letter a season before the seeded death. */
+@Tag("slow") // D111: 21 s, over the 2 s of a per-merge test
 class SuccessionCareTests extends JobGameTestBase {
 
     private RandomSource root;

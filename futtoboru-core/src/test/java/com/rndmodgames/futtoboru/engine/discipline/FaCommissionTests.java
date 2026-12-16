@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** DIS-02: complaint after a match, hearing weeks later, a dated suspension; every club alike; saves keep it. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class FaCommissionTests extends BaseTest {
 
     private SaveGame game;

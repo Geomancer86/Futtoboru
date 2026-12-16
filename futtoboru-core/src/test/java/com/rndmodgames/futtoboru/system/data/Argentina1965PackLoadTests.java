@@ -9,6 +9,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -20,6 +21,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * comision president that are people of the data, and a balance in m$n (ars-mn). England 1888 and the Argentine
  * 1891/1893 starts keep their squads.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class Argentina1965PackLoadTests {
 
     private static final String SEASON = "1965";

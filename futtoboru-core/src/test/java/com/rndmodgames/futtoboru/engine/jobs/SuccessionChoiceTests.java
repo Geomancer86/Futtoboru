@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.system.generators.NamePool;
  * committee; a dismissal leaves him out of work; the letters go through the MessageManager, URGENT, with the why line;
  * candidates' names come from the club's country's pool.
  */
+@Tag("slow") // D111: 28 s, over the 2 s of a per-merge test
 class SuccessionChoiceTests extends JobGameTestBase {
 
     private RandomSource root;

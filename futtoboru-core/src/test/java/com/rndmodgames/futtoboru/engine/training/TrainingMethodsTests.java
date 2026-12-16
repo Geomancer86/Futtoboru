@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * payment (and the lapse when the purse is empty), the week away's wages and the spree risk, the AI's choice by
  * trainer and purse, the trainer's note and the save round trip. A new 1888-89 game, seed 1888, Preston.
  */
+@Tag("slow") // D111: 47 s, over the 2 s of a per-merge test
 class TrainingMethodsTests extends BaseTest {
 
     private static final List<String> RESTS = Collections.nCopies(ClubTraining.DAYS, "rest");

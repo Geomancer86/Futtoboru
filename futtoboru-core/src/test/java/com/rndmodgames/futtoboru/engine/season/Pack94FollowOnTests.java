@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * matches as a competition of the season, and the Southern League (founded 1894) as an AI league of two divisions
  * that enter the world on the founding day and play 1894-95 on England's calendar. The season is not a New Game start.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class Pack94FollowOnTests extends BaseTest {
 
     static final LocalDateTime FOUNDED = LocalDateTime.of(1894, 6, 1, 0, 0);

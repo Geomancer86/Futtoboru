@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * FUT-03 "team and era" part 2 (lane ENG-TEAM2): B-17 the period orders and the captain who uses them, B-15 the
  * perception noise behind a man's back and the belief-update hook B-19's voices will call.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CaptainAndKnowledgeTest {
 
     // ---- B-17 the captain ----------------------------------------------------------------------------------------

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.tables.player.PlayerDetailData;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
 /** MATCH-UX-4: the live team sheets: a row a man for both sides, the condition falls as the match runs, a mark is a word and stars. */
+@Tag("slow") // D111: 2.8 s, over the 2 s of a per-merge test
 class TeamSheetsOverlayTest {
 
     private static final TeamSheetsOverlay.Source PLAIN = new TeamSheetsOverlay.Source() {

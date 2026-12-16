@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * TR-7a: methods through the decades: locked before their year, the district lag, the inbox note on 1 January, the AI
  * clubs taking a method up by their profile, the rival training line and its rate limit, and the save.
  */
+@Tag("slow") // D111: 76 s, over the 2 s of a per-merge test
 class MethodArrivalsTests extends BaseTest {
 
     private static final class Letters extends MessageManager {

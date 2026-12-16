@@ -9,6 +9,7 @@ import java.math.RoundingMode;
 import java.time.LocalDate;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * years; rebasing across the 1960 new franc and the 1970 peso ley; the UK stand-in for an unstaged country; and the
  * today's-value hover reading the UK series gives exactly what the old hard-coded table gave.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PriceIndexTests {
 
     /** The old TodayValue table (FIN-WORDS), kept here as the identity reference. */

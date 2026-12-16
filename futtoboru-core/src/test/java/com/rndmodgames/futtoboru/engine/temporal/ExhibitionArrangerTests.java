@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** E-05 S7: the gates of an exhibition night, the offer, the deposit at acceptance and the drawn failure. */
+@Tag("slow") // D111: 28 s, over the 2 s of a per-merge test
 public class ExhibitionArrangerTests extends BaseTest {
 
     /** A Wednesday in the season (the game starts 1 Apr 1888; the clock is moved to 1 Oct). */

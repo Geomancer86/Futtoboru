@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * the place on, Q-ER66-1), the League Cup final's format by date, the re-election swaps as dated events, and the
  * {@code league.reelection} word (ER66-02).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Er66EnglandTests {
 
     private static final String COMPS = "{\"id\": \"%s\", \"name\": \"x\", \"organiser\": \"uefa\","

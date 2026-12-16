@@ -8,6 +8,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * BUG-10: no weekly expense booked the secretary's salary. Now every club pays its secretary (the player at his own
  * club, an AI club's secretary) in the week's books, as its own row; nothing while the post is empty.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class SecretarySalaryTests extends BaseTest {
 
     @AfterAll

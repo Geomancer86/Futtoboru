@@ -11,6 +11,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.engine.season.Leagues;
  * the AFA's four leagues each with their clubs and fixtures, a recruitment region for every Argentine club, agents
  * who write to them, no English cup entry, the Primera's opening date, the m$n book and the professional AFA.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class Argentina1965DayOneTests extends BaseTest {
 
     static Career1965 run;

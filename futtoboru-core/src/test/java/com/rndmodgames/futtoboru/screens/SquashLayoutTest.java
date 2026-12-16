@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.math.Vector2;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable;
  * right, squashed (seen on the Inbox and the counter-offer screen). The bar now gives way (date, facts, Find box) and
  * never widens the window's columns, at both window sizes.
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class SquashLayoutTest extends SaveScreenHarness {
 
     private static final int[][] WINDOWS = { { 1280, 720 }, { 2560, 1440 } };

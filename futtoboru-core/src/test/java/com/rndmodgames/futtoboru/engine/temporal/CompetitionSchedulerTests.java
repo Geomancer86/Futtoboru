@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.temporal;
 
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -13,6 +14,7 @@ import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 public class CompetitionSchedulerTests extends BaseTest {
     
     @Test

@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** RIV-01b: a derby the player's club played in the week is the paper's headline, with how the terraces took it. */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class DerbyPaperTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 10, 8);

@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** MOR-02: a man long low writes with his reason; each answer uses the existing action; the default and AI clubs. */
+@Tag("slow") // D111: 37 s, over the 2 s of a per-merge test
 class UnrestRequestsTests extends BaseTest {
 
     private static final LocalDateTime MONDAY = LocalDateTime.of(1888, 11, 5, 4, 0);

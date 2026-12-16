@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
  * splash when the ball lands in a puddle, cloud shadows from the match seed, fixed buffers, every effect off at low,
  * and an A/A run of two whole viewers that draw the same and leave the match alone.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class SurfaceViewTest {
 
     private static final LocalDateTime DECEMBER = LocalDateTime.of(1888, 12, 22, 14, 30);

@@ -6,9 +6,11 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /** PREP-FILL: a person may carry the optional boolean {@code generated} (a filler man); one without it loads as before. */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class GeneratedPersonFieldTests {
 
     private static GameData withPeople(String from, String to) {

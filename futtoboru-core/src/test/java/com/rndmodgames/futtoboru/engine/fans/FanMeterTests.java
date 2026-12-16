@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * start tier from the season's {@code fanTiers}, performances moving it on the real 1888-89 game for every club, and
  * the same seed giving the same meters.
  */
+@Tag("slow") // D111: 22 s, over the 2 s of a per-merge test
 class FanMeterTests extends BaseTest {
 
     private static final FanRules R = FanRules.DEFAULTS;

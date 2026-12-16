@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** TAC66-18: a played match adds to each instruction step's record (AI too); an old save has none and loads. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class StepRecordsTest extends BaseTest {
 
     private static Match played(Club home, Tactic ht, Club away, int hg, int ag) {

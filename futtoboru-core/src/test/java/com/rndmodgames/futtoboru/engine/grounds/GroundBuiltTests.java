@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** GRD-VIS: a finished work is kept with the ground (kind, side, year, places) for the viewer; saves round-trip it. */
+@Tag("slow") // D111: 22 s, over the 2 s of a per-merge test
 class GroundBuiltTests extends BaseTest {
 
     private static final LocalDateTime MAY = LocalDateTime.of(1889, 5, 8, 4, 0);

@@ -200,7 +200,7 @@ class SignFixTests extends ScreenHarness {
                 assertFalse(offer.isDisabled(), where + ": Offer opens the view");
                 press(offer);
                 settle(stage);
-                assertNotNull(screen.findActor(SigningView.NAME), where + ": the Signing view");
+                assertNotNull(screen.findActor(ShortlistScreenTable.SIGNING_NAME), where + ": the Signing view");
                 assertNotNull(screen.findActor(SigningView.BEGIN), where);
                 assertFits(stage, screen, where);
             } finally {

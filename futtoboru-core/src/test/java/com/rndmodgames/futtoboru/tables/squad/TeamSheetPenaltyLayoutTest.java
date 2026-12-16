@@ -11,6 +11,7 @@ import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * MATCH-05, headless: the team sheet shows a "Penalty kicks" picker only under the 1891 laws; it lists the eleven,
  * sits inside the window at 1280x720, and choosing a man names him on the sheet.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TeamSheetPenaltyLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
  * GP-01a, headless: the player page of an AI club's man in the fee era shows his asking price line (or his club's
  * "will not sell") and still fits 1280x720 and 960x540.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class AskingPriceLayoutTest extends ScreenHarness {
 
     private static final float[][] PAGE_SIZES = { { 1280, 720, 1 }, { 960, 540, 1 } };

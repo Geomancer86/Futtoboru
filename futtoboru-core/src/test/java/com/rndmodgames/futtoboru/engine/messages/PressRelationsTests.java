@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** PRESS-01: what the secretary tells a paper moves its relation, the terraces and the committee; AI clubs the same. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class PressRelationsTests extends BaseTest {
 
     /** a Monday, and the first Monday of a month */

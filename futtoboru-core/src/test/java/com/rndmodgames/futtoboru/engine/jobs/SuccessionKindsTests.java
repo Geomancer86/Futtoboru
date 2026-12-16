@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** SUCC-03 (D83): the successor kinds offer 3 to 5 men by country and date, real men first, seeded and repeatable. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class SuccessionKindsTests extends JobGameTestBase {
 
     private static final Set<String> KINDS = Set.of(Inheritance.PROTEGE, Inheritance.EX_PLAYER, Inheritance.LOCAL,

@@ -13,6 +13,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Player;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * RAT-E4 (D62, docs/design/RATINGS_FROM_EVIDENCE.md 3.3 and 3.5): a squad rating may carry a continuous R (and its
  * confidence) instead of a tier. Fixed seeds throughout.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class RatingFromEvidenceTests {
 
     private static final List<String> ATTRS = Arrays.asList("acceleration", "speed", "stamina", "strength",

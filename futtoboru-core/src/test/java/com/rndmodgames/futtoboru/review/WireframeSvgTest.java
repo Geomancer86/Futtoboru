@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.review;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -11,6 +12,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.tables.ScreenHarness;
 
 /** TACUI-SHOT: the wireframe writer draws a laid-out table's labels and buttons where the layout put them, headless. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class WireframeSvgTest extends ScreenHarness {
 
     @Test

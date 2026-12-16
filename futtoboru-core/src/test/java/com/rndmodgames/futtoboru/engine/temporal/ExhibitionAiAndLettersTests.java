@@ -11,6 +11,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** E-05 S9 and S11: the AI clubs' exhibition roll (same gates as the player's) and the letters of the night. */
+@Tag("slow") // D111: 29 s, over the 2 s of a per-merge test
 public class ExhibitionAiAndLettersTests extends BaseTest {
 
     /** A Saturday: the AI friendly day; the evening is chosen after it. */

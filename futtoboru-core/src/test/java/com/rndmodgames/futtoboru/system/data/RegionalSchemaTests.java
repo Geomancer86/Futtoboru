@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -15,6 +16,7 @@ import org.junit.jupiter.api.Test;
  * qualification edge's {@code season} load and are checked. SAMPLE DATA ONLY (an invented body in an invented league,
  * not a real club or league: research sources the real ones). Nothing plays them yet (ARG67-04).
  */
+@Tag("slow") // D111: 26 s, over the 2 s of a per-merge test
 class RegionalSchemaTests {
 
     private static final String BODY = "{\"id\": \"sample-regional-body\", \"name\": \"Sample Regional League\","

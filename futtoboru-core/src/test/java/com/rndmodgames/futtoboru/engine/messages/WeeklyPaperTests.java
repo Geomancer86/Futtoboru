@@ -17,6 +17,7 @@ import java.util.function.Function;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -45,6 +46,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * scorers, talking points chosen from the stored events and ratings, the week's authority news), is not printed
  * outside the season, and every key it uses resolves in all four bundles.
  */
+@Tag("slow") // D111: 37 s, over the 2 s of a per-merge test
 class WeeklyPaperTests {
 
     private static final List<String> BUNDLES = List.of("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp",

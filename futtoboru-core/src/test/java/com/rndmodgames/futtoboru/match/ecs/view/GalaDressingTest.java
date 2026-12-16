@@ -11,6 +11,7 @@ import java.time.LocalTime;
 import java.util.HashSet;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * GALA-02: a gala day is dressed in the viewer (bunting, flags, the band, a track edge), a plain fixture is not, the
  * colours follow the home club, and the whole look is a pure function of (seed, clock). Placeholder looks (D30).
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class GalaDressingTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

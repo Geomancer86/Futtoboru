@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.math.Rectangle;
@@ -27,6 +28,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * FIX-LOADING: the loading overlay ("Building the world...") fits 960x540 and 1280x720, is drawn one frame before the
  * work starts, runs the steps a budget per frame and gives the screen back when the steps are done.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class LoadingScreenTests extends SaveScreenHarness {
 
     private static final int[][] LOADING_SIZES = { { 960, 540 }, { 1280, 720 } };

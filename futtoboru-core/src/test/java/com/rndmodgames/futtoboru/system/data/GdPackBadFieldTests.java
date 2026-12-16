@@ -4,10 +4,12 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 
 /** GD-PACK: the new specs reject what validate.py rejects (checked through the shipped core with one edited season). */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class GdPackBadFieldTests {
 
     /** Core plus a 1889-90 season.json made from the given text (kept off the pack's other seasons). */

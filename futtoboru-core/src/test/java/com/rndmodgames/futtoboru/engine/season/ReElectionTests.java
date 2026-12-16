@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
 /**
  * G-08: the re-election vote on a hand-built 12-club League with 4 clubs outside it (headless, seeded).
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 public class ReElectionTests extends BaseTest {
 
     private static final LocalDateTime LAST_DAY = LocalDateTime.of(1889, 4, 21, 12, 0);

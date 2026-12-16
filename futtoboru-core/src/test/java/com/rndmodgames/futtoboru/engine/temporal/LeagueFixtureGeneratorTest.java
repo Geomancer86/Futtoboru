@@ -12,6 +12,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * These tests can run WITHOUT starting the full game - they test fixture generation in isolation.
  * Run with: mvn test -Dtest=LeagueFixtureGeneratorTest
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 public class LeagueFixtureGeneratorTest {
     
     private LeagueFixtureGenerator fixtureGenerator;

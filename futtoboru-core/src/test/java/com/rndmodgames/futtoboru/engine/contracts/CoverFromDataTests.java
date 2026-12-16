@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import java.math.BigDecimal;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * ECO-COVER (L4-01): the close-season cover is data now (the pack builders), so Java never raises a balance that comes
  * from data: Preston 1888's GBP 300 (its standing's row of the 1888-89 economy) is what the new game opens on.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CoverFromDataTests extends BaseTest {
 
     @AfterAll

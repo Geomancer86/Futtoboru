@@ -19,6 +19,7 @@ import java.util.List;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * gzip, {@link SaveCodec#encode} pretty-prints as it streams and gives the very text the parsed tree printed before;
  * every older form (plain pretty JSON, gzipped pretty JSON) still loads.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class SaveEncodeTests {
 
     private static final LocalDateTime AT = LocalDateTime.of(2000, 1, 1, 0, 0);

@@ -14,6 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.tables.national.NationalMatchScreenTable;
  * set-piece takers, roles, "Play like"; a tactic file with board offsets imports onto it; and it opens on the side's
  * dated identity (FIX-NATREV-A).
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class TacticUiNationalTest extends ScreenHarness {
 
     private static final float[] FULL_HD = { 1920, 1080, 1.5f };

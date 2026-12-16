@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * E-00b + U-07: the shipped 1888-89 results (reference data, D17) give the published final table and the real FA
  * Cup ties. Headless: no libGDX application.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ReferenceResultsTests {
 
     private static GameData data;

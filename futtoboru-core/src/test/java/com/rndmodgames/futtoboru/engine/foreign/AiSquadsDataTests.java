@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.AiSquad;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** W65-10: the Java loader accepts {@code aiOnly} and {@code stars} on a club record, and the stars reach the squad. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class AiSquadsDataTests {
 
     private static GameData withAiClub(String stars) {

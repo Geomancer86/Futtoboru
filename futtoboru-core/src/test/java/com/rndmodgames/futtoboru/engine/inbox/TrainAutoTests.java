@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * to set the week himself (the prompt is not suppressed). The policy is an ordinary {@link DelegationPolicy}, so it
  * survives a save round-trip. A new 1888-89 game, seed 1888, the manager at Preston.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class TrainAutoTests extends BaseTest {
 
     private SaveGame game;

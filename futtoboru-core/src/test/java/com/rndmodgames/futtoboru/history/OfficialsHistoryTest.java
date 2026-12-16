@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Stream;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * link their three people, follow the era law for the umpire/linesman role, and never reach a played match: the REF-01
  * crew of a fixture is the same men as before this data existed (pinned) and nothing in the match path reads them.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class OfficialsHistoryTest {
 
     private static GameData DATA = GameData.loadDefault();

@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** CLUB-RENAME-LIVE: a dated rename takes effect on its day during play; no chain, no change; the past keeps the old name. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class ClubRenamesTests extends BaseTest {
 
     @Test

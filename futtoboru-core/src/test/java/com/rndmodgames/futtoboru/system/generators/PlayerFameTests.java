@@ -8,6 +8,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.ContractBand;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts;
 
 /** RG-2: the fame function (monotone, deterministic, low default by band) and a build over the 1888-89 squads. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PlayerFameTests {
 
     private static Facts facts(int apps, int goals, int caps, List<String> honours) {

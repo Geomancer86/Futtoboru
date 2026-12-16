@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * INV-01 (AI side): an AI club's offer to the manager's club, still open when he leaves the club, is answered by the
  * club as an AI club the next day, and its record is closed: no fixture offer stays open past its day.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FixtureOfferLeftClubTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 9, 3);

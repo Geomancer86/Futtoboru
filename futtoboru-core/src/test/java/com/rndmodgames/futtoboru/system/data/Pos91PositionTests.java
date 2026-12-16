@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Position;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.data.Position;
  * POS-91: a squad position may name the forward line only ({@code forward}: the game gives the man the least-held
  * forward slot of his squad) and may name its source page directly (an http(s) link).
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class Pos91PositionTests {
 
     private static final String SQUADS = "core/seasons/1888-89/squads.json";

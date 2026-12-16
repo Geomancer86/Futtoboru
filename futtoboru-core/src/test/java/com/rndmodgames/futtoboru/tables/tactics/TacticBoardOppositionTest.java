@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.ui.TacticBoard;
 
 /** TB-09: the next opponent's eleven on the board: from the scout report, unseen men without exact stars, read only. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class TacticBoardOppositionTest extends ScreenHarness {
 
     private SaveGame game;

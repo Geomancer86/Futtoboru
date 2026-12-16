@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Input;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 
 /** TB-04: the board's inspector: role, duties, orders, the best three men by the shared fit, the committee's pick. */
+@Tag("slow") // D111: 28 s, over the 2 s of a per-merge test
 class TacticBoardInspectorTest extends ScreenHarness {
 
     private static final float[][] SIZES_3 = { { 1280, 720, 1 }, { 1920, 1080, 1.5f }, { 2560, 1440, 2 } };

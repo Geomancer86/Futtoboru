@@ -16,6 +16,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * European cups ({@code docs/data/staging/competitions.json}), read through {@link TieRules} and settled by
  * {@link TieResolver}.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class TieRulesDataTests {
 
     private static final RandomSource RNG = RandomSource.seeded(1888L);

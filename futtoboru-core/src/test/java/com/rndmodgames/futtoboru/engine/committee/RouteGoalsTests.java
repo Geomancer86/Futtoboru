@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * ARG67-10: the board's route objective (text from the row, qualified and missed), the same for an AI club's board
  * (D31), words and stars (D46), no country or year in the rows used here.
  */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class RouteGoalsTests extends BaseTest {
 
     private SaveGame game;

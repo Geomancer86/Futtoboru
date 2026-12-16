@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -34,6 +35,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * line is given before its moment is on screen, the same watch reads the same, and the world ends with the same state
  * hash as the match played with no viewer and no voices (they read, never draw).
  */
+@Tag("slow") // D111: 2.1 s, over the 2 s of a per-merge test
 class LiveVoicesWatchTest {
 
     private static final EcsMatchInput INPUT = new EcsMatchInput("md02g",

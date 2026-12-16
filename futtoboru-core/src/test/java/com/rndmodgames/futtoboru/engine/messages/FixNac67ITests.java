@@ -3,11 +3,13 @@ package com.rndmodgames.futtoboru.engine.messages;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** FIX-NAC67-I (NAC67-24): a Mendoza club does not read the Tucumán paper; the Tucumán clubs still do. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FixNac67ITests {
 
     @Test

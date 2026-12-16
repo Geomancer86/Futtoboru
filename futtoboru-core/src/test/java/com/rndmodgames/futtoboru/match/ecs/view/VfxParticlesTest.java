@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * day, the same match always looks the same, the pool never grows, the switch (and low quality) turns it all off,
  * and drawing it leaves the simulation alone.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class VfxParticlesTest {
 
     private static final LocalDateTime DECEMBER = LocalDateTime.of(1888, 12, 22, 15, 0);

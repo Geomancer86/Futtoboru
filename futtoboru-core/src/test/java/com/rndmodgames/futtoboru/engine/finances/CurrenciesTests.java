@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * redenomination ratios follow the chain (old franc to new franc, réis to cruzeiro novo, m$n to peso ley); Decimal Day
  * switches the pound's display only.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class CurrenciesTests {
 
     private static GameData data;

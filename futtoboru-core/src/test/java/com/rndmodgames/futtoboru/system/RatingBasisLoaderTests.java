@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** RAT-E8 (D46/D62): the loader keeps where each rating came from: hand, evidence (with its counted facts) or prior. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class RatingBasisLoaderTests {
 
     private static final String SQUADS = "core/seasons/1888-89/squads.json";

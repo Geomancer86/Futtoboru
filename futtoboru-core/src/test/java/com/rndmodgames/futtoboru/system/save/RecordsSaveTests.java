@@ -10,6 +10,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** AN-02 and saves: the record book and the career are optional fields (saveVersion 3); an older save has none. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class RecordsSaveTests {
 
     @BeforeAll

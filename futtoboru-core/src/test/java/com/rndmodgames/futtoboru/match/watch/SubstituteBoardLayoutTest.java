@@ -10,6 +10,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -42,6 +43,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * window, the scroll pane and the Close button do not overlap, and a bench man dropped on a place is an order only
  * when the referee's check ({@code State.check}) allows the pair.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class SubstituteBoardLayoutTest extends BaseTest {
 
     private static final float EPS = 0.5f;

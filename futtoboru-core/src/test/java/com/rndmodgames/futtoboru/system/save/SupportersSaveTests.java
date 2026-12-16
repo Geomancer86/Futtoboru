@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FAN-01 and saves: the supporters' mood is an optional field (saveVersion 3); an older save has none. */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class SupportersSaveTests {
 
     @BeforeAll

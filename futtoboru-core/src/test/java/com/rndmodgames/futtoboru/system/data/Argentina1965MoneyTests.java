@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.system.data;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -11,6 +12,7 @@ import org.junit.jupiter.api.Test;
  * about 2 m$n): the anchor is the printed gate of Estudiantes 2-2 Boca (2 May 1965), $ 2.779.660, over the capacity
  * of its 1 y 57 ground, 28,000 (RB3-CAP65, low) = about 99 m$n upper bound, 59 charged a head (ECON-ANCHOR65).
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class Argentina1965MoneyTests {
 
     /** 172 m$n per US$ x 2.8 US$ per pound, 240 pence to the pound */

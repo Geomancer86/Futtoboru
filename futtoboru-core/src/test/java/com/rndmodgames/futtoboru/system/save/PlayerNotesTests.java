@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** QOL-12: a pencil note on a man is an optional save field; the v0.6.1 fixture (no notes) still loads. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class PlayerNotesTests {
 
     @BeforeAll

@@ -12,6 +12,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 import java.util.zip.GZIPInputStream;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** TAC66-09: roles on the slots of a tactic (data and model; no engine knob is consumed yet). */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class TacticRolesTest {
 
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();

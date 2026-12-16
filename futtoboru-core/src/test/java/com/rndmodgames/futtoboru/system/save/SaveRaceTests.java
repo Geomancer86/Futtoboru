@@ -14,6 +14,7 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * other day driver beside Continue, is asked for on the game thread: it waits until the file is written, and the
  * autosave loads back as the game it was when saved.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class SaveRaceTests {
 
     private static Futtoboru application;

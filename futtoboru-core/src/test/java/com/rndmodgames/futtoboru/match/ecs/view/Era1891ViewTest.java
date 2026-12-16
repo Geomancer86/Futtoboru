@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.ui.gfx.ArtGuard;
  * (placed by the season's Laws), so the touchline adds no second referee or extra linesmen; a world without them keeps
  * the touchline stand-ins of the season. The view never touches the simulation.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class Era1891ViewTest {
 
     private static final LocalDate UMPIRE_DAY = LocalDate.of(1890, 9, 6);

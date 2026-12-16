@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** WORLD-AIONLY: countries that run only as AI background leagues are listed apart and are not tickable. */
+@Tag("slow") // D111: 20 s, over the 2 s of a per-merge test
 class WorldAiOnlyTests extends BaseTest {
 
     @AfterAll

@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.tables.competitions.LeagueTableData;
  * fixtures only inside a section (home and away), two tables, and the play-off rule between the section winners
  * (a drawn play-off is replayed, the winner is champion).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 public class LeagueSectionsTests extends BaseTest {
 
     static final String DATA = "{ \"sections\": ["

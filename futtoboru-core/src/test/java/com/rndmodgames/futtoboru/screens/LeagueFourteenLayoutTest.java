@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
  * LG-14 (D46): the League of fourteen on the screens that show it (the League table, the Authorities page and the
  * Registrations page) at 1280x720: every club listed, nothing past the window's edge, no error.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class LeagueFourteenLayoutTest extends SaveScreenHarness {
 
     @Test

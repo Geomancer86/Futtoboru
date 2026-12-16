@@ -10,6 +10,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * is suspended from 1971 and the 1970 edition is abandoned after the final's first leg. 1968 and 1971 have none.
  * No Java names the cup: the rules are read from the data.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CopaArgentinaRulesTests {
 
     private static final String CUP = "copa-argentina";

@@ -4,11 +4,13 @@ import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** HON-c: the share of men from the record, made up and guessed in a start world, counted from the loaded data. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class HonestyShareTests {
 
     @Test

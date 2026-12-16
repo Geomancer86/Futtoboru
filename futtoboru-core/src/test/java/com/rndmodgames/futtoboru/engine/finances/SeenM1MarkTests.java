@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.tables.player.RatingBasisLine;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** SEEN-M1 (D30/D46): the friendly guarantee, the board's wage bill and a band-made man's stars carry the estimate mark. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class SeenM1MarkTests extends BaseTest {
 
     private static ClubEconomy economy(String confidence, String... sources) {

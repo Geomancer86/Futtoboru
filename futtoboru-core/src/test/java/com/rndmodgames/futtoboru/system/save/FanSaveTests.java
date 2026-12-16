@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * G-10 and saves: a player's fan meter is an optional field (no saveVersion bump). It survives a save and load; the
  * v1 fixture save (made before G-10) loads with no meters, and the tiers then come from the data.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class FanSaveTests {
 
     @BeforeAll

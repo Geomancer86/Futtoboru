@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -26,6 +27,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * hears it: a name that passes a club's standing at home falls short across an ocean, with a letter that says so, and
  * an AI man is weighed by the same rule (D31).
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class AbroadJobTests extends JobGameTestBase {
 
     private Club abroad;

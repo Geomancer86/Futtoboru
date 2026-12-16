@@ -16,6 +16,7 @@ import java.util.Set;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonWriter.OutputType;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * Charity Shield (champions v cup winners). Not a New Game start. The cup engine opens neither new cup before 1965-66
  * and never the test matches.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class England1965PackTests {
 
     private static GameData data;

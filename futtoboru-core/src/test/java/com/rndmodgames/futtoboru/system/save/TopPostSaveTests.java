@@ -14,6 +14,7 @@ import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * version 11: every club latches its rung, every top post gets his club's as his title, a legacy {@code manager}
  * loads as a secretary-manager, and the game saves and loads back byte for byte.
  */
+@Tag("slow") // D111: 12 s, over the 2 s of a per-merge test
 class TopPostSaveTests {
 
     private static final String AUTUMN = "saves/v0.6.1_1888-89_autumn.json.gz";

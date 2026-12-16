@@ -10,11 +10,13 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** E-02: the atmosphere era gate resolver: default deny, date edges, region, event specificity, share curve, mod override. */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class AtmosphereEraTest {
 
     private static final Set<String> NONE = Set.of();

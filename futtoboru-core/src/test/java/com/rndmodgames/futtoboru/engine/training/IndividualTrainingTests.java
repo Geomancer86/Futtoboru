@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * condition, rest spares them; the AI gives work by its profile; work survives a save and an old save loads without it.
  * (No work at all leaves training unchanged: TrainingGridPinTests.)
  */
+@Tag("slow") // D111: 42 s, over the 2 s of a per-merge test
 class IndividualTrainingTests extends BaseTest {
 
     private static final List<String> WALKS = List.of("walking", "walking", "walking", "walking", "walking", "rest");

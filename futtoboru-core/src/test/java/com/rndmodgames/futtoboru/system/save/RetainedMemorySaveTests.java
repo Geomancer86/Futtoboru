@@ -10,6 +10,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** RET-02g and saves: the committee's retained-list regrets and watches are optional fields (saveVersion 3). */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class RetainedMemorySaveTests {
 
     @BeforeAll

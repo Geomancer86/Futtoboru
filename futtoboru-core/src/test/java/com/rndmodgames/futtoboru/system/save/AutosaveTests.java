@@ -38,6 +38,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * rollover day, never on other days and never twice for one date; it is listed and loads like any save; saves can
  * be deleted and an existing slot is detected before overwriting. Every file goes to a temporary folder.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class AutosaveTests {
 
     private static Futtoboru application;

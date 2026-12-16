@@ -9,6 +9,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * RES-01b, headless: the player's team sheet lists the club's trialists under the Second XI (who waits for Saturday, a
  * played one's why line with a word and stars), inside a 1280x720 window.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class TeamSheetTrialistsLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

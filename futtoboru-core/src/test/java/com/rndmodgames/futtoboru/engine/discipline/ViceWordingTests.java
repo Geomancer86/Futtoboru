@@ -14,6 +14,7 @@ import java.util.Map;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.PreferencesManager;
@@ -37,6 +38,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * VH-2a: the content setting "Vices: shown / softened": the wording swap in letters and notes, the pause of the drink
  * rumour letters for the player's club while the same men and sources are drawn, the setting saved and loaded.
  */
+@Tag("slow") // D111: 21 s, over the 2 s of a per-merge test
 class ViceWordingTests extends BaseTest {
 
     private static final String[] SOFT_KEYS = { "discipline_kind_drink_soft", "drink_letter_title_soft",

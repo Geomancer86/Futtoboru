@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * E-17 and saves: a match's event log (D19-9) is an optional field of the stored match. It survives a save and load
  * unchanged; a save made before E-17 (no field) still loads, its match has no events and still gets a report.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class EventLogSaveTests {
 
     @BeforeAll

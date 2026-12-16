@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** GP-09a: traits drawn by name, a thrifty chairman's ask in the manager's words, an AI chairman's ask resolved. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class BoardAsksTest extends BaseTest {
 
     private static GameData data() {

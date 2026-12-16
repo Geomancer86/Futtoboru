@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.ui.gfx.ArtGuard;
  * CROWD-MOMENTS: the scorer's crowd surges and throws hats, a beaten crowd slumps and thins, a cup final's winners
  * run on; all headless, inside the ground's bounds, the same for the same seed, and never touching the match.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class CrowdMomentsTest {
 
     private static final double DT = 1.0 / 60;

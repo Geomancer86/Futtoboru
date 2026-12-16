@@ -12,6 +12,7 @@ import java.util.Map;
 import java.util.Objects;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * D36-8a: committee night. The committee never changes a place in the first month of a post or when confident, at
  * most one place, the same seed gives the same change; every club goes through the same rule at kick-off.
  */
+@Tag("slow") // D111: 29 s, over the 2 s of a per-merge test
 class CommitteeNightTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 11, 3, 15, 0);

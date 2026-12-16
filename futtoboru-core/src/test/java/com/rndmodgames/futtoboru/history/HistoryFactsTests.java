@@ -6,12 +6,14 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.HistoryName;
 
 /** G-10: the headless lookups behind the History panel and the fan-love badge. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class HistoryFactsTests {
 
     private static GameData DATA = GameData.loadDefault();

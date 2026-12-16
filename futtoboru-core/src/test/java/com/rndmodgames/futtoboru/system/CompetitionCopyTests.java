@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
  * edition (dates, the FIX-CUPBOT entrants, exempt list and qualifying round) leaked into the loaded data, into later
  * tests (35 FA Cup entrants instead of 32) and into a second game on the same data. Each game now has its own copies.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CompetitionCopyTests extends BaseTest {
 
     @AfterAll

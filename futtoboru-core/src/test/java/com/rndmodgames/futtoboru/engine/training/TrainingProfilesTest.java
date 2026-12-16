@@ -15,6 +15,7 @@ import java.util.Map;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * TR-6a: the AI clubs' training profiles: drawn from the trainer and the committee, each profile's choices (template,
  * regime purse, week away, captain days), a new profile when the trainer changes, the bot's variants and the save.
  */
+@Tag("slow") // D111: 40 s, over the 2 s of a per-merge test
 class TrainingProfilesTest extends BaseTest {
 
     private SaveGame game;

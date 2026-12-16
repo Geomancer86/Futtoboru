@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Set;
 import java.util.function.Function;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -40,6 +41,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * of 16 (clubs 0-15, best first) and a Second of 12 (clubs 16-27, best first), both seasons over on Saturday 15 April
  * 1893; each club has its own ground. The ties are played by hand (a result set on the day, as the day loop would).
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class TestMatchesTests extends BaseTest {
 
     private static final int FIRST = 16;

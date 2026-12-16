@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Input;
@@ -37,6 +38,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * QOL-PLAYERLINK, headless (D46): the player-name link builds, a click or Enter on it selects the player and opens the
  * detail screen; without a menu it is plain text; the screens that carry the links still fit at 1280x720 and 2560x1440.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class PlayerLinkTest extends ScreenHarness {
 
     private SaveGame save;

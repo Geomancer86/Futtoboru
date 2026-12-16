@@ -3,12 +3,14 @@ package com.rndmodgames.futtoboru.engine.fans;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** ARGD-04: the sourced Argentine clasicos are in the club data both ways round, so the derby rules (gate, press, G-10) see them. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ArgentineRivalsDataTests {
 
     private static GameData DATA = GameData.loadDefault();

@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.EventListener;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.tables.person.PersonDetailsScreenTable;
  * renders a NON-self person (a committee-man-like person, not the player) and the player's own page; the country page
  * renders. Every wired screen fits at 1280x720 and 2560x1440.
  */
+@Tag("slow") // D111: 26 s, over the 2 s of a per-merge test
 class EntityLinkTest extends ScreenHarness {
 
     private SaveGame save;

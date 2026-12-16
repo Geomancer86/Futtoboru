@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.tables.authority.AuthorityOverview;
  * W65-04 (D73, WORLD_1965 4.2): the national associations, FIFA and the confederations are era bodies with dated
  * parent edges (from countries.json memberships), and the AAFL carries the AFA's names by date.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class WorldBodiesTests {
 
     private static LivingHistoryData data;

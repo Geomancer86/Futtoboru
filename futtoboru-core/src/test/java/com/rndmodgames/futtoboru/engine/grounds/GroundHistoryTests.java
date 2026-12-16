@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * from the history with the single capacity as the fallback, moved/closed reads, and a ground without history is
  * exactly what it was (the seeded results cannot move).
  */
+@Tag("slow") // D111: 41 s, over the 2 s of a per-merge test
 class GroundHistoryTests extends BaseTest {
 
     private static final String DEEPDALE = "\"id\": \"deepdale\",";

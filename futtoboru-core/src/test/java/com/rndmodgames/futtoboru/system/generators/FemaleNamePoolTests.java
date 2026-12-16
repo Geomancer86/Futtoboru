@@ -8,6 +8,7 @@ import java.util.Map;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonValue;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** SUCC-12 (D83 Q-1): women's first names per country and decade; the men's draws do not move. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FemaleNamePoolTests {
 
     private static final Map<String, NamePool> POOLS = new HashMap<>();

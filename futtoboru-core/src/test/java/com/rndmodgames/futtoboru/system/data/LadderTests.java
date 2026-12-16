@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.Arrays;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -18,6 +19,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * MGR-01 (D73, MANAGER_CAREER §2-§5): {@code roles/ladder.json} loads through the GameData spec, {@link Ladder} gives
  * the rung and the words by country and date, and a malformed ladder is refused with validate.py's messages.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class LadderTests {
 
     private static final String LADDER = "[{\"id\": \"ladder\", \"rungs\": ["

@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * VIEW-GANTRY: no camera platform before the television era, one on big grounds and big ties after it, the camera pans
  * with the ball, and the whole thing is a pure function of (seed, clock). Placeholder rule (D30).
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class TvGantryTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

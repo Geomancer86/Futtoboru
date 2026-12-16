@@ -18,6 +18,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -42,6 +43,7 @@ import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
  * the close season, the retained list opens on 16 April and the men answer the next day, and the 1 May rollover
  * keeps the men who accepted, frees the others and fills every short squad.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class ContractsTests extends BaseTest {
 
     private static final Position[] TWO_THREE_FIVE = { Position.GOALKEEPER, Position.FULL_BACK, Position.FULL_BACK,

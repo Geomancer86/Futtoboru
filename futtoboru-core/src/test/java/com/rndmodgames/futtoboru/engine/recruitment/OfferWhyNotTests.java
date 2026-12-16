@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * or null when the club may offer the man terms. It changes no eligibility: it only surfaces the checks
  * {@link Signings#send} and the FA registration rules already make.
  */
+@Tag("slow") // D111: 26 s, over the 2 s of a per-merge test
 class OfferWhyNotTests extends BaseTest {
 
     private SaveGame game;

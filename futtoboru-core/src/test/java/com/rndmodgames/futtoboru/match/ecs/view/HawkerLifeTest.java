@@ -8,11 +8,13 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-HAWKERS: era-gated vendors, busy at the breaks, a closed form of (seed, view seconds), generic wares only. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class HawkerLifeTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

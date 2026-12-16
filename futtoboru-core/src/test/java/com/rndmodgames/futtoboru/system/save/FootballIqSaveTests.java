@@ -16,6 +16,7 @@ import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * squad's sourced placeholder row, else derived from his saved attributes), and the v4 game saves and loads with the
  * same values. A new game takes the sourced rows from the data.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class FootballIqSaveTests {
 
     private static final String V3_SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";

@@ -14,6 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * committee when seated, a board once incorporated; the chairman's casting vote decides a tied wage vote (a majority
  * is untouched); each kind has its own words.
  */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class CommitteeBodiesTests extends BaseTest {
 
     private SaveGame game;

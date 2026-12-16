@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * E06-FLIP (D53 C-6): an older career (no engine in its world, or the instant result of the old default) plays on the
  * ECS engine after a load, with one letter, once; a career whose engine the player picked keeps it, legacy included.
  */
+@Tag("slow") // D111: 2.8 s, over the 2 s of a per-merge test
 class EngineSwitchTests extends BaseTest {
 
     private static final LocalDateTime SAVED = LocalDateTime.of(2000, 1, 1, 0, 0);

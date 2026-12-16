@@ -11,6 +11,7 @@ import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * G-01 on the real 1888-89 game: every AI club picks its own sheet at kick-off, the player's club plays his, the
  * sheet is frozen on the match and survives a save, and only the eleven score.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class TeamSheetGameTests extends BaseTest {
 
     private static List<Club> clubs(SaveGame game) {

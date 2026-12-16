@@ -9,6 +9,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-SCO65-C (SCO65-02/04): a Scottish career reads Scotland's papers; the neighbour's sides are occasional visitors. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Sco65PressAndReachTests extends BaseTest {
 
     @BeforeAll

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.Arrays;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Vec3;
  * retreat; S2-06 the penalty era gate (1888 built-in) and the keeper's permitted advance (1891); S2-07 the 1888
  * keeper bounces the ball with space.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class SetPieceTreesTest {
 
     private static final double HL = AiSystemsTest.PITCH.halfLength();

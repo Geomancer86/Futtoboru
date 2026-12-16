@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -37,6 +38,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * MED-01: each treatment's effect on days, fee and risk; the fee booked through the books; the committee's choice of
  * an unanswered letter; the AI clubs' rule (D31); a man played through it breaking down; same seed, same game.
  */
+@Tag("slow") // D111: 21 s, over the 2 s of a per-merge test
 class TreatmentsTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 10, 6, 15, 0);

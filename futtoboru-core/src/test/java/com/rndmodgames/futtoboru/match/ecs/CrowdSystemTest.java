@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.match.ecs;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -11,6 +12,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /** The crowd sections (E-18): layout, homes and aways, the small confidence effect, a played match's moods. */
+@Tag("slow") // D111: 2.7 s, over the 2 s of a per-merge test
 class CrowdSystemTest {
 
     private static MatchWorld world(int attendance, boolean neutral) {

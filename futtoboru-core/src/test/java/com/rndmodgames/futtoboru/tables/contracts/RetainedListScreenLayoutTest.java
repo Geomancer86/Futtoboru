@@ -15,6 +15,7 @@ import java.util.List;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -52,6 +53,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * trainer's word only. RET-02d: from each state of the table every control is named, enabled and listening, and every
  * press changes what the screen shows (a press with no visible effect fails).
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class RetainedListScreenLayoutTest extends BaseTest {
 
     private static final float EPS = 0.5f;

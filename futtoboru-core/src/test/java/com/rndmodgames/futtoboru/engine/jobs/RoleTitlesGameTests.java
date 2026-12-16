@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * MGR-03 (D73): in a new 1888-89 game the job board's post, the player's post and an AI club's top post read the
  * club's rung today (Wolves: "Secretary-manager" from August 1885), not a fixed "Secretary".
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class RoleTitlesGameTests extends BaseTest {
 
     private SaveGame game;

@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * country's dated memberships answer "was it in on that day" (the British spells, Argentina 1912/1916, the two
  * Germanys).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class BodiesTests {
 
     private static GameData data;

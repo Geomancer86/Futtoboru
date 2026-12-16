@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -35,6 +36,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * stars, ranked by the club's own view of its men, the team sheet's figure), never by the hidden ability, and adds the
  * expenses the club pays him; the English AI goes north more often while the Scots are strictly amateur.
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class ScotchWhyLineTests extends BaseTest {
 
     static final LocalDateTime JAN_1891 = LocalDateTime.of(1891, 1, 5, 4, 0);

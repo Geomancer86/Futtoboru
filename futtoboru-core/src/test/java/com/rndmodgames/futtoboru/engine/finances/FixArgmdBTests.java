@@ -9,6 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.localization.BundleFragments;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** FIX-ARGMD-B: Argentine text says "coach" (FIX-FH-ARG: the post's own label, never entrenador beside Technical director); rival-trainer letters stay capped; a friendly's gate by visitor and season. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FixArgmdBTests extends BaseTest {
 
     @Test

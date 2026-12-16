@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * economy and FA Cup format; the season is not a New Game start. PROMO-91: Ireland's own 1891-92 dates (R-859: 5
  * September 1891 to 4 May 1892), the Irish League of 10 and the Scottish League of 12 (R-860).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Pack91FollowOnTests extends BaseTest {
 
     @AfterAll

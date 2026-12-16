@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * season-1965-66 pack's clubs, leagues and cups), never the 1888 clubs; a country no pack holds near the start has no
  * clubs and is greyed (the no-data line), never filled with 1888 clubs.
  */
+@Tag("slow") // D111: 25 s, over the 2 s of a per-merge test
 class FixArg65WorldTests extends BaseTest {
 
     private static final long SEED = 1965L;

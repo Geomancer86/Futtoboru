@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.finances.Budget;
  * a free agent any club may approach; an AI club deep in debt lets its least-picked man go the same way; no club goes
  * under eleven men.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class MidSeasonReleaseTests extends BaseTest {
 
     private static final Position[] TWO_THREE_FIVE = { Position.GOALKEEPER, Position.FULL_BACK, Position.FULL_BACK,

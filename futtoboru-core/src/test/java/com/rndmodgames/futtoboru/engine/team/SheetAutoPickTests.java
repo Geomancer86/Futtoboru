@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * FIX-SHEET-AUTO (D31): a player who leaves the team sheet alone gets what his club's own selector would pick, match by
  * match, as an AI club does; a sheet he changed or kept is never overwritten; the 1888 committee is the one who picks.
  */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class SheetAutoPickTests extends BaseTest {
 
     /** placeholder (D30): how many places apart the same club may finish, as the player's (untouched) and as AI */

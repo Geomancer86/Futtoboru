@@ -8,11 +8,13 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** U-20b: the main menu's "From the archive" line. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class ArchiveLineTests {
 
     private static GameData DATA = GameData.loadDefault();

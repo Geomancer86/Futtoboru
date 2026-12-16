@@ -9,6 +9,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * stage, its entrants are the 9th to 11th of each Metropolitano zone and Primera B's first four, and its first six
  * play the Primera next season (the clubs it sends up and down become the link's plain moves).
  */
+@Tag("slow") // D111: 32 s, over the 2 s of a per-merge test
 class ReclassificationStageTests {
 
     private static List<LeagueStandingRow> rows(long first, int n) {

@@ -18,6 +18,7 @@ import java.util.Map;
 import java.util.Properties;
 import java.util.function.Function;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -43,6 +44,7 @@ import com.rndmodgames.futtoboru.tables.competitions.LeagueZones;
  * sections, and that the divisions' tables are never mixed. Same hand-built world as TestMatchesTests: a First
  * Division of 16 (clubs 0-15, best first) and a Second of 12 (clubs 16-27).
  */
+@Tag("slow") // D111: 2.9 s, over the 2 s of a per-merge test
 class TestMatchReportTests extends BaseTest {
 
     private static final int FIRST = 16;

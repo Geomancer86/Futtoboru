@@ -9,12 +9,14 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** C-08 / E-03: pipe haze, cigarette embers, struck matches and era-gated breath, all view only, all era gated. */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class AtmosphereEmittersTest {
 
     private static final LocalDateTime JAN = LocalDateTime.of(1889, 1, 5, 15, 30);

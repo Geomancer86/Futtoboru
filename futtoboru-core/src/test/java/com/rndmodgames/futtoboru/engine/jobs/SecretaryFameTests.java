@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** CAREER-01 (D31): reputation moves at season end, so a winning secretary reaches a leading club's minimum. */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class SecretaryFameTests extends JobGameTestBase {
 
     @Test

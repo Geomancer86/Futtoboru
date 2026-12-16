@@ -17,6 +17,7 @@ import java.util.Set;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonWriter.OutputType;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * (18 and 19 clubs, two up and two down), the Scottish Cup and the Scottish League Cup with its sections (the C2-12
  * groups stage: nine sections filled by level, the winners to a supplementary round and two-legged quarter-finals).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Scotland1965PackTests {
 
     private static final String SLC = "scottish-league-cup";

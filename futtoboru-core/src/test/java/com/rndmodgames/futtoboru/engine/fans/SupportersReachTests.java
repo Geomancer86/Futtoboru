@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** FAN-02: the supporters' mood reaches the gate (a modest band) and the committee's judgement, for every club. */
+@Tag("slow") // D111: 17 s, over the 2 s of a per-merge test
 class SupportersReachTests extends BaseTest {
 
     private SaveGame game;

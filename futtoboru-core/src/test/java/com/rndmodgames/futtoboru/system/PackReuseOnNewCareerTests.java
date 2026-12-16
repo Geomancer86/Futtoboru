@@ -6,11 +6,13 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import java.io.File;
 import java.nio.file.Files;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** FIX-NEWCAREER-LOAD: a New Career rebuilds the world from the packs already read; only a changed pack set reads again. */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class PackReuseOnNewCareerTests {
 
     @Test

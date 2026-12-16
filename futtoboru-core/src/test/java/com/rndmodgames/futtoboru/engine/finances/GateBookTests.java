@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FC-01c: the gate book: the forecast is fixed at agreement and kept; the book reads expected, taken, paid, net. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 public class GateBookTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 9, 3);

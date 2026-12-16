@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * club's secretary) was never judged, warned or dismissed. Now it judges the club's secretary: the player at his own
  * club whatever his post is called (a new career's secretary, an old save's director), an AI club's secretary.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class CommitteeJudgesSecretaryTests extends BaseTest {
 
     private SaveGame game;

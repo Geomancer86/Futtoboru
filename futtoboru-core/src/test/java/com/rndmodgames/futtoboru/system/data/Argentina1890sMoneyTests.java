@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.finances.FxRates;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.finances.FxRates;
  * core/exchange_rates.json (5.04 gold pesos a pound x Williams 1920: 3.87 paper pesos per gold peso in 1891, 3.24 in
  * 1893). No club figure is sourced: every row stays a placeholder.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class Argentina1890sMoneyTests {
 
     private static final double GOLD_PER_POUND = 5.04;

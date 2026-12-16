@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * PRESS-01: the three new monthly motions (admission price, trainer's wage, a friendly against a famous side): the
  * same vote by name, a carried one done through the existing systems, a lost one changing nothing, AI clubs the same.
  */
+@Tag("slow") // D111: 37 s, over the 2 s of a per-merge test
 class MotionsPressTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 10, 8, 4, 0);

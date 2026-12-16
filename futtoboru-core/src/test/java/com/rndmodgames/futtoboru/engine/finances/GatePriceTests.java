@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** GATE-01: the price at the gate: the data price moves nothing, a dearer gate brings fewer at more a head, the book follows. */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class GatePriceTests extends BaseTest {
 
     private static ClubEconomy leagueEconomy() {

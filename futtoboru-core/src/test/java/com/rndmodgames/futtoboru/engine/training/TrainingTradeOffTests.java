@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * TR-6b: the hard week is a fair trade, not a cliff (placeholder bounds, D30): its injury risk and fatigue sit within
  * a plausible band of the balanced week's, light is the freshest, and the hard bot really spends on its regime.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TrainingTradeOffTests extends BaseTest {
 
     private static TrainingRules rules() {

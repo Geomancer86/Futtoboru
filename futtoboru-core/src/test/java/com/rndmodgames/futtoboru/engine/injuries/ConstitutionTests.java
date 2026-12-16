@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** VH-3a: the hidden constitution: generation, effects on illness and recovery, drift, words gated by exposure, saves. */
+@Tag("slow") // D111: 12 s, over the 2 s of a per-merge test
 class ConstitutionTests extends BaseTest {
 
     private static Player man(long id, double c) {

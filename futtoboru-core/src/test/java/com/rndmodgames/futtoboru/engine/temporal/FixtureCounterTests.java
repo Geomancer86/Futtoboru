@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.schedule.FixtureLetterActions;
 
 /** FC-01b: the one counter to an offer: a fair one is taken next day, a greedy one refused with the reason. */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 public class FixtureCounterTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 9, 3);

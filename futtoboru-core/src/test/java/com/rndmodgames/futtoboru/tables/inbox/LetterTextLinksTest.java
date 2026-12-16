@@ -14,6 +14,7 @@ import java.util.List;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -53,6 +54,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * resolve to the right entities, the message view draws them as EntityLinks that open the right page, and a letter
  * without spans (an old save) is plain text. Headless layout at 1280x720 and 960x540.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class LetterTextLinksTest extends BaseTest {
 
     private static final float EPS = 0.5f;

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** REV-88-1214 R88-01: a neutral-ground semi-final/final draw letter names the ground, not home or away. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Rev881214Tests extends BaseTest {
 
     @Test

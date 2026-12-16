@@ -14,6 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * retained man held) and the £350 limit of 1908 (withdrawn 1909), read by date from the era events; AI clubs follow
  * the same rules; nothing moves in 1888-92 (no fee, no draw, no hold).
  */
+@Tag("slow") // D111: 22 s, over the 2 s of a per-merge test
 class TransferFeeTests extends BaseTest {
 
     private static final int CAP = 350 * 240;

@@ -16,6 +16,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -48,6 +49,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * W-10b: fraud by an official (the treasurer's judgement), a death that puts the next match off, a riot that abandons
  * the derby, a scandal that bans a referee, and the league-size pressure reader.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class HazardsW10bTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1889, 3, 1);

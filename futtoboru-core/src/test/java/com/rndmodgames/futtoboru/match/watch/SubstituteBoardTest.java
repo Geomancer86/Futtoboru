@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 
 /** TB-10b: the board of the substitution pop-out has one move, the dialog's own, checked by the referee's rule. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class SubstituteBoardTest extends BaseTest {
 
     private record Sent(int slot, int place) {

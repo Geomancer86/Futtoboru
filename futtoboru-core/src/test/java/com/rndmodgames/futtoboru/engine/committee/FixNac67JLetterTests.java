@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-NAC67-J (NAC67-26/27/29/32): stage aim and verdict, result letter title, drawn final text */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class FixNac67JLetterTests extends BaseTest {
 
     private SaveGame game;

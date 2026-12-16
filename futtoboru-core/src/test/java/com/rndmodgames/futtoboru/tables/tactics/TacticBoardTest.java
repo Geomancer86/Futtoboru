@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoard;
 import com.rndmodgames.futtoboru.ui.TokenActor;
 
 /** TB-01: the tactics board's slots come from the shape data, and it fits every size in 1888 and 1965. */
+@Tag("slow") // D111: 42 s, over the 2 s of a per-merge test
 class TacticBoardTest extends ScreenHarness {
 
     private static final float[][] BOARD_SIZES = { { 1280, 720, 1 }, { 1920, 1080, 1.5f }, { 2560, 1440, 2 } };

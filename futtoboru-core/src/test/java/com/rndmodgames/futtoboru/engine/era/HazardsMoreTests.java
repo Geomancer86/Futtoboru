@@ -15,6 +15,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -41,6 +42,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** W-10: scandal, accident and riot (fraud is not rolled), the fold of a collapsed club, and the Sandbox tick. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class HazardsMoreTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1889, 3, 1);

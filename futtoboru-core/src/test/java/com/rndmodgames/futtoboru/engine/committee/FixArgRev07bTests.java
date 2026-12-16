@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
  * FIX-ARGREV-07b (D31): in a division in sections the place on the Home card and the committee's target are the club's
  * own zone's, not the merged table's; an unsectioned league (Primera C 1967; Primera B has sourced zones) keeps its one table.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FixArgRev07bTests extends BaseTest {
 
     /** FIX-ARGM-08: a 1967 career leaves the static contract calendar on the calendar year; give it back */

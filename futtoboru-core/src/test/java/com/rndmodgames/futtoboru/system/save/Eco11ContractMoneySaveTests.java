@@ -17,6 +17,7 @@ import java.util.zip.GZIPInputStream;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -43,6 +44,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * they are held, and a second load gives the very same figures, which read as the D71 career showed them. The club's
  * band is in pesos too, and the v9 step turns a committee's wage band into the club's money once.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class Eco11ContractMoneySaveTests {
 
     private static final String ARGENTINA = "saves/v0.6.2_1893_argentina_may.json.gz";

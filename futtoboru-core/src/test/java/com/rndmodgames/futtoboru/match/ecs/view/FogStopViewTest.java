@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * ENG-FOGSTOP: a match the referee stopped for fog shows "Stopped for fog" after the whistle and the VIEW-DARKSTOP
  * walk-off; a darkness stop keeps "Stopped for bad light".
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FogStopViewTest {
 
     private static final LocalDateTime NOV_1890 = LocalDateTime.of(1890, 11, 22, 14, 0);

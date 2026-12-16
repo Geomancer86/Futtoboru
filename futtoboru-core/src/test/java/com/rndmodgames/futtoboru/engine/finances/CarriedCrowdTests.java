@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * stand in 1889-90 (whose row carries crowds, no curve), moved by the season's place, a title and the level; no ~2x
  * cliff back to the ground's share.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class CarriedCrowdTests extends BaseTest {
 
     static final LocalDate IN_1888 = LocalDate.of(1888, 10, 6);

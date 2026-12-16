@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
 
 /** DIFF-04 (D67 Q5): the RPG picks: each wired benefit and cost, fixed, Custom only, milestones, the record, saves. */
+@Tag("slow") // D111: 54 s, over the 2 s of a per-merge test
 class RpgPicksTests extends BaseTest {
 
     private static final LocalDateTime AT = LocalDateTime.of(1888, 9, 1, 0, 0);

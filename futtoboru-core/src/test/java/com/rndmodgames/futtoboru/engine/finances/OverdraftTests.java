@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -37,6 +38,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * when the limit is near and when the rate changes (the player's club); past the limit the guarantors are called at
  * once; AI clubs pay the same; the interest is its own line of the books.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class OverdraftTests extends BaseTest {
 
     private static final Map<String, BigDecimal> RULES = FinanceRules.defaults();

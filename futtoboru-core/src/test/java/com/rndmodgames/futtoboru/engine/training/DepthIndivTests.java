@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * work began is tracked in words and stars spread by the trainer; the weekly look writes "coming on" / "gone stale"
  * notes and the trainer's note reads them; the AI's weak-side rule picks the narrow focus; progress survives a save.
  */
+@Tag("slow") // D111: 21 s, over the 2 s of a per-merge test
 class DepthIndivTests extends BaseTest {
 
     private static final List<String> BALL = List.of("ball-practice", "ball-practice", "ball-practice",

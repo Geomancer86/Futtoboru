@@ -13,6 +13,7 @@ import java.util.Properties;
 import java.util.function.Function;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * LD-12 (LEAGUE_DETAIL 3.6, paper row): the paper prints another league by its detail: a Full league its table, a
  * Squads or Scores league only the week's result lines (capped), a Names league nothing.
  */
+@Tag("slow") // D111: 2.5 s, over the 2 s of a per-merge test
 class PaperDetailTests {
 
     private static final LocalDate MONDAY = LocalDate.of(1890, 9, 15);

@@ -11,6 +11,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** TR-6b: the trainer's Monday note names the constitution and temper of a man he knows: one line, words only. */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class TrainerMakeupNoteTests extends BaseTest {
 
     private SaveGame game;

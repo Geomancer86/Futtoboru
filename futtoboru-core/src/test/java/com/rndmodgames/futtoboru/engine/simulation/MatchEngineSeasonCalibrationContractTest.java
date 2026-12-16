@@ -37,6 +37,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * placeholder rate is about 0.24) must stay in 0.05-0.5, and sendings-off are printed only (very rare in the era; research
  * is sourcing both).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class MatchEngineSeasonCalibrationContractTest extends BaseTest {
 
     /** One season's real figures (goals a game, home / draw / away %, 0-0 %, wins by five or more %). */

@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * VIEW-ADVERTS: grounds carry painted advertisements for made-up brands, none in 1888, each only inside its era window,
  * chosen by a pure hash of the ground and the season. Placeholder looks (D30).
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class GroundAdvertsTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

@@ -13,6 +13,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 import java.util.zip.GZIPInputStream;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.tables.tactics.TacticBoardInspector;
  * survives a save (an old save loads with none), and reaches the ECS anchors as per-slot knobs; no offset changes
  * nothing.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class DiscOffsetTest {
 
     private static TacticEffect compile(Tactic t) {

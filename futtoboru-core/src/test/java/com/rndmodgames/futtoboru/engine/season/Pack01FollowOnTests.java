@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * PACK-01 (D61 L1): the 1901-02 follow-on pack {@code season-1901-02}: the real calendar, the FA Cup format, two
  * League divisions of 18, and a Southern League that carries on AI-run (no sourced edition, open: R-SL-EDITIONS). Not a New Game start.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Pack01FollowOnTests extends BaseTest {
 
     @AfterAll

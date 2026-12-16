@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * and other costs no higher than 30% of its players' weekly bill, and the player's club with no agreed wage its
  * staff as an AI club's; a pound club and a club without a paid squad keep the base figures.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class EcoSmallBooksTests extends BaseTest {
 
     private static final LocalDateTime SEPT = LocalDateTime.of(1967, 9, 18, 12, 0);

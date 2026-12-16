@@ -16,6 +16,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /** F-13: the touchline reporter. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CommentaryTest {
 
     private static final String[] SURNAMES = { "Ross", "Mills-Roberts", "Goodall", "Dewhurst" };

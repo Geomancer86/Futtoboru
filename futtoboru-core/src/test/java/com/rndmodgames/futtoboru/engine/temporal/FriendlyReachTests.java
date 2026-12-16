@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.Map;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FIX-ARG-MATCHDAY: friendly and fixture-offer partners are within reach: the same country, or a country of the same
  * {@code friendlyReach} group in countries.json. Lomas Athletic and Celtic are not; Preston and Queen's Park are.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FriendlyReachTests {
 
     private static final Map<String, String> GROUPS = Map.of("england", "british-isles", "scotland", "british-isles",

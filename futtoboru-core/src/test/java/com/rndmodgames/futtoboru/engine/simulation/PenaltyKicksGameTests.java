@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * MATCH-05 in a game: at kick-off under the 1891 laws every sheet names its penalty man (an AI club the best from the
  * spot, the secretary's side his choice when he plays), none before; the choice and the kicks are saved and read back.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class PenaltyKicksGameTests extends BaseTest {
 
     private SaveGame game;

@@ -11,6 +11,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
  * TB-06: the instructions strip sits under the pitch, a click on a chip changes the working copy through the settings
  * column's path (dirty), greyed steps say why, and it fits 1280x720 and 960x540.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TacticInstructionsStripTest extends BaseTest {
 
     private static boolean loadedVisUi;

@@ -12,6 +12,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * U-07: what the history screen lists. The real results only for seasons before the game's start season (D17);
  * played seasons from the editions' final tables and cup winners. Headless.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class HistoryProviderTests {
 
     private static final LocalDateTime START_1888 = LocalDateTime.of(1888, 4, 1, 4, 0);

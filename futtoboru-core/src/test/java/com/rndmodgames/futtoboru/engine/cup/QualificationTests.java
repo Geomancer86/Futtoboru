@@ -16,6 +16,7 @@ import java.util.Map;
 import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * and the cup winner; the cup's runner-up when one club won both), the Cup Winners' Cup's double rule, table
  * fallbacks, the per-edge qualification day, and the shipped FA Cup records (the old exemption rule as edges).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class QualificationTests {
 
     @AfterEach

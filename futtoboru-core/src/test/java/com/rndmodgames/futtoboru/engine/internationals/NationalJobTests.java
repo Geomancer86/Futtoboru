@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * NAT-14a: the player's national post, held with or without a club: appointment (leaving the club or not), his post
  * as the side's manager state, giving it up, the menus, and the desk's view of fixtures and results.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class NationalJobTests {
 
     private static final LocalDate DAY = LocalDate.of(1966, 9, 1);

@@ -16,6 +16,7 @@ import java.util.Map;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.system.loaders.ScriptsLoader;
  * Runtime ids (P2-4, D11): data objects below IdAllocator.GAME_START, objects made during play from the game's
  * allocator, and no two objects of any kind with the same id after a new-game setup and a few weeks of play.
  */
+@Tag("slow") // D111: 41 s, over the 2 s of a per-merge test
 class RuntimeIdsTests {
 
     private static Futtoboru application;

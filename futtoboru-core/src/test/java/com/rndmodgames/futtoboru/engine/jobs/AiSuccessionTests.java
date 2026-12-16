@@ -12,6 +12,7 @@ import java.nio.file.Path;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
  * SUCC-10 (D83, D31): an AI club whose top-post man retires, dies or hands over names a successor of a weighted kind
  * through the same {@link Inheritance#apply} the player's succession takes.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class AiSuccessionTests extends JobGameTestBase {
 
     @Test

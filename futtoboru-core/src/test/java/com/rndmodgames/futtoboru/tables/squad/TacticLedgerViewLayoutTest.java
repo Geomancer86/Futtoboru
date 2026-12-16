@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -42,6 +43,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * with two systems it lists one row each with the verdict (words and stars once three are played), the detail of the
  * picked system with its splits, and the team sheet has the button that opens it.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class TacticLedgerViewLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

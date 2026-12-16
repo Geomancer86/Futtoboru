@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * player's club and by the AI clubs through the same function: accepted, refused, voted down, registered by the FA,
  * a man put paid terms to from the Shortlist's form as a semi-professional, and all of it survives a save.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class TurnProfessionalTests extends BaseTest {
 
     private static final LocalDateTime AUG = LocalDateTime.of(1888, 8, 6, 0, 0); // a Monday

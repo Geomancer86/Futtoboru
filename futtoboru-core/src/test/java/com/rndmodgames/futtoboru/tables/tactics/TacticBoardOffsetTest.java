@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Input;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
  * inspector says why in words, Shift+arrow and the reset button work, the keeper stays home; it fits 1280x720, 1920x1080 and
  * 2560x1440.
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class TacticBoardOffsetTest extends ScreenHarness {
 
     private static final float[][] SIZES_2 = { { 1280, 720, 1 }, { 1920, 1080, 1 }, { 2560, 1440, 1 } };

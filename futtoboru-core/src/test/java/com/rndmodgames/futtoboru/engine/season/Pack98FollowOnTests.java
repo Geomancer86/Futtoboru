@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * League divisions of 18 (automatic promotion and relegation replace the test matches) and the Southern League (13 + 12)
  * as editions of the season. The pack is also the 1898-99 New Game start (StartSeason1898Tests); a career rolling from 1897-98 enters it.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class Pack98FollowOnTests extends BaseTest {
 
     @AfterAll

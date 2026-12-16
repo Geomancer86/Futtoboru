@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.time.LocalTime;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
  * home goal yes and an away goal no, none before its era, the particle cap respected, a pure function of the seed
  * and the clock (placeholder numbers, D30).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PapelitosTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

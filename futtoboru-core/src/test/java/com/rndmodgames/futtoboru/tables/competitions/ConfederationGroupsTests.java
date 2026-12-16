@@ -11,6 +11,7 @@ import java.util.Map;
 import java.util.function.Function;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Country;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.engine.era.Bodies;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** W65-14: the Competitions screen's confederation groups and tier badges, from data alone. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ConfederationGroupsTests {
 
     private static Bodies.Table table;

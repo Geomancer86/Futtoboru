@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * away 59 / 17 / 24) on the real pairings with generated squads ({@link MatchEngineCalibration}). The real scores are
  * the reference only, in test code (D17).
  */
+@Tag("slow") // D111: 24 s, over the 2 s of a per-merge test
 class MatchEngineCalibrationContractTest extends BaseTest {
 
     @AfterAll

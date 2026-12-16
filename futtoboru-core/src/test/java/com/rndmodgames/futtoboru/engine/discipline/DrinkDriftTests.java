@@ -8,6 +8,7 @@ import java.time.DayOfWeek;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-DRINKDRIFT: the weekly drift is pulled back to each man's own base, so the league mean is stable over a decade. */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class DrinkDriftTests extends BaseTest {
 
     private static final int WEEKS = 520;

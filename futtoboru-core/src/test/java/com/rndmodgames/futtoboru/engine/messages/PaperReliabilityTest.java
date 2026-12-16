@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Message;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * PRESS-FIN (D46): a paper's reliability is a pure function of its papers.json fields (tone, rumour appetite, the
  * clubs it takes sides with), in a word and stars with a why; the reader's judgement narrows with the numbers kept.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PaperReliabilityTest {
 
     private static Press.Paper paper(String tone, int appetite, List<String> favours, List<String> needles) {

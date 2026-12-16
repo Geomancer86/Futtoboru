@@ -9,6 +9,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -16,6 +17,7 @@ import org.junit.jupiter.api.Test;
  * only people of the data: no season's squad, staff or free-agent list names one, so no career builds a Player of
  * them, and their pool span is the 1960s to 1980s, so no call-up scan of an 1888 world sees one.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class CappedMenEraTests {
 
     @Test

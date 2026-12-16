@@ -9,6 +9,7 @@ import java.lang.reflect.Proxy;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.engine.tactics.TacticSheetView;
  * TAC-WHY: every step says what was measured about it, with the verdict in words and stars, or that it was not yet
  * measured; the data names real steps; the modern panel shows the line and fits 960x540 and 1280x720.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class TacticWhyTest extends BaseTest {
 
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();

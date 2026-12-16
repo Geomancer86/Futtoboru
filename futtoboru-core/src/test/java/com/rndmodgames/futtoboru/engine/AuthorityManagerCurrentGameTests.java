@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * still work on the game started (or loaded) later; it used to keep the empty game from startup, so the daily
  * competition check returned at once in real play.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class AuthorityManagerCurrentGameTests extends BaseTest {
 
     @Test

@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -13,6 +14,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * DC-06w (D80: a new country is data only): a pyramid's {@code country} and {@code body} fields answer "which league
  * tops this country" and "who writes the pyramid's letters", and the Argentine split's ids come from its data row.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CountryPyramidDataTests {
 
     @Test

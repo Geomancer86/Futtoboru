@@ -11,12 +11,14 @@ import java.time.LocalTime;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-STEAM: the train plume at a ground beside a railway; ground flag, era row, pure timing, wind drift. */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class TrainSteamTest {
 
     private static final String CREWE = "alexandra-recreation-ground";

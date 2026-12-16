@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** U-11, headless (no GL): ground id resolution, paths, whole-number scale, missing-file fallback. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class GroundArtTest {
 
     private static Club clubAt(String groundId) {

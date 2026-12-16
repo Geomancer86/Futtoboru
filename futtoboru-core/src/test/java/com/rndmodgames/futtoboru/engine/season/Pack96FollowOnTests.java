@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * PACK-96 (D61 L1): the 1896-97 follow-on pack {@code season-1896-97}: the real calendar, the FA Cup format, two
  * League divisions of 16, the Southern League (12 + 13) and the test matches as editions of the season. Not a New Game start.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Pack96FollowOnTests extends BaseTest {
 
     @AfterAll

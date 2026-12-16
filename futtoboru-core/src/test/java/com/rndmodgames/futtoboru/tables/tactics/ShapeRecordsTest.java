@@ -10,6 +10,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /** GP-05a: records per shape and book accumulate, "since you changed" resets, the AI's are kept; the panel fits. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class ShapeRecordsTest extends BaseTest {
 
     private static boolean loadedVisUi;

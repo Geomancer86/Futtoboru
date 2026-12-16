@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.tables.finances.FinancesScreenTable;
  * whose rent and capacity the data calls estimates, and the Finances screen, carry the quiet "estimated" marks with
  * "Show estimate marks" on, none with it off; every mark lies inside the stage.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class EstimateMarksLayoutTest extends ScreenHarness {
 
     private static final float[][] PAGE_SIZES = { { 1280, 720, 1 }, { 2560, 1440, 2 } };

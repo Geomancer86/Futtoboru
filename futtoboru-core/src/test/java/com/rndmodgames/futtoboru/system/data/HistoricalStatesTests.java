@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Country;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.data.Country;
  * W65-02 (D73 Q1 B, Q2 A, Q3 A): the historical states of the shipped countries.json exist on their sourced dates and
  * a New Game outside them does not offer them; their successors are hidden while they stand; names by date.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class HistoricalStatesTests {
 
     private static final Map<String, Country> BY_ID = new LinkedHashMap<>();

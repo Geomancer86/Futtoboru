@@ -9,6 +9,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.generators.RatingProfile;
  * RAT-E5 (D62, docs/design/RATINGS_FROM_EVIDENCE.md 3.2 and 3.4): in a squad with evidence-scored entries (R) a man
  * without a row gets the c = 0 prior; a tier-only squad keeps the RAT-02 coin. Fixed seeds.
  */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class RatingPriorTests {
 
     private static final String SQUADS = "core/seasons/1888-89/squads.json";

@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.data.StateSpan;
  * W65-15 (WORLD_1965 Q2): a club keeps its modern country (the place) and plays for the historical state standing for
  * it on the day; {@code stateHistory} settles the two Germanies; nothing changes before 1918 or for England.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ClubStateTests {
 
     private static final Map<String, Country> BY_ID = new LinkedHashMap<>();

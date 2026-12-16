@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoard;
 import com.rndmodgames.futtoboru.ui.TokenActor;
 
 /** TB-R2: the tokens carry the club's shirt, the plate reads "E. Marsland", states and drags show, and a swap slides. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class TacticBoardTokenTest extends ScreenHarness {
 
     private static final float[] SIZE = { 1280, 720, 1 };

@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * an Alliance fixture, and the manager who does has the match put back and is fined once.
  * Hand-built world: clubs 0-3 the League, 4-7 the Alliance, 8-9 outsiders (5,000 grounds).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class AllianceMoneyTests extends BaseTest {
 
     private static final LocalDateTime MONDAY = LocalDateTime.of(1889, 9, 2, 12, 0);

@@ -9,6 +9,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * NAT-12 AI-WINDOWS (D88): inside a window an AI side arranges a friendly or a tour with a side whose window is open
  * the same day; outside any window nothing; a sourced fixture is never doubled; a day is deterministic.
  */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class AiWindowsTests extends BaseTest {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

@@ -13,6 +13,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * the ledger): high pressure passes a law early, a neutral pressure follows its anchor, the long stop, the 3-a-year
  * cap, the save, and Historical/Sandbox never meeting.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class MeetingsTests {
 
     private static final String PENALTY = "ifab-1891-penalty-kick"; // scoring, coded

@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * order at a club and in the game, the testimonial once after N seasons (the player's letter, the AI man's honour),
  * and an old save with no honours loads.
  */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class HonoursTests extends BaseTest {
 
     private SaveGame game;

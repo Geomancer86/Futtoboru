@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * a "they take it" fee band is an accepted bid, a "refusal" one a refused bid; a "sure" terms band is an accepted
  * offer for every man and seed, a "refusal" one never is.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FairOfferTests extends BaseTest {
 
     private static final LocalDate OCT_1965 = LocalDate.of(1965, 10, 1);

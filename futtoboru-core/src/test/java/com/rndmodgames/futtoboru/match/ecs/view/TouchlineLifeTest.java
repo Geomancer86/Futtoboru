@@ -10,11 +10,13 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** E-09: season-gated touchline figures, closed form from (seed, view seconds), capped by the quality knobs. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TouchlineLifeTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

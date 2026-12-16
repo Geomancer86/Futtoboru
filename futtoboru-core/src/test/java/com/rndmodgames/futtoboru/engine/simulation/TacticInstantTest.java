@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.function.Consumer;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
  * bit for bit as before TAC-02 (a hash pinned on the pre-TAC-02 code); a chosen step shows its stated effect over many
  * paired matches (same seeds, so the only difference is the tactic).
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class TacticInstantTest {
 
     /** The pre-TAC-02 instant engine's results over {@link #pinned}'s matches (pinned on origin/develop 31c513f01;

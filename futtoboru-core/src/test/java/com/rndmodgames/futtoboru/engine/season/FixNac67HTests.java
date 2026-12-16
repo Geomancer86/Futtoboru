@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * round robin ending 14 July (competition {@code stages} data, RSSSF arg2-67/arg2-68), so the Reclasificatorio's
  * entrants (the first two of each 1967 zone) are known in time for its sourced 13 August opening.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FixNac67HTests extends BaseTest {
 
     private static final String B = "argentine-primera-b";
