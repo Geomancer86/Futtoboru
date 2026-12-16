@@ -150,6 +150,19 @@ class IntervalWordsTests {
         assertEquals("orders_answer_standing_none", CaptainOrders.standingAnswerKey(null));
     }
 
+    /** SHEET-WORD (D31): until the secretary sets the way of playing, his captain reads the score as every other does. */
+    @Test
+    void anUntouchedClubsCaptainReadsTheScoreUntilTheSecretarySetsTheSide() {
+        MatchFixture f = fixture("untouched", null);
+        HalfTime behind = new HalfTime(f, 0, 1, List.of(), List.of(), List.of(), List.of(), 1, 1);
+        assertNull(IntervalWords.wordFor(behind, true, 1L, null), "a sheet of his own: nothing said");
+        f.homeSheet().markSelectorTactic();
+        assertEquals(IntervalWord.ATTACK, IntervalWords.wordFor(behind, true, 1L, null));
+        assertEquals(IntervalWord.SILENT, IntervalWords.wordFor(behind, true, 1L, IntervalWord.SILENT), "his word wins");
+        f.homeSheet().setStandingOrder(StandingOrder.AHEAD_TIGHT);
+        assertNull(IntervalWords.wordFor(behind, true, 1L, null), "a standing order is his word: it does not fit");
+    }
+
     @Test
     void theAiChoiceIsDeterministicFromTheHalfTimeState() {
         assertEquals(IntervalWord.ATTACK, IntervalWords.aiWord(0, 1));
