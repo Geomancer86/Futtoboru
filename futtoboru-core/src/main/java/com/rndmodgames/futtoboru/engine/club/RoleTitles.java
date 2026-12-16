@@ -36,7 +36,7 @@ public final class RoleTitles {
     }
 
     /** the last parsed ladder and the data it came from (the ladder changes only with the loaded packs) */
-    private static GameData cachedData;
+    private static Object cachedData; // GameData.keyOf: never the data itself
     private static Ladder cachedLadder;
 
     private RoleTitles() {
@@ -126,9 +126,9 @@ public final class RoleTitles {
         if (data == null) {
             return Ladder.parse(Collections.emptyList());
         }
-        if (data != cachedData) {
+        if (GameData.keyOf(data) != cachedData) {
             cachedLadder = Ladder.of(data);
-            cachedData = data;
+            cachedData = GameData.keyOf(data);
         }
         return cachedLadder;
     }

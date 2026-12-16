@@ -91,7 +91,7 @@ public final class Bodies {
         }
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Table cached = new Table(Map.of());
 
     private Bodies() {
@@ -113,7 +113,7 @@ public final class Bodies {
         if (data == null) {
             return new Table(Map.of());
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, List<Spell>> countries = new LinkedHashMap<>();
             for (DataRecord r : data.records("country", null)) {
                 JsonValue spells = r.raw("memberships");
@@ -127,7 +127,7 @@ public final class Bodies {
                 countries.put(r.id(), Collections.unmodifiableList(list));
             }
             cached = new Table(countries);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

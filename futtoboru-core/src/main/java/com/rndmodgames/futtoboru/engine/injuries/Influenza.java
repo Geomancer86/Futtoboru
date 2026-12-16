@@ -90,7 +90,7 @@ public final class Influenza {
         }
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static List<Wave> cached = List.of();
 
     private Influenza() {
@@ -102,9 +102,9 @@ public final class Influenza {
         if (data == null) {
             return List.of();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = from(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

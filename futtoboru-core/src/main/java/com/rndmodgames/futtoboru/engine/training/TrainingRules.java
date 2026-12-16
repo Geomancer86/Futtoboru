@@ -62,7 +62,7 @@ public final class TrainingRules {
 
     public static final TrainingRules DEFAULTS = defaults();
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static TrainingRules cached;
 
     private final Map<String, Activity> activities;
@@ -141,9 +141,9 @@ public final class TrainingRules {
         if (data == null) {
             return DEFAULTS;
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = from(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

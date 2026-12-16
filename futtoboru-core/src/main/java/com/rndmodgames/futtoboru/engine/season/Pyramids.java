@@ -27,7 +27,7 @@ public final class Pyramids {
             String nationalCup, boolean regional, Integer belowLevel) {
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Pyramid> cache = Collections.emptyMap();
 
     private Pyramids() {
@@ -41,9 +41,9 @@ public final class Pyramids {
     }
 
     private static synchronized Map<String, Pyramid> of(GameData data) {
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cache = read(data.all(GameData.PYRAMID), RegionalLeagues.bodies(data)); // ARG67-04
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cache;
     }

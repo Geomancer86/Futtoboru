@@ -70,13 +70,13 @@ public final class CallUps {
     public record Pick(Player player, Club club, Fixture fixture, String country) {
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static List<Fixture> cached = List.of();
 
     private CallUps() {
     }
 
-    private static GameData nationalFor;
+    private static Object nationalFor; // GameData.keyOf: never the data itself
     private static NationalData national;
 
     /** NAT-03: the selection rows of the loaded game data (null when nothing is loaded). */
@@ -85,9 +85,9 @@ public final class CallUps {
         if (data == null) {
             return null;
         }
-        if (data != nationalFor) {
+        if (GameData.keyOf(data) != nationalFor) {
             national = NationalData.of(data);
-            nationalFor = data;
+            nationalFor = GameData.keyOf(data);
         }
         return national;
     }
@@ -103,9 +103,9 @@ public final class CallUps {
         if (data == null) {
             return List.of();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = from(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

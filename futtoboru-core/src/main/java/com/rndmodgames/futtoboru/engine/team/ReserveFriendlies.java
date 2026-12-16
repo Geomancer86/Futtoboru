@@ -85,7 +85,7 @@ public final class ReserveFriendlies {
         }
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Double> cached = DEFAULTS;
 
     private ReserveFriendlies() {
@@ -97,7 +97,7 @@ public final class ReserveFriendlies {
         if (data == null) {
             return DEFAULTS.get(key);
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, Double> m = new HashMap<>(DEFAULTS);
             for (DataRecord r : data.records("travel_tuning", null)) {
                 if (GROUP.equals(r.str("group", null)) && r.decimal("value") != null && r.str("key", null) != null) {
@@ -105,7 +105,7 @@ public final class ReserveFriendlies {
                 }
             }
             cached = m;
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached.get(key);
     }

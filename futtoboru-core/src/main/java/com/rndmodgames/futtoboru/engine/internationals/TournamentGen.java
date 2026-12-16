@@ -54,7 +54,7 @@ public final class TournamentGen {
     /** The draw of a data-only view (no career): the world seed 0. */
     static final long NO_CAREER = 0L;
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Generated> cached = Map.of();
 
     private TournamentGen() {
@@ -86,9 +86,9 @@ public final class TournamentGen {
         if (data == null) {
             return Map.of();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = build(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

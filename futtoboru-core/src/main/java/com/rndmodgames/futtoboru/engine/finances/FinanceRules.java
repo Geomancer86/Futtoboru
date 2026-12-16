@@ -60,7 +60,7 @@ public final class FinanceRules {
     /** ECO-08: the base of every figure with no {@code baseYear}/{@code currency} (the 1888 running costs). */
     public static final Base DEFAULT_BASE = new Base(1888, Amount.GBP);
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, BigDecimal> cached;
     private static Map<String, Base> cachedBases = Map.of();
 
@@ -111,7 +111,7 @@ public final class FinanceRules {
         if (data == null) {
             return Collections.unmodifiableMap(defaults());
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, BigDecimal> m = defaults();
             Map<String, Base> bases = new LinkedHashMap<>();
             for (DataRecord r : data.all(GameData.FINANCE_RULE)) {
@@ -128,7 +128,7 @@ public final class FinanceRules {
             }
             cached = Collections.unmodifiableMap(m);
             cachedBases = Collections.unmodifiableMap(bases);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

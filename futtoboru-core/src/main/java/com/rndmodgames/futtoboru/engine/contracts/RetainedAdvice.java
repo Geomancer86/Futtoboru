@@ -133,7 +133,7 @@ public final class RetainedAdvice {
             boolean summerPay, boolean overMeans, int fanTier, boolean seenByCrowd, boolean squadShort) {
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Double> cached;
 
     private RetainedAdvice() {
@@ -192,7 +192,7 @@ public final class RetainedAdvice {
         if (data == null) {
             return defaults();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, Double> m = defaults();
             for (DataRecord r : data.all(GameData.ADVICE_RULE)) {
                 if (r.has("value") && r.decimal("value") != null) {
@@ -200,7 +200,7 @@ public final class RetainedAdvice {
                 }
             }
             cached = m;
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

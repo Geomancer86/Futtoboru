@@ -41,7 +41,7 @@ public final class GoldPremium {
     public record Change(String country, LocalDate day, BigDecimal premium) {
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, List<Change>> cached = Map.of();
 
     private GoldPremium() {
@@ -58,7 +58,7 @@ public final class GoldPremium {
         if (data == null) {
             return Map.of();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             FxRates.Table fx = FxRates.table(data);
             Map<String, List<FxRates.Rate>> premiums = fx.market(FxRates.GOLD_PREMIUM);
             Map<String, List<Change>> byCountry = new HashMap<>();
@@ -88,7 +88,7 @@ public final class GoldPremium {
                 sorted.put(k, Collections.unmodifiableList(v));
             });
             cached = Collections.unmodifiableMap(sorted);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

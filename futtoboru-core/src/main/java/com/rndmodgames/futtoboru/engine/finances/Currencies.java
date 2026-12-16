@@ -206,7 +206,7 @@ public final class Currencies {
         }
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Table cached = new Table(Map.of(), Map.of());
 
     private Currencies() {
@@ -223,7 +223,7 @@ public final class Currencies {
         if (data == null) {
             return new Table(Map.of(), Map.of());
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, Money> moneys = new LinkedHashMap<>();
             for (DataRecord r : data.records("currency", null)) {
                 List<Redenomination> list = new ArrayList<>();
@@ -253,7 +253,7 @@ public final class Currencies {
                 countries.put(r.id(), Collections.unmodifiableList(list));
             }
             cached = new Table(moneys, countries);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

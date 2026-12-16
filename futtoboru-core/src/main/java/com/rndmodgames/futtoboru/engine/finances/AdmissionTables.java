@@ -84,7 +84,7 @@ public final class AdmissionTables {
         return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, List<Price>> prices = Map.of();
     private static Map<String, List<Price>> scopedPrices = Map.of();
     private static Map<String, List<Share>> shares = Map.of();
@@ -98,7 +98,7 @@ public final class AdmissionTables {
     }
 
     private static synchronized void load(GameData data) {
-        if (data == cachedFor) {
+        if (GameData.keyOf(data) == cachedFor) {
             return;
         }
         Map<String, List<Price>> p = new LinkedHashMap<>();
@@ -145,7 +145,7 @@ public final class AdmissionTables {
         prices = p;
         scopedPrices = sp;
         shares = s;
-        cachedFor = data;
+        cachedFor = GameData.keyOf(data);
     }
 
     private static BigDecimal share(DataRecord r, String field) {

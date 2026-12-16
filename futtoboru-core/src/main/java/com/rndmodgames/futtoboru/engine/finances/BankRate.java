@@ -249,7 +249,7 @@ public final class BankRate {
             "argentina 1970-01-01 18 ar-inflation",
     };
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, List<Change>> cached;
 
     private BankRate() {
@@ -342,7 +342,7 @@ public final class BankRate {
 
     /** Every series of {@code data} by country key (the code defaults without rows); cached for the last data seen */
     private static Map<String, List<Change>> load(GameData data) {
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, List<Change>> byCountry = new HashMap<>();
             for (DataRecord r : data.records("bank_rate", null)) {
                 String day = r.str("date");
@@ -368,7 +368,7 @@ public final class BankRate {
                 frozen.put(e.getKey(), Collections.unmodifiableList(s));
             }
             cached = frozen;
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

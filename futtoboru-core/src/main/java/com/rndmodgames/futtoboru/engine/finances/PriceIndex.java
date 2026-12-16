@@ -167,7 +167,7 @@ public final class PriceIndex {
 
     private static final String CORE_FILE = "/gamedata/core/price_index.json";
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Table cached;
     private static Table shipped;
 
@@ -194,7 +194,7 @@ public final class PriceIndex {
         if (data == null) {
             return shipped();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, List<Point>> by = new LinkedHashMap<>();
             for (DataRecord r : data.records("price_index", null)) {
                 String country = r.str("country", null);
@@ -208,7 +208,7 @@ public final class PriceIndex {
                         LocalDate.parse(day), index.doubleValue(), r.str("confidence", null)));
             }
             cached = new Table(sorted(by), Currencies.table(data), FxRates.table(data));
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

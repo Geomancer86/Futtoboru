@@ -61,7 +61,7 @@ public final class Spirits {
     /** MOR-03: the eleven's mean spirits at or above which "the men were in good heart" is a why of the match. */
     public static final String WHY_HIGH = "why-high";
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Double> cached;
 
     private Spirits() {
@@ -98,7 +98,7 @@ public final class Spirits {
         if (data == null) {
             return defaults();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, Double> m = defaults();
             for (DataRecord r : data.all(GameData.SPIRITS_RULE)) {
                 BigDecimal v = r.has("value") ? r.decimal("value") : null;
@@ -107,7 +107,7 @@ public final class Spirits {
                 }
             }
             cached = m;
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

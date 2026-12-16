@@ -28,7 +28,7 @@ public final class FanRules {
 
     public static final FanRules DEFAULTS = new FanRules(defaults());
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static FanRules cached;
 
     private final Map<String, Double> values;
@@ -58,9 +58,9 @@ public final class FanRules {
         if (data == null) {
             return DEFAULTS;
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = from(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

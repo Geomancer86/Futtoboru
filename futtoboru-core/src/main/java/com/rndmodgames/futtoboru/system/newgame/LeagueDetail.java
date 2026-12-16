@@ -68,7 +68,7 @@ public final class LeagueDetail {
     }
 
     /** the presets of the last GameData asked about (read once per data) */
-    private static GameData cachedData;
+    private static Object cachedData; // GameData.keyOf: never the data itself
     private static DetailPresets cachedPresets;
 
     private LeagueDetail() {
@@ -341,9 +341,9 @@ public final class LeagueDetail {
         if (data == null) {
             return null;
         }
-        if (data != cachedData) {
+        if (GameData.keyOf(data) != cachedData) {
             cachedPresets = DetailPresets.from(data);
-            cachedData = data;
+            cachedData = GameData.keyOf(data);
         }
         return cachedPresets;
     }
