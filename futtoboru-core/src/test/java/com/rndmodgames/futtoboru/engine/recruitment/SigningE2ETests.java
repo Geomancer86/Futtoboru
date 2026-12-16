@@ -134,7 +134,11 @@ class SigningE2ETests extends BaseTest {
             men.sort((a, b) -> Long.compare(a.getId(), b.getId()));
             for (Player p : men) {
                 if (p.getPerson() == null || !TransferGates.allowed(p, seller, buyer, day)
-                        || (seller.getPlayers().size() < 20 && men.indexOf(p) < 14)) { // his club's regulars it keeps
+                        || (seller.getPlayers().size() < 20 && men.indexOf(p) < 14) // his club's regulars it keeps
+                        || !Poaching.canLose(seller, p)
+                        // the FA Council refuses one such registration in five (CouncilRefundTests): not this man's
+                        || !Registrations.councilConsents(Futtoboru.randomOf(app), p.getId(), buyer.getId(),
+                                CandidatePools.poolSeason(game, day))) {
                     continue;
                 }
                 // a man the buyer's committee could pay (its means): a small club cannot meet a big club's wage
