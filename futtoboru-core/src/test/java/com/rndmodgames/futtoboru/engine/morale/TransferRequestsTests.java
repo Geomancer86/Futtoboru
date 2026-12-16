@@ -46,7 +46,7 @@ class TransferRequestsTests extends BaseTest {
     @Test
     void aDiscontentedManAsksAndAContentOneDoesNot() {
         // FIX-REQUESTS-FLOOD: low spirits alone are no cause: a wage far short of his worth is his reason
-        preston.getContractForPlayer(man.getId()).setWeeklyWage(java.math.BigDecimal.ZERO);
+        preston.getContractForPlayer(man.getId()).setWeeklyWage(com.rndmodgames.futtoboru.data.ContractBand.ofShillings(1)); // paid, but far under any 1888 ask
         assertNull(TransferRequests.discontent(game, preston, man, MONDAY), "content at the level");
         man.setSpirits(10.0);
         assertNotNull(TransferRequests.discontent(game, preston, man, MONDAY));
