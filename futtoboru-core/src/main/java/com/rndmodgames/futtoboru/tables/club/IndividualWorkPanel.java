@@ -141,7 +141,7 @@ public final class IndividualWorkPanel {
             stop.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    IndividualTraining.stop(club, p);
+                    IndividualTraining.stopByPlayer(club, p);
                     refused[0] = null;
                     refresh.run();
                 }
@@ -174,7 +174,7 @@ public final class IndividualWorkPanel {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 LocalDateTime today = game.getGameDate();
-                IndividualTraining.Outcome o = IndividualTraining.set(club, p,
+                IndividualTraining.Outcome o = IndividualTraining.setByPlayer(club, p,
                         kinds.get(Math.max(0, kind.getSelectedIndex())).id(),
                         IndividualTraining.LENGTHS[Math.max(0, length.getSelectedIndex())], today);
                 refused[0] = refusal(o);

@@ -198,8 +198,27 @@ public final class NationalData {
     private NationalData() {
     }
 
-    /** @return the national-side data of every loaded pack (a later pack's record with the same id is a second row) */
+    /** The last data read and what it gave; {@link GameData#keyOf}: never the data itself. */
+    private record Read(Object key, NationalData national) {
+    }
+
+    private static volatile Read last;
+
+    /**
+     * @return the national-side data of every loaded pack (a later pack's record with the same id is a second row),
+     *         read once per loaded data: the tournaments ask for it several times a day, and each time read every record
+     */
     public static NationalData of(GameData data) {
+        Read r = last;
+        Object key = GameData.keyOf(data);
+        if (r == null || key == null || r.key() != key) {
+            r = new Read(key, read(data));
+            last = r;
+        }
+        return r.national();
+    }
+
+    private static NationalData read(GameData data) {
         NationalData out = new NationalData();
         for (DataRecord r : data.records("international_competition", null)) {
             out.competitions.put(r.str("id"), new Competition(r.str("id"), r.str("name", r.str("id")), r.str("kind", ""),
