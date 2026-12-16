@@ -267,6 +267,24 @@ public final class Poaching {
     }
 
     /**
+     * FIX-COUNCIL-REFUND (D31): true when a club that agreed to let {@code p} go can still keep its word on the day he
+     * is registered: {@link #canLose}, or a side of the era's usual shape without him. Wrexham (1965, twenty men) agreed
+     * a fee, picked another shape for Saturday, and the Council then refused the move because that shape was a man short.
+     */
+    static boolean canStillLose(SaveGame game, Club own, Player p) {
+        if (canLose(own, p)) {
+            return true;
+        }
+        if (own.getPlayers().size() <= MidSeasonRelease.MIN_MEN) {
+            return false;
+        }
+        List<Player> rest = new ArrayList<>(own.getPlayers());
+        ContractManager.removeSame(rest, p);
+        return com.rndmodgames.futtoboru.engine.team.ClubShape.canField(
+                com.rndmodgames.futtoboru.engine.team.ClubShape.eraShape(game, own), rest);
+    }
+
+    /**
      * RULE-FEE: the fee a rival offers for a man it offers {@code weeklyPence}: null before retain and transfer (no
      * fee, and no draw), -1 when it cannot pay one.
      */
