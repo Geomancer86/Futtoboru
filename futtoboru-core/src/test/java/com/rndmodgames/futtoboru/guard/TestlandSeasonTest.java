@@ -17,6 +17,7 @@ import java.util.List;
 import java.util.Set;
 import java.util.TreeSet;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -49,6 +50,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * fails when a gap appears that is not listed (a regression) and when a listed gap is gone (shrink the list): the
  * allowlist can only get shorter.
  */
+@Tag("slow") // D81: nightly only
 class TestlandSeasonTest {
 
     private static final long SEED = 1900L;

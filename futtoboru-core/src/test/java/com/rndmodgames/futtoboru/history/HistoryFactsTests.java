@@ -14,7 +14,7 @@ import com.rndmodgames.futtoboru.system.data.HistoryName;
 /** G-10: the headless lookups behind the History panel and the fan-love badge. */
 class HistoryFactsTests {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     @Test
     void clubHistoryHasTextNicknamesAndRivals() {

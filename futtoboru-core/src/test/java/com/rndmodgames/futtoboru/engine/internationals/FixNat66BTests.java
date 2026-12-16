@@ -17,7 +17,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 /** FIX-NAT66B: knock-out wording, round-robin champions, one fixture set for the Home Championship, the gate share. */
 class FixNat66BTests extends BaseTest {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
     private static final String HC = "british-home-championship";
 
     private static TournamentState.Match aet(boolean lots, boolean replay) {

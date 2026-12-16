@@ -11,7 +11,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 /** ARGD-05: a derby carries the rivalry's own name from the club data; a pair the data does not name has none. */
 class RivalryNameTests {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     @Test
     void aSourcedRivalryIsNamedEitherWayRound() {

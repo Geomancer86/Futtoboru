@@ -11,7 +11,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 /** ARGD-04: the sourced Argentine clasicos are in the club data both ways round, so the derby rules (gate, press, G-10) see them. */
 class ArgentineRivalsDataTests {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     private static final String[][] PAIRS = {
             {"boca-juniors", "river-plate-buenos-aires"},

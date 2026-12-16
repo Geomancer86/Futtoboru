@@ -94,7 +94,8 @@ class StartSeason1965BuildTests extends BaseTest {
 
     /** START65-09: what one club starts with, compared with its squad record */
     record Setup(String rung, String title, String shown, boolean topPostIsPacks, boolean chairmanIsPacks,
-            int men, int engaged, boolean balanceIsPacks, boolean billIsPacks, boolean trainer, boolean packManager) {
+            int men, int engaged, boolean balanceIsPacks, boolean billIsPacks, boolean trainer, boolean packManager,
+            boolean secretaryRun) {
 
         /** the setup with the man in the top post left out (the player's own club keeps him) */
         List<Object> shape() {
@@ -198,14 +199,17 @@ class StartSeason1965BuildTests extends BaseTest {
         // the bill: the squad's yearly wageBill over 52 weeks, to a pound (whole shillings a man); none named: any bill
         java.math.BigDecimal bill = ContractTerms.wageBill(c, false);
         boolean billIsPacks = sq.decimal("wageBill") == null ? bill.signum() >= 0
-                : Math.abs(bill.doubleValue() - sq.decimal("wageBill").doubleValue() / 52) <= 1.0;
+                : Math.abs(bill.doubleValue() - sq.decimal("wageBill").doubleValue() / 52) <= 1.0
+                // FIX-ENG65MEANS (22cfe94d9): a club whose sourced home crowd prices its means below the bill opens cut to them
+                || c.getLeagueCrowdAverage() != null && bill.signum() > 0
+                        && bill.doubleValue() < sq.decimal("wageBill").doubleValue() / 52;
         return new Setup(c.getRung(), top == null ? null : top.getContractTitle(), RoleTitles.shown(game, c),
                 top != null && packManager != null && top == packManager,
                 // the squad's president when it names one (every League squad), else the committee's own
                 chairman != null && (packPresident == null || packPresident.getName().equals(chairman.getName())
                         && packPresident.getLastname().equals(chairman.getLastname())),
                 c.getPlayers().size(), engaged, balance, billIsPacks, StaffRoles.trainerOf(game, c) != null,
-                packManager != null);
+                packManager != null, "secretary".equals(sq.str("managerPost", null)));
     }
 
     @AfterAll
@@ -268,14 +272,18 @@ class StartSeason1965BuildTests extends BaseTest {
         assertEquals(297, packSquads, "the pack's squads: 129 League clubs, 40 cup entrants and 128 generated non-League qualifiers (FA-QUAL65)");
         assertEquals(packSquads, setups.size(), "every squad's club is in the game");
         setups.forEach((club, s) -> {
-            assertEquals("manager", s.rung(), club + ": a 1965 English or Scottish club's rung");
-            assertEquals("manager", s.title(), club + ": the top post is titled Manager");
-            assertEquals("Manager", s.shown(), club);
+            // CLUB-NOMGR (6aba26319): the data flag says which club a secretary still ran (Queen's Park, East Stirlingshire)
+            String post = s.secretaryRun() ? "secretary" : "manager";
+            assertEquals(post, s.rung(), club + ": a 1965 English or Scottish club's rung");
+            assertEquals(post, s.title(), club + ": the top post's title");
+            assertEquals(s.secretaryRun() ? "Secretary" : "Manager", s.shown(), club);
             if (s.packManager() && !club.equals(playerClub)) {
                 assertTrue(s.topPostIsPacks(), club + ": the squad's manager holds the post");
             }
         });
-        assertTrue(setups.values().stream().filter(Setup::packManager).count() >= 129, "every League squad names one");
+        assertTrue(setups.values().stream().filter(s -> s.packManager() || s.secretaryRun()).count() >= 129,
+                "every League squad names one, or says a secretary runs it");
+        assertTrue(setups.values().stream().filter(Setup::secretaryRun).count() < 5, "secretary-run clubs are the exception");
     }
 
     @Test

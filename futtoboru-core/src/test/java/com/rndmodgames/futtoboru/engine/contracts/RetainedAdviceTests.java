@@ -124,17 +124,22 @@ class RetainedAdviceTests extends BaseTest {
 
     // --------------------------------------------------------------------------------- the committee's promise
 
+    /**
+     * Reading the advice first moves no retain, offer or summer pay of 1 May (the view draws from its own stream). It was
+     * a hash of every offer, re-pinned by hand after each change to the club economy; this is what it stood for.
+     */
     @Test
     void theSplitChangesNoOutcome() {
         marksAndARichClub();
-        String digest = decide(ai) + "|" + decide(mine) + "|" + decide(world.club(2));
-        // pinned on the pre-split committeeDecides (develop f57b56b8): same retains, offers and summer pay.
-        // Re-pinned after FUT-03 IQ-ATTR-2 (merge 612daa703): ContractTerms.ability / ClubJudges.idsFor now count
-        // footballIq for halves and forwards, an intended change in offers (passes at 2ca256411, the merge's parent).
-        // Re-pinned 2026-12-14 (FIX-RED-1214): ECO-* money and the AI-trainer review changed the retain/offer figures again, no logic change here.
-        // Re-pinned 2026-12-03: a later AI-economy change (committee wage planning, FIX-AIDEBT2/FIX-AIDEBT3/FIX-AIMONEY)
-        // shifted the retain/offer figures; deterministic, independent of TR-6a/VH-3a, no logic change in RetainedAdvice.
-        assertEquals(-1675961643, digest.hashCode(), digest); // re-pinned ARG68-09: asks stop at a small club's means
+        String unread = decide(ai) + "|" + decide(mine) + "|" + decide(world.club(2));
+        setUp();
+        marksAndARichClub();
+        for (Club club : new Club[] { ai, mine, world.club(2) }) {
+            assertFalse(advice(club).isEmpty());
+            advice(club);
+        }
+        assertEquals(unread, decide(ai) + "|" + decide(mine) + "|" + decide(world.club(2)));
+        assertTrue(unread.contains("RETAINED/") && unread.contains("NOT_RETAINED/null/null"), unread);
     }
 
     @Test
@@ -187,9 +192,10 @@ class RetainedAdviceTests extends BaseTest {
         assertEquals(RetainedAdvice.Verdict.KEEP_IF_CHEAP, kept.committee().verdict());
         assertTrue(kept.committee().reasons().contains(RetainedAdvice.Reason.OVER_MEANS));
         assertEquals(RetainedAdvice.Reason.OVER_MEANS, kept.committee().reasons().get(0), "money speaks first");
-        // the rich club's committee keeps its best man outright
+        // the rich club's committee keeps its best man outright (its bill, 38 pounds a week, sits within its means: 40000
+        // places carry 34 since ARG68-09 reads the asks against them)
         squad(world.club(2), 24);
-        world.club(2).getStadium().setCapacity(40000);
+        world.club(2).getStadium().setCapacity(80000);
         RetainedAdvice.Advice best = advice(world.club(2)).get(0);
         assertEquals(RetainedAdvice.Verdict.KEEP, best.committee().verdict());
         assertFalse(best.committee().reasons().contains(RetainedAdvice.Reason.OVER_MEANS));

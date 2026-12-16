@@ -78,20 +78,21 @@ class FemaleNamePoolTests {
         assertEquals("placeholder", first.getString("confidence"));
     }
 
+    /** The men's draws with other women's rows in the pool are the same, whoever joins or leaves the lists. */
     @Test
-    void menDrawsAreUnchanged() {
-        NamePool eng = POOLS.get("england");
-        NamePool sco = POOLS.get("scotland");
-        NamePool arg = POOLS.get("argentina");
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i < 5; i++) {
-            sb.append(String.join(" ", eng.draw(1860, RandomSource.seeded(i)))).append('|')
-              .append(String.join(" ", sco.draw(1865, RandomSource.seeded(i)))).append('|')
-              .append(String.join(" ", arg.draw(1941, RandomSource.seeded(i)))).append(';');
+    void menDrawsDoNotReadTheWomensRows() {
+        for (String country : new String[] { "england", "scotland", "argentina" }) {
+            NamePool other = NamePool.of(RECORDS.get(country));
+            for (int decade = 1840; decade <= 1970; decade += 10) {
+                other.addFemaleDecade(decade, Map.of("Nobody", 1));
+            }
+            assertEquals("Nobody", other.drawFemale(1941, RandomSource.seeded(1))[0], "the rows were changed");
+            for (int year : new int[] { 1860, 1865, 1941 }) {
+                for (int i = 0; i < 50; i++) {
+                    assertEquals(String.join(" ", POOLS.get(country).draw(year, RandomSource.seeded(i))),
+                            String.join(" ", other.draw(year, RandomSource.seeded(i))), country + " " + year + " " + i);
+                }
+            }
         }
-        assertEquals(PINNED, sb.toString().hashCode());
     }
-
-    /** String.hashCode of five seeded draws per country, taken before SUCC-12 touched the pools. */
-    private static final int PINNED = 1065941397;
 }

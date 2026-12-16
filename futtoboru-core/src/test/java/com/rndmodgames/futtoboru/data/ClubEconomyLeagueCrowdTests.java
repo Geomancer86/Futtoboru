@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
-/** CAL-GATE65b: the League crowd curve on members' money; a row without one (the 1888 era) keeps the ground's share. */
+/** CAL-GATE65b: the League crowd curve on members' money; a club with neither curve nor crowd keeps the ground's share. */
 class ClubEconomyLeagueCrowdTests extends com.rndmodgames.futtoboru.BaseTest {
 
     @Test
@@ -29,9 +29,13 @@ class ClubEconomyLeagueCrowdTests extends com.rndmodgames.futtoboru.BaseTest {
     }
 
     @Test
-    void the1888EraHasNoCurve() {
+    void the1888LeagueClubDrawsItsOwnCrowdAndNoCurveWithoutMembersMoney() {
         ClubEconomy old = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(1888, false), "league");
-        assertEquals(0, old.leagueCrowd(BigDecimal.valueOf(50000), 1), "1888: the ground's share stands");
+        // CAL-GATE88: the row switches on the own-crowd rule; no 1888 club has members' money, so the curve adds nothing
+        Club c = new Club();
+        assertEquals(0, old.leagueCrowdOf(c, 1), 1e-9, "no crowd of its own: the ground's share stands");
+        c.setLeagueCrowdAverage(4000);
+        assertEquals(4000, old.leagueCrowdOf(c, 1), 1e-9, "a founder draws its own following");
     }
 
     @Test

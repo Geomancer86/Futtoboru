@@ -83,7 +83,8 @@ class PromotedBodiesTests {
             assertTrue(dataIds.add(x.getDataId()), x.getDataId());
             assertNotNull(x.getSourceUrl(), x.getDataId());
         }
-        assertEquals(39, ids.size()); // ARG-PLAY-3: + AAFL 1893 and the 1891 Argentine league; W65-03: + 6 confederations
+        // 54 in core (D88 national sides and the Argentine bodies 1912-34 among them) + 9 Argentine regional leagues in season-1965 (ARG67-07)
+        assertEquals(63, ids.size());
     }
 
     @Test

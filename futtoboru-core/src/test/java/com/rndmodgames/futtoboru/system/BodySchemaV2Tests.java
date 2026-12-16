@@ -90,8 +90,8 @@ class BodySchemaV2Tests {
             assertNotNull(d.body(id), id);
             assertNotNull(d.body(id).authority(), id + " links its authority");
         }
-        // only the three that own V events sit; the new four have no yearly meeting yet
-        assertEquals(List.of("ifab", "fa", "football-league"), d.meetingBodies().stream().map(Body::id).toList());
+        // the three that own V events sit, and the Argentine league on 15 April (ARG67-HB); the other four have no yearly meeting yet
+        assertEquals(List.of("ifab", "fa", "football-league", "aafl"), d.meetingBodies().stream().map(Body::id).toList());
 
         Body ifab = d.body("ifab");
         assertEquals(List.of(), ifab.powersOn(LocalDate.of(1885, 1, 1)));

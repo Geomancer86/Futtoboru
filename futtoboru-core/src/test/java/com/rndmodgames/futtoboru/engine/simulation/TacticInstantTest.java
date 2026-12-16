@@ -26,8 +26,9 @@ import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 class TacticInstantTest {
 
     /** The pre-TAC-02 instant engine's results over {@link #pinned}'s matches (pinned on origin/develop 31c513f01;
-     * re-pinned after b3/VH-4b, which deliberately moves form on the instant result: drink and illness dips). */
-    static final long PINNED = 5853981247844969932L;
+     * re-pinned after b3/VH-4b, which deliberately moves form on the instant result: drink and illness dips;
+     * and after NAT66C-05, a goalkeeper almost never scores: KEEPER_SCORING at 1 gives the old 5853981247844969932). */
+    static final long PINNED = -5446695911296739714L;
 
     private static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 9, 8, 15, 30);
 

@@ -706,6 +706,15 @@
       "source": "placeholder (D30)",
       "note": "FIX-RED486: size and slope not found; plausible size, flat (placeholder, D30)"
     },
+    "wembley": {
+      "lengthYd": 115,
+      "widthYd": 75,
+      "surface": "lawn",
+      "sourced": [],
+      "placeholder": true,
+      "source": "placeholder (D30)",
+      "note": "FIX-FAST-591B: size not sourced; plausible size, flat (placeholder, D30)"
+    },
     "thistle-park-paisley": {
       "lengthYd": 108,
       "widthYd": 70,

@@ -63,7 +63,7 @@ class UnrestRequestsTests extends BaseTest {
     @Test
     void aManLowForFourWeeksWritesWithAReasonAndTheLetterNeedsAReply() {
         // FIX-REQUESTS-FLOOD: low spirits alone are no cause: a wage far short of his worth is his reason
-        preston.getContractForPlayer(man.getId()).setWeeklyWage(java.math.BigDecimal.ONE);
+        preston.getContractForPlayer(man.getId()).setWeeklyWage(com.rndmodgames.futtoboru.data.ContractBand.ofShillings(1)); // paid, but far under any 1888 ask
         man.setSpirits(5.0);
         UnrestRequest made = null;
         for (int week = 0; week < 20 && made == null; week++) {
@@ -104,7 +104,7 @@ class UnrestRequestsTests extends BaseTest {
         game.getPromises().add(w);
         assertEquals(UnrestRequests.BROKEN_PROMISE, UnrestRequests.reasonOf(game, preston, man, MONDAY));
         // a wage far short of what he asked outweighs it
-        preston.getContractForPlayer(man.getId()).setWeeklyWage(java.math.BigDecimal.ONE);
+        preston.getContractForPlayer(man.getId()).setWeeklyWage(com.rndmodgames.futtoboru.data.ContractBand.ofShillings(1)); // paid, but far under any 1888 ask
         assertEquals(UnrestRequests.WAGE, UnrestRequests.reasonOf(game, preston, man, MONDAY));
     }
 

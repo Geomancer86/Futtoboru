@@ -112,6 +112,7 @@ class RetainedListScreenLayoutTest extends BaseTest {
         world = new EngineTestWorld(application, 4);
         mine = world.club(0);
         FollowAdviceTests.squad(world, mine, 24);
+        mine.getStadium().setCapacity(80000); // ARG68-09: a ground that carries their pay, or every ask stops at 5 shillings
         Person owner = new Person();
         owner.setId(world.game.getIdAllocator().nextId());
         owner.setCurrentClubId(mine.getId());

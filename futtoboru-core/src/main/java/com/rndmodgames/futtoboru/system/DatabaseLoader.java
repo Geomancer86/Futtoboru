@@ -1651,7 +1651,14 @@ public class DatabaseLoader {
             strength = rating.continuous() ? rating.r()
                     : com.rndmodgames.futtoboru.system.generators.PlayerFame.tierStrength(rating.tier());
         }
-        person.setReputation(com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing, facts, strength));
+        int rep = com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing, facts, strength);
+        if (fame != null && rating != null && rating.evidence() == null) {
+            // FIX-FAST-591B (D31): a banded rating with no evidence is only a filler's (RAT-TOP50 gave the fame-table men
+            // one): it never takes a sourced star below what the table credits him (Perfumo under Racing's made-up men)
+            applyFame(person, standing, null, fame);
+            rep = Math.max(rep, person.getReputation());
+        }
+        person.setReputation(rep);
     }
 
     /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */

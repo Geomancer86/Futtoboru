@@ -278,7 +278,7 @@ public final class RetainedAdvice {
         boolean summer = choice.keep() ? choice.summer() != null && choice.summer().signum() > 0 : c.hasSummerPay();
         return new CommitteeFacts(c.isAmateur(), ContractBand.shillings(choice.asking()),
                 ContractBand.shillings(band.getSeasonWageMin()), ContractBand.shillings(band.getSeasonWageMax()),
-                summer, view.overMeans(), FanMeter.tierOf(choice.player(), club),
+                summer, view.overMeans() || choice.cut(), FanMeter.tierOf(choice.player(), club),
                 tf.clubMatches() > 0 && tf.picked() * 2 >= tf.clubMatches(), view.kept() < band.getMinimumSquad());
     }
 

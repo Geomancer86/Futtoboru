@@ -74,6 +74,7 @@
         "langlands-park": { "town": "Govan", "lat": 55.86, "lon": -4.32 },
         "raploch-park": { "town": "Larkhall", "lat": 55.74, "lon": -3.97 },
         "well-village-cricket-field": { "town": "Moffat", "lat": 55.33, "lon": -3.44 },
+        "wembley": { "town": "London", "lat": 51.556, "lon": -0.28 },
         "thistle-park-paisley": { "town": "Paisley", "lat": 55.85, "lon": -4.43 }
     }
 }
