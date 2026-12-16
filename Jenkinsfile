@@ -455,6 +455,23 @@ pipeline {
         always {
             echo "Futtoboru build ${env.BUILD_NUMBER}: branch ${env.BRANCH} @ ${env.GIT_COMMIT_SHORT ?: 'N/A'} tier ${env.TIER ?: '?'} -> ${currentBuild.currentResult}"
             script {
+                // GATE-NAMES (D111 rule 5): the failing tests of a develop build, by name, on the branch ci-results
+                // (`python tools/ci_results.py show`), so either machine can fix a red. Advisory: never changes the result.
+                if (isUnix() && env.BRANCH == 'develop' && !env.BRANCH_NAME && env.TIER) {
+                    catchError(buildResult: null, stageResult: null, message: 'failing test names not published (advisory)') {
+                        withCredentials([usernamePassword(credentialsId: 'GITHUB_GEOMANCER86', usernameVariable: 'GH_USER', passwordVariable: 'GH_PASS')]) {
+                            withEnv(["CI_RESULT=${currentBuild.currentResult}"]) {
+                                sh '''
+                                    set +x
+                                    python3 tools/ci_results.py publish --tier "$TIER" --build "$BUILD_NUMBER" \
+                                        --sha "$GIT_COMMIT_SHORT" --result "$CI_RESULT"
+                                '''
+                            }
+                        }
+                    }
+                }
+            }
+            script {
                 // GATE-36 (E-06 needs 7 green ECS daily verdicts, D36-1): a daily run on develop appends its ECS verdict
                 // (calibration, ECS soak, determinism, perf budget) to a history kept on the agent OUTSIDE the workspace
                 // (the 2-day workspace prune and the build discarder never touch it). Every build of this job on the Linux

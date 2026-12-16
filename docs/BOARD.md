@@ -6,7 +6,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 
 **Notice to both PMs (2026-12-05 evening, WS PM): D69 — there is no feature freeze** (producer: "We do not have a feature freeze, we need to keep pushing new features, QoL and content"). The D57 freezes (12/20 Dec) and the 9 Dec lever wait are void, so keep pulling feature, QoL and content cards every day. Tags ship whatever develop holds (D68). Season 3 (1890-91) and Season 2.5 are merged; Season 4 (1891-92) is half done. New Game has eight start seasons at L2 (1888-89, 1889-90, 1892-93, 1893-94, 1898-99, 1905-06, 1919-20, 1925-26). A lane that adds a menu entry or screen updates `MenuEntriesTests`; a lane that adds a start season re-pins the start-season lists and `NewCareerScreenLayoutTest`.
 
-**D111 (producer, 15 Dec): GREEN FIRST, both machines. develop is red: only fixes for the reds merge until `jenkins/fast` and `jenkins/data` are both green. One code lane per machine. Rules: CLAUDE.md "Green first". WS Jenkins needs two changes (the status poster is not in this repo): GATE-NAMES, put the failing test names in the GitHub status or a file on GitHub; GATE-BRANCH, build a branch before its merge and post its status.**
+**D111 (producer, 15 Dec): GREEN FIRST, both machines. develop is red: only fixes for the reds merge until `jenkins/fast` and `jenkins/data` are both green. One code lane per machine. Rules: CLAUDE.md "Green first". Failing test names: `python tools/ci_results.py show` (GATE-NAMES, Jenkinsfile; B3 built it 16 Dec, WS checks that the first build publishes). WS Jenkins still needs GATE-BRANCH (the status poster is not in this repo): build a branch before its merge and post its status.**
 
 ## Open claims
 | Item | Machine | Branch | Since |
