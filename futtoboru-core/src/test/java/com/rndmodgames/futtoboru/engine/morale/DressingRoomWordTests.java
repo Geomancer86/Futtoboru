@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.engine.training.TrainingRules;
  * MD-01d: a word to the men moves the eleven's spirits on Monday by the result, carries less said again, is chosen by
  * AI secretaries from their state alone, is named in the trainer's note, and is kept in saves.
  */
+@Tag("slow") // D111: 28 s, over the 2 s of a per-merge test
 class DressingRoomWordTests extends BaseTest {
 
     private static final LocalDateTime MONDAY = LocalDateTime.of(1888, 10, 1, 4, 0);

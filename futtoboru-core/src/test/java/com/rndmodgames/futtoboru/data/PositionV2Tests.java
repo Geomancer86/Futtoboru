@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.Json;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.localization.BundleFragments;
 
 /** TAC65-01: Positions v2 (START_1965.md §5): new places, aliases, era words, old saves. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PositionV2Tests {
 
     private static final LocalDate SEASON_1888 = LocalDate.of(1888, 9, 8);

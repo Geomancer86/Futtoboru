@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * not on the retained list and the 1 May rollover carries him on; a renewal runs for the era's term (an AI club's
  * alike, D31) or the seasons the secretary offered; a save keeps the term and an older save loads with one season.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class EngagementTermTests extends BaseTest {
 
     private EngineTestWorld world;

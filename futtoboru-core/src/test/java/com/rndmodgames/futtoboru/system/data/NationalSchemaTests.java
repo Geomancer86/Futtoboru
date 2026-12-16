@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -18,6 +19,7 @@ import org.junit.jupiter.api.Test;
  * the selection rule fields. A sample lives here only; the shipped data is unchanged and tools/data/validate.py
  * has the matching checks (tools/data/test_national_schema.py).
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class NationalSchemaTests {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

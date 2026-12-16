@@ -10,6 +10,7 @@ import java.nio.file.Path;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -41,6 +42,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * TB-05: the board's gauges sit in one bar right above the pitch (one copy each: none left in the side column), and
  * the bar reads the sheet it is given, so after a board move it shows the new eleven's understanding.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TacticGaugesBarTest extends BaseTest {
 
     private static boolean loadedVisUi;

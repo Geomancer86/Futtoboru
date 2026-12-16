@@ -16,6 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -48,6 +49,7 @@ import com.rndmodgames.futtoboru.system.save.SavePruning;
  * old matches and the save round trip, the rebuild from the matches that still hold their sheets, the recorder filling
  * every club's ledger, and the League papers' column on the systems of play.
  */
+@Tag("slow") // D111: 31 s, over the 2 s of a per-merge test
 class TacticLedgerTest extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 9, 22, 15, 0);

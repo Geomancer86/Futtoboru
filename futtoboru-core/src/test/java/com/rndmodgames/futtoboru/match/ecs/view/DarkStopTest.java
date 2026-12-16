@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.ExhibitionPlan;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-DARKSTOP: what the player sees when the referee stops a match for bad light (and not for a lamp failure). */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class DarkStopTest {
 
     private static final LocalDateTime DUSK_1890 = LocalDateTime.of(1890, 12, 13, 16, 0);

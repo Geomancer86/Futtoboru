@@ -52,7 +52,7 @@ public final class TreatmentOptions {
         }
     }
 
-    private static volatile GameData cachedFor;
+    private static volatile Object cachedFor; // GameData.keyOf: never the data itself
     private static volatile List<Spec> cached = List.of();
 
     private TreatmentOptions() {
@@ -124,12 +124,12 @@ public final class TreatmentOptions {
         if (data == null) {
             return builtIn();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             synchronized (TreatmentOptions.class) {
-                if (data != cachedFor) {
+                if (GameData.keyOf(data) != cachedFor) {
                     List<Spec> list = from(data);
                     cached = list.isEmpty() ? builtIn() : list;
-                    cachedFor = data;
+                    cachedFor = GameData.keyOf(data);
                 }
             }
         }

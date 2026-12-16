@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-14b: national posts on the job board: vacancies, the invitation and its why line, accepting, sourced terms. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class NationalOffersTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1966, 6, 1);

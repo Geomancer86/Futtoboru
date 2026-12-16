@@ -10,6 +10,7 @@ import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -37,6 +38,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * and each line in words, the pairs new to each other named at the start of a career; after a run of matches with
  * the same eleven the side's word rises and no pair is new.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class UnderstandingCardLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

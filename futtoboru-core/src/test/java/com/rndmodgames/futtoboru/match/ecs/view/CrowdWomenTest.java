@@ -6,11 +6,13 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-WOMEN: women in the crowd follow the era row, the stand takes more than the terrace, seats are steady. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CrowdWomenTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

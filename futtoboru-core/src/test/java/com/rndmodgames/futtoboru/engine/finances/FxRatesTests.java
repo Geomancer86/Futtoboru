@@ -9,6 +9,7 @@ import java.math.RoundingMode;
 import java.time.LocalDate;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * ECO-02 (D73, ECONOMY_1965 §2.3): {@code exchange_rates.json} loads; cross rates through the US$ and gold pivots,
  * the seam at a redenomination, the last-record rule, the pound's 1949 and 1967 devaluations.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FxRatesTests {
 
     private static GameData data;

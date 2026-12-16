@@ -8,12 +8,14 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
  * ARG67-BIRTHS-APPLY (D85): the researched births of RB3-ARG67-BIRTHS reach the 1967 start. Antonio Roma (two reads) is
  * born 1932-07-13 and is 34 on the Metropolitano's opening day, 3 March 1967; a one-read row stays unverified and says "low".
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class Arg67BirthsApplyTests {
 
     @Test

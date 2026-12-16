@@ -8,6 +8,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 import com.rndmodgames.futtoboru.ui.TacticOverlay;
 
 /** TACUI-DRAW: the board of the 1965 tactics screen carries the overlay of the steps chosen and fits 960x540 and 1280x720. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TacticBoardOverlayLayoutTest extends ScreenHarness {
 
     @Test

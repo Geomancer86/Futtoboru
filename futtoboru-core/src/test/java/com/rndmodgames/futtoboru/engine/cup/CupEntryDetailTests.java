@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * Squads level enters; a club of a Scores (or Names) level has no squad in this world and is skipped, its place
  * falling to the others.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class CupEntryDetailTests {
 
     private long next = 1;

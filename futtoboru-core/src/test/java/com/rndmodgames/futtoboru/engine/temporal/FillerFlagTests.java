@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FILLER-FLAG: a generated club is known by its record's {@code generated: true} (set by the builder that made it), not by
  * the text of its note. A synthetic flag on a real record makes it a filler; the same record without it is not.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FillerFlagTests {
 
     private static final String ANCHOR = "\"id\": \"preston-north-end\",";

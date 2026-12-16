@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Properties;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.ClubStyle;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
 import com.rndmodgames.localization.BundleFragments;
 
 /** TAC-01 / TAC-02: the catalogue, the model, the ordinal map and the compiler. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TacticCoreTest {
 
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();

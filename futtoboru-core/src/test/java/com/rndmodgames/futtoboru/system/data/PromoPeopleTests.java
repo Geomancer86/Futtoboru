@@ -5,9 +5,11 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /** PROMO-PEOPLE: core births from the R-710..R-733 proposals and the R-726 dedupes that dropped core ids. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class PromoPeopleTests {
 
     private static final Map<String, String> DROPPED = Map.of(

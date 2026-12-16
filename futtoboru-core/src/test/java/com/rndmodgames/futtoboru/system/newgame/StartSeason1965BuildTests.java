@@ -16,6 +16,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -49,6 +50,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * Manager (the squad's manager at an AI club, the player at his own), the squad's president as its chairman, an
  * engagement for every man, the squad's balance, and its wages on the squad's yearly bill.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class StartSeason1965BuildTests extends BaseTest {
 
     private static final long SEED = 1965L;

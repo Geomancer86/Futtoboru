@@ -10,6 +10,7 @@ import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * friendly arranged from its form shows in the list with a Cancel, a refusal says why, and Cancel drops it. The card
  * sits on the team sheet of the player's club only.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class ReserveFriendliesCardLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

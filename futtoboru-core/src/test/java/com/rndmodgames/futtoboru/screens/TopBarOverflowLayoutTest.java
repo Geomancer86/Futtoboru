@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.math.Vector2;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable;
  * next-fixture line are never cut short (the club name gives way first), the actions overflow into a "..." menu when
  * short of room, and no two blocks of the bar overlap.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class TopBarOverflowLayoutTest extends SaveScreenHarness {
 
     private static final int[][] WINDOWS = { { 1280, 720 }, { 2560, 1440 } };

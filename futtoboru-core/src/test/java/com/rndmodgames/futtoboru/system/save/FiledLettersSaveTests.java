@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.inbox.InboxData;
 
 /** QOL-14: the filed mark of a letter is an optional save field; the v0.6.1 fixture (none filed) still loads. */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class FiledLettersSaveTests {
 
     @BeforeAll

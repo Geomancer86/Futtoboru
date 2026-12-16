@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 
 /** F-07: a recorded ECS match is rebuilt from its saved data and plays to its saved result; otherwise report only. */
+@Tag("slow") // D111: 81 s, over the 2 s of a per-merge test
 public class RewatchTests extends BaseTest {
 
     private Match played(EngineTestWorld world, MatchSimulator sim) {

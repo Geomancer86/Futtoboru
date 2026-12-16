@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.finances.ExpenseCalculator;
  * ENG65C-01b-B (D31): every 1965-66 First Division ground carries a value (placeholder), so an AI club pays ground
  * upkeep near Liverpool's scale, not the 1888 default's third of it.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class Eng65GroundValueTests extends BaseTest {
 
     @AfterAll

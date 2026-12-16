@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.ClubEconomy;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * ECO88-01 (D31): the committee's means count what the books take: the League gate at the crowd the day's sale brings,
  * and beside it the season's expected friendlies and Cup ties, at the 1888-89 League row of economy.json.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class Eco88MeansTests {
 
     private static ClubEconomy league;

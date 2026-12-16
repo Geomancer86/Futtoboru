@@ -9,6 +9,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** NAT-09: caps and international goals go to the XI and the scorers, survive a save, and read in words. */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class CapsTests extends BaseTest {
 
     private static SaveGame game;

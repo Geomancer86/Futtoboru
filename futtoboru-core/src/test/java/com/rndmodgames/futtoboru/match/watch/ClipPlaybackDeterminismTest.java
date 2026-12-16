@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.match.watch;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
  * the same state hash as the match played without a viewer: the world ticks every tick at every level, only what is
  * drawn changes. Short halves keep it fast.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class ClipPlaybackDeterminismTest {
 
     private static final EcsMatchInput INPUT = new EcsMatchInput("md02d",

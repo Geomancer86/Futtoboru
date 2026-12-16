@@ -58,7 +58,7 @@ public final class DisciplineCases {
     /** VH-5a: PLEDGE, RETREAT and RELEASE answer a drink case that asks for a choice ({@link DrinkHabits}). */
     public enum Answer { ACCEPT, FINE, LEAVE_OUT, PLEDGE, RETREAT, RELEASE }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Double> cached;
 
     private DisciplineCases() {
@@ -100,7 +100,7 @@ public final class DisciplineCases {
         if (data == null) {
             return defaults();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, Double> m = defaults();
             for (DataRecord r : data.all(GameData.DISCIPLINE_RULE)) {
                 if (r.has("value") && r.decimal("value") != null) {
@@ -108,7 +108,7 @@ public final class DisciplineCases {
                 }
             }
             cached = m;
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

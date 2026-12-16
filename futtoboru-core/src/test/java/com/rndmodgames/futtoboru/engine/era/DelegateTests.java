@@ -16,6 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -37,6 +38,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * W-13: the club's delegate. The player's seat votes as he chose (Living), a tabled motion needs a seconder, Standing
  * moves, Historical is ceremonial (the schedule stays empty) and the book survives a save.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class DelegateTests {
 
     private static final String LAW = "fa-test-law";

@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * week from May to September before a match was played (Derby +£61 in May, -£280 by September) and the debt drove
  * repeat dismissals. In the close season a club now pays only what it paid without football.
  */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class CloseSeasonCostsTests extends BaseTest {
 
     static final LocalDateTime JUNE = LocalDateTime.of(1888, 6, 4, 0, 0);

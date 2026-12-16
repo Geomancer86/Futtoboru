@@ -10,6 +10,7 @@ import java.math.RoundingMode;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * and accounts notes on the first and last day of every month 1891-1970, and the gold-premium market never enters an
  * official cross rate.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class GoldPremiumFxIdentityTests extends BaseTest {
 
     /** ARG-PLAY-5: the sourced (date, premium) pairs (Williams 1920 yearly averages 1885-99, then the parities) for Argentina, as written there. */

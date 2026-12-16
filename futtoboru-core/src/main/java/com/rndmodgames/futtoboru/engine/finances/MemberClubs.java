@@ -64,7 +64,7 @@ public final class MemberClubs {
     static final String SPEC = "member_club";
     static final String RESOURCE = "gamedata/core/finances/member_clubs.json";
 
-    private static com.rndmodgames.futtoboru.system.data.GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static List<Row> cached;
     private static List<Row> shipped;
 
@@ -101,13 +101,13 @@ public final class MemberClubs {
         com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
         com.rndmodgames.futtoboru.system.data.GameData data = db != null ? db.getGameData() : null;
         if (data != null) {
-            if (data != cachedFor) {
+            if (com.rndmodgames.futtoboru.system.data.GameData.keyOf(data) != cachedFor) {
                 List<Row> out = new ArrayList<>();
                 for (com.rndmodgames.futtoboru.system.data.DataRecord r : data.records(SPEC, null)) {
                     out.add(read(r::raw));
                 }
                 cached = List.copyOf(out);
-                cachedFor = data;
+                cachedFor = com.rndmodgames.futtoboru.system.data.GameData.keyOf(data);
             }
             if (!cached.isEmpty()) {
                 return cached;

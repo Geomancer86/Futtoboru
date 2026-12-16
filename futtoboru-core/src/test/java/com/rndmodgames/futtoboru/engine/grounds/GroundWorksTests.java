@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** GRD-01a: a ground work is a motion; paid when carried, built by its date, close season only, AI by balance. */
+@Tag("slow") // D111: 54 s, over the 2 s of a per-merge test
 class GroundWorksTests extends BaseTest {
 
     private static final LocalDateTime MAY = LocalDateTime.of(1889, 5, 8, 4, 0);

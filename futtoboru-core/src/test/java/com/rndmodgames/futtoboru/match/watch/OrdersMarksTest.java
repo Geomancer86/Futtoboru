@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.match.watch.OrdersMarks.Mark;
 
 /** D-12: the orders panel reads pending vs in force from the engine, read only. */
+@Tag("slow") // D111: 2.8 s, over the 2 s of a per-merge test
 class OrdersMarksTest {
 
     @Test

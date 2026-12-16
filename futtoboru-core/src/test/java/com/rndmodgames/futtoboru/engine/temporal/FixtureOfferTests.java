@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FC-01a: fixture offers with terms; the letter, the answer, the lapse and the AI-to-AI path. */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 public class FixtureOfferTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 9, 3);

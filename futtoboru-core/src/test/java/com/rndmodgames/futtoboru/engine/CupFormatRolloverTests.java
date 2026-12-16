@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.data.StagedPackFixture;
  * when the new season's cup edition has one (qualifying rounds, clubs of the first round proper, exempt count as
  * given), and exactly the old placeholder entry when it has none.
  */
+@Tag("slow") // D111: 2.3 s, over the 2 s of a per-merge test
 class CupFormatRolloverTests extends BaseTest {
 
     private static final int CLUBS = 20;

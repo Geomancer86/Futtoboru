@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.fans.Derbies;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** ARGMD-05: the result letter names the scorers with their minutes and carries one line of the paper's verdict. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FixArgmdALetterTests extends BaseTest {
 
     private static MatchReport report(List<MatchFacts.Goal> goals, int h, int a) {

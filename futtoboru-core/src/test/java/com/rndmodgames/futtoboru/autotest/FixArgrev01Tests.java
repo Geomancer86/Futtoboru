@@ -12,6 +12,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * FIX-ARGREV-01 (ARGREV-01, ARGREV-12): an Argentine club's generated people carry Argentine names and trades, its
  * referees are the men of their era, and the player's club starts with staff like an AI club's; England keeps its own.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class FixArgrev01Tests extends BaseTest {
 
     static Career1965 run;

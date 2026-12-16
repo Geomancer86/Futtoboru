@@ -14,6 +14,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** GALA-01: the gala kinds' era window, the gates, the booked cost and bonus, and the AI side with its cap. */
+@Tag("slow") // D111: 49 s, over the 2 s of a per-merge test
 public class GalaArrangerTests extends BaseTest {
 
     /** A Saturday in June, six weeks after the game's start. */

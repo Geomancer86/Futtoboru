@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -12,6 +13,7 @@ import org.junit.jupiter.api.Test;
  * run with {@code -Dsurefire.runOrder=alphabetical}) must still load the default world, because FreshDatabaseExtension
  * drops the choice after each class.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class StartSeasonLeakATests {
 
     @Test

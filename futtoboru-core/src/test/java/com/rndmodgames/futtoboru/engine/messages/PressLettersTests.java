@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * DEPTH-PRESS: the reporter's letter after a defeat (answer, tip, refuse, letter to the editor), the letter to the
  * editor's defeat rule, the paper's stance heard by the committee once a month, AI clubs alike.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PressLettersTests extends BaseTest {
 
     /** a Saturday's match, and the Sunday after it */

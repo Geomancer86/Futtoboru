@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.system.newgame;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -11,6 +12,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * NG-WORLD (DIV-03): the research depth of a start season, counted from a fixture pack's squads and confidence
  * flags, and the word + stars the shipped 1888-89 data earns.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class ResearchDepthTests {
 
     @Test

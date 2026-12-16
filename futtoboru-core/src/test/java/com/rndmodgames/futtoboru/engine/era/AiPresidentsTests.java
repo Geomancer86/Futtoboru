@@ -13,6 +13,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * ASM-20: an AI president's traits give his vision (Living History), his vision shifts the format he tables, he
  * lobbies the blocs and the paper reports it; in Historical none of it changes.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class AiPresidentsTests {
 
     private static final LocalDate START = LocalDate.of(1967, 3, 4);

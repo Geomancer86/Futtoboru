@@ -13,6 +13,7 @@ import java.nio.file.Path;
 import java.util.List;
 import java.util.function.UnaryOperator;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -21,6 +22,7 @@ import org.junit.jupiter.api.io.TempDir;
  * cannot load as a whole is reported and skipped, a broken record inside a pack is skipped like a core one, and
  * nothing a mod does breaks the core data.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class ModPackLoadTests {
 
     private static GameData CORE = GameData.load(SeasonPackFixture.coreOnly()); // START-89: core only

@@ -9,6 +9,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -20,6 +21,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * tecnico and a comision president that are people of the data, a balance in m$n (ars-mn), and the Metropolitano's
  * printed opening day (3 March 1967). The 1965 start keeps its own squads.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class Argentina1967PackLoadTests {
 
     private static final String SEASON = "1967";

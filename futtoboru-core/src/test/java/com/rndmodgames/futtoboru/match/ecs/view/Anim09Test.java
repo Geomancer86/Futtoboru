@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
 import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
 
 /** ANIM-09: tired men, hair and caps in the wind, and caps blown off (view only; replays show them). */
+@Tag("slow") // D111: 2.0 s, over the 2 s of a per-merge test
 class Anim09Test {
 
     private int lastA;

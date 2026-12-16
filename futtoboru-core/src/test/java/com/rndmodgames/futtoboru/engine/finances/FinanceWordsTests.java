@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.tables.finances.FinanceReadout;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
 /** FIN-WORDS: the finance words + stars, the short £sd style and the today's-value hover. Pure, no game. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FinanceWordsTests {
 
     private static BigDecimal d(String s) {

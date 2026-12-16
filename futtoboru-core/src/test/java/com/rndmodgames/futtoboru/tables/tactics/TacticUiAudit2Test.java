@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
  * modern sheet (cornerDefence, freeKicks, throwIns, interchange included), the 1888 book shows none of the 1958+
  * items, and a tactic file carries the board's dragged discs.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class TacticUiAudit2Test extends ScreenHarness {
 
     private static final float[] FULL_HD = { 1920, 1080, 1.5f };

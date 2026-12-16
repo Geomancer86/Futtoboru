@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.graphics.g2d.BitmapFont;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.ui.UiTooltips;
  * pound sign, accents, characters no font has) lays out without an exception, and its text keeps only glyphs the
  * skin font has.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TooltipGlyphLayoutTest extends SaveScreenHarness {
 
     private static final String[] TEXTS = {

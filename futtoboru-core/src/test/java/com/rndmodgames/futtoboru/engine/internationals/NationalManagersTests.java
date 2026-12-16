@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-13: a manager per side (sourced or generated), his trait in the pick, dismissal by results, the paper's news. */
+@Tag("slow") // D111: 32 s, over the 2 s of a per-merge test
 class NationalManagersTests extends BaseTest {
 
     private static NationalData data() {

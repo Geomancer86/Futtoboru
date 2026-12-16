@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.GameOptions.StopRule;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** POL-26b: Continue stops the day before the player's match when his team sheet is neither picked nor confirmed. */
+@Tag("slow") // D111: 26 s, over the 2 s of a per-merge test
 class SheetStopTests extends BaseTest {
 
     private SaveGame game;

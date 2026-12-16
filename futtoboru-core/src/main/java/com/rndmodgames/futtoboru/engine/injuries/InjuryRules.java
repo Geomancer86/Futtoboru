@@ -40,7 +40,7 @@ public final class InjuryRules {
 
     public static final InjuryRules DEFAULTS = new InjuryRules(defaults());
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static InjuryRules cached;
 
     private final Map<InjuryKind, Rule> rules;
@@ -63,9 +63,9 @@ public final class InjuryRules {
         if (data == null) {
             return DEFAULTS;
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = from(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

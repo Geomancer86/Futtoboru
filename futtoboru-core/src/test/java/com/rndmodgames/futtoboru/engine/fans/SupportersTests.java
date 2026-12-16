@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** FAN-01: the supporters' mood, its causes in order of weight, its words, and that the annual meeting hears it. */
+@Tag("slow") // D111: 31 s, over the 2 s of a per-merge test
 class SupportersTests extends BaseTest {
 
     private SaveGame game;

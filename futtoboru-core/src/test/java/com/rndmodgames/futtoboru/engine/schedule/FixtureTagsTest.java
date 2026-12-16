@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * SCHED-TAGS: the shared fixture-tag classifier. A cup tie reads "Cup"; a fixture of two listed local rivals reads
  * "Derby"; a plain league game neither. Cup is pure (no save needed); derby reads the rivals data through a new game.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FixtureTagsTest extends BaseTest {
 
     private static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 10, 6, 15, 0);

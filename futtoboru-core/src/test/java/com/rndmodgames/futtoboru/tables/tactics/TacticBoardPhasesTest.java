@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.ui.TacticBoard;
 
 /** TB-07: the phases view shows the engine's own spots (Shape.Anchors), read only. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class TacticBoardPhasesTest extends ScreenHarness {
 
     private static final LocalDate DAY = LocalDate.of(1965, 9, 4);

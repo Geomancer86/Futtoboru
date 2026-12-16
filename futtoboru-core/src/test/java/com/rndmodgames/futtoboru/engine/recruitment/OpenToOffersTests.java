@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * SQD-03: the circular (open to offers) and AI clubs approaching each other's men by {@link Poaching}; the approached
  * club answers by {@link BetterTerms} or lets a listed man go; squads and contracts stay consistent.
  */
+@Tag("slow") // D111: 26 s, over the 2 s of a per-merge test
 class OpenToOffersTests extends BaseTest {
 
     private static final LocalDateTime MON = LocalDateTime.of(1888, 11, 5, 4, 0); // a Monday, mid-season

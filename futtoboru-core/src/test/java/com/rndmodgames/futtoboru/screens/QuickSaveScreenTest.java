@@ -53,6 +53,7 @@ import java.nio.file.Files;
 import com.rndmodgames.futtoboru.ui.UiScale;
 
 /** POL-13: F5 saves through the Save menu's path, with a toast line inside the window, refused with its why. */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class QuickSaveScreenTest {
 
     private static final String SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";

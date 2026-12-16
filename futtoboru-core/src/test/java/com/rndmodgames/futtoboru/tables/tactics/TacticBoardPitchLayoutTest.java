@@ -8,6 +8,7 @@ import java.io.File;
 import java.nio.file.Path;
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * it, and saves the board (pitch texture plus the tokens where the layout put them) to target/tb-r2/ for the producer
  * to compare with the mock. A headless run has no GL, so the picture is composed in software from the same render code.
  */
+@Tag("slow") // D111: 27 s, over the 2 s of a per-merge test
 class TacticBoardPitchLayoutTest extends ScreenHarness {
 
     private static final float[][] SCREENS = { { 1280, 720, 1 }, { 1920, 1080, 1.5f }, { 2560, 1440, 2 } };

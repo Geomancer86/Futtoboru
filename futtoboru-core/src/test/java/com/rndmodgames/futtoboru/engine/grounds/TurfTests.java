@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** WEAR-01: the turf wears per match (more when wet), mends between matches and over the summer, faster with care. */
+@Tag("slow") // D111: 12 s, over the 2 s of a per-merge test
 class TurfTests extends BaseTest {
 
     private static final LocalDateTime WINTER = LocalDateTime.of(1889, 1, 5, 4, 0);

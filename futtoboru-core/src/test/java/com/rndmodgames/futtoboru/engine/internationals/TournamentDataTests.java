@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * H-14d (D80): a tournament is data. A fictional one, defined only here (its fixtures, its dated name and its call-up
  * rules), plays and calls men up beside the shipped 1966 World Cup, which shows its period name.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class TournamentDataTests extends BaseTest {
 
     private static final String ID = "test-cup-2001";

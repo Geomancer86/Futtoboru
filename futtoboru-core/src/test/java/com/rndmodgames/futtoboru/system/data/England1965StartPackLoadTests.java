@@ -11,6 +11,7 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -21,6 +22,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * hides it from New Game (Q4 A), and holds the 129 clubs of England's four divisions and Scotland's two with 20 or more
  * men, a manager, a chairman, a ground and a balance in pounds each. The FA Cup format cites its C2-18R source.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class England1965StartPackLoadTests {
 
     private static final String SEASON = "1965-66";

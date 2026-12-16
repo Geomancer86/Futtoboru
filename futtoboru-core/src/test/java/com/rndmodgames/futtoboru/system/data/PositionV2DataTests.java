@@ -7,12 +7,14 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Position;
 
 /** TAC65-01: the 1888 squads parse as before Positions v2 (each slot is its own data id, no v2 place appears). */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PositionV2DataTests {
 
     @Test

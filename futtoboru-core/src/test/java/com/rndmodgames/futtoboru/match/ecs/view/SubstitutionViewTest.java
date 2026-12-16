@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
  * substitution the engine records is walked off and on at the tick it is logged, with its caption; afterwards the
  * replaced man is on the bench and off the pitch; and the sim is untouched.
  */
+@Tag("slow") // D111: 2.8 s, over the 2 s of a per-merge test
 class SubstitutionViewTest {
 
     private static final int HURT_SLOT = 4;

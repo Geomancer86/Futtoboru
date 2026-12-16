@@ -17,6 +17,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -46,6 +47,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * boosts condition, AI clubs train to the era plan (and go away before cup ties), the same seed trains the same, and
  * training is saved with the club. A new 1888-89 game, seed 1888, the manager at Preston; days pass for training only.
  */
+@Tag("slow") // D111: 37 s, over the 2 s of a per-merge test
 class TrainingTests extends BaseTest {
 
     private static final List<String> SPRINTS = Collections.nCopies(ClubTraining.DAYS, "sprints");

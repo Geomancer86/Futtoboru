@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 
 /** ER66-06b: the split year's pure rules (who splits, the Nacional's sixteen, the merged table, a drawn tie). */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class SplitYearTests {
 
     private static CupSection zone(int number, long firstId, int clubs) {

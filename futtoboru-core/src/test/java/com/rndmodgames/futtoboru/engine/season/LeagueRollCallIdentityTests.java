@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * Division One never reached its 18 games, so the Southern League's 1895-96 season never completed and the 1896-97
  * edition (12 clubs) never came.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class LeagueRollCallIdentityTests extends BaseTest {
 
     @AfterAll

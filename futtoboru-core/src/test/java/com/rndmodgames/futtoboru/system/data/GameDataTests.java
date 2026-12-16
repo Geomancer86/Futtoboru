@@ -13,6 +13,7 @@ import java.util.Map;
 import java.util.Random;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Position;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.data.Position;
  * GameData (P2-4): the same rules as tools/data/validate.py, on the shipped data and on small fixture packs
  * under src/test/resources/gamedata-fixtures. No libGDX application is needed.
  */
+@Tag("slow") // D111: 39 s, over the 2 s of a per-merge test
 class GameDataTests {
 
     private static GameData fixture(String name) {

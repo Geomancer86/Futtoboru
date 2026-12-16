@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-PRESEASON-BAND (D31): before the new season's League is drawn up, a League club keeps the League band. */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class PreSeasonBandTests extends BaseTest {
 
     private SaveGame game;

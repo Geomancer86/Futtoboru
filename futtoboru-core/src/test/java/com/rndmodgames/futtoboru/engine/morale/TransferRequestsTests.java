@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.OpenToOffers;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** GP-02: a discontented man asks to be sold; list him, or refuse (costs); AI clubs decide by one rule. */
+@Tag("slow") // D111: 24 s, over the 2 s of a per-merge test
 class TransferRequestsTests extends BaseTest {
 
     private static final LocalDateTime MONDAY = LocalDateTime.of(1888, 11, 5, 4, 0);

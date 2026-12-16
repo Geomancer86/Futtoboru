@@ -10,6 +10,7 @@ import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** GATE-02: holidays and Cup ties cost a step more for every club; AI clubs choose their admission by their form. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class GatePriceAiTests extends BaseTest {
 
     @Test

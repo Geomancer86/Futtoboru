@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.NewGameFixture;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable;
  * QM-01, headless at 960x540 and 1280x720: a club's page carries "N of M men from the record" and a made-up man's
  * page the "generated" line, both inside the stage; with "Show record marks" off neither shows.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class RecordMarksLayoutTest extends ScreenHarness {
 
     private static final float[][] PAGE_SIZES = { { 960, 540, 1 }, { 1280, 720, 1 }, { 2560, 1440, 1 } };

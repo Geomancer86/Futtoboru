@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.localization.LanguageModLoader;
@@ -16,6 +17,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * FILLER-MARK (D57 Q-H3): a made-up man is told from a recorded one by the data alone, and a figure's source line says
  * "Source: ..." for a sourced record, "An estimate" for an estimate and "A guess" for a guess with no source.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ProvenanceTests {
 
     private static GameData data;

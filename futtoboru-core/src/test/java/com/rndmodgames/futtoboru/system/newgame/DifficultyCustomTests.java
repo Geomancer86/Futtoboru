@@ -11,6 +11,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.tables.club.ClubRecordsPanel;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** DIFF-03 (D67): Custom rows, their bounds, easing a row, "made easier" and the tags a save and the record carry. */
+@Tag("slow") // D111: 29 s, over the 2 s of a per-merge test
 class DifficultyCustomTests extends BaseTest {
 
     private SaveGame game;

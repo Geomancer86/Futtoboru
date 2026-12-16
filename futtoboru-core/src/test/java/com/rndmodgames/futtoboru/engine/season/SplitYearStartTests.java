@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * the Metropolitano's zones from the printed opening (3 March 1967), not one 22-club double round robin; and an
  * interior club's start step names its road to the Nacional.
  */
+@Tag("slow") // D111: 2.1 s, over the 2 s of a per-merge test
 class SplitYearStartTests extends BaseTest {
 
     private static NewCareerChoices choices(String club) {

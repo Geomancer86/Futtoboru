@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
  * he answers (accept, decline, ask for time); his old club's post is filled by the AI; AI clubs approach employed AI
  * secretaries too, under the weekly cap; the same seed gives the same letters and moves.
  */
+@Tag("slow") // D111: 34 s, over the 2 s of a per-merge test
 class ApproachesTests extends JobGameTestBase {
 
     private static final List<String> LEADING = List.of("Aston Villa", "Blackburn Rovers");

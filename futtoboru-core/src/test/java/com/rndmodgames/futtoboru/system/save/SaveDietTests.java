@@ -14,6 +14,7 @@ import java.util.List;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * SAVE-DIET: a save file is its JSON text gzipped, a fraction of the text's size; a save written before (plain JSON
  * text) still lists and loads. The multi-season budget is {@link SaveSizeProbeTests} (slow tier).
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class SaveDietTests {
 
     @TempDir

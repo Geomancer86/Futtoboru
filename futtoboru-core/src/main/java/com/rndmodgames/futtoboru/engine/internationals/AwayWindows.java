@@ -59,7 +59,7 @@ public final class AwayWindows {
 
     public static final AwayWindows NONE = new AwayWindows(null, Map.of(), List.of());
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static AwayWindows cached = NONE;
     private static AwayWindows override;
 
@@ -89,9 +89,9 @@ public final class AwayWindows {
         if (data == null) {
             return NONE;
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = of(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

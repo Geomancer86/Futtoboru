@@ -12,6 +12,7 @@ import java.util.TreeMap;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FIX-AGES: the squads of a new 1888-89 game have a spread of ages, and each man's attributes take his own age on the
  * season's start (they used his birth date + 20 years, so every man was generated as a 20-year-old).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class SquadAgesTests {
 
     private static final long SEED = 1888L;

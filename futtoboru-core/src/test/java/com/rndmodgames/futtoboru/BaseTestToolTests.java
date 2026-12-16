@@ -2,11 +2,13 @@ package com.rndmodgames.futtoboru;
 
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 public class BaseTestToolTests extends BaseTest {
     
     @Test

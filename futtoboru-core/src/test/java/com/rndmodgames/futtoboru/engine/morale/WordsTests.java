@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** MOR-04: a word moves spirits once, one a week; a promise is kept or broken by the next matches; AI speaks too. */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class WordsTests extends BaseTest {
 
     private static final LocalDateTime MONDAY = LocalDateTime.of(1888, 10, 1, 4, 0);

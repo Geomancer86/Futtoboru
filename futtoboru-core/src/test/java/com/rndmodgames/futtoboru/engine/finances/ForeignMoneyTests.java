@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * POL-07: a sum in another club's money beside ours, at the rate of the game's day: nothing in one money, pounds
  * against pesos at the dated rate, and the same worth either side of a redenomination.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ForeignMoneyTests {
 
     private static FxRates.Table fx;

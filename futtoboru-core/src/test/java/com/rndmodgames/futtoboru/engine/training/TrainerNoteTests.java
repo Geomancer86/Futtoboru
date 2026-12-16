@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** PT-C02a: the trainer's Monday note names the two most jaded men and says when condition fell. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TrainerNoteTests extends BaseTest {
 
     private SaveGame game;

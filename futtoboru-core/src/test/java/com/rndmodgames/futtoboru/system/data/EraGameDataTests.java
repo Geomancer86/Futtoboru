@@ -12,12 +12,14 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
  * G-11: GameData reads the era files of every pack (core baseline + events, mod events) into one EraProfile, the
  * shipped profile changes on each event's effective date and not the day before, and loading is deterministic.
  */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class EraGameDataTests {
 
     private static final String MOD_PACK = "{\"id\": \"testmod\", \"name\": \"Test mod\", \"version\": 1, "

@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.lang.reflect.Proxy;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
  * real E-13 bodies drive the actor sprites, and every draw pass, crowd and touchline included, leaves the state hash
  * alone, headless and while really drawing sprites into a recording batch.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class SpriteViewerTest {
 
     @AfterEach

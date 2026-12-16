@@ -12,6 +12,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * FC-01a and FC-01c saves: {@code Match.friendlyTerms}, {@code Match.expectedGate} and {@code SaveGame.fixtureOffers}
  * survive encode and decode; a save made before them (no such fields) still loads, with none.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class FixtureOfferSaveTests {
 
     @BeforeAll

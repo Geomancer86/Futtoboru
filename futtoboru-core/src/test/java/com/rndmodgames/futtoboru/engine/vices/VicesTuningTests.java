@@ -13,6 +13,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * VH-2a: {@code health/tuning.json}: loaded at start, equal to the old code defaults (so seeded tests do not move),
  * the code defaults as the fallback, and an era picked by the season's start year.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class VicesTuningTests extends BaseTest {
 
     @BeforeEach

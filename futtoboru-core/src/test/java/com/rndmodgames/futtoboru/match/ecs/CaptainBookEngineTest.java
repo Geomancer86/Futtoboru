@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * plays the same match), a plan of the book takes hold by the era's bench rule (1888: only at the break), the
  * captain's adherence follows his leadership and football sense, and a side with no book plays as before.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CaptainBookEngineTest {
 
     private static final int HALF_MINUTES = 2;

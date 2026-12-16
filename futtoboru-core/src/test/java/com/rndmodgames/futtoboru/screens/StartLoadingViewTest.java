@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.math.Vector2;
@@ -20,6 +21,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * FIX-LOADING: the loading view of a new career's start: the why line over a bar, the stage in words and "Days: 31 of
  * 107" fit 960x540 and 1280x720; the stage and the bar move as the build tells its stages (no window needed).
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class StartLoadingViewTest extends SaveScreenHarness {
 
     @Test

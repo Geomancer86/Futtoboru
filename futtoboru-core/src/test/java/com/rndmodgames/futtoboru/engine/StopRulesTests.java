@@ -11,6 +11,7 @@ import java.time.LocalDate;
 import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.GameOptions.StopRule;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** DESK-01d: a stop rule switched off lets that kind of letter pass a "Continue to next event" run. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class StopRulesTests extends BaseTest {
 
     @AfterEach

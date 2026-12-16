@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
  * GP-06: a fresh AI bid does not stop Continue until its last day; the manager's week card lists the bids (days
  * left), the chief scout's report and the next match; and it fits at 960x540 and 1280x720.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class ManagerWeekTests extends ScreenHarness {
 
     private static final LocalDateTime NOW = LocalDate.of(1965, 10, 4).atTime(10, 0);

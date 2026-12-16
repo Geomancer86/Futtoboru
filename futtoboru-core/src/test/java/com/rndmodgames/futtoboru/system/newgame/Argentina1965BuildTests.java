@@ -16,6 +16,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * (A 18, B 23, C 18, D 21) with the pack's 80 clubs each in its level, all four Full (W65-13 T1, no digest: one
  * source per league), the AFA live, and a Primera A club the player manages.
  */
+@Tag("slow") // D111: 2.3 s, over the 2 s of a per-merge test
 class Argentina1965BuildTests extends BaseTest {
 
     private static final long SEED = 1965L;

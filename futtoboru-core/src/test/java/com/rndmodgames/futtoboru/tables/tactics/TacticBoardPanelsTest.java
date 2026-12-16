@@ -14,6 +14,7 @@ import java.nio.file.Path;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 
 /** TB-R3: the squad rows, the slim gauges and the inspector card, alone and on the tactics screen at three sizes. */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class TacticBoardPanelsTest extends ScreenHarness {
 
     private static final float[][] SCREENS = { { 1280, 720, 1 }, { 1920, 1080, 1.5f }, { 2560, 1440, 2 } };

@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * and the save; the predecessor is in history; a successful one leaves a legacy bonus (not his skills); an AI
  * secretary retires by the same rule and his post is filled by another man; a save keeps it all.
  */
+@Tag("slow") // D111: 29 s, over the 2 s of a per-merge test
 class SuccessionTests extends JobGameTestBase {
 
     private RandomSource root;

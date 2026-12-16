@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** E-05 S8: the gate of a night under the lamps: curiosity, novelty decay, rain, admission x2. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 public class ExhibitionGateTests extends BaseTest {
 
     private static final LocalDate WEDNESDAY = LocalDate.of(1888, 10, 17);

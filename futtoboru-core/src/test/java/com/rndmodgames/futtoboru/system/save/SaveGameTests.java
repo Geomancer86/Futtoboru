@@ -48,6 +48,7 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * as Longs, old/newer/damaged files reported (never thrown), unresolved references reported, the committed v1
  * fixture save loads. Every file goes to a temporary folder, never to the player's Documents.
  */
+@Tag("slow") // D111: 27 s, over the 2 s of a per-merge test
 class SaveGameTests {
 
     /** Run with -Dfuttoboru.writeSaveFixture=true to write the fixture save again (only when the format changes). */

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.tables.person.ManagerDetailsData;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** CAREER-02: the fame log, its why lines, the idle drift, and the v6 -> v7 backfill. */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class FameLogTests extends BaseTest {
 
     private static final LocalDateTime AT = LocalDateTime.of(2000, 1, 1, 0, 0);

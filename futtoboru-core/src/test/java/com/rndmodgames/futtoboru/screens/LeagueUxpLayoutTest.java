@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.screens;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.League;
@@ -9,6 +10,7 @@ import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** UXP-06, the 1888-89 save: the League table pass (goal average, the next match, links, the side column). */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class LeagueUxpLayoutTest extends LeagueUxpBase {
 
     @Test

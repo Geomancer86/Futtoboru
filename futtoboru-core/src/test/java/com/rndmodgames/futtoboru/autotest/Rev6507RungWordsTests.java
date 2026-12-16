@@ -2,12 +2,14 @@ package com.rndmodgames.futtoboru.autotest;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** REV65-07: key@manager words read for a manager-rung career; base rung unchanged; key@country wins over key@rung. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Rev6507RungWordsTests extends BaseTest {
 
     @Test

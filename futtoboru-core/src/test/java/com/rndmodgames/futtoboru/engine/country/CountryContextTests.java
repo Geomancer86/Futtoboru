@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * DC-02 (D80): one resolver for the country of a club, league, competition, edition and game; England resolves from
  * its explicit data like Scotland and Argentina, and every league of a new game carries its country.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CountryContextTests extends BaseTest {
 
     private static DatabaseLoader db() {

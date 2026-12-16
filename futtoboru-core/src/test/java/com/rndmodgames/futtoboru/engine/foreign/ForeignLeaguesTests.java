@@ -12,6 +12,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Result;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Season;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** ARG-AI: the Argentine league in the background of another country's career (no screen, no save state). */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class ForeignLeaguesTests {
 
     private static final long SEED = 42L;

@@ -7,6 +7,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * PACK-ARG67Z (D85): the 1967 and 1969 Metropolitano zones are the printed ones (staged RB3-ARG67R / RB3-ARG69R), the
  * knock-out days and grounds of 1967-69 are data, and a Primera B season ends on its sourced last day.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class PackArg67ZTests {
 
     private static Split split(int year) {

@@ -7,6 +7,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** QOL-01: "Today's business": a letter due, a hurt man in the eleven, the retained list open, an offer awaiting. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class DeskDataTest extends BaseTest {
 
     private static final LocalDate TODAY = LocalDate.of(1889, 4, 20);

@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -28,6 +29,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * at most so many moves a week; the paper prints the move and a letter tells the player when it touches a club he
  * served; the same seed makes the same moves.
  */
+@Tag("slow") // D111: 25 s, over the 2 s of a per-merge test
 class SecretaryMovesTests extends JobGameTestBase {
 
     /** the standings the committees set for the season (a new game before the League's first table has none) */

@@ -8,11 +8,13 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Country;
 
 /** POL-04: the DFB's country reads west-germany until 2 Oct 1990 and germany from 3 Oct 1990 (dated successor). */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class BodyCountrySuccessorTests {
 
     private static Country state(String id, String from, String until, String... successors) {

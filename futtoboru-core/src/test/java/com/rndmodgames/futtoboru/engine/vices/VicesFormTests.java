@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VH-4b: drink and illness in the form of a side, the doctor's bill, tagged fines, the 1889-90 wave on every club. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class VicesFormTests extends BaseTest {
 
     private static Player man(long id, double habit, double constitution) {

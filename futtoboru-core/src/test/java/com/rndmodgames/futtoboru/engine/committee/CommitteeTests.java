@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -44,6 +45,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * same seed gives the same committees, and it is saved with the club. A new 1888-89 game, seed 1888, the manager at
  * Preston; days pass for the committees and the job market only (no matches).
  */
+@Tag("slow") // D111: 30 s, over the 2 s of a per-merge test
 class CommitteeTests extends BaseTest {
 
     private SaveGame game;

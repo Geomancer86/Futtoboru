@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.autotest.CupSeam65;
@@ -13,6 +14,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * CUP65-02: the 1965-66 FA Cup has its own neutral grounds: Wembley for the final, and the two grounds the 1966
  * semi-finals were played at (Burnden Park, Villa Park). The League Cup's two-leg final needs none.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class Cup65VenuesTests {
 
     @Test

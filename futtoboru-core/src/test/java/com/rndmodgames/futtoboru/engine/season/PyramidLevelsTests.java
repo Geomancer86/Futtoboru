@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * {@link Leagues#inPyramid} read {@code pyramids.json} (England's {@code england-fl}, C2-03): levels are per pyramid,
  * applications never cross pyramids, and a league outside every pyramid keeps its own level.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PyramidLevelsTests {
 
     private final SaveGame game = new SaveGame();

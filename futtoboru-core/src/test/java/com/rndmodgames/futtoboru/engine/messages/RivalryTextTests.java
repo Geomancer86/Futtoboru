@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -35,6 +36,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * ARGD-05b: a derby of a named rivalry reads its name in the preview letter and the paper's headline; an unnamed derby
  * keeps "Derby". The rivalry is a synthetic {@code rivalryNames} row on a 1888 derby (Preston-Burnley).
  */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class RivalryTextTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 10, 8);

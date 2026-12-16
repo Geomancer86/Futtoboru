@@ -11,6 +11,7 @@ import java.time.LocalDate;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -38,6 +39,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * a test-only era override shows them), the slots sit inside the window at 1280x720, the default pick fills them,
  * choosing a man names him, and under the keeper-only rule only keepers are offered.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TeamSheetBenchLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

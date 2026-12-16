@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -13,6 +14,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-D-BRURU2 (D88): Brazil and Uruguay windows drawn round printed match dates, and real managers 1950-89. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class BrazilUruguayWindowsManagersTests extends BaseTest {
 
     private static final NationalData N = NationalData.of(GameData.loadDefault());

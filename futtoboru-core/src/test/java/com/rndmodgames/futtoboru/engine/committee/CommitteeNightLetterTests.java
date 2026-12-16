@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.Comparator;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * D36-8b: the player is told before kick-off (preview, same stream) and by letter which place the committee
  * changed, and why; an AI club gets no letter; the season's first month is left alone (D37-5).
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class CommitteeNightLetterTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 11, 3, 15, 0);

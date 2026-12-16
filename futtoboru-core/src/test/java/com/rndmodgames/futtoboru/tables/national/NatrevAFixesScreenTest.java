@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.tables.person.PersonActions;
 
 /** NATREV-10: a national manager's own page offers his desk, never a club's job board. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class NatrevAFixesScreenTest extends ScreenHarness {
 
     @Test

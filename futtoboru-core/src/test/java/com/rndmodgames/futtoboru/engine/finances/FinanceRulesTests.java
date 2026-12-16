@@ -9,6 +9,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * CAL-01e: the 1888 running-cost constants of {@link ExpenseCalculator} live in {@code finances/rules.json}; the
  * shipped values are the old constants (same game for the same seed) and a changed value is what the books charge.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class FinanceRulesTests extends BaseTest {
 
     static final LocalDateTime OCTOBER = LocalDateTime.of(1888, 10, 1, 0, 0);

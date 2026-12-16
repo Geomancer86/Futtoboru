@@ -14,6 +14,7 @@ import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -39,6 +40,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * turned into a default tactic that plays the same shape and style; a library with a chosen tactic saves and loads
  * unchanged, and the load is idempotent (save, load, save gives the same text).
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class TacticSaveTests {
 
     private static final String V3_SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * (the starting country plays Full and playable, Scotland too when the career starts there); a level made AI only by
  * hand offers no club and says why.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class PlayableGateStartListTests extends BaseTest {
 
     @AfterAll

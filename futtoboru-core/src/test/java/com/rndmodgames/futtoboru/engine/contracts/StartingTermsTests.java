@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FIX-STOKE: Stoke started 1888-89 with 32 paid engagements (reserves and two lent Preston men included) on a
  * 5,000 ground and ended the season about GBP 1,400 in debt. A club's starting engagements now fit its means.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class StartingTermsTests extends BaseTest {
 
     @AfterAll

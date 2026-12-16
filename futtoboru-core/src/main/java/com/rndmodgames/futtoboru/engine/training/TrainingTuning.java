@@ -33,7 +33,7 @@ public final class TrainingTuning {
         }
     }
 
-    private static volatile GameData cachedFor;
+    private static volatile Object cachedFor; // GameData.keyOf: never the data itself
     private static volatile Map<String, List<Entry>> byName = Map.of();
     private static volatile boolean manual;
     private static volatile int season = Integer.MIN_VALUE;
@@ -124,11 +124,11 @@ public final class TrainingTuning {
 
     private static Map<String, List<Entry>> table() {
         GameData data = source;
-        if (!manual && data != null && data != cachedFor) {
+        if (!manual && data != null && GameData.keyOf(data) != cachedFor) {
             synchronized (TrainingTuning.class) {
-                if (!manual && data != cachedFor) {
+                if (!manual && GameData.keyOf(data) != cachedFor) {
                     put(from(data));
-                    cachedFor = data;
+                    cachedFor = GameData.keyOf(data);
                 }
             }
         }

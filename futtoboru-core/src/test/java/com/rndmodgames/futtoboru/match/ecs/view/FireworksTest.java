@@ -8,12 +8,14 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** E-06: fireworks after the final whistle, only on an occasion at dusk, a closed form of the seed and the view clock. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FireworksTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

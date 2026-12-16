@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * {@code Futtoboru.startLoadedGame}, the committee its first day made (same seeded members), and its wage vote counts
  * every member.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class LoadedCommitteeTests extends BaseTest {
 
     private static final String SAVE = "saves/v0.6.1_1888-89_autumn.json.gz";

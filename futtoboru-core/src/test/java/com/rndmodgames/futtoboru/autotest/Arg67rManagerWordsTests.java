@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.regex.Pattern;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -17,6 +18,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * ARG67R-04: every Argentine "<key>@argentina" text that says "secretary" has a "<key>@argentina@manager" twin, so an
  * Argentine technical director is not called a secretary by the 1890s comisión-directiva letters.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class Arg67rManagerWordsTests extends BaseTest {
 
     /** the club's own secretary is still a secretary in these (the manager hands the books over to one) */

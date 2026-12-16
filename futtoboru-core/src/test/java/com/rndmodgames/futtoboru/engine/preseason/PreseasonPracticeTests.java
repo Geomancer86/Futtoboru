@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FS-01c: every club gets two to four dated practice matches before its first League match, none clashing. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class PreseasonPracticeTests extends BaseTest {
 
     private SaveGame game;

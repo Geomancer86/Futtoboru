@@ -34,6 +34,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * Now a club appoints at its advert's deadline (waiting while an offer to the player is open) and AI staff leave
  * now and then, so the posts come up again.
  */
+@Tag("slow") // D111: 28 s, over the 2 s of a per-merge test
 class AiStaffMarketTests extends JobGameTestBase {
 
     @Test

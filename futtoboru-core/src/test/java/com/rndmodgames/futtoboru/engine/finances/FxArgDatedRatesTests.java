@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * reader ({@link BookMoney#dated}) takes a money's table from its first row, whatever year that is: no year constant,
  * so a country's dated rows work from data alone.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FxArgDatedRatesTests {
 
     private static GameData data;

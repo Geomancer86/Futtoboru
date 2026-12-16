@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * stopped early is replayed (only the replay counts), a League match stopped late keeps its score; both engines stop
  * at the same minute; every club alike.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 public class DarkStopsTests extends BaseTest {
 
     /** A December Saturday of 1889, after the law, and one of 1888, before it. */

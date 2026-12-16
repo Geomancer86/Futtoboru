@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
  * scroll pane lies on the stage. TACUI-01 (TAC-NE): with a known next opponent the named man-marker rows (their man,
  * our marker) are on the 1965 sheet too, and their man's box lists the opponent's men.
  */
+@Tag("slow") // D111: 22 s, over the 2 s of a per-merge test
 class TacticUiCoverageTest extends ScreenHarness {
 
     private static final float[][] SIZES = { { 1920, 1080, 1.5f }, { 2560, 1440, 1.5f } };

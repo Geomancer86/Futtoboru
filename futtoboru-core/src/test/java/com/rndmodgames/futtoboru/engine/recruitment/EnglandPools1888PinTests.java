@@ -10,6 +10,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * seeded men (a fingerprint of every candidate's region, name, birth country and birthday, pinned on the code before
  * the change).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class EnglandPools1888PinTests extends BaseTest {
 
     private static final List<String> BRITISH = List.of("lancashire", "liverpool", "birmingham", "derby-nottingham",

@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * origin nudges and upbringing tendencies applied, foreign-born at the region's rates, the same pools for the same
  * seed, and the close-season / in-season turnover.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class CandidatePoolsTests extends BaseTest {
 
     private static final LocalDateTime START = LocalDateTime.of(1888, 9, 8, 0, 0);

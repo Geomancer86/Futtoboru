@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * LD-05 (D73): applications and offers read the league-detail resolver's playable dial: a club of an AI-only level is
  * never listed, applied to, offered or approached; the Historical world lists every English opening as before.
  */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class PlayableGateJobsTests extends JobGameTestBase {
 
     private void englandAiOnly() {

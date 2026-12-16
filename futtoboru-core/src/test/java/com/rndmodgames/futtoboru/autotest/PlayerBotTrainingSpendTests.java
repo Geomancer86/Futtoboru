@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.BigDecimal;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** TR-6b: the hard bot really spends: it books a week away before a cup tie when the purse allows, and the regime. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PlayerBotTrainingSpendTests extends BaseTest {
 
     @AfterAll

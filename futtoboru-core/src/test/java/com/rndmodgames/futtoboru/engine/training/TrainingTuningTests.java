@@ -11,6 +11,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * TR-1: {@code training/tuning.json}: the shipped values equal the old code constants (so seeded tests do not move),
  * the code values are the fallback, and an era is picked by the season's start year.
  */
+@Tag("slow") // D111: 17 s, over the 2 s of a per-merge test
 class TrainingTuningTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1889, 1, 7);

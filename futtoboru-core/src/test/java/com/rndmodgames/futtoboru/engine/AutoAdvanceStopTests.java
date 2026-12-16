@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * BUG-01: "Continue to next event" stops on a new letter that needs an answer (a friendly invitation is NORMAL
  * priority), names it with its reply-by date, and does not stop on a lapsed or answered one.
  */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class AutoAdvanceStopTests extends BaseTest {
 
     private SaveGame game;

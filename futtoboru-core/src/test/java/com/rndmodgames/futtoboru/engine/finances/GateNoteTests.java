@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** POST-MATCH-GATE: the assistant's crowd note against the forecast, and the shown gate is the recorded one. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 public class GateNoteTests extends BaseTest {
 
     private static Map<String, Double> neutral() {

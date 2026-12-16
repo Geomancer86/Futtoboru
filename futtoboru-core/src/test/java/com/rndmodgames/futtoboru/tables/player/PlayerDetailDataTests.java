@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** F-17: the headless data behind the player page. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PlayerDetailDataTests {
 
     private static Player player() {

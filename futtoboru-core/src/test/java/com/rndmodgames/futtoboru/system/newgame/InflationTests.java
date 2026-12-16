@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Season;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** CRAM-INFLATION: the drift per mode, the badge and the save round-trip. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class InflationTests {
 
     @AfterEach

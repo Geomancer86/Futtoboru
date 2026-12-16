@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * Alliance table plus a bonus; a club voted out of the League is offered the Alliance (Seek a place / Not this year).
  * Hand-built world: a 12-club League (clubs 0-11), an Alliance of 12 (clubs 12-23), outsiders after it.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class LeagueApplicationTests extends BaseTest {
 
     private static final LocalDateTime LAST_DAY = LocalDateTime.of(1890, 4, 21, 12, 0);

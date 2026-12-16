@@ -116,7 +116,7 @@ public final class AskingPrice {
         }
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, List<Model>> cached;
     private static Map<String, List<Model>> classpath;
 
@@ -383,13 +383,13 @@ public final class AskingPrice {
         DatabaseLoader db = DatabaseLoader.getInstance();
         GameData data = db != null ? db.getGameData() : null;
         if (data != null) {
-            if (data != cachedFor) {
+            if (GameData.keyOf(data) != cachedFor) {
                 List<Model> rows = new ArrayList<>();
                 for (DataRecord r : data.records(SPEC, null)) {
                     rows.add(read(r::raw));
                 }
                 cached = index(rows);
-                cachedFor = data;
+                cachedFor = GameData.keyOf(data);
             }
             if (!cached.isEmpty()) {
                 return cached;

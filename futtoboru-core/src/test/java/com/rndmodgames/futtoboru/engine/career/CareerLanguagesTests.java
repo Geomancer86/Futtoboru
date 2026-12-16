@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** CAREER-11: the four uses of a secretary's languages, each with and without the language, and AI parity. */
+@Tag("slow") // D111: 44 s, over the 2 s of a per-merge test
 class CareerLanguagesTests extends BaseTest {
 
     private static final LocalDateTime NOW = LocalDateTime.of(1888, 9, 3, 0, 0);

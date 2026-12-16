@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * and a named selector for 1946-64, 1973-80 (Argentina to 1989); a side's own rows win over its confederation's
  * default on the days they span.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class NationalWindowsExtTests extends BaseTest {
 
     private static AwayWindows windows() {

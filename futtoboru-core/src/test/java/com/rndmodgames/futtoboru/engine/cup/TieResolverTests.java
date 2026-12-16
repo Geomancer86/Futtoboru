@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.cup.TieResolver.Decision;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** C2-10: the unit table of every tie rule of {@link TieResolver}, the legacy path and the dated data. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class TieResolverTests {
 
     private static final RandomSource RNG = RandomSource.seeded(1888L);

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-24b (D31): a national side does not exist before its first international: no post offered, no manager made. */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class NationalExistenceTests extends BaseTest {
 
     private static final LocalDate DAY_1888 = LocalDate.of(1888, 9, 8);

@@ -14,6 +14,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * (Sheffield United, 22 March 1889) or the pack's handover (1 April), with ground, pack men and a full squad, a news
  * letter, and a place among the applicants at the next meeting; an older save catches up at load with one item.
  */
+@Tag("slow") // D111: 27 s, over the 2 s of a per-merge test
 class ClubArrivalsTests extends BaseTest {
 
     static final LocalDateTime SHEFFIELD_DAY = LocalDateTime.of(1889, 3, 22, 4, 0);

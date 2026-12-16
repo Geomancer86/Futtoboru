@@ -5,12 +5,14 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Season;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 
 /** W65-07: every league of the game's manifest has a real first season and a generated one after its last real year. */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class ForeignLeaguesManyTests {
 
     private static final long SEED = 42L;

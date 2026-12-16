@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -20,6 +21,7 @@ import com.badlogic.gdx.utils.JsonWriter.OutputType;
  * {@code stages} blocks and {@code qualification.json} load through the GameData spec, and a malformed example is
  * refused with the same messages as {@code tools/data/validate.py}. C2-03 ships England's data; nothing reads it yet.
  */
+@Tag("slow") // D111: 29 s, over the 2 s of a per-merge test
 class CompetitionsV2SchemaTests {
 
     private static final String PYRAMID = "[{\"id\": \"england-fl\", \"name\": \"Football League\","

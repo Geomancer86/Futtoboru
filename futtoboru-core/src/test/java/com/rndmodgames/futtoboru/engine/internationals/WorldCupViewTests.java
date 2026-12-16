@@ -8,12 +8,14 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** H-14c: the World Cup screen's data never shows the future: fixtures before, played games mid-way, a bracket after. */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class WorldCupViewTests extends BaseTest {
 
     private static Tournament.Result cup() {

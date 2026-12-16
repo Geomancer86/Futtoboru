@@ -12,6 +12,7 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.InjuryKind;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * G-02 without a game: the injury data, the match roll (kinds, minutes, days out, determinism), what the hurt cost a
  * side, and availability by date.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class InjuryTests {
 
     private static List<Player> side(int n) {

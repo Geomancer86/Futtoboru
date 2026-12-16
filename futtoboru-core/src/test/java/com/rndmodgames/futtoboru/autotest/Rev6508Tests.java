@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.tables.person.SecretaryProfileCard;
  * REV65-03/04/08 (D31): a 1965 manager's club pages read his title and the rung's audience words, and a background
  * club of the world keeps its books at the season's scale.
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class Rev6508Tests extends BaseTest {
 
     @AfterAll

@@ -5,11 +5,13 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** NAT-08 (D31): every international fixture of the data carries its data id (a null id broke the day step). */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CallUpsFixtureIdTests {
 
     @Test

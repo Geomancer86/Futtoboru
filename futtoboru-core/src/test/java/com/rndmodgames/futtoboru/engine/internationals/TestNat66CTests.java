@@ -13,6 +13,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -33,6 +34,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * (NationalPool.withNamed, NationalMatchDay.swapLetter), withdrawals through CallUps.daily (NationalWithdrawals),
  * the desk's next window, and generated men with full names.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TestNat66CTests extends BaseTest {
 
     private static final LocalDate OVAL = LocalDate.of(1889, 4, 13);

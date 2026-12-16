@@ -17,6 +17,7 @@ import java.util.zip.GZIPInputStream;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -37,6 +38,7 @@ import com.rndmodgames.futtoboru.system.SaveLoadSystem;
  * divided by 100 and kept in pesos ley), saves and loads again with the same figures and money, and is never
  * converted twice.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class Eco09RedenominationSaveTests {
 
     private static final String ARGENTINA = "saves/v0.6.2_1893_argentina_may.json.gz";

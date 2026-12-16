@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.BigDecimal;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * FIX-RED2: every club has its committee from the new game's setup, before the first Continue (a vote on day one
  * used to fall on no committee, an automatic 0-1), and the raise and counter-offer votes are its members' votes.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CommitteeFromDayOneTests extends BaseTest {
 
     @AfterAll

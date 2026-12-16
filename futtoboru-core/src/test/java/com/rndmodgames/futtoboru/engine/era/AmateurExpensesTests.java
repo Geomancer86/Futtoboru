@@ -15,6 +15,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -37,6 +38,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * the club's policy, the men's spirits, the pull of England) and the SFA's amateur rule in an English 1888 career, in
  * which the Scots enter on 30 April 1890 (DatabaseLoader.entersLater). English clubs pay nothing here.
  */
+@Tag("slow") // D111: 29 s, over the 2 s of a per-merge test
 class AmateurExpensesTests extends BaseTest {
 
     static final LocalDate OCT_1890 = LocalDate.of(1890, 10, 6);

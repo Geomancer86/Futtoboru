@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * ECO-08 (D73, ECONOMY_1965 §4.1, finding 2): the running-cost figures carry their base year and money (1888 pounds),
  * and the 1888-89 English season's costs are exactly what they were before, in every inflation mode.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class EconomyBaseYearTests extends BaseTest {
 
     /** dates through the 1888-89 playing season */

@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.engine.fans.Supporters;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FAN-02: the committee hears the supporters' mood as a mover, for the player's club and an AI club alike. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class SupportersMoverTests extends BaseTest {
 
     private SaveGame game;

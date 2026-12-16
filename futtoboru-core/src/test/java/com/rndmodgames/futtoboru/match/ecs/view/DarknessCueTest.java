@@ -10,6 +10,7 @@ import java.time.LocalTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.match.ecs.laws.OfficialComponent;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-DARKCUE: the referee's glance, the thicker match flares and the one-time caption as the light goes. */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class DarknessCueTest {
 
     private static final LocalDateTime DUSK_1890 = LocalDateTime.of(1890, 12, 13, 16, 0);

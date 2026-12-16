@@ -71,7 +71,7 @@ public final class LeagueDistributions {
     public record Payment(Club club, Distribution distribution, BigDecimal pounds, BigDecimal books) {
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static List<Distribution> cached;
 
     private LeagueDistributions() {
@@ -114,7 +114,7 @@ public final class LeagueDistributions {
         if (data == null) {
             return Collections.unmodifiableList(defaults());
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             List<Distribution> s = new ArrayList<>();
             for (DataRecord r : data.records("league_distribution", null)) {
                 Integer season = r.integer("season");
@@ -132,7 +132,7 @@ public final class LeagueDistributions {
             }
             s.sort(Comparator.comparingInt(Distribution::season));
             cached = Collections.unmodifiableList(s);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

@@ -1202,6 +1202,16 @@ public class GameData {
 
     private final DataReport report = new DataReport();
 
+    private final Object key = new Object();
+
+    /**
+     * What a static cache remembers of the data it was built from, to see that other data came (null for null). Never
+     * the data itself: 36 such caches each kept a whole old copy (about 200 MB) alive after a new game or a load.
+     */
+    public static Object keyOf(GameData data) {
+        return data == null ? null : data.key;
+    }
+
     /** Every record read, in load order (live or not). */
     private final List<DataRecord> loaded = new ArrayList<>();
     /** FIX-START-HOLIDAY: {@link #loaded} by kind, in load order ({@link #all} ran over every record on each call). */

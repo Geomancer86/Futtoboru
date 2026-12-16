@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.ScreenHarness;
 
 /** NAT-09, headless: the player page words a capped man's record and fits 1280x720 and 2560x1440. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CapsLineLayoutTest extends ScreenHarness {
 
     @Test

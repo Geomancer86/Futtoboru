@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** DIFF-01 (D67): the difficulty setting exists, is saved, lowers only, and changes nothing else yet. */
+@Tag("slow") // D111: 25 s, over the 2 s of a per-merge test
 class DifficultyTests extends BaseTest {
 
     private SaveGame game;

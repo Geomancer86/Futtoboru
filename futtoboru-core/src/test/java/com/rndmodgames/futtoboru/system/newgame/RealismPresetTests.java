@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** SET-PRESET: the Realism preset sets the rows it governs, a hand change is Custom, the save keeps it. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class RealismPresetTests {
 
     @AfterEach

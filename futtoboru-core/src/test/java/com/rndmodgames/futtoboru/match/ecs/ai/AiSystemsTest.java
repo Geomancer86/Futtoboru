@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.lang.management.ManagementFactory;
 import java.util.Locale;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -43,6 +44,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.system.Log;
 
 /** E-15: tactics (playing short, passengers), perception, decisions in a whole match world, cost per tick. */
+@Tag("slow") // D111: 2.7 s, over the 2 s of a per-merge test
 class AiSystemsTest {
 
     static final PitchGeometry PITCH = new PitchGeometry(PitchParams.defaults1888());

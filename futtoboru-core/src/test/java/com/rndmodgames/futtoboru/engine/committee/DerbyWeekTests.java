@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * RIV-01b: the derby week. A letter three days before a derby; the committee weighs a derby result more (a win lifts,
  * a defeat costs), the same for every club; the derby word is offered on a derby only and says what it does.
  */
+@Tag("slow") // D111: 19 s, over the 2 s of a per-merge test
 class DerbyWeekTests extends BaseTest {
 
     private final LocalDateTime from = LocalDateTime.of(1888, 11, 3, 12, 0);

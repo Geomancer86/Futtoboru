@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
  * P2-3: a 12-club cup (byes into round 2) is played through the single result path to a winner.
  * With the old generator the winner of R2M3 had no next tie and the cup never finished.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class CupBracketPlayThroughTests extends BaseTest {
 
     @Test

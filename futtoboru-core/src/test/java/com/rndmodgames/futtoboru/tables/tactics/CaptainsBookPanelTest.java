@@ -12,6 +12,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -47,6 +48,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * widgets, on its own and inside the tactic sheet; a line is added from the short lists and removed again; the
  * chasing plan is picked from the library; the captain's adherence is shown in words.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class CaptainsBookPanelTest extends BaseTest {
 
     private static final float EPS = 0.5f;

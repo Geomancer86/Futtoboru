@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Person;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.Provenance;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** HON-b: the "N of M men from the record" rule against the real data: sourced, generated, placeholder, no record, the switch. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class RecordMenCountTest {
 
     private static GameData data;

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /** F-01: the manager's orders, logged and applied by the sim at a given tick. */
+@Tag("slow") // D111: 41 s, over the 2 s of a per-merge test
 class MatchCommandTest {
 
     private static final EcsMatchInput INPUT = new EcsMatchInput("m1", new UniformPitch(Surface.DRY, PitchConditions.DRY));

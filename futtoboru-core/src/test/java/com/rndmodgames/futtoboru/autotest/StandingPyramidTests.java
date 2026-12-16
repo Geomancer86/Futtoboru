@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * country's pyramid, not only its own division: Liverpool 1965-66 sat 13th of 22 by size in Division One and got
  * "small" (a wage band topping out at 25 pounds); a small Division Four club still does; 1888 stays as it was.
  */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class StandingPyramidTests extends BaseTest {
 
     private static double size(Club c) {

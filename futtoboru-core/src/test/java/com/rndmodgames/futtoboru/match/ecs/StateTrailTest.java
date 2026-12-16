@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -12,6 +13,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 
 /** A-02: the per-minute state-hash trail and the first-bad-minute reporter. */
+@Tag("slow") // D111: 2.2 s, over the 2 s of a per-merge test
 class StateTrailTest {
 
     private static StateTrail trail(int hz, long... hashes) {

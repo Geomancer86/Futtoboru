@@ -12,6 +12,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -38,6 +39,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * myself" turns its places into pickers of men not in the first eleven, picking one puts him on the second sheet, and
  * "Leave it to the committee" gives it back. Another club's (read-only) sheet has no section.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TeamSheetSecondElevenLayoutTest extends BaseTest {
 
     private static boolean loadedVisUi;

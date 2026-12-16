@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
  * and a clear day plays bit for bit as with no adaptation at all. The pooled "shorter and lower" check plays whole
  * matches ({@link #inTheFogTheSidesPlayShorterAndLower}, slow tier).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class SightAdaptationMatchTest {
 
     private static final Sight THICK_FOG = new Sight(80, List.of());

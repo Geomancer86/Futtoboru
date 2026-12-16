@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -16,6 +17,7 @@ import org.junit.jupiter.api.Test;
  * answers by country and date, {@code home_championship.json} is still read, and a malformed file is refused with
  * validate.py's messages.
  */
+@Tag("slow") // D111: 10 s, over the 2 s of a per-merge test
 class NationalDataTests {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

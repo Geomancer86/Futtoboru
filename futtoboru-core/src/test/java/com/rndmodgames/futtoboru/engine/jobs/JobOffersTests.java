@@ -10,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** J-01: the job seeker's offers headless: once per post, lapsing, declined, accepted (the menu switches), negotiated. */
+@Tag("slow") // D111: 25 s, over the 2 s of a per-merge test
 class JobOffersTests extends JobGameTestBase {
 
     /** V-01: applying and then the club offering again gave two offer rows and two letters. */

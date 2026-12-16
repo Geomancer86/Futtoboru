@@ -20,6 +20,7 @@ import java.util.jar.JarOutputStream;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -27,6 +28,7 @@ import com.badlogic.gdx.files.FileHandle;
 import com.badlogic.gdx.utils.I18NBundle;
 
 /** BUNDLE-FRAG: language fragments load, merge over the base, fall back to en_uk and report duplicates. */
+@Tag("slow") // D111: 2.6 s, over the 2 s of a per-merge test
 class BundleFragmentsTest {
 
     private static final ClassLoader CL = BundleFragmentsTest.class.getClassLoader();

@@ -10,6 +10,7 @@ import java.lang.management.ManagementFactory;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.ashley.core.Entity;
@@ -56,6 +57,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * at its own familiarity; a side that does not know its tactic loses its places in spells (ECS), deterministic and
  * allocation-free; every club (the AI's too) gets its readings at kick-off through the same path; the report words.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TacticUnderstandingTest extends BaseTest {
 
     static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 9, 8, 15, 30);

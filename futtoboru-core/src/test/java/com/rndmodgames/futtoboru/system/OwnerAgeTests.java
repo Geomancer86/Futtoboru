@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.components.DateOfBirthSelectBox;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * FIX-OWNER-AGE: every start card's birth-year box (range ends and default) gives a man of 20-60 on the start day;
  * a profile from an earlier era is fitted at the start; a loaded save with an impossible owner age is repaired.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class OwnerAgeTests {
 
     @Test

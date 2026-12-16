@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * full control (core event ifab-1895-referee-full-control, 1 Sep 1895) fires in this season (PackALawsTest pins the
  * rule). Not a New Game start.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Pack95FollowOnTests extends BaseTest {
 
     @AfterAll

@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * G-11 and saves: the ids of the era events already announced are an optional save field (no saveVersion bump). They
  * survive save and load, so a reloaded game announces nothing twice; an older save has none.
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class EraSaveTests {
 
     @BeforeAll

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.engine.finances.GatePrice;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** RIV-01: a derby is a fixture of two listed rivals; its gate sells more, the same for any club. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class DerbiesTests extends BaseTest {
 
     private static Club club(SaveGame game, String dataId) {

@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 import java.util.stream.Collectors;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * its standing: a leading club turns a small-club secretary down with a reason, a small club takes him, and AI clubs
  * appoint by the same rule (D31).
  */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class JobApplicationStandingTests extends JobGameTestBase {
 
     private Club standing(String dataId, String standing) {

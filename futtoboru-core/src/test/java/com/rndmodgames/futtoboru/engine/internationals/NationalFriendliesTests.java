@@ -9,6 +9,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * notice, a free day and room in the window; the answer is deterministic; an accepted match joins the fixtures the
  * desk lists and InternationalPlay plays.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class NationalFriendliesTests extends BaseTest {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

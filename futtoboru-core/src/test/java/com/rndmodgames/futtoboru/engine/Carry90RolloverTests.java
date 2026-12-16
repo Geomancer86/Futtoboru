@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.system.data.CupFormat;
  * (League admission 6d) and FA Cup format (at most four qualifying rounds, 32 proper, 22 exempt) are the pack's, while 30 April 1890 still reads
  * 1889-90's (7 September, 50s, 4d).
  */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class Carry90RolloverTests extends BaseTest {
 
     static final LocalDate LAST_DAY = LocalDate.of(1890, 4, 30);

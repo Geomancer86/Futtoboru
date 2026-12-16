@@ -11,6 +11,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** J-01: the posts a club advertises, one opening per vacant post, and filled posts leaving the board. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class JobOpeningsTests extends JobGameTestBase {
 
     private static Set<Long> ids(List<Profession> professions) {

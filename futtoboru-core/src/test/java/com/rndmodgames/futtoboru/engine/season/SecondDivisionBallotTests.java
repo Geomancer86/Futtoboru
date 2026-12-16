@@ -13,6 +13,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -37,6 +38,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * losers who kept the clause (failed members first). D17: the candidates are the save's own clubs, nothing real is read.
  * Hand-built world: a 14-club League (clubs 0-13, best first), keen outsiders after it.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class SecondDivisionBallotTests extends BaseTest {
 
     private static final int MEMBERS = 14;

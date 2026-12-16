@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.stream.Collectors;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * G-11: rules code reads the era profile (goal nets, league points, the ECS laws), and the first-season
  * announcement (the points system, November 1888) reaches the inbox once, the same in every run.
  */
+@Tag("slow") // D111: 21 s, over the 2 s of a per-merge test
 class EraRulesTests extends BaseTest {
 
     private static EngineTestWorld world() {

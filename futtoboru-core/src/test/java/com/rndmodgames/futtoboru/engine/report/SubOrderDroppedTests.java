@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -20,6 +21,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * FIX-SUBORDER: a tactical order given at the interval that the instant result did not carry out (the one substitute
  * already gone on for the hurt man) is found, stored on the match, and named in the report with the reason.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class SubOrderDroppedTests {
 
     @Test

@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** ARG-RULES: a club's pase (market system PASE, from the data) bars a free signing of its man, the AI's clubs too. */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class PaseTests extends BaseTest {
 
     private static final LocalDate PROFESSIONAL = LocalDate.of(1935, 6, 1);

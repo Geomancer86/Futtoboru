@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.NewGameFixture;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.tables.person.PersonDisplay;
 
 /** REV-NAT66: a national manager's post reads as the side's manager, his name does not fade as idle, a competition shows its name. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class Nat66FixesTest extends ScreenHarness {
 
     @Test

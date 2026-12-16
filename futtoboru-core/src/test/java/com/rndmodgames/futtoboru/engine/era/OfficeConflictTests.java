@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * gets a choice letter; taking the post vacates the office, keeping the office refuses the post; an AI manager who is
  * the body's office-holder loses the post; a row without the rule bars nothing.
  */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class OfficeConflictTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1968, 5, 1);

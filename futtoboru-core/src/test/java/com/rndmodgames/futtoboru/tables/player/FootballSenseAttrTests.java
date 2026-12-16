@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.zip.GZIPInputStream;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -36,6 +37,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@code Perception} attribute appended last (old saves still load, earlier attributes keep their draws), the judges,
  * growth by appearances, ageing, and the change line.
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class FootballSenseAttrTests extends ScreenHarness {
 
     @Test

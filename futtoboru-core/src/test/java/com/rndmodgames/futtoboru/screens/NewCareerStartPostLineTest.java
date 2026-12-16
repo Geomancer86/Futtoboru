@@ -7,6 +7,7 @@ import java.lang.reflect.Proxy;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * day and its powers ("Secretary-manager: Decides: tactics, signings. ..." at Wolves in 1888), inside the stage at
  * 1280x720 and 960x540.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class NewCareerStartPostLineTest extends BaseTest {
 
     private static final float EPS = 0.5f;

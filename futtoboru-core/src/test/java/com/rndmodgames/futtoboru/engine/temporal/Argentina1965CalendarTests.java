@@ -18,6 +18,7 @@ import java.util.TreeSet;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -41,6 +42,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * (RP-37: opening 18 April, closing 19 December, the observed winter gap 19 July to 4 September); the staged results
  * are never read (D17). Also guards that the 1893 Argentine calendar did not move.
  */
+@Tag("slow") // D111: 2.7 s, over the 2 s of a per-merge test
 class Argentina1965CalendarTests extends BaseTest {
 
     private static final long SEED = 1965L;

@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Country;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * A sourced holder's side is listed as unavailable with its why line; the flow starts a 1965-66 career with no club in
  * a side the data allows, the desk shows on day one and Continue runs seven days.
  */
+@Tag("slow") // D111: 62 s, over the 2 s of a per-merge test
 class NationalStartTests {
 
     private static final long SEED = 1965L;

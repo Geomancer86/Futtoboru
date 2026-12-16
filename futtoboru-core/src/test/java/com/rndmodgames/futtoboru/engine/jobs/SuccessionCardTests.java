@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Person;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.tables.person.SuccessionCandidateCard;
  * SUCC-04: the candidate cards show exactly {@link Inheritance#preview}; an early hand-over (SUCC-07) lowers the
  * legacy of a kinded successor, not only of the committee's men.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class SuccessionCardTests extends JobGameTestBase {
 
     private RandomSource root;

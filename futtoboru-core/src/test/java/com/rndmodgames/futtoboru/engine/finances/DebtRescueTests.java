@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -38,6 +39,7 @@ import com.rndmodgames.futtoboru.engine.morale.Spirits;
  * PAR-RESCUE: the player's debt letter and the AI's monthly relief go through one path: the same club gets the same
  * money, trust and morale; a man in low spirits refuses; no letter when the club is within its means.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class DebtRescueTests extends BaseTest {
 
     private EngineTestWorld world;

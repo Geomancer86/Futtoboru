@@ -21,6 +21,7 @@ import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -37,6 +38,7 @@ import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
  * U-08: a friendly arranged by the manager, answered by letter the next day, played through the one result path
  * (league table untouched) with the gate booked to the home club.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 public class FriendlyArrangerTests extends BaseTest {
 
     private EngineTestWorld world;

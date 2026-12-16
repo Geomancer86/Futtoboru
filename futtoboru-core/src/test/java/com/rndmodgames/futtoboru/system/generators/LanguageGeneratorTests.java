@@ -14,6 +14,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Properties;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -30,6 +31,7 @@ import com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable;
  * R-11a: languages come only from upbringing, on the person's own fork: deterministic per seed and person, at the
  * sourced rates over many men, and the v2 -> v3 save step gives what a new game gives.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class LanguageGeneratorTests {
 
     private static GameData DATA = GameData.loadDefault();

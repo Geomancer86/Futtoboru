@@ -10,6 +10,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** ARGD-06: the paper is picked by country and date from data ({@code from}/{@code until}); no year in Java. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ArgentinePress65Tests {
 
     static Press press;

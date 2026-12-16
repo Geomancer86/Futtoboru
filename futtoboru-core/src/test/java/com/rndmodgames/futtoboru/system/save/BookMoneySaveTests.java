@@ -17,6 +17,7 @@ import java.util.zip.GZIPInputStream;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -41,6 +42,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * climbs to v9 with its books converted once (a second load does not convert again, the same figures come back and
  * the same pounds survive), and an English save is the same text after a round trip.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class BookMoneySaveTests {
 
     private static final String ARGENTINA = "saves/v0.6.2_1893_argentina_may.json.gz";

@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * after the career's last zone day, else the old spacing; a printed ground is the tie's venue, else the stage's default;
  * a level final is decided as its printed tie rule says; Primera B 1967 ends on its printed 5 August.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class SplitKnockOutStageTests {
 
     private static Split.Stage stage(String kind, String tie, List<String> days, List<String> grounds) {

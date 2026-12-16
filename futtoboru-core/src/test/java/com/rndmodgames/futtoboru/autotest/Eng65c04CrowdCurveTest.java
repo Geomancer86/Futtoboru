@@ -9,6 +9,7 @@ import java.util.Map;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.season.Leagues;
  * test code only, D17), capped by its ground: big clubs are no longer flat (Liverpool 29.9k v 46.3k), small ones no longer
  * overshoot (Blackburn 17.3k v 13.5k).
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class Eng65c04CrowdCurveTest extends BaseTest {
 
     static Career1965 run;

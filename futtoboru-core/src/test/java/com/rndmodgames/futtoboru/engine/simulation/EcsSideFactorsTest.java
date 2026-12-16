@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
  * the fatigue-scaled knock reach the ECS engine; a settled man costs nothing, so a settled match is bit for bit as
  * before (the golden below was taken on the code before ENG-SIDE).
  */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class EcsSideFactorsTest extends BaseTest {
 
     private static final LocalDateTime KICK_OFF = LocalDateTime.of(1888, 10, 6, 15, 0);

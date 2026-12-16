@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.system.data.IdAllocator;
  * CUP-02: a cup's next edition is entered by rule from this save's world: every club with an XI and a ground, the
  * clubs that went furthest in this save's last edition exempt, qualifying rounds sized to the rest.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class CupEntryTests {
 
     private final SaveGame game = new SaveGame();

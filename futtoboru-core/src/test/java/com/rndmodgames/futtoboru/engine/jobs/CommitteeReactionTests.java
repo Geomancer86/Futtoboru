@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.data.jobs.JobOpening;
  * fame and the club's means); showing the letter earns trust and may bring a counter-offer; the paper prints notable
  * approaches; an AI club counters for its own approached secretary by the same rule; no punishment for declining.
  */
+@Tag("slow") // D111: 35 s, over the 2 s of a per-merge test
 class CommitteeReactionTests extends JobGameTestBase {
 
     private static final BigDecimal SMALL = new BigDecimal("5.00");

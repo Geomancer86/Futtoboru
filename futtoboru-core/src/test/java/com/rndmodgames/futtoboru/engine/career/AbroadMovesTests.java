@@ -11,6 +11,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * continent, half in another), months to settle by the language he lacks, the foreign-coach era rule (absent =
  * allowed), and AI men judged by the same rules as the player (D31).
  */
+@Tag("slow") // D111: 30 s, over the 2 s of a per-merge test
 class AbroadMovesTests extends BaseTest {
 
     private SaveGame game;

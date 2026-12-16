@@ -28,7 +28,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  */
 public final class Tournament {
 
-    private static GameData cachedData;
+    private static Object cachedData; // GameData.keyOf: never the data itself
     private static long cachedSeed;
     private static List<Result> cached;
 
@@ -535,9 +535,9 @@ public final class Tournament {
         if (data == null) {
             return new ArrayList<>();
         }
-        if (cached == null || data != cachedData || seed != cachedSeed) {
+        if (cached == null || GameData.keyOf(data) != cachedData || seed != cachedSeed) {
             cached = playAll(data, seed);
-            cachedData = data;
+            cachedData = GameData.keyOf(data);
             cachedSeed = seed;
         }
         return cached;

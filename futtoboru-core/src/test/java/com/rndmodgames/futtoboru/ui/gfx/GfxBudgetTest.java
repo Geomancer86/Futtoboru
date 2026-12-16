@@ -14,11 +14,13 @@ import java.util.List;
 import java.util.Set;
 import java.util.stream.Stream;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.view.perf.FrameProfile;
 
 /** FUT-03 C-15: no unread knobs, a budget per quality tier, and no new use of the cosmetic random source. */
+@Tag("slow") // D111: 2.2 s, over the 2 s of a per-merge test
 class GfxBudgetTest {
 
     private static final Path MAIN = Paths.get("src", "main", "java");

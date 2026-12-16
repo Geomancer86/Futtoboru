@@ -7,12 +7,14 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** W-01 (D63): the world setting: Historical by default, kept by the save, presets set it, B greyed under Living History. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class WorldModeTests {
 
     @Test

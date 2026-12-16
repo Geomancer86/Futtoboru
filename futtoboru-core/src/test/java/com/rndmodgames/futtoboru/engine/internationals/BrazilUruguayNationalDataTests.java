@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /** NAT-D-BR-URU (D88): Brazil and Uruguay are national sides for 1965-72: selection, posts, windows, 1967 Sudamericano. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class BrazilUruguayNationalDataTests extends BaseTest {
 
     private static GameData DATA = GameData.loadDefault();

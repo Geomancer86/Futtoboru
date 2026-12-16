@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** ENGREV-07: only a rival in the player's own league writes a letter; the others go to the news digest alone. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class RivalTrainerNewsTests extends BaseTest {
 
     @Test

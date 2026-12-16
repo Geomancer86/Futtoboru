@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * numbers 0) the shipped path still saves the same text, and the TR-IND hook off ({@link IndividualTraining#off})
  * changes nothing. With the AI's work on, the text moves (AI clubs give individual work on purpose, D31).
  */
+@Tag("slow") // D111: 70 s, over the 2 s of a per-merge test
 class TrainingGridPinTests extends BaseTest {
 
     private static TrainingRules trainingRules() {

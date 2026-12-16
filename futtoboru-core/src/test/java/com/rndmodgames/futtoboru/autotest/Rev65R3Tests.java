@@ -4,12 +4,14 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** REV65-R3: Argentine words for money, season and laws-year lines; no "of null" for a referee with no town. */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class Rev65R3Tests extends BaseTest {
 
     @Test

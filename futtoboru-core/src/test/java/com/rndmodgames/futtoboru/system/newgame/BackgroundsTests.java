@@ -10,6 +10,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** CAREER-07: the five backgrounds, their start values, the clerk default, old saves and the AI's secretaries. */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class BackgroundsTests extends BaseTest {
 
     private static final LocalDateTime START = LocalDateTime.of(1888, 9, 1, 0, 0);

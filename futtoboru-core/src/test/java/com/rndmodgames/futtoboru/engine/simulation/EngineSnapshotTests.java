@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.body.Traits;
 
 /** F-07b: a match keeps the engine inputs it was played with, so watching it again ignores later rating changes. */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 public class EngineSnapshotTests extends BaseTest {
 
     @Test

@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.tables.player;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
  * FIX-PLAYERPAGE-960 (D31), headless: the base player page (a sourced man with a career, a generated youngster, and an
  * AI club's man) fits 1280x720 and 960x540 and asks for no more than its scroll pane's width.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class PlayerPage960LayoutTest extends ScreenHarness {
 
     private static final float[][] PAGE_SIZES = { { 1280, 720, 1 }, { 960, 540, 1 } };

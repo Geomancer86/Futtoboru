@@ -10,6 +10,7 @@ import java.util.Locale;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Country;
@@ -21,6 +22,7 @@ import com.rndmodgames.localization.GameFormat;
  * ECO-04 (D73 Q1 A): {@link Amount} and {@link Money#format(Amount, LocalDate, Currencies.Table, Locale)} goldens:
  * £sd before Decimal Day byte for byte with the old formatter, decimal pounds after it, m$n, whole lire, DM.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class AmountFormatTests {
 
     private static final LocalDate Y1888 = LocalDate.of(1888, 9, 8);

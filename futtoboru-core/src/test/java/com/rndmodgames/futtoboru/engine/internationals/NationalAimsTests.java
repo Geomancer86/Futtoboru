@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** NAT-20: aim levels, verdicts on confidence and reputation, dismissal of the player and of an AI manager. */
+@Tag("slow") // D111: 2.9 s, over the 2 s of a per-merge test
 class NationalAimsTests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1966, 8, 1);

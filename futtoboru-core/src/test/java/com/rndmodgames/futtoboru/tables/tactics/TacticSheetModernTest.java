@@ -13,6 +13,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -49,6 +50,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * takers) fits 1280x720 and 2560x1440 without clipping or overlap, hides the steps no engine plays, saves a choice to
  * the tactic and reads it back; the 1890 sheet is still the notched one.
  */
+@Tag("slow") // D111: 16 s, over the 2 s of a per-merge test
 class TacticSheetModernTest extends BaseTest {
 
     private static final float EPS = 0.5f;

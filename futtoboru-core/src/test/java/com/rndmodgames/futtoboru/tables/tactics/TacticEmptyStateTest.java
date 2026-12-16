@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.nio.file.Path;
 import java.util.ArrayList;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** TACUI-BLANK: every way the Tactics screen can open without a club, squad or readable sheet says why. */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class TacticEmptyStateTest extends ScreenHarness {
 
     private static TacticSheetScreenTable sheet(Path dir) {

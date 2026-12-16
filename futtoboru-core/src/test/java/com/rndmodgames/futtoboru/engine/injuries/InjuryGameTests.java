@@ -12,6 +12,7 @@ import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -35,6 +36,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * path), a club short of fit men plays short, injuries happen in simulated matches of every club, the recorder gives
  * days out and the player's club a letter, the daily recovery brings men back, and the same seed gives the same.
  */
+@Tag("slow") // D111: 12 s, over the 2 s of a per-merge test
 class InjuryGameTests extends BaseTest {
 
     private static final LocalDateTime DAY = LocalDateTime.of(1888, 9, 1, 15, 0);

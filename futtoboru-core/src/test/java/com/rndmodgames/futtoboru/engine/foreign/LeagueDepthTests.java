@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Season;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * C2-16 (COMPETITIONS_V2 section 3): a league's dated depth (full, quick, digest), and ForeignLeagues as the generic
  * digest reader: a second league from its own test CSV runs only in its digest seasons; Argentina stays a digest.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class LeagueDepthTests {
 
     private static final String TWO = "digest-two";

@@ -10,6 +10,7 @@ import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.ExhibitionPlan;
@@ -17,6 +18,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** E-02 S3: the per-match context and the anachronism guard on the shipped core table (4.7). */
+@Tag("slow") // D111: 8 s, over the 2 s of a per-merge test
 class AtmosphereContextTest {
 
     private static Match match(int type, LocalDateTime when) {

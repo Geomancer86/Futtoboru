@@ -10,6 +10,7 @@ import java.time.LocalDate;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -36,6 +37,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
  * TB-10: the producer could not find the board (it sat behind a button on the team sheet). It is now on top of the
  * player's team sheet and a menu entry of its own; another club's read-only sheet shows no board.
  */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class TeamSheetBoardTest extends BaseTest {
 
     private static boolean loadedVisUi;

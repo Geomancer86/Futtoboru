@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Match;
@@ -16,6 +17,7 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-SQUIBS: the excursion rule, squibs only on excursion days, in the away pocket, a closed form of the seed. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class SquibsTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

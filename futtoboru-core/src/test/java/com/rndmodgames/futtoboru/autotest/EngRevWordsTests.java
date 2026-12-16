@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -12,6 +13,7 @@ import com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** ENG-REV: the small word fixes the England 1965-66 review found (ENGREV-02..05 and the manager-rung words). */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class EngRevWordsTests extends BaseTest {
 
     @Test

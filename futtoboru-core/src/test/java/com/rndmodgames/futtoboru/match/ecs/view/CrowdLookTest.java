@@ -8,11 +8,13 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** VIEW-CROWD65: the crowd's props by date, read from the shipped atmosphere table (placeholder curves, D30). */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CrowdLookTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

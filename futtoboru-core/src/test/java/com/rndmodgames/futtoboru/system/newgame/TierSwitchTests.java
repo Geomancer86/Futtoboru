@@ -10,6 +10,7 @@ import java.util.Map;
 import java.util.TreeMap;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * decides the country's leagues: Argentina is T1 in the 1965 pack, so they build and run in full and its digest is
  * retired there; a pack without tiers (England 1888) resolves as before.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class TierSwitchTests {
 
     private static final String PRIMERA = ForeignLeagues.ARGENTINA;

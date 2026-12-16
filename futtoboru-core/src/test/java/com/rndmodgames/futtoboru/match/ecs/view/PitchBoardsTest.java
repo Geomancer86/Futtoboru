@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * along both touchlines and behind both goals, gaps where the benches stand, the photographers crouch and the players
  * walk out, the same boards for the same ground and season, no brand outside its era window. Placeholder looks (D30).
  */
+@Tag("slow") // D111: 5 s, over the 2 s of a per-merge test
 class PitchBoardsTest {
 
     private static final AtmosphereEra ERA = GameData.loadDefault().atmosphere();

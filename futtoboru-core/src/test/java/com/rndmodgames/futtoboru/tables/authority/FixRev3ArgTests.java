@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Authority;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.tables.competitions.EuropeHistoryCard;
 import com.rndmodgames.futtoboru.tables.history.HistoryScreenTable;
 
 /** FIX-REV3-ARG: REV3-04 dated body name, -05 history default and club names, -06 empty competitions, -12 year dates. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FixRev3ArgTests {
 
     @Test

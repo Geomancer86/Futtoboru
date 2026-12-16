@@ -47,7 +47,7 @@ public final class CommitteeNight {
     public static final String DERBY_DEFEAT_WEIGHT = "derby-defeat-weight";
     public static final String DERBY_LETTER_DAYS = "derby-letter-days";
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Map<String, Double> cached;
 
     private CommitteeNight() {
@@ -75,7 +75,7 @@ public final class CommitteeNight {
         if (data == null) {
             return defaults();
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, Double> m = defaults();
             for (DataRecord r : data.all(GameData.COMMITTEE_RULE)) {
                 BigDecimal v = r.has("value") ? r.decimal("value") : null;
@@ -84,7 +84,7 @@ public final class CommitteeNight {
                 }
             }
             cached = m;
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

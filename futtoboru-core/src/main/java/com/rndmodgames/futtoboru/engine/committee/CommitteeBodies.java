@@ -23,7 +23,7 @@ public final class CommitteeBodies {
     public static final String BOARD = "board";
     public static final String COMISION_DIRECTIVA = "comision-directiva";
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Ladder cached;
 
     private CommitteeBodies() {
@@ -72,9 +72,9 @@ public final class CommitteeBodies {
         if (data == null) {
             return null;
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             cached = Ladder.of(data);
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

@@ -4,11 +4,13 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** ARGD-05: a derby carries the rivalry's own name from the club data; a pair the data does not name has none. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class RivalryNameTests {
 
     private static GameData DATA = GameData.loadDefault();

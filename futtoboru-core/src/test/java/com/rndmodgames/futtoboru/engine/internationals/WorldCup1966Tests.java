@@ -11,12 +11,14 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** H-14a: the sixteen sides and four groups load, and the tournament has a winner and round news, deterministically. */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class WorldCup1966Tests extends BaseTest {
 
     @Test

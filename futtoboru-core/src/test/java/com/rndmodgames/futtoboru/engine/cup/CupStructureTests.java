@@ -17,6 +17,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonValue;
@@ -34,6 +35,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * 1927-28, none before), the bracket each club enters at its round ({@link CupBracketGenerator#generateStructuredBracket}),
  * the regional and seeded draws and an opt-in cup's decliners.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class CupStructureTests {
 
     private static String faCup;

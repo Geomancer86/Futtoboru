@@ -13,6 +13,7 @@ import java.util.Map;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.DynamicTest;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.TestFactory;
 
@@ -61,6 +62,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * which steps moved and why. A change that claims "bit for bit" for sides without a step must leave every other golden
  * here untouched. Cost: about 0.4 s a golden after the data loads, so the class stays in the fast tier.
  */
+@Tag("slow") // D111: 11 s, over the 2 s of a per-merge test
 class EcsStepGoldenTest {
 
     private static final int HALF = 10;

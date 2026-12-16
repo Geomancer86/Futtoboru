@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.tables.national.NationalUx;
 import com.rndmodgames.localization.GameFormat;
 
 /** FIX-NATARG-B (NATARG-02, 04, 05, 07, 08): newspaper tab, period names, plurals, the national ledger, a filled year. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class FixNatargBTests extends BaseTest {
 
     private static GameData DATA = GameData.loadDefault();

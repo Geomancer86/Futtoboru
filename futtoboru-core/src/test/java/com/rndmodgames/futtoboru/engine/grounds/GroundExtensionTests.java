@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** GP-09c: the chairman's yes starts works; capacity dips, then rises on the date; AI clubs near capacity build too. */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class GroundExtensionTests extends BaseTest {
 
     private static final LocalDateTime NOW = LocalDateTime.of(1889, 1, 7, 12, 0); // a Monday, mid season

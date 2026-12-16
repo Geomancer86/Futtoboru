@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.HashMap;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.finances.Budget;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** BUG-08: the weekly judgement reads the club's debt level directly, for every club (no listener). */
+@Tag("slow") // D111: 14 s, over the 2 s of a per-merge test
 class CommitteeDebtTests extends BaseTest {
 
     private SaveGame game;

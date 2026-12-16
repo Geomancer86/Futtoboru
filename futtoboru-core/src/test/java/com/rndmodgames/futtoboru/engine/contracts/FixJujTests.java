@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.futtoboru.system.generators.NamePool;
 
 /** FIX-JUJ (D31): JUJ-03 fill target, JUJ-04 club pay scale, JUJ-05 unpaid men, JUJ-07 famous coaches' surnames. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class FixJujTests extends BaseTest {
 
     private static PlayerContract contract(Club club, long id, String wage, boolean amateur) {

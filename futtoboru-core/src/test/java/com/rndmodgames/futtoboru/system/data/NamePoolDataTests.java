@@ -8,6 +8,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonValue;
@@ -16,6 +17,7 @@ import com.badlogic.gdx.utils.JsonValue;
  * RG-1a (D75, REGENS.md §6.1): {@code core/names/<country>.json} (tools/data/build_name_pools.py) loads through the
  * GameData spec {@code name_pool}, and a malformed pool is refused with validate.py's messages.
  */
+@Tag("slow") // D111: 17 s, over the 2 s of a per-merge test
 class NamePoolDataTests {
 
     private static final String GOOD = "[{\"country\": \"scotland\", \"generatedBy\": \"t\", \"barRule\": \"r\","

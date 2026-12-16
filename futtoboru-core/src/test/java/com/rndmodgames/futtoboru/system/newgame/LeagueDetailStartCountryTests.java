@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.system.newgame.LeagueDetail.Value;
  * and Ireland) resolves the Scottish League Full and playable as the start and England by its preset row; English
  * 1888 and Argentine 1893 starts are unchanged.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class LeagueDetailStartCountryTests {
 
     private static GameData data;

@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.function.UnaryOperator;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.language.LanguageRate;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule.Kind;
  * R-02 / R-11a: the recruitment and language files load with the same strict checks as tools/data/validate.py, get
  * their ids.json numbers, and the read-only lookups give the sourced rules and rates by date.
  */
+@Tag("slow") // D111: 17 s, over the 2 s of a per-merge test
 class RecruitmentLanguageDataTests {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

@@ -9,6 +9,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -22,6 +23,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** TR-2t: four plan templates change the week in one press and the next trainer's note says so. */
+@Tag("slow") // D111: 23 s, over the 2 s of a per-merge test
 class TrainingTemplateTests extends BaseTest {
 
     private SaveGame game;

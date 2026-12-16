@@ -18,6 +18,7 @@ import java.util.Set;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonWriter.OutputType;
@@ -43,6 +44,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * worlds (the shipped 1888-1926 record and the built-in default, with and without a season pack's format) and for
  * 1927-28 (the shipped structure block and record: the holders the graph names are last season's winners).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class QualificationParityTests {
 
     private static List<Qualification.Rule> shipped;

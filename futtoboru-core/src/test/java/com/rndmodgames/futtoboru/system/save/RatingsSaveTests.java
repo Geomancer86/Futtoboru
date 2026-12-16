@@ -11,6 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.backends.headless.HeadlessApplication;
@@ -26,6 +27,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** F-06: a match's ratings are an optional field of the stored match: they survive a save, an older save has none. */
+@Tag("slow") // D111: 7 s, over the 2 s of a per-merge test
 class RatingsSaveTests {
 
     @BeforeAll

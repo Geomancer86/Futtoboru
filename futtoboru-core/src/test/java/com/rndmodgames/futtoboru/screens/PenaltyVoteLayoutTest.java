@@ -12,6 +12,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
@@ -41,6 +42,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * position (the chosen one greyed) and the Standing; once decided it shows the outcome, and the result letter its
  * "why" line. It lays out at 1280x720 and 2560x1440; other letters get no actions.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class PenaltyVoteLayoutTest extends BaseTest {
 
     private static GL20 previousGl;

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -29,6 +30,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * with every pass on (stand-in players included), headless runs never ask for art, and the art loads under
  * {@link NoGl} onto one atlas page.
  */
+@Tag("slow") // D111: 2.5 s, over the 2 s of a per-merge test
 class ViewPassesTest {
 
     @AfterEach

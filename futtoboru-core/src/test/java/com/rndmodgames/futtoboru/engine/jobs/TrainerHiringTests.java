@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /** TRN-01 + TRN-02: notice, advert, applicants by letter, the committee's vote, the AI clubs' turnover, the save. */
+@Tag("slow") // D111: 22 s, over the 2 s of a per-merge test
 class TrainerHiringTests extends BaseTest {
 
     private SaveGame game;

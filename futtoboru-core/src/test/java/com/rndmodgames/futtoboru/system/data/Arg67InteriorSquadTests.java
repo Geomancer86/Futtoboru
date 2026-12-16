@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -15,6 +16,7 @@ import org.junit.jupiter.api.Test;
  * every one reads as on the record (a source, not generated), and the filler men beside them (and the whole of Talleres and
  * Belgrano, which no source prints for 1967) read as generated, so the game marks them (FILLER-MARK, QM-01).
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class Arg67InteriorSquadTests {
 
     private static GameData data;

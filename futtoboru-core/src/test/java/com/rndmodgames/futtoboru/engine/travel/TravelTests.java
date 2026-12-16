@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * TRAVEL-01: the journey to an away match: distance from the grounds' places, the cost of each plan, the freshness the
  * men arrive with, the AI clubs' standing policy, and the deterministic booking at kick-off.
  */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class TravelTests {
 
     private static final TravelRules R = TravelRules.CODE;

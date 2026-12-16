@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** FIX-CUP65-C: the cup ceremony letters (CUP65-08), the review after the finals (09), the trainer review days (12). */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class FixCup65CTests extends BaseTest {
 
     @Test

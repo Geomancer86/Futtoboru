@@ -8,6 +8,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
@@ -27,6 +28,7 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
  * book and the 1965 sheet at 1920x1080, and a save made before the board (no library, no tactic on the sheet, no
  * role/offset maps) opens the graphical board.
  */
+@Tag("slow") // D111: 21 s, over the 2 s of a per-merge test
 class TacticUiAuditTest extends ScreenHarness {
 
     private static final float[] FULL_HD = { 1920, 1080, 1.5f };

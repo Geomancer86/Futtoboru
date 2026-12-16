@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -22,6 +23,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * RAT-E8 (D46/D62): the "why" line of a man's rating: built from evidence (zeros omitted, period wording), by hand, or
  * from the c = 0 prior; another club's man shows only the public facts; and the player page holds it at every size.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class RatingBasisLineTests extends ScreenHarness {
 
     private static RatingBasis evidence(Integer apps, Integer goals, Integer cup, Integer caps, boolean captain, double c) {

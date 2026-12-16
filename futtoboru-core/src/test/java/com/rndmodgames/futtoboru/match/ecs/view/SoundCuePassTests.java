@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.ui.gfx.NoGl;
  * the post gives a woodwork cue on the tick of the strike; a ball rolling untouched is silent; speed thins the cues;
  * and the same seeded match has the same state hash with the pass on, off, or no viewer at all.
  */
+@Tag("slow") // D111: 2.7 s, over the 2 s of a per-merge test
 class SoundCuePassTests {
 
     private static SoundCuePass pass(ViewFrame f) {

@@ -9,11 +9,13 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.List;
 import java.util.function.UnaryOperator;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** LD-01 (D73, docs/design/LEAGUE_DETAIL.md): the Detail words and their aliases, detail/presets.json loads and checks. */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class DetailPresetsTests {
 
     private static final GameData.Source BASE = new GameData.ClasspathSource("gamedata");

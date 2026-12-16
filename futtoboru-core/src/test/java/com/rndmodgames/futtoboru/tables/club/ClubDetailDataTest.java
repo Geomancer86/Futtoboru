@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** F-18: the facts behind the club front page. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ClubDetailDataTest {
 
     private static Club club(long id, String name) {

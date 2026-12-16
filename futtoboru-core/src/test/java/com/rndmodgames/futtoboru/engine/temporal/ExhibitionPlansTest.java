@@ -10,6 +10,7 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.Json;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds.Kind;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /** E-05 S5 + S6: the lamp kinds and rules from the shipped data, and the seeded failure draw. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class ExhibitionPlansTest {
 
     private static final ExhibitionKinds KINDS = GameData.loadDefault().exhibitions();

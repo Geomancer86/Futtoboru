@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.simulation;
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 /**
  * P2-2: one result path for league and cup matches.
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 public class MatchResultRecorderTests extends BaseTest {
 
     private EngineTestWorld world;

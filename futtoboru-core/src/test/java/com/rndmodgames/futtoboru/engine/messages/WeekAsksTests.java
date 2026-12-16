@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.season.SplitYear;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** WK-02: at most six asks on the desk; the five newer kinds wait in Also this week unless they expire today. */
+@Tag("slow") // D111: 3 s, over the 2 s of a per-merge test
 class WeekAsksTests extends BaseTest {
 
     /** A Wednesday. */

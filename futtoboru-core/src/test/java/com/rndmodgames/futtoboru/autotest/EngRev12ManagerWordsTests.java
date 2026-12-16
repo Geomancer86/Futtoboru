@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.Properties;
 import java.util.regex.Pattern;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -19,6 +20,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * says committee / secretary; the base rung keeps its words. Only the real bodies' own words stay (a management,
  * selection or cup committee; a League, Association or Alliance secretary).
  */
+@Tag("slow") // D111: 4 s, over the 2 s of a per-merge test
 class EngRev12ManagerWordsTests extends BaseTest {
 
     private static final Pattern OLD = Pattern.compile("committee|secretar", Pattern.CASE_INSENSITIVE);

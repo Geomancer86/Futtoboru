@@ -8,6 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.util.Map;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.utils.JsonReader;
@@ -23,6 +24,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
  * made before PACK-89 stored those numbers, so an 1889-90 career still resolves them to the same clubs, grounds and
  * men: with every pack loaded, core-only, and in the 1889-90 start world.
  */
+@Tag("slow") // D111: 13 s, over the 2 s of a per-merge test
 class MovedRecordsKeepNumbersTests extends BaseTest {
 
     @AfterAll

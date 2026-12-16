@@ -183,7 +183,7 @@ public final class FxRates {
         }
     }
 
-    private static GameData cachedFor;
+    private static Object cachedFor; // GameData.keyOf: never the data itself
     private static Table cached;
 
     private FxRates() {
@@ -205,7 +205,7 @@ public final class FxRates {
         if (data == null) {
             return new Table(Map.of(), Map.of(), Currencies.table(null));
         }
-        if (data != cachedFor) {
+        if (GameData.keyOf(data) != cachedFor) {
             Map<String, List<Rate>> by = new HashMap<>();
             Map<String, Map<String, List<Rate>>> others = new HashMap<>();
             for (DataRecord r : data.records("exchange_rate", null)) {
@@ -238,7 +238,7 @@ public final class FxRates {
             Map<String, Map<String, List<Rate>>> otherSorted = new HashMap<>();
             others.forEach((m, v) -> otherSorted.put(m, Collections.unmodifiableMap(sortByDay(v))));
             cached = new Table(sortByDay(by), otherSorted, Currencies.table(data));
-            cachedFor = data;
+            cachedFor = GameData.keyOf(data);
         }
         return cached;
     }

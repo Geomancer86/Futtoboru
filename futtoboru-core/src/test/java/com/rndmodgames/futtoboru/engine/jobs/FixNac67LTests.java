@@ -9,6 +9,7 @@ import java.time.LocalDateTime;
 import java.util.HashSet;
 import java.util.Set;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -21,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** FIX-NAC67-L: the AI trainer review is spread over the turn window; a new trainer writes a letter. */
+@Tag("slow") // D111: 9 s, over the 2 s of a per-merge test
 class FixNac67LTests extends BaseTest {
 
     @Test

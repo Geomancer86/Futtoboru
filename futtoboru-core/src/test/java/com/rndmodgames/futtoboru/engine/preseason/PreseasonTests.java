@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -32,6 +33,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * FS-01: the first-day committee letter (once, with the season's expectations and the wage band) and the presented
  * August (items on their dates, cleared when done, none from the first League match on, saved with the game).
  */
+@Tag("slow") // D111: 37 s, over the 2 s of a per-merge test
 class PreseasonTests extends BaseTest {
 
     private SaveGame game;

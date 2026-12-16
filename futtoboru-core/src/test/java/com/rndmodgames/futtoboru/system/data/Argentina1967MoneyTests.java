@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.system.data;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 /**
@@ -11,6 +12,7 @@ import org.junit.jupiter.api.Test;
  * turns them into m$n at the dated rate, 350 m$n per US$ from 13 Mar 1967 x 2.8 US$ per pound, so one pence is about
  * 4.08 m$n and the League ticket reads about 99 m$n upper bound, 59 charged, the 1965 anchor.
  */
+@Tag("slow") // D111: 6 s, over the 2 s of a per-merge test
 class Argentina1967MoneyTests {
 
     /** 350 m$n per US$ x 2.8 US$ per pound, 240 pence to the pound */

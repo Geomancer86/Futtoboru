@@ -146,7 +146,7 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 ## Test tiers (T-01, D27: DarkBlade's cycle, from Gradle to Maven)
 | Tier | Command | What |
 |---|---|---|
-| fast | `./mvnw -B verify` (default) | every test without a tag (~600 tests; the net-1 gate) |
+| fast | `./mvnw -B verify` (default) | every test without a tag (4,287 tests, 6.5 min on BOOK3PRO, 2026-12-16; the per-merge gate, D111: a class over 2 s is `slow` and runs nightly) |
 | slow | `-Pslow` | `@Tag("slow")` (and the old `season`): full seasons, save round trips, seeded databases |
 | full | `-Pfull` | fast + slow |
 | smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0; and `PlaythroughIT` (Q-01): `PlaythroughTour` plays the jar by clicking (new game both ways, every menu entry, job applied/accepted, draws, first match watched on the new engine), fails on an exception, a `Log.error` or a stuck screen; log `futtoboru-desktop/target/playthrough.log`; locally `tools/ui/playthrough.sh` (failsafe, after `package`; skipped without a display) |

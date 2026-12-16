@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Kin;
@@ -32,6 +33,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * SUCC-06 (D83 Q-1, Q-6): the schooling letter of a child seeds his start profile; the owner's family gives heir cards
  * (daughters always, labelled in Historical mode); an heir under the data's minimum age carries a penalty and its why line.
  */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class HeirCardTests extends JobGameTestBase {
 
     private RandomSource root;

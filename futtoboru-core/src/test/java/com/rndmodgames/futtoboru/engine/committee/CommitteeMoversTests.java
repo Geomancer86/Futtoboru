@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.finances.Budget;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /** WHY-01a: the committee keeps what moved it in each weekly judgement, heaviest first, for every club. */
+@Tag("slow") // D111: 15 s, over the 2 s of a per-merge test
 class CommitteeMoversTests extends BaseTest {
 
     private SaveGame game;

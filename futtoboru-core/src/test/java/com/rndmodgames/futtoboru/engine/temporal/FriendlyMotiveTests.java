@@ -11,6 +11,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -28,6 +29,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * same friendlies; and, with the motive set and friendlies delegated, the committee arranges a friendly that carries a
  * one-line reason naming the motive (and none when no motive is set). A new 1888-89 game, seed 1888.
  */
+@Tag("slow") // D111: 18 s, over the 2 s of a per-merge test
 class FriendlyMotiveTests extends BaseTest {
 
     private static final LocalDate MONDAY = LocalDate.of(1888, 9, 3);
