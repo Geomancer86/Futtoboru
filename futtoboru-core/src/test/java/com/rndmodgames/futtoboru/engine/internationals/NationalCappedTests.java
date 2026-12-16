@@ -94,12 +94,13 @@ class NationalCappedTests extends BaseTest {
         }
         int linked = 0;
         for (NationalData.Capped c : active) {
-            assertFalse(pool.contains(c.person()), c.id() + ": a capped row's own record is history only");
-            if (c.link() != null && clubMen.contains(c.link())) {
+            assertTrue(!pool.contains(c.person()) || !c.person().startsWith("nat-"),
+                    c.id() + ": a capped row's own record is history only");
+            if (clubMen.contains(c.person()) || c.link() != null && clubMen.contains(c.link())) { // NATARG-10: D108
                 linked++;
             }
         }
-        assertTrue(linked > 0, "men linked by a printed link are the club men of the world");
+        assertTrue(linked >= 60, "the printed men are the club men of the world: " + linked + " of " + active.size());
         for (String id : pool) {
             assertTrue(clubMen.contains(id), id + " is a club man");
         }

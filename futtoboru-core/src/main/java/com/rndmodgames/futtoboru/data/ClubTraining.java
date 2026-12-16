@@ -33,6 +33,8 @@ public class ClubTraining implements Serializable {
      * the secretary never set one (optional; null = no).
      */
     private Boolean trainerWeek;
+    /** SHEET-INDIV: true once the player set or stopped a man's own work: the trainer then leaves them to him (null = no) */
+    private Boolean ownIndividual;
     /** TR-2t: the plan template id the week came from (null = set by hand or the era plan untouched). */
     private String template;
     private List<SpecialTrainingWeek> weeks = new ArrayList<>();
@@ -98,6 +100,14 @@ public class ClubTraining implements Serializable {
      * the week handed back to the trainer, the grid edited. The pre-season letter "The training of the men" is answered
      * by any of these, not only by a hand-made plan (optional: an older save reads null).
      */
+    public boolean isOwnIndividual() {
+        return Boolean.TRUE.equals(ownIndividual);
+    }
+
+    public void setOwnIndividual(boolean ownIndividual) {
+        this.ownIndividual = ownIndividual ? Boolean.TRUE : null;
+    }
+
     public boolean isTrainerWeek() {
         return Boolean.TRUE.equals(trainerWeek);
     }

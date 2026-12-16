@@ -502,7 +502,10 @@ public final class Training {
                 TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse
             }
             IndividualTraining.tidy(club, today.toLocalDate()); // TR-IND: ended work and men gone drop off
-            if (club != game.getCurrentClub() && today.getDayOfWeek() == DayOfWeek.MONDAY) {
+            // SHEET-INDIV (D31): an untouched club's trainer gives men their own work too, as at an AI club: without it the
+            // player's worn and hurt men never had the rest and walking cures every rival's had, all season long
+            if ((club != game.getCurrentClub() || trainerSets && !t.isOwnIndividual())
+                    && today.getDayOfWeek() == DayOfWeek.MONDAY) {
                 IndividualTraining.aiPick(game, club, today.toLocalDate(), rules); // TR-IND (D31): by the profile
             }
             rollWeek(game, club, t, today, rules, messages);

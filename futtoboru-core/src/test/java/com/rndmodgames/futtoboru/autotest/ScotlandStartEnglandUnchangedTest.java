@@ -28,7 +28,10 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
 
     static final LocalDate UNTIL = LocalDate.of(1888, 9, 30);
 
-    static final String START_DIGEST = "37edd75520ac828d/35/35";
+    // FIX-PIN-1216 re-pin (was 37edd75520ac828d/35/35), bisected on first-parent develop, club rows compared, all intended:
+    // FIX-REV88-09c (98f17701d: day-one bills trimmed to the means), ECO88-01 (302380d94: means and asks), ECO-COVER
+    // (c255aa9dc: sourced balances back to 300), CAL-GATE88 (be5d79aa3: crowds fit to the sourced gates, so lower bills)
+    static final String START_DIGEST = "c4a7aadeceb92fb3/35/35";
     // SCOT-PLAY-2 re-pin (was d9a7ef70d99f4909/126/126): plain develop 4c7ab8ec5, after the WS money merges (ECO-06/08/11,
     // FIX-ECORATE), already gives 86e82a6751db6dfc/127/127 (run in a detached develop worktree); this branch the same
     // FIX-SCOTPIN re-pin (was 86e82a6751db6dfc/127/127): MGR-04 (0c9ce09ea) gives a tied committee wage vote to the
@@ -47,7 +50,9 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // a month, no new signing or man just picked), so AI squads keep other men and the AI play moves; intended rule change
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
-    static final String PLAYED_DIGEST = "ebe7feb92ef129c6/129/129";
+    // FIX-PIN-1216 re-pin (was ebe7feb92ef129c6/129/129): the other start world above and the week's AI merges; the League
+    // fixtures are unchanged
+    static final String PLAYED_DIGEST = "f2c77d360f9163da/124/124";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll

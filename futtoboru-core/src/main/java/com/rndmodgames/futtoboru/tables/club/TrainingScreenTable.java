@@ -233,7 +233,7 @@ public class TrainingScreenTable extends VisTable {
             stop.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    IndividualTraining.stop(club, p);
+                    IndividualTraining.stopByPlayer(club, p);
                     indRefused[0] = null;
                     updateDynamicComponents();
                 }
@@ -313,7 +313,7 @@ public class TrainingScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 Player p = men.get(Math.max(0, man.getSelectedIndex()));
-                IndividualTraining.Outcome o = IndividualTraining.set(club, p,
+                IndividualTraining.Outcome o = IndividualTraining.setByPlayer(club, p,
                         kinds.get(Math.max(0, kind.getSelectedIndex())).id(),
                         IndividualTraining.LENGTHS[Math.max(0, length.getSelectedIndex())], current.getGameDate());
                 indRefused[0] = IndividualWorkPanel.refusal(o);

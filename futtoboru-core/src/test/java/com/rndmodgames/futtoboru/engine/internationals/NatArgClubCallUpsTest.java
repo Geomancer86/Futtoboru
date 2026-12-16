@@ -136,6 +136,29 @@ class NatArgClubCallUpsTest extends BaseTest {
         assertEquals(1, records, "one Luis Artime in the pool, the club man");
     }
 
+    /** NATARG-10 (D108): the printed internationals are the club men, so the selectors know them and their caps show. */
+    @Test
+    void thePrintedInternationalsOf1966AreTheClubMenAndGoFirst() {
+        Set<String> printed = NationalCapped.pooled(ARG, DAY);
+        Set<String> called = new HashSet<>();
+        for (CallUps.Pick p : NationalPool.picks(game, CallUps.withMen(game, NationalCapped.uniqueClubs(game, DAY)),
+                FIXTURE, ARG, CallUps.national(), null)) {
+            called.add(p.player().getPerson().getDataId());
+        }
+        List<String> stars = List.of("antonio-roma-1932", "silvio-marzolini-1940", "antonio-rattin-1937",
+                "roberto-perfumo-1942", "ermindo-onega-1940", "luis-artime-1938");
+        int went = 0;
+        for (String id : stars) {
+            assertTrue(printed.contains(id), id + " is a printed international of the period");
+            assertTrue(NationalCapped.sourcedCaps(man(id), DAY) > 0, id + " has his caps");
+            went += called.contains(id) ? 1 : 0;
+        }
+        long known = called.stream().filter(printed::contains).count();
+        System.out.println("NATARG-10 called " + called.size() + ", printed " + known + ", of the six stars " + went);
+        assertTrue(went >= 4, "the stars of 1966 are called up: " + called);
+        assertTrue(known >= 11, "a side of printed internationals: " + known);
+    }
+
     @Test
     void theDeskShowsTheProvisionalSquadBeforeTheLetters() {
         game.setNationalPost(new NationalPost(ARG, DAY.minusDays(60)));

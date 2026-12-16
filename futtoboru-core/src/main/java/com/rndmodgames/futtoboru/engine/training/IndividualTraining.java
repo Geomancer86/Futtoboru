@@ -420,6 +420,21 @@ public final class IndividualTraining {
 
     // ---------------------------------------------------------------------------------------------------- AI
 
+    /** SHEET-INDIV: the player sets a man's work himself: from now on the trainer gives none. Refused: nothing changes. */
+    public static Outcome setByPlayer(Club club, Player p, String kindId, int weeks, LocalDateTime today) {
+        Outcome o = set(club, p, kindId, weeks, today);
+        if (o == Outcome.SET) {
+            Training.of(club).setOwnIndividual(true);
+        }
+        return o;
+    }
+
+    /** SHEET-INDIV: the player stops a man's work: the trainer does not give it back the next Monday. */
+    public static void stopByPlayer(Club club, Player p) {
+        stop(club, p);
+        Training.of(club).setOwnIndividual(true);
+    }
+
     /**
      * D31: an AI club's individual work on a Monday, by its profile and the same rules (limits, keeper, length): a man
      * short of condition (back from a knock) gets a walking cure; a careful club rests a man whose legs are gone; a

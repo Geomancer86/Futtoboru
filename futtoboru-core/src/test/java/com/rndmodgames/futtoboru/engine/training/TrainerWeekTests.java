@@ -54,4 +54,25 @@ class TrainerWeekTests extends BaseTest {
         assertNull(t.getTemplate(), "never replaced by the trainer");
         assertEquals(plan, t.getDays());
     }
+
+    /** SHEET-INDIV (D31): the men's own work is the trainer's too, until the player sets or stops one */
+    @Test
+    void anUntouchedClubsTrainerGivesAWornManHisCureUntilThePlayerDecides() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club mine = game.getCurrentClub();
+        ClubTraining t = Training.of(mine);
+        days(game, 0, 8);
+        com.rndmodgames.futtoboru.data.Player man = mine.getPlayers().get(3);
+        for (com.rndmodgames.futtoboru.data.Player p : List.copyOf(mine.getPlayers())) {
+            IndividualTraining.stop(mine, p);
+        }
+        man.setInjury(null);
+        man.setCondition(10.0);
+        days(game, 8, 7);
+        assertTrue(IndividualTraining.workOf(mine, man) != null, "the trainer gives him a walking cure, as an AI club's does");
+        IndividualTraining.stopByPlayer(mine, man);
+        man.setCondition(10.0);
+        days(game, 15, 7);
+        assertNull(IndividualTraining.workOf(mine, man), "the player stopped it: it does not come back");
+    }
 }

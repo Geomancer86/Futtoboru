@@ -58,7 +58,7 @@ class SameManLinksTests {
         List<String> sanLorenzo = shipped.records("squad", "1967").stream()
                 .filter(sq -> "san-lorenzo-de-almagro".equals(sq.ref("club"))).findFirst().orElseThrow().refs("players");
         assertTrue(sanLorenzo.contains(KEPT), "the kept man stands in the 1967 squad");
-        String other = sanLorenzo.stream().filter(p -> !p.equals(KEPT)).findFirst().orElseThrow();
+        String other = sanLorenzo.stream().filter(p -> !p.equals(KEPT) && p.endsWith("-1967")).findFirst().orElseThrow();
 
         // the 1967 Irusta record and a team-mate of the same squad: two men, whatever the reads say
         GameData data = withLinks("{\"id\": \"same-man-bad\", \"people\": [\"" + DROPPED + "\", \"" + other + "\"],"
@@ -132,6 +132,9 @@ class SameManLinksTests {
         return GameData.load(new GameData.Source() {
             @Override
             public String read(String path) {
+                if (path.equals("season-1967/" + GameData.SAME_MAN_FILE)) { // NATARG-10's links: not in this test
+                    return "{\"version\": 1, \"rule\": \"D108\", \"links\": []}";
+                }
                 return path.equals("core/" + GameData.SAME_MAN_FILE) ? file : base.read(path);
             }
 
