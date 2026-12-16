@@ -46,6 +46,7 @@ public final class CommitteeView {
         private final BigDecimal offeredBeforeCut;
         private BigDecimal wage;
         private BigDecimal summer;
+        private boolean meansCapped;
 
         Choice(PlayerContract contract, Player player, int rank, boolean undecided, Release release,
                 BigDecimal asking, BigDecimal wage, BigDecimal summer) {
@@ -107,9 +108,13 @@ public final class CommitteeView {
             return release == null && !contract.isAmateur() && wage != null && wage.signum() == 0;
         }
 
-        /** True when the means cut lowered the offer */
+        /**
+         * True when the club's means lowered the offer: the cut to its means, or (FIX-FAST-591B) an ask stopped at them
+         * (ARG68-09, {@link StartingTerms#meansBand}) that leaves him less than he is paid now.
+         */
         public boolean cut() {
-            return wage != null && offeredBeforeCut != null && wage.compareTo(offeredBeforeCut) < 0;
+            return wage != null && (offeredBeforeCut != null && wage.compareTo(offeredBeforeCut) < 0
+                    || meansCapped && contract.getWeeklyWage() != null && wage.compareTo(contract.getWeeklyWage()) < 0);
         }
     }
 
@@ -173,7 +178,8 @@ public final class CommitteeView {
      */
     public static CommitteeView of(SaveGame g, RandomSource root, Club club, List<PlayerContract> ending, int season,
             LocalDate day) {
-        ContractBand band = StartingTerms.meansBand(g, club, ContractManager.bandOf(g, club, season + 1), season + 1, day);
+        ContractBand full = ContractManager.bandOf(g, club, season + 1);
+        ContractBand band = StartingTerms.meansBand(g, club, full, season + 1, day);
         List<Player> ranked = new ArrayList<>();
         for (PlayerContract c : ending) {
             Player p = ContractManager.playerOf(club, c);
@@ -214,6 +220,7 @@ public final class CommitteeView {
                 }
             }
             Choice choice = new Choice(c, p, i, c.getRetain() == null, release, asking, wage, summer);
+            choice.meansCapped = band != full && !c.isAmateur();
             choices.add(choice);
             if (choice.undecided && release == null && !c.isAmateur()) {
                 offers.add(choice);

@@ -31,7 +31,7 @@ class CapsLineLayoutTest extends ScreenHarness {
                 String where = where("player page caps", size);
                 assertFits(stage, screen, where);
                 String text = text(screen);
-                assertTrue(text.contains("1 cap, 1 goals for "), where + ": " + text);
+                assertTrue(text.contains("1 cap, 1 goal for "), where + ": " + text);
                 assertTrue(text.contains("(first 1965 v "), where + ": " + text);
                 assertFalse(text.contains("nat09_"), where + ": no raw key");
             } finally {

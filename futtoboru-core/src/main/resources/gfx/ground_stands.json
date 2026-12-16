@@ -599,6 +599,14 @@
             "left":  { "open": "bank", "openShare": 0.2 },
             "right": { "open": "bank", "openShare": 0.2 }
         },
+        "wembley": {
+            "status": "placeholder",
+            "note": "FIX-FAST-591B: a national stadium of banked terraces with covered stands on all four sides assumed; layout, lengths and shares not researched (D30)",
+            "far":   { "open": "bank", "openShare": 0.07, "structures": [ { "kind": "grandstand", "covered": true, "at": 0.0, "length": 100, "share": 0.18 } ] },
+            "near":  { "open": "bank", "openShare": 0.07, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 100, "share": 0.18 } ] },
+            "left":  { "open": "bank", "openShare": 0.10, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 60, "share": 0.15 } ] },
+            "right": { "open": "bank", "openShare": 0.10, "structures": [ { "kind": "stand", "covered": true, "at": 0.0, "length": 60, "share": 0.15 } ] }
+        },
         "thistle-park-paisley": {
             "status": "placeholder",
             "note": "FIX-RED486: 1888-93 stands not found; a small open stand with roped sides and banked ends assumed (D30)",

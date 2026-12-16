@@ -31,8 +31,10 @@ class InstantSubstitutesIdentityTest {
     /**
      * The season's outcome hash on the code before SUB-03 (re-pin only with a change meant to move results).
      * CAL65-FIX (D78) re-pinned it: the post-war scoring level moves the 1965 half of the fixtures (was ac0f737b1d8ce9e4).
+     * NAT66C-05 (a7d6ea665) re-pinned it: a goalkeeper almost never scores; with KEEPER_SCORING at 1 the old hash
+     * 06fd3ffe3ae3dd6e comes back, so nothing else moved.
      */
-    private static final String PINNED = "06fd3ffe3ae3dd6e";
+    private static final String PINNED = "3101c7977bae907f";
 
     private static final LocalDateTime OLD = LocalDateTime.of(1888, 9, 8, 15, 30);
     private static final LocalDateTime POSTWAR = LocalDateTime.of(1965, 9, 4, 15, 0);

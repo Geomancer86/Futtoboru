@@ -26,7 +26,7 @@ class GroundStandsAllTest {
     void everyGroundHasADescriptorWhoseSharesAddUpToOne() throws IOException {
         GroundStands stands = GroundStands.load();
         Set<String> grounds = coreGrounds();
-        assertEquals(73, grounds.size()); // 43 of 1888-89 + 11 Scottish League grounds (SCO-1890) + 19 league-less Scottish (PACK-89)
+        assertEquals(74, grounds.size()); // 43 of 1888-89 + 11 Scottish League grounds (SCO-1890) + 19 league-less Scottish (PACK-89) + Wembley (CUP65-02)
         int placeholder = 0;
         for (String id : grounds) {
             GroundStands.Layout l = stands.layout(id);
