@@ -86,3 +86,19 @@ def test_river_plates_carrizo_is_one_man_and_the_short_id_is_an_alias():
     assert long_id in _squads()["river-plate-buenos-aires"]["players"]
     assert "amadeo-carrizo-river-plate-buenos-aires-1967" not in _squads()["river-plate-buenos-aires"]["players"]
     assert PAIRS["amadeo-carrizo-river-plate-buenos-aires-1967"] == long_id
+
+
+def test_staged_seasons_after_1967_list_no_man_twice_but_two_men_stay_two():
+    """ARG-PAIRS-68"""
+    staging = rep.fill_squad.STAGING
+    for season in ("1968", "1969", "1970", "1971"):
+        assert not rep.merge_staged_forms(staging, write=False, season=season), season
+    people = {p["id"] for p in json.loads((staging / "people.json").read_text(encoding="utf-8"))}
+    tucuman = {r["club"]: r for r in json.loads((staging / "seasons" / "1970" / "squads.json").read_text(encoding="utf-8"))}[
+        "club-atletico-san-martin-tucuman"]["players"]
+    for a, b in rep.TWO_MEN.items():  # one line-up prints both: he keeps goal, the other comes on
+        assert {a, b} <= set(tucuman) and {a, b} <= people
+    yazalde = {r["club"]: r for r in json.loads((staging / "seasons" / "1968" / "squads.json").read_text(encoding="utf-8"))}[
+        "club-atletico-independiente"]["players"]
+    assert "hector-casimiro-yazalde-club-atletico-independiente-1968" in yazalde
+    assert "hector-yazalde-club-atletico-independiente-1968" not in yazalde
