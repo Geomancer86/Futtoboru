@@ -725681,9 +725681,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=10"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=10",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Jorge Hugo FERNANDEZ\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 10, 18, 22, 24, 26, 28 ...; 11 start; 5 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Jorge Hugo FERNANDEZ\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 10, 18, 22, 24, 26, 28 ...; 11 start; 5 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Jorge Fernández\" in other line-ups of the club (one man, jorge-fernandez-boca-juniors-1968 is merged into this record)."
   },
   {
     "id": "jose-hector-cabaleiro-boca-juniors-1968",
@@ -725780,18 +725781,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=70"
     ],
     "notes": "RB3-ARG67SQR: printed \"Abel Jorge Pérez\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 70, 75; 1 suplente (SUP.); 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "jorge-fernandez-boca-juniors-1968",
-    "firstName": "Jorge",
-    "lastName": "Fernández",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Jorge Fernández\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 73; 1 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "juan-carlos-bertoldi-newells-old-boys-1968",
@@ -726190,18 +726179,6 @@
     "notes": "RB3-ARG67SQR: printed \"Miguel Ángel RAIMONDO\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-atlanta, printed pages 4, 6, 8, 10, 12, 14 ...; 34 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
-    "id": "benito-valencia-club-atletico-atlanta-1968",
-    "firstName": "Benito",
-    "lastName": "Valencia",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Benito VALENCIA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-atlanta, printed pages 4; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
     "id": "rodolfo-gregorio-vicente-club-atletico-atlanta-1968",
     "firstName": "Rodolfo Gregorio",
     "lastName": "Vicente",
@@ -726317,9 +726294,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=8"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=8",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Benito Emilio VALENCIA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-atlanta, printed pages 8, 10, 12, 14, 16, 18 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Benito Emilio VALENCIA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-atlanta, printed pages 8, 10, 12, 14, 16, 18 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Benito Valencia\" in other line-ups of the club (one man, benito-valencia-club-atletico-atlanta-1968 is merged into this record)."
   },
   {
     "id": "miguel-angel-bertani-club-atletico-atlanta-1968",
@@ -727618,18 +727596,6 @@
     "notes": "RB3-ARG67SQR: printed \"Jorge Omar SANITA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 24, 26, 28, 30, 32, 34 ...; 27 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
-    "id": "carlos-ferreyra-colon-santa-fe-1968",
-    "firstName": "Carlos",
-    "lastName": "Ferreyra",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=26"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Carlos FERREYRA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 26, 28, 30, 32, 36, 40 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
     "id": "raul-oscar-costantino-colon-santa-fe-1968",
     "firstName": "Raúl Oscar",
     "lastName": "Costantino",
@@ -727697,9 +727663,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=64"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=64",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=26"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Carlos Eligio FERREYRA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 64, 67, 70; 2 start; 1 suplente (SUP.); 1 substitute. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Carlos Eligio FERREYRA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 64, 67, 70; 2 start; 1 suplente (SUP.); 1 substitute. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Carlos Ferreyra\" in other line-ups of the club (one man, carlos-ferreyra-colon-santa-fe-1968 is merged into this record)."
   },
   {
     "id": "vicente-manuel-bustamante-colon-santa-fe-1968",
@@ -727841,9 +727808,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=18"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Roberto Marcelo SALOMONE\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club racing-club-avellaneda, printed pages 4, 6, 8, 10, 12, 14 ...; 37 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Roberto Marcelo SALOMONE\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club racing-club-avellaneda, printed pages 4, 6, 8, 10, 12, 14 ...; 37 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Roberto Salomone\" in other line-ups of the club (one man, roberto-salomone-racing-club-avellaneda-1968 is merged into this record)."
   },
   {
     "id": "antonino-rodolfo-spilinga-racing-club-avellaneda-1968",
@@ -727976,18 +727944,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=18"
     ],
     "notes": "RB3-ARG67SQR: printed \"Marcos Ernesto COMINELLI\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club racing-club-avellaneda, printed pages 18, 30, 32, 34, 36, 69 ...; 9 start; 2 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "roberto-salomone-racing-club-avellaneda-1968",
-    "firstName": "Roberto",
-    "lastName": "Salomone",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=18"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Roberto SALOMONE\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club racing-club-avellaneda, printed pages 18; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "jaime-donald-martinoli-racing-club-avellaneda-1968",
@@ -728501,9 +728457,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Daniel Alberto WILLINGTON\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 4, 11, 15, 17, 19, 21 ...; 21 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Daniel Alberto WILLINGTON\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 4, 11, 15, 17, 19, 21 ...; 21 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Daniel Willington\" in other line-ups of the club (one man, daniel-willington-velez-sarsfield-1968 is merged into this record)."
   },
   {
     "id": "jose-luis-luna-velez-sarsfield-1968",
@@ -728708,18 +728665,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
     ],
     "notes": "RB3-ARG67SQR: printed \"Antonio Roberto MOREYRA\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 73, 77; 4 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "daniel-willington-velez-sarsfield-1968",
-    "firstName": "Daniel",
-    "lastName": "Willington",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Daniel WILLINGTON\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 73; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "osvaldo-mario-perez-ferro-carril-oeste-1968",
@@ -732197,9 +732142,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=7"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=7",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=70"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Héctor Casimiro YAZALDE\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 7, 9, 11, 13, 15, 17 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Héctor Casimiro YAZALDE\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 7, 9, 11, 13, 15, 17 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Héctor Yazalde\" in other line-ups of the club (one man, hector-yazalde-club-atletico-independiente-1968 is merged into this record)."
   },
   {
     "id": "roberto-anibal-tarabini-club-atletico-independiente-1968",
@@ -732296,18 +732242,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=60"
     ],
     "notes": "RB3-ARG67SQR: printed \"Horacio René IBAÑEZ\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 60, 61, 63, 70, 73, 75; 2 substitute; 3 start; 1 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "hector-yazalde-club-atletico-independiente-1968",
-    "firstName": "Héctor",
-    "lastName": "Yazalde",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=70"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Héctor YAZALDE\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 70; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "eleazar-tercilla-club-atletico-independiente-1968",
@@ -732641,9 +732575,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=69"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=69",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=71"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Alberto Isaías GARRO\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-sportivo-independiente-rivadavia, printed pages 69, 73; 2 substitute. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Alberto Isaías GARRO\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-sportivo-independiente-rivadavia, printed pages 69, 73; 2 substitute. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Alberto Garro\" in other line-ups of the club (one man, alberto-garro-club-sportivo-independiente-rivadavia-1968 is merged into this record)."
   },
   {
     "id": "eduardo-lezcano-club-sportivo-independiente-rivadavia-1968",
@@ -732680,18 +732615,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=71"
     ],
     "notes": "RB3-ARG67SQR: printed \"Ricardo Vergara\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-sportivo-independiente-rivadavia, printed pages 71, 75; 2 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "alberto-garro-club-sportivo-independiente-rivadavia-1968",
-    "firstName": "Alberto",
-    "lastName": "Garro",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=71"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Alberto Garro\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-sportivo-independiente-rivadavia, printed pages 71; 1 suplente (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "alberto-piedra-club-atletico-belgrano-1968",
@@ -734489,9 +734412,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=83"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=83",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=85"
     ],
-    "notes": "RB3-ARG67SQR: printed \"Luis Rodolfo Ausilio\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-almagro, printed pages 83, 84; 2 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG67SQR: printed \"Luis Rodolfo Ausilio\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-almagro, printed pages 83, 84; 2 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Luis Ausilio\" in other line-ups of the club (one man, luis-ausilio-club-almagro-1968 is merged into this record)."
   },
   {
     "id": "rafael-gerardo-petriella-club-almagro-1968",
@@ -734528,18 +734452,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=85"
     ],
     "notes": "RB3-ARG67SQR: printed \"Roberto Angel FUMAGALLI\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-almagro, printed pages 85, 86, 87, 88, 89, 90; 6 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "luis-ausilio-club-almagro-1968",
-    "firstName": "Luis",
-    "lastName": "Ausilio",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=85"
-    ],
-    "notes": "RB3-ARG67SQR: printed \"Luis Ausilio\" in the AFA Cronicas y Estadisticas 1a Division 1968 line-ups (historical-lineups.com PDF), club club-almagro, printed pages 85, 90, 99; 3 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "luis-antonio-felicetti-club-almagro-1968",
@@ -740369,9 +740281,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=55"
     ],
-    "notes": "RB3-ARG69SQR: printed \"Edemir ARAQUEM DE MELO\" in the AFA Cronicas y Estadisticas 1a Division 1969 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 5, 7, 9, 11, 21, 23 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG69SQR: printed \"Edemir ARAQUEM DE MELO\" in the AFA Cronicas y Estadisticas 1a Division 1969 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 5, 7, 9, 11, 21, 23 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \" Araquem De Melo\" in other line-ups of the club (one man, araquem-de-melo-club-atletico-huracan-1969 is merged into this record)."
   },
   {
     "id": "luis-alberto-giribet-club-atletico-huracan-1969",
@@ -740564,18 +740477,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=39"
     ],
     "notes": "RB3-ARG69SQR: printed \"José Edemir ARAQUEM DE MELHO\" in the AFA Cronicas y Estadisticas 1a Division 1969 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 39; 1 substitute (came on). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "araquem-de-melo-club-atletico-huracan-1969",
-    "firstName": "",
-    "lastName": "Araquem De Melo",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=55"
-    ],
-    "notes": "RB3-ARG69SQR: printed \"ARAQUEM DE MELO\" in the AFA Cronicas y Estadisticas 1a Division 1969 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 55, 57, 59, 63, 71, 73 ...; 6 start; 1 substitute (came on); 2 bench (SUP.). NEW record per season and club (no link to any other record). Printed spellings merged in this club and season: \"ARAQUEM DE MELO\"; \"Araquem de Melo\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "daniel-buglione-club-atletico-huracan-1969",
@@ -745306,18 +745207,6 @@
     "notes": "RB3-ARG69SQR: printed \"Alexandre Carvalho Kaneco\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 13; 1 bench (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
-    "id": "kaneko-velez-sarsfield-1970",
-    "firstName": "",
-    "lastName": "Kaneko",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=14"
-    ],
-    "notes": "RB3-ARG69SQR: printed \"KANEKO\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 14, 17, 18, 27, 37, 62 ...; 3 start; 3 substitute (came on); 1 bench (SUP.). NEW record per season and club (no link to any other record). Printed spellings merged in this club and season: \"KANEKO\"; \"Kaneko\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
     "id": "luis-oruezabal-velez-sarsfield-1970",
     "firstName": "Luis",
     "lastName": "Oruezabal",
@@ -745457,9 +745346,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=54"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=54",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=14"
     ],
-    "notes": "RB3-ARG69SQR: printed \"Alexandre Carvalho Kaneko\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 54; 1 bench (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG69SQR: printed \"Alexandre Carvalho Kaneko\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 54; 1 bench (SUP.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \" Kaneko\" in other line-ups of the club (one man, kaneko-velez-sarsfield-1970 is merged into this record)."
   },
   {
     "id": "adolfo-froilan-mecca-velez-sarsfield-1970",
@@ -746911,19 +746801,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=101"
     ],
-    "notes": "RB3-ARG69SQR: printed \"Rubén Eduardo MORENO\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 101, 102, 103, 104, 106; 3 start; 1 substitute (came on); 1 bench (SUP.). NEW record per season and club (no link to any other record). Printed spellings merged in this club and season: \"Rubén Eduardo MORENO\"; \"Rubén Eduardo Moreno\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "moreno-colon-santa-fe-1970",
-    "firstName": "",
-    "lastName": "Moreno",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=101"
-    ],
-    "notes": "RB3-ARG69SQR: printed \"MORENO\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 101; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG69SQR: printed \"Rubén Eduardo MORENO\" in the AFA Cronicas y Estadisticas 1a Division 1970 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 101, 102, 103, 104, 106; 3 start; 1 substitute (came on); 1 bench (SUP.). NEW record per season and club (no link to any other record). Printed spellings merged in this club and season: \"Rubén Eduardo MORENO\"; \"Rubén Eduardo Moreno\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \" Moreno\" in other line-ups of the club (one man, moreno-colon-santa-fe-1970 is merged into this record)."
   },
   {
     "id": "ernesto-ruben-araos-colon-santa-fe-1970",
@@ -755681,9 +755559,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=8"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=8",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=107"
     ],
-    "notes": "RB3-ARG71SQR: printed \"Agustín Enrique Irusta\" / \"Agustín E. Irusta\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club san-lorenzo-de-almagro, printed pages 8, 11, 13, 16, 17, 20 ...; 9 start; 1 on as substitute; 17 on the SUP. bench. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Agustín E. Irusta\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG71SQR: printed \"Agustín Enrique Irusta\" / \"Agustín E. Irusta\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club san-lorenzo-de-almagro, printed pages 8, 11, 13, 16, 17, 20 ...; 9 start; 1 on as substitute; 17 on the SUP. bench. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Agustín E. Irusta\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Agustín Irusta\" in other line-ups of the club (one man, agustin-irusta-san-lorenzo-de-almagro-1971 is merged into this record)."
   },
   {
     "id": "victor-hugo-doria-san-lorenzo-de-almagro-1971",
@@ -755792,18 +755671,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=61"
     ],
     "notes": "RB3-ARG71SQR: printed \"Oscar Alberto ORTIZ\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club san-lorenzo-de-almagro, printed pages 61, 64, 75, 78, 117; 2 start; 2 on as substitute; 1 on the SUP. bench. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "agustin-irusta-san-lorenzo-de-almagro-1971",
-    "firstName": "Agustín",
-    "lastName": "Irusta",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=107"
-    ],
-    "notes": "RB3-ARG71SQR: printed \"Agustín Irusta\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club san-lorenzo-de-almagro, printed pages 107, 113; 2 on the SUP. bench. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "miguel-angel-bordon-san-lorenzo-de-almagro-1971",
@@ -758417,9 +758284,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=136"
     ],
-    "notes": "RB3-ARG71SQR: printed \"Rubén E. A. AJRAS\" / \"Rubén Eduardo Angel AJRAS\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 124, 127, 131, 134, 139; 5 start. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Rubén E. A. AJRAS\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG71SQR: printed \"Rubén E. A. AJRAS\" / \"Rubén Eduardo Angel AJRAS\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 124, 127, 131, 134, 139; 5 start. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Rubén E. A. AJRAS\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Rubén Ajras\" in other line-ups of the club (one man, ruben-ajras-argentinos-juniors-1971 is merged into this record)."
   },
   {
     "id": "pedro-alberto-malaspina-argentinos-juniors-1971",
@@ -758564,18 +758432,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=134"
     ],
     "notes": "RB3-ARG71SQR: printed \"Juan Carlos Ernesto UCCELLO\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 134, 136; 2 on as substitute. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "ruben-ajras-argentinos-juniors-1971",
-    "firstName": "Rubén",
-    "lastName": "Ajras",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=136"
-    ],
-    "notes": "RB3-ARG71SQR: printed \"Rubén AJRAS\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 136, 142; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "alfredo-jose-menendez-argentinos-juniors-1971",
@@ -759917,9 +759773,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=64"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=64",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124"
     ],
-    "notes": "RB3-ARG71SQR: printed \"Miguel Ángel Salvador Pappalardo\" / \"Miguel Ángel PAPPALARDO\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club newells-old-boys, printed pages 64, 65, 67, 70, 71, 76 ...; 3 start; 3 on as substitute; 6 on the SUP. bench. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Miguel Ángel PAPPALARDO\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG71SQR: printed \"Miguel Ángel Salvador Pappalardo\" / \"Miguel Ángel PAPPALARDO\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club newells-old-boys, printed pages 64, 65, 67, 70, 71, 76 ...; 3 start; 3 on as substitute; 6 on the SUP. bench. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Miguel Ángel PAPPALARDO\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Miguel Pappalardo\" in other line-ups of the club (one man, miguel-pappalardo-newells-old-boys-1971 is merged into this record)."
   },
   {
     "id": "andres-orlando-rebottaro-newells-old-boys-1971",
@@ -759992,18 +759849,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124"
     ],
     "notes": "RB3-ARG71SQR: printed \"Roberto Saverio VOLPI\" / \"Roberto Volpi\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club newells-old-boys, printed pages 124, 127, 130, 140, 142; 3 start; 1 on as substitute; 1 on the SUP. bench. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Roberto Volpi\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "miguel-pappalardo-newells-old-boys-1971",
-    "firstName": "Miguel",
-    "lastName": "Pappalardo",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124"
-    ],
-    "notes": "RB3-ARG71SQR: printed \"Miguel PAPPALARDO\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club newells-old-boys, printed pages 124; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "jose-luis-giusti-newells-old-boys-1971",
@@ -764633,9 +764478,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=103"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=103",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=127"
     ],
-    "notes": "RB3-ARG71SQR: printed \"Héctor Pedro Eugenio TOCALLI\" / \"Héctor Pedro TOCALLI\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club club-atletico-belgrano, printed pages 103, 106, 109, 113, 115, 118 ...; 13 start. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Héctor Pedro TOCALLI\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG71SQR: printed \"Héctor Pedro Eugenio TOCALLI\" / \"Héctor Pedro TOCALLI\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club club-atletico-belgrano, printed pages 103, 106, 109, 113, 115, 118 ...; 13 start. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Héctor Pedro TOCALLI\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Héctor Tocalli\" in other line-ups of the club (one man, hector-tocalli-club-atletico-belgrano-1971 is merged into this record)."
   },
   {
     "id": "dante-carlos-llorens-club-atletico-belgrano-1971",
@@ -764720,18 +764566,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=103"
     ],
     "notes": "RB3-ARG71SQR: printed \"Osvaldo Salas\" / \"Osvaldo Andrés Salas\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club club-atletico-belgrano, printed pages 103, 113, 118, 122, 139, 142; 6 on the SUP. bench. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Osvaldo Salas\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "hector-tocalli-club-atletico-belgrano-1971",
-    "firstName": "Héctor",
-    "lastName": "Tocalli",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=127"
-    ],
-    "notes": "RB3-ARG71SQR: printed \"Héctor TOCALLI\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club club-atletico-belgrano, printed pages 127; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "luis-vicente-casal-club-atletico-belgrano-1971",
@@ -765377,9 +765211,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=104"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=104",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=117"
     ],
-    "notes": "RB3-ARG71SQR: printed \"Cayetano Alberto Santos GUAYAMA\" / \"Cayetano Alberto GUAYAMA\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club gimnasia-y-esgrima-de-mendoza, printed pages 104, 107, 110, 113, 119, 125 ...; 12 start. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Cayetano Alberto GUAYAMA\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
+    "notes": "RB3-ARG71SQR: printed \"Cayetano Alberto Santos GUAYAMA\" / \"Cayetano Alberto GUAYAMA\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club gimnasia-y-esgrima-de-mendoza, printed pages 104, 107, 110, 113, 119, 125 ...; 12 start. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Cayetano Alberto GUAYAMA\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG-PAIRS-68: also printed as \"Cayetano Guayama\" in other line-ups of the club (one man, cayetano-guayama-gimnasia-y-esgrima-de-mendoza-1971 is merged into this record)."
   },
   {
     "id": "alfredo-victorino-torres-gimnasia-y-esgrima-de-mendoza-1971",
@@ -765548,18 +765383,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=110"
     ],
     "notes": "RB3-ARG71SQR: printed \"Luis Esteban CASTELLANOS\" / \"Luis CASTELLANOS\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club gimnasia-y-esgrima-de-mendoza, printed pages 110, 119, 122, 125, 128, 137 ...; 6 start; 2 on as substitute. NEW record per season and club (no link to any other record). Merged printed variants of one man inside this club: \"Luis CASTELLANOS\". Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "cayetano-guayama-gimnasia-y-esgrima-de-mendoza-1971",
-    "firstName": "Cayetano",
-    "lastName": "Guayama",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=117"
-    ],
-    "notes": "RB3-ARG71SQR: printed \"Cayetano GUAYAMA\" in the AFA Cronicas y Estadisticas 1a Division 1971 line-ups (historical-lineups.com PDF), club gimnasia-y-esgrima-de-mendoza, printed pages 117, 122; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed)."
   },
   {
     "id": "pedro-miguel-burgos-gimnasia-y-esgrima-de-mendoza-1971",
