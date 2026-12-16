@@ -19,7 +19,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
 /** NAT-D-ROI (D88): the FAI, the Republic of Ireland side, its selection rows and its 1965-72 fixtures as data. */
 class IrelandNationalDataTests extends BaseTest {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
     private static final String ROI = "republic-of-ireland";
 
     private static List<CallUps.Fixture> roi() {

@@ -23,7 +23,7 @@ import org.junit.jupiter.api.io.TempDir;
  */
 class ModPackLoadTests {
 
-    private static final GameData CORE = GameData.load(SeasonPackFixture.coreOnly()); // START-89: core only
+    private static GameData CORE = GameData.load(SeasonPackFixture.coreOnly()); // START-89: core only
 
     @TempDir
     Path mods;

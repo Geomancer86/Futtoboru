@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
@@ -18,6 +19,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * L6-AUDIT (FUT-05 checklist L6): a 1965 Boca Juniors career to 30 June 1965 shows nothing English that an Argentine
  * manager of 1965 would not see: no sterling money, no FA / Football League, no board words, no English-only rules.
  */
+@Tag("slow")
 class L6AuditEnglandLeakTests extends BaseTest {
 
     private static final Pattern LEAK = Pattern.compile(
@@ -27,6 +29,12 @@ class L6AuditEnglandLeakTests extends BaseTest {
             + "|Match of the Day|Wembley|Football Pools|Pools|Mr|England|English|Scotland|Scottish|British|Britain"
             + "|London|Manchester|Liverpool|Birmingham|Lancashire|Yorkshire|pence|pennies|shillings?|pounds? sterling)\\b");
 
+    /** A paper anywhere prints the national sides' results: England and Scotland are news in that column, a leak elsewhere. */
+    private static boolean nationalSideInTheInternationals(String text, Matcher x) {
+        int column = text.lastIndexOf("## ", x.start());
+        return column >= 0 && text.startsWith("## The internationals", column)
+                && (x.group().equals("England") || x.group().equals("Scotland"));
+    }
 
     @Test
     void anArgentine1965CareerReadsNothingEnglish() {
@@ -39,6 +47,9 @@ class L6AuditEnglandLeakTests extends BaseTest {
                 String text = m.getTitle() + " | " + m.getPlainTextMessage();
                 Matcher x = LEAK.matcher(text);
                 while (x.find()) {
+                    if (nationalSideInTheInternationals(text, x)) {
+                        continue;
+                    }
                     leaks.add(m.getMessageType() + " [" + x.group() + "]: " + text.replace('\n', ' '));
                 }
                 checked++;

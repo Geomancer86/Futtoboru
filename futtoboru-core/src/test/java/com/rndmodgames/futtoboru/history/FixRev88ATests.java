@@ -18,7 +18,7 @@ import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
 /** FIX-REV88-A: club history, training-trip examples and the pre-season place line follow the game date. */
 class FixRev88ATests {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     @Test
     void historyOfPrestonShowsNoFutureInApril1888() {

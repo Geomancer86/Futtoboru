@@ -1,5 +1,8 @@
 package com.rndmodgames.futtoboru;
 
+import java.lang.reflect.Field;
+import java.lang.reflect.Modifier;
+
 import org.junit.jupiter.api.extension.AfterAllCallback;
 import org.junit.jupiter.api.extension.BeforeAllCallback;
 import org.junit.jupiter.api.extension.ExtensionContext;
@@ -24,7 +27,29 @@ public class FreshDatabaseExtension implements BeforeAllCallback, AfterAllCallba
 
     @Override
     public void afterAll(ExtensionContext context) {
+        context.getTestClass().ifPresent(FreshDatabaseExtension::dropWorlds);
         unbind();
+    }
+
+    /**
+     * TEST-LEAK-HEAP: a finished class lets go of the game worlds in its static fields. One loaded world is about 500 MB,
+     * one test JVM runs hundreds of classes, and a static field keeps its world until the JVM ends: five or six of them
+     * filled the heap. Only non-final fields holding a world are cleared, so never declare one {@code static final}.
+     */
+    static void dropWorlds(Class<?> testClass) {
+        for (Field field : testClass.getDeclaredFields()) {
+            int mods = field.getModifiers();
+            if (!Modifier.isStatic(mods) || Modifier.isFinal(mods) || field.getType().isPrimitive()
+                    || !field.getType().getName().startsWith("com.rndmodgames.futtoboru.")) {
+                continue;
+            }
+            try {
+                field.setAccessible(true);
+                field.set(null, null);
+            } catch (IllegalAccessException e) {
+                throw new IllegalStateException("could not clear " + field, e);
+            }
+        }
     }
 
     static void unbind() {

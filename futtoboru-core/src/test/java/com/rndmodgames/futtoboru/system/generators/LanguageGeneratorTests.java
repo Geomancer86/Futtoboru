@@ -32,7 +32,7 @@ import com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable;
  */
 class LanguageGeneratorTests {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
     private static final LanguageData LANG = LanguageData.from(DATA);
     private static final int MEN = 4000;
 

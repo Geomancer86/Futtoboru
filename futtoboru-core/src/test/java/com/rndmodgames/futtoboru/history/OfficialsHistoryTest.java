@@ -32,7 +32,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 class OfficialsHistoryTest {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     @Test
     void theKindsLoadWithZeroErrorsAndTheResearchCounts() {

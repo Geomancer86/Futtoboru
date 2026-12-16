@@ -30,7 +30,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
 @Tag("slow")
 class CopaAmericaFormatTests extends BaseTest {
 
-    private static final GameData DATA = GameData.load(new GameData.ClasspathSource("gamedata"));
+    private static GameData DATA = GameData.load(new GameData.ClasspathSource("gamedata"));
     private static final int[] YEARS = { 1975, 1979, 1983, 1987, 1989 };
 
     @AfterAll

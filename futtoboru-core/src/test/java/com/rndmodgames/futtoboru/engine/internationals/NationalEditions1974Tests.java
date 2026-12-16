@@ -22,7 +22,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
 @Tag("long") // FIX-RED-1214: over the fast tier's budget (Jenkins #583)
 class NationalEditions1974Tests extends BaseTest {
 
-    private static final GameData DATA = GameData.load(new GameData.ClasspathSource("gamedata"));
+    private static GameData DATA = GameData.load(new GameData.ClasspathSource("gamedata"));
 
     @Test
     void everyWorldCupEditionHasItsHostAndDates() {

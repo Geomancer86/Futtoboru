@@ -20,7 +20,7 @@ import com.rndmodgames.localization.GameFormat;
 /** FIX-NATARG-B (NATARG-02, 04, 05, 07, 08): newspaper tab, period names, plurals, the national ledger, a filled year. */
 class FixNatargBTests extends BaseTest {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     @Test
     void aNationalReportFilesUnderTheNewspaperTab() {

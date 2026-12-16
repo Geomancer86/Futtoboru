@@ -15,7 +15,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 /** U-20b: the main menu's "From the archive" line. */
 class ArchiveLineTests {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     @Test
     void everyLineIsDatedBeforeTheGameAndShort() {

@@ -17,7 +17,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
 /** NAT-D-ARG-FIX (D88 + D85): Argentina's 1965-72 fixtures, competitions, manager rows and the 1966 tour window as data. */
 class ArgentinaNationalDataTests extends BaseTest {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     private static List<CallUps.Fixture> argentina(int year, String competition) {
         return CallUps.from(DATA).stream()

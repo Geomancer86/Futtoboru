@@ -22,7 +22,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
 /** NAT-D-BR-URU (D88): Brazil and Uruguay are national sides for 1965-72: selection, posts, windows, 1967 Sudamericano. */
 class BrazilUruguayNationalDataTests extends BaseTest {
 
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
     private static final NationalData N = NationalData.of(DATA);
 
     @Test
