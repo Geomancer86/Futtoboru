@@ -302,7 +302,7 @@ public final class NationalData {
         }
         for (DataRecord r : data.records("national_capped", null)) {
             out.capped.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Capped(r.str("id"),
-                    r.str("country"), r.ref("person"), r.str("link"), r.str("club"), day(r.str("from")),
+                    r.str("country"), r.ref("person"), linked(data, r.str("link")), r.str("club"), day(r.str("from")),
                     day(r.str("until")), r.integer("caps") == null ? 0 : r.integer("caps"), day(r.str("firstCap")),
                     day(r.str("lastCap"))));
         }
@@ -363,7 +363,8 @@ public final class NationalData {
                     byId.put(c.id(), c);
                 }
             }
-            Map<String, List<LocalDate>> idx = new java.util.HashMap<>();
+            // NATARG-10: one man may own several rows (a batch each): a match two batches print is one cap
+            Map<String, java.util.TreeSet<LocalDate>> idx = new java.util.HashMap<>();
             for (List<Lineup> list : lineups.values()) {
                 for (Lineup l : list) {
                     List<String> all = new ArrayList<>(l.xi());
@@ -373,14 +374,16 @@ public final class NationalData {
                         if (c == null) {
                             continue;
                         }
-                        idx.computeIfAbsent(c.person(), k -> new ArrayList<>()).add(l.date());
+                        idx.computeIfAbsent(c.person(), k -> new java.util.TreeSet<>()).add(l.date());
                         if (c.link() != null) {
-                            idx.computeIfAbsent(c.link(), k -> new ArrayList<>()).add(l.date());
+                            idx.computeIfAbsent(c.link(), k -> new java.util.TreeSet<>()).add(l.date());
                         }
                     }
                 }
             }
-            capDatesIndex = idx;
+            Map<String, List<LocalDate>> out = new java.util.HashMap<>();
+            idx.forEach((man, days) -> out.put(man, List.copyOf(days)));
+            capDatesIndex = out;
         }
         return capDatesIndex;
     }
@@ -451,6 +454,12 @@ public final class NationalData {
             out[i++] = x.asInt();
         }
         return out;
+    }
+
+    /** NATARG-10: a capped row's link as the man it is today (D108 links and aliases followed), else as printed */
+    private static String linked(GameData data, String link) {
+        String man = link == null ? null : data.resolve(GameData.PERSON, link);
+        return man != null ? man : link;
     }
 
     /** yyyy, yyyy-mm or yyyy-mm-dd as the first day it names */

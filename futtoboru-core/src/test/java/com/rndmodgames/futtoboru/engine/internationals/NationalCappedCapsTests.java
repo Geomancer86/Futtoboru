@@ -87,7 +87,10 @@ class NationalCappedCapsTests extends BaseTest {
                     continue;
                 }
                 for (NationalData.Lineup m : nat.lineupsUpTo(ARG, LocalDate.of(2100, 1, 1))) {
-                    if (m.xi().contains(capId) || m.subs().contains(capId)) {
+                    // NATARG-10: every row of the man counts (one per research batch), a day once
+                    boolean his = nat.capped(ARG).stream().anyMatch(x -> (c.link().equals(x.link())
+                            || c.link().equals(x.person())) && (m.xi().contains(x.id()) || m.subs().contains(x.id())));
+                    if (his && !datesOut.contains(m.date())) {
                         datesOut.add(m.date());
                     }
                 }
