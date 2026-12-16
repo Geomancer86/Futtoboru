@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 /**
  * MATCH-02: who says which word at the change of ends, pure and without draws (D31: one function for every club).
  * The secretary's side says the word he chose at the interval, or else his captain applies the standing order on the
- * sheet ({@link StandingOrder#resolve}); an AI side's captain reads the score ({@link #aiWord}): behind, he throws men
+ * sheet ({@link StandingOrder#resolve}); an AI side's captain (and his own while the sheet is still the selector's) reads the score ({@link #aiWord}): behind, he throws men
  * forward; ahead, he keeps it tight; level, he says nothing (the two meet halfway, so the goals a game stay inside the
  * CAL-00 bands). The rule is a <b>placeholder</b> (D30). MATCH-03: each man hurt in the first half who can stand is
  * kept on, sent to the wing or taken off by the secretary's call, else by the trainer's advice ({@link #callsFor}).
@@ -84,10 +84,19 @@ public final class IntervalWords {
         if (book.active()) {
             return book.word();
         }
-        if (mine) {
+        if (mine && !untouched(home ? state.fixture().homeSheet() : state.fixture().awaySheet())) {
             return null; // no book, no standing order: the captain says nothing
         }
         return aiWord(goalsFor, goalsAgainst);
+    }
+
+    /**
+     * SHEET-WORD (D31): the way of playing is still the selector's, with no standing order: the captain then reads the
+     * score as any AI captain does, so an untouched club plays like its AI self.
+     */
+    private static boolean untouched(TeamSheet sheet) {
+        return sheet != null && sheet.isSelectorTactic()
+                && sheet.getStandingOrder() == com.rndmodgames.futtoboru.data.StandingOrder.NONE;
     }
 
     /**
