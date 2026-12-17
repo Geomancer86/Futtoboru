@@ -22884,5 +22884,1482 @@
       }
     },
     "ground": "atletico-gorriti-jujuy-ground"
+  },
+  {
+    "club": "sarmiento-catamarca",
+    "players": [
+      "bernardo-rulli-1939",
+      "aldo-deluca-1940",
+      "oscar-zanabria-1946",
+      "silvio-moraes-1947",
+      "juan-loverde-1943",
+      "norberto-fernandez-1941",
+      "norberto-oyarzun-1947",
+      "toribio-medina-1939",
+      "osvaldo-carlos-sarnari-1941",
+      "jose-correa-1945",
+      "rodolfo-maggiolo-1945",
+      "angel-gomez-1942",
+      "julio-fabbri-1942",
+      "miguel-de-gioia-1941",
+      "ramon-lamelza-1942",
+      "norberto-nardiello-1942",
+      "armando-jose-mas-1945",
+      "roberto-silva-1941",
+      "hilario-baez-1945",
+      "agustin-malbernat-1940"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "bernardo-rulli-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "aldo-deluca-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-zanabria-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "silvio-moraes-1947": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "juan-loverde-1943": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "norberto-fernandez-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "norberto-oyarzun-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "toribio-medina-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "osvaldo-carlos-sarnari-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jose-correa-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rodolfo-maggiolo-1945": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "angel-gomez-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "julio-fabbri-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-de-gioia-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ramon-lamelza-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "norberto-nardiello-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "armando-jose-mas-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-silva-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hilario-baez-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "agustin-malbernat-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "bernardo-rulli-1939": {
+        "R": 0.1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "aldo-deluca-1940": {
+        "R": 0.103,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-zanabria-1946": {
+        "R": 0.173,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "silvio-moraes-1947": {
+        "R": 0.119,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-loverde-1943": {
+        "R": 0.077,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-fernandez-1941": {
+        "R": 0.152,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-oyarzun-1947": {
+        "R": 0.094,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "toribio-medina-1939": {
+        "R": 0.136,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "osvaldo-carlos-sarnari-1941": {
+        "R": 0.063,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-correa-1945": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-maggiolo-1945": {
+        "R": 0.161,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-gomez-1942": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "julio-fabbri-1942": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-de-gioia-1941": {
+        "R": 0.124,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ramon-lamelza-1942": {
+        "R": 0.06,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-nardiello-1942": {
+        "R": 0.118,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-jose-mas-1945": {
+        "R": 0.041,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-silva-1941": {
+        "R": 0.152,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hilario-baez-1945": {
+        "R": 0.148,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "agustin-malbernat-1940": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "sarmiento-catamarca-ground"
+  },
+  {
+    "club": "atletico-policial-catamarca",
+    "players": [
+      "ausberto-yazalde-1942",
+      "anibal-mastrangelo-1947",
+      "angel-antonio-subiat-1941",
+      "antonio-oliveri-1943",
+      "carlos-llanos-1945",
+      "norberto-gramari-1946",
+      "eduardo-devoto-1939",
+      "juan-sotero-1946",
+      "pedro-willington-1942",
+      "ruben-spedaletti-1941",
+      "jose-ibanez-1939-2",
+      "odilio-dambrosio-1940",
+      "salvador-jara-1943",
+      "pedro-gutierrez-1946",
+      "jorge-onega-1942",
+      "rene-viberti-1944",
+      "hernan-pazos-1943",
+      "roque-togneri-1943",
+      "bernardo-horster-1939",
+      "alfredo-marzolini-1942"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "ausberto-yazalde-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "anibal-mastrangelo-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "angel-antonio-subiat-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-oliveri-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "carlos-llanos-1945": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "norberto-gramari-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "eduardo-devoto-1939": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "juan-sotero-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "pedro-willington-1942": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ruben-spedaletti-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-ibanez-1939-2": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "odilio-dambrosio-1940": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "salvador-jara-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "pedro-gutierrez-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-onega-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "rene-viberti-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hernan-pazos-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roque-togneri-1943": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "bernardo-horster-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alfredo-marzolini-1942": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ausberto-yazalde-1942": {
+        "R": 0.135,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-mastrangelo-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-antonio-subiat-1941": {
+        "R": 0.098,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-oliveri-1943": {
+        "R": 0.072,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-llanos-1945": {
+        "R": 0.159,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-gramari-1946": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-devoto-1939": {
+        "R": 0.002,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-sotero-1946": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-willington-1942": {
+        "R": 0.161,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-spedaletti-1941": {
+        "R": 0.157,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-ibanez-1939-2": {
+        "R": 0.172,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "odilio-dambrosio-1940": {
+        "R": 0.076,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "salvador-jara-1943": {
+        "R": 0.044,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-gutierrez-1946": {
+        "R": 0.086,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-onega-1942": {
+        "R": 0.141,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rene-viberti-1944": {
+        "R": 0.068,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hernan-pazos-1943": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roque-togneri-1943": {
+        "R": 0.007,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "bernardo-horster-1939": {
+        "R": 0.161,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-marzolini-1942": {
+        "R": 0.054,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "atletico-policial-catamarca-ground"
+  },
+  {
+    "club": "velez-sarsfield-catamarca",
+    "players": [
+      "oscar-murua-1943",
+      "carlos-cubilla-almeida-1944",
+      "adolfo-gonzalez-1939",
+      "mario-leonardi-1944",
+      "miguel-cavoli-1943",
+      "ramon-marzolini-1946",
+      "armando-maidana-1939",
+      "alfredo-mori-1941",
+      "lazaro-veira-1944",
+      "rolando-yazalde-1944",
+      "mauricio-silva-1943",
+      "carlos-rulli-1944",
+      "carlos-flores-1943",
+      "alfredo-marcelo-oyarzun-1941",
+      "raul-avio-1939",
+      "andres-geronimo-1947",
+      "hector-irusta-1945",
+      "raul-iturralde-1943",
+      "roberto-veglio-1944",
+      "francisco-ricci-1939"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "oscar-murua-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "carlos-cubilla-almeida-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "adolfo-gonzalez-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mario-leonardi-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "miguel-cavoli-1943": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ramon-marzolini-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "armando-maidana-1939": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alfredo-mori-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "lazaro-veira-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "rolando-yazalde-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mauricio-silva-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "carlos-rulli-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "carlos-flores-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alfredo-marcelo-oyarzun-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "raul-avio-1939": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "andres-geronimo-1947": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hector-irusta-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "raul-iturralde-1943": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "roberto-veglio-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "francisco-ricci-1939": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "oscar-murua-1943": {
+        "R": 0.126,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-cubilla-almeida-1944": {
+        "R": 0.084,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "adolfo-gonzalez-1939": {
+        "R": 0.033,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-leonardi-1944": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-cavoli-1943": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ramon-marzolini-1946": {
+        "R": 0.127,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-maidana-1939": {
+        "R": 0.03,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-mori-1941": {
+        "R": 0.019,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "lazaro-veira-1944": {
+        "R": 0.017,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rolando-yazalde-1944": {
+        "R": 0.102,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mauricio-silva-1943": {
+        "R": 0.062,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-rulli-1944": {
+        "R": 0.069,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-flores-1943": {
+        "R": 0.022,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-marcelo-oyarzun-1941": {
+        "R": 0.078,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-avio-1939": {
+        "R": 0.015,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "andres-geronimo-1947": {
+        "R": 0.005,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-irusta-1945": {
+        "R": 0.018,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-iturralde-1943": {
+        "R": 0.052,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-veglio-1944": {
+        "R": 0.078,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "francisco-ricci-1939": {
+        "R": 0.129,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "velez-sarsfield-catamarca-ground"
+  },
+  {
+    "club": "americo-tesorieri-catamarca",
+    "players": [
+      "roger-madurga-1946",
+      "domingo-bianchi-1939",
+      "eduardo-herrera-1945",
+      "alfredo-sanita-1947",
+      "rodolfo-anselmo-ferro-1942",
+      "roberto-otano-1940",
+      "jorge-de-la-mata-1947",
+      "roberto-pastoriza-1942",
+      "luis-poy-1940",
+      "hector-nunez-1944",
+      "iselino-ovejero-1947",
+      "norberto-maryllack-1945",
+      "raul-biaggio-1947",
+      "hilario-subiat-1941",
+      "juan-vazquez-1945-2",
+      "ernesto-ribaudo-1944",
+      "raul-vignale-1940",
+      "juan-cavallero-1944",
+      "osvaldo-marino-1939",
+      "jorge-dusso-1940"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "roger-madurga-1946": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "domingo-bianchi-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-herrera-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alfredo-sanita-1947": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "rodolfo-anselmo-ferro-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "roberto-otano-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-de-la-mata-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "roberto-pastoriza-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-poy-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "hector-nunez-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "iselino-ovejero-1947": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "norberto-maryllack-1945": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "raul-biaggio-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hilario-subiat-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-vazquez-1945-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ernesto-ribaudo-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "raul-vignale-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-cavallero-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "osvaldo-marino-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-dusso-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "roger-madurga-1946": {
+        "R": 0.063,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "domingo-bianchi-1939": {
+        "R": 0.049,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-herrera-1945": {
+        "R": 0.138,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-sanita-1947": {
+        "R": 0.031,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-anselmo-ferro-1942": {
+        "R": 0.143,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-otano-1940": {
+        "R": 0.071,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-de-la-mata-1947": {
+        "R": 0.077,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-pastoriza-1942": {
+        "R": 0.036,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-poy-1940": {
+        "R": 0.061,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-nunez-1944": {
+        "R": 0.078,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "iselino-ovejero-1947": {
+        "R": 0.102,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-maryllack-1945": {
+        "R": 0.001,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-biaggio-1947": {
+        "R": 0.118,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hilario-subiat-1941": {
+        "R": 0.074,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-vazquez-1945-2": {
+        "R": 0.051,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ernesto-ribaudo-1944": {
+        "R": 0.053,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-vignale-1940": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-cavallero-1944": {
+        "R": 0.164,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "osvaldo-marino-1939": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-dusso-1940": {
+        "R": 0.087,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "americo-tesorieri-catamarca-ground"
+  },
+  {
+    "club": "defensores-del-norte-catamarca",
+    "players": [
+      "jose-paez-1940",
+      "ermindo-saganias-1945",
+      "jorge-castro-1941",
+      "osvaldo-bianchi-1940",
+      "alberto-piazza-1940",
+      "raul-ramirez-1945",
+      "alfredo-tolosa-1943",
+      "mario-felder-1947",
+      "roberto-allende-1940",
+      "miguel-rosl-1940",
+      "antonio-barale-1940",
+      "juan-ferro-1945",
+      "osvaldo-almada-1946",
+      "luis-escalada-piriz-1939",
+      "miguel-malbernat-1946",
+      "eduardo-lopez-1941",
+      "omar-sarnari-1942",
+      "galdino-dalmao-1940",
+      "pedro-fernandez-1944",
+      "armando-carballo-1943"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "jose-paez-1940": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ermindo-saganias-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-castro-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "osvaldo-bianchi-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alberto-piazza-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "raul-ramirez-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alfredo-tolosa-1943": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "mario-felder-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-allende-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "miguel-rosl-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-barale-1940": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "juan-ferro-1945": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "osvaldo-almada-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-escalada-piriz-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "miguel-malbernat-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "eduardo-lopez-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "omar-sarnari-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "galdino-dalmao-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "pedro-fernandez-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "armando-carballo-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jose-paez-1940": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ermindo-saganias-1945": {
+        "R": 0.09,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-castro-1941": {
+        "R": 0.122,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "osvaldo-bianchi-1940": {
+        "R": 0.163,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-piazza-1940": {
+        "R": 0.065,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-ramirez-1945": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-tolosa-1943": {
+        "R": 0.089,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-felder-1947": {
+        "R": 0.096,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-allende-1940": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-rosl-1940": {
+        "R": 0.042,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-barale-1940": {
+        "R": 0.155,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-ferro-1945": {
+        "R": 0.069,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "osvaldo-almada-1946": {
+        "R": 0.032,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-escalada-piriz-1939": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-malbernat-1946": {
+        "R": 0.004,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-lopez-1941": {
+        "R": 0.067,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "omar-sarnari-1942": {
+        "R": 0.067,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "galdino-dalmao-1940": {
+        "R": 0.106,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-fernandez-1944": {
+        "R": 0.003,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-carballo-1943": {
+        "R": 0.104,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "defensores-del-norte-catamarca-ground"
+  },
+  {
+    "club": "juventud-unida-de-santa-rosa-catamarca",
+    "players": [
+      "tomas-mackeprang-1942",
+      "jose-mircoli-1947",
+      "miguel-pappa-1947",
+      "oscar-brandan-1945",
+      "roberto-douksas-1942",
+      "ruben-dario-sosa-1939",
+      "hector-heredia-1942",
+      "eduardo-miguel-rizzo-1939",
+      "francisco-rosl-1942",
+      "carlos-vazquez-1940",
+      "angel-santoro-1947",
+      "eduardo-panizo-1942",
+      "carlos-gigli-1947",
+      "jose-alas-1943",
+      "jorge-santoro-1942",
+      "carlos-echeverria-1945",
+      "jorge-rulli-1942",
+      "eduardo-marcos-1941",
+      "juan-marquez-1945",
+      "isidro-ribaudo-1944"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "tomas-mackeprang-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jose-mircoli-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-pappa-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oscar-brandan-1945": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "roberto-douksas-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ruben-dario-sosa-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hector-heredia-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "eduardo-miguel-rizzo-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "francisco-rosl-1942": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "carlos-vazquez-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "angel-santoro-1947": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "eduardo-panizo-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "carlos-gigli-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jose-alas-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-santoro-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "carlos-echeverria-1945": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-rulli-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "eduardo-marcos-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "juan-marquez-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "isidro-ribaudo-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "tomas-mackeprang-1942": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-mircoli-1947": {
+        "R": 0.004,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-pappa-1947": {
+        "R": 0.122,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-brandan-1945": {
+        "R": 0.118,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-douksas-1942": {
+        "R": 0.143,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-dario-sosa-1939": {
+        "R": 0.011,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-heredia-1942": {
+        "R": 0.042,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-miguel-rizzo-1939": {
+        "R": 0.154,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "francisco-rosl-1942": {
+        "R": 0.155,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-vazquez-1940": {
+        "R": 0.007,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-santoro-1947": {
+        "R": 0.022,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-panizo-1942": {
+        "R": 0.114,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-gigli-1947": {
+        "R": 0.039,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-alas-1943": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-santoro-1942": {
+        "R": 0.003,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-echeverria-1945": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-rulli-1942": {
+        "R": 0.116,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-marcos-1941": {
+        "R": 0.013,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-marquez-1945": {
+        "R": 0.12,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "isidro-ribaudo-1944": {
+        "R": 0.081,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "juventud-unida-de-santa-rosa-catamarca-ground"
+  },
+  {
+    "club": "deportivo-sumalao-catamarca",
+    "players": [
+      "auroro-roca-1941",
+      "luis-monardez-1943",
+      "nicolas-yuliano-1943",
+      "roberto-monges-1943",
+      "abel-fuentes-1945",
+      "juan-ucha-1946",
+      "jorge-savoy-1941",
+      "pedro-biaggio-1946",
+      "eduardo-buttice-1944",
+      "eduardo-da-graca-1941",
+      "rodolfo-gutierrez-1939",
+      "felipe-silgueiro-1944",
+      "ricardo-mansueto-1939",
+      "juan-nardiello-1944",
+      "ernesto-somoza-1946",
+      "fernando-barbosa-1941",
+      "carlos-guzman-1940",
+      "daniel-carone-1940",
+      "armando-devoto-1942",
+      "oscar-ale-1947"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged.",
+    "positions": {
+      "auroro-roca-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "luis-monardez-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nicolas-yuliano-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-monges-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "abel-fuentes-1945": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-ucha-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-savoy-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "pedro-biaggio-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-buttice-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "eduardo-da-graca-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rodolfo-gutierrez-1939": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "felipe-silgueiro-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ricardo-mansueto-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-nardiello-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ernesto-somoza-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "fernando-barbosa-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "carlos-guzman-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-carone-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "armando-devoto-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-ale-1947": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "auroro-roca-1941": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-monardez-1943": {
+        "R": 0.173,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "nicolas-yuliano-1943": {
+        "R": 0.068,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-monges-1943": {
+        "R": 0.051,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "abel-fuentes-1945": {
+        "R": 0.016,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-ucha-1946": {
+        "R": 0.155,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-savoy-1941": {
+        "R": 0.063,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-biaggio-1946": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-buttice-1944": {
+        "R": 0.175,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-da-graca-1941": {
+        "R": 0.109,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-gutierrez-1939": {
+        "R": 0.12,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "felipe-silgueiro-1944": {
+        "R": 0.063,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ricardo-mansueto-1939": {
+        "R": 0.069,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-nardiello-1944": {
+        "R": 0.031,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ernesto-somoza-1946": {
+        "R": 0.08,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "fernando-barbosa-1941": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-guzman-1940": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "daniel-carone-1940": {
+        "R": 0.044,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-devoto-1942": {
+        "R": 0.135,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-ale-1947": {
+        "R": 0.068,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "deportivo-sumalao-catamarca-ground"
   }
 ]

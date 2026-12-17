@@ -97,6 +97,19 @@
     "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Tucumán, a regional league of its own pyramid argentina-federacion-tucumana. Champions 1965: Sportivo Guzmán (3 reads); 1966: San Martín de Tucumán in the champions list, 'Desierto' (no title played) in the palmarés: the page differs, both kept. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
   },
   {
+    "id": "liga-catamarquena-primera",
+    "name": "Liga Catamarqueña",
+    "longName": "First division of the Liga Catamarqueña de Fútbol (Catamarca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-catamarquena-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s (D85, es Wikipedia, one read): the provincial first division of Catamarca, a regional league of its own pyramid argentina-liga-catamarquena. Champions of the Torneo Anual 1965 and 1966: Atlético Policial; 1967: Sarmiento. The Apertura and Preparación tournaments are not modelled. The clubs are those whose printed list of first-division seasons holds the year (the page's table 'Participaciones en Primera División'), one read: unverified. The page's titles list gives the 1964 and 1965 Apertura to Independiente, which the same page has in the Primera B of 1964-67: the seasons table is followed."
+  },
+  {
     "id": "liga-cordobesa-primera",
     "name": "Liga Cordobesa",
     "longName": "First division of the Liga Cordobesa de Fútbol (Córdoba)",

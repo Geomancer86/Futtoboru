@@ -1375,6 +1375,17 @@
     "notes": "ARG68-04r: regional (interior) league, city San Salvador de Jujuy; founded December 1922 as printed (infobox 15 Dec, text 18 Dec), first season 1928."
   },
   {
+    "id": "liga-catamarquena-de-futbol",
+    "name": "Liga Catamarqueña de Fútbol",
+    "longName": "Liga Catamarqueña de Fútbol (San Fernando del Valle de Catamarca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s: regional (interior) league, city San Fernando del Valle de Catamarca; founded 23 Jun 1916 (infobox), first season 1917, a Primera B since 1948."
+  },
+  {
     "id": "liga-santiaguena-de-futbol",
     "name": "Liga Santiagueña de Fútbol",
     "longName": "Liga Santiagueña de Fútbol (Santiago del Estero)",
@@ -1973,6 +1984,19 @@
       "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
     ],
     "notes": "ARG68-04r (D85, es Wikipedia, one read): the provincial first division of Jujuy, a regional league of its own pyramid argentina-liga-jujena. Champions 1965: Gimnasia y Esgrima; 1966: Talleres (Perico). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Gorriti 1960; Altos Hornos Zapla 1961, 1972; Gimnasia y Esgrima 1962, 1963, 1965, 1967, 1969; Talleres of Perico 1964, 1966; Independiente 1968), never a full list."
+  },
+  {
+    "id": "liga-catamarquena-primera",
+    "name": "Liga Catamarqueña",
+    "longName": "First division of the Liga Catamarqueña de Fútbol (Catamarca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-catamarquena-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s (D85, es Wikipedia, one read): the provincial first division of Catamarca, a regional league of its own pyramid argentina-liga-catamarquena. Champions of the Torneo Anual 1965 and 1966: Atlético Policial; 1967: Sarmiento. The Apertura and Preparación tournaments are not modelled. The clubs are those whose printed list of first-division seasons holds the year (the page's table 'Participaciones en Primera División'), one read: unverified. The page's titles list gives the 1964 and 1965 Apertura to Independiente, which the same page has in the Primera B of 1964-67: the seasons table is followed."
   },
   {
     "id": "liga-sanjuanina-primera",

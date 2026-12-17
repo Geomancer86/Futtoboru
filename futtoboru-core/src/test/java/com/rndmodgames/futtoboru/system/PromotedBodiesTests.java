@@ -85,8 +85,8 @@ class PromotedBodiesTests {
             assertTrue(dataIds.add(x.getDataId()), x.getDataId());
             assertNotNull(x.getSourceUrl(), x.getDataId());
         }
-        // 54 in core (D88 national sides and the Argentine bodies 1912-34 among them) + 10 Argentine regional leagues in season-1965 (ARG67-07, ARG68-04r)
-        assertEquals(64, ids.size());
+        // 54 in core (D88 national sides and the Argentine bodies 1912-34 among them) + 11 Argentine regional leagues in season-1965 (ARG67-07, ARG68-04r, ARG68-04s)
+        assertEquals(65, ids.size());
     }
 
     @Test

@@ -189,6 +189,27 @@
     "notes": "ARG68-04r (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
   },
   {
+    "id": "argentina-liga-catamarquena",
+    "name": "Liga Catamarqueña pyramid",
+    "body": "liga-catamarquena-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-catamarquena-primera"
+        ],
+        "notes": "ARG68-04s: the first division of the Liga Catamarqueña (Catamarca); its Primera B (since 1948) is not modelled."
+      }
+    ],
+    "notes": "ARG68-04s (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
     "id": "argentina-liga-sanjuanina",
     "name": "Liga Sanjuanina pyramid",
     "body": "liga-sanjuanina-de-futbol",

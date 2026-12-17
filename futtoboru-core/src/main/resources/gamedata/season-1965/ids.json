@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 214660,
+  "next": 214668,
   "ids": {
     "continent": {},
     "country": {},
@@ -22,7 +22,8 @@
       "liga-santafesina-primera": 213414,
       "liga-mendocina-torneo-de-los-4": 214462,
       "liga-mendocina-segundo-torneo-de-los-4": 214463,
-      "liga-jujena-primera": 214656
+      "liga-jujena-primera": 214656,
+      "liga-catamarquena-primera": 214664
     },
     "club": {
       "9-de-julio-merlo-1965": 210000,
@@ -204,7 +205,11 @@
       "tiro-y-gimnasia-centenario": 214469,
       "sol-de-mayo-viedma": 214630,
       "atletico-gorriti-jujuy": 214654,
-      "talleres-perico": 214655
+      "talleres-perico": 214655,
+      "defensores-del-norte-catamarca": 214660,
+      "deportivo-sumalao-catamarca": 214661,
+      "juventud-unida-de-santa-rosa-catamarca": 214662,
+      "san-lorenzo-de-alem-catamarca": 214663
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -4661,7 +4666,9 @@
       "liga-saltena-primera-1966": 213432,
       "liga-sanjuanina-primera-1966": 213433,
       "liga-jujena-primera-1965": 214658,
-      "liga-jujena-primera-1966": 214659
+      "liga-jujena-primera-1966": 214659,
+      "liga-catamarquena-primera-1965": 214666,
+      "liga-catamarquena-primera-1966": 214667
     },
     "rule": {},
     "wage": {},
@@ -4713,7 +4720,8 @@
       "argentina-liga-marplatense": 213421,
       "argentina-liga-saltena": 213422,
       "argentina-liga-sanjuanina": 213423,
-      "argentina-liga-jujena": 214657
+      "argentina-liga-jujena": 214657,
+      "argentina-liga-catamarquena": 214665
     },
     "currency": {}
   },

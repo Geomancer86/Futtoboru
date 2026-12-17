@@ -3901,5 +3901,229 @@
     "balance": 869000,
     "wageBill": 3258000,
     "socios": 2200
+  },
+  {
+    "club": "sarmiento-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "jose-escuti-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "emilio-fossa-1904",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sarmiento-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 1507000,
+    "wageBill": 3265000,
+    "socios": 2200
+  },
+  {
+    "club": "atletico-policial-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "marcelo-palma-1917",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "segundo-frumento-1904",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "atletico-policial-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 1471900,
+    "wageBill": 3189000,
+    "socios": 2100
+  },
+  {
+    "club": "velez-sarsfield-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "antonio-perez-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jorge-labruna-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "velez-sarsfield-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 1282700,
+    "wageBill": 2779000,
+    "socios": 1900
+  },
+  {
+    "club": "americo-tesorieri-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "herminio-escuti-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "julio-carricaberry-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "americo-tesorieri-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 4394400,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "defensores-del-norte-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "luis-duran-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "ernesto-etchegoyen-1923",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "defensores-del-norte-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 790000,
+    "wageBill": 2962000,
+    "socios": 2000
+  },
+  {
+    "club": "juventud-unida-de-santa-rosa-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "manuel-mata-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "amadeo-faldutti-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "juventud-unida-de-santa-rosa-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 721000,
+    "wageBill": 2705000,
+    "socios": 1800
+  },
+  {
+    "club": "deportivo-sumalao-catamarca",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "roberto-lucente-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "antonio-llauro-1923",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "deportivo-sumalao-catamarca-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 813000,
+    "wageBill": 3049000,
+    "socios": 2000
   }
 ]

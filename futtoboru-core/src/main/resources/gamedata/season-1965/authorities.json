@@ -176,6 +176,25 @@
     "notes": "ARG68-04r (D85): the provincial league body of Jujuy, run as its own pyramid beside the AFA's. Founding date from the league page's infobox (15 Dec 1922; its text prints 18 Dec)."
   },
   {
+    "id": "liga-catamarquena-de-futbol",
+    "name": "Liga Catamarqueña de Fútbol",
+    "shortName": "Liga Catamarqueña",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1916-06-23T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1916",
+        "name": "Liga Catamarqueña de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s (D85): the provincial league body of Catamarca, run as its own pyramid beside the AFA's. Founding date from the league page's infobox."
+  },
+  {
     "id": "liga-sanjuanina-de-futbol",
     "name": "Liga Sanjuanina de Fútbol",
     "shortName": "Liga Sanjuanina",
