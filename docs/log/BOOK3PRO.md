@@ -1019,3 +1019,4 @@
 - 2026-12-17 · MERGE · NAT66Q-01 (NAT66C-01) onto a green develop: per-merge 4,272/0, data 1,404/0, international and screen tests 219 with 1 failure, since fixed (Uxp30LayoutTest, passes).
 - 2026-12-17 · NAT66C-01b (Argentina): its 1966 qualifying group with Paraguay and Bolivia is played with a table, all six matches (two were missing), and its winner takes the place in the finals. Data only, no new Java.
 - 2026-12-17 · NAT66C-01b (Uruguay, Chile): both 1966 qualifying groups as data (12 matches, two sources), winners to the finals; a test checks that every group is home and away and holds one finalist.
+- 2026-12-17 · MERGE · NAT66Q-02, NAT66Q-03 (South American qualifying groups). No Jenkins verdict on 3025c61b3 after 100 min (queued), so the fallback: per-merge 4,272/0, internationals and screens 221/0, data 1,404/0 on the same tree.
