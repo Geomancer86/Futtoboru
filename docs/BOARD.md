@@ -169,19 +169,16 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | ARG67R-01 | Liga Cordobesa 1967 is names-only (5 clubs, 8 games): fuller sourced club list + friendlies/gates for interior clubs (FIX-REV3-MONEY scaled the wage bill) | research B3 + M |
-| NATARG-06 | 1967 Campeonato Sudamericano real fixtures/table/venues (Montevideo) as data; windows 18 Jan-2 Feb | research B3 |
 | SHEET-SEASON | (16 Dec B3: one cause found by reading and merged, SHEET-INDIV: an untouched club never got its men's individual work; still only the AI gets: training methods (they cost money) and cup weeks away; measure the rest on Jenkins) player club v AI self over a full season (Kilmarnock 1965 18th v 4.6th, Racing 1967 20th with the 2nd-best XI) not reproduced in 14-round mini-leagues; measure on Jenkins/TOSHIBA (season run, not in lanes) after SHEET-ECS (identity tactic + trainer week) | M, Jenkins |
 | NAC67-34 | 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
 | ARG68-04r | no Liga Jujeña (or other missing provincial leagues) in data: Jujuy idle Jan-May | research B3 |
-| NAT66B-11/14 | England 1965-66 real friendlies/tours and grounds (Scotland 10 Apr 1965, Dec 1965-Mar 1966 friendlies; venues are country names) | research B3 (with NATREV-02/03) |
-| NAT66C-01 | Scotland 1966 World Cup qualifying group (UEFA group: Poland, Italy, Finland, verify) as data; finals field from the played qualifiers (D17) | research B3 |
-| NAT66C-08 | Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
-| NATARG-19 | Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
+| NAT66C-01 | (16 Dec NATREV-02: Scotland's own five 1965 group matches are in as internationals; the group with its table and the other six matches are open) Scotland 1966 World Cup qualifying group (UEFA group: Poland, Italy, Finland, verify) as data; finals field from the played qualifiers (D17) | research B3 |
+| NAT66C-08 | (16 Dec: no Scotland v Wales on 25 May 1965 in either match list: it was an invented friendly; only the budget is open) Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
+| NATARG-19 | (16 Dec: the 1965 calendar, the Dittborn cup, the qualifiers and friendlies are in the data; only the tie-break rule is open) Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-75 | short/long printed name pairs in staging outside the AFA line-ups: borussia-monchengladbach 1978-79 (10, surname only v full name, R-199), club-atletico-independiente 1975 (José / José Alberto Pérez, R-193), gremio 1983 (César / Paulo César may be two men): read the match page first, then merge | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 | NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
-| NATREV-02 | England 1965-66 real friendlies/tour (Austria, Spain, Poland, West Germany...) not in data: research ask for B3 (RB3), then fixtures | research |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
