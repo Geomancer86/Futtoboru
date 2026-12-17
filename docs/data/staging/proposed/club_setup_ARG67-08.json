@@ -5021,5 +5021,69 @@
     "balance": 742000,
     "wageBill": 2784000,
     "socios": 1900
+  },
+  {
+    "club": "sportivo-belgrano-san-francisco",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "laureano-spinetto-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "antonio-wilde-1905",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sportivo-belgrano-san-francisco-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 4394400,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "las-palmas-cordoba",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "jose-imbelloni-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "antonio-orlandini-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "las-palmas-cordoba-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 847000,
+    "wageBill": 3175000,
+    "socios": 2100
   }
 ]
