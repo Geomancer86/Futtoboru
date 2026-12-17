@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
-/** ARG68-04r/s/t: a club of Jujuy, Catamarca, San Luis and La Rioja starts 1967 with their provincial league's matches on the list. */
+/** ARG68-04r/s/t/u: a club of each of the seven new provincial leagues starts 1967 with their provincial league's matches on the list. */
 @Tag("slow") // builds the 1967 world, no day is played
 class ProvincialLeagues1967FixturesTest extends BaseTest {
 
@@ -57,6 +57,25 @@ class ProvincialLeagues1967FixturesTest extends BaseTest {
     void tesorieriMeetsTheFourOtherClubsOfLaRiojaHomeAndAway() {
         meetsHomeAndAway("americo-tesorieri-la-rioja", List.of("union-la-rioja", "rioja-juniors-la-rioja",
                 "san-lorenzo-de-varga-la-rioja", "atletico-riojano-la-rioja"));
+    }
+
+    @Test
+    void chacoForEverMeetsTheSixOtherClubsOfChacoHomeAndAway() {
+        meetsHomeAndAway("chaco-for-ever", List.of("sarmiento-resistencia", "don-orione-barranqueras",
+                "central-norte-argentino-chaco", "independiente-tirol-chaco", "velez-sarsfield-libertad-chaco", "fontana-chaco"));
+    }
+
+    @Test
+    void patronatoMeetsTheFiveOtherClubsOfParanaHomeAndAway() {
+        meetsHomeAndAway("club-atletico-patronato", List.of("atletico-parana", "sportivo-urquiza-parana", "penarol-parana",
+                "belgrano-parana", "talleres-parana"));
+    }
+
+    @Test
+    void centralCordobaMeetsTheFourOtherClubsOfSantiagoHomeAndAway() {
+        meetsHomeAndAway("club-atletico-central-cordoba-santiago-del-estero", List.of(
+                "club-atletico-mitre-santiago-del-estero", "sarmiento-santiago-del-estero", "guemes-santiago-del-estero",
+                "agua-y-energia-la-banda"));
     }
 
     private static void meetsHomeAndAway(String managed, List<String> others) {

@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import contextlib
 import copy
 import datetime
 import json
@@ -1034,12 +1035,32 @@ def build(staging: Path, core_root: Path, tmp: Path):
     return errors, plan, root
 
 
+STAGING_BAND = (1, validate.MOD_BAND[1])  # the temp copy holds core alone, so it may use the country and mod bands too
+
+
+@contextlib.contextmanager
+def staging_numbers(root: Path):
+    """The whole staging pack is numbered as if it were core, and it outgrew the core band (89 999) on 2026-12-17. Gives
+    the temp copy's core the wider STAGING_BAND, for the block only; shipped packs keep validate.CORE_BAND."""
+    path = root / "core" / "ids.json"
+    reg = read(path)
+    reg["range"] = list(STAGING_BAND)
+    write(path, reg)
+    old = validate.BANDS["core"]
+    validate.BANDS["core"] = STAGING_BAND
+    try:
+        yield
+    finally:
+        validate.BANDS["core"] = old
+
+
 def run(staging: Path = DEFAULT_STAGING, core_root: Path = validate.DEFAULT_ROOT):
     """(errors, warnings, plan) for the staging pack."""
     with tempfile.TemporaryDirectory(prefix="futtoboru-staging-") as t:
         errors, plan, root = build(staging, core_root, Path(t))
-        assign_ids.assign(root, write=True, strict=False)  # numbers for the new records, temp copy only
-        rep = validate.validate(root)
+        with staging_numbers(root):
+            assign_ids.assign(root, write=True, strict=False)  # numbers for the new records, temp copy only
+            rep = validate.validate(root)
         ev_errors, ev_warnings = evidence_rules.check(staging)  # RAT-E2b: rating evidence files
         return errors + rep.errors + ev_errors, rep.warnings + ev_warnings, plan
 

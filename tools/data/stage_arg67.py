@@ -42,6 +42,9 @@ CHAMPIONS = {  # the 1967 champions of RP-ARG65REG2 (reads in `leagues_1965_72_R
     "liga-catamarquena-primera": "Sarmiento",
     "liga-sanluisena-primera": "Sportivo Estudiantes (es Wikipedia league page, 1 read; ARG68-04t)",
     "liga-riojana-primera": "Américo Tesorieri (es Wikipedia league page, 1 read; ARG68-04t)",
+    "liga-chaquena-primera": "Sarmiento (es Wikipedia league page, 1 read; ARG68-04u)",
+    "liga-paranaense-primera": "Peñarol (es Wikipedia league page, 1 read; ARG68-04u)",
+    "liga-santiaguena-primera": "Central Córdoba (es Wikipedia league page, 1 read; ARG68-04u)",
     "liga-jujena-primera": "Gimnasia y Esgrima (es Wikipedia league page, 1 read; ARG68-04r)",
 }
 # FIX-NAC67-E (ARG67-25, RB3-ARG-TUC): a regional league whose 1967 note carries its sourced route (kept on a rebuild)
