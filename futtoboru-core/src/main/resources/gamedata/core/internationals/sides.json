@@ -947,5 +947,357 @@
       "https://en.wikipedia.org/wiki/Venezuela_national_football_team"
     ],
     "notes": "NAT-FMT-COPA (D88, D30): a Copa America side (1975-89, all ten CONMEBOL members play). Strength, colours and home ground are placeholders; `from` (first match v Panama, Central American and Caribbean Games, Panama City) is from the side's Wikipedia page, one read, unverified. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-albania",
+    "country": "albania",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1946-10-07",
+    "tier": 3,
+    "strength": 0.3,
+    "colours": [
+      "red",
+      "black"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albania_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-austria",
+    "country": "austria",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1902-10-12",
+    "tier": 3,
+    "strength": 0.55,
+    "colours": [
+      "white",
+      "black"
+    ],
+    "homeGrounds": [
+      "Praterstadion"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-cyprus",
+    "country": "cyprus",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1949-07-30",
+    "tier": 3,
+    "strength": 0.2,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyprus_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-denmark",
+    "country": "denmark",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1908-10-19",
+    "tier": 3,
+    "strength": 0.45,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denmark_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-east-germany",
+    "country": "east-germany",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1952-09-21",
+    "tier": 3,
+    "strength": 0.52,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "homeGrounds": [
+      "Zentralstadion"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Germany_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-finland",
+    "country": "finland",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1911-10-22",
+    "tier": 3,
+    "strength": 0.35,
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "homeGrounds": [
+      "Olympic Stadium, Helsinki"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finland_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-greece",
+    "country": "greece",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1929-04-07",
+    "tier": 3,
+    "strength": 0.45,
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "homeGrounds": [
+      "Karaiskakis Stadium"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greece_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-luxembourg",
+    "country": "luxembourg",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1911-10-29",
+    "tier": 3,
+    "strength": 0.25,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luxembourg_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-netherlands",
+    "country": "netherlands",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1905-04-30",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "orange",
+      "black"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-norway",
+    "country": "norway",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1908-07-12",
+    "tier": 3,
+    "strength": 0.42,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [
+      "Ullevaal Stadion"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norway_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-poland",
+    "country": "poland",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1921-12-18",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "white",
+      "red"
+    ],
+    "homeGrounds": [
+      "Silesian Stadium"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poland_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-turkey",
+    "country": "turkey",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1923-10-26",
+    "tier": 3,
+    "strength": 0.4,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkey_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-yugoslavia",
+    "country": "yugoslavia",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT66C-01b (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1920-08-28",
+    "tier": 3,
+    "strength": 0.65,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "homeGrounds": [
+      "Red Star Stadium"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugoslavia_national_football_team"
+    ],
+    "notes": "NAT66C-01b (D88, D30): a side of the 1966 World Cup qualifying. Strength, colours and home ground are placeholders; `from` (first match) is from the side's Wikipedia page, one read. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
   }
 ]

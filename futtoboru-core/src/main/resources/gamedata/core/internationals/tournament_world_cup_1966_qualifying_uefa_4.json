@@ -1,0 +1,212 @@
+[
+  {
+    "id": "intl-wcq-1965-01-24-portugal-turkey",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-01-24",
+    "home": "portugal",
+    "away": "turkey",
+    "venue": "Estádio Nacional, Lisbon",
+    "score": "5-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-19-turkey-portugal",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-04-19",
+    "home": "turkey",
+    "away": "portugal",
+    "venue": "19 Mayıs Stadı, Ankara",
+    "score": "0-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-25-czechoslovakia-portugal",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-04-25",
+    "home": "czechoslovakia",
+    "away": "portugal",
+    "venue": "Tehelné Pole (Slovan), Bratislava",
+    "score": "0-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-02-romania-turkey",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-05-02",
+    "home": "romania",
+    "away": "turkey",
+    "venue": "Stadionul 23. August, Bucharest",
+    "score": "3-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-30-romania-czechoslovakia",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-05-30",
+    "home": "romania",
+    "away": "czechoslovakia",
+    "venue": "Stadionul 23. August, Bucharest",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-06-14-portugal-romania",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-06-14",
+    "home": "portugal",
+    "away": "romania",
+    "venue": "Estádio Nacional, Lisbon",
+    "score": "2-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): city and sides in three sources; RSSSF gives 13 June, the other two 14 June. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-19-czechoslovakia-romania",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-09-19",
+    "home": "czechoslovakia",
+    "away": "romania",
+    "venue": "Stadión dr. Vacka \"Eden\" (Slavia), Prague",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-09-turkey-czechoslovakia",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-10-09",
+    "home": "turkey",
+    "away": "czechoslovakia",
+    "venue": "Ali Sami Yen Stadı, Istanbul",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-23-turkey-romania",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-10-23",
+    "home": "turkey",
+    "away": "romania",
+    "venue": "19 Mayıs Stadı, Ankara",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-31-portugal-czechoslovakia",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-10-31",
+    "home": "portugal",
+    "away": "czechoslovakia",
+    "venue": "Estádio das Antas, Porto",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-21-romania-portugal",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-11-21",
+    "home": "romania",
+    "away": "portugal",
+    "venue": "Stadionul 23. August, Bucharest",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-21-czechoslovakia-turkey",
+    "competition": "world-cup-1966-qualifying-uefa-4",
+    "stage": "group",
+    "group": "4",
+    "date": "1965-11-21",
+    "home": "czechoslovakia",
+    "away": "turkey",
+    "venue": "Za Lužánkami, Brno",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

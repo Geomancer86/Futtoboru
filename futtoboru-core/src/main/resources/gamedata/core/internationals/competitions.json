@@ -2182,5 +2182,269 @@
       "https://www.rsssf.org/tables/66qual.html"
     ],
     "notes": "NAT66C-01b (D88): Chile, Ecuador and Colombia, home and away, 20 July to 22 August 1965; the winner goes to the 1966 finals (Chile did, so its place there goes to whoever wins the career's group). Sides level on points played off (Chile beat Ecuador in Lima on 12 October 1965); the day and ground of the play-off are the real ones."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-1",
+    "name": "FIFA World Cup 1966 qualifying, Group 1",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 1",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "bulgaria",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Stadio Comunale, Florence",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Belgium, Bulgaria and Israel, home and away; the winner goes to the 1966 finals (Bulgaria did, so its place there goes to whoever wins the career's group). Sides level on points played off; the day and ground of the play-off are the real ones."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-2",
+    "name": "FIFA World Cup 1966 qualifying, Group 2",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 2",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1964,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "west-germany",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Copenhagen",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): West Germany, Sweden and Cyprus, home and away; the winner goes to the 1966 finals (West Germany did, so its place there goes to whoever wins the career's group). Sides level on points played off; this group needed none in reality, so its day and neutral ground are placeholders (D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-3",
+    "name": "FIFA World Cup 1966 qualifying, Group 3",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 3",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1964,
+    "until": 1965,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "france",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Brussels",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): France, Norway, Yugoslavia and Luxembourg, home and away; the winner goes to the 1966 finals (France did, so its place there goes to whoever wins the career's group). Sides level on points played off; this group needed none in reality, so its day and neutral ground are placeholders (D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-4",
+    "name": "FIFA World Cup 1966 qualifying, Group 4",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 4",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "portugal",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Vienna",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_4",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Portugal, Czechoslovakia, Romania and Turkey, home and away; the winner goes to the 1966 finals (Portugal did, so its place there goes to whoever wins the career's group). Sides level on points played off; this group needed none in reality, so its day and neutral ground are placeholders (D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-5",
+    "name": "FIFA World Cup 1966 qualifying, Group 5",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 5",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1964,
+    "until": 1965,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "switzerland",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Brussels",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Switzerland, Northern Ireland, the Netherlands and Albania, home and away; the winner goes to the 1966 finals (Switzerland did, so its place there goes to whoever wins the career's group). Sides level on points played off; this group needed none in reality, so its day and neutral ground are placeholders (D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-6",
+    "name": "FIFA World Cup 1966 qualifying, Group 6",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 6",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "hungary",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Belgrade",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Hungary, East Germany and Austria, home and away; the winner goes to the 1966 finals (Hungary did, so its place there goes to whoever wins the career's group). Sides level on points played off; this group needed none in reality, so its day and neutral ground are placeholders (D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-7",
+    "name": "FIFA World Cup 1966 qualifying, Group 7",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 7",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1964,
+    "until": 1965,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "soviet-union",
+    "playOffDate": "1965-12-29",
+    "playOffVenue": "Vienna",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): the Soviet Union, Wales, Greece and Denmark, home and away; the winner goes to the 1966 finals (Soviet Union did, so its place there goes to whoever wins the career's group). Sides level on points played off; this group needed none in reality, so its day and neutral ground are placeholders (D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-9",
+    "name": "FIFA World Cup 1966 qualifying, Group 9",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 9",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 2,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "spain",
+    "playOffDate": "1965-11-10",
+    "playOffVenue": "Stade Colombes, Paris",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Spain and the Republic of Ireland (Syria withdrew), home and away; the winner goes to the 1966 finals (Spain did, so its place there goes to whoever wins the career's group). Sides level on points played off; the day and ground of the play-off are the real ones (our Republic of Ireland record has Stade Colombes, Wikipedia the Parc des Princes)."
   }
 ]

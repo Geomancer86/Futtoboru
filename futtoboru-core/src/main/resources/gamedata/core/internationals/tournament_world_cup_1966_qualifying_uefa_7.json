@@ -1,0 +1,213 @@
+[
+  {
+    "id": "intl-wcq-1964-10-21-denmark-wales",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1964-10-21",
+    "home": "denmark",
+    "away": "wales",
+    "venue": "Copenhagen",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-11-29-greece-denmark",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1964-11-29",
+    "home": "greece",
+    "away": "denmark",
+    "venue": "Athens",
+    "score": "4-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-12-09-greece-wales",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1964-12-09",
+    "home": "greece",
+    "away": "wales",
+    "venue": "Athens",
+    "score": "2-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-03-17-wales-greece",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-03-17",
+    "home": "wales",
+    "away": "greece",
+    "venue": "Cardiff",
+    "score": "4-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-23-soviet-union-greece",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-05-23",
+    "home": "soviet-union",
+    "away": "greece",
+    "venue": "Moscow",
+    "score": "3-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-30-soviet-union-wales",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-05-30",
+    "home": "soviet-union",
+    "away": "wales",
+    "venue": "Central Lenin Stadium, Moscow",
+    "score": "2-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-06-27-soviet-union-denmark",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-06-27",
+    "home": "soviet-union",
+    "away": "denmark",
+    "venue": "Moscow",
+    "score": "6-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-03-greece-soviet-union",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-10-03",
+    "home": "greece",
+    "away": "soviet-union",
+    "venue": "Athens",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-17-denmark-soviet-union",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-10-17",
+    "home": "denmark",
+    "away": "soviet-union",
+    "venue": "Copenhagen",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-27-denmark-greece",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-10-27",
+    "home": "denmark",
+    "away": "greece",
+    "venue": "Copenhagen",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-27-wales-soviet-union",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-10-27",
+    "home": "wales",
+    "away": "soviet-union",
+    "venue": "Cardiff",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-12-01-wales-denmark",
+    "competition": "world-cup-1966-qualifying-uefa-7",
+    "stage": "group",
+    "group": "7",
+    "date": "1965-12-01",
+    "home": "wales",
+    "away": "denmark",
+    "venue": "Wrexham",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_7",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "intl-wcq-1965-05-09-belgium-israel",
+    "competition": "world-cup-1966-qualifying-uefa-1",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-05-09",
+    "home": "belgium",
+    "away": "israel",
+    "venue": "Heysel Stadium, Brussels",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-06-13-bulgaria-israel",
+    "competition": "world-cup-1966-qualifying-uefa-1",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-06-13",
+    "home": "bulgaria",
+    "away": "israel",
+    "venue": "Slavia Stadium, Sofia",
+    "score": "4-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-26-bulgaria-belgium",
+    "competition": "world-cup-1966-qualifying-uefa-1",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-09-26",
+    "home": "bulgaria",
+    "away": "belgium",
+    "venue": "Slavia Stadium, Sofia",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-27-belgium-bulgaria",
+    "competition": "world-cup-1966-qualifying-uefa-1",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-10-27",
+    "home": "belgium",
+    "away": "bulgaria",
+    "venue": "Constant Vanden Stock Stadium, Brussels",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-10-israel-belgium",
+    "competition": "world-cup-1966-qualifying-uefa-1",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-11-10",
+    "home": "israel",
+    "away": "belgium",
+    "venue": "Ramat Gan Stadium, Ramat Gan",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-21-israel-bulgaria",
+    "competition": "world-cup-1966-qualifying-uefa-1",
+    "stage": "group",
+    "group": "1",
+    "date": "1965-11-21",
+    "home": "israel",
+    "away": "bulgaria",
+    "venue": "Ramat Gan Stadium, Ramat Gan",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_1",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

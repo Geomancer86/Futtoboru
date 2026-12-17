@@ -1266,56 +1266,6 @@
     "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-001); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
   },
   {
-    "id": "intl-roi-1965-05-05-spain",
-    "date": "1965-05-05",
-    "home": "republic-of-ireland",
-    "away": "spain",
-    "venue": "Dalymount Park, Dublin",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "group": "Group 9",
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
-      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
-    ],
-    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-002); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: own goal Iribar 61'."
-  },
-  {
-    "id": "intl-roi-1965-10-27-spain",
-    "date": "1965-10-27",
-    "home": "spain",
-    "away": "republic-of-ireland",
-    "venue": "Sánchez Pizjuán, Seville",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "group": "Group 9",
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
-      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
-    ],
-    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-003); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Estadio Ramón Sánchez Pizjuán."
-  },
-  {
-    "id": "intl-roi-1965-11-10-spain",
-    "date": "1965-11-10",
-    "home": "republic-of-ireland",
-    "away": "spain",
-    "venue": "Stade Colombes, Paris",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "group": "Group 9",
-    "stage": "play-off",
-    "neutral": true,
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
-      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
-    ],
-    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-004); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: VENUE DISAGREEMENT: results list prints Stade Colombes, Paris; group page prints Parc des Princes, Paris; play-off. Neutral ground in Paris (the play-off); the results list prints Stade Colombes, the group page the Parc des Princes: the list is kept."
-  },
-  {
     "id": "intl-roi-1966-05-04-west-germany",
     "date": "1966-05-04",
     "home": "republic-of-ireland",

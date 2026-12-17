@@ -149,7 +149,7 @@ class QualifyingGroupsTests extends BaseTest {
             assertTrue(playOff.isAfter(group.closes()) && playOff.isBefore(LocalDate.of(1966, 7, 11)), r.str("id"));
             assertEquals(1, sides.stream().filter(finalists::contains).count(), r.str("id") + ": one finalist");
         }
-        assertEquals(4, groups);
+        assertEquals(12, groups);
     }
 
     /** Chile's group as it really ended: Chile and Ecuador on five points, Chile far ahead on goals. */
@@ -200,6 +200,14 @@ class QualifyingGroupsTests extends BaseTest {
             winners.add(winner);
         }
         assertEquals(Set.of("chile", "ecuador"), winners);
+    }
+
+    @Test
+    void walesAndNorthernIrelandHaveTheirQualifiersOnTheCalendar() {
+        for (String country : new String[] { "wales", "ireland" }) {
+            assertEquals(6, CallUps.from(DATA).stream().filter(f -> f.competition().startsWith("world-cup-1966-qualifying"))
+                    .filter(f -> country.equals(f.home()) || country.equals(f.away())).count(), country);
+        }
     }
 
     @Test
