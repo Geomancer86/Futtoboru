@@ -117,6 +117,27 @@ class EraScoringTests {
         assertEquals(LocalDate.of(1946, 7, 1), t.at(LocalDate.of(1946, 7, 1), "england").from());
     }
 
+    /** CAL-ENG66-75: the League's goals fall in 1966 and again in 1968; 1965-66, Scotland and Argentina stay put. */
+    @Test
+    void englandScoresLessFrom1966AndAgainFrom1968() {
+        EraScoring.Table t = EraScoring.table();
+        for (String league : new String[] { null, "football-league", "football-league-second", "football-league-third",
+                "football-league-fourth" }) {
+            EraScoring.Row before = t.at(LocalDate.of(1966, 6, 30), "england", league);
+            EraScoring.Row first = t.at(LocalDate.of(1967, 8, 19), "england", league);
+            EraScoring.Row second = t.at(LocalDate.of(1970, 8, 15), "england", league);
+            assertTrue(before.goals() > first.goals() && first.goals() > second.goals(), league);
+            assertTrue(before.ecs().get("action.diveReachMaxM") < first.ecs().get("action.diveReachMaxM")
+                    && first.ecs().get("action.diveReachMaxM") < second.ecs().get("action.diveReachMaxM"), league);
+            assertEquals(before.homeAdvantage(), second.homeAdvantage(), league);
+        }
+        for (String[] other : new String[][] { { "scotland", "scottish-league" },
+                { "argentina", "argentine-primera-division" } }) {
+            assertEquals(t.at(LocalDate.of(1965, 8, 21), other[0], other[1]),
+                    t.at(LocalDate.of(1970, 8, 15), other[0], other[1]), other[0]);
+        }
+    }
+
     @Test
     void theAdapterLaysThePostWarTuningOverTheClocksCalibration() {
         // CAL65-FIXb: engine/ticks.json sets its own keeper reach and away noise; after 1946 the era's values win,
