@@ -606,7 +606,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Estadio_General_San_Mart%C3%ADn",
         "http://fotosviejasdemardelplata.blogspot.com/2016/10/estadio-general-san-martin.html",
-        "https://es.wikipedia.org/wiki/Club_Atlético_San_Lorenzo_(Mar_del_Plata)"
+        "https://es.wikipedia.org/wiki/Club_Atlético_San_Lorenzo_(Mar_del_Plata)",
+        "https://es.wikipedia.org/wiki/Estadio_General_San_Martín_(Mar_del_Plata)"
       ],
       "verified": {
         "opened": "verified (en wp + blog agree 4 May 1952)",
@@ -638,7 +639,8 @@
       "record": null,
       "sources": [
         "https://en.wikipedia.org/wiki/Estadio_General_San_Mart%C3%ADn",
-        "https://es.wikipedia.org/wiki/Club_Atlético_Kimberley"
+        "https://es.wikipedia.org/wiki/Club_Atlético_Kimberley",
+        "https://es.wikipedia.org/wiki/Estadio_General_San_Martín_(Mar_del_Plata)"
       ],
       "verified": {
         "opened": "verified",
@@ -967,6 +969,81 @@
         "capacity": "not printed"
       },
       "note": null,
+      "crowds": [],
+      "capacity_anchors": []
+    },
+    {
+      "club": "Altos Hornos Zapla",
+      "city": "Palpalá",
+      "pack_club_id": null,
+      "ground": "Estadio Emilio Fabbrizzi",
+      "period_name": null,
+      "barrio": null,
+      "opened": "1958",
+      "capacity": {
+        "value": 1700,
+        "year": "1958 (seated)"
+      },
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1974,
+          "what": "three more stands, 15,000 in all"
+        }
+      ],
+      "shared": null,
+      "record": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Emilio_Fabrizzi"
+      ],
+      "verified": {
+        "opened": "1 read (es)",
+        "capacity": "1 read (es): 'solo 1700 espectadores sentados' at the opening"
+      },
+      "note": "NAC67-34, 17 Dec 2026. The page carries a 'more references' banner.",
+      "crowds": [],
+      "capacity_anchors": []
+    },
+    {
+      "club": "Patronato (Paraná)",
+      "city": "Paraná",
+      "pack_club_id": null,
+      "ground": "Estadio Presbítero Bartolomé Grella",
+      "period_name": null,
+      "barrio": null,
+      "opened": "1956-05-30",
+      "capacity": {
+        "value": null,
+        "year": null
+      },
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1968,
+          "what": "concrete stand on Calle San Nicolás, 2,500 places"
+        },
+        {
+          "year": 1978,
+          "what": "stands of 3,000, 1,500 and 1,500"
+        },
+        {
+          "year": 1999,
+          "what": "San Nicolás stand rebuilt for 15,000"
+        }
+      ],
+      "shared": null,
+      "record": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Presbítero_Bartolomé_Grella"
+      ],
+      "verified": {
+        "opened": "1 read (es)"
+      },
+      "note": "NAC67-34, 17 Dec 2026.",
       "crowds": [],
       "capacity_anchors": []
     }

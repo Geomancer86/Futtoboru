@@ -1,6 +1,16 @@
 {
   "_comment": "GROUNDS-ARG-DATA1: the value each ground held before fill_arg_grounds1 set a field (None = no such field); the module restores these and re-applies its spec on every run, so a spec change or removal propagates.",
   "grounds": {
+    "altos-hornos-zapla-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ],
+      "opened": null,
+      "description": null,
+      "works": null,
+      "capacityHistory": null,
+      "capacity": null
+    },
     "argentinos-juniors-ground": {
       "sources": [
         "https://www.rsssf.org/tablesa/arg65.html"
@@ -99,6 +109,14 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ],
       "description": null
+    },
+    "club-atletico-patronato-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+      ],
+      "opened": null,
+      "description": null,
+      "works": null
     },
     "club-atletico-san-martin-mendoza-ground": {
       "sources": [
@@ -297,7 +315,9 @@
         "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
       ],
       "name": "Kimberley (Mar del Plata) ground",
-      "opened": null
+      "opened": null,
+      "capacityHistory": null,
+      "capacity": null
     },
     "newells-old-boys-ground": {
       "sources": [
@@ -435,7 +455,9 @@
         "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
       ],
       "name": "San Lorenzo ground",
-      "opened": null
+      "opened": null,
+      "capacityHistory": null,
+      "capacity": null
     },
     "talleres-cordoba-ground": {
       "sources": [

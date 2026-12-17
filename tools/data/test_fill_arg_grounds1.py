@@ -39,7 +39,9 @@ def test_interior_grounds_with_a_printed_figure_do_not_play_at_the_generated_300
     """NAC67-34: the last printed figure before 1965 (the lower one where two differ) beats the generated placeholder."""
     g = _grounds()
     for gid, cap in (("club-atletico-belgrano-ground", 10000), ("talleres-cordoba-ground", 13000),
-                     ("club-atletico-tucuman-ground", 5000), ("gimnasia-y-esgrima-de-mendoza-ground", 11000)):
+                     ("club-atletico-tucuman-ground", 5000), ("gimnasia-y-esgrima-de-mendoza-ground", 11000),
+                     ("kimberley-mar-del-plata-ground", 22000), ("san-lorenzo-mar-del-plata-1965-ground", 22000),
+                     ("altos-hornos-zapla-ground", 1700)):
         assert g[gid]["capacity"] == cap, gid
         assert g[gid]["capacityHistory"][0]["confidence"] == "low", gid
 
