@@ -50,7 +50,8 @@ class NationalFullTournamentTest extends BaseTest {
     @Test
     void thePlayersSidePlaysItsMatchesOnMatchDayAndTheRestIsBackground() {
         GameData data = DatabaseLoader.getInstance().getGameData();
-        String competition = Tournament.competitions(data).stream().filter(id -> id.startsWith("world-cup")).findFirst()
+        String competition = Tournament.competitions(data).stream().filter(id -> id.startsWith("world-cup")
+                && !Tournament.fromState(data, id, null, 0L).roundRobin()) /* the finals, not a qualifying group */.findFirst()
                 .orElseThrow();
         long seed = run.game.getSeed();
         Tournament.Result r = Tournament.fromState(data, competition, null, seed);

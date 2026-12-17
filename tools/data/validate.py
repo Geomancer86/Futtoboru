@@ -1097,6 +1097,8 @@ SPECS = {
                                   "gain": ("nums", False), "finalReplay": ("bool", False), "knockoutReplay": ("bool", False),
                                   # NAT-02 (NATIONAL_SIDES 2.1): the selecting/organising body (authorities.json id) and
                                   # the dated format and entry blocks (one record covers every edition)
+                                  # NAT66C-01: a qualifying group's finals and the place its winner takes there
+                                  "qualifiesFor": ("str", False), "qualifiesAs": ("ref:country", False),
                                   "body": ("str", False), "format": ("list:tournament_format", False),
                                   "entry": ("list:tournament_entry", False),
                                   "sources": ("strs", True), "notes": ("str", False)},
@@ -1194,6 +1196,7 @@ SPECS = {
                            "group": ("str", False), "date": ("date", True), "home": ("ref:country", False),
                            "away": ("ref:country", False), "homeSlot": ("str", False), "awaySlot": ("str", False),
                            "venue": ("str", True), "confidence": ("enum:data_confidence", True),
+                           "score": ("str", False),  # NAT66C-01: history only
                            "sources": ("strs", True), "notes": ("str", False)},
     "national_side": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", False),
                       "confederations": ("list:confederation_membership", True),

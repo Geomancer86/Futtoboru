@@ -1249,7 +1249,7 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
       "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
     ],
-    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: Spain, the Republic of Ireland and Syria (Syria withdrew; the Spain play-off of 10 Nov 1965 in Paris decided it). Group 8 (Scotland, Italy, Poland, Finland) is stored too since NAT66C-01, its 1965 matches; sides and groups are placeholders. The label is the Jules Rimet Cup period name already used for Argentina's qualifiers."
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: Spain, the Republic of Ireland and Syria (Syria withdrew; the Spain play-off of 10 Nov 1965 in Paris decided it). Group 8 is its own record (NAT66C-01); sides and groups are placeholders. The label is the Jules Rimet Cup period name already used for Argentina's qualifiers."
   },
   {
     "id": "european-nations-cup-1968-qualifying",
@@ -2073,5 +2073,36 @@
       }
     ],
     "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. Host Brazil; 2 groups of 5, single round robin; the top two of each to a final round robin of four (`group2`, one group), whose table winner is champion. Groups as printed (RB3-NAT-CSUR: en/es Wikipedia and RSSSF agree). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V). The final round was played at the Maracana on 12, 14 and 16 Jul (RB3-NAT-CSUR)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa-8",
+    "name": "FIFA World Cup 1966 qualifying, Group 8",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, Group 8",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1964,
+    "until": 1965,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "italy",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): Scotland, Italy, Poland and Finland, home and away; the winner goes to the 1966 finals (Italy did, so its place there goes to whoever wins the career's group). RSSSF: sides level on points played off; goal average stands in for the play-off (placeholder, D30)."
   }
 ]

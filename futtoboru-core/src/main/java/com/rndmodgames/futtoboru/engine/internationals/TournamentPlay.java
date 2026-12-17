@@ -76,6 +76,7 @@ public final class TournamentPlay {
             }
             if (state == null) {
                 state = TournamentState.ensure(game, competition, false);
+                QualifyingGroups.history(data, competition, state, day); // NAT66C-01: matches before the career met it
             }
             if (state.isSeededModel()) {
                 continue; // Q-8: an edition an older save had under way ends on the seeded model
@@ -85,6 +86,7 @@ public final class TournamentPlay {
             }
             playDue(game, day, root, data, competition, state, managed, seed, out);
         }
+        QualifyingGroups.settle(game, data, day, seed);
         return out;
     }
 
