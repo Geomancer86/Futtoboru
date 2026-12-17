@@ -29489,7 +29489,8 @@
     "name": "Estadio Asociación Atlética Argentinos Juniors",
     "capacity": 31500,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Argentina)"
     ],
     "floodlights": {
       "date": "1960-01-01",
@@ -29522,7 +29523,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://en.wikipedia.org/wiki/La_Bombonera",
-      "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
+      "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera",
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1968",
+      "https://www.tiempodesanjuan.com/deportes/2020/5/25/la-bombonera-cumple-80-anos-el-curioso-origen-de-su-apodo-los-grandes-hitos-records-286322.html",
+      "https://buenosaires.gob.ar/gcaba_historico/estadio-del-club-atletico-boca-juniors"
     ],
     "floodlights": {
       "date": "1953",
@@ -29554,6 +29558,7 @@
         ]
       }
     ],
+    "description": "La Bombonera.",
     "capacityHistory": [
       {
         "from": 1953,
@@ -29566,8 +29571,7 @@
         ],
         "notes": "60,000 after the 1953 third tier, unchanged to 1996 (two reads agree on 1953; 1965-67 inferred; RB3-CAP65). The 1996 boxes (57,000 today) are not 1965 data"
       }
-    ],
-    "description": "La Bombonera."
+    ]
   },
   {
     "id": "chacarita-juniors-ground",
@@ -29649,7 +29653,11 @@
     "capacity": 90500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",
-      "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1972",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
     ],
     "floodlights": {
       "date": "1960-01-01",
@@ -29681,7 +29689,10 @@
     "capacity": 28000,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",
-      "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+      "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+      "https://www.diariodecuyo.com.ar/noticias/un-gigante-sin-casa-propia-880894.html",
+      "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
     ],
     "floodlights": {
       "date": "1937",
@@ -29704,6 +29715,7 @@
         ]
       }
     ],
+    "description": "Estadio de 1 y 57, La Plata.",
     "capacityHistory": [
       {
         "from": 1965,
@@ -29716,8 +29728,7 @@
         ],
         "notes": "old wooden-stand 1 y 57 held about 28,000 (two reads, both undated; es wp later 23,200 after a fence/seating cut, undated; RB3-CAP65). Hosted Estudiantes 2-2 Boca on 2 May 1965 (gate $2,779,660: the ECON-ANCHOR65 anchor)"
       }
-    ],
-    "description": "Estadio de 1 y 57, La Plata."
+    ]
   },
   {
     "id": "ferro-carril-oeste-ground",
@@ -29886,7 +29897,10 @@
     "capacity": 105500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",
-      "https://en.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n"
+      "https://en.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n",
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1967",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
     ],
     "floodlights": {
       "date": "1960-01-01",
@@ -29914,7 +29928,11 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti",
-      "https://en.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+      "https://en.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
     ],
     "floodlights": {
       "date": "1960-01-01",

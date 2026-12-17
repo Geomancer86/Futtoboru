@@ -1,6 +1,8 @@
 """GROUNDS-ARG-DATA1: the Argentine ground facts of RES-ARG-GROUNDS-A (AFA clubs) and -B (interior clubs) on the 1965 grounds.
 
     python tools/data/fill_arg_grounds1.py [--dry-run]     (also run by fill_arg65_people.py)
+    python tools/data/fill_arg_grounds2.py                 (always after it: it sets fields this one restores)
+    then rebuild season-1965 with build_start_pack.py (test_built_files_match_builder.py)
 
 Staging only. For a ground of a club the 1965 pack already holds (no club is created): the period name where a page prints
 one, nickname and barrio (`description`), the opening year, a sourced floodlight date (replacing only a placeholder one),
