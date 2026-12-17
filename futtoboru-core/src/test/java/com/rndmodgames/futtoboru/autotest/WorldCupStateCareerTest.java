@@ -53,7 +53,8 @@ class WorldCupStateCareerTest extends BaseTest {
     static void start() {
         run = Career1965.start();
         GameData data = DatabaseLoader.getInstance().getGameData();
-        competition = Tournament.competitions(data).stream().filter(id -> id.startsWith("world-cup")).findFirst().orElseThrow();
+        competition = Tournament.competitions(data).stream().filter(id -> id.startsWith("world-cup")
+                && !Tournament.fromState(data, id, null, 0L).roundRobin()) /* the finals, not a qualifying group */.findFirst().orElseThrow();
         Tournament.Result r = Tournament.fromState(data, competition, null, run.game.getSeed());
         opens = r.opens();
         closes = r.closes();
