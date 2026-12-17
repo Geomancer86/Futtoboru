@@ -2112,5 +2112,67 @@
       "https://www.rsssf.org/tables/66qual.html"
     ],
     "notes": "NAT66C-01 (D88): Scotland, Italy, Poland and Finland, home and away; the winner goes to the 1966 finals (Italy did, so its place there goes to whoever wins the career's group). RSSSF: sides level on points played off; goal average stands in for the play-off (placeholder, D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-conmebol-1",
+    "name": "FIFA World Cup 1966 qualifying, South American Group 1",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, South American Group 1",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "uruguay",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Uruguay, Peru and Venezuela, home and away, 16 May to 13 June 1965; the winner goes to the 1966 finals (Uruguay did, so its place there goes to whoever wins the career's group). Sides level on points played off; goal average stands in for the play-off (placeholder, D30)."
+  },
+  {
+    "id": "world-cup-1966-qualifying-conmebol-2",
+    "name": "FIFA World Cup 1966 qualifying, South American Group 2",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying, South American Group 2",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "chile",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): Chile, Ecuador and Colombia, home and away, 20 July to 22 August 1965; the winner goes to the 1966 finals (Chile did, so its place there goes to whoever wins the career's group). Sides level on points played off (Chile beat Ecuador in Lima on 12 October 1965); goal average stands in for the play-off (placeholder, D30)."
   }
 ]

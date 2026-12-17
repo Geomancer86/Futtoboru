@@ -79,7 +79,8 @@ class QualifyingGroupsTests extends BaseTest {
             assertTrue(cup.sides().contains(winner), winner);
             assertEquals("italy".equals(winner), cup.sides().contains("italy"));
             if ("italy".equals(winner)) {
-                assertNull(TournamentState.find(game, FINALS), "the finals stand as the data has them");
+                TournamentState finals = TournamentState.find(game, FINALS); // Chile's group ends later: its place may move
+                assertTrue(finals == null || !finals.getPlaces().contains("italy"), "Italy keeps its place");
             }
         }
         assertTrue(winners.contains("scotland") && winners.contains("italy"), winners.toString());
@@ -90,7 +91,7 @@ class QualifyingGroupsTests extends BaseTest {
         for (long seed = 1; seed <= 40; seed++) {
             SaveGame game = career(seed, LocalDate.of(1965, 8, 21), LocalDate.of(1965, 12, 9));
             TournamentState place = TournamentState.find(game, FINALS);
-            if (place == null) {
+            if (place == null || !place.getPlaces().contains("italy")) {
                 continue;
             }
             assertEquals(0, place.getPlayed().size());
@@ -104,7 +105,7 @@ class QualifyingGroupsTests extends BaseTest {
             assertTrue(cup.complete());
             assertNotNull(cup.winner());
             assertNotEquals("italy", cup.winner());
-            assertEquals(2, place.getPlaces().size(), "settled once");
+            assertEquals(new HashSet<>(place.getPlaces()).size(), place.getPlaces().size(), "each place settled once");
             assertTrue(cup.matches().stream().noneMatch(m -> m.home().equals("italy") || m.away().equals("italy")));
             return;
         }
@@ -126,6 +127,25 @@ class QualifyingGroupsTests extends BaseTest {
             went.add("argentina".equals(winner));
         }
         assertEquals(2, went.size(), "some careers send Argentina, some do not");
+    }
+
+    @Test
+    void everyQualifyingGroupOfTheDataNamesItsWinnersPlaceInTheFinals() {
+        Set<String> finalists = new HashSet<>(Tournament.fromState(DATA, FINALS, null, 1L).sides());
+        int groups = 0;
+        for (com.rndmodgames.futtoboru.system.data.DataRecord r : DATA.records("international_competition", null)) {
+            if (r.str("qualifiesFor") == null) {
+                continue;
+            }
+            groups++;
+            Tournament.Result group = Tournament.fromState(DATA, r.str("id"), null, 1L);
+            Set<String> sides = new HashSet<>();
+            group.schedule().forEach(f -> sides.add(f.home()));
+            assertEquals(sides.size() * (sides.size() - 1), group.schedule().size(), r.str("id") + ": home and away");
+            assertTrue(sides.contains(r.str("qualifiesAs")) && finalists.contains(r.str("qualifiesAs")), r.str("id"));
+            assertEquals(1, sides.stream().filter(finalists::contains).count(), r.str("id") + ": one finalist");
+        }
+        assertEquals(4, groups);
     }
 
     @Test

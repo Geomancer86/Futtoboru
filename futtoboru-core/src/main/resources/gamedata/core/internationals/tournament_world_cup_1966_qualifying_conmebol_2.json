@@ -1,0 +1,103 @@
+[
+  {
+    "id": "intl-wcq-1965-07-20-colombia-ecuador",
+    "competition": "world-cup-1966-qualifying-conmebol-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-07-20",
+    "home": "colombia",
+    "away": "ecuador",
+    "venue": "Barranquilla",
+    "score": "0-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-07-25-ecuador-colombia",
+    "competition": "world-cup-1966-qualifying-conmebol-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-07-25",
+    "home": "ecuador",
+    "away": "colombia",
+    "venue": "Guayaquil",
+    "score": "2-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-08-01-chile-colombia",
+    "competition": "world-cup-1966-qualifying-conmebol-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-08-01",
+    "home": "chile",
+    "away": "colombia",
+    "venue": "Estadio Nacional, Santiago",
+    "score": "7-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-08-07-colombia-chile",
+    "competition": "world-cup-1966-qualifying-conmebol-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-08-07",
+    "home": "colombia",
+    "away": "chile",
+    "venue": "Estadio Romelio Martinez, Barranquilla",
+    "score": "2-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-08-15-ecuador-chile",
+    "competition": "world-cup-1966-qualifying-conmebol-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-08-15",
+    "home": "ecuador",
+    "away": "chile",
+    "venue": "Estadio Modelo, Guayaquil",
+    "score": "2-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-08-22-chile-ecuador",
+    "competition": "world-cup-1966-qualifying-conmebol-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-08-22",
+    "home": "chile",
+    "away": "ecuador",
+    "venue": "Estadio Nacional, Santiago",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in two sources. No result is kept here (D17)."
+  }
+]
