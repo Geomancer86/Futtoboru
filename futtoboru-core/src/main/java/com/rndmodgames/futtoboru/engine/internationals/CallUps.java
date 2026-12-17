@@ -170,7 +170,10 @@ public final class CallUps {
         Country c = DatabaseLoader.getInstance().getCountryByDataId(id);
         com.rndmodgames.futtoboru.system.SaveGame game = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
         if (c != null && game != null && game.getGameDate() != null) { // NATREV-09: the name the side bore that day
-            String dated = c.getNameOn(game.getGameDate().toLocalDate());
+            LocalDate day = game.getGameDate().toLocalDate();
+            NationalData.Side side = national() == null ? null : national().side(id);
+            String own = side == null ? null : side.nameOn(day); // NATREV-11: the side's name before its country's
+            String dated = own != null ? own : c.getNameOn(day);
             if (dated != null) {
                 return dated;
             }

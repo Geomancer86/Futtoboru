@@ -86,7 +86,8 @@
     "groups": 4,
     "pointsForWin": 2,
     "tieBreaks": [
-      "goal-average"
+      "goal-average",
+      "lots"
     ],
     "noticeDays": 7,
     "squad": 22,
@@ -110,7 +111,7 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-01 (D30): 16 finalists in 4 groups of 4, then quarter-finals to the final, no substitutes (NATIONAL_SIDES 4; verify the tie-break order). H-14d: `name` is the modern name (fallback), nameHistory the period name (the trophy was the Jules Rimet Cup from 1946 until 1974); noticeDays, quota, gain are placeholders (D30); squad 22 and players 11 as 1966; finalReplay: a level final was replayed (1966 rule, placeholder)."
+    "notes": "NAT-01 (D30): 16 finalists in 4 groups of 4, then quarter-finals to the final, no substitutes (NATIONAL_SIDES 4). H-14d: `name` is the modern name (fallback), nameHistory the period name (the trophy was the Jules Rimet Cup from 1946 until 1974); noticeDays, quota, gain are placeholders (D30); squad 22 and players 11 as 1966; finalReplay: a level final was replayed (1966 rule). NATARG-19 (en Wikipedia, 1966 FIFA World Cup): level on points = goal average, then lots; a knockout match level after extra time = lots, no replay; only the final was replayed (and lots if the replay was level too)."
   },
   {
     "id": "european-nations-cup-1968",
@@ -142,7 +143,8 @@
     "groups": 4,
     "pointsForWin": 2,
     "tieBreaks": [
-      "goal-average"
+      "goal-difference",
+      "lots"
     ],
     "squad": 22,
     "players": 11,
@@ -152,7 +154,7 @@
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder. NAT-D-ED74 (D88, D30): the 1974-86 formats are the real ones as data (stages, `secondGroups`, `bestThirds`, `bracket`): 1974 and 1978 = 4 groups, a second group stage of 2 groups of 4 (winners play the final, runners-up the third-place match); 1982 = 6 groups, a second stage of 4 groups of 3, semi-finals, third-place match, final; 1986 = 6 groups, round of 16 with the four best third-placed sides, quarter-finals, semi-finals, third-place match, final. The second-stage group slots and the round-of-16 pairings are placeholders (no real draw read), and the modelled field is smaller than the real one while sides.json lacks sides (groups of 3 instead of 4 when fewer than 24 sides qualify). Entry blocks 1971-1987: slot counts and the UEFA and CONMEBOL qualifier groups 1974, 1978, 1982 and 1986 were checked against en/es Wikipedia (RB3-NAT-WC74V; each stored group is a subset of the real one, modelled sides only); the 1986 groups come from that check; a group keeps only the sides the data models, one modelled side goes outright; Haiti, Zaire, Australia, Iran, Tunisia and the other unmodelled sides fill no place. Tie-breaks 1974-86: goal difference, then goals scored, then lots (RB3-NAT-WC74V). Copa America 1975-89: the real 10-side formats are data on the copa-america-YYYY records (NAT-FMT-COPA: home-and-away groups, the holder's bye, two-leg ties, a final round robin in 1989).",
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder. NAT-D-ED74 (D88, D30): the 1974-86 formats are the real ones as data (stages, `secondGroups`, `bestThirds`, `bracket`): 1974 and 1978 = 4 groups, a second group stage of 2 groups of 4 (winners play the final, runners-up the third-place match); 1982 = 6 groups, a second stage of 4 groups of 3, semi-finals, third-place match, final; 1986 = 6 groups, round of 16 with the four best third-placed sides, quarter-finals, semi-finals, third-place match, final. The second-stage group slots and the round-of-16 pairings are placeholders (no real draw read), and the modelled field is smaller than the real one while sides.json lacks sides (groups of 3 instead of 4 when fewer than 24 sides qualify). Entry blocks 1971-1987: slot counts and the UEFA and CONMEBOL qualifier groups 1974, 1978, 1982 and 1986 were checked against en/es Wikipedia (RB3-NAT-WC74V; each stored group is a subset of the real one, modelled sides only); the 1986 groups come from that check; a group keeps only the sides the data models, one modelled side goes outright; Haiti, Zaire, Australia, Iran, Tunisia and the other unmodelled sides fill no place. Tie-breaks 1974-86: goal difference, then goals scored, then lots (RB3-NAT-WC74V). Copa America 1975-89: the real 10-side formats are data on the copa-america-YYYY records (NAT-FMT-COPA: home-and-away groups, the holder's bye, two-leg ties, a final round robin in 1989). NATARG-19 (en Wikipedia, 1970 FIFA World Cup): level on points = goal difference, then lots (goals scored did not count: the Soviet Union 6-1 and Mexico 5-0 drew lots for Group 1); knockout matches level after extra time = lots. A level final: the main page says FIFA announced no rule beforehand, the knockout-stage page says a replay; left as lots.",
     "format": [
       {
         "from": "1970-01-01",
@@ -160,7 +162,8 @@
         "groups": 4,
         "pointsForWin": 2,
         "tieBreaks": [
-          "goal-average"
+          "goal-difference",
+          "lots"
         ],
         "stages": [
           "group",

@@ -150,5 +150,12 @@ class NatrevAFixesTests extends BaseTest {
         assertEquals("Republic of Ireland", CallUps.countryName("republic-of-ireland"));
         g.setGameDate(LocalDateTime.of(1890, 3, 1, 0, 0));
         assertEquals("Ireland", CallUps.countryName("ireland"));
+        // NATREV-11: the side kept the name until FIFA ruled in 1953, long after partition
+        g.setGameDate(LocalDate.of(1938, 11, 16).atStartOfDay());
+        assertEquals("Ireland", CallUps.countryName("ireland"));
+        assertEquals("Eire", CallUps.countryName("republic-of-ireland"));
+        g.setGameDate(LocalDate.of(1954, 10, 2).atStartOfDay());
+        assertEquals("Northern Ireland", CallUps.countryName("ireland"));
+        assertEquals("Republic of Ireland", CallUps.countryName("republic-of-ireland"));
     }
 }
