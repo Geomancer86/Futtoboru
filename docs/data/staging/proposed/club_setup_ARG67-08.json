@@ -3741,5 +3741,165 @@
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500
+  },
+  {
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "amadeo-lucente-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "angel-rivet-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "gimnasia-y-esgrima-de-jujuy-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 4394400,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "talleres-perico",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "jose-berardo-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "juan-angelo-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "talleres-perico-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 867000,
+    "wageBill": 3253000,
+    "socios": 2200
+  },
+  {
+    "club": "altos-hornos-zapla",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "adolfo-brandao-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "horacio-casabianca-1911",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "altos-hornos-zapla-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 4394400,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "independiente-jujuy",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "alfredo-faldutti-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alejandro-torres-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "independiente-jujuy-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 1359700,
+    "wageBill": 2946000,
+    "socios": 2000
+  },
+  {
+    "club": "atletico-gorriti-jujuy",
+    "band": 4,
+    "percentileWorld": 7.6,
+    "currency": "ars-mn",
+    "manager": "jose-zubeldia-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alejandro-areso-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "atletico-gorriti-jujuy-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 869000,
+    "wageBill": 3258000,
+    "socios": 2200
   }
 ]
