@@ -2132,10 +2132,12 @@
     "away": "scotland",
     "venue": "Silesian Stadium, Chorzow",
     "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
     "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tabless/scot-intres1965.html"
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
     ],
     "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list). RSSSF's qualifying page prints Warsaw; the two match lists print Chorzow."
   },
@@ -2146,10 +2148,12 @@
     "away": "scotland",
     "venue": "Olympic Stadium, Helsinki",
     "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
     "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tabless/scot-intres1965.html"
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
     ],
     "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
   },
@@ -2160,10 +2164,12 @@
     "away": "poland",
     "venue": "Hampden Park, Glasgow",
     "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
     "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tabless/scot-intres1965.html"
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
     ],
     "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
   },
@@ -2188,10 +2194,12 @@
     "away": "italy",
     "venue": "Hampden Park, Glasgow",
     "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
     "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tabless/scot-intres1965.html"
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
     ],
     "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
   },
@@ -2202,10 +2210,12 @@
     "away": "scotland",
     "venue": "Stadio San Paolo, Naples",
     "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
     "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tabless/scot-intres1965.html"
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8"
     ],
     "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
   },
@@ -2362,5 +2372,80 @@
       "https://www.rsssf.org/tablese/eng-intres60.html"
     ],
     "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-wcq-1965-04-18-poland-italy",
+    "date": "1965-04-18",
+    "home": "poland",
+    "away": "italy",
+    "venue": "Warsaw",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): a match of Scotland's World Cup qualifying group; no result kept here (D17). Day, city and sides read in two sources; they print the city only."
+  },
+  {
+    "id": "intl-wcq-1965-06-23-finland-italy",
+    "date": "1965-06-23",
+    "home": "finland",
+    "away": "italy",
+    "venue": "Helsinki",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): a match of Scotland's World Cup qualifying group; no result kept here (D17). Day, city and sides read in two sources; they print the city only."
+  },
+  {
+    "id": "intl-wcq-1965-09-26-finland-poland",
+    "date": "1965-09-26",
+    "home": "finland",
+    "away": "poland",
+    "venue": "Helsinki",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): a match of Scotland's World Cup qualifying group; no result kept here (D17). Day, city and sides read in two sources; they print the city only."
+  },
+  {
+    "id": "intl-wcq-1965-10-24-poland-finland",
+    "date": "1965-10-24",
+    "home": "poland",
+    "away": "finland",
+    "venue": "Szczecin",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): a match of Scotland's World Cup qualifying group; no result kept here (D17). Day, city and sides read in two sources; they print the city only."
+  },
+  {
+    "id": "intl-wcq-1965-11-01-italy-poland",
+    "date": "1965-11-01",
+    "home": "italy",
+    "away": "poland",
+    "venue": "Rome",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 8",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): a match of Scotland's World Cup qualifying group; no result kept here (D17). Day, city and sides read in two sources; they print the city only."
   }
 ]
