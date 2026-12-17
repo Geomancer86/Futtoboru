@@ -79,10 +79,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
-    "province": "catamarca"
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Founded 13 Oct 1933 (es Wikipedia page of the Liga Catamarqueña, one read; ARG68-04s). Colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
+    "province": "catamarca",
+    "founded": 1933,
+    "fullName": "Club Deportivo Américo Tesorieri"
   },
   {
     "id": "americo-tesorieri-la-rioja",
@@ -1340,6 +1343,19 @@
     "province": "ciudad-de-buenos-aires"
   },
   {
+    "id": "defensores-del-norte-catamarca",
+    "name": "Defensores del Norte (Catamarca)",
+    "fullName": "Club Atlético Defensores del Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s: club of San Fernando del Valle de Catamarca, founded 25 Jun 1937, in the first division of the Liga Catamarqueña every year from 1961 to 1969 (es Wikipedia league page, one read). Ground and colours not read.",
+    "founded": 1937,
+    "province": "catamarca"
+  },
+  {
     "id": "defensores-del-oeste-san-luis",
     "name": "Defensores del Oeste",
     "country": "argentina",
@@ -1436,6 +1452,18 @@
       }
     ],
     "province": "ciudad-de-buenos-aires"
+  },
+  {
+    "id": "deportivo-sumalao-catamarca",
+    "name": "Deportivo Sumalao",
+    "fullName": "Club Deportivo Sumalao",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s: club of the Liga Catamarqueña, champion of its Primera B in 1965 and in the first division from 1966 (es Wikipedia league page, one read). Founding year, ground and colours not read.",
+    "province": "catamarca"
   },
   {
     "id": "don-orione-barranqueras",
@@ -1977,6 +2005,20 @@
     ],
     "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1972). Town: Concordia, Entre Ríos. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. Not the Juventud Unida of Gualeguaychu (founded 1907, Club Deportivo Juventud Unida), which es Wikipedia has.",
     "province": "entre-rios"
+  },
+  {
+    "id": "juventud-unida-de-santa-rosa-catamarca",
+    "name": "Juventud Unida de Santa Rosa (San Fernando del Valle de Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Juventud_Unida_de_Santa_Rosa",
+      "https://www.rsssf.org/tablesa/argint80.html"
+    ],
+    "notes": "RB3-ARG77CL: Argentine Regional/Nacional club (RSSSF argint80.html). Town: San Fernando del Valle de Catamarca, Catamarca. Founded 23 May 1963 (es Wikipedia club article).",
+    "fullName": "Asociación Juventud Unida de Santa Rosa",
+    "founded": 1963,
+    "province": "catamarca"
   },
   {
     "id": "juventud-unida-san-luis",
@@ -2521,6 +2563,20 @@
     ],
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read.",
     "province": "ciudad-de-buenos-aires"
+  },
+  {
+    "id": "san-lorenzo-de-alem-catamarca",
+    "name": "San Lorenzo de Alem (San Fernando del Valle de Catamarca)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Alem",
+      "https://www.rsssf.org/tablesa/argint78.html"
+    ],
+    "notes": "RB3-ARG77CL: Argentine Regional/Nacional club (RSSSF argint78.html). Town: San Fernando del Valle de Catamarca, Catamarca. Founded 1936 (article category; no date printed in the text read) (es Wikipedia club article). Zona norte of San Fernando del Valle de Catamarca.",
+    "fullName": "Club Atlético San Lorenzo de Alem",
+    "founded": 1936,
+    "province": "catamarca"
   },
   {
     "id": "san-lorenzo-de-almagro",

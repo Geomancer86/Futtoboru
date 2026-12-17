@@ -30,14 +30,22 @@ import staging as st  # noqa: E402
 
 STAGING = HERE.parents[1] / "docs" / "data" / "staging"
 RSSSF = "https://www.rsssf.org/tablesa/arg67.html"
+CLUBS = {  # ARG68-04s: a league whose source prints the clubs of 1967 (the other leagues keep the 1966 clubs)
+    "liga-catamarquena-primera": [
+        "sarmiento-catamarca", "atletico-policial-catamarca", "velez-sarsfield-catamarca", "americo-tesorieri-catamarca",
+        "defensores-del-norte-catamarca", "juventud-unida-de-santa-rosa-catamarca", "deportivo-sumalao-catamarca"],
+}
 CHAMPIONS = {  # the 1967 champions of RP-ARG65REG2 (reads in `leagues_1965_72_RP-ARG65REG2.json`), by regional competition
     "liga-cordobesa-primera": "Racing (3 reads)",
     "liga-del-sur-primera": "Huracan of Ingeniero White (the club notes of the 1966 edition)",
     "liga-saltena-primera": "Juventud Antoniana (the club notes of the 1966 edition)",
+    "liga-catamarquena-primera": "Sarmiento",
     "liga-jujena-primera": "Gimnasia y Esgrima (es Wikipedia league page, 1 read; ARG68-04r)",
 }
 # FIX-NAC67-E (ARG67-25, RB3-ARG-TUC): a regional league whose 1967 note carries its sourced route (kept on a rebuild)
 NOTES = {
+    "liga-catamarquena-primera": "ARG68-04s (D85): the seven clubs whose printed list of first-division seasons holds 1967 (es "
+                                 "Wikipedia league page, one read: unverified); champion 1967 (Torneo Anual): Sarmiento.",
     "federacion-tucumana-primera": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a "
     "first-division list of 1967); ARG67-25 (D85, RB3-ARG-TUC, es + en Wikipedia agree): champion 1967 San Martín de "
     "Tucumán; history after this pack (D17, no table printed): 1968 Sportivo Guzmán, 1969 San Martín, 1970 San Martín, "
@@ -188,6 +196,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         r = copy.deepcopy(e)
         r["id"] = e["id"][:-4] + "1967"
         r["name"] = e["name"].replace("1966", "1967")
+        r["participants"] = CLUBS.get(comp, r["participants"])
         champ = CHAMPIONS.get(comp)
         r["notes"] = NOTES.get(comp) or (
             "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967)"

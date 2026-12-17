@@ -24,9 +24,9 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
-/** ARG68-04r: Gimnasia de Jujuy starts 1967 with the Liga Jujena's matches on its list (it had none from January to May). */
+/** ARG68-04r/s: Gimnasia de Jujuy and Sarmiento of Catamarca start 1967 with their provincial league's matches on the list. */
 @Tag("slow") // builds the 1967 world, no day is played
-class Jujuy1967FixturesTest extends BaseTest {
+class ProvincialLeagues1967FixturesTest extends BaseTest {
 
     @AfterAll
     static void finish() {
@@ -36,6 +36,18 @@ class Jujuy1967FixturesTest extends BaseTest {
 
     @Test
     void gimnasiaMeetsTheFourOtherClubsHomeAndAway() {
+        meetsHomeAndAway("gimnasia-y-esgrima-de-jujuy", List.of("talleres-perico", "altos-hornos-zapla", "independiente-jujuy",
+                "atletico-gorriti-jujuy"));
+    }
+
+    @Test
+    void sarmientoMeetsTheSixOtherClubsOfCatamarcaHomeAndAway() {
+        meetsHomeAndAway("sarmiento-catamarca", List.of("atletico-policial-catamarca", "velez-sarsfield-catamarca",
+                "americo-tesorieri-catamarca", "defensores-del-norte-catamarca", "juventud-unida-de-santa-rosa-catamarca",
+                "deportivo-sumalao-catamarca"));
+    }
+
+    private static void meetsHomeAndAway(String managed, List<String> others) {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         Futtoboru app = new Futtoboru(1967L);
@@ -47,7 +59,7 @@ class Jujuy1967FixturesTest extends BaseTest {
         owner.setLastname("Manager");
         owner.setBirthDate(LocalDateTime.of(1925, 7, 14, 0, 0));
         owner.setCountry(argentina);
-        Club pick = db.getClubByDataId("gimnasia-y-esgrima-de-jujuy");
+        Club pick = db.getClubByDataId(managed);
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(db.getSeasonByDataId("1967"))
                 .manager(owner).countries(new ArrayList<>(List.of(argentina))).startingCountry(argentina)
                 .profession(db.getProfessionByDataId(Profession.MANAGER)).club(pick).ecsEngine(false).seed(1967L));
@@ -63,7 +75,7 @@ class Jujuy1967FixturesTest extends BaseTest {
             days.add(m.getMatchDateTime().toLocalDate());
         }
         System.out.println("ARG68-04r start " + game.getGameDate().toLocalDate() + " matches " + days + " " + rivals);
-        for (String club : List.of("talleres-perico", "altos-hornos-zapla", "independiente-jujuy", "atletico-gorriti-jujuy")) {
+        for (String club : others) {
             assertTrue(rivals.contains(club + " home") && rivals.contains(club + " away"), club + " in " + rivals);
         }
         assertEquals(1967, days.iterator().next().getYear());

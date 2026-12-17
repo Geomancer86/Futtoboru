@@ -43,13 +43,13 @@ class RegionalLeaguesTests {
 
     @Test
     void theShippedDataHoldsTheArgentineRegionalLeaguesNamesOnly() {
-        // ARG67-07 (D85), ARG68-04r (Jujuy): ten provincial bodies of the season-1965 pack, each its own pyramid; no source prints a
+        // ARG67-07 (D85), ARG68-04r/s (Jujuy, Catamarca): eleven provincial bodies of the season-1965 pack, each its own pyramid; no source prints a
         // club list for 1965-66, so no edition may list only clubs that have squads (it would play as a full league)
         GameData shipped = GameData.loadDefault();
-        assertEquals(10, RegionalLeagues.bodies(shipped).size());
+        assertEquals(11, RegionalLeagues.bodies(shipped).size());
         assertTrue(RegionalLeagues.bodies(shipped).contains("liga-cordobesa-de-futbol"));
         List<RegionalLeagues.Division> divisions = RegionalLeagues.divisions(shipped, 1965);
-        assertEquals(10, divisions.size());
+        assertEquals(11, divisions.size());
         assertTrue(divisions.stream().allMatch(d -> d.country().equals("argentina") && d.level() == 1));
         assertFalse(RegionalLeagues.isRegionalDivision(shipped, "argentine-primera-division"));
         java.util.Set<String> withSquads = new java.util.HashSet<>();
@@ -66,7 +66,15 @@ class RegionalLeaguesTests {
                 editions++;
             }
         }
-        assertEquals(6, editions, "Santa Fe, Rosario, Mar del Plata and Mendoza name no club without a squad");
+        assertEquals(7, editions, "Santa Fe, Rosario, Mar del Plata and Mendoza name no club without a squad");
+        // ARG68-04s: Catamarca's clubs are the printed ones of each year; Juventud Unida went down and Sumalao came up in 1965
+        for (int year : new int[] { 1965, 1966 }) {
+            Set<String> clubs = new java.util.HashSet<>(Set.of("atletico-policial-catamarca", "velez-sarsfield-catamarca",
+                    "americo-tesorieri-catamarca", "defensores-del-norte-catamarca", "san-lorenzo-de-alem-catamarca"));
+            clubs.add(year == 1965 ? "juventud-unida-de-santa-rosa-catamarca" : "deportivo-sumalao-catamarca");
+            assertEquals(clubs, RegionalLeagues.namesOnlyTable(shipped, 7L, "liga-catamarquena-primera", year, 2, 1)
+                    .stream().map(RegionalLeagues.Row::club).collect(java.util.stream.Collectors.toSet()));
+        }
         for (int year : new int[] { 1965, 1966 }) { // ARG68-04r: the champions printed for 1960-72
             assertEquals(Set.of("gimnasia-y-esgrima-de-jujuy", "talleres-perico", "altos-hornos-zapla", "independiente-jujuy",
                     "atletico-gorriti-jujuy"), RegionalLeagues.namesOnlyTable(shipped, 7L, "liga-jujena-primera", year, 2, 1)

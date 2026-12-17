@@ -63,6 +63,24 @@
     "notes": "Generated ground for club-deportivo-maipu 1967 (ARG67-08, D30): capacity 5000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
+    "id": "defensores-del-norte-catamarca-ground",
+    "name": "Defensores del Norte (Catamarca) ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for defensores-del-norte-catamarca 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "deportivo-sumalao-catamarca-ground",
+    "name": "Deportivo Sumalao ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for deportivo-sumalao-catamarca 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "gutierrez-sport-club-mendoza-ground",
     "name": "Gutiérrez Sport Club (Mendoza) ground",
     "capacity": 6000,
@@ -79,6 +97,15 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for huracan-las-heras-mendoza 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "juventud-unida-de-santa-rosa-catamarca-ground",
+    "name": "Juventud Unida de Santa Rosa (San Fernando del Valle de Catamarca) ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for juventud-unida-de-santa-rosa-catamarca 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
     "id": "lujan-sport-club-mendoza-ground",

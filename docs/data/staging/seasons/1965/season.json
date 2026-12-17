@@ -986,6 +986,23 @@
       "notes": "ARG67-07 (ARG68-04r): champion 1965: Gimnasia y Esgrima (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Gorriti 1960; Altos Hornos Zapla 1961, 1972; Gimnasia y Esgrima 1962, 1963, 1965, 1967, 1969; Talleres of Perico 1964, 1966; Independiente 1968), never a full list."
     },
     {
+      "id": "liga-catamarquena-primera-1965",
+      "competition": "liga-catamarquena-primera",
+      "name": "1965 Liga Catamarqueña (Catamarca)",
+      "participants": [
+        "atletico-policial-catamarca",
+        "velez-sarsfield-catamarca",
+        "americo-tesorieri-catamarca",
+        "defensores-del-norte-catamarca",
+        "juventud-unida-de-santa-rosa-catamarca",
+        "san-lorenzo-de-alem-catamarca"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04s): champion 1965 (Torneo Anual): Atlético Policial (1 read). The clubs are those whose printed list of first-division seasons holds the year (the page's table 'Participaciones en Primera División'), one read: unverified. The page's titles list gives the 1964 and 1965 Apertura to Independiente, which the same page has in the Primera B of 1964-67: the seasons table is followed."
+    },
+    {
       "id": "liga-sanjuanina-primera-1965",
       "competition": "liga-sanjuanina-primera",
       "name": "1965 Liga Sanjuanina (San Juan)",

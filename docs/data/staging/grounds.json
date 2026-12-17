@@ -32166,5 +32166,68 @@
       "https://www.rsssf.org/tablesa/argint69.html"
     ],
     "notes": "START-89: generated ground for independiente-jujuy 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "defensores-del-norte-catamarca-ground",
+    "name": "Defensores del Norte (Catamarca) ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for defensores-del-norte-catamarca 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "juventud-unida-de-santa-rosa-catamarca-ground",
+    "name": "Juventud Unida de Santa Rosa (San Fernando del Valle de Catamarca) ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for juventud-unida-de-santa-rosa-catamarca 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "deportivo-sumalao-catamarca-ground",
+    "name": "Deportivo Sumalao ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for deportivo-sumalao-catamarca 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "sarmiento-catamarca-ground",
+    "name": "Sarmiento (Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Catamarca)"
+    ],
+    "notes": "START-89: generated ground for sarmiento-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "atletico-policial-catamarca-ground",
+    "name": "Atlético Policial (San Fernando del Valle de Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Policial"
+    ],
+    "notes": "START-89: generated ground for atletico-policial-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "velez-sarsfield-catamarca-ground",
+    "name": "Vélez Sarsfield (Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_(Catamarca)"
+    ],
+    "notes": "START-89: generated ground for velez-sarsfield-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "americo-tesorieri-catamarca-ground",
+    "name": "Americo Tesorieri (Catamarca) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "START-89: generated ground for americo-tesorieri-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   }
 ]

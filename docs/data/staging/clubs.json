@@ -89416,10 +89416,13 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
-    "province": "catamarca"
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Founded 13 Oct 1933 (es Wikipedia page of the Liga Catamarqueña, one read; ARG68-04s). Colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
+    "province": "catamarca",
+    "founded": 1933,
+    "fullName": "Club Deportivo Américo Tesorieri"
   },
   {
     "id": "lipton-corrientes",
@@ -96041,5 +96044,30 @@
     "notes": "ARG68-04r: club of San Salvador de Jujuy, founded 1937, champion of the Liga Jujeña 1960, 1992 and 1999 (es Wikipedia league page, one read); in the Campeonato de Campeones de la República 1959. The page's ground (Fausto Tejerina) has no dates.",
     "founded": 1937,
     "province": "jujuy"
+  },
+  {
+    "id": "defensores-del-norte-catamarca",
+    "name": "Defensores del Norte (Catamarca)",
+    "fullName": "Club Atlético Defensores del Norte",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s: club of San Fernando del Valle de Catamarca, founded 25 Jun 1937, in the first division of the Liga Catamarqueña every year from 1961 to 1969 (es Wikipedia league page, one read). Ground and colours not read.",
+    "founded": 1937,
+    "province": "catamarca"
+  },
+  {
+    "id": "deportivo-sumalao-catamarca",
+    "name": "Deportivo Sumalao",
+    "fullName": "Club Deportivo Sumalao",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04s: club of the Liga Catamarqueña, champion of its Primera B in 1965 and in the first division from 1966 (es Wikipedia league page, one read). Founding year, ground and colours not read.",
+    "province": "catamarca"
   }
 ]

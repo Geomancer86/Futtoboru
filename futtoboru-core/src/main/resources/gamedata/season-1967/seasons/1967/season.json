@@ -340,6 +340,24 @@
       "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Gimnasia y Esgrima (es Wikipedia league page, 1 read; ARG68-04r)."
     },
     {
+      "id": "liga-catamarquena-primera-1967",
+      "competition": "liga-catamarquena-primera",
+      "name": "1967 Liga Catamarqueña (Catamarca)",
+      "participants": [
+        "sarmiento-catamarca",
+        "atletico-policial-catamarca",
+        "velez-sarsfield-catamarca",
+        "americo-tesorieri-catamarca",
+        "defensores-del-norte-catamarca",
+        "juventud-unida-de-santa-rosa-catamarca",
+        "deportivo-sumalao-catamarca"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG68-04s (D85): the seven clubs whose printed list of first-division seasons holds 1967 (es Wikipedia league page, one read: unverified); champion 1967 (Torneo Anual): Sarmiento."
+    },
+    {
       "id": "liga-sanjuanina-primera-1967",
       "competition": "liga-sanjuanina-primera",
       "name": "1967 Liga Sanjuanina (San Juan)",
