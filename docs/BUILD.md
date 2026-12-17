@@ -254,6 +254,8 @@ languages into the base bundles and deletes them; `--check` reports only).
 **Which tests failed (GATE-NAMES, D111):** `python tools/ci_results.py show [--tier fast|daily|long]` prints the names and first
 message lines of the last develop build of each tier. Jenkinsfile writes them to the branch `ci-results` (never merge it). A test's
 output lines that start with `PROBE ` are published too: a measurement only Jenkins may run reaches both machines.
+**One data run per merge (GATE-ONCE, D111):** on develop the fast tier runs `tools/art`, `validate.py` and the results check;
+the `tools/data` suite is the `jenkins/data` job's alone. Other branches and tiers still run both.
 - **GitHub is git storage only (D32):** no GitHub Actions (the workflow was removed), no PRs, Releases or API use.
 - **Local Jenkins**, job "Futtoboru DEV" (`Jenkinsfile`, agent `EXECUTOR_BACKUP` on WORKSTATION). `TEST_TIER=auto`
   runs the fast tier per develop commit (polls every 15 min; moves nothing), the daily verdict from the cron (above:

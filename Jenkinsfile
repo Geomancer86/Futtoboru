@@ -246,6 +246,9 @@ pipeline {
             when { expression { params.RUN_DATA_CHECKS } }
             steps {
                 script {
+                    // GATE-ONCE (D111): a develop commit has its own tools/data run (status jenkins/data), so the fast tier
+                    // leaves that suite to it: ~40 min less per merge, and a data red no longer turns jenkins/fast red too
+                    env.DATA_TESTS = (env.TIER == 'fast' && env.BRANCH == 'develop') ? 'tools/art' : 'tools/data tools/art'
                     if (isUnix()) {
                         sh '''
                             PY=python3
@@ -253,12 +256,12 @@ pipeline {
                                 python3 -m venv .ci-venv && .ci-venv/bin/pip install -q pytest
                                 PY=.ci-venv/bin/python
                             fi
-                            $PY -m pytest -q tools/data tools/art
+                            $PY -m pytest -q $DATA_TESTS
                             $PY tools/data/validate.py
                             $PY docs/data/check_results_1888-89.py
                         '''
                     } else {
-                        bat 'python -m pytest -q tools/data tools/art && python tools/data/validate.py'
+                        bat 'python -m pytest -q %DATA_TESTS% && python tools/data/validate.py'
                     }
                 }
             }

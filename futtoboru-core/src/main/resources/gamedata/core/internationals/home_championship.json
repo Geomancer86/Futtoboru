@@ -2038,5 +2038,329 @@
       "https://en.wikipedia.org/wiki/1967_South_American_Championship"
     ],
     "notes": "NAT-D-BR-URU (D88): the rest of the 1967 Campeonato Sudamericano (Montevideo, 15 matches, one read: en Wikipedia schedule); the five Argentina matches are the intl-arg- rows. No result kept here (D17). Brazil did not enter."
+  },
+  {
+    "id": "intl-gb-1965-04-10-england-scotland",
+    "date": "1965-04-10",
+    "home": "england",
+    "away": "scotland",
+    "venue": "Wembley Stadium, London",
+    "competition": "British Home Championship 1964-65",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-05-05-england-hungary",
+    "date": "1965-05-05",
+    "home": "england",
+    "away": "hungary",
+    "venue": "Wembley Stadium, London",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-05-08-scotland-spain",
+    "date": "1965-05-08",
+    "home": "scotland",
+    "away": "spain",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-05-09-yugoslavia-england",
+    "date": "1965-05-09",
+    "home": "yugoslavia",
+    "away": "england",
+    "venue": "Red Star Stadium, Belgrade",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-05-12-west-germany-england",
+    "date": "1965-05-12",
+    "home": "west-germany",
+    "away": "england",
+    "venue": "Stadtisches Stadion, Nuremberg",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-05-16-sweden-england",
+    "date": "1965-05-16",
+    "home": "sweden",
+    "away": "england",
+    "venue": "Ullevi, Gothenburg",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-05-23-poland-scotland",
+    "date": "1965-05-23",
+    "home": "poland",
+    "away": "scotland",
+    "venue": "Silesian Stadium, Chorzow",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list). RSSSF's qualifying page prints Warsaw; the two match lists print Chorzow."
+  },
+  {
+    "id": "intl-gb-1965-05-27-finland-scotland",
+    "date": "1965-05-27",
+    "home": "finland",
+    "away": "scotland",
+    "venue": "Olympic Stadium, Helsinki",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-10-13-scotland-poland",
+    "date": "1965-10-13",
+    "home": "scotland",
+    "away": "poland",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-10-20-england-austria",
+    "date": "1965-10-20",
+    "home": "england",
+    "away": "austria",
+    "venue": "Wembley Stadium, London",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-11-09-scotland-italy",
+    "date": "1965-11-09",
+    "home": "scotland",
+    "away": "italy",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-12-07-italy-scotland",
+    "date": "1965-12-07",
+    "home": "italy",
+    "away": "scotland",
+    "venue": "Stadio San Paolo, Naples",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1965-12-08-spain-england",
+    "date": "1965-12-08",
+    "home": "spain",
+    "away": "england",
+    "venue": "Estadio Santiago Bernabeu, Madrid",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-01-05-england-poland",
+    "date": "1966-01-05",
+    "home": "england",
+    "away": "poland",
+    "venue": "Goodison Park, Liverpool",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-02-23-england-west-germany",
+    "date": "1966-02-23",
+    "home": "england",
+    "away": "west-germany",
+    "venue": "Wembley Stadium, London",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-05-04-england-yugoslavia",
+    "date": "1966-05-04",
+    "home": "england",
+    "away": "yugoslavia",
+    "venue": "Wembley Stadium, London",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-05-11-scotland-netherlands",
+    "date": "1966-05-11",
+    "home": "scotland",
+    "away": "netherlands",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1970.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-06-18-scotland-portugal",
+    "date": "1966-06-18",
+    "home": "scotland",
+    "away": "portugal",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1970.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-06-25-scotland-brazil",
+    "date": "1966-06-25",
+    "home": "scotland",
+    "away": "brazil",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1970.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-06-26-finland-england",
+    "date": "1966-06-26",
+    "home": "finland",
+    "away": "england",
+    "venue": "Olympic Stadium, Helsinki",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-06-29-norway-england",
+    "date": "1966-06-29",
+    "home": "norway",
+    "away": "england",
+    "venue": "Ullevaal Stadion, Oslo",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-07-03-denmark-england",
+    "date": "1966-07-03",
+    "home": "denmark",
+    "away": "england",
+    "venue": "Idraetsparken, Copenhagen",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
+  },
+  {
+    "id": "intl-gb-1966-07-05-poland-england",
+    "date": "1966-07-05",
+    "home": "poland",
+    "away": "england",
+    "venue": "Silesian Stadium, Chorzow",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "NATREV-02 (D88): a dated international of England or Scotland; no result kept here (D17). Day, city and opponent read in two sources (en Wikipedia results page + RSSSF list)."
   }
 ]

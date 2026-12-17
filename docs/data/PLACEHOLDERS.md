@@ -742,9 +742,9 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/MethodArrivals.java` | 21, 23, 35, 42, 54, 58 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/RivalTrainingNews.java` | 25, 32, 34, 54 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/SessionLead.java` | 36, 40, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/Training.java` | 195, 1103, 1346, 1349 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/Training.java` | 195, 1105, 1348, 1351 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingGrids.java` | 26, 30, 32, 34, 36, 38, 40, 42, 44 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingMethods.java` | 31, 45, 49, 51, 54, 56, 58, 60, 62, 64, 112, 122, 127, 179, 449, 451, 461 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingMethods.java` | 31, 45, 49, 51, 54, 56, 58, 60, 62, 64, 112, 122, 127, 179, 451, 453, 463 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingProfiles.java` | 28, 37, 39, 41, 44, 48, 52, 55 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingRules.java` | 17 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/training/TrainingTuning.java` | 20 |

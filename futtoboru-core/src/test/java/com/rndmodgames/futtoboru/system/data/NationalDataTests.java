@@ -72,7 +72,7 @@ class NationalDataTests {
     void homeChampionshipIsStillRead() {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
-        assertEquals(135, fixtures.size()); // 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
+        assertEquals(158, fixtures.size()); // 23 England and Scotland 1965-66 (NATREV-02) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
         assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 
