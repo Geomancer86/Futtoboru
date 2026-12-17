@@ -120,6 +120,8 @@ public final class TournamentState {
     private List<Match> played = new ArrayList<>();
     /** NAT-11b: the finals field of a generated edition, drawn once its qualifying ended (null until then; optional). */
     private List<String> field;
+    /** NAT66C-01: places of a sourced finals the career's qualifying gave away: the data's side, then who took it (optional). */
+    private List<String> places;
 
     /** For the save codec. */
     public TournamentState() {
@@ -154,6 +156,14 @@ public final class TournamentState {
 
     public void setField(List<String> field) {
         this.field = field == null ? null : new ArrayList<>(field);
+    }
+
+    /** NAT66C-01: pairs (the data's side, the side that took its place), flat; empty when the finals stand as sourced (live). */
+    public List<String> getPlaces() {
+        if (places == null) {
+            places = new ArrayList<>();
+        }
+        return places;
     }
 
     /** The match of a fixture, null while it is not played. */

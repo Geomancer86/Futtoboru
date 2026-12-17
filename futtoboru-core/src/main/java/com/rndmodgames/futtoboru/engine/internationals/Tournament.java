@@ -502,7 +502,7 @@ public final class Tournament {
                 return drawn;
             }
         }
-        return fixtures(data, competition);
+        return QualifyingGroups.placed(fixtures(data, competition), state); // NAT66C-01
     }
 
     /** NAT-11: the competition record of an id: the data's, else a generated edition's (null when neither). */

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "intl-wcq-1964-10-21-scotland-finland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1964-10-21",
+    "home": "scotland",
+    "away": "finland",
+    "venue": "Hampden Park, Glasgow",
+    "score": "3-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-11-04-italy-finland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1964-11-04",
+    "home": "italy",
+    "away": "finland",
+    "venue": "Genoa",
+    "score": "6-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-18-poland-italy",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-04-18",
+    "home": "poland",
+    "away": "italy",
+    "venue": "Warsaw",
+    "score": "0-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-gb-1965-05-23-poland-scotland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-05-23",
+    "home": "poland",
+    "away": "scotland",
+    "venue": "Silesian Stadium, Chorzow",
+    "score": "1-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-gb-1965-05-27-finland-scotland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-05-27",
+    "home": "finland",
+    "away": "scotland",
+    "venue": "Olympic Stadium, Helsinki",
+    "score": "1-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-06-23-finland-italy",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-06-23",
+    "home": "finland",
+    "away": "italy",
+    "venue": "Helsinki",
+    "score": "0-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-26-finland-poland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-09-26",
+    "home": "finland",
+    "away": "poland",
+    "venue": "Helsinki",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-gb-1965-10-13-scotland-poland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-10-13",
+    "home": "scotland",
+    "away": "poland",
+    "venue": "Hampden Park, Glasgow",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-24-poland-finland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-10-24",
+    "home": "poland",
+    "away": "finland",
+    "venue": "Szczecin",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-01-italy-poland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-11-01",
+    "home": "italy",
+    "away": "poland",
+    "venue": "Rome",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-gb-1965-11-09-scotland-italy",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-11-09",
+    "home": "scotland",
+    "away": "italy",
+    "venue": "Hampden Park, Glasgow",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-gb-1965-12-07-italy-scotland",
+    "competition": "world-cup-1966-qualifying-uefa-8",
+    "stage": "group",
+    "group": "8",
+    "date": "1965-12-07",
+    "home": "italy",
+    "away": "scotland",
+    "venue": "Stadio San Paolo, Naples",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tabless/scot-intres1965.html",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_8",
+      "https://www.rsssf.org/tables/66qual.html"
+    ],
+    "notes": "NAT66C-01 (D88): day, city and sides in two sources. No result is kept here (D17)."
+  }
+]

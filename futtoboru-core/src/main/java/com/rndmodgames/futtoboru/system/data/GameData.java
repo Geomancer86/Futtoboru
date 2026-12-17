@@ -923,6 +923,7 @@ public class GameData {
                 "nameHistory", "list:competition_name", "noticeDays", "int", "squad", "int", "players", "int",
                 "quota", "nums", "gain", "nums", "finalReplay", "bool", "knockoutReplay", "bool",
                 // NAT-02: the body (authorities.json id) and the dated format and entry blocks
+                "qualifiesFor", "str", "qualifiesAs", "ref:country", // NAT66C-01: a group's finals and the place its winner takes
                 "body", "str", "format", "list:tournament_format", "entry", "list:tournament_entry",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("tournament_format", "from", "date!", "until", "date", "sides", "int", "groups", "int",
@@ -984,6 +985,7 @@ public class GameData {
         // H-14a: a World Cup match: a group match names both sides, a knockout one names slots ("1:A" = winner of group A, "W:qf1")
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
+                "score", "str", // NAT66C-01: history only (a match before the career met the edition)
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // NAT-D-CONF: a side's confederation by date (`until` exclusive); none on a day = no default windows then
         spec("confederation_membership", "id", "str!", "from", "date", "until", "date", "confidence",
