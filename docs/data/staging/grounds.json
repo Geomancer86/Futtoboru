@@ -31429,7 +31429,19 @@
         "https://es.wikipedia.org/wiki/Estadio_Julio_César_Villagra"
       ],
       "notes": "first lit match, friendly v Newell's (es Villagra, one read)"
-    }
+    },
+    "capacityHistory": [
+      {
+        "from": 1929,
+        "capacity": 10000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Julio_César_Villagra"
+        ],
+        "notes": "10,000 at the opening (es, one read); no later figure before 1965 is printed, so it holds (NAC67-34)"
+      }
+    ],
+    "capacity": 10000
   },
   {
     "id": "talleres-cordoba-ground",
@@ -31438,7 +31450,7 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)",
       "https://es.wikipedia.org/wiki/Estadio_Francisco_Cabasés"
     ],
-    "notes": "START-89: generated ground for talleres-cordoba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Capacity 13,000 'after 1951' (exact year not printed, not a 1965-72 figure): unused. 'La Boutique' dates from the 1975 refurbishment. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
+    "notes": "START-89: generated ground for talleres-cordoba 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Capacity 13,000 'after 1951' (exact year not printed). 'La Boutique' dates from the 1975 refurbishment. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
     "opened": 1931,
     "description": "Jardín Espinosa (Córdoba).",
     "floodlights": {
@@ -31468,7 +31480,19 @@
           "https://es.wikipedia.org/wiki/Estadio_Francisco_Cabasés"
         ]
       }
-    ]
+    ],
+    "capacityHistory": [
+      {
+        "from": 1952,
+        "capacity": 13000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Francisco_Cabasés"
+        ],
+        "notes": "13,000 after the 1951 platea (es, one read; the year is not printed, 1952 is the first it can be) (NAC67-34)"
+      }
+    ],
+    "capacity": 13000
   },
   {
     "id": "club-atletico-san-martin-tucuman-ground",
@@ -31570,7 +31594,7 @@
       "https://es.wikipedia.org/wiki/Estadio_Víctor_Antonio_Legrotaglie",
       "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
     ],
-    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: No official name until 1975 (named Víctor Legrotaglie in 1975; es infobox 'Sin nombre oficial (1934-1975)', en wp agrees; https://es.wikipedia.org/wiki/Estadio_V%C3%ADctor_Antonio_Legrotaglie, https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie); the generated descriptive name stays. 21,000 in 1934 (es) and 11,000 undated (en) conflict: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
+    "notes": "START-89: generated ground for gimnasia-y-esgrima-de-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: No official name until 1975 (named Víctor Legrotaglie in 1975; es infobox 'Sin nombre oficial (1934-1975)', en wp agrees; https://es.wikipedia.org/wiki/Estadio_V%C3%ADctor_Antonio_Legrotaglie, https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie); the generated descriptive name stays. 21,000 in 1934 (es) and 11,000 undated (en): the lower figure is used, conflict kept. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
     "opened": 1934,
     "description": "Parque General San Martín (Mendoza).",
     "floodlights": {
@@ -31593,7 +31617,20 @@
           "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
         ]
       }
-    ]
+    ],
+    "capacityHistory": [
+      {
+        "from": 1934,
+        "capacity": 11000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Víctor_Antonio_Legrotaglie",
+          "https://en.wikipedia.org/wiki/Estadio_V%C3%ADctor_Legrotaglie"
+        ],
+        "notes": "11,000 undated (en) against 21,000 in 1934 (es; 20,000 saw the opening): the lower figure, conflict kept (NAC67-34)"
+      }
+    ],
+    "capacity": 11000
   },
   {
     "id": "chaco-for-ever-ground",
@@ -31883,9 +31920,22 @@
       "https://es.wikipedia.org/wiki/Estadio_Monumental_José_Fierro",
       "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
     ],
-    "notes": "START-89: generated ground for club-atletico-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: 'Grand Stadium' originally; named Monumental José Fierro since 1938; opened 21 May 1922 with 5,000 (a 1922 figure, not a 1965 capacity: unused). The page's 20,000 (lead) and 35,000 (infobox) differ and are undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
+    "notes": "START-89: generated ground for club-atletico-tucuman 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: 'Grand Stadium' originally; named Monumental José Fierro since 1938; opened 21 May 1922 with 5,000. The page's 20,000 (lead) and 35,000 (infobox) differ and are undated: unused. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS).",
     "opened": 1922,
-    "description": "Villa 9 de Julio (San Miguel de Tucumán)."
+    "description": "Villa 9 de Julio (San Miguel de Tucumán).",
+    "capacityHistory": [
+      {
+        "from": 1922,
+        "capacity": 5000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Monumental_José_Fierro",
+          "https://en.wikipedia.org/wiki/Estadio_Monumental_Jos%C3%A9_Fierro"
+        ],
+        "notes": "5,000 at the opening (es and en agree); the only dated figure before 1965: a low bound (NAC67-34)"
+      }
+    ],
+    "capacity": 5000
   },
   {
     "id": "godoy-cruz-antonio-tomba-ground",

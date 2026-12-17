@@ -68,7 +68,9 @@
       "name": "Belgrano ground",
       "opened": null,
       "description": null,
-      "floodlights": null
+      "floodlights": null,
+      "capacityHistory": null,
+      "capacity": null
     },
     "club-atletico-central-cordoba-santiago-del-estero-ground": {
       "sources": [
@@ -137,7 +139,9 @@
       ],
       "name": "Atlético Tucumán ground",
       "opened": null,
-      "description": null
+      "description": null,
+      "capacityHistory": null,
+      "capacity": null
     },
     "club-atletico-union-santa-fe-ground": {
       "sources": [
@@ -230,7 +234,9 @@
       "opened": null,
       "description": null,
       "floodlights": null,
-      "works": null
+      "works": null,
+      "capacityHistory": null,
+      "capacity": null
     },
     "gimnasia-y-esgrima-la-plata-ground": {
       "sources": [
@@ -439,7 +445,9 @@
       "opened": null,
       "description": null,
       "floodlights": null,
-      "works": null
+      "works": null,
+      "capacityHistory": null,
+      "capacity": null
     },
     "velez-sarsfield-ground": {
       "sources": [

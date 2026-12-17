@@ -35,6 +35,15 @@ def test_built_pack_carries_the_facts():
     assert g["club-atletico-atlanta-ground"]["floodlights"]["date"] == "1963-01"  # H03ARG's date is kept
 
 
+def test_interior_grounds_with_a_printed_figure_do_not_play_at_the_generated_3000():
+    """NAC67-34: the last printed figure before 1965 (the lower one where two differ) beats the generated placeholder."""
+    g = _grounds()
+    for gid, cap in (("club-atletico-belgrano-ground", 10000), ("talleres-cordoba-ground", 13000),
+                     ("club-atletico-tucuman-ground", 5000), ("gimnasia-y-esgrima-de-mendoza-ground", 11000)):
+        assert g[gid]["capacity"] == cap, gid
+        assert g[gid]["capacityHistory"][0]["confidence"] == "low", gid
+
+
 def test_floor_is_the_staged_match_attendance_only():
     g = _grounds()
     assert g["racing-club-avellaneda-ground"]["capacity"] >= 99148
