@@ -79,14 +79,17 @@ def text(doc: dict) -> str:
 
 
 def list_in_manifest(root: Path, pack: str = "core") -> bool:
-    """Adds the file to the pack's pack.json `files` (after aliases.json); True when it changed."""
+    """Adds the file to the pack's pack.json `files` (core: after aliases.json); True when it changed."""
     p = Path(root) / pack / "pack.json"
     raw = p.read_text(encoding="utf-8")
     m = json.loads(raw)
     if FILE in m["files"]:
         return False
     files = m["files"]
-    files.insert(files.index("aliases.json") + 1 if "aliases.json" in files else 0, FILE)
+    if pack == "core":
+        files.insert(files.index("aliases.json") + 1 if "aliases.json" in files else 0, FILE)
+    else:  # a built pack: the builder's order (test_built_files_match_builder): sorted, ids.json last
+        files[:] = sorted([x for x in files if x != "ids.json"] + [FILE]) + (["ids.json"] if "ids.json" in files else [])
     p.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     return True
 
