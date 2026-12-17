@@ -329,7 +329,11 @@ public final class NationalMatchDay {
     /** NAT66B-08: the closing line of a knock-out report: through, out, or (the final) the champions or the beaten finalists. */
     public static String koKey(SaveGame game, CallUps.Fixture f, TournamentState.Match tie) {
         boolean won = tie.winner().equals(NationalJob.country(game));
-        boolean last = "final".equals(TournamentPlay.stageOf(game, f));
+        String stage = TournamentPlay.stageOf(game, f);
+        if (Tournament.GROUP_PLAY_OFF.equals(stage)) { // NAT66C-01b: the place in the finals was at stake
+            return won ? "nat66q_ko_through" : "nat66q_ko_out";
+        }
+        boolean last = "final".equals(stage);
         return last ? (won ? "nat66b_ko_champions" : "nat66b_ko_runnersup") : won ? "nat21_ko_through" : "nat21_ko_out";
     }
 

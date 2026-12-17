@@ -1099,6 +1099,8 @@ SPECS = {
                                   # the dated format and entry blocks (one record covers every edition)
                                   # NAT66C-01: a qualifying group's finals and the place its winner takes there
                                   "qualifiesFor": ("str", False), "qualifiesAs": ("ref:country", False),
+                                  # NAT66C-01b: the deciding match of leaders level on points
+                                  "playOffDate": ("date", False), "playOffVenue": ("str", False),
                                   "body": ("str", False), "format": ("list:tournament_format", False),
                                   "entry": ("list:tournament_entry", False),
                                   "sources": ("strs", True), "notes": ("str", False)},

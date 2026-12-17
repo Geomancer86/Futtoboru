@@ -187,23 +187,33 @@ public final class CallUps {
                 CallUps::countryName);
     }
 
+    /**
+     * The sourced fixtures plus those only this career has: the matches the player arranged (NAT-18) and the play-offs
+     * of qualifying groups whose leaders ended level (NAT66C-01b).
+     */
+    private static List<Fixture> withCareers(SaveGame game, LocalDate day, List<Fixture> sourced) {
+        if (game == null) {
+            return sourced;
+        }
+        List<Fixture> playOffs = QualifyingGroups.playOffs(game, day);
+        if (playOffs.isEmpty() && game.getArrangedFriendlies().isEmpty()) {
+            return sourced;
+        }
+        List<Fixture> all = new ArrayList<>(sourced);
+        all.addAll(playOffs);
+        all.addAll(game.getArrangedFriendlies());
+        return all;
+    }
+
     /** NAT-12: the AI windows' fixtures of the coming weeks, every side's, beside the sourced and arranged ones. */
     static List<Fixture> aiRaw(SaveGame game, LocalDate day, List<Fixture> sourced) {
-        List<Fixture> base = sourced;
-        if (game != null && !game.getArrangedFriendlies().isEmpty()) {
-            base = new ArrayList<>(sourced);
-            base.addAll(game.getArrangedFriendlies());
-        }
+        List<Fixture> base = withCareers(game, day, sourced);
         return AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
     }
 
     /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
     static List<Fixture> withAi(SaveGame game, LocalDate day, List<Fixture> sourced) {
-        List<Fixture> base = sourced;
-        if (game != null && !game.getArrangedFriendlies().isEmpty()) { // NAT-18: the player's arranged matches
-            base = new ArrayList<>(sourced);
-            base.addAll(game.getArrangedFriendlies());
-        }
+        List<Fixture> base = withCareers(game, day, sourced);
         List<Fixture> ai = NationalInvites.withoutMine(game, AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base));
         if (ai.isEmpty()) {
             return base;

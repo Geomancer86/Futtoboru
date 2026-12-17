@@ -3,7 +3,9 @@ package com.rndmodgames.futtoboru.engine.internationals;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -14,10 +16,12 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * finals' data ({@code qualifiesAs}); when the career's group is won by another side, that side takes the place in the
  * career's finals ({@link TournamentState#getPlaces()}). A career with no group of its own (begun after it ended) keeps
  * the finals as the data has them. The group's matches dated before the career first met it are history: they stand at
- * the fixture's sourced {@code score} (D17: never read for a match still to play). No tournament, country or year is
+ * the fixture's sourced {@code score} (D17: never read for a match still to play). NAT66C-01b: when the group's record
+ * gives a {@code playOffDate}, leaders level on points meet once more on that day at {@code playOffVenue}, on neutral
+ * ground, with extra time and lots; the match exists only in a career whose table ended so. No tournament, country or year is
  * named here (D80).
  */
-final class QualifyingGroups {
+public final class QualifyingGroups {
 
     /** Engine id of a match that was played before the career met the edition: its sourced score. */
     static final String HISTORY = "history";
@@ -84,6 +88,73 @@ final class QualifyingGroups {
             out.add(f.home() == null || f.away() == null ? f
                     : new Tournament.Fixture(f.id(), f.competition(), f.stage(), f.group(), f.date(),
                             side(f.home(), state), side(f.away(), state), f.homeSlot(), f.awaySlot(), f.venue()));
+        }
+        return out;
+    }
+
+    /** {@code fixtures} plus the leaders' play-off when every match of the group is played and they are level on points. */
+    static List<Tournament.Fixture> withPlayOff(GameData data, String competition, List<Tournament.Fixture> fixtures,
+            TournamentState state) {
+        DataRecord r = state == null || competition == null || fixtures.isEmpty() ? null : rule(data, competition);
+        if (r == null) {
+            return fixtures;
+        }
+        List<Tournament.Played> played = new ArrayList<>();
+        for (Tournament.Fixture f : fixtures) {
+            TournamentState.Match m = state.match(f.id());
+            if (m == null) {
+                return fixtures;
+            }
+            played.add(m.toPlayed(f));
+        }
+        Tournament.Result group = new Tournament.Result(Map.of(), played, null, null, null, competition,
+                Tournament.meta(data, competition), fixtures);
+        List<RoundRobinTable.Line> table = RoundRobinTable.of(group, group.closes().plusDays(1)).lines();
+        if (table.size() < 2 || table.get(0).row().points() != table.get(1).row().points()) {
+            return fixtures;
+        }
+        List<Tournament.Fixture> out = new ArrayList<>(fixtures);
+        out.add(new Tournament.Fixture(competition + "-playoff", competition, Tournament.GROUP_PLAY_OFF, null,
+                LocalDate.parse(r.str("playOffDate")), table.get(0).row().country(), table.get(1).row().country(), null,
+                null, r.str("playOffVenue", "")));
+        return out;
+    }
+
+    /** True when the rules of {@code competition} send leaders level on points to a play-off. */
+    public static boolean decidesByPlayOff(GameData data, String competition) {
+        return data != null && rule(data, competition) != null;
+    }
+
+    private static DataRecord rule(GameData data, String competition) {
+        for (DataRecord r : data.records("international_competition", null)) {
+            if (competition.equals(r.str("id"))) {
+                return r.str("playOffDate") == null ? null : r;
+            }
+        }
+        return null;
+    }
+
+    /** The play-offs of this career on or after {@code day}, as internationals: men are called up for them as for any. */
+    static List<CallUps.Fixture> playOffs(SaveGame game, LocalDate day) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db == null ? null : db.getGameData();
+        List<CallUps.Fixture> out = new ArrayList<>();
+        if (game == null || day == null || data == null) {
+            return out;
+        }
+        for (DataRecord r : data.records("international_competition", null)) {
+            if (r.str("playOffDate") == null || LocalDate.parse(r.str("playOffDate")).isBefore(day)) {
+                continue;
+            }
+            TournamentState state = TournamentState.find(game, r.str("id"));
+            if (state == null || state.isSeededModel()) {
+                continue;
+            }
+            for (Tournament.Fixture f : Tournament.fixtures(data, r.str("id"), state, 0L)) {
+                if (Tournament.GROUP_PLAY_OFF.equals(f.stage())) {
+                    out.add(TournamentPlay.call(f, f.home(), f.away()));
+                }
+            }
         }
         return out;
     }

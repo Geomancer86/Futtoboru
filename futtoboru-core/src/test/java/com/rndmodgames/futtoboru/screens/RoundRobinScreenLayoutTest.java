@@ -58,6 +58,37 @@ class RoundRobinScreenLayoutTest extends SaveScreenHarness {
     }
 
     @Test
+    void aGroupsPlayOffIsOnItsCardBeforeAndAfterItIsPlayed() {
+        String group = "world-cup-1966-qualifying-conmebol-2";
+        int[][] scores = { { 0, 1 }, { 2, 0 }, { 7, 2 }, { 2, 0 }, { 2, 2 }, { 3, 1 } };
+        TournamentState state = TournamentState.ensure(game, group, false);
+        state.getPlayed().clear();
+        List<Tournament.Fixture> fixtures = Tournament.fixtures(DatabaseLoader.getInstance().getGameData(), group);
+        for (int i = 0; i < scores.length; i++) {
+            Tournament.Fixture f = fixtures.get(i);
+            int h = scores[i][0];
+            int a = scores[i][1];
+            state.getPlayed().add(new TournamentState.Match(f.id(), f.home(), f.away(), h, a, h, a, false, false, false,
+                    h > a ? f.home() : a > h ? f.away() : null, "strength"));
+        }
+        for (boolean played : new boolean[] { false, true }) {
+            if (played) {
+                state.getPlayed().add(new TournamentState.Match(group + "-playoff", "chile", "ecuador", 2, 1, 2, 1, false,
+                        false, false, "chile", "strength"));
+            }
+            for (int[] size : SIZES_NAT10) {
+                game.setGameDate(LocalDateTime.of(1965, 10, played ? 13 : 10, 9, 0));
+                openScreen(size[0], size[1]);
+                open(GameScreenId.WORLD_CUP);
+                String at = " at " + size[0] + "x" + size[1] + (played ? " played" : " to play");
+                assertNotNull(find(WorldCupScreenTable.LINE_NAME + group + "-playoff"), "the play-off" + at);
+                assertEquals(played, find(WorldCupScreenTable.RR_CHAMPIONS_NAME + group) != null, "the winner" + at);
+                assertSound("group play-off" + at);
+            }
+        }
+    }
+
+    @Test
     void aSharedTitleShowsAsShared() {
         play(new int[][] { { 1, 0 }, { 0, 3 }, { 0, 0 }, { 0, 0 }, { 0, 0 }, { 0, 0 } });
         for (int[] size : SIZES_NAT10) {

@@ -12,6 +12,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
+import com.rndmodgames.futtoboru.engine.internationals.QualifyingGroups;
 import com.rndmodgames.futtoboru.engine.internationals.RoundRobinTable;
 import com.rndmodgames.futtoboru.engine.internationals.Tournament;
 import com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps;
@@ -25,6 +26,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.CardFlow;
 import com.rndmodgames.futtoboru.ui.EmptyState;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -175,8 +177,18 @@ public class WorldCupScreenTable extends VisTable {
             boolean goals = table.goalsDecide();
             NationalUx.line(block, LanguageModLoader.format("nat10_rule_points", table.pointsForWin()) + " "
                     + LanguageModLoader.getValue(goals ? "nat10_rule_goals" : "nat10_rule_shared"), "text.secondary");
-            for (WorldCupView.Group g : WorldCupView.of(r, today).groups()) {
+            if (QualifyingGroups.decidesByPlayOff(DatabaseLoader.getInstance().getGameData(), r.competition())) {
+                NationalUx.line(block, LanguageModLoader.getValue("nat66q_rule_play_off"), "text.secondary");
+            }
+            WorldCupView rounds = WorldCupView.of(r, today);
+            for (WorldCupView.Group g : rounds.groups()) {
                 for (WorldCupView.Line l : g.lines()) {
+                    block.add(line(l)).left().growX().minWidth(WrapLabel.narrowest()).row();
+                }
+            }
+            for (WorldCupView.Stage s : rounds.stages()) { // NAT66C-01b: the leaders' play-off
+                NationalUx.line(block, stageTitle(s.stage()), "text.primary");
+                for (WorldCupView.Line l : s.lines()) {
                     block.add(line(l)).left().growX().minWidth(WrapLabel.narrowest()).row();
                 }
             }
@@ -407,6 +419,8 @@ public class WorldCupScreenTable extends VisTable {
             return LanguageModLoader.getValue("wc_stage_quarter_final");
         case "semi-final":
             return LanguageModLoader.getValue("wc_stage_semi_final");
+        case "play-off":
+            return LanguageModLoader.getValue("wc_stage_play_off");
         case "third-place":
             return LanguageModLoader.getValue("wc_stage_third_place");
         default:

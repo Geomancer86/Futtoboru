@@ -15,7 +15,8 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * {@code format} data) from the matches played before the game's day. Points a win and the tie-breaks come from the
  * competition's dated {@code format} block on the day the edition opens (the record's own {@code pointsForWin} and
  * {@code tieBreaks} when no block covers it); a draw is one point. Without a goal tie-break in the rules, sides level on
- * points are level, and when the edition is over level leaders share the title. No tournament, country or year is
+ * points are level, and when the edition is over level leaders share the title. A play-off of level leaders (NAT66C-01b)
+ * counts for no points: its winner is first. No tournament, country or year is
  * named here (D80).
  */
 public final class RoundRobinTable {
@@ -103,6 +104,9 @@ public final class RoundRobinTable {
         }
         Map<String, int[]> acc = new LinkedHashMap<>();
         for (Tournament.Fixture f : r.schedule()) {
+            if (!Tournament.groupLike(f.stage())) {
+                continue; // NAT66C-01b: a play-off is no match of the table
+            }
             if (f.home() != null) {
                 acc.computeIfAbsent(f.home(), k -> new int[6]);
             }
@@ -111,12 +115,17 @@ public final class RoundRobinTable {
             }
         }
         int done = 0;
+        String decided = null; // the winner of the leaders' play-off
         for (Tournament.Fixture f : r.schedule()) {
             Tournament.Played p = r.played(f.id());
             if (p == null || today == null || !f.date().isBefore(today)) {
                 continue;
             }
             done++;
+            if (!Tournament.groupLike(f.stage())) {
+                decided = p.winner();
+                continue;
+            }
             Tournament.tally(acc, p.home(), p.homeGoals(), p.awayGoals());
             Tournament.tally(acc, p.away(), p.awayGoals(), p.homeGoals());
         }
@@ -126,6 +135,10 @@ public final class RoundRobinTable {
         final boolean diff = breaks.contains(GOAL_DIFFERENCE);
         final boolean avg = breaks.contains(GOAL_AVERAGE);
         Comparator<Tournament.Row> order = Comparator.comparingInt(Tournament.Row::points).reversed();
+        if (decided != null) {
+            final String first = decided;
+            order = order.thenComparing(x -> first.equals(x.country()) ? 0 : 1);
+        }
         if (diff) {
             order = order.thenComparing(Comparator.comparingInt((Tournament.Row x) -> x.goalsFor() - x.goalsAgainst())
                     .reversed());

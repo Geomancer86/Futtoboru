@@ -73,7 +73,15 @@ public final class Tournament {
         public boolean playoff() {
             return leg != null && leg.n() == PLAYOFF_LEG;
         }
+
+        /** True for a match played on neither side's ground whatever the edition: a tie's or a group's play-off. */
+        public boolean neutral() {
+            return playoff() || GROUP_PLAY_OFF.equals(stage);
+        }
     }
+
+    /** NAT66C-01b: the stage of the deciding match of a group whose leaders end level on points. */
+    static final String GROUP_PLAY_OFF = "play-off";
 
     /** NAT-FMT-COPA: the {@link Leg#n()} of a two-leg tie's play-off fixture. */
     public static final int PLAYOFF_LEG = 3;
@@ -502,7 +510,8 @@ public final class Tournament {
                 return drawn;
             }
         }
-        return QualifyingGroups.placed(fixtures(data, competition), state); // NAT66C-01
+        return QualifyingGroups.withPlayOff(data, competition,
+                QualifyingGroups.placed(fixtures(data, competition), state), state); // NAT66C-01
     }
 
     /** NAT-11: the competition record of an id: the data's, else a generated edition's (null when neither). */

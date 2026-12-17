@@ -153,7 +153,7 @@ public final class TournamentPlay {
                 calledUp ? InternationalPlay.squad(clubs, cf, home) : squad(clubs, home, f.date())));
         NationalSelection.Squad as = NationalPool.order(game, away, NationalGenerated.topUp(game, away, f.date(),
                 calledUp ? InternationalPlay.squad(clubs, cf, away) : squad(clubs, away, f.date())));
-        boolean neutral = f.playoff() || host != null && !home.equals(host);
+        boolean neutral = f.neutral() || host != null && !home.equals(host);
         Score s = match(game, root, root.fork("tour:" + f.competition() + ":" + f.id()), f, f.id(), home, away, hs, as,
                 neutral, host, strength);
         return settle(game, root, f, home, away, host, strength, finalReplay, hs, as, neutral, s, state);
@@ -369,7 +369,15 @@ public final class TournamentPlay {
     static boolean neutral(SaveGame game, CallUps.Fixture f) {
         DatabaseLoader db = DatabaseLoader.loadedOrNull();
         Tournament.Result now = db == null || f == null ? null : live(game, db.getGameData(), f.competition());
-        return now != null && now.host() != null && !f.home().equals(now.host());
+        if (now == null) {
+            return false;
+        }
+        for (Tournament.Fixture x : now.schedule()) {
+            if (x.id().equals(f.id()) && x.neutral()) {
+                return true; // NAT66C-01b: a play-off
+            }
+        }
+        return now.host() != null && !f.home().equals(now.host());
     }
 
     /**
@@ -400,7 +408,7 @@ public final class TournamentPlay {
         NationalData.Rules finalReplay = meta == null ? NationalData.Rules.DEFAULT : meta.rules();
         TournamentState.Match m = settle(game, root, f, cf.home(), cf.away(), now.host(),
                 strengths(NationalData.of(data)), finalReplay, sides.home(), sides.away(),
-                f.playoff() || now.host() != null && !cf.home().equals(now.host()),
+                f.neutral() || now.host() != null && !cf.home().equals(now.host()),
                 new Score(r.homeGoals(), r.awayGoals(), r.engine()), state);
         state.getPlayed().add(m);
         return m;
