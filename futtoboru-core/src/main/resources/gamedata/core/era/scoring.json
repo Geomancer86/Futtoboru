@@ -157,6 +157,171 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws to ~21.3 % (real 21.9, +4.7 points before) at ~3.56 goals a game. CAL-DRIFT (ecs-0.75): keepers 0.08/0.28 and ai.wShot 2.55 (AI sheets, 2.23 to ~3.7; wShot 2.1 gave 3.06, 2.7 gave 3.93)."
+    },
+    {
+      "id": "england-1966",
+      "from": "1966-07-01",
+      "country": "england",
+      "goals": 0.57,
+      "ecs": {
+        "action.diveReachMinM": 0.22,
+        "action.diveReachMaxM": 0.42
+      },
+      "note": "CAL-ENG66-75: England's matches outside the four divisions (cups) move with the League of 1966-67 and 1967-68; no cup figure sourced.",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-1966",
+      "from": "1966-07-01",
+      "competition": "football-league",
+      "goals": 0.579,
+      "ecs": {
+        "action.diveReachMinM": 0.32,
+        "action.diveReachMaxM": 0.52,
+        "ai.wShot": 1.75
+      },
+      "note": "CAL-ENG66-75: real 1966-67 and 1967-68 3.01 goals a game, home wins 51.5 %, draws 23.9 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 3.03, 51.2, 23.4; ECS (462 fixtures) 3.00, 53.0, 21.9.",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-second-1966",
+      "from": "1966-07-01",
+      "competition": "football-league-second",
+      "goals": 0.573,
+      "ecs": {
+        "action.diveReachMinM": 0.22,
+        "action.diveReachMaxM": 0.42,
+        "ai.wShot": 1.65
+      },
+      "note": "CAL-ENG66-75: real 1966-67 and 1967-68 2.88, 51.1 %, 25.9 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.90, 49.1, 26.4; ECS (100) 2.77, 50, 29.",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-third-1966",
+      "from": "1966-07-01",
+      "competition": "football-league-third",
+      "goals": 0.538,
+      "drawPull": 0.15,
+      "ecs": {
+        "action.diveReachMinM": 0.2,
+        "action.diveReachMaxM": 0.4,
+        "ai.wShot": 1.6
+      },
+      "note": "CAL-ENG66-75: real 1966-67 and 1967-68 2.88, 54.4 %, 25.5 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.87, 51.4, 23.2; ECS (100) 2.87, 49, 24.",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-fourth-1966",
+      "from": "1966-07-01",
+      "competition": "football-league-fourth",
+      "goals": 0.529,
+      "drawPull": 0.2,
+      "ecs": {
+        "action.diveReachMinM": 0.22,
+        "action.diveReachMaxM": 0.42,
+        "ai.wShot": 2.1
+      },
+      "note": "CAL-ENG66-75: real 1966-67 and 1967-68 2.70, 50.1 %, 27.6 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.73, 50.5, 24.5; ECS (100) 2.66, 50, 25.",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "england-1968",
+      "from": "1968-07-01",
+      "country": "england",
+      "goals": 0.49,
+      "ecs": {
+        "action.diveReachMinM": 0.4,
+        "action.diveReachMaxM": 0.6
+      },
+      "note": "CAL-ENG66-75: England's matches outside the four divisions (cups) move with the League of 1968-69 to 1974-75; no cup figure sourced.",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-1968",
+      "from": "1968-07-01",
+      "competition": "football-league",
+      "goals": 0.475,
+      "drawPull": 0.3,
+      "ecs": {
+        "action.diveReachMinM": 0.6,
+        "action.diveReachMaxM": 0.8,
+        "ai.wShot": 1.5,
+        "ai.levelAttackMinute": 75,
+        "action.heartGain": 0.1
+      },
+      "note": "CAL-ENG66-75: real 1968-69 to 1974-75 2.52 goals a game, home wins 48.5 %, draws 29.4 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.52, 47.6, 28.4; ECS (462 fixtures) 2.52, 48.7, 28.8 (a level side waits longer to attack and a side behind is less nervous than in the 1946 row: 21.9 % draws before).",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-second-1968",
+      "from": "1968-07-01",
+      "competition": "football-league-second",
+      "goals": 0.486,
+      "ecs": {
+        "action.diveReachMinM": 0.4,
+        "action.diveReachMaxM": 0.6,
+        "ai.wShot": 1.5
+      },
+      "note": "CAL-ENG66-75: real 1968-69 to 1974-75 2.48, 50.1 %, 29.3 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.49, 47.0, 28.0; ECS (110) 2.31, 51.8, 32.7 (100 others 2.58).",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-third-1968",
+      "from": "1968-07-01",
+      "competition": "football-league-third",
+      "goals": 0.47,
+      "drawPull": 0.2,
+      "ecs": {
+        "action.diveReachMinM": 0.4,
+        "action.diveReachMaxM": 0.6,
+        "ai.wShot": 1.45
+      },
+      "note": "CAL-ENG66-75: real 1968-69 to 1974-75 2.54, 51.0 %, 28.0 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.53, 48.5, 26.6; ECS (110) 2.34, 50.0, 26.4 (100 others 2.61).",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
+    },
+    {
+      "id": "football-league-fourth-1968",
+      "from": "1968-07-01",
+      "competition": "football-league-fourth",
+      "goals": 0.5,
+      "drawPull": 0.25,
+      "ecs": {
+        "action.diveReachMinM": 0.4,
+        "action.diveReachMaxM": 0.6,
+        "ai.wShot": 1.8
+      },
+      "note": "CAL-ENG66-75: real 1968-69 to 1974-75 2.58, 51.9 %, 27.7 %; measured with Cal65AdvisoryTest (-Dcal65.yearsLater, AI sheets): instant 2.57, 49.3, 26.0; ECS (110) 2.42, 57.3, 24.5 (100 others 2.48).",
+      "confidence": "placeholder",
+      "sources": [
+        "docs/data/staging/eng_goals_1966-75_RB3-ENG66-75-GOALS.csv (RB3-ENG66-75-GOALS: RSSSF and Wikipedia)"
+      ]
     }
   ]
 }

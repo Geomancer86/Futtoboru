@@ -74,6 +74,11 @@ class Cal65AdvisoryTest extends BaseTest {
      * best sheet once per club (the CAL-65 measure).
      */
     static final boolean AI = Boolean.getBoolean("cal65.ai");
+    /**
+     * CAL-ENG66-75: {@code -Dcal65.yearsLater=3} plays the same fixtures and squads that many years later, under the
+     * shapes, Laws and scoring rows of that day (the "real" line stays 1965-66's).
+     */
+    private static final int YEARS_LATER = Integer.getInteger("cal65.yearsLater", 0);
     private static final String NL = System.lineSeparator();
     /** score-line buckets, winner's goals first: 0-0 .. 3-3, then 4-x and 5+ (the winner's goals). */
     private static final String[] LINES = { "0-0", "1-0", "1-1", "2-0", "2-1", "2-2", "3-0", "3-1", "3-2", "3-3",
@@ -323,17 +328,18 @@ class Cal65AdvisoryTest extends BaseTest {
     /** One match on the instant result ({@code ecs == null}) or the ECS engine; the score, home first. */
     private static Callable<int[]> play(Pairing p, Map<String, Club> clubs, Map<String, TeamSheet> sheets,
             RandomSource root, String tag, EcsMatchEngineAdapter ecs, Run run) {
+        LocalDate day = p.date().plusYears(YEARS_LATER);
         Club home = clubs.get(p.home());
         Club away = clubs.get(p.away());
         String key = "cal65:" + tag + ":" + p.date() + ":" + p.home() + "-" + p.away();
-        MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
+        MatchWeather weather = MatchWeather.of(root, day, MatchWeather.groundOf(home));
         InjuryRules rules = InjuryRules.current();
         RandomSource hurt = root.fork("injuries:" + key);
-        TeamSheet hs = run.ai() ? aiSheet(home, away, p.date().atTime(15, 0), root.fork("ai:home:" + key))
+        TeamSheet hs = run.ai() ? aiSheet(home, away, day.atTime(15, 0), root.fork("ai:home:" + key))
                 : sheets.get(p.home());
-        TeamSheet as = run.ai() ? aiSheet(away, home, p.date().atTime(15, 0), root.fork("ai:away:" + key))
+        TeamSheet as = run.ai() ? aiSheet(away, home, day.atTime(15, 0), root.fork("ai:away:" + key))
                 : sheets.get(p.away());
-        MatchFixture f = new MatchFixture(key, home, away, p.date().atTime(15, 0), weather, false, hs, as,
+        MatchFixture f = new MatchFixture(key, home, away, day.atTime(15, 0), weather, false, hs, as,
                 MatchInjuries.roll(InstantMatchEngine.onField(hs, home), rules, hurt.fork("home")),
                 MatchInjuries.roll(InstantMatchEngine.onField(as, away), rules, hurt.fork("away")),
                 rules, null, p.competition());
