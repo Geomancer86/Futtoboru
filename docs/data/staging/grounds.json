@@ -32157,5 +32157,14 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for atletico-gorriti-jujuy 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "independiente-jujuy-ground",
+    "name": "Independiente (Jujuy) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "START-89: generated ground for independiente-jujuy 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   }
 ]
