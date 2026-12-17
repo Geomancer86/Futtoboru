@@ -44,11 +44,45 @@
   {
     "id": "altos-hornos-zapla-ground",
     "name": "Altos Hornos Zapla ground",
-    "capacity": 3000,
+    "capacity": 1700,
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Estadio_Emilio_Fabrizzi"
     ],
-    "notes": "START-89: generated ground for altos-hornos-zapla 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for altos-hornos-zapla 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. NAC67-34: Estadio Emilio Fabbrizzi (the year of the name is not printed, so the generated name stays), opened 1958 with 'solo 1700 espectadores sentados'; three more stands in 1974 took it to 15,000. The page asks for more references.",
+    "opened": 1958,
+    "description": "Palpalá (Jujuy).",
+    "works": [
+      {
+        "date": "1974",
+        "kind": "stand",
+        "name": "three more stands (after the 1972 window)",
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Emilio_Fabrizzi"
+        ]
+      }
+    ],
+    "capacityHistory": [
+      {
+        "from": 1958,
+        "capacity": 1700,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Emilio_Fabrizzi"
+        ],
+        "notes": "seated, at the opening; standing room is not printed (NAC67-34)"
+      },
+      {
+        "from": 1974,
+        "capacity": 15000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Emilio_Fabrizzi"
+        ],
+        "notes": "after the three stands of 1974 (NAC67-34)"
+      }
+    ]
   },
   {
     "id": "americo-tesorieri-catamarca-ground",
@@ -702,9 +736,23 @@
     "name": "Patronato ground",
     "capacity": 3000,
     "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica",
+      "https://es.wikipedia.org/wiki/Estadio_Presbítero_Bartolomé_Grella"
     ],
-    "notes": "START-89: generated ground for club-atletico-patronato 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for club-atletico-patronato 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. NAC67-34: opened 30 May 1956 v Colón; no capacity is printed before the first concrete stand (1968, 2,500 places), so the generated figure stays; the modern 22,000 comes from the 1978 and 1999 stands. Named after Father Grella, year not printed.",
+    "opened": 1956,
+    "description": "Villa Sarmiento (Paraná).",
+    "works": [
+      {
+        "date": "1968",
+        "kind": "stand",
+        "name": "concrete stand on Calle San Nicolás (2,500 places), opened v Boca Juniors",
+        "confidence": "medium",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_Presbítero_Bartolomé_Grella"
+        ]
+      }
+    ]
   },
   {
     "id": "club-atletico-san-martin-mendoza-ground",
@@ -712,9 +760,10 @@
     "capacity": 3000,
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
-      "https://es.wikipedia.org/wiki/Atlético_Club_San_Martín"
+      "https://es.wikipedia.org/wiki/Atlético_Club_San_Martín",
+      "https://es.wikipedia.org/wiki/Estadio_Libertador_General_San_Martín"
     ],
-    "notes": "START-89: generated ground for club-atletico-san-martin-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Libertador General San Martín, opened 1 Apr 1956 (the page's two names differ). Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "START-89: generated ground for club-atletico-san-martin-mendoza 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Estadio Libertador General San Martín, opened 1 Apr 1956 (the page's two names differ). Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one. NAC67-34: the printed 11,000 includes the concrete stands of 1993 and 1998: not a 1965 figure, unused.",
     "opened": 1956
   },
   {
@@ -1935,14 +1984,26 @@
   {
     "id": "kimberley-mar-del-plata-ground",
     "name": "Estadio General San Martín (Mar del Plata)",
-    "capacity": 3000,
+    "capacity": 22000,
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
       "https://en.wikipedia.org/wiki/Estadio_General_San_Mart%C3%ADn",
-      "https://es.wikipedia.org/wiki/Club_Atlético_Kimberley"
+      "https://es.wikipedia.org/wiki/Club_Atlético_Kimberley",
+      "https://es.wikipedia.org/wiki/Estadio_General_San_Martín_(Mar_del_Plata)"
     ],
-    "notes": "START-89: generated ground for kimberley-mar-del-plata 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Shared with San Lorenzo, Aldosivi and Alvarado; Kimberley 8-3 Talleres (C) was played there in 1970. 22,000 (infobox) undated: unused. Its own José Alberto Valle ground (2,000) has no opening year. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "opened": 1952
+    "notes": "START-89: generated ground for kimberley-mar-del-plata 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Shared with San Lorenzo, Aldosivi and Alvarado; Kimberley 8-3 Talleres (C) was played there in 1970. 22,000 (infobox). Its own José Alberto Valle ground (2,000) has no opening year. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). NAC67-34: 22,000 is the only figure printed for the ground (opened May 1952, demolished Jan 1996) and no extension is recorded, so it is used for 1965 (low).",
+    "opened": 1952,
+    "capacityHistory": [
+      {
+        "from": 1952,
+        "capacity": 22000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_General_San_Martín_(Mar_del_Plata)"
+        ],
+        "notes": "undated, the only figure printed for a ground that stood 1952-1996 with no recorded extension (NAC67-34)"
+      }
+    ]
   },
   {
     "id": "la-paternal-1965-ground",
@@ -2456,15 +2517,27 @@
   {
     "id": "san-lorenzo-mar-del-plata-1965-ground",
     "name": "Estadio General San Martín (Mar del Plata)",
-    "capacity": 3000,
+    "capacity": 22000,
     "sources": [
       "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol",
       "https://en.wikipedia.org/wiki/Estadio_General_San_Mart%C3%ADn",
       "http://fotosviejasdemardelplata.blogspot.com/2016/10/estadio-general-san-martin.html",
-      "https://es.wikipedia.org/wiki/Club_Atlético_San_Lorenzo_(Mar_del_Plata)"
+      "https://es.wikipedia.org/wiki/Club_Atlético_San_Lorenzo_(Mar_del_Plata)",
+      "https://es.wikipedia.org/wiki/Estadio_General_San_Martín_(Mar_del_Plata)"
     ],
-    "notes": "START-89: generated ground for san-lorenzo-mar-del-plata-1965 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Shared in 1967-72 with Kimberley, Aldosivi and Alvarado (Liga Marplatense); closed Jan 1996. 22,000 (infobox) is undated: unused. The club's own Juan Montoya ground has no opening year printed. The pack keeps one ground per club, so the shared ground is a record on each. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "opened": 1952
+    "notes": "START-89: generated ground for san-lorenzo-mar-del-plata-1965 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Shared in 1967-72 with Kimberley, Aldosivi and Alvarado (Liga Marplatense); closed Jan 1996. 22,000 (infobox). The club's own Juan Montoya ground has no opening year printed. The pack keeps one ground per club, so the shared ground is a record on each. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). NAC67-34: 22,000 is the only figure printed for the ground (opened May 1952, demolished Jan 1996) and no extension is recorded, so it is used for 1965 (low).",
+    "opened": 1952,
+    "capacityHistory": [
+      {
+        "from": 1952,
+        "capacity": 22000,
+        "confidence": "low",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estadio_General_San_Martín_(Mar_del_Plata)"
+        ],
+        "notes": "undated, the only figure printed for a ground that stood 1952-1996 with no recorded extension (NAC67-34)"
+      }
+    ]
   },
   {
     "id": "sarmiento-catamarca-ground",
