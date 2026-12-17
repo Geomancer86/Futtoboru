@@ -1249,7 +1249,7 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
       "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
     ],
-    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: Spain, the Republic of Ireland and Syria (Syria withdrew; the Spain play-off of 10 Nov 1965 in Paris decided it). One group of the qualifying only; sides and groups are placeholders. The label is the Jules Rimet Cup period name already used for Argentina's qualifiers."
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: Spain, the Republic of Ireland and Syria (Syria withdrew; the Spain play-off of 10 Nov 1965 in Paris decided it). Group 8 (Scotland, Italy, Poland, Finland) is stored too since NAT66C-01, its 1965 matches; sides and groups are placeholders. The label is the Jules Rimet Cup period name already used for Argentina's qualifiers."
   },
   {
     "id": "european-nations-cup-1968-qualifying",
