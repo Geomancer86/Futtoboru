@@ -26,7 +26,7 @@ class QualifyingGroupsTests extends BaseTest {
 
     private static final String GROUP = "world-cup-1966-qualifying-uefa-8";
     private static final String FINALS = "world-cup-1966";
-    private static final GameData DATA = GameData.loadDefault();
+    private static GameData DATA = GameData.loadDefault();
 
     private static SaveGame career(long seed, LocalDate from, LocalDate until) {
         SaveGame game = new SaveGame();

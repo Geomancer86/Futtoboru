@@ -209,7 +209,14 @@ class Uxp30LayoutTest extends SaveScreenHarness {
         }
         String other = men.entrySet().stream().max(java.util.Map.Entry.comparingByValue()).map(java.util.Map.Entry::getKey)
                 .orElse("scotland");
-        CallUps.Fixture f = new CallUps.Fixture("uxp30-friendly", day, country, other, "the ground", "friendly");
+        LocalDate free = day; // neither side has a real match within the week (England v Scotland is on 10 April 1965)
+        for (boolean clash = true; clash;) {
+            LocalDate d = free;
+            clash = CallUps.current().stream().anyMatch(x -> (List.of(x.home(), x.away()).contains(country)
+                    || List.of(x.home(), x.away()).contains(other)) && Math.abs(java.time.temporal.ChronoUnit.DAYS.between(x.date(), d)) < 7);
+            free = clash ? free.plusDays(1) : free;
+        }
+        CallUps.Fixture f = new CallUps.Fixture("uxp30-friendly", free, country, other, "the ground", "friendly");
         game.getArrangedFriendlies().clear();
         game.getArrangedFriendlies().add(f);
         return f;
