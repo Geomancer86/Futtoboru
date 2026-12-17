@@ -44,7 +44,7 @@ def test_files_are_listed_and_sourced():
         assert f"internationals/{n}.json" in files
         for r in shipped(n):
             assert r["sources"] or r["confidence"] == "placeholder", (n, r["id"])
-    assert len(shipped("home_championship")) == 153  # 18 England and Scotland 1965-66 (NATREV-02; their Group 8 is a tournament file) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 more Sudamericano 1967 (NAT-D-BR-URU)
+    assert len(shipped("home_championship")) == 149  # less the 4 of Argentina's 1965 qualifying group (its own file, NAT66C-01b); 18 England and Scotland 1965-66 (NATREV-02; their Group 8 is a tournament file) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 more Sudamericano 1967 (NAT-D-BR-URU)
 
 
 def test_shipped_core_validates(pack):

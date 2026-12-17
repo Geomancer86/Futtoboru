@@ -72,7 +72,7 @@ class NationalDataTests {
     void homeChampionshipIsStillRead() {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
-        assertEquals(153, fixtures.size()); // 18 England and Scotland 1965-66 (NATREV-02; their Group 8 is a tournament file) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
+        assertEquals(149, fixtures.size()); // less the 4 of Argentina's 1965 qualifying group (its own file, NAT66C-01b); 18 England and Scotland 1965-66 (NATREV-02; their Group 8 is a tournament file) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
         assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 
