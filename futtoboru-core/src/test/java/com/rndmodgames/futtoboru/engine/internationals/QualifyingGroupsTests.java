@@ -112,6 +112,23 @@ class QualifyingGroupsTests extends BaseTest {
     }
 
     @Test
+    void argentinaMustWinItsGroupToGoToTheFinals() {
+        String group = "world-cup-1966-qualifying-conmebol";
+        Set<Boolean> went = new HashSet<>();
+        for (long seed = 1; seed <= 60 && went.size() < 2; seed++) {
+            SaveGame game = career(seed, LocalDate.of(1965, 7, 20), LocalDate.of(1965, 8, 31));
+            Tournament.Result r = of(game, group);
+            assertTrue(r.complete());
+            assertEquals(6, r.matches().size());
+            String winner = RoundRobinTable.of(r, LocalDate.of(1965, 9, 1)).champions().get(0);
+            assertEquals("argentina".equals(winner), of(game, FINALS).sides().contains("argentina"));
+            assertTrue(of(game, FINALS).sides().contains(winner), winner);
+            went.add("argentina".equals(winner));
+        }
+        assertEquals(2, went.size(), "some careers send Argentina, some do not");
+    }
+
+    @Test
     void aCareerBegunAfterTheGroupKeepsTheFinalsAsSourced() {
         SaveGame game = career(5L, LocalDate.of(1966, 1, 1), LocalDate.of(1966, 7, 13));
         assertNull(TournamentState.find(game, GROUP));

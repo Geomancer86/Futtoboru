@@ -1058,12 +1058,12 @@
   },
   {
     "id": "world-cup-1966-qualifying-conmebol",
-    "name": "FIFA World Cup 1966 qualifying",
+    "name": "FIFA World Cup 1966 qualifying, South American Group 3",
     "nameHistory": [
       {
         "from": "1946-01-01",
         "until": "1973-01-01",
-        "name": "Jules Rimet Cup 1966 qualifying",
+        "name": "Jules Rimet Cup 1966 qualifying, South American Group 3",
         "sources": [
           "https://en.wikipedia.org/wiki/FIFA_World_Cup_trophy"
         ]
@@ -1074,12 +1074,20 @@
     "until": 1965,
     "sides": 3,
     "groups": 1,
-    "confidence": "placeholder",
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "qualifiesFor": "world-cup-1966",
+    "qualifiesAs": "argentina",
+    "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(CONMEBOL)",
+      "https://www.rsssf.org/tables/66qual.html"
     ],
-    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina's group with Paraguay and Bolivia, home and away, 1-29 Aug 1965 (Argentina won the group). Points for a win 2 is a placeholder."
+    "notes": "NAT-D-ARG-FIX (D88), NAT66C-01b: Argentina, Paraguay and Bolivia, home and away, 25 Jul to 29 Aug 1965; the winner goes to the 1966 finals (Argentina did, so its place there goes to whoever wins the career's group). Sides level on points played off; goal average stands in for the play-off (placeholder, D30)."
   },
   {
     "id": "world-cup-1970-qualifying-conmebol",

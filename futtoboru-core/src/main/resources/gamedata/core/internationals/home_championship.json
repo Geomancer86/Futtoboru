@@ -416,66 +416,6 @@
     "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
   },
   {
-    "id": "intl-arg-1965-08-01-paraguay",
-    "date": "1965-08-01",
-    "home": "argentina",
-    "away": "paraguay",
-    "venue": "Estadio Monumental, Buenos Aires",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tablesa/arg-intres.html",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
-    ],
-    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
-  },
-  {
-    "id": "intl-arg-1965-08-08-paraguay",
-    "date": "1965-08-08",
-    "home": "paraguay",
-    "away": "argentina",
-    "venue": "Estadio Defensores del Chaco, Asuncion",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tablesa/arg-intres.html",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
-    ],
-    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
-  },
-  {
-    "id": "intl-arg-1965-08-17-bolivia",
-    "date": "1965-08-17",
-    "home": "argentina",
-    "away": "bolivia",
-    "venue": "Estadio Monumental, Buenos Aires",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tablesa/arg-intres.html",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
-    ],
-    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
-  },
-  {
-    "id": "intl-arg-1965-08-29-bolivia",
-    "date": "1965-08-29",
-    "home": "bolivia",
-    "away": "argentina",
-    "venue": "Estadio Hernando Siles, La Paz",
-    "competition": "Jules Rimet Cup 1966 qualifying",
-    "confidence": "medium",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
-      "https://www.rsssf.org/tablesa/arg-intres.html",
-      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
-    ],
-    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
-  },
-  {
     "id": "intl-arg-1965-12-01-soviet",
     "date": "1965-12-01",
     "home": "argentina",
