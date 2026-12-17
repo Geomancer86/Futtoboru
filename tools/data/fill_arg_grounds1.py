@@ -1,6 +1,8 @@
 """GROUNDS-ARG-DATA1: the Argentine ground facts of RES-ARG-GROUNDS-A (AFA clubs) and -B (interior clubs) on the 1965 grounds.
 
     python tools/data/fill_arg_grounds1.py [--dry-run]     (also run by fill_arg65_people.py)
+    python tools/data/fill_arg_grounds2.py                 (always after it: it sets fields this one restores)
+    then rebuild season-1965 with build_start_pack.py (test_built_files_match_builder.py)
 
 Staging only. For a ground of a club the 1965 pack already holds (no club is created): the period name where a page prints
 one, nickname and barrio (`description`), the opening year, a sourced floodlight date (replacing only a placeholder one),
@@ -140,9 +142,11 @@ SPECS = {
     "chaco-for-ever-ground": dict(key="Chaco For Ever", opened=1960, desc="El Gigante de la Avenida (Resistencia).",
         note="Estadio Juan Alberto García; first match 25 May 1960 v Cerro Porteño; wall built Dec 1956-Apr 1957. Old wooden stadium 'casi 15,000' is undated: unused."),
     "san-lorenzo-mar-del-plata-1965-ground": dict(key="San Lorenzo (Mar", name="Estadio General San Martín (Mar del Plata)", opened=1952,
-        note="Shared in 1967-72 with Kimberley, Aldosivi and Alvarado (Liga Marplatense); closed Jan 1996. 22,000 (infobox) is undated: unused. The club's own Juan Montoya ground has no opening year printed. The pack keeps one ground per club, so the shared ground is a record on each."),
+        caps=[(1952, 22000, L, "undated, the only figure printed for a ground that stood 1952-1996 with no recorded extension (NAC67-34)")],
+        note="Shared in 1967-72 with Kimberley, Aldosivi and Alvarado (Liga Marplatense); closed Jan 1996. 22,000 (infobox) is undated: used (low), no extension is recorded. The club's own Juan Montoya ground has no opening year printed. The pack keeps one ground per club, so the shared ground is a record on each."),
     "kimberley-mar-del-plata-ground": dict(key="Kimberley", name="Estadio General San Martín (Mar del Plata)", opened=1952,
-        note="Shared with San Lorenzo, Aldosivi and Alvarado; Kimberley 8-3 Talleres (C) was played there in 1970. 22,000 (infobox) undated: unused. Its own José Alberto Valle ground (2,000) has no opening year."),
+        caps=[(1952, 22000, L, "undated, the only figure printed for a ground that stood 1952-1996 with no recorded extension (NAC67-34)")],
+        note="Shared with San Lorenzo, Aldosivi and Alvarado; Kimberley 8-3 Talleres (C) was played there in 1970. 22,000 (infobox) is undated: used (low), no extension is recorded. Its own José Alberto Valle ground (2,000) has no opening year."),
     "club-huracan-ingeniero-white-ground": dict(key="Huracán (Ingeniero White)", desc="Corbeta Uruguay y Daniel de Solier, Ingeniero White (Bahía Blanca).",
         note="Estadio Bruno Lentini: 4,200 undated, unused. About 11,000 at Huracan 1-0 Estudiantes (LP), 15 Sep 1968, the first Nacional home match, does not name the ground (one page, two extractions): note only, no floor."),
     "club-sportivo-desamparados-ground": dict(key="Sportivo Desamparados", name="Estadio Sportivo Desamparados", opened=1968,
@@ -165,7 +169,15 @@ SPECS = {
     "independiente-trelew-ground": dict(key="Independiente (Trelew)", opened=1954, desc="Earth pitch with two small wooden stands (Trelew).",
         note="Opened 26 Nov 1954 as the Estadio Nacional '72 (Soberanía Nacional 250); the pitch is wholly earth (es). Seven Nacional 1972 First Division matches were played there."),
     "club-atletico-san-martin-mendoza-ground": dict(key="San Martín (Mendoza)", opened=1956,
-        note="Estadio Libertador General San Martín, opened 1 Apr 1956 (the page's two names differ)."),
+        note="Estadio Libertador General San Martín, opened 1 Apr 1956 (the page's two names differ). The printed 11,000 includes the concrete stands of 1993 and 1998: unused (NAC67-34)."),
+    "altos-hornos-zapla-ground": dict(key="Altos Hornos Zapla", opened=1958, desc="Palpalá (Jujuy).",
+        works=[("1974", "stand", "three more stands (after the 1972 window)", None, L)],
+        caps=[(1958, 1700, L, "seated, at the opening; standing room is not printed (NAC67-34)"),
+              (1974, 15000, L, "after the three stands of 1974 (NAC67-34)")],
+        note="Estadio Emilio Fabbrizzi (the year of the name is not printed, so the generated name stays); one page, which asks for more references."),
+    "club-atletico-patronato-ground": dict(key="Patronato", opened=1956, desc="Villa Sarmiento (Paraná).",
+        works=[("1968", "stand", "concrete stand on Calle San Nicolás, opened v Boca Juniors", 2500, M)],
+        note="Opened 30 May 1956 v Colón; named after Father Grella, year not printed. No capacity is printed before 1968 and the modern 22,000 comes from the 1978 and 1999 stands: unused."),
     "club-atletico-central-cordoba-santiago-del-estero-ground": dict(key="Central Córdoba (Santiago", opened=1946, desc="El Oeste (Santiago del Estero).",
         lights=("1967-12", M, "first used 6 Dec 1967 (stadium section, 0-0 v Racing, Nacional md 7) vs 5 Dec 1967 (history section): day conflict kept (https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero))"),
         note="Estadio Alfredo Terrera, opened 21 Oct 1946; modified when the club went up to the first division (year not printed)."),
