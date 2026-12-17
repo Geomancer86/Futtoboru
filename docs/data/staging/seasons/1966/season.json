@@ -816,12 +816,15 @@
         "instituto-atletico-central-cordoba",
         "club-atletico-general-paz-juniors",
         "talleres-cordoba",
-        "club-atletico-belgrano"
+        "club-atletico-belgrano",
+        "sportivo-belgrano-san-francisco",
+        "las-palmas-cordoba"
       ],
       "sources": [
-        "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+        "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Las_Palmas"
       ],
-      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: Instituto Atlético Central Córdoba (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Racing and Instituto (champions 1965, 1966), General Paz Juniors and Talleres (champions 1964), Belgrano (the Liga Cordobesa side that went to the Nacional 1968)."
+      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: Instituto Atlético Central Córdoba (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Racing and Instituto (champions 1965, 1966), General Paz Juniors and Talleres (champions 1964), Belgrano (the Liga Cordobesa side that went to the Nacional 1968). ARG67R-01: Sportivo Belgrano of San Francisco (runner-up 1966, champion 1968) and Las Palmas (a point behind Talleres in 1969). Universitario (88 first-division seasons in all) is left out: no read places it in these years."
     },
     {
       "id": "federacion-tucumana-primera-1966",

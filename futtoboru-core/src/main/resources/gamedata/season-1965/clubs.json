@@ -2201,6 +2201,20 @@
     "province": "san-luis"
   },
   {
+    "id": "las-palmas-cordoba",
+    "name": "Las Palmas (Córdoba)",
+    "fullName": "Club Atlético Las Palmas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Las_Palmas",
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67R-01: club of the Las Palmas quarter of the city (province Cordoba), founded 10 Nov 1933; first promoted to the Liga Cordobesa's top division in 1955, one point behind Talleres for the Nacional place of 1969 (es Wikipedia club article, one read). Its present ground opened 25 May 1969; the ground before it is not printed. Not UD Las Palmas of Spain.",
+    "founded": 1933,
+    "province": "cordoba"
+  },
+  {
     "id": "leandro-n-alem-1965",
     "name": "Leandro N. Alem",
     "fullName": "Leandro N. Alem",
@@ -2840,9 +2854,10 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sportivo Belgrano (San Francisco)', province Cordoba; city San Francisco, province Cordoba). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Sportivo Belgrano (San Francisco)', province Cordoba; city San Francisco, province Cordoba). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). ARG67R-01: the es Wikipedia league page names it (San Francisco) as Liga Cordobesa champion 1956, 1959, 1968 and 1988 and runner-up 1966; later moved to the Liga Regional San Francisco.",
     "province": "cordoba"
   },
   {

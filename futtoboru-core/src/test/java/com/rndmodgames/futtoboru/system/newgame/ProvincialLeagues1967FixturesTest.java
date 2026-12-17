@@ -78,6 +78,13 @@ class ProvincialLeagues1967FixturesTest extends BaseTest {
                 "agua-y-energia-la-banda"));
     }
 
+    @Test // ARG67R-01: five clubs and eight matches before
+    void talleresMeetsTheSixOtherClubsOfCordobaHomeAndAway() {
+        meetsHomeAndAway("talleres-cordoba", List.of("racing-cordoba-1965", "instituto-atletico-central-cordoba",
+                "club-atletico-general-paz-juniors", "club-atletico-belgrano", "sportivo-belgrano-san-francisco",
+                "las-palmas-cordoba"));
+    }
+
     private static void meetsHomeAndAway(String managed, List<String> others) {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();

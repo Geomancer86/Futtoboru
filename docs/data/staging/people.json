@@ -987445,5 +987445,577 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for fontana-chaco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "abel-caballero-1939",
+    "firstName": "Abel",
+    "lastName": "Caballero",
+    "born": "1939-11-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "aldo-videla-1945",
+    "firstName": "Aldo",
+    "lastName": "Videla",
+    "born": "1945-11-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "alfredo-alas-1945",
+    "firstName": "Alfredo",
+    "lastName": "Alas",
+    "born": "1945-07-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "angel-guerrero-1942",
+    "firstName": "Ángel",
+    "lastName": "Guerrero",
+    "born": "1942-11-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "angel-roma-1947",
+    "firstName": "Ángel",
+    "lastName": "Roma",
+    "born": "1947-06-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "angel-wehbe-1946",
+    "firstName": "Ángel",
+    "lastName": "Wehbe",
+    "born": "1946-08-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "antonio-orlandini-1908",
+    "firstName": "Antonio",
+    "lastName": "Orlandini",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated president of the comision directiva of las-palmas-cordoba 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "antonio-rios-1942",
+    "firstName": "Antonio",
+    "lastName": "Ríos",
+    "born": "1942-10-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "antonio-wilde-1905",
+    "firstName": "Antonio",
+    "lastName": "Wilde",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated president of the comision directiva of sportivo-belgrano-san-francisco 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "armando-solari-1946",
+    "firstName": "Armando",
+    "lastName": "Solari",
+    "born": "1946-01-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "dante-ramirez-1939",
+    "firstName": "Dante",
+    "lastName": "Ramírez",
+    "born": "1939-07-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "elias-crespo-1941",
+    "firstName": "Elías",
+    "lastName": "Crespo",
+    "born": "1941-09-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "enrique-torres-1939",
+    "firstName": "Enrique",
+    "lastName": "Torres",
+    "born": "1939-05-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "enzo-onega-1944",
+    "firstName": "Enzo",
+    "lastName": "Onega",
+    "born": "1944-07-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "enzo-rios-1944",
+    "firstName": "Enzo",
+    "lastName": "Ríos",
+    "born": "1944-01-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "ernesto-casco-1945",
+    "firstName": "Ernesto",
+    "lastName": "Casco",
+    "born": "1945-02-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "fermin-puppo-1939",
+    "firstName": "Fermín",
+    "lastName": "Puppo",
+    "born": "1939-11-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "francisco-javier-buttice-1940",
+    "firstName": "Francisco Javier",
+    "lastName": "Buttice",
+    "born": "1940-06-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "hector-gallo-1939",
+    "firstName": "Héctor",
+    "lastName": "Gallo",
+    "born": "1939-02-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "hector-magliolo-1940",
+    "firstName": "Héctor",
+    "lastName": "Magliolo",
+    "born": "1940-09-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "hugo-torres-1947",
+    "firstName": "Hugo",
+    "lastName": "Torres",
+    "born": "1947-09-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "jorge-canosa-1947",
+    "firstName": "Jorge",
+    "lastName": "Canosa",
+    "born": "1947-08-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "jorge-durso-1943",
+    "firstName": "Jorge",
+    "lastName": "Durso",
+    "born": "1943-08-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "jorge-irusta-1946",
+    "firstName": "Jorge",
+    "lastName": "Irusta",
+    "born": "1946-07-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "jose-heredia-1946",
+    "firstName": "José",
+    "lastName": "Heredia",
+    "born": "1946-08-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "jose-imbelloni-1929",
+    "firstName": "José",
+    "lastName": "Imbelloni",
+    "born": "1929",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated director tecnico of las-palmas-cordoba 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-tamburrino-1944",
+    "firstName": "José",
+    "lastName": "Tamburrino",
+    "born": "1944-02-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "laureano-spinetto-1916",
+    "firstName": "Laureano",
+    "lastName": "Spinetto",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated director tecnico of sportivo-belgrano-san-francisco 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "luis-de-la-mata-1943",
+    "firstName": "Luis",
+    "lastName": "De La Mata",
+    "born": "1943-10-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "luis-martinez-1942",
+    "firstName": "Luis",
+    "lastName": "Martinez",
+    "born": "1942-12-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "norberto-acosta-1942",
+    "firstName": "Norberto",
+    "lastName": "Acosta",
+    "born": "1942-04-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "norberto-burtovoy-1941",
+    "firstName": "Norberto",
+    "lastName": "Burtovoy",
+    "born": "1941-02-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "omar-gutierrez-1941",
+    "firstName": "Omar",
+    "lastName": "Gutierrez",
+    "born": "1941-10-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "oscar-londero-1944",
+    "firstName": "Oscar",
+    "lastName": "Londero",
+    "born": "1944-01-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "pedro-aranda-1942",
+    "firstName": "Pedro",
+    "lastName": "Aranda",
+    "born": "1942-09-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "ramiro-cordero-1939",
+    "firstName": "Ramiro",
+    "lastName": "Cordero",
+    "born": "1939-06-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "ricardo-tarabini-1940",
+    "firstName": "Ricardo",
+    "lastName": "Tarabini",
+    "born": "1940-08-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "roberto-biaggio-1942",
+    "firstName": "Roberto",
+    "lastName": "Biaggio",
+    "born": "1942-01-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "roberto-cocco-1947",
+    "firstName": "Roberto",
+    "lastName": "Cocco",
+    "born": "1947-08-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "roberto-maidana-1939",
+    "firstName": "Roberto",
+    "lastName": "Maidana",
+    "born": "1939-11-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "roberto-souto-1946",
+    "firstName": "Roberto",
+    "lastName": "Souto",
+    "born": "1946-02-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "roberto-tourino-1942",
+    "firstName": "Roberto",
+    "lastName": "Touriño",
+    "born": "1942-10-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "ruben-mendoza-1941",
+    "firstName": "Rubén",
+    "lastName": "Mendoza",
+    "born": "1941-07-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for las-palmas-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "silvio-pepe-1947",
+    "firstName": "Silvio",
+    "lastName": "Pepe",
+    "born": "1947-10-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for sportivo-belgrano-san-francisco 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   }
 ]
