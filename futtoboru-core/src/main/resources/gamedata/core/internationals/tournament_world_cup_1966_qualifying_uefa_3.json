@@ -1,0 +1,213 @@
+[
+  {
+    "id": "intl-wcq-1964-09-29-yugoslavia-luxembourg",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1964-09-29",
+    "home": "yugoslavia",
+    "away": "luxembourg",
+    "venue": "Belgrade",
+    "score": "3-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): city and sides in three sources; RSSSF gives 20 September, the other two 29 September. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-10-04-luxembourg-france",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1964-10-04",
+    "home": "luxembourg",
+    "away": "france",
+    "venue": "Luxembourg",
+    "score": "0-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-11-08-luxembourg-norway",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1964-11-08",
+    "home": "luxembourg",
+    "away": "norway",
+    "venue": "Luxembourg",
+    "score": "0-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-11-11-france-norway",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1964-11-11",
+    "home": "france",
+    "away": "norway",
+    "venue": "Paris",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-18-yugoslavia-france",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-04-18",
+    "home": "yugoslavia",
+    "away": "france",
+    "venue": "Belgrade",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-27-norway-luxembourg",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-05-27",
+    "home": "norway",
+    "away": "luxembourg",
+    "venue": "Trondheim",
+    "score": "4-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-06-16-norway-yugoslavia",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-06-16",
+    "home": "norway",
+    "away": "yugoslavia",
+    "venue": "Oslo",
+    "score": "3-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-15-norway-france",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-09-15",
+    "home": "norway",
+    "away": "france",
+    "venue": "Oslo",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-19-luxembourg-yugoslavia",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-09-19",
+    "home": "luxembourg",
+    "away": "yugoslavia",
+    "venue": "Luxembourg",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-09-france-yugoslavia",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-10-09",
+    "home": "france",
+    "away": "yugoslavia",
+    "venue": "Paris",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-06-france-luxembourg",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-11-06",
+    "home": "france",
+    "away": "luxembourg",
+    "venue": "Marseille",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-07-yugoslavia-norway",
+    "competition": "world-cup-1966-qualifying-uefa-3",
+    "stage": "group",
+    "group": "3",
+    "date": "1965-11-07",
+    "home": "yugoslavia",
+    "away": "norway",
+    "venue": "Belgrade",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_3",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

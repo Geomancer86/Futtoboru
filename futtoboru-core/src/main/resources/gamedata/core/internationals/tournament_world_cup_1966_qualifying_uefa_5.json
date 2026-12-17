@@ -1,0 +1,215 @@
+[
+  {
+    "id": "intl-wcq-1964-05-24-netherlands-albania",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1964-05-24",
+    "home": "netherlands",
+    "away": "albania",
+    "venue": "Rotterdam",
+    "score": "2-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-10-14-ireland-switzerland",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1964-10-14",
+    "home": "ireland",
+    "away": "switzerland",
+    "venue": "Belfast",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-10-25-albania-netherlands",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1964-10-25",
+    "home": "albania",
+    "away": "netherlands",
+    "venue": "Tirana",
+    "score": "0-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1964-11-14-switzerland-ireland",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1964-11-14",
+    "home": "switzerland",
+    "away": "ireland",
+    "venue": "Lausanne",
+    "score": "2-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-03-17-ireland-netherlands",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-03-17",
+    "home": "ireland",
+    "away": "netherlands",
+    "venue": "Belfast",
+    "score": "2-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-07-netherlands-ireland",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-04-07",
+    "home": "netherlands",
+    "away": "ireland",
+    "venue": "Rotterdam",
+    "score": "0-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-11-albania-switzerland",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-04-11",
+    "home": "albania",
+    "away": "switzerland",
+    "venue": "Tirana",
+    "score": "0-2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-02-switzerland-albania",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-05-02",
+    "home": "switzerland",
+    "away": "albania",
+    "venue": "Geneva",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-07-ireland-albania",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-05-07",
+    "home": "ireland",
+    "away": "albania",
+    "venue": "Belfast",
+    "score": "4-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-17-netherlands-switzerland",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-10-17",
+    "home": "netherlands",
+    "away": "switzerland",
+    "venue": "Amsterdam",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-14-switzerland-netherlands",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-11-14",
+    "home": "switzerland",
+    "away": "netherlands",
+    "venue": "Bern",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-24-albania-ireland",
+    "competition": "world-cup-1966-qualifying-uefa-5",
+    "stage": "group",
+    "group": "5",
+    "date": "1965-11-24",
+    "home": "albania",
+    "away": "ireland",
+    "venue": "Tirana",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_5",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

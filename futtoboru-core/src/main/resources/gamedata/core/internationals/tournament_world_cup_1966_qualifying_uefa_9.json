@@ -1,0 +1,41 @@
+[
+  {
+    "id": "intl-roi-1965-05-05-spain",
+    "competition": "world-cup-1966-qualifying-uefa-9",
+    "stage": "group",
+    "group": "9",
+    "date": "1965-05-05",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Dalymount Park, Dublin",
+    "score": "1-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-roi-1965-10-27-spain",
+    "competition": "world-cup-1966-qualifying-uefa-9",
+    "stage": "group",
+    "group": "9",
+    "date": "1965-10-27",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Sánchez Pizjuán, Seville",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "intl-wcq-1965-04-25-austria-east-germany",
+    "competition": "world-cup-1966-qualifying-uefa-6",
+    "stage": "group",
+    "group": "6",
+    "date": "1965-04-25",
+    "home": "austria",
+    "away": "east-germany",
+    "venue": "Praterstadion, Vienna",
+    "score": "1-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-23-east-germany-hungary",
+    "competition": "world-cup-1966-qualifying-uefa-6",
+    "stage": "group",
+    "group": "6",
+    "date": "1965-05-23",
+    "home": "east-germany",
+    "away": "hungary",
+    "venue": "Zentralstadion, Leipzig",
+    "score": "1-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-06-13-austria-hungary",
+    "competition": "world-cup-1966-qualifying-uefa-6",
+    "stage": "group",
+    "group": "6",
+    "date": "1965-06-13",
+    "home": "austria",
+    "away": "hungary",
+    "venue": "Praterstadion, Vienna",
+    "score": "0-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-05-hungary-austria",
+    "competition": "world-cup-1966-qualifying-uefa-6",
+    "stage": "group",
+    "group": "6",
+    "date": "1965-09-05",
+    "home": "hungary",
+    "away": "austria",
+    "venue": "Népstadion, Budapest",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-09-hungary-east-germany",
+    "competition": "world-cup-1966-qualifying-uefa-6",
+    "stage": "group",
+    "group": "6",
+    "date": "1965-10-09",
+    "home": "hungary",
+    "away": "east-germany",
+    "venue": "Népstadion, Budapest",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-10-31-east-germany-austria",
+    "competition": "world-cup-1966-qualifying-uefa-6",
+    "stage": "group",
+    "group": "6",
+    "date": "1965-10-31",
+    "home": "east-germany",
+    "away": "austria",
+    "venue": "Zentralstadion, Leipzig",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_6",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]

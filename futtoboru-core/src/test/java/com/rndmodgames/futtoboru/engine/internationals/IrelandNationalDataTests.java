@@ -60,9 +60,9 @@ class IrelandNationalDataTests extends BaseTest {
     }
 
     @Test
-    void thirtyEightFixturesWithoutScoresAndTheAbandonedTieIsOut() {
+    void thirtySevenFixturesWithoutScoresAndTheAbandonedTieIsOut() {
         List<CallUps.Fixture> all = roi();
-        assertEquals(38, all.stream().filter(f -> f.date().getYear() >= 1965 && f.date().getYear() <= 1972).count());
+        assertEquals(37, all.stream().filter(f -> f.date().getYear() >= 1965 && f.date().getYear() <= 1972).count());
         assertTrue(all.stream().noneMatch(f -> f.date().equals(LocalDate.of(1968, 12, 4))), "abandoned tie");
         assertTrue(all.stream().noneMatch(f -> f.date().equals(LocalDate.of(1972, 1, 4))), "unofficial game");
         assertTrue(all.stream().anyMatch(f -> f.date().equals(LocalDate.of(1969, 10, 15)) && f.away().equals("denmark")), "the replay");
@@ -71,9 +71,12 @@ class IrelandNationalDataTests extends BaseTest {
 
     @Test
     void theParisPlayOffIsNeutralAndTheDublinGamesAreHome() {
-        DataRecord play = DATA.records("international_match", null).stream()
-                .filter(r -> "intl-roi-1965-11-10-spain".equals(r.str("id"))).findFirst().orElseThrow();
-        assertTrue(play.bool("neutral", false));
+        // NAT66C-01b: the Paris match is the group's play-off, there only when a career's table ends level
+        DataRecord group = DATA.records("international_competition", null).stream()
+                .filter(r -> "world-cup-1966-qualifying-uefa-9".equals(r.str("id"))).findFirst().orElseThrow();
+        assertEquals("1965-11-10", group.str("playOffDate"));
+        assertTrue(group.str("playOffVenue").endsWith("Paris"));
+        assertTrue(roi().stream().noneMatch(f -> f.date().equals(LocalDate.of(1965, 11, 10))));
         CallUps.Fixture dublin = roi().stream().filter(f -> f.date().equals(LocalDate.of(1965, 3, 24))).findFirst().orElseThrow();
         assertEquals(ROI, dublin.home());
         assertEquals("belgium", dublin.away());

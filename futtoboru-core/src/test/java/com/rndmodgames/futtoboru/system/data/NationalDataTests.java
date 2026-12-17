@@ -57,22 +57,22 @@ class NationalDataTests {
         GameData data = shipped();
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(28, n.competitions().size());
+        assertEquals(36, n.competitions().size());
         assertEquals(16, n.competition("world-cup-1966").sides());
         assertEquals(4, n.competition("world-cup-1966").groups());
         assertEquals(8, n.competition("european-nations-cup-1968").groups());
-        assertEquals(33, n.sides().size()); // NAT-FMT-COPA: + Bolivia, Colombia, Ecuador, Paraguay, Venezuela; NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
+        assertEquals(46, n.sides().size()); // NAT66C-01b: + 13 sides of the 1966 qualifying; NAT-FMT-COPA: + Bolivia, Colombia, Ecuador, Paraguay, Venezuela; NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
         assertEquals(1, n.side("england").tier());
         assertEquals(3, n.side("uruguay").tier());
         assertEquals(3, n.side("brazil").tier());
-        assertNull(n.side("netherlands")); // not at the 1966 finals
+        assertNull(n.side("iceland")); // did not enter in 1966: no side yet
     }
 
     @Test
     void homeChampionshipIsStillRead() {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
-        assertEquals(149, fixtures.size()); // less the 4 of Argentina's 1965 qualifying group (its own file, NAT66C-01b); 18 England and Scotland 1965-66 (NATREV-02; their Group 8 is a tournament file) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
+        assertEquals(146, fixtures.size()); // less the 3 of Ireland v Spain 1965 (Group 9's file); less the 4 of Argentina's 1965 qualifying group (its own file, NAT66C-01b); 18 England and Scotland 1965-66 (NATREV-02; their Group 8 is a tournament file) + 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
         assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 

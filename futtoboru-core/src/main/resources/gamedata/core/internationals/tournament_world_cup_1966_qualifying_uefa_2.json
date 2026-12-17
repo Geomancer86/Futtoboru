@@ -1,0 +1,107 @@
+[
+  {
+    "id": "intl-wcq-1964-11-04-west-germany-sweden",
+    "competition": "world-cup-1966-qualifying-uefa-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1964-11-04",
+    "home": "west-germany",
+    "away": "sweden",
+    "venue": "West Berlin",
+    "score": "1-1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-04-24-west-germany-cyprus",
+    "competition": "world-cup-1966-qualifying-uefa-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-04-24",
+    "home": "west-germany",
+    "away": "cyprus",
+    "venue": "Karlsruhe",
+    "score": "5-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-05-05-sweden-cyprus",
+    "competition": "world-cup-1966-qualifying-uefa-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-05-05",
+    "home": "sweden",
+    "away": "cyprus",
+    "venue": "Norrköping",
+    "score": "3-0",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. `score` is history for a career that begins later (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-09-26-sweden-west-germany",
+    "competition": "world-cup-1966-qualifying-uefa-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-09-26",
+    "home": "sweden",
+    "away": "west-germany",
+    "venue": "Stockholm",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-07-cyprus-sweden",
+    "competition": "world-cup-1966-qualifying-uefa-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-11-07",
+    "home": "cyprus",
+    "away": "sweden",
+    "venue": "Famagusta",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-wcq-1965-11-14-cyprus-west-germany",
+    "competition": "world-cup-1966-qualifying-uefa-2",
+    "stage": "group",
+    "group": "2",
+    "date": "1965-11-14",
+    "home": "cyprus",
+    "away": "west-germany",
+    "venue": "Nicosia",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "https://www.rsssf.org/tables/66qual.html",
+      "https://github.com/martj42/international_results"
+    ],
+    "notes": "NAT66C-01b (D88): day, city and sides in three sources. No result is kept here (D17)."
+  }
+]
