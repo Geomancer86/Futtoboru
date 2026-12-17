@@ -390,6 +390,57 @@
       "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Américo Tesorieri (es Wikipedia league page, 1 read; ARG68-04t)."
     },
     {
+      "id": "liga-chaquena-primera-1967",
+      "competition": "liga-chaquena-primera",
+      "name": "1967 Liga Chaqueña (Resistencia)",
+      "participants": [
+        "chaco-for-ever",
+        "sarmiento-resistencia",
+        "don-orione-barranqueras",
+        "central-norte-argentino-chaco",
+        "independiente-tirol-chaco",
+        "velez-sarsfield-libertad-chaco",
+        "fontana-chaco"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Sarmiento (es Wikipedia league page, 1 read; ARG68-04u)."
+    },
+    {
+      "id": "liga-paranaense-primera-1967",
+      "competition": "liga-paranaense-primera",
+      "name": "1967 Liga Paranaense (Paraná)",
+      "participants": [
+        "club-atletico-patronato",
+        "atletico-parana",
+        "sportivo-urquiza-parana",
+        "penarol-parana",
+        "belgrano-parana",
+        "talleres-parana"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Peñarol (es Wikipedia league page, 1 read; ARG68-04u)."
+    },
+    {
+      "id": "liga-santiaguena-primera-1967",
+      "competition": "liga-santiaguena-primera",
+      "name": "1967 Liga Santiagueña (Santiago del Estero)",
+      "participants": [
+        "club-atletico-central-cordoba-santiago-del-estero",
+        "club-atletico-mitre-santiago-del-estero",
+        "sarmiento-santiago-del-estero",
+        "guemes-santiago-del-estero",
+        "agua-y-energia-la-banda"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Central Córdoba (es Wikipedia league page, 1 read; ARG68-04u)."
+    },
+    {
       "id": "liga-sanjuanina-primera-1967",
       "competition": "liga-sanjuanina-primera",
       "name": "1967 Liga Sanjuanina (San Juan)",

@@ -931,6 +931,57 @@
       "notes": "ARG67-07 (ARG68-04t): champion 1966: Américo Tesorieri (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1963-72 (Rioja Juniors 1963, 1968, 1971; San Lorenzo de Vargas 1964; Unión 1965; Américo Tesorieri 1966, 1967, 1969; Riojano 1970, 1972), never a full list."
     },
     {
+      "id": "liga-chaquena-primera-1966",
+      "competition": "liga-chaquena-primera",
+      "name": "1966 Liga Chaqueña (Resistencia)",
+      "participants": [
+        "chaco-for-ever",
+        "sarmiento-resistencia",
+        "don-orione-barranqueras",
+        "central-norte-argentino-chaco",
+        "independiente-tirol-chaco",
+        "velez-sarsfield-libertad-chaco",
+        "fontana-chaco"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04u): champion 1966: Chaco For Ever (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1963-72 (Central Norte Argentino 1963; Vélez Sarsfield Libertad 1964; Independiente Tirol 1965; Chaco For Ever 1966, 1968, 1971; Sarmiento 1967, 1972; Fontana 1969; Don Orione 1970), never a full list."
+    },
+    {
+      "id": "liga-paranaense-primera-1966",
+      "competition": "liga-paranaense-primera",
+      "name": "1966 Liga Paranaense (Paraná)",
+      "participants": [
+        "club-atletico-patronato",
+        "atletico-parana",
+        "sportivo-urquiza-parana",
+        "penarol-parana",
+        "belgrano-parana",
+        "talleres-parana"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04u): champion 1966: Sportivo Urquiza (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Patronato 1960, 1965, 1968, 1969, 1972; Atlético Paraná 1961-63, 1971; Ministerio, taken as Talleres, 1964; Sportivo Urquiza 1966; Peñarol 1967; Belgrano 1970), never a full list."
+    },
+    {
+      "id": "liga-santiaguena-primera-1966",
+      "competition": "liga-santiaguena-primera",
+      "name": "1966 Liga Santiagueña (Santiago del Estero)",
+      "participants": [
+        "club-atletico-central-cordoba-santiago-del-estero",
+        "club-atletico-mitre-santiago-del-estero",
+        "sarmiento-santiago-del-estero",
+        "guemes-santiago-del-estero",
+        "agua-y-energia-la-banda"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04u): champion 1966: Mitre (the page also prints Güemes for the same Torneo Anual) (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1962-72 (Central Córdoba; Mitre 1962, 1966, 1968; Güemes 1966; Sarmiento of La Banda, Torneo de Honor 1967 and 1968; Agua y Energía 1972), never a full list. Champions are those of the Torneo Anual. Sarmiento of La Banda is taken as the Sarmiento (Santiago del Estero) of the Copa Argentina 1969 (inference)."
+    },
+    {
       "id": "liga-sanjuanina-primera-1966",
       "competition": "liga-sanjuanina-primera",
       "name": "1966 Liga Sanjuanina (San Juan)",

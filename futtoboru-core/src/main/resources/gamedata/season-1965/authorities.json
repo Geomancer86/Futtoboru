@@ -233,6 +233,63 @@
     "notes": "ARG68-04t (D85): the provincial league body of La Rioja, run as its own pyramid beside the AFA's. Founding date from the league page."
   },
   {
+    "id": "liga-chaquena-de-futbol",
+    "name": "Liga Chaqueña de Fútbol",
+    "shortName": "Liga Chaqueña",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1924-12-05T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1924",
+        "name": "Liga Chaqueña de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04u (D85): the provincial league body of Resistencia, run as its own pyramid beside the AFA's. Founding date from the league page."
+  },
+  {
+    "id": "liga-paranaense-de-futbol",
+    "name": "Liga Paranaense de Fútbol",
+    "shortName": "Liga Paranaense",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1942-04-24T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1942",
+        "name": "Liga Paranaense de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04u (D85): the provincial league body of Paraná, run as its own pyramid beside the AFA's. Founding date from the league page."
+  },
+  {
+    "id": "liga-santiaguena-de-futbol",
+    "name": "Liga Santiagueña de Fútbol",
+    "shortName": "Liga Santiagueña",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1931-01-01T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1931",
+        "name": "Liga Santiagueña de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04u (D85): the provincial league body of Santiago del Estero, run as its own pyramid beside the AFA's. Founding year 1931 from the page's infobox (no day printed); its history text says organized in 1915."
+  },
+  {
     "id": "liga-sanjuanina-de-futbol",
     "name": "Liga Sanjuanina de Fútbol",
     "shortName": "Liga Sanjuanina",

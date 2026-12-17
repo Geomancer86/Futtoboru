@@ -80,7 +80,7 @@ OVERRIDE = {
     "old-caledonians": (CABA, "Batman, Parsons & Bateman (Buenos Aires Scots)"),
     "platense": (BA, "Vicente Lopez / Florida"), "quilmes-club": (BA, "Quilmes Athletic merger"),
     "quilmes-cricket-club": (BA, "Quilmes"), "racing-club-avellaneda": (BA, "Avellaneda"),
-    "rivadavia-estacion-america": ("chaco", "Town: Estacion America (Chaco)"),
+    "rivadavia-estacion-america": (BA, "Liga de Futbol del Oeste (Buenos Aires)"),
     "river-plate-buenos-aires": (CABA, "La Boca, Buenos Aires"), "rosario-central": ("santa-fe", "Rosario"),
     "san-lorenzo-de-almagro": (CABA, "Almagro, Buenos Aires"), "sportivo-barracas": (CABA, "Barracas, Buenos Aires"),
     "sportivo-dock-sud": (BA, "Dock Sud, Avellaneda Partido"), "st-andrews-athletic-ar": (CABA, "St Andrew's Scots School, Buenos Aires"),

@@ -1,5 +1,14 @@
 [
   {
+    "id": "agua-y-energia-la-banda-ground",
+    "name": "Agua y Energía (La Banda) ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for agua-y-energia-la-banda 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "andes-talleres-mendoza-ground",
     "name": "Andes Talleres (Mendoza) ground",
     "capacity": 6000,
@@ -43,6 +52,15 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for atletico-riojano-la-rioja 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "belgrano-parana-ground",
+    "name": "Belgrano (Paraná) ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for belgrano-parana 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
     "id": "boca-juniors-mendoza-ground",
@@ -99,6 +117,24 @@
     "notes": "Generated ground for deportivo-sumalao-catamarca 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
+    "id": "fontana-chaco-ground",
+    "name": "Fontana (Chaco) ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for fontana-chaco 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "guemes-santiago-del-estero-ground",
+    "name": "Güemes (Santiago del Estero) ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for guemes-santiago-del-estero 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "gutierrez-sport-club-mendoza-ground",
     "name": "Gutiérrez Sport Club (Mendoza) ground",
     "capacity": 6000,
@@ -117,6 +153,15 @@
     "notes": "Generated ground for huracan-las-heras-mendoza 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
+    "id": "independiente-tirol-chaco-ground",
+    "name": "Independiente Tirol ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for independiente-tirol-chaco 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "juventud-unida-de-santa-rosa-catamarca-ground",
     "name": "Juventud Unida de Santa Rosa (San Fernando del Valle de Catamarca) ground",
     "capacity": 5500,
@@ -133,6 +178,15 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for lujan-sport-club-mendoza 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "penarol-parana-ground",
+    "name": "Peñarol (Paraná) ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for penarol-parana 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
     "id": "penarol-san-juan-1965-ground",
@@ -171,6 +225,15 @@
     "notes": "Generated ground for sportivo-barracas 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
+    "id": "talleres-parana-ground",
+    "name": "Talleres (Paraná) ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for talleres-parana 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "talleres-perico-ground",
     "name": "Talleres (Perico) ground",
     "capacity": 6000,
@@ -178,5 +241,14 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for talleres-perico 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "velez-sarsfield-libertad-chaco-ground",
+    "name": "Vélez Sarsfield Libertad (Resistencia) ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for velez-sarsfield-libertad-chaco 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   }
 ]

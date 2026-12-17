@@ -252,6 +252,69 @@
     "notes": "ARG68-04t (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
   },
   {
+    "id": "argentina-liga-chaquena",
+    "name": "Liga Chaqueña pyramid",
+    "body": "liga-chaquena-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-chaquena-primera"
+        ],
+        "notes": "ARG68-04u: the first division of the Liga Chaqueña (Resistencia); no lower division is modelled."
+      }
+    ],
+    "notes": "ARG68-04u (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-paranaense",
+    "name": "Liga Paranaense pyramid",
+    "body": "liga-paranaense-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-paranaense-primera"
+        ],
+        "notes": "ARG68-04u: the first division of the Liga Paranaense (Paraná); no lower division is modelled."
+      }
+    ],
+    "notes": "ARG68-04u (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-santiaguena",
+    "name": "Liga Santiagueña pyramid",
+    "body": "liga-santiaguena-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-santiaguena-primera"
+        ],
+        "notes": "ARG68-04u: the first division of the Liga Santiagueña (Santiago del Estero); no lower division is modelled."
+      }
+    ],
+    "notes": "ARG68-04u (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
     "id": "argentina-liga-sanjuanina",
     "name": "Liga Sanjuanina pyramid",
     "body": "liga-sanjuanina-de-futbol",

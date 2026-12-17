@@ -60,3 +60,21 @@ def test_numbering_and_errors_match_the_old_algorithm():
         errs, _warnings, plan = staging.run(_sample(tmp / "again"))
         assert errs == ["core/people.json[%s] `bad-one-1862`.country: unknown country `nowhere`" % errs[0].split("[")[1].split("]")[0]]
         assert plan["people.json"]["add"] == ["test-man-1860", "test-two-1861", "bad-one-1862"]
+
+
+def test_staging_may_outgrow_the_core_band_and_shipped_packs_may_not():
+    """ARG68-04u: the staged records passed 89 999 numbers; the check's temp copy rolls on, the shipped rule stays."""
+    with tempfile.TemporaryDirectory() as t:
+        tmp = Path(t)
+        errors, _plan, root = staging.build(_sample(tmp), validate.DEFAULT_ROOT, tmp / "w")
+        assert errors == []
+        path = root / "core" / "ids.json"
+        reg = staging.read(path)
+        reg["next"] = validate.CORE_BAND[1]  # one number left, three new records
+        staging.write(path, reg)
+        with staging.staging_numbers(root):
+            added = assign_ids.assign(root, write=True, strict=False)
+            assert [int(line.rsplit(" ", 1)[1]) for line in added] == [89_999, 90_000, 90_001]
+            assert not [e for e in validate.validate(root).errors if "range" in e or "ids.json" in e]
+        assert validate.BANDS["core"] == validate.CORE_BAND
+        assert any("range" in e for e in validate.validate(root).errors), "outside the block the wide range is an error"

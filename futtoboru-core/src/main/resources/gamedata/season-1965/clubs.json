@@ -28,6 +28,18 @@
     "province": "buenos-aires"
   },
   {
+    "id": "agua-y-energia-la-banda",
+    "name": "Agua y Energía (La Banda)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+      "https://www.rsssf.org/tablesa/argint73.html"
+    ],
+    "notes": "RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1973). Town: La Banda, Santiago del Estero. Founding year not found: no es Wikipedia club article read for it (search and prefix search tried), so founding, ground and colours are unknown. RSSSF prints 'Agua y Energia (Santiago del Estero)/(SdE)'; es Wikipedia Regional 1973 table gives the town as La Banda (province Santiago del Estero), so the id differs from the RB3-ARG73R slug. No club article found.",
+    "province": "santiago-del-estero"
+  },
+  {
     "id": "all-boys",
     "name": "All Boys",
     "fullName": "Club Atlético All Boys",
@@ -367,6 +379,22 @@
     "province": "misiones"
   },
   {
+    "id": "belgrano-parana",
+    "name": "Belgrano (Paraná)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano_(Paran%C3%A1)",
+      "https://www.rsssf.org/tablesa/arg3-88.html",
+      "https://www.rsssf.org/tablesa/argint87.html",
+      "https://www.rsssf.org/tablesa/argint88.html"
+    ],
+    "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Paraná, Entre Ríos. Es Wikipedia club article \"Club Atlético Belgrano (Paraná)\": founded 10 Jun 1911. Taken because the lead names the same town/league as the printed form.",
+    "fullName": "Club Atlético Belgrano",
+    "founded": 1911,
+    "province": "entre-rios"
+  },
+  {
     "id": "boca-juniors",
     "name": "Boca Juniors",
     "fullName": "Club Atletico Boca Juniors",
@@ -437,10 +465,12 @@
     "country": "argentina",
     "origin": "other",
     "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
     ],
-    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Central Norte Argentino', province Chaco; not Central Norte of Salta; province Chaco). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
-    "province": "chaco"
+    "notes": "ARG67-19: invited interior club of the Copa Argentina 1970 (es Wikipedia, printed 'Central Norte Argentino', province Chaco; not Central Norte of Salta; province Chaco). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). ARG68-04u: founded 17 Oct 1926 (es Wikipedia league page, one read).",
+    "province": "chaco",
+    "founded": 1926
   },
   {
     "id": "centro-espanol-villa-sarmiento-1965",
@@ -1504,10 +1534,12 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
-      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
     ],
-    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Don Orione', city Barranqueras; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65).",
-    "province": "chaco"
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Don Orione', city Barranqueras; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65). ARG68-04u: founded 2 Jun 1946 (es Wikipedia league page, one read).",
+    "province": "chaco",
+    "founded": 1946
   },
   {
     "id": "el-chocon-neuquen",
@@ -1726,6 +1758,19 @@
     "province": "buenos-aires"
   },
   {
+    "id": "fontana-chaco",
+    "name": "Fontana (Chaco)",
+    "fullName": "Club Social y Deportivo Fontana",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04u: club of Fontana (province Chaco), founded 14 Jan 1940, champion of the Liga Chaqueña 1969. Not Luis Jorge Fontana of Formosa (es Wikipedia league page, one read). Its 1960s ground and colours not read.",
+    "founded": 1940,
+    "province": "chaco"
+  },
+  {
     "id": "general-lamadrid-1965",
     "name": "General Lamadrid",
     "fullName": "General Lamadrid",
@@ -1878,6 +1923,20 @@
     "province": "misiones"
   },
   {
+    "id": "guemes-santiago-del-estero",
+    "name": "Güemes (Santiago del Estero)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_G%C3%BCemes",
+      "https://www.rsssf.org/tablesa/argint80.html"
+    ],
+    "notes": "RB3-ARG77CL: Argentine Regional/Nacional club (RSSSF argint80.html). Town: Santiago del Estero, Santiago del Estero. Founded 12 Oct 1932 (es Wikipedia club article).",
+    "fullName": "Club Atlético Güemes",
+    "founded": 1932,
+    "province": "santiago-del-estero"
+  },
+  {
     "id": "huracan-comodoro-rivadavia",
     "name": "Huracan (Comodoro Rivadavia)",
     "country": "argentina",
@@ -1929,6 +1988,19 @@
     "fullName": "Club Atlético Independiente (Neuquén)",
     "founded": 1921,
     "province": "neuquen"
+  },
+  {
+    "id": "independiente-tirol-chaco",
+    "name": "Independiente Tirol",
+    "fullName": "Club Atlético Independiente Tirol",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04u: club of Puerto Tirol (province Chaco), founded 30 Sep 1928, champion of the Liga Chaqueña 1940, 1965 and 1974 (es Wikipedia league page, one read). Its 1960s ground and colours not read.",
+    "founded": 1928,
+    "province": "chaco"
   },
   {
     "id": "independiente-trelew",
@@ -2290,6 +2362,21 @@
     "province": "neuquen"
   },
   {
+    "id": "penarol-parana",
+    "name": "Peñarol (Paraná)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol_(Paran%C3%A1)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+      "https://www.rsssf.org/tablesa/argint75.html"
+    ],
+    "notes": "RB3-ARG73CL: Argentine Regional/Nacional club (RSSSF argint pages 1975). Town: Paraná, Entre Ríos. Founded 18 Nov 1926 (es Wikipedia club article). Liga Paranaense de Fútbol.",
+    "fullName": "Club Atlético Peñarol",
+    "founded": 1926,
+    "province": "entre-rios"
+  },
+  {
     "id": "penarol-san-juan-1965",
     "name": "Peñarol",
     "country": "argentina",
@@ -2502,8 +2589,8 @@
       "https://www.rsssf.org/tablesa/arg71.html",
       "https://www.rsssf.org/tablesa/argint71.html"
     ],
-    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Estación América. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown.",
-    "province": "chaco"
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Estación América. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. ARG68-04u: América, partido of Rivadavia, province Buenos Aires (entered the Torneo Regional 1971 from the Liga de Fútbol del Oeste, Buenos Aires; RB3-ARG-REGALL); it stood under Chaco by mistake.",
+    "province": "buenos-aires"
   },
   {
     "id": "river-plate-buenos-aires",
@@ -2834,10 +2921,12 @@
     "origin": "other",
     "sources": [
       "https://www.rsssf.org/tablesa/argint68.html",
-      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
     ],
-    "notes": "ARG67-27 (RB3-ARG-REGALL): Torneo Regional 1968 entrant, group B (RSSSF 'Urquiza (Entre Rios)', es Wikipedia 'Sportivo Urquiza', Liga Paranaense de Futbol): lost the 1st stage to Guarani Antonio Franco 1-3, 1-1. Town Parana, Entre Rios (es Wikipedia league column). Nothing else read: founding year, ground and colours unknown; not matched to the Buenos Aires club sportivo-villa-urquiza (no source ties them).",
-    "province": "entre-rios"
+    "notes": "ARG67-27 (RB3-ARG-REGALL): Torneo Regional 1968 entrant, group B (RSSSF 'Urquiza (Entre Rios)', es Wikipedia 'Sportivo Urquiza', Liga Paranaense de Futbol): lost the 1st stage to Guarani Antonio Franco 1-3, 1-1. Town Parana, Entre Rios (es Wikipedia league column). Nothing else read: founding year, ground and colours unknown; not matched to the Buenos Aires club sportivo-villa-urquiza (no source ties them). ARG68-04u: founded 1926 (es Wikipedia league page, one read).",
+    "province": "entre-rios",
+    "founded": 1926
   },
   {
     "id": "talleres-canadon-seco-santa-cruz",
@@ -2886,6 +2975,19 @@
     ],
     "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: Comodoro Rivadavia, Chubut. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown.",
     "province": "chubut"
+  },
+  {
+    "id": "talleres-parana",
+    "name": "Talleres (Paraná)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint82.html",
+      "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+    ],
+    "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Paraná, Entre Ríos. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. ARG68-04u: founded 1922 (es Wikipedia league page, one read). Taken as the 'Ministerio' of the Liga Paranaense champions list: the page's club table prints Club Atlético Talleres Ministerio de Obras Públicas, the only Talleres of the league (inference).",
+    "province": "entre-rios",
+    "founded": 1922
   },
   {
     "id": "talleres-perico",
@@ -2978,6 +3080,19 @@
     "fullName": "Club Atlético Vélez Sarsfield (Catamarca)",
     "founded": 1928,
     "province": "catamarca"
+  },
+  {
+    "id": "velez-sarsfield-libertad-chaco",
+    "name": "Vélez Sarsfield Libertad (Resistencia)",
+    "fullName": "Club Atlético Vélez Sarsfield Libertad",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Chaque%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04u: club of Resistencia (province Chaco), founded 14 Jul 1945, champion of the Liga Chaqueña 1964 (es Wikipedia league page, one read). Its 1960s ground and colours not read.",
+    "founded": 1945,
+    "province": "chaco"
   },
   {
     "id": "victoriano-arenas-1965",
