@@ -563,8 +563,8 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/NationalSelection.java` | 35, 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/NationalStaff.java` | 49, 51 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/NationalStart.java` | 80 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/QualifyingGroups.java` | 70 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/Tournament.java` | 22, 35, 37, 39, 192 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/QualifyingGroups.java` | 74 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/Tournament.java` | 22, 35, 37, 39, 200 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentCallUps.java` | 26, 40, 44, 49 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentGen.java` | 24, 32, 165, 592, 596, 744 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentPlay.java` | 30, 41, 96 |
@@ -875,7 +875,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CurrencyChecks.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/EraProfile.java` | 58, 84 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 135, 177, 198, 249, 624, 696, 803, 858, 861, 871, 960, 1034, 1616, 1617, 1621, 1774, 3322, 3326, 3327, 3341, 3471, 3507, 3751, 4613, 4767, 4769, 4770, 4802, 4803 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 135, 177, 198, 249, 624, 696, 803, 858, 861, 871, 961, 1035, 1617, 1618, 1622, 1775, 3323, 3327, 3328, 3342, 3472, 3508, 3752, 4614, 4768, 4770, 4771, 4803, 4804 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Ladder.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 217, 224 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/NationalData.java` | 33, 71, 557 |

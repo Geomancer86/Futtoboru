@@ -924,6 +924,7 @@ public class GameData {
                 "quota", "nums", "gain", "nums", "finalReplay", "bool", "knockoutReplay", "bool",
                 // NAT-02: the body (authorities.json id) and the dated format and entry blocks
                 "qualifiesFor", "str", "qualifiesAs", "ref:country", // NAT66C-01: a group's finals and the place its winner takes
+                "playOffDate", "date", "playOffVenue", "str", // NAT66C-01b: the deciding match of leaders level on points
                 "body", "str", "format", "list:tournament_format", "entry", "list:tournament_entry",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("tournament_format", "from", "date!", "until", "date", "sides", "int", "groups", "int",
