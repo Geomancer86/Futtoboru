@@ -314,6 +314,38 @@
       "notes": "ARG67-07 (ARG68-04s): champion 1966 (Torneo Anual): Atlético Policial (1 read). The clubs are those whose printed list of first-division seasons holds the year (the page's table 'Participaciones en Primera División'), one read: unverified. The page's titles list gives the 1964 and 1965 Apertura to Independiente, which the same page has in the Primera B of 1964-67: the seasons table is followed."
     },
     {
+      "id": "liga-sanluisena-primera-1966",
+      "competition": "liga-sanluisena-primera",
+      "name": "1966 Liga Sanluiseña (San Luis)",
+      "participants": [
+        "estudiantes-san-luis",
+        "defensores-del-oeste-san-luis",
+        "juventud-unida-san-luis",
+        "deportivo-pringles-san-luis",
+        "lafinur-san-luis"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Sanluise%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04t): champion 1966: Sportivo Estudiantes (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Pringles 1960, 1964; Estudiantes 1961, 1966-68; Defensores del Oeste 1962, 1963, 1965, 1970; Juventud Unida 1969, 1971, 1972) and Lafinur, the league's entrant of the Torneo Regional 1968, never a full list. The page prints Juventud Unida under its later name, Juventud Unida Universitario (one passage dates the merger with Universitario to 1973)."
+    },
+    {
+      "id": "liga-riojana-primera-1966",
+      "competition": "liga-riojana-primera",
+      "name": "1966 Liga Riojana (La Rioja)",
+      "participants": [
+        "americo-tesorieri-la-rioja",
+        "union-la-rioja",
+        "rioja-juniors-la-rioja",
+        "san-lorenzo-de-varga-la-rioja",
+        "atletico-riojano-la-rioja"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Riojana_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04t): champion 1966: Américo Tesorieri (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1963-72 (Rioja Juniors 1963, 1968, 1971; San Lorenzo de Vargas 1964; Unión 1965; Américo Tesorieri 1966, 1967, 1969; Riojano 1970, 1972), never a full list."
+    },
+    {
       "id": "liga-sanjuanina-primera-1966",
       "competition": "liga-sanjuanina-primera",
       "name": "1966 Liga Sanjuanina (San Juan)",

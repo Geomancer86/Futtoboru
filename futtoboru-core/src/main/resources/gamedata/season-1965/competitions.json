@@ -303,6 +303,19 @@
     ]
   },
   {
+    "id": "liga-riojana-primera",
+    "name": "Liga Riojana",
+    "longName": "First division of the Liga Riojana de Fútbol (La Rioja)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-riojana-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Riojana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t (D85, es Wikipedia, one read): the provincial first division of La Rioja, a regional league of its own pyramid argentina-liga-riojana. Champions 1965: Unión; 1966: Américo Tesorieri. Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1963-72 (Rioja Juniors 1963, 1968, 1971; San Lorenzo de Vargas 1964; Unión 1965; Américo Tesorieri 1966, 1967, 1969; Riojano 1970, 1972), never a full list."
+  },
+  {
     "id": "liga-saltena-primera",
     "name": "Liga Salteña",
     "longName": "First division of the Liga Salteña de Fútbol (Salta)",
@@ -327,6 +340,19 @@
       "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
     ],
     "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of San Juan, a regional league of its own pyramid argentina-liga-sanjuanina. Champions 1965: Peñarol (2 reads); 1966: Desamparados (2 reads; the page also prints Independiente). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-sanluisena-primera",
+    "name": "Liga Sanluiseña",
+    "longName": "First division of the Liga Sanluiseña de Fútbol (San Luis)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-sanluisena-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanluise%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t (D85, es Wikipedia, one read): the provincial first division of San Luis, a regional league of its own pyramid argentina-liga-sanluisena. Champions 1965: Defensores del Oeste; 1966: Sportivo Estudiantes. Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Pringles 1960, 1964; Estudiantes 1961, 1966-68; Defensores del Oeste 1962, 1963, 1965, 1970; Juventud Unida 1969, 1971, 1972) and Lafinur, the league's entrant of the Torneo Regional 1968, never a full list. The page prints Juventud Unida under its later name, Juventud Unida Universitario (one passage dates the merger with Universitario to 1973)."
   },
   {
     "id": "liga-santafesina-primera",

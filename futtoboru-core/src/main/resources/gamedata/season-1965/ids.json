@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 214668,
+  "next": 214679,
   "ids": {
     "continent": {},
     "country": {},
@@ -23,7 +23,9 @@
       "liga-mendocina-torneo-de-los-4": 214462,
       "liga-mendocina-segundo-torneo-de-los-4": 214463,
       "liga-jujena-primera": 214656,
-      "liga-catamarquena-primera": 214664
+      "liga-catamarquena-primera": 214664,
+      "liga-riojana-primera": 214671,
+      "liga-sanluisena-primera": 214672
     },
     "club": {
       "9-de-julio-merlo-1965": 210000,
@@ -209,7 +211,10 @@
       "defensores-del-norte-catamarca": 214660,
       "deportivo-sumalao-catamarca": 214661,
       "juventud-unida-de-santa-rosa-catamarca": 214662,
-      "san-lorenzo-de-alem-catamarca": 214663
+      "san-lorenzo-de-alem-catamarca": 214663,
+      "atletico-riojano-la-rioja": 214668,
+      "deportivo-pringles-san-luis": 214669,
+      "san-lorenzo-de-varga-la-rioja": 214670
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -4668,7 +4673,11 @@
       "liga-jujena-primera-1965": 214658,
       "liga-jujena-primera-1966": 214659,
       "liga-catamarquena-primera-1965": 214666,
-      "liga-catamarquena-primera-1966": 214667
+      "liga-catamarquena-primera-1966": 214667,
+      "liga-sanluisena-primera-1965": 214675,
+      "liga-riojana-primera-1965": 214676,
+      "liga-sanluisena-primera-1966": 214677,
+      "liga-riojana-primera-1966": 214678
     },
     "rule": {},
     "wage": {},
@@ -4721,7 +4730,9 @@
       "argentina-liga-saltena": 213422,
       "argentina-liga-sanjuanina": 213423,
       "argentina-liga-jujena": 214657,
-      "argentina-liga-catamarquena": 214665
+      "argentina-liga-catamarquena": 214665,
+      "argentina-liga-sanluisena": 214673,
+      "argentina-liga-riojana": 214674
     },
     "currency": {}
   },
