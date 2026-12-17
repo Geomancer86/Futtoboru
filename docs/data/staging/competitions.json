@@ -1386,6 +1386,28 @@
     "notes": "ARG68-04s: regional (interior) league, city San Fernando del Valle de Catamarca; founded 23 Jun 1916 (infobox), first season 1917, a Primera B since 1948."
   },
   {
+    "id": "liga-sanluisena-de-futbol",
+    "name": "Liga Sanluiseña de Fútbol",
+    "longName": "Liga Sanluiseña de Fútbol (San Luis)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanluise%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t: regional (interior) league, city San Luis; founded 29 Jan 1920."
+  },
+  {
+    "id": "liga-riojana-de-futbol",
+    "name": "Liga Riojana de Fútbol",
+    "longName": "Liga Riojana de Fútbol (La Rioja)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Riojana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t: regional (interior) league, city La Rioja; founded 20 Aug 1919."
+  },
+  {
     "id": "liga-santiaguena-de-futbol",
     "name": "Liga Santiagueña de Fútbol",
     "longName": "Liga Santiagueña de Fútbol (Santiago del Estero)",
@@ -1997,6 +2019,32 @@
       "https://es.wikipedia.org/wiki/Liga_Catamarque%C3%B1a_de_F%C3%BAtbol"
     ],
     "notes": "ARG68-04s (D85, es Wikipedia, one read): the provincial first division of Catamarca, a regional league of its own pyramid argentina-liga-catamarquena. Champions of the Torneo Anual 1965 and 1966: Atlético Policial; 1967: Sarmiento. The Apertura and Preparación tournaments are not modelled. The clubs are those whose printed list of first-division seasons holds the year (the page's table 'Participaciones en Primera División'), one read: unverified. The page's titles list gives the 1964 and 1965 Apertura to Independiente, which the same page has in the Primera B of 1964-67: the seasons table is followed."
+  },
+  {
+    "id": "liga-sanluisena-primera",
+    "name": "Liga Sanluiseña",
+    "longName": "First division of the Liga Sanluiseña de Fútbol (San Luis)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-sanluisena-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanluise%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t (D85, es Wikipedia, one read): the provincial first division of San Luis, a regional league of its own pyramid argentina-liga-sanluisena. Champions 1965: Defensores del Oeste; 1966: Sportivo Estudiantes. Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Pringles 1960, 1964; Estudiantes 1961, 1966-68; Defensores del Oeste 1962, 1963, 1965, 1970; Juventud Unida 1969, 1971, 1972) and Lafinur, the league's entrant of the Torneo Regional 1968, never a full list. The page prints Juventud Unida under its later name, Juventud Unida Universitario (one passage dates the merger with Universitario to 1973)."
+  },
+  {
+    "id": "liga-riojana-primera",
+    "name": "Liga Riojana",
+    "longName": "First division of the Liga Riojana de Fútbol (La Rioja)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-riojana-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Riojana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t (D85, es Wikipedia, one read): the provincial first division of La Rioja, a regional league of its own pyramid argentina-liga-riojana. Champions 1965: Unión; 1966: Américo Tesorieri. Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1963-72 (Rioja Juniors 1963, 1968, 1971; San Lorenzo de Vargas 1964; Unión 1965; Américo Tesorieri 1966, 1967, 1969; Riojano 1970, 1972), never a full list."
   },
   {
     "id": "liga-sanjuanina-primera",

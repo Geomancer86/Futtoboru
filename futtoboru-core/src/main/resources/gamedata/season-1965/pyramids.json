@@ -210,6 +210,48 @@
     "notes": "ARG68-04s (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
   },
   {
+    "id": "argentina-liga-sanluisena",
+    "name": "Liga Sanluiseña pyramid",
+    "body": "liga-sanluisena-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanluise%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-sanluisena-primera"
+        ],
+        "notes": "ARG68-04t: the first division of the Liga Sanluiseña (San Luis); no lower division is modelled."
+      }
+    ],
+    "notes": "ARG68-04t (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
+    "id": "argentina-liga-riojana",
+    "name": "Liga Riojana pyramid",
+    "body": "liga-riojana-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Riojana_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-riojana-primera"
+        ],
+        "notes": "ARG68-04t: the first division of the Liga Riojana (La Rioja); no lower division is modelled."
+      }
+    ],
+    "notes": "ARG68-04t (D85): a regional pyramid of its own; no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
     "id": "argentina-liga-sanjuanina",
     "name": "Liga Sanjuanina pyramid",
     "body": "liga-sanjuanina-de-futbol",

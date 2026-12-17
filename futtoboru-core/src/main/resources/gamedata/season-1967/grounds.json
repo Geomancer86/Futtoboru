@@ -36,6 +36,15 @@
     "notes": "Generated ground for atletico-gorriti-jujuy 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
+    "id": "atletico-riojano-la-rioja-ground",
+    "name": "Atlético Riojano ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for atletico-riojano-la-rioja 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "boca-juniors-mendoza-ground",
     "name": "Boca Juniors (Mendoza) ground",
     "capacity": 6000,
@@ -70,6 +79,15 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for defensores-del-norte-catamarca 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "deportivo-pringles-san-luis-ground",
+    "name": "Deportivo Pringles (San Luis) ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for deportivo-pringles-san-luis 1967 (ARG67-08, D30): capacity 5000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
     "id": "deportivo-sumalao-catamarca-ground",
@@ -124,6 +142,15 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for penarol-san-juan-1965 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "san-lorenzo-de-varga-la-rioja-ground",
+    "name": "San Lorenzo de Vargas (La Rioja) ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for san-lorenzo-de-varga-la-rioja 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
     "id": "sporting-bahia-blanca-1965-ground",

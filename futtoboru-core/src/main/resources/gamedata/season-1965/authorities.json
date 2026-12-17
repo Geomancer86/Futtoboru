@@ -195,6 +195,44 @@
     "notes": "ARG68-04s (D85): the provincial league body of Catamarca, run as its own pyramid beside the AFA's. Founding date from the league page's infobox."
   },
   {
+    "id": "liga-sanluisena-de-futbol",
+    "name": "Liga Sanluiseña de Fútbol",
+    "shortName": "Liga Sanluiseña",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1920-01-29T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1920",
+        "name": "Liga Sanluiseña de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanluise%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t (D85): the provincial league body of San Luis, run as its own pyramid beside the AFA's. Founding date from the league page."
+  },
+  {
+    "id": "liga-riojana-de-futbol",
+    "name": "Liga Riojana de Fútbol",
+    "shortName": "Liga Riojana",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1919-08-20T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1919",
+        "name": "Liga Riojana de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Riojana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04t (D85): the provincial league body of La Rioja, run as its own pyramid beside the AFA's. Founding date from the league page."
+  },
+  {
     "id": "liga-sanjuanina-de-futbol",
     "name": "Liga Sanjuanina de Fútbol",
     "shortName": "Liga Sanjuanina",

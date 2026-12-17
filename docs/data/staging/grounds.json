@@ -32229,5 +32229,86 @@
       "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
     ],
     "notes": "START-89: generated ground for americo-tesorieri-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "deportivo-pringles-san-luis-ground",
+    "name": "Deportivo Pringles (San Luis) ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for deportivo-pringles-san-luis 1967 (ARG67-08, D30): capacity 5000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "san-lorenzo-de-varga-la-rioja-ground",
+    "name": "San Lorenzo de Vargas (La Rioja) ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for san-lorenzo-de-varga-la-rioja 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "atletico-riojano-la-rioja-ground",
+    "name": "Atlético Riojano ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for atletico-riojano-la-rioja 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "defensores-del-oeste-san-luis-ground",
+    "name": "Defensores del Oeste ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for defensores-del-oeste-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "juventud-unida-san-luis-ground",
+    "name": "Juventud Unida (San Luis) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "START-89: generated ground for juventud-unida-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "lafinur-san-luis-ground",
+    "name": "Lafinur ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "START-89: generated ground for lafinur-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "americo-tesorieri-la-rioja-ground",
+    "name": "Américo Tesorieri (La Rioja) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "START-89: generated ground for americo-tesorieri-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "union-la-rioja-ground",
+    "name": "Unión (La Rioja) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(La_Rioja)"
+    ],
+    "notes": "START-89: generated ground for union-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rioja-juniors-la-rioja-ground",
+    "name": "Rioja Juniors ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rioja_Juniors"
+    ],
+    "notes": "START-89: generated ground for rioja-juniors-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   }
 ]

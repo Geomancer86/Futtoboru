@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
-/** ARG68-04r/s: Gimnasia de Jujuy and Sarmiento of Catamarca start 1967 with their provincial league's matches on the list. */
+/** ARG68-04r/s/t: a club of Jujuy, Catamarca, San Luis and La Rioja starts 1967 with their provincial league's matches on the list. */
 @Tag("slow") // builds the 1967 world, no day is played
 class ProvincialLeagues1967FixturesTest extends BaseTest {
 
@@ -45,6 +45,18 @@ class ProvincialLeagues1967FixturesTest extends BaseTest {
         meetsHomeAndAway("sarmiento-catamarca", List.of("atletico-policial-catamarca", "velez-sarsfield-catamarca",
                 "americo-tesorieri-catamarca", "defensores-del-norte-catamarca", "juventud-unida-de-santa-rosa-catamarca",
                 "deportivo-sumalao-catamarca"));
+    }
+
+    @Test
+    void estudiantesMeetsTheFourOtherClubsOfSanLuisHomeAndAway() {
+        meetsHomeAndAway("estudiantes-san-luis", List.of("defensores-del-oeste-san-luis", "juventud-unida-san-luis",
+                "deportivo-pringles-san-luis", "lafinur-san-luis"));
+    }
+
+    @Test
+    void tesorieriMeetsTheFourOtherClubsOfLaRiojaHomeAndAway() {
+        meetsHomeAndAway("americo-tesorieri-la-rioja", List.of("union-la-rioja", "rioja-juniors-la-rioja",
+                "san-lorenzo-de-varga-la-rioja", "atletico-riojano-la-rioja"));
     }
 
     private static void meetsHomeAndAway(String managed, List<String> others) {

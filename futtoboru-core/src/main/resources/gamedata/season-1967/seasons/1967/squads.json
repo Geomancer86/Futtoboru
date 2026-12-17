@@ -25289,6 +25289,224 @@
     "ground": "club-sportivo-independiente-rivadavia-ground"
   },
   {
+    "club": "estudiantes-san-luis",
+    "players": [
+      "bruna-estudiantes-san-luis-1967",
+      "f-bruno-estudiantes-san-luis-1967",
+      "calderon-estudiantes-san-luis-1967",
+      "cortez-estudiantes-san-luis-1967",
+      "j-fernandez-estudiantes-san-luis-1967",
+      "gardel-estudiantes-san-luis-1967",
+      "r-jardel-estudiantes-san-luis-1967",
+      "r-lucero-estudiantes-san-luis-1967",
+      "c-lumbia-estudiantes-san-luis-1967",
+      "manavella-estudiantes-san-luis-1967",
+      "j-mormina-estudiantes-san-luis-1967",
+      "munoz-estudiantes-san-luis-1967",
+      "pereira-estudiantes-san-luis-1967",
+      "m-pereyra-estudiantes-san-luis-1967",
+      "picco-estudiantes-san-luis-1967",
+      "a-pinto-estudiantes-san-luis-1967",
+      "pintos-estudiantes-san-luis-1967",
+      "a-quevedo-estudiantes-san-luis-1967",
+      "r-sosa-estudiantes-san-luis-1967",
+      "m-suarez-estudiantes-san-luis-1967"
+    ],
+    "notes": "ARG67-INT-B: 20 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game. ARG67-INT-B: 20 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game. ARG65-04: balance 878000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "bruna-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "f-bruno-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "calderon-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "cortez-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "j-fernandez-estudiantes-san-luis-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "gardel-estudiantes-san-luis-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-jardel-estudiantes-san-luis-1967": {
+        "position": "defender",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-lucero-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "c-lumbia-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "munoz-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "pereira-estudiantes-san-luis-1967": {
+        "position": "goalkeeper",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "m-pereyra-estudiantes-san-luis-1967": {
+        "position": "goalkeeper",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "picco-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-pinto-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "pintos-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "a-quevedo-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "r-sosa-estudiantes-san-luis-1967": {
+        "position": "forward",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "m-suarez-estudiantes-san-luis-1967": {
+        "position": "midfielder",
+        "source": "https://rsssf.org/tablesa/amistad67.html"
+      },
+      "manavella-estudiantes-san-luis-1967": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "j-mormina-estudiantes-san-luis-1967": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "bruna-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "f-bruno-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "calderon-estudiantes-san-luis-1967": {
+        "R": 0.12,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "cortez-estudiantes-san-luis-1967": {
+        "R": 0.08,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-fernandez-estudiantes-san-luis-1967": {
+        "R": 0.052,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "gardel-estudiantes-san-luis-1967": {
+        "R": 0.115,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-jardel-estudiantes-san-luis-1967": {
+        "R": 0.131,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-lucero-estudiantes-san-luis-1967": {
+        "R": 0.012,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "c-lumbia-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "manavella-estudiantes-san-luis-1967": {
+        "R": 0.151,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "j-mormina-estudiantes-san-luis-1967": {
+        "R": 0.155,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "munoz-estudiantes-san-luis-1967": {
+        "R": 0.168,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pereira-estudiantes-san-luis-1967": {
+        "R": 0.141,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "m-pereyra-estudiantes-san-luis-1967": {
+        "R": 0.001,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "picco-estudiantes-san-luis-1967": {
+        "R": 0.074,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-pinto-estudiantes-san-luis-1967": {
+        "R": 0.029,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pintos-estudiantes-san-luis-1967": {
+        "R": 0.071,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "a-quevedo-estudiantes-san-luis-1967": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "r-sosa-estudiantes-san-luis-1967": {
+        "R": 0.162,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "m-suarez-estudiantes-san-luis-1967": {
+        "R": 0.14,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 878000,
+    "wageBill": 3291000,
+    "socios": 2200,
+    "manager": "herminio-sbarra-1912",
+    "president": "hector-balay-1920",
+    "wageBillFit": "means",
+    "ground": "estudiantes-san-luis-ground"
+  },
+  {
     "club": "gimnasia-y-esgrima-de-jujuy",
     "players": [
       "hector-zeballos-1942",
@@ -27902,6 +28120,1968 @@
     "socios": 2000,
     "manager": "roberto-lucente-1928",
     "president": "antonio-llauro-1923",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "defensores-del-oeste-san-luis",
+    "players": [
+      "ramon-dominguez-1943",
+      "otto-buttice-1940",
+      "oscar-horacio-madero-1940",
+      "jorge-mansilla-1940",
+      "ismael-balbuena-1941",
+      "victor-perez-1939",
+      "salvador-mas-1942",
+      "ernesto-trejo-1946",
+      "eduardo-moraes-1941",
+      "alberto-gatti-1941",
+      "ricardo-tarabini-1944",
+      "julio-bulla-1943",
+      "ignacio-lamelza-1940",
+      "juan-tapia-1940",
+      "carlos-medina-1940",
+      "oscar-navarro-paviato-1946",
+      "hugo-pianetti-1946",
+      "ruben-peralta-1944",
+      "ruben-tercilla-1946",
+      "carlos-bruno-1941"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 780000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "ramon-dominguez-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "otto-buttice-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-horacio-madero-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-mansilla-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ismael-balbuena-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "victor-perez-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "salvador-mas-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "ernesto-trejo-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-moraes-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alberto-gatti-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ricardo-tarabini-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "julio-bulla-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ignacio-lamelza-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-tapia-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-medina-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "oscar-navarro-paviato-1946": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hugo-pianetti-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ruben-peralta-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "ruben-tercilla-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "carlos-bruno-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ramon-dominguez-1943": {
+        "R": 0.006,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "otto-buttice-1940": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-horacio-madero-1940": {
+        "R": 0.088,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-mansilla-1940": {
+        "R": 0.112,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ismael-balbuena-1941": {
+        "R": 0.102,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "victor-perez-1939": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "salvador-mas-1942": {
+        "R": 0.1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ernesto-trejo-1946": {
+        "R": 0.17,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-moraes-1941": {
+        "R": 0.079,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-gatti-1941": {
+        "R": 0.03,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ricardo-tarabini-1944": {
+        "R": 0.106,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "julio-bulla-1943": {
+        "R": 0.054,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ignacio-lamelza-1940": {
+        "R": 0.007,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-tapia-1940": {
+        "R": 0.084,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-medina-1940": {
+        "R": 0.112,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-navarro-paviato-1946": {
+        "R": 0.039,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hugo-pianetti-1946": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-peralta-1944": {
+        "R": 0.153,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-tercilla-1946": {
+        "R": 0.041,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-bruno-1941": {
+        "R": 0.124,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "defensores-del-oeste-san-luis-ground",
+    "currency": "ars-mn",
+    "balance": 780000,
+    "wageBill": 2926000,
+    "socios": 2000,
+    "manager": "jose-montanes-1910",
+    "president": "arcadio-fazio-1919",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "juventud-unida-san-luis",
+    "players": [
+      "hugo-mori-1942",
+      "jose-fenoy-1945",
+      "idalino-manillo-1944",
+      "alfredo-rico-1940",
+      "jose-carnevale-1947",
+      "humberto-sune-1944",
+      "antonio-hernandorena-1947",
+      "miguel-reynoso-1945",
+      "oscar-telch-1940",
+      "hector-nardiello-1944",
+      "otto-bianchi-1944",
+      "juan-onega-1941",
+      "guillermo-aguirre-1939",
+      "jose-casa-1944",
+      "francisco-paladino-1944",
+      "carlos-carone-1946",
+      "nestor-pianetti-1945",
+      "rodolfo-fernandez-1947",
+      "antonio-garro-1947",
+      "juan-ostua-1942"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "hugo-mori-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jose-fenoy-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "idalino-manillo-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alfredo-rico-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jose-carnevale-1947": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "humberto-sune-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-hernandorena-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "miguel-reynoso-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-telch-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "hector-nardiello-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "otto-bianchi-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "juan-onega-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "guillermo-aguirre-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jose-casa-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francisco-paladino-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "carlos-carone-1946": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "nestor-pianetti-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rodolfo-fernandez-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "antonio-garro-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-ostua-1942": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "hugo-mori-1942": {
+        "R": 0.064,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-fenoy-1945": {
+        "R": 0.004,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "idalino-manillo-1944": {
+        "R": 0.145,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-rico-1940": {
+        "R": 0.098,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-carnevale-1947": {
+        "R": 0.147,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "humberto-sune-1944": {
+        "R": 0.123,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-hernandorena-1947": {
+        "R": 0.013,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-reynoso-1945": {
+        "R": 0.084,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-telch-1940": {
+        "R": 0.102,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-nardiello-1944": {
+        "R": 0.176,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "otto-bianchi-1944": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-onega-1941": {
+        "R": 0.135,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "guillermo-aguirre-1939": {
+        "R": 0.041,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-casa-1944": {
+        "R": 0.007,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "francisco-paladino-1944": {
+        "R": 0.117,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-carone-1946": {
+        "R": 0.05,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "nestor-pianetti-1945": {
+        "R": 0.079,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-fernandez-1947": {
+        "R": 0.011,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-garro-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-ostua-1942": {
+        "R": 0.084,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "juventud-unida-san-luis-ground",
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "manager": "manuel-kolbowski-1908",
+    "president": "lorenzo-cancino-1906",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "deportivo-pringles-san-luis",
+    "players": [
+      "victorio-rodriguez-1941",
+      "roberto-castro-1946",
+      "oscar-fernandez-1941",
+      "jose-lezcano-1946",
+      "juan-ayala-1940",
+      "julio-bielli-1947",
+      "mauricio-moran-1943",
+      "armando-zeballos-1945",
+      "eduardo-muniz-1945",
+      "miguel-wolff-1941",
+      "antonio-gimenez-1943",
+      "ruben-madurga-1942",
+      "andres-gonzalez-1942",
+      "hector-hugo-cap-1939",
+      "ruben-ocano-1943",
+      "luis-alberto-sainz-1939",
+      "mario-alfredo-luppo-1946",
+      "jorge-pintos-1947",
+      "alfredo-medero-1941",
+      "eduardo-valencia-1946"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 813000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "victorio-rodriguez-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roberto-castro-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-fernandez-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-lezcano-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "juan-ayala-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "julio-bielli-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mauricio-moran-1943": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "armando-zeballos-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-muniz-1945": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "miguel-wolff-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-gimenez-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "ruben-madurga-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andres-gonzalez-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hector-hugo-cap-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ruben-ocano-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "luis-alberto-sainz-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "mario-alfredo-luppo-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-pintos-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alfredo-medero-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-valencia-1946": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "victorio-rodriguez-1941": {
+        "R": 0.159,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-castro-1946": {
+        "R": 0.066,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-fernandez-1941": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-lezcano-1946": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-ayala-1940": {
+        "R": 0.095,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "julio-bielli-1947": {
+        "R": 0.122,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mauricio-moran-1943": {
+        "R": 0.154,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-zeballos-1945": {
+        "R": 0.017,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-muniz-1945": {
+        "R": 0.156,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-wolff-1941": {
+        "R": 0.105,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-gimenez-1943": {
+        "R": 0.045,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-madurga-1942": {
+        "R": 0.109,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "andres-gonzalez-1942": {
+        "R": 0.073,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-hugo-cap-1939": {
+        "R": 0.111,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-ocano-1943": {
+        "R": 0.043,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-alberto-sainz-1939": {
+        "R": 0.116,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-alfredo-luppo-1946": {
+        "R": 0.087,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-pintos-1947": {
+        "R": 0.093,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-medero-1941": {
+        "R": 0.03,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-valencia-1946": {
+        "R": 0.164,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "deportivo-pringles-san-luis-ground",
+    "currency": "ars-mn",
+    "balance": 813000,
+    "wageBill": 3050000,
+    "socios": 2000,
+    "manager": "ricardo-llauro-1927",
+    "president": "alfredo-libonatti-1901",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "lafinur-san-luis",
+    "players": [
+      "enry-scoppa-1942",
+      "enrique-ferrer-1946",
+      "hector-minitti-1945",
+      "carlos-geronimo-1943",
+      "lorenzo-medina-1939",
+      "francisco-alvarez-1944",
+      "roberto-albrecht-1947",
+      "pedro-chaldu-1942",
+      "osvaldo-algosino-1947",
+      "alberto-ferreyra-1940",
+      "sergio-bargas-1942",
+      "cesar-cubillas-1945",
+      "juan-mori-1942",
+      "andres-nemina-1945",
+      "melchor-barbieri-1946",
+      "nestor-laginestra-1942",
+      "abel-chaldu-1940",
+      "hector-salomone-1947",
+      "rodolfo-zeballos-1947",
+      "hugo-rojas-1939"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 767000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "enry-scoppa-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "enrique-ferrer-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hector-minitti-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-geronimo-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "lorenzo-medina-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "francisco-alvarez-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-albrecht-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "pedro-chaldu-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "osvaldo-algosino-1947": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alberto-ferreyra-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "sergio-bargas-1942": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "cesar-cubillas-1945": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "juan-mori-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andres-nemina-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "melchor-barbieri-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "nestor-laginestra-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "abel-chaldu-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hector-salomone-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "rodolfo-zeballos-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugo-rojas-1939": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "enry-scoppa-1942": {
+        "R": 0.028,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "enrique-ferrer-1946": {
+        "R": 0.118,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-minitti-1945": {
+        "R": 0.173,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-geronimo-1943": {
+        "R": 0.111,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "lorenzo-medina-1939": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "francisco-alvarez-1944": {
+        "R": 0.136,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-albrecht-1947": {
+        "R": 0.078,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-chaldu-1942": {
+        "R": 0.062,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "osvaldo-algosino-1947": {
+        "R": 0.014,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-ferreyra-1940": {
+        "R": 0.073,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "sergio-bargas-1942": {
+        "R": 0.073,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "cesar-cubillas-1945": {
+        "R": 0.009,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-mori-1942": {
+        "R": 0.015,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "andres-nemina-1945": {
+        "R": 0.099,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "melchor-barbieri-1946": {
+        "R": 0.169,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "nestor-laginestra-1942": {
+        "R": 0.08,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "abel-chaldu-1940": {
+        "R": 0.125,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-salomone-1947": {
+        "R": 0.002,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-zeballos-1947": {
+        "R": 0.05,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hugo-rojas-1939": {
+        "R": 0.045,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "lafinur-san-luis-ground",
+    "currency": "ars-mn",
+    "balance": 767000,
+    "wageBill": 2876000,
+    "socios": 1900,
+    "manager": "vicente-bagnulo-1918",
+    "president": "octavio-peucelle-1901",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "americo-tesorieri-la-rioja",
+    "players": [
+      "oscar-kaufmann-1945",
+      "benicio-ayunta-1942",
+      "osvaldo-yazalde-1945",
+      "jorge-caceres-1947",
+      "alberto-jauregui-1941",
+      "jacinto-gimenez-1939",
+      "carlos-sotero-1942",
+      "oscar-leonardi-1942",
+      "jorge-trejo-1944",
+      "hector-hugo-hurt-1946",
+      "rodolfo-brookes-1947",
+      "carlos-alberto-de-gioia-1942",
+      "angel-vassallo-1941",
+      "narciso-nieva-1944",
+      "jorge-echecopar-1940",
+      "raul-trejo-1940",
+      "raul-chiti-1942",
+      "angel-escobar-1942",
+      "justo-casal-1947",
+      "roberto-santoro-1940"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 818000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "oscar-kaufmann-1945": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "benicio-ayunta-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "osvaldo-yazalde-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-caceres-1947": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alberto-jauregui-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jacinto-gimenez-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-sotero-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "oscar-leonardi-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-trejo-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "hector-hugo-hurt-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rodolfo-brookes-1947": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "carlos-alberto-de-gioia-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "angel-vassallo-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "narciso-nieva-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-echecopar-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "raul-trejo-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "raul-chiti-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "angel-escobar-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "justo-casal-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-santoro-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "oscar-kaufmann-1945": {
+        "R": 0.012,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "benicio-ayunta-1942": {
+        "R": 0.098,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "osvaldo-yazalde-1945": {
+        "R": 0.06,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-caceres-1947": {
+        "R": 0.056,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-jauregui-1941": {
+        "R": 0.092,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jacinto-gimenez-1939": {
+        "R": 0.095,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-sotero-1942": {
+        "R": 0.143,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-leonardi-1942": {
+        "R": 0.17,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-trejo-1944": {
+        "R": 0.149,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-hugo-hurt-1946": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-brookes-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-alberto-de-gioia-1942": {
+        "R": 0.143,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-vassallo-1941": {
+        "R": 0.149,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "narciso-nieva-1944": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-echecopar-1940": {
+        "R": 0.121,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-trejo-1940": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-chiti-1942": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-escobar-1942": {
+        "R": 0.046,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "justo-casal-1947": {
+        "R": 0.029,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-santoro-1940": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "americo-tesorieri-la-rioja-ground",
+    "currency": "ars-mn",
+    "balance": 818000,
+    "wageBill": 3066000,
+    "socios": 2000,
+    "manager": "juan-grillo-1920",
+    "president": "alfredo-albarracin-1906",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "union-la-rioja",
+    "players": [
+      "jorge-minniti-1942",
+      "atilio-vazquez-1939",
+      "agustin-sosa-1947",
+      "antonio-brindisi-1941",
+      "luis-vieitez-1940",
+      "hector-conde-mendez-1941",
+      "antonio-oficialdegui-1940",
+      "mario-atela-1943",
+      "angel-nunez-1943",
+      "juan-pascuttini-1943",
+      "atilio-santiago-mansueto-1939",
+      "jorge-narvaez-1943",
+      "jose-moraes-1947",
+      "norberto-vieitez-1939",
+      "melchor-molina-1943",
+      "oscar-aranda-1939",
+      "orlando-russo-1947",
+      "rodolfo-benitez-1941",
+      "carlos-marzolini-1944",
+      "jorge-gatti-1942"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 764000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "jorge-minniti-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "atilio-vazquez-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "agustin-sosa-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-brindisi-1941": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "luis-vieitez-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hector-conde-mendez-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-oficialdegui-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "mario-atela-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "angel-nunez-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-pascuttini-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "atilio-santiago-mansueto-1939": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "jorge-narvaez-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jose-moraes-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "norberto-vieitez-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "melchor-molina-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "oscar-aranda-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "orlando-russo-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rodolfo-benitez-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "carlos-marzolini-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-gatti-1942": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jorge-minniti-1942": {
+        "R": 0.153,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "atilio-vazquez-1939": {
+        "R": 0.146,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "agustin-sosa-1947": {
+        "R": 0.094,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-brindisi-1941": {
+        "R": 0.011,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-vieitez-1940": {
+        "R": 0.116,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-conde-mendez-1941": {
+        "R": 0.16,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-oficialdegui-1940": {
+        "R": 0.161,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-atela-1943": {
+        "R": 0.133,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-nunez-1943": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-pascuttini-1943": {
+        "R": 0.062,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "atilio-santiago-mansueto-1939": {
+        "R": 0.021,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-narvaez-1943": {
+        "R": 0.147,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-moraes-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-vieitez-1939": {
+        "R": 0.065,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "melchor-molina-1943": {
+        "R": 0.145,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-aranda-1939": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "orlando-russo-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rodolfo-benitez-1941": {
+        "R": 0.133,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-marzolini-1944": {
+        "R": 0.148,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-gatti-1942": {
+        "R": 0.02,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "union-la-rioja-ground",
+    "currency": "ars-mn",
+    "balance": 764000,
+    "wageBill": 2866000,
+    "socios": 1900,
+    "manager": "ricardo-martino-1929",
+    "president": "herminio-marotta-1913",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "rioja-juniors-la-rioja",
+    "players": [
+      "horacio-bulgheroni-1946",
+      "norberto-ramon-veron-1942",
+      "roberto-sanchez-1944",
+      "ricardo-orellana-1942",
+      "juan-lauge-1941",
+      "jorge-rios-1944",
+      "alberto-roca-1945",
+      "roberto-chabay-1943",
+      "alfredo-castro-1940",
+      "silvio-douksas-1947",
+      "jose-carapela-1947",
+      "ruben-astrada-1939",
+      "pedro-silgueiro-1943",
+      "jorge-nemina-1944",
+      "antonio-trejo-1946",
+      "jose-stanich-1940",
+      "luis-bernao-1944",
+      "andres-sconfianza-1944",
+      "angel-cordero-1941",
+      "roberto-vitale-1946"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 782000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "horacio-bulgheroni-1946": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "norberto-ramon-veron-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-sanchez-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ricardo-orellana-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "juan-lauge-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jorge-rios-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alberto-roca-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "roberto-chabay-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alfredo-castro-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "silvio-douksas-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-carapela-1947": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "ruben-astrada-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "pedro-silgueiro-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-nemina-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "antonio-trejo-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jose-stanich-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "luis-bernao-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andres-sconfianza-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "angel-cordero-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-vitale-1946": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "horacio-bulgheroni-1946": {
+        "R": 0.082,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-ramon-veron-1942": {
+        "R": 0.021,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-sanchez-1944": {
+        "R": 0.145,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ricardo-orellana-1942": {
+        "R": 0.017,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-lauge-1941": {
+        "R": 0.072,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-rios-1944": {
+        "R": 0.032,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-roca-1945": {
+        "R": 0.086,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-chabay-1943": {
+        "R": 0.113,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-castro-1940": {
+        "R": 0.072,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "silvio-douksas-1947": {
+        "R": 0.047,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-carapela-1947": {
+        "R": 0.147,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-astrada-1939": {
+        "R": 0.167,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-silgueiro-1943": {
+        "R": 0.17,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-nemina-1944": {
+        "R": 0.103,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-trejo-1946": {
+        "R": 0.028,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-stanich-1940": {
+        "R": 0.005,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-bernao-1944": {
+        "R": 0.062,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "andres-sconfianza-1944": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-cordero-1941": {
+        "R": 0.174,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-vitale-1946": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "rioja-juniors-la-rioja-ground",
+    "currency": "ars-mn",
+    "balance": 782000,
+    "wageBill": 2934000,
+    "socios": 2000,
+    "manager": "angel-walter-1929",
+    "president": "ricardo-di-stefano-1920",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "san-lorenzo-de-varga-la-rioja",
+    "players": [
+      "hilario-coch-1941",
+      "roberto-rosl-1941",
+      "vicente-magdalena-1942",
+      "roque-fernandez-1946",
+      "jose-ochoaizpur-1946",
+      "oscar-alas-1947",
+      "oscar-cabrol-1947",
+      "aurelio-grassini-1940",
+      "carlos-mas-1947",
+      "juan-mas-1946",
+      "pedro-lopez-1943",
+      "edgardo-perez-1939",
+      "antonio-davino-1943",
+      "aldo-larrubia-1944",
+      "mario-sconfianza-1942",
+      "alberto-ovide-1942",
+      "luis-marzolini-1945",
+      "juan-artime-1941",
+      "rene-martinez-1942",
+      "juan-ricci-1946"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 804000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "hilario-coch-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roberto-rosl-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "vicente-magdalena-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roque-fernandez-1946": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jose-ochoaizpur-1946": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "oscar-alas-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oscar-cabrol-1947": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "aurelio-grassini-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "carlos-mas-1947": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-mas-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "pedro-lopez-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "edgardo-perez-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "antonio-davino-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "aldo-larrubia-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mario-sconfianza-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alberto-ovide-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "luis-marzolini-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-artime-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "rene-martinez-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-ricci-1946": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "hilario-coch-1941": {
+        "R": 0.128,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-rosl-1941": {
+        "R": 0.17,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "vicente-magdalena-1942": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roque-fernandez-1946": {
+        "R": 0.172,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-ochoaizpur-1946": {
+        "R": 0.165,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-alas-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-cabrol-1947": {
+        "R": 0.158,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "aurelio-grassini-1940": {
+        "R": 0.076,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-mas-1947": {
+        "R": 0.131,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-mas-1946": {
+        "R": 0.048,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-lopez-1943": {
+        "R": 0.134,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "edgardo-perez-1939": {
+        "R": 0.046,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "antonio-davino-1943": {
+        "R": 0.006,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "aldo-larrubia-1944": {
+        "R": 0.151,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-sconfianza-1942": {
+        "R": 0.035,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-ovide-1942": {
+        "R": 0.005,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-marzolini-1945": {
+        "R": 0.171,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-artime-1941": {
+        "R": 0.054,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "rene-martinez-1942": {
+        "R": 0.038,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "juan-ricci-1946": {
+        "R": 0.142,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "san-lorenzo-de-varga-la-rioja-ground",
+    "currency": "ars-mn",
+    "balance": 804000,
+    "wageBill": 3016000,
+    "socios": 2000,
+    "manager": "santiago-orsi-1920",
+    "president": "juan-collado-1925",
+    "wageBillFit": "means"
+  },
+  {
+    "club": "atletico-riojano-la-rioja",
+    "players": [
+      "marcos-marcos-1941",
+      "roberto-coch-1941",
+      "pedro-nieva-1943",
+      "luis-alcaraz-1945",
+      "roberto-inigo-1939",
+      "hector-bianchi-1943",
+      "carlos-bruno-1939",
+      "carlos-marzolini-1942",
+      "jose-malbernat-1947",
+      "alfredo-gennoni-1943",
+      "aldo-gomez-1942",
+      "alberto-wolff-1943",
+      "adalberto-savoy-1947",
+      "luis-cuna-1947",
+      "vicente-solorzano-1945",
+      "angel-pianetti-1947",
+      "andres-silva-1947",
+      "carlos-luna-1940",
+      "david-caceres-1939",
+      "eduardo-videla-1945"
+    ],
+    "notes": "ARG67-08: Calendar-year season 1967; no sourced 1967 squad staged. ARG65-04: balance 734000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "marcos-marcos-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roberto-coch-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "pedro-nieva-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "luis-alcaraz-1945": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "roberto-inigo-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hector-bianchi-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-bruno-1939": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "carlos-marzolini-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jose-malbernat-1947": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alfredo-gennoni-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "aldo-gomez-1942": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "alberto-wolff-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "adalberto-savoy-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-cuna-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "vicente-solorzano-1945": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "angel-pianetti-1947": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "andres-silva-1947": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-luna-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "david-caceres-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eduardo-videla-1945": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "marcos-marcos-1941": {
+        "R": 0.113,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-coch-1941": {
+        "R": 0.032,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-nieva-1943": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-alcaraz-1945": {
+        "R": 0.113,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-inigo-1939": {
+        "R": 0.062,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hector-bianchi-1943": {
+        "R": 0.036,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-bruno-1939": {
+        "R": 0.128,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-marzolini-1942": {
+        "R": 0.133,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-malbernat-1947": {
+        "R": 0.063,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-gennoni-1943": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "aldo-gomez-1942": {
+        "R": 0.085,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-wolff-1943": {
+        "R": 0.059,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "adalberto-savoy-1947": {
+        "R": 0.171,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-cuna-1947": {
+        "R": 0.0,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "vicente-solorzano-1945": {
+        "R": 0.021,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "angel-pianetti-1947": {
+        "R": 0.082,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "andres-silva-1947": {
+        "R": 0.057,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-luna-1940": {
+        "R": 0.008,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "david-caceres-1939": {
+        "R": 0.045,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "eduardo-videla-1945": {
+        "R": 0.072,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "atletico-riojano-la-rioja-ground",
+    "currency": "ars-mn",
+    "balance": 734000,
+    "wageBill": 2751000,
+    "socios": 1800,
+    "manager": "nicolas-rodriguez-1910",
+    "president": "enrique-onzari-1903",
     "wageBillFit": "means"
   },
   {
@@ -32345,224 +34525,6 @@
     "ground": "colon-juniors-san-juan-ground"
   },
   {
-    "club": "juventud-unida-san-luis",
-    "players": [
-      "nestor-nunez-1939",
-      "manuel-aimonetti-1941",
-      "walter-hernan-cueto-1940",
-      "nelson-franco-1948",
-      "roque-antonio-flores-1942",
-      "norberto-almada-1940",
-      "juan-gennoni-1940",
-      "domingo-ramon-paz-1946",
-      "luis-etchegaray-1939",
-      "roberto-funes-1940",
-      "ignacio-luna-1945",
-      "jorge-ferrari-1944",
-      "francisco-javier-figueroa-1945",
-      "hector-cavoli-1942",
-      "pedro-chaldu-1943",
-      "luis-chaldu-1945",
-      "nestor-fabian-sarrachini-donati-1940",
-      "bartolome-silva-1941",
-      "norberto-cortes-1944",
-      "angel-calvo-1943"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "nestor-nunez-1939": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "manuel-aimonetti-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "walter-hernan-cueto-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "nelson-franco-1948": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "roque-antonio-flores-1942": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "norberto-almada-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-gennoni-1940": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "domingo-ramon-paz-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "luis-etchegaray-1939": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "roberto-funes-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ignacio-luna-1945": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "jorge-ferrari-1944": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "francisco-javier-figueroa-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "hector-cavoli-1942": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pedro-chaldu-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "luis-chaldu-1945": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "nestor-fabian-sarrachini-donati-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "bartolome-silva-1941": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "norberto-cortes-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "angel-calvo-1943": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "nestor-nunez-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "manuel-aimonetti-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "walter-hernan-cueto-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "nelson-franco-1948": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roque-antonio-flores-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "norberto-almada-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-gennoni-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "domingo-ramon-paz-1946": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-etchegaray-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-funes-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ignacio-luna-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jorge-ferrari-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "francisco-javier-figueroa-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "hector-cavoli-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "pedro-chaldu-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-chaldu-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "nestor-fabian-sarrachini-donati-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "bartolome-silva-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "norberto-cortes-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "angel-calvo-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 2645000,
-    "wageBill": 9521000,
-    "socios": 8500,
-    "manager": "manuel-kolbowski-1908",
-    "president": "lorenzo-cancino-1906",
-    "wageBillFit": "means",
-    "ground": "juventud-unida-san-luis-ground"
-  },
-  {
     "club": "atletico-palmira-mendoza",
     "players": [
       "honorio-bernao-1944",
@@ -33869,442 +35831,6 @@
     "president": "raimundo-iribarren-1908",
     "wageBillFit": "means",
     "ground": "atletico-de-la-juventud-alianza-san-juan-ground"
-  },
-  {
-    "club": "estudiantes-san-luis",
-    "players": [
-      "bruna-estudiantes-san-luis-1967",
-      "f-bruno-estudiantes-san-luis-1967",
-      "calderon-estudiantes-san-luis-1967",
-      "cortez-estudiantes-san-luis-1967",
-      "j-fernandez-estudiantes-san-luis-1967",
-      "gardel-estudiantes-san-luis-1967",
-      "r-jardel-estudiantes-san-luis-1967",
-      "r-lucero-estudiantes-san-luis-1967",
-      "c-lumbia-estudiantes-san-luis-1967",
-      "manavella-estudiantes-san-luis-1967",
-      "j-mormina-estudiantes-san-luis-1967",
-      "munoz-estudiantes-san-luis-1967",
-      "pereira-estudiantes-san-luis-1967",
-      "m-pereyra-estudiantes-san-luis-1967",
-      "picco-estudiantes-san-luis-1967",
-      "a-pinto-estudiantes-san-luis-1967",
-      "pintos-estudiantes-san-luis-1967",
-      "a-quevedo-estudiantes-san-luis-1967",
-      "r-sosa-estudiantes-san-luis-1967",
-      "m-suarez-estudiantes-san-luis-1967"
-    ],
-    "notes": "ARG67-INT-B: 20 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game. ARG67-INT-B: 20 men printed in the 1967 line-ups (AFA print and/or RSSSF Torneo Amistad and Mendoza playoff line-ups, ARG67-INT); any other slot is a generated man (D65), marked generated in the game. ARG65-04: balance 878000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "bruna-estudiantes-san-luis-1967": {
-        "position": "forward",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "f-bruno-estudiantes-san-luis-1967": {
-        "position": "forward",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "calderon-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "cortez-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "j-fernandez-estudiantes-san-luis-1967": {
-        "position": "defender",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "gardel-estudiantes-san-luis-1967": {
-        "position": "defender",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "r-jardel-estudiantes-san-luis-1967": {
-        "position": "defender",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "r-lucero-estudiantes-san-luis-1967": {
-        "position": "forward",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "c-lumbia-estudiantes-san-luis-1967": {
-        "position": "forward",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "munoz-estudiantes-san-luis-1967": {
-        "position": "forward",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "pereira-estudiantes-san-luis-1967": {
-        "position": "goalkeeper",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "m-pereyra-estudiantes-san-luis-1967": {
-        "position": "goalkeeper",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "picco-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "a-pinto-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "pintos-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "a-quevedo-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "r-sosa-estudiantes-san-luis-1967": {
-        "position": "forward",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "m-suarez-estudiantes-san-luis-1967": {
-        "position": "midfielder",
-        "source": "https://rsssf.org/tablesa/amistad67.html"
-      },
-      "manavella-estudiantes-san-luis-1967": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "j-mormina-estudiantes-san-luis-1967": {
-        "position": "half-back",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "bruna-estudiantes-san-luis-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "f-bruno-estudiantes-san-luis-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "calderon-estudiantes-san-luis-1967": {
-        "R": 0.12,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "cortez-estudiantes-san-luis-1967": {
-        "R": 0.08,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "j-fernandez-estudiantes-san-luis-1967": {
-        "R": 0.052,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gardel-estudiantes-san-luis-1967": {
-        "R": 0.115,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "r-jardel-estudiantes-san-luis-1967": {
-        "R": 0.131,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "r-lucero-estudiantes-san-luis-1967": {
-        "R": 0.012,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "c-lumbia-estudiantes-san-luis-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "manavella-estudiantes-san-luis-1967": {
-        "R": 0.151,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "j-mormina-estudiantes-san-luis-1967": {
-        "R": 0.155,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "munoz-estudiantes-san-luis-1967": {
-        "R": 0.168,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pereira-estudiantes-san-luis-1967": {
-        "R": 0.141,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "m-pereyra-estudiantes-san-luis-1967": {
-        "R": 0.001,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "picco-estudiantes-san-luis-1967": {
-        "R": 0.074,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "a-pinto-estudiantes-san-luis-1967": {
-        "R": 0.029,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pintos-estudiantes-san-luis-1967": {
-        "R": 0.071,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "a-quevedo-estudiantes-san-luis-1967": {
-        "R": 0.0,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "r-sosa-estudiantes-san-luis-1967": {
-        "R": 0.162,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "m-suarez-estudiantes-san-luis-1967": {
-        "R": 0.14,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 878000,
-    "wageBill": 3291000,
-    "socios": 2200,
-    "manager": "herminio-sbarra-1912",
-    "president": "hector-balay-1920",
-    "wageBillFit": "means",
-    "ground": "estudiantes-san-luis-ground"
-  },
-  {
-    "club": "americo-tesorieri-la-rioja",
-    "players": [
-      "cayetano-roma-1942",
-      "miguel-vallaud-1945",
-      "juan-wehbe-1940",
-      "luis-romero-1941",
-      "ruben-giribet-1940",
-      "fabian-calics-1939",
-      "jorge-novak-1946",
-      "clemente-zywica-1946",
-      "joao-nielsen-1942",
-      "agustin-franco-1944",
-      "juan-ayunta-1943",
-      "hugo-paz-1943",
-      "luis-soria-1942",
-      "miguel-fernandez-1941",
-      "marcos-martinez-1945",
-      "antonio-raffo-1944",
-      "jose-villagra-1942",
-      "juan-fernandez-1946",
-      "ruben-ramirez-1943",
-      "jose-sauco-1943"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 818000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "cayetano-roma-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "miguel-vallaud-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "juan-wehbe-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "luis-romero-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "ruben-giribet-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "fabian-calics-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jorge-novak-1946": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "clemente-zywica-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "joao-nielsen-1942": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "agustin-franco-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-ayunta-1943": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "hugo-paz-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "luis-soria-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "miguel-fernandez-1941": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "marcos-martinez-1945": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "antonio-raffo-1944": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "jose-villagra-1942": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-fernandez-1946": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ruben-ramirez-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jose-sauco-1943": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "cayetano-roma-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-vallaud-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-wehbe-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-romero-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ruben-giribet-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "fabian-calics-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jorge-novak-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "clemente-zywica-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "joao-nielsen-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "agustin-franco-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-ayunta-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "hugo-paz-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-soria-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-fernandez-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "marcos-martinez-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "antonio-raffo-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jose-villagra-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-fernandez-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ruben-ramirez-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jose-sauco-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 818000,
-    "wageBill": 3066000,
-    "socios": 2000,
-    "manager": "juan-grillo-1920",
-    "president": "alfredo-albarracin-1906",
-    "wageBillFit": "means",
-    "ground": "americo-tesorieri-la-rioja-ground"
   },
   {
     "club": "huracan-corrientes",
@@ -36051,442 +37577,6 @@
     "ground": "sportivo-urquiza-parana-ground"
   },
   {
-    "club": "union-la-rioja",
-    "players": [
-      "julio-caruso-1941",
-      "francisco-marin-1946",
-      "fermin-crocci-1940",
-      "miguel-bazan-1940",
-      "primo-garro-1944",
-      "oscar-castiglia-1945",
-      "oscar-gimenez-1949",
-      "jorge-castillo-1941",
-      "luis-ferreyra-1935",
-      "fermin-rojas-1935",
-      "raul-hipolito-1948",
-      "nicolas-ayala-1947",
-      "pedro-pablo-ayala-1939",
-      "alberto-pianetti-1943",
-      "antonio-rafael-basile-1941",
-      "oreste-quiroga-1937",
-      "horacio-luis-rios-1941",
-      "antonio-cueto-1940",
-      "enry-paez-1945",
-      "silvio-stanich-1942"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 764000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "julio-caruso-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "francisco-marin-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "fermin-crocci-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "miguel-bazan-1940": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "primo-garro-1944": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "oscar-castiglia-1945": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "oscar-gimenez-1949": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "jorge-castillo-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "luis-ferreyra-1935": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "fermin-rojas-1935": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "raul-hipolito-1948": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "nicolas-ayala-1947": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "pedro-pablo-ayala-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alberto-pianetti-1943": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "antonio-rafael-basile-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "oreste-quiroga-1937": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "horacio-luis-rios-1941": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "antonio-cueto-1940": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "enry-paez-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "silvio-stanich-1942": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "julio-caruso-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "francisco-marin-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "fermin-crocci-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-bazan-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "primo-garro-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "oscar-castiglia-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "oscar-gimenez-1949": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jorge-castillo-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-ferreyra-1935": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "fermin-rojas-1935": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "raul-hipolito-1948": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "nicolas-ayala-1947": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "pedro-pablo-ayala-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alberto-pianetti-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "antonio-rafael-basile-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "oreste-quiroga-1937": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "horacio-luis-rios-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "antonio-cueto-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "enry-paez-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "silvio-stanich-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 764000,
-    "wageBill": 2866000,
-    "socios": 1900,
-    "manager": "ricardo-martino-1929",
-    "president": "herminio-marotta-1913",
-    "wageBillFit": "means",
-    "ground": "union-la-rioja-ground"
-  },
-  {
-    "club": "lafinur-san-luis",
-    "players": [
-      "luis-recio-1943",
-      "rodolfo-avalos-1945",
-      "osvaldo-bilardo-digiano-1939",
-      "oscar-tapia-1943",
-      "alberto-ebel-1940",
-      "miguel-menotti-1942",
-      "juan-suarez-1939",
-      "walter-gimenez-1947",
-      "julio-rojas-1935",
-      "luis-biagetti-1939",
-      "ricardo-kovacevich-1940",
-      "carlos-busti-1941",
-      "roberto-marinelli-1942",
-      "ramiro-lendoiro-1942",
-      "mario-sanchez-1943",
-      "miguel-recupero-1945",
-      "santos-chazarreta-1935",
-      "eduardo-laraignee-1940",
-      "miguel-jara-1944",
-      "miguel-lucangioli-1941"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 767000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "luis-recio-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "rodolfo-avalos-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "osvaldo-bilardo-digiano-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "oscar-tapia-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "alberto-ebel-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "miguel-menotti-1942": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-suarez-1939": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "walter-gimenez-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "julio-rojas-1935": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "luis-biagetti-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ricardo-kovacevich-1940": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "carlos-busti-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "roberto-marinelli-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ramiro-lendoiro-1942": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "mario-sanchez-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "miguel-recupero-1945": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "santos-chazarreta-1935": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "eduardo-laraignee-1940": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "miguel-jara-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "miguel-lucangioli-1941": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "luis-recio-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "rodolfo-avalos-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "osvaldo-bilardo-digiano-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "oscar-tapia-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alberto-ebel-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-menotti-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-suarez-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "walter-gimenez-1947": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "julio-rojas-1935": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-biagetti-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ricardo-kovacevich-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "carlos-busti-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-marinelli-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ramiro-lendoiro-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "mario-sanchez-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-recupero-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "santos-chazarreta-1935": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "eduardo-laraignee-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-jara-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-lucangioli-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 767000,
-    "wageBill": 2876000,
-    "socios": 1900,
-    "manager": "vicente-bagnulo-1918",
-    "president": "octavio-peucelle-1901",
-    "wageBillFit": "means",
-    "ground": "lafinur-san-luis-ground"
-  },
-  {
     "club": "tiro-y-gimnasia-centenario",
     "players": [
       "julio-sartirana-1942",
@@ -37793,224 +38883,6 @@
     "president": "oscar-belloni-1914",
     "wageBillFit": "means",
     "ground": "club-atletico-patronato-ground"
-  },
-  {
-    "club": "rioja-juniors-la-rioja",
-    "players": [
-      "raul-bouzas-1942",
-      "roberto-gironacci-1944",
-      "raul-mori-1944",
-      "roberto-davoine-1938",
-      "ricardo-savoy-1946",
-      "jose-colombo-1947",
-      "eladio-cardoso-1945",
-      "ernesto-rodriguez-1947",
-      "miguel-angel-perez-1947",
-      "hector-solari-1944",
-      "luis-alberto-cabrera-1945",
-      "marcelo-mori-1944",
-      "juan-carlos-cortes-1943",
-      "miguel-mariani-1936",
-      "roberto-ovejero-maya-1942",
-      "ruben-bertolotti-1948",
-      "jose-contreras-1946",
-      "roberto-de-la-mata-1942",
-      "anibal-perfumo-1942",
-      "jorge-acosta-1944"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 782000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "raul-bouzas-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "roberto-gironacci-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "raul-mori-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roberto-davoine-1938": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "ricardo-savoy-1946": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "jose-colombo-1947": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "eladio-cardoso-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ernesto-rodriguez-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "miguel-angel-perez-1947": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "hector-solari-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "luis-alberto-cabrera-1945": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "marcelo-mori-1944": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "juan-carlos-cortes-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "miguel-mariani-1936": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roberto-ovejero-maya-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "ruben-bertolotti-1948": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "jose-contreras-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roberto-de-la-mata-1942": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "anibal-perfumo-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jorge-acosta-1944": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "raul-bouzas-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-gironacci-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "raul-mori-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-davoine-1938": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ricardo-savoy-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jose-colombo-1947": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "eladio-cardoso-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ernesto-rodriguez-1947": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-angel-perez-1947": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "hector-solari-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-alberto-cabrera-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "marcelo-mori-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-carlos-cortes-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-mariani-1936": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-ovejero-maya-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ruben-bertolotti-1948": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jose-contreras-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-de-la-mata-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "anibal-perfumo-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "jorge-acosta-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 782000,
-    "wageBill": 2934000,
-    "socios": 2000,
-    "manager": "angel-walter-1929",
-    "president": "ricardo-di-stefano-1920",
-    "wageBillFit": "means",
-    "ground": "rioja-juniors-la-rioja-ground"
   },
   {
     "club": "pacifico-neuquen",
@@ -39537,224 +40409,6 @@
     "president": "hector-garabal-1913",
     "wageBillFit": "means",
     "ground": "petroleros-de-huincul-neuquen-ground"
-  },
-  {
-    "club": "defensores-del-oeste-san-luis",
-    "players": [
-      "luis-aguirre-1945",
-      "ubaldo-casas-1939",
-      "juan-cardozo-1937",
-      "alcides-lucero-1939",
-      "raul-rodriguez-1939",
-      "hector-hugo-ulrich-1945",
-      "olindo-larrea-1944",
-      "alejo-cabrera-1940",
-      "alberto-peralta-1939",
-      "miguel-garro-1944",
-      "sebastian-aguirre-1947",
-      "honorio-galeano-1941",
-      "pedro-nunez-1941",
-      "enrique-ferreira-1947",
-      "alberto-conigliaro-1946",
-      "raul-cejas-1945",
-      "edgardo-videla-1942",
-      "felix-cheves-1944",
-      "honorio-ferro-1947",
-      "roque-antonio-valentino-1943"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 780000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "luis-aguirre-1945": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "ubaldo-casas-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "juan-cardozo-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alcides-lucero-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "raul-rodriguez-1939": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "hector-hugo-ulrich-1945": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "olindo-larrea-1944": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "alejo-cabrera-1940": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alberto-peralta-1939": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "miguel-garro-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "sebastian-aguirre-1947": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "honorio-galeano-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "pedro-nunez-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "enrique-ferreira-1947": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alberto-conigliaro-1946": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "raul-cejas-1945": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "edgardo-videla-1942": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "felix-cheves-1944": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "honorio-ferro-1947": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "roque-antonio-valentino-1943": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "luis-aguirre-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ubaldo-casas-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-cardozo-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alcides-lucero-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "raul-rodriguez-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "hector-hugo-ulrich-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "olindo-larrea-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alejo-cabrera-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alberto-peralta-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-garro-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "sebastian-aguirre-1947": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "honorio-galeano-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "pedro-nunez-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "enrique-ferreira-1947": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alberto-conigliaro-1946": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "raul-cejas-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "edgardo-videla-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "felix-cheves-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "honorio-ferro-1947": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roque-antonio-valentino-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 780000,
-    "wageBill": 2926000,
-    "socios": 2000,
-    "manager": "jose-montanes-1910",
-    "president": "arcadio-fazio-1919",
-    "wageBillFit": "means",
-    "ground": "defensores-del-oeste-san-luis-ground"
   },
   {
     "club": "cipolletti",
