@@ -279,6 +279,7 @@ class TrainingTests extends BaseTest {
         assertEquals(Training.Booking.NO_TIE, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate(), trainingRules()));
         Match tie = cupTie(game, preston, everton, today.plusDays(8), 9_000_001L);
         preston.setClubBalance(BigDecimal.valueOf(100));
+        TrainingMethods.clear(preston); // SHEET-METHODS: the trainer's methods cost too; only the week away counts here
         for (Player p : preston.getPlayers()) {
             p.setCondition(50.0);
         }
