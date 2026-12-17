@@ -92,9 +92,9 @@ class TournamentDrawTests extends BaseTest {
             }
         }
         // NAT-11c: the printed zones: 8 European winners (+ England), 3 South American, one each from the others
-        assertEquals(7, winners.stream().filter(w -> q.tables().keySet().stream()
+        assertEquals(8, winners.stream().filter(w -> q.tables().keySet().stream()
                 .anyMatch(k -> k.startsWith("uefa-") && q.tables().get(k).get(0).country().equals(w))).count());
-        assertTrue(in.containsAll(List.of("mexico", "england", "bulgaria", "el-salvador", "morocco", "israel")),
+        assertTrue(in.containsAll(List.of("mexico", "england", "el-salvador", "morocco", "israel")),
                 "hosts, holders and the sides alone in their printed group or zone");
         assertTrue(q.tables().keySet().stream().filter(k -> k.startsWith("conmebol-")).count() == 3,
                 "three played South American groups (NAT-FMT-COPA: Paraguay, Colombia and Venezuela are modelled, "

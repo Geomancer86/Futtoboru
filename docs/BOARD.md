@@ -173,11 +173,9 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAC67-34 | (16 Dec: Belgrano 10,000, Talleres 13,000, Gimnasia (Mendoza) 11,000 and Atlético Tucumán 5,000 now carry their printed figure; 84 left, Instituto and San Martín (San Juan) first: only undated figures are printed) 87 of 173 Argentine 1965 grounds are generated 3,000-capacity placeholders: sourced capacities for interior grounds (Jujuy, Mendoza, Tucumán, Córdoba...) | research B3 |
 | ARG68-04r | no Liga Jujeña (or other missing provincial leagues) in data: Jujuy idle Jan-May | research B3 |
 | NAT66C-08 | (16 Dec: no Scotland v Wales on 25 May 1965 in either match list: it was an invented friendly; only the budget is open) Scottish FA budget 1965 v 1966 (16,500 then 10,500) and the 25 May 1965 Scotland v Wales friendly: verify against sources | research B3 |
-| NATARG-19 | (16 Dec: the 1965 calendar, the Dittborn cup, the qualifiers and friendlies are in the data; only the tie-break rule is open) Argentina 1965 national calendar: Copa Carlos Dittborn 1965, 1966 qualifying v Paraguay and Bolivia (dates, venues), 1965 friendlies; and the 1966 World Cup tie-break rule (replay before lots?) | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-75 | short/long printed name pairs in staging outside the AFA line-ups: borussia-monchengladbach 1978-79 (10, surname only v full name, R-199), club-atletico-independiente 1975 (José / José Alberto Pérez, R-193), gremio 1983 (César / Paulo César may be two men): read the match page first, then merge | research B3 |
 | POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
-| NATREV-11 | per-side dated names in sides.json (IFA side: "Ireland" until FIFA 1953 / usage into the 1970s, not the 1921 territory date) | research+data (B3) |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).

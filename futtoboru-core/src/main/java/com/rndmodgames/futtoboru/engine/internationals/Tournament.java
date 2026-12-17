@@ -289,7 +289,7 @@ public final class Tournament {
                     thirds.add(t.get(2));
                 }
             }
-            thirds.sort(thirds(goalDifference(meta)));
+            thirds.sort(thirds(goalRule(meta)));
             return n >= 1 && n <= thirds.size() ? thirds.get(n - 1).country() : null;
         }
 
@@ -465,21 +465,32 @@ public final class Tournament {
     }
 
     /** Best third-placed sides: points, goal average (or difference), goals for, then the country id (a pure order). */
-    private static Comparator<Row> thirds(boolean difference) {
-        return Comparator.comparingInt(Row::points).reversed().thenComparing(goals(difference))
+    private static Comparator<Row> thirds(GoalRule rule) {
+        return Comparator.comparingInt(Row::points).reversed().thenComparing(goals(rule))
                 .thenComparing(Comparator.comparingInt(Row::goalsFor).reversed()).thenComparing(Row::country);
     }
 
-    /** The goal tie-break the rules name: goal difference (then goals scored) from 1974, else goal average. */
-    private static Comparator<Row> goals(boolean difference) {
-        return difference ? Comparator.comparingInt((Row r) -> r.goalsFor() - r.goalsAgainst()).reversed()
-                .thenComparing(Comparator.comparingInt(Row::goalsFor).reversed())
-                : Comparator.comparingDouble(Row::goalAverage).reversed();
+    /** The goal tie-break a competition's {@code tieBreaks} name; what is still level after it goes to lots. */
+    enum GoalRule {
+        AVERAGE, DIFFERENCE, DIFFERENCE_THEN_SCORED
     }
 
-    /** True when the competition's tie-breaks name goal difference (FIFA from 1974). */
-    static boolean goalDifference(NationalData.Competition meta) {
-        return meta != null && meta.tieBreaks() != null && meta.tieBreaks().contains("goal-difference");
+    private static Comparator<Row> goals(GoalRule rule) {
+        Comparator<Row> difference = Comparator.comparingInt((Row r) -> r.goalsFor() - r.goalsAgainst()).reversed();
+        return switch (rule) {
+        case AVERAGE -> Comparator.comparingDouble(Row::goalAverage).reversed();
+        case DIFFERENCE -> difference;
+        case DIFFERENCE_THEN_SCORED -> difference.thenComparing(Comparator.comparingInt(Row::goalsFor).reversed());
+        };
+    }
+
+    /** The rule of the competition's tie-breaks (goal average when they name no goal difference). */
+    static GoalRule goalRule(NationalData.Competition meta) {
+        List<String> breaks = meta == null ? null : meta.tieBreaks();
+        if (breaks == null || !breaks.contains("goal-difference")) {
+            return GoalRule.AVERAGE;
+        }
+        return breaks.contains("goals-scored") ? GoalRule.DIFFERENCE_THEN_SCORED : GoalRule.DIFFERENCE;
     }
 
     /** NAT-FMT: true for a group stage ("group", "group2"): every side meets every other once, a draw is a draw. */
@@ -622,7 +633,7 @@ public final class Tournament {
         Map<String, String> losers = new LinkedHashMap<>();
         // NAT-FMT: the first group stage, then every later group stage (its sides named by slots) and the knock-outs
         // in the data's order of days; a group's table is made once its last match is played
-        boolean gd = goalDifference(meta);
+        GoalRule rule = goalRule(meta);
         Map<String, Map<String, int[]>> acc = new LinkedHashMap<>();
         Map<String, Integer> left = new LinkedHashMap<>();
         for (Fixture f : fixtures) {
@@ -632,8 +643,8 @@ public final class Tournament {
         }
         for (Fixture f : fixtures) {
             if (groupLike(f.stage())) {
-                String home = f.home() != null ? f.home() : slot(f.homeSlot(), tables, winners, losers, fixtures, gd);
-                String away = f.away() != null ? f.away() : slot(f.awaySlot(), tables, winners, losers, fixtures, gd);
+                String home = f.home() != null ? f.home() : slot(f.homeSlot(), tables, winners, losers, fixtures, rule);
+                String away = f.away() != null ? f.away() : slot(f.awaySlot(), tables, winners, losers, fixtures, rule);
                 int[] score = goals(host == null ? home : host, strength, home, away, MEAN_GOALS, seed, f.id());
                 played.add(new Played(f, home, away, score[0], score[1], score[0], score[1], false, false, false,
                         score[0] > score[1] ? home : score[1] > score[0] ? away : null));
@@ -641,12 +652,12 @@ public final class Tournament {
                 tally(a, home, score[0], score[1]);
                 tally(a, away, score[1], score[0]);
                 if (left.merge(f.group(), -1, Integer::sum) == 0) {
-                    tables.put(f.group(), table(a, f.group(), seed, gd));
+                    tables.put(f.group(), table(a, f.group(), seed, rule));
                 }
                 continue;
             }
-            String home = slot(f.homeSlot(), tables, winners, losers, fixtures, gd);
-            String away = slot(f.awaySlot(), tables, winners, losers, fixtures, gd);
+            String home = slot(f.homeSlot(), tables, winners, losers, fixtures, rule);
+            String away = slot(f.awaySlot(), tables, winners, losers, fixtures, rule);
             Played p;
             if (f.firstLeg()) {
                 int[] score = goals(host == null ? home : host, strength, home, away, MEAN_GOALS, seed, f.id());
@@ -805,7 +816,7 @@ public final class Tournament {
         }
         Map<String, List<Row>> tables = new LinkedHashMap<>();
         for (Map.Entry<String, Map<String, int[]>> g : acc.entrySet()) {
-            tables.put(g.getKey(), table(g.getValue(), g.getKey(), seed, goalDifference(meta)));
+            tables.put(g.getKey(), table(g.getValue(), g.getKey(), seed, goalRule(meta)));
         }
         Fixture last = fixtures.get(fixtures.size() - 1);
         if (winner == null && state != null && groupLike(last.stage()) && !"group".equals(last.stage())) {
@@ -927,12 +938,12 @@ public final class Tournament {
         a[5] += ga;
     }
 
-    /** A group's table: points, then goal average, then lots (a seeded draw, deterministic). */
-    private static List<Row> table(Map<String, int[]> acc, String group, long seed, boolean difference) {
+    /** A group's table: points, then the goal rule, then lots (a seeded draw, deterministic). */
+    static List<Row> table(Map<String, int[]> acc, String group, long seed, GoalRule rule) {
         List<Row> rows = new ArrayList<>();
         acc.forEach((c, a) -> rows.add(new Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
         rows.sort(Comparator.comparingInt(Row::points).reversed()
-                .thenComparing(goals(difference))
+                .thenComparing(goals(rule))
                 .thenComparingLong(r -> mix(seed, "lots:" + group + ":" + r.country())));
         return rows;
     }
@@ -942,7 +953,7 @@ public final class Tournament {
      * "W:qf1" winner and "L:sf1" loser of a match.
      */
     private static String slot(String s, Map<String, List<Row>> tables, Map<String, String> winners,
-            Map<String, String> losers, List<Fixture> fixtures, boolean difference) {
+            Map<String, String> losers, List<Fixture> fixtures, GoalRule rule) {
         String[] p = s.split(":");
         switch (p[0]) {
         case "B":
@@ -957,7 +968,7 @@ public final class Tournament {
                     }
                 }
             }
-            thirds.sort(thirds(difference));
+            thirds.sort(thirds(rule));
             return thirds.get(Integer.parseInt(p[1]) - 1).country();
         }
         case "1":
