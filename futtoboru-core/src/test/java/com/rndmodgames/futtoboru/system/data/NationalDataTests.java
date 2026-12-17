@@ -57,7 +57,7 @@ class NationalDataTests {
         GameData data = shipped();
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(26, n.competitions().size());
+        assertEquals(28, n.competitions().size());
         assertEquals(16, n.competition("world-cup-1966").sides());
         assertEquals(4, n.competition("world-cup-1966").groups());
         assertEquals(8, n.competition("european-nations-cup-1968").groups());
