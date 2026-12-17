@@ -500,6 +500,8 @@ public final class Training {
             if (club != game.getCurrentClub()
                     && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
                 TrainingMethods.aiSet(game, club, today.getYear()); // TRN-03a: the trainer's advice within the purse
+            } else if (trainerSets && (today.getDayOfWeek() == DayOfWeek.MONDAY || t.getCurrent() == null)) {
+                TrainingMethods.trainerSet(game, club, today.getYear()); // SHEET-METHODS
             }
             IndividualTraining.tidy(club, today.toLocalDate()); // TR-IND: ended work and men gone drop off
             // SHEET-INDIV (D31): an untouched club's trainer gives men their own work too, as at an AI club: without it the

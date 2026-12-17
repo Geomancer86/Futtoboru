@@ -23690,5 +23690,261 @@
     ],
     "applied": true,
     "notes": "SQGAP-APPLY-B: same man in two 1965-66 squads (dundee, hibernian); Hibernian line-ups on londonhearts.com 1 Jan and 21 Feb 1966 and a scorer on the 1965-66 Hibernian season page; his article's infobox ends Dundee in 1965 and starts Hibernian in 1965 with no month, so he stands at Hibernian all of 1965-66 (no anchor)."
+  },
+  {
+    "keep": "jorge-hugo-fernandez-boca-juniors-1968",
+    "drop": "jorge-fernandez-boca-juniors-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "boca-juniors"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "benito-emilio-valencia-club-atletico-atlanta-1968",
+    "drop": "benito-valencia-club-atletico-atlanta-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "club-atletico-atlanta"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "carlos-eligio-ferreyra-colon-santa-fe-1968",
+    "drop": "carlos-ferreyra-colon-santa-fe-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=26"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "colon-santa-fe"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "roberto-marcelo-salomone-racing-club-avellaneda-1968",
+    "drop": "roberto-salomone-racing-club-avellaneda-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=18"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "racing-club-avellaneda"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "daniel-alberto-willington-velez-sarsfield-1968",
+    "drop": "daniel-willington-velez-sarsfield-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=73"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-casimiro-yazalde-club-atletico-independiente-1968",
+    "drop": "hector-yazalde-club-atletico-independiente-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=70"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "club-atletico-independiente"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alberto-isaias-garro-club-sportivo-independiente-rivadavia-1968",
+    "drop": "alberto-garro-club-sportivo-independiente-rivadavia-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=71"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "club-sportivo-independiente-rivadavia"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "luis-rodolfo-ausilio-club-almagro-1968",
+    "drop": "luis-ausilio-club-almagro-1968",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=85"
+    ],
+    "squads": [
+      {
+        "season": "1968",
+        "club": "club-almagro"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1968 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "edemir-araquem-de-melo-club-atletico-huracan-1969",
+    "drop": "araquem-de-melo-club-atletico-huracan-1969",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=55"
+    ],
+    "squads": [
+      {
+        "season": "1969",
+        "club": "club-atletico-huracan"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1969 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "alexandre-carvalho-kaneko-velez-sarsfield-1970",
+    "drop": "kaneko-velez-sarsfield-1970",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=14"
+    ],
+    "squads": [
+      {
+        "season": "1970",
+        "club": "velez-sarsfield"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1970 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-eduardo-moreno-colon-santa-fe-1970",
+    "drop": "moreno-colon-santa-fe-1970",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=101"
+    ],
+    "squads": [
+      {
+        "season": "1970",
+        "club": "colon-santa-fe"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1970 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "agustin-enrique-irusta-san-lorenzo-de-almagro-1971",
+    "drop": "agustin-irusta-san-lorenzo-de-almagro-1971",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=107"
+    ],
+    "squads": [
+      {
+        "season": "1971",
+        "club": "san-lorenzo-de-almagro"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1971 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-eduardo-angel-ajras-argentinos-juniors-1971",
+    "drop": "ruben-ajras-argentinos-juniors-1971",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=136"
+    ],
+    "squads": [
+      {
+        "season": "1971",
+        "club": "argentinos-juniors"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1971 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "miguel-angel-salvador-pappalardo-newells-old-boys-1971",
+    "drop": "miguel-pappalardo-newells-old-boys-1971",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124"
+    ],
+    "squads": [
+      {
+        "season": "1971",
+        "club": "newells-old-boys"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1971 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "hector-pedro-eugenio-tocalli-club-atletico-belgrano-1971",
+    "drop": "hector-tocalli-club-atletico-belgrano-1971",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=127"
+    ],
+    "squads": [
+      {
+        "season": "1971",
+        "club": "club-atletico-belgrano"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1971 line-ups.",
+    "applied": true
+  },
+  {
+    "keep": "cayetano-alberto-santos-guayama-gimnasia-y-esgrima-de-mendoza-1971",
+    "drop": "cayetano-guayama-gimnasia-y-esgrima-de-mendoza-1971",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=117"
+    ],
+    "squads": [
+      {
+        "season": "1971",
+        "club": "gimnasia-y-esgrima-de-mendoza"
+      }
+    ],
+    "notes": "ARG-PAIRS-68: one man printed under a short and a long name in the club's 1971 line-ups.",
+    "applied": true
   }
 ]
