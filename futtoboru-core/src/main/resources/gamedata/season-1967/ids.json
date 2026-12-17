@@ -3,7 +3,7 @@
     710000,
     719999
   ],
-  "next": 715158,
+  "next": 715159,
   "ids": {
     "continent": {},
     "country": {},
@@ -5177,7 +5177,8 @@
       "liga-del-sur-primera-1967": 712627,
       "liga-saltena-primera-1967": 712628,
       "liga-sanjuanina-primera-1967": 712629,
-      "liga-mendocina-primera-1967": 714928
+      "liga-mendocina-primera-1967": 714928,
+      "liga-jujena-primera-1967": 715158
     },
     "rule": {},
     "wage": {},

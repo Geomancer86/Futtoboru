@@ -168,6 +168,27 @@
     "notes": "ARG67-07 (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid or to the Nacional yet (ARG67-05a). Window 1965 on: the data begins at the 1965 start."
   },
   {
+    "id": "argentina-liga-jujena",
+    "name": "Liga Jujeña pyramid",
+    "body": "liga-jujena-de-futbol",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "confidence": "low",
+    "levels": [
+      {
+        "from": "1965",
+        "level": 1,
+        "divisions": [
+          "liga-jujena-primera"
+        ],
+        "notes": "ARG68-04r: the first division of Liga Jujeña (Jujuy); no lower division is sourced."
+      }
+    ],
+    "notes": "ARG68-04r (D85): a regional pyramid of its own (names only, ARG67-04); no link to the AFA pyramid. Window 1965 on: the data begins at the 1965 start."
+  },
+  {
     "id": "argentina-liga-sanjuanina",
     "name": "Liga Sanjuanina pyramid",
     "body": "liga-sanjuanina-de-futbol",

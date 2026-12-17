@@ -157,6 +157,25 @@
     "notes": "ARG67-07 (D85): the provincial league body of Salta, run as its own pyramid beside the AFA's (COMPETITIONS_V2 section 3). Founding date from the league page (RP-ARG65REG)."
   },
   {
+    "id": "liga-jujena-de-futbol",
+    "name": "Liga Jujeña de Fútbol",
+    "shortName": "Liga Jujeña",
+    "country": "argentina",
+    "kind": "regional",
+    "founded": "1922-12-15T00:00:00",
+    "nameHistory": [
+      {
+        "from": "1922",
+        "name": "Liga Jujeña de Fútbol"
+      }
+    ],
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04r (D85): the provincial league body of Jujuy, run as its own pyramid beside the AFA's. Founding date from the league page's infobox (15 Dec 1922; its text prints 18 Dec)."
+  },
+  {
     "id": "liga-sanjuanina-de-futbol",
     "name": "Liga Sanjuanina de Fútbol",
     "shortName": "Liga Sanjuanina",

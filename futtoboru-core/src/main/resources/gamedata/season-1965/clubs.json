@@ -216,6 +216,19 @@
     "province": "san-juan"
   },
   {
+    "id": "atletico-gorriti-jujuy",
+    "name": "Atlético Gorriti",
+    "fullName": "Club Atlético Gorriti",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04r: club of San Salvador de Jujuy, founded 1937, champion of the Liga Jujeña 1960, 1992 and 1999 (es Wikipedia league page, one read); in the Campeonato de Campeones de la República 1959. The page's ground (Fausto Tejerina) has no dates.",
+    "founded": 1937,
+    "province": "jujuy"
+  },
+  {
     "id": "atletico-palmira-mendoza",
     "name": "Atletico Palmira",
     "country": "argentina",
@@ -2771,6 +2784,20 @@
     ],
     "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: Comodoro Rivadavia, Chubut. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown.",
     "province": "chubut"
+  },
+  {
+    "id": "talleres-perico",
+    "name": "Talleres (Perico)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Perico)",
+      "https://www.rsssf.org/tablesa/argint86.html"
+    ],
+    "notes": "RB3-ARG85CL: Argentine club of the 1985-88 Interior/Primera B/C/D pages (RSSSF). Town: Perico, Jujuy. Es Wikipedia club article \"Club Atlético Talleres (Perico)\": founded 4 Apr 1944. Taken because the lead names the same town/league as the printed form.",
+    "fullName": "Club Atlético Talleres",
+    "founded": 1944,
+    "province": "jujuy"
   },
   {
     "id": "talleres-remedios-de-escalada",

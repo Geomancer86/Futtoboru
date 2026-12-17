@@ -43,13 +43,13 @@ class RegionalLeaguesTests {
 
     @Test
     void theShippedDataHoldsTheArgentineRegionalLeaguesNamesOnly() {
-        // ARG67-07 (D85): nine provincial bodies of the season-1965 pack, each its own pyramid; no source prints a
+        // ARG67-07 (D85), ARG68-04r (Jujuy): ten provincial bodies of the season-1965 pack, each its own pyramid; no source prints a
         // club list for 1965-66, so no edition may list only clubs that have squads (it would play as a full league)
         GameData shipped = GameData.loadDefault();
-        assertEquals(9, RegionalLeagues.bodies(shipped).size());
+        assertEquals(10, RegionalLeagues.bodies(shipped).size());
         assertTrue(RegionalLeagues.bodies(shipped).contains("liga-cordobesa-de-futbol"));
         List<RegionalLeagues.Division> divisions = RegionalLeagues.divisions(shipped, 1965);
-        assertEquals(9, divisions.size());
+        assertEquals(10, divisions.size());
         assertTrue(divisions.stream().allMatch(d -> d.country().equals("argentina") && d.level() == 1));
         assertFalse(RegionalLeagues.isRegionalDivision(shipped, "argentine-primera-division"));
         java.util.Set<String> withSquads = new java.util.HashSet<>();
@@ -66,7 +66,12 @@ class RegionalLeaguesTests {
                 editions++;
             }
         }
-        assertEquals(5, editions, "Santa Fe, Rosario, Mar del Plata and Mendoza name no club without a squad");
+        assertEquals(6, editions, "Santa Fe, Rosario, Mar del Plata and Mendoza name no club without a squad");
+        for (int year : new int[] { 1965, 1966 }) { // ARG68-04r: the champions printed for 1960-72
+            assertEquals(Set.of("gimnasia-y-esgrima-de-jujuy", "talleres-perico", "altos-hornos-zapla", "independiente-jujuy",
+                    "atletico-gorriti-jujuy"), RegionalLeagues.namesOnlyTable(shipped, 7L, "liga-jujena-primera", year, 2, 1)
+                            .stream().map(RegionalLeagues.Row::club).collect(java.util.stream.Collectors.toSet()));
+        }
         assertEquals(List.of("club-atletico-tucuman"), shipped.get("club", "club-atletico-san-martin-tucuman").refs("rivals"));
         // FIX-TUC65: Sportivo Guzman has a 1965 squad, yet the Tucumana list is a sample (namesOnly flag), not played
         assertTrue(withSquads.contains("sportivo-guzman-1965"));

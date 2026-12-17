@@ -806,6 +806,22 @@
       "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Juventud Antoniana (the club notes of the 1966 edition)."
     },
     {
+      "id": "liga-jujena-primera-1967",
+      "competition": "liga-jujena-primera",
+      "name": "1967 Liga Jujeña (Jujuy)",
+      "participants": [
+        "gimnasia-y-esgrima-de-jujuy",
+        "talleres-perico",
+        "altos-hornos-zapla",
+        "independiente-jujuy",
+        "atletico-gorriti-jujuy"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Gimnasia y Esgrima (es Wikipedia league page, 1 read; ARG68-04r)."
+    },
+    {
       "id": "liga-sanjuanina-primera-1967",
       "competition": "liga-sanjuanina-primera",
       "name": "1967 Liga Sanjuanina (San Juan)",
