@@ -219,6 +219,19 @@
     "notes": "RB3-ARG67SQR: printed \"Abel Omar VIEITEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club river-plate-buenos-aires, printed pages 5, 7, 15, 17, 21, 35 ...; 24 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Abel Vieitez\" in other line-ups of the club (one man, abel-vieitez-river-plate-buenos-aires-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder abel-omar-vieitez-river-plate-buenos-aires-1967."
   },
   {
+    "id": "abel-wehbe-1943",
+    "firstName": "Abel",
+    "lastName": "Wehbe",
+    "born": "1943-07-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "adalberto-cejas-1947",
     "firstName": "Adalberto",
     "lastName": "Cejas",
@@ -373,6 +386,19 @@
     "notes": "Generated filler for arsenal-de-llavallol-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
   },
   {
+    "id": "adolfo-tolosa-1939",
+    "firstName": "Adolfo",
+    "lastName": "Tolosa",
+    "born": "1939-11-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "adrian-nuno-club-atletico-central-cordoba-santiago-del-estero-1967",
     "firstName": "Adrián",
     "lastName": "Nuño",
@@ -450,6 +476,19 @@
       "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas"
     ],
     "notes": "RB3-ARG67SQR: printed \"Agustín Mario CEJAS\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club racing-club-avellaneda, printed pages 4, 6, 8, 12, 14, 16 ...; 26 start; 7 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \" Cejas\" in other line-ups of the club (one man, cejas-racing-club-avellaneda-1967 is merged into this record). RB3-ARG67-BIRTHS: birth 1945-03-22, low (one read); replaces the generated placeholder birth."
+  },
+  {
+    "id": "agustin-souto-1946",
+    "firstName": "Agustín",
+    "lastName": "Souto",
+    "born": "1946-09-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "agustin-wehbe-1941",
@@ -640,6 +679,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-san-telmo 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "alberto-dominguez-1943",
+    "firstName": "Alberto",
+    "lastName": "Dominguez",
+    "born": "1943-02-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "alberto-eduardo-colaciatti-club-atletico-lanus-1967",
@@ -1021,6 +1073,19 @@
     "notes": "RB3-ARG67SQR: printed \"Alberto SAINZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club river-plate-buenos-aires, printed pages 25, 27, 29, 31, 33, 41 ...; 13 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). RB3-ARG67-BIRTHS: birth 1937-12-13, low (one read); replaces the generated placeholder birth."
   },
   {
+    "id": "alberto-sesana-1945",
+    "firstName": "Alberto",
+    "lastName": "Sesana",
+    "born": "1945-10-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "alberto-silva-chaco-for-ever-1967",
     "firstName": "Alberto",
     "lastName": "Silva",
@@ -1109,6 +1174,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for defensores-de-almagro-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "alberto-tome-1940",
+    "firstName": "Alberto",
+    "lastName": "Tome",
+    "born": "1940-08-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "alberto-valdez-1947",
@@ -1267,6 +1345,19 @@
     "notes": "RB3-ARG67SQR: printed \"Aldo Pedro POY\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club rosario-central, printed pages 9, 11, 13, 15, 17, 19 ...; 31 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). RB3-ARG67-BIRTHS: birth 1945-09-14, low (one read); replaces the generated placeholder birth."
   },
   {
+    "id": "aldo-rendo-1940",
+    "firstName": "Aldo",
+    "lastName": "Rendo",
+    "born": "1940-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "aldo-sarrachini-donati-1944",
     "firstName": "Aldo",
     "lastName": "Sarrachini Donati",
@@ -1290,6 +1381,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated president of the comision directiva of macabi-buenos-aires-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alejandro-areso-1915",
+    "firstName": "Alejandro",
+    "lastName": "Areso",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated president of the comision directiva of atletico-gorriti-jujuy 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -1424,6 +1528,19 @@
     "notes": "Generated filler for club-el-porvenir 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
   },
   {
+    "id": "alfio-marzolini-1941",
+    "firstName": "Alfio",
+    "lastName": "Marzolini",
+    "born": "1941-07-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "alfio-mircoli-1940",
     "firstName": "Alfio",
     "lastName": "Mircoli",
@@ -1460,6 +1577,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=9"
     ],
     "notes": "RB3-ARG67SQR: printed \"Alfonso Paulo SILVA ARAUJO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club rosario-central, printed pages 9, 11, 13, 15, 21; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder alfonso-paulo-silva-araujo-rosario-central-1967."
+  },
+  {
+    "id": "alfredo-aguirre-1939",
+    "firstName": "Alfredo",
+    "lastName": "Aguirre",
+    "born": "1939-06-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "alfredo-angel-sosa-gimnasia-y-esgrima-la-plata-1967",
@@ -2513,6 +2643,19 @@
     "notes": "President of the comision directiva of san-lorenzo-de-almagro in 1967 as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro ('Ángel Colacino', 1966 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1913: placeholder (D30)."
   },
   {
+    "id": "angel-conigliaro-1940",
+    "firstName": "Ángel",
+    "lastName": "Conigliaro",
+    "born": "1940-12-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "angel-cueto-1945",
     "firstName": "Ángel",
     "lastName": "Cueto",
@@ -2731,6 +2874,19 @@
     "notes": "Generated filler for nueva-chicago 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
   },
   {
+    "id": "angel-ornad-1940",
+    "firstName": "Ángel",
+    "lastName": "Ornad",
+    "born": "1940-03-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "angel-osvaldo-nardiello-san-lorenzo-mar-del-plata-1965-1967",
     "firstName": "Angel Osvaldo",
     "lastName": "Nardiello",
@@ -2846,6 +3002,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
+  },
+  {
+    "id": "angel-soma-1944",
+    "firstName": "Angel",
+    "lastName": "Soma",
+    "born": "1944-01-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "angel-tocalli-1945",
@@ -3006,6 +3175,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for all-boys 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "anibal-scardulla-1946",
+    "firstName": "Aníbal",
+    "lastName": "Scardulla",
+    "born": "1946-02-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "anibal-veira-1945",
@@ -3238,6 +3420,19 @@
     "notes": "RB3-ARG67SQR: printed \"Antonio Gaspar MELLIT\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 34, 36, 38, 99, 105, 106 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-gaspar-mellit-colon-santa-fe-1967."
   },
   {
+    "id": "antonio-gramajo-1940",
+    "firstName": "Antonio",
+    "lastName": "Gramajo",
+    "born": "1940-03-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "antonio-gutierrez-1925",
     "firstName": "Antonio",
     "lastName": "Gutiérrez",
@@ -3354,6 +3549,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=57"
     ],
     "notes": "RB3-ARG67SQR: printed \"Antonio Oscar LAGINESTRA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club quilmes-cricket-club, printed pages 4, 6, 8, 10, 13, 14 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Antonio Laginestra\" in other line-ups of the club (one man, antonio-laginestra-quilmes-cricket-club-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-oscar-laginestra-quilmes-cricket-club-1967."
+  },
+  {
+    "id": "antonio-pardo-1940",
+    "firstName": "Antonio",
+    "lastName": "Pardo",
+    "born": "1940-11-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "antonio-peano-1940",
@@ -3473,6 +3681,19 @@
     "notes": "Generated filler for club-huracan-ingeniero-white 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "antonio-reynoso-1940",
+    "firstName": "Antonio",
+    "lastName": "Reynoso",
+    "born": "1940-03-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "antonio-roberto-cabrera-club-atletico-atlanta-1967",
     "firstName": "Antonio Roberto",
     "lastName": "Cabrera",
@@ -3495,6 +3716,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77"
     ],
     "notes": "RB3-ARG67SQR: printed \"Antonio Roberto VILLAMOR\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-tigre, printed pages 77, 78, 80, 82, 86, 89 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-roberto-villamor-club-atletico-tigre-1967."
+  },
+  {
+    "id": "antonio-rodriguez-1940",
+    "firstName": "Antonio",
+    "lastName": "Rodriguez",
+    "born": "1940-03-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "antonio-rogel-1946",
@@ -3610,6 +3844,19 @@
       "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
     ],
     "notes": "President of the comision directiva of quilmes-cricket-club in 1967 as printed by https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club ('Antonio Vázquez', 1967 to 1969); new person by name as printed, never matched to an existing man on name + year (ARG67-PRES-A). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "antonio-veron-1947",
+    "firstName": "Antonio",
+    "lastName": "Verón",
+    "born": "1947-08-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "antonio-zingoni-1942",
@@ -5390,6 +5637,19 @@
     "notes": "Generated filler for argentino-de-quilmes 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
   },
   {
+    "id": "carlos-ochoa-1946",
+    "firstName": "Carlos",
+    "lastName": "Ochoa",
+    "born": "1946-11-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "carlos-oscar-pachame-estudiantes-la-plata-1967",
     "firstName": "Carlos Oscar",
     "lastName": "Pachame",
@@ -5745,6 +6005,19 @@
     "notes": "RB3-ARG67SQR: printed \"Carlos Sergio SANCHEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-olimpo, printed pages 100, 101, 102, 103, 104, 105 ...; 8 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder carlos-sergio-sanchez-club-atletico-olimpo-1967."
   },
   {
+    "id": "carlos-silva-1941",
+    "firstName": "Carlos",
+    "lastName": "Silva",
+    "born": "1941-03-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "carlos-solari-1942",
     "firstName": "Carlos",
     "lastName": "Solari",
@@ -5977,6 +6250,19 @@
     "notes": "RB3-ARG67SQR: printed \"Christian RUDZKI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club deportivo-espanol-buenos-aires, printed pages 5, 7, 9, 11, 13, 19 ...; 21 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder christian-rudzki-deportivo-espanol-buenos-aires-1967."
   },
   {
+    "id": "ciro-balbuena-1943",
+    "firstName": "Ciro",
+    "lastName": "Balbuena",
+    "born": "1943-04-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "ciro-luis-rodolfo-barbosa-club-atletico-los-andes-1967",
     "firstName": "Ciro Luis Rodolfo",
     "lastName": "Barbosa",
@@ -6037,6 +6323,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=90"
     ],
     "notes": "RB3-ARG67SQR: printed \"Clemente Carlos NAWOJCZYK\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club newells-old-boys, printed pages 90; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder clemente-carlos-nawojczyk-newells-old-boys-1967."
+  },
+  {
+    "id": "conrado-funes-1939",
+    "firstName": "Conrado",
+    "lastName": "Funes",
+    "born": "1939-12-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "conrado-rabbito-chacarita-juniors-1967",
@@ -6114,6 +6413,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for arsenal-de-llavallol-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "daniel-cardenas-1947",
+    "firstName": "Daniel",
+    "lastName": "Cardenas",
+    "born": "1947-09-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "daniel-decaria-1942",
@@ -6978,6 +7290,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for jj-urquiza-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "domingo-videla-1942",
+    "firstName": "Domingo",
+    "lastName": "Videla",
+    "born": "1942-06-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "edgardo-arean-1941",
@@ -7891,6 +8216,19 @@
     "notes": "Generated filler for club-atletico-san-telmo 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
+    "id": "emir-gonzalez-1941",
+    "firstName": "Emir",
+    "lastName": "Gonzalez",
+    "born": "1941-12-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "emir-osvaldo-scianda-club-atletico-los-andes-1967",
     "firstName": "Emir Osvaldo",
     "lastName": "Scianda",
@@ -8107,6 +8445,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=84"
     ],
     "notes": "RB3-ARG67SQR: printed \"Enrique Gerónimo OLIVERI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-defensores-de-belgrano, printed pages 84, 85, 88, 89, 90, 91; 6 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder enrique-geronimo-oliveri-club-atletico-defensores-de-belgrano-1967."
+  },
+  {
+    "id": "enrique-gutierrez-1940",
+    "firstName": "Enrique",
+    "lastName": "Gutiérrez",
+    "born": "1940-11-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "enrique-jorge-esclavo-club-atletico-union-santa-fe-1967",
@@ -8650,6 +9001,19 @@
     "generated": true
   },
   {
+    "id": "ernesto-garro-1947",
+    "firstName": "Ernesto",
+    "lastName": "Garro",
+    "born": "1947-07-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "ernesto-guaita-1913",
     "firstName": "Ernesto",
     "lastName": "Guaita",
@@ -8880,6 +9244,19 @@
     "notes": "Generated filler for club-atletico-acassuso 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "fabian-avelino-1939",
+    "firstName": "Fabián",
+    "lastName": "Avelino",
+    "born": "1939-09-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "fabian-echeverria-1946",
     "firstName": "Fabián",
     "lastName": "Echeverría",
@@ -9033,6 +9410,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55"
     ],
     "notes": "RB3-ARG67SQR: printed \"Felipe Gino del Valle PEREYRA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-central-cordoba-santiago-del-estero, printed pages 55, 60, 70; 3 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder felipe-gino-del-valle-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967."
+  },
+  {
+    "id": "felipe-ibanez-1945",
+    "firstName": "Felipe",
+    "lastName": "Ibañez",
+    "born": "1945-07-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "felipe-omar-unzue-club-atletico-lanus-1967",
@@ -9623,6 +10013,19 @@
     "notes": "RB3-ARG67SQR: printed \"Francisco Nicolás MONARDEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club banfield-athletic-club, printed pages 11, 99, 100, 101, 102, 103 ...; 11 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder francisco-nicolas-monardez-banfield-athletic-club-1967."
   },
   {
+    "id": "francisco-novak-1947",
+    "firstName": "Francisco",
+    "lastName": "Novak",
+    "born": "1947-01-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "francisco-ortiz-1946",
     "firstName": "Francisco",
     "lastName": "Ortiz",
@@ -9762,6 +10165,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=13"
     ],
     "notes": "RB3-ARG67SQR: printed \"Franco FRASSOLDATTI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chacarita-juniors, printed pages 13, 15, 17, 19, 21, 23 ...; 26 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder franco-frassoldatti-chacarita-juniors-1967."
+  },
+  {
+    "id": "franco-ghiso-1941",
+    "firstName": "Franco",
+    "lastName": "Ghiso",
+    "born": "1941-05-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "gabino-sbarra-1916",
@@ -9994,6 +10410,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for talleres-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "gregorio-pachame-1939",
+    "firstName": "Gregorio",
+    "lastName": "Pachame",
+    "born": "1939-11-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "gregorio-pachame-1946",
@@ -10463,6 +10892,19 @@
     "notes": "Generated filler for brown-de-adrogue-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 26.6 (START65-02)."
   },
   {
+    "id": "hector-gutierrez-1941",
+    "firstName": "Héctor",
+    "lastName": "Gutierrez",
+    "born": "1941-04-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "hector-hugo-bargas-1947",
     "firstName": "Héctor Hugo",
     "lastName": "Bargas",
@@ -10577,6 +11019,19 @@
     "notes": "RB3-ARG67SQR: printed \"Héctor Jorge Roganti\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 26, 108, 109, 110, 111, 112; 6 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-jorge-roganti-club-atletico-huracan-1967."
   },
   {
+    "id": "hector-loayza-rios-1941",
+    "firstName": "Héctor",
+    "lastName": "Loayza Ríos",
+    "born": "1941-03-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "hector-luis-luppo-ferro-carril-oeste-1967",
     "firstName": "Héctor Luis",
     "lastName": "Luppo",
@@ -10587,6 +11042,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5"
     ],
     "notes": "RB3-ARG67SQR: printed \"Héctor Luis LUPPO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club ferro-carril-oeste, printed pages 5, 68, 69, 70, 71; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-luis-luppo-ferro-carril-oeste-1967."
+  },
+  {
+    "id": "hector-malbernat-candela-1943",
+    "firstName": "Héctor",
+    "lastName": "Malbernat Candela",
+    "born": "1943-03-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "hector-marcos-1945",
@@ -10931,6 +11399,19 @@
     "notes": "Generated filler for andes-talleres-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "hector-zeballos-1942",
+    "firstName": "Héctor",
+    "lastName": "Zeballos",
+    "born": "1942-07-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "hector-zerillo-club-atletico-independiente-1967",
     "firstName": "Héctor",
     "lastName": "Zerillo",
@@ -11202,6 +11683,19 @@
     "notes": "Generated filler for pirana-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
   },
   {
+    "id": "honorio-arambulo-1942",
+    "firstName": "Honorio",
+    "lastName": "Arambulo",
+    "born": "1942-02-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "honorio-arce-1945",
     "firstName": "Honorio",
     "lastName": "Arce",
@@ -11264,6 +11758,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10"
     ],
     "notes": "RB3-ARG-COACH: director tecnico of club-atletico-atlanta, printed \"DT: Horacio Amable Torres\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder horacio-amable-torres-club-atletico-atlanta-coach."
+  },
+  {
+    "id": "horacio-atela-1943",
+    "firstName": "Horacio",
+    "lastName": "Atela",
+    "born": "1943-02-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "horacio-atela-1946",
@@ -11852,6 +12359,19 @@
     "notes": "RB3-ARG67SQR: printed \"Hugo Jorge PIAZZA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-lanus, printed pages 4, 6, 8, 12, 14, 16 ...; 20 start; 14 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Hugo Piazza\" in other line-ups of the club (one man, hugo-piazza-club-atletico-lanus-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hugo-jorge-piazza-club-atletico-lanus-1967."
   },
   {
+    "id": "hugo-lazzarini-1947",
+    "firstName": "Hugo",
+    "lastName": "Lazzarini",
+    "born": "1947-08-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "hugo-marcos-zarich-boca-juniors-1967",
     "firstName": "Hugo Marcos",
     "lastName": "Zarich",
@@ -12263,6 +12783,19 @@
     "notes": "Generated filler for comunicaciones-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
   },
   {
+    "id": "ignacio-mansueto-1939",
+    "firstName": "Ignacio",
+    "lastName": "Mansueto",
+    "born": "1939-01-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "ignacio-martinez-1945",
     "firstName": "Ignacio",
     "lastName": "Martínez",
@@ -12438,6 +12971,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for porteno-ac-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "isidro-fernandez-1943",
+    "firstName": "Isidro",
+    "lastName": "Fernández",
+    "born": "1943-10-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "isidro-gil-1946",
@@ -12903,6 +13449,19 @@
     "notes": "Generated filler for club-huracan-ingeniero-white 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "jorge-allende-1940",
+    "firstName": "Jorge",
+    "lastName": "Allende",
+    "born": "1940-04-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "jorge-americo-ramon-spedaletti-gimnasia-y-esgrima-la-plata-1967",
     "firstName": "Jorge Américo Ramón",
     "lastName": "Spedaletti",
@@ -13230,6 +13789,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for deportivo-riestra 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
+  },
+  {
+    "id": "jorge-gutierrez-1942",
+    "firstName": "Jorge",
+    "lastName": "Gutierrez",
+    "born": "1942-11-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "jorge-hector-miranda-platense-1967",
@@ -13578,6 +14150,19 @@
     "notes": "RB3-ARG67SQR: printed \"Jorge RECIO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club platense, printed pages 7, 9, 11, 13, 15, 17 ...; 36 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jorge-recio-platense-1967."
   },
   {
+    "id": "jorge-reynoso-1941",
+    "firstName": "Jorge",
+    "lastName": "Reynoso",
+    "born": "1941-01-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "jorge-ricardo-busti-club-atletico-defensores-de-belgrano-1967",
     "firstName": "Jorge Ricardo",
     "lastName": "Busti",
@@ -13796,6 +14381,19 @@
     "notes": "Generated filler for brown-de-adrogue-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 26.6 (START65-02)."
   },
   {
+    "id": "jorge-wehbe-1946",
+    "firstName": "Jorge",
+    "lastName": "Wehbe",
+    "born": "1946-02-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "jorge-yubatti-1942",
     "firstName": "Jorge",
     "lastName": "Yubatti",
@@ -13989,6 +14587,19 @@
     "notes": "Generated filler for club-huracan-ingeniero-white 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "jose-berardo-1921",
+    "firstName": "José",
+    "lastName": "Berardo",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated director tecnico of talleres-perico 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-bernabe-leonardi-ferro-carril-oeste-1967",
     "firstName": "José Bernabé",
     "lastName": "Leonardi",
@@ -14000,6 +14611,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=60"
     ],
     "notes": "RB3-ARG67SQR: printed \"José Bernabé LEONARDI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club ferro-carril-oeste, printed pages 5, 7, 9, 11, 13, 15 ...; 30 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"José Leonardi\" in other line-ups of the club (one man, jose-leonardi-ferro-carril-oeste-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-bernabe-leonardi-ferro-carril-oeste-1967."
+  },
+  {
+    "id": "jose-bouzas-1943",
+    "firstName": "José",
+    "lastName": "Bouzas",
+    "born": "1943-08-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "jose-bulla-1945",
@@ -14325,6 +14949,19 @@
     "notes": "Generated filler for huracan-las-heras-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "jose-fortunato-1947",
+    "firstName": "José",
+    "lastName": "Fortunato",
+    "born": "1947-02-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "jose-francisco-sanfilippo-banfield-athletic-club-1967",
     "firstName": "José Francisco",
     "lastName": "Sanfilippo",
@@ -14375,6 +15012,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-central-norte-salta 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "jose-geronimo-1945",
+    "firstName": "José",
+    "lastName": "Geronimo",
+    "born": "1945-07-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "jose-godoy-1939",
@@ -14776,6 +15426,19 @@
     "notes": "Generated filler for excursionistas-buenos-aires 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 30.4 (START65-02)."
   },
   {
+    "id": "jose-matosas-1947",
+    "firstName": "José",
+    "lastName": "Matosas",
+    "born": "1947-07-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "jose-matosas-postiglione-1942",
     "firstName": "José",
     "lastName": "Matosas Postiglione",
@@ -14813,6 +15476,19 @@
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
     ],
     "notes": "RB3-ARG-COACH: director tecnico of rosario-central, printed \"DT: José Minni\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-minni-rosario-central-coach."
+  },
+  {
+    "id": "jose-miranda-1940",
+    "firstName": "José",
+    "lastName": "Miranda",
+    "born": "1940-02-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "jose-moraes-1946",
@@ -15150,6 +15826,19 @@
     "notes": "Generated filler for pirana-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
   },
   {
+    "id": "jose-taboada-1943",
+    "firstName": "José",
+    "lastName": "Taboada",
+    "born": "1943-07-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "jose-tarrio-1906",
     "firstName": "José",
     "lastName": "Tarrio",
@@ -15279,6 +15968,19 @@
     "notes": "RB3-ARG67SQR: printed \"José YUDICA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club quilmes-cricket-club, printed pages 4, 6, 8, 35, 36, 38 ...; 21 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). RB3-ARG67-BIRTHS: birth 1936-02-26, low (one read); replaces the generated placeholder birth."
   },
   {
+    "id": "jose-zubeldia-1920",
+    "firstName": "José",
+    "lastName": "Zubeldía",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated director tecnico of atletico-gorriti-jujuy 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-adolfo-bazerque-club-atletico-olimpo-1967",
     "firstName": "Juan Adolfo",
     "lastName": "Bazerque",
@@ -15352,6 +16054,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
     ],
     "notes": "RB3-ARG67SQR: printed \"Juan Ángel MUÑIZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club rosario-central, printed pages 15, 17, 19, 21, 23; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-angel-muniz-rosario-central-1967."
+  },
+  {
+    "id": "juan-angelo-1922",
+    "firstName": "Juan",
+    "lastName": "Ángelo",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated president of the comision directiva of talleres-perico 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "juan-anibal-bordon-river-plate-buenos-aires-1967",
@@ -16337,6 +17052,19 @@
     "notes": "Generated filler for club-atletico-central-norte-salta 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "juan-flores-gonzalez-1943",
+    "firstName": "Juan",
+    "lastName": "Flores Gonzalez",
+    "born": "1943-08-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "juan-fogel-1912",
     "firstName": "Juan",
     "lastName": "Fógel",
@@ -16590,6 +17318,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=22"
     ],
     "notes": "RB3-ARG67SQR: printed \"Juan Manuel VIZOSO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-atlanta, printed pages 22, 24, 26, 28, 30, 32 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-manuel-vizoso-club-atletico-atlanta-1967."
+  },
+  {
+    "id": "juan-marchesi-1944",
+    "firstName": "Juan",
+    "lastName": "Marchesi",
+    "born": "1944-06-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "juan-mareque-1945",
@@ -17005,6 +17746,19 @@
     "notes": "RB3-ARG67SQR: printed \"Juan Roger JOVER\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club racing-cordoba-1965, printed pages 99, 100, 101, 102, 103, 104 ...; 8 start; 3 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-roger-jover-racing-cordoba-1965-1967."
   },
   {
+    "id": "juan-santoro-1946",
+    "firstName": "Juan",
+    "lastName": "Santoro",
+    "born": "1946-06-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "juan-sarrat-racing-cordoba-1965-1967",
     "firstName": "Juan",
     "lastName": "Sarrat",
@@ -17079,6 +17833,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for barracas-central 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 31.6 (START65-02)."
+  },
+  {
+    "id": "juan-sune-1943",
+    "firstName": "Juan",
+    "lastName": "Suñe",
+    "born": "1943-08-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "juan-toriani-1939",
@@ -17910,6 +18677,19 @@
     "notes": "Generated filler for flandria-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
   },
   {
+    "id": "lionel-basile-1941",
+    "firstName": "Lionel",
+    "lastName": "Basile",
+    "born": "1941-01-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "lionel-benitez-1942",
     "firstName": "Lionel",
     "lastName": "Benítez",
@@ -18343,6 +19123,19 @@
     "notes": "Generated filler for arsenal-de-llavallol-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
   },
   {
+    "id": "luis-bruno-1939",
+    "firstName": "Luis",
+    "lastName": "Bruno",
+    "born": "1939-10-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "luis-caceres-1939",
     "firstName": "Luis",
     "lastName": "Cáceres",
@@ -18484,6 +19277,32 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-defensores-unidos 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "luis-dopacio-1944",
+    "firstName": "Luis",
+    "lastName": "Dopacio",
+    "born": "1944-11-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "luis-echecopar-1940",
+    "firstName": "Luis",
+    "lastName": "Echecopar",
+    "born": "1940-03-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "luis-ernesto-sauco-club-atletico-union-santa-fe-1967",
@@ -19134,6 +19953,19 @@
     "notes": "Generated filler for sportivo-barracas 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "luis-reznik-1940",
+    "firstName": "Luis",
+    "lastName": "Reznik",
+    "born": "1940-08-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "luis-roberto-ghelfi-chacarita-juniors-1967",
     "firstName": "Luis Roberto",
     "lastName": "Ghelfi",
@@ -19184,6 +20016,19 @@
     "notes": "Generated filler for defensores-de-almagro-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "luis-sosa-1939",
+    "firstName": "Luis",
+    "lastName": "Sosa",
+    "born": "1939-08-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "luis-stanich-1941",
     "firstName": "Luis",
     "lastName": "Stanich",
@@ -19208,6 +20053,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for lujan-sport-club-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "luis-valdez-1940",
+    "firstName": "Luis",
+    "lastName": "Valdez",
+    "born": "1940-08-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "luis-valdez-1942",
@@ -19522,6 +20380,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for jj-urquiza-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "marcelo-raimondo-1944",
+    "firstName": "Marcelo",
+    "lastName": "Raimondo",
+    "born": "1944-05-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "marcelo-ribaudo-1942",
@@ -19895,6 +20766,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4"
     ],
     "notes": "RB3-ARG67SQR: printed \"Mario Gabriel Flores\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club estudiantes-la-plata, printed pages 4, 6, 8, 10, 12, 14 ...; 38 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder mario-gabriel-flores-estudiantes-la-plata-1967."
+  },
+  {
+    "id": "mario-gallo-1947",
+    "firstName": "Mario",
+    "lastName": "Gallo",
+    "born": "1947-11-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "mario-gimenez-1944",
@@ -20838,6 +21722,19 @@
     "notes": "Generated filler for penarol-san-juan-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "miguel-avelino-1945",
+    "firstName": "Miguel",
+    "lastName": "Avelino",
+    "born": "1945-10-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "miguel-ayala-1947",
     "firstName": "Miguel",
     "lastName": "Ayala",
@@ -20929,6 +21826,19 @@
     "notes": "Generated filler for club-atletico-central-norte-salta 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "miguel-coronel-1946",
+    "firstName": "Miguel",
+    "lastName": "Coronel",
+    "born": "1946-09-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "miguel-dambrosio-1946",
     "firstName": "Miguel",
     "lastName": "D'Ambrosio",
@@ -20981,6 +21891,19 @@
     "notes": "Generated filler for defensores-de-almagro-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "miguel-espeche-1946",
+    "firstName": "Miguel",
+    "lastName": "Espeche",
+    "born": "1946-11-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "miguel-fernandez-1942",
     "firstName": "Miguel",
     "lastName": "Fernández",
@@ -21017,6 +21940,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=111"
     ],
     "notes": "RB3-ARG67SQR: printed \"Miguel García\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club sportivo-guzman-1965, printed pages 111; 1 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder miguel-garcia-sportivo-guzman-1965-1967."
+  },
+  {
+    "id": "miguel-garro-1946",
+    "firstName": "Miguel",
+    "lastName": "Garro",
+    "born": "1946-06-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "miguel-giordano-1942",
@@ -21058,6 +21994,19 @@
     "notes": "Generated filler for juventud-de-bernal-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "miguel-maguna-1947",
+    "firstName": "Miguel",
+    "lastName": "Maguna",
+    "born": "1947-07-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "miguel-malbernat-candela-1945",
     "firstName": "Miguel",
     "lastName": "Malbernat Candela",
@@ -21069,6 +22018,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for all-boys 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "miguel-marcos-1946",
+    "firstName": "Miguel",
+    "lastName": "Marcos",
+    "born": "1946-02-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "miguel-martinez-1944",
@@ -21148,6 +22110,19 @@
     "notes": "Generated filler for central-cordoba-rosario 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
   },
   {
+    "id": "miguel-nuno-1947",
+    "firstName": "Miguel",
+    "lastName": "Nuño",
+    "born": "1947-06-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "miguel-ocano-1941",
     "firstName": "Miguel",
     "lastName": "Ocaño",
@@ -21172,6 +22147,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for victoriano-arenas-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "miguel-ostua-1947",
+    "firstName": "Miguel",
+    "lastName": "Ostua",
+    "born": "1947-04-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "miguel-palumbo-1947",
@@ -21341,6 +22329,19 @@
     "notes": "Generated filler for deportivo-riestra 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
   },
   {
+    "id": "miguel-tamburrino-1942",
+    "firstName": "Miguel",
+    "lastName": "Tamburrino",
+    "born": "1942-12-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "miguel-tolosa-1943",
     "firstName": "Miguel",
     "lastName": "Tolosa",
@@ -21352,6 +22353,32 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for argentinos-del-norte-salta-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "miguel-tomino-1943",
+    "firstName": "Miguel",
+    "lastName": "Tomino",
+    "born": "1943-10-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
+    "id": "miguel-trucchia-1945",
+    "firstName": "Miguel",
+    "lastName": "Trucchia",
+    "born": "1945-07-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "miguel-valentino-1940",
@@ -21750,6 +22777,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=64"
     ],
     "notes": "RB3-ARG67SQR: printed \"Nelson Pedro CHABAY\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club racing-club-avellaneda, printed pages 4, 6, 8, 10, 12, 14 ...; 30 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Nelson Chabay\" in other line-ups of the club (one man, nelson-chabay-racing-club-avellaneda-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder nelson-pedro-chabay-racing-club-avellaneda-1967."
+  },
+  {
+    "id": "nelson-perfumo-1945",
+    "firstName": "Nelson",
+    "lastName": "Perfumo",
+    "born": "1945-09-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "nestor-aldo-sanguinetti-banfield-athletic-club-1967",
@@ -22340,6 +23380,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-huracan-ingeniero-white 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "nestor-parenti-1944",
+    "firstName": "Néstor",
+    "lastName": "Parenti",
+    "born": "1944-10-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "nestor-raimondo-1941",
@@ -23121,6 +24174,19 @@
     "notes": "RB3-ARG67SQR: printed \"Omar José DIÉGUEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 9, 11, 13, 15, 17, 19 ...; 24 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder omar-jose-dieguez-club-atletico-independiente-1967."
   },
   {
+    "id": "omar-medina-1943",
+    "firstName": "Omar",
+    "lastName": "Medina",
+    "born": "1943-03-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "omar-onega-1942",
     "firstName": "Omar",
     "lastName": "Onega",
@@ -23271,6 +24337,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4"
     ],
     "notes": "RB3-ARG67SQR: printed \"Orlando José MEDINA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club colon-santa-fe, printed pages 4, 6, 8, 10, 18, 21 ...; 26 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder orlando-jose-medina-colon-santa-fe-1967."
+  },
+  {
+    "id": "orlando-laraignee-1944",
+    "firstName": "Orlando",
+    "lastName": "Laraignee",
+    "born": "1944-08-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "orlando-lucio-romero-racing-cordoba-1965-1967",
@@ -23628,6 +24707,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=102"
     ],
     "notes": "RB3-ARG67SQR: printed \"Oscar FUENTES\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 102, 108; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder oscar-fuentes-club-atletico-huracan-1967."
+  },
+  {
+    "id": "oscar-gennoni-1940",
+    "firstName": "Oscar",
+    "lastName": "Gennoni",
+    "born": "1940-09-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "oscar-gonzalez-1943",
@@ -24699,6 +25791,19 @@
     "notes": "RB3-ARG67SQR: printed \"Osvaldo Marcelo SOSA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 13 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). ARG67-INT: also printed in the RSSSF 1967 line-ups (https://rsssf.org/tablesa/amistad67.html; https://rsssf.org/tablesa/arg-mendoza67.html), confidence sourced: two independent reads agree. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-marcelo-sosa-club-atletico-san-martin-mendoza-1967."
   },
   {
+    "id": "osvaldo-marino-1946",
+    "firstName": "Osvaldo",
+    "lastName": "Marino",
+    "born": "1946-06-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "osvaldo-mario-perez-ferro-carril-oeste-1967",
     "firstName": "Osvaldo Mario",
     "lastName": "Perez",
@@ -24722,6 +25827,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for arsenal-de-llavallol-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "osvaldo-medero-1941",
+    "firstName": "Osvaldo",
+    "lastName": "Medero",
+    "born": "1941-01-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "osvaldo-navarro-paviato-1945",
@@ -25279,6 +26397,19 @@
     "notes": "RB3-ARG67SQR: printed \"Pedro José TAU\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-san-martin-mendoza, printed pages 55, 56, 57, 58, 60, 61 ...; 8 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pedro-jose-tau-club-atletico-san-martin-mendoza-1967."
   },
   {
+    "id": "pedro-madurga-1947",
+    "firstName": "Pedro",
+    "lastName": "Madurga",
+    "born": "1947-02-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "pedro-manuel-espindola-quilmes-cricket-club-1967",
     "firstName": "Pedro Manuel",
     "lastName": "Espindola",
@@ -25289,6 +26420,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=24"
     ],
     "notes": "RB3-ARG67SQR: printed \"Pedro Manuel ESPINDOLA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club quilmes-cricket-club, printed pages 24, 26, 28, 30, 32, 61; 6 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pedro-manuel-espindola-quilmes-cricket-club-1967."
+  },
+  {
+    "id": "pedro-marenda-1942",
+    "firstName": "Pedro",
+    "lastName": "Marenda",
+    "born": "1942-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "pedro-miguel-sartirana-ferro-carril-oeste-1967",
@@ -25526,6 +26670,19 @@
     "notes": "Generated filler for nueva-chicago 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
   },
   {
+    "id": "pedro-togneri-1942",
+    "firstName": "Pedro",
+    "lastName": "Togneri",
+    "born": "1942-09-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "pedro-torres-1914",
     "firstName": "Pedro",
     "lastName": "Torres",
@@ -25550,6 +26707,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-colegiales-argentina 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "pedro-tremonti-1944",
+    "firstName": "Pedro",
+    "lastName": "Tremonti",
+    "born": "1944-11-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "pedro-ventura-veron-newells-old-boys-1967",
@@ -26141,6 +27311,19 @@
     "notes": "Generated filler for club-atletico-san-martin-tucuman 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "ramon-fernandez-1945",
+    "firstName": "Ramón",
+    "lastName": "Fernandez",
+    "born": "1945-07-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "ramon-hector-ponce-boca-juniors-1967",
     "firstName": "Ramón Héctor",
     "lastName": "Ponce",
@@ -26384,6 +27567,19 @@
     "notes": "Generated filler for general-san-martin-avellaneda-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "raul-alberto-tocalli-1946",
+    "firstName": "Raúl Alberto",
+    "lastName": "Tocalli",
+    "born": "1946-08-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "raul-alfredo-satler-boca-juniors-1967",
     "firstName": "Raúl Alfredo",
     "lastName": "Satler",
@@ -26421,6 +27617,19 @@
       "https://es.wikipedia.org/wiki/Ra%C3%BAl_Armando_Savoy"
     ],
     "notes": "RB3-ARG67SQR: printed \"Raúl Armando SAVOY\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 5, 7, 9, 11, 13, 15 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Raúl Savoy\" in other line-ups of the club (one man, raul-savoy-club-atletico-independiente-1967 is merged into this record). RB3-ARG67-BIRTHS: birth 1940-11-11, low (one read); replaces the generated placeholder birth."
+  },
+  {
+    "id": "raul-bertoldi-1941",
+    "firstName": "Raúl",
+    "lastName": "Bertoldi",
+    "born": "1941-11-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "raul-bravo-1945",
@@ -26800,6 +28009,19 @@
     "notes": "Generated filler for club-atletico-san-martin-san-juan 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "raul-perfumo-1947",
+    "firstName": "Raúl",
+    "lastName": "Perfumo",
+    "born": "1947-08-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "raul-pizarro-1947",
     "firstName": "Raúl",
     "lastName": "Pizarro",
@@ -26889,6 +28111,19 @@
     "notes": "Generated filler for juventud-de-bernal-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "raul-somoza-1945",
+    "firstName": "Raúl",
+    "lastName": "Somoza",
+    "born": "1945-07-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "raul-spedaletti-gonzalez-1940",
     "firstName": "Raúl",
     "lastName": "Spedaletti González",
@@ -26900,6 +28135,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-sarmiento-junin 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
+  },
+  {
+    "id": "raul-tojo-1943",
+    "firstName": "Raúl",
+    "lastName": "Tojo",
+    "born": "1943-10-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "raul-traverso-1940",
@@ -28340,6 +29588,19 @@
     "notes": "RB3-ARG67SQR: printed \"Roberto Leandro AVALOS\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-lanus, printed pages 4, 6, 8, 11, 12, 14 ...; 28 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). BIG67-01: also printed as \"Roberto Avalos\" in other line-ups of the club (one man, roberto-avalos-club-atletico-lanus-1967 is merged into this record). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-leandro-avalos-club-atletico-lanus-1967."
   },
   {
+    "id": "roberto-llanos-1943",
+    "firstName": "Roberto",
+    "lastName": "Llanos",
+    "born": "1943-01-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for talleres-perico 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "roberto-llauro-1920",
     "firstName": "Roberto",
     "lastName": "Llauró",
@@ -28774,6 +30035,19 @@
     "notes": "Generated filler for defensores-de-corrientes-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "roberto-poy-1941",
+    "firstName": "Roberto",
+    "lastName": "Poy",
+    "born": "1941-02-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-de-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "roberto-ramon-antonio-miretto-newells-old-boys-1967",
     "firstName": "Roberto Ramón Antonio",
     "lastName": "Miretto",
@@ -29071,6 +30345,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for lujan-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "roberto-veira-1944",
+    "firstName": "Roberto",
+    "lastName": "Veira",
+    "born": "1944-10-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "roberto-villalba-1945",
@@ -31193,6 +32480,19 @@
     "notes": "RB3-ARG67SQR: printed \"Santiago FERNANDEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chaco-for-ever, printed pages 55, 57, 63, 66, 67, 68 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder santiago-fernandez-chaco-for-ever-1967."
   },
   {
+    "id": "santiago-galeano-1945",
+    "firstName": "Santiago",
+    "lastName": "Galeano",
+    "born": "1945-01-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "santiago-jose-dede-club-atletico-lanus-1967",
     "firstName": "Santiago José",
     "lastName": "Dedé",
@@ -31716,6 +33016,19 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
+    "id": "silvio-gomez-1944",
+    "firstName": "Silvio",
+    "lastName": "Gomez",
+    "born": "1944-08-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "silvio-gutierrez-1944",
     "firstName": "Silvio",
     "lastName": "Gutiérrez",
@@ -31727,6 +33040,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for defensores-de-corrientes-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "silvio-leiva-1940",
+    "firstName": "Silvio",
+    "lastName": "Leiva",
+    "born": "1940-03-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for atletico-gorriti-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "silvio-lopez-elhall-1947",
@@ -31948,6 +33274,19 @@
     "notes": "RB3-ARG67SQR: printed \"Tito Manuel GOMEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-huracan, printed pages 4, 7, 14, 16, 18, 20 ...; 15 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder tito-manuel-gomez-club-atletico-huracan-1967."
   },
   {
+    "id": "tomas-barbieri-1939",
+    "firstName": "Tomás",
+    "lastName": "Barbieri",
+    "born": "1939-02-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for altos-hornos-zapla 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
+  },
+  {
     "id": "tomas-basile-1947",
     "firstName": "Tomás",
     "lastName": "Basile",
@@ -32125,6 +33464,19 @@
       "https://rsssf.org/tablesa/amistad67.html"
     ],
     "notes": "ARG67-INT: printed \"V.Legrotaglie\" in a 1967 RSSSF line-up of club-atletico-san-martin-mendoza, confidence low (one read; RSSSF Torneo Amistad 1967 Feb 16 v Estudiantes (San Luis) 9-1 (starter)). Initial only, no first name printed; NEW record (identity rule: no link to any other man). Birth unprinted: 1865 is the staging placeholder. FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder v-legrotaglie-club-atletico-san-martin-mendoza-1967."
+  },
+  {
+    "id": "valentin-castiglia-1945",
+    "firstName": "Valentín",
+    "lastName": "Castiglia",
+    "born": "1945-08-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated filler for independiente-jujuy 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.6 (START65-02)."
   },
   {
     "id": "valentin-mura-1942",
@@ -34926,266 +36278,6 @@
     "notes": "Generated man for independiente-trelew 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "lionel-canosa-1945",
-    "firstName": "Lionel",
-    "lastName": "Canosa",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jose-rossi-1942",
-    "firstName": "José",
-    "lastName": "Rossi",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "juan-gatti-1939",
-    "firstName": "Juan",
-    "lastName": "Gatti",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "edgardo-vargas-1939",
-    "firstName": "Edgardo",
-    "lastName": "Vargas",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sebastian-arias-1947",
-    "firstName": "Sebastián",
-    "lastName": "Arias",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "tomas-franco-1939",
-    "firstName": "Tomás",
-    "lastName": "Franco",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ramon-conti-1940",
-    "firstName": "Ramón",
-    "lastName": "Conti",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "antonio-sconfianza-1945",
-    "firstName": "Antonio",
-    "lastName": "Sconfianza",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "angel-nardiello-1943",
-    "firstName": "Ángel",
-    "lastName": "Nardiello",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "horacio-luis-avila-1943",
-    "firstName": "Horacio Luis",
-    "lastName": "Ávila",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ramon-sconfianza-1945",
-    "firstName": "Ramón",
-    "lastName": "Sconfianza",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "antonio-carotti-1945",
-    "firstName": "Antonio",
-    "lastName": "Carotti",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ismael-guzman-1944",
-    "firstName": "Ismael",
-    "lastName": "Guzmán",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ismael-martinez-1944",
-    "firstName": "Ismael",
-    "lastName": "Martínez",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "raul-bouzas-1943",
-    "firstName": "Raúl",
-    "lastName": "Bouzas",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "humberto-perez-1943",
-    "firstName": "Humberto",
-    "lastName": "Pérez",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "julio-videla-1939",
-    "firstName": "Julio",
-    "lastName": "Videla",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "nestor-atela-1945",
-    "firstName": "Néstor",
-    "lastName": "Atela",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "horacio-rolan-barrios-1935",
-    "firstName": "Horacio",
-    "lastName": "Rolan Barrios",
-    "born": "1935",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "oscar-perfumo-1945",
-    "firstName": "Oscar",
-    "lastName": "Perfumo",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
-    ],
-    "notes": "Generated man for gimnasia-y-esgrima-de-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "hugo-magliolo-1940",
     "firstName": "Hugo",
     "lastName": "Magliolo",
@@ -35444,266 +36536,6 @@
       "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
     ],
     "notes": "Generated man for all-boys-santa-rosa 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "francisco-garabal-bogni-1939",
-    "firstName": "Francisco",
-    "lastName": "Garabal Bogni",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "juan-canosa-1946",
-    "firstName": "Juan",
-    "lastName": "Canosa",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "oscar-bravo-1945",
-    "firstName": "Óscar",
-    "lastName": "Bravo",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "horacio-marin-1945",
-    "firstName": "Horacio",
-    "lastName": "Marín",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "carlos-alberto-martinoli-1940",
-    "firstName": "Carlos Alberto",
-    "lastName": "Martinoli",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "felipe-santamaria-1947",
-    "firstName": "Felipe",
-    "lastName": "Santamaría",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "benicio-guzman-1946",
-    "firstName": "Benicio",
-    "lastName": "Guzmán",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "agustin-willington-1946",
-    "firstName": "Agustín",
-    "lastName": "Willington",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "luis-orrego-1939",
-    "firstName": "Luis",
-    "lastName": "Orrego",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jose-rabbito-1939",
-    "firstName": "José",
-    "lastName": "Rabbito",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "francisco-prieto-1946",
-    "firstName": "Francisco",
-    "lastName": "Prieto",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jorge-barbieri-1945",
-    "firstName": "Jorge",
-    "lastName": "Barbieri",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "hector-avila-1941",
-    "firstName": "Héctor",
-    "lastName": "Ávila",
-    "born": "1941",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "raul-rios-1946",
-    "firstName": "Raúl",
-    "lastName": "Ríos",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jorge-carrasco-1944",
-    "firstName": "Jorge",
-    "lastName": "Carrasco",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "fermin-castillo-1946",
-    "firstName": "Fermín",
-    "lastName": "Castillo",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "juan-carlos-llanos-1943",
-    "firstName": "Juan Carlos",
-    "lastName": "Llanos",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "valentin-manfredi-1945",
-    "firstName": "Valentín",
-    "lastName": "Manfredi",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "andres-telch-1946",
-    "firstName": "Andrés",
-    "lastName": "Telch",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "miguel-aguirre-1939",
-    "firstName": "Miguel",
-    "lastName": "Aguirre",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
-    ],
-    "notes": "Generated man for altos-hornos-zapla 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "jose-matosas-postiglione-1946",
@@ -44284,266 +45116,6 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_74"
     ],
     "notes": "Generated man for el-ciclon-carmen-de-patagones 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "angel-rabbito-1938",
-    "firstName": "Ángel",
-    "lastName": "Rabbito",
-    "born": "1938",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "oscar-fischer-eichler-1943",
-    "firstName": "Oscar",
-    "lastName": "Fischer Eichler",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "juan-cejas-1940",
-    "firstName": "Juan",
-    "lastName": "Cejas",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "juan-vassallo-1940",
-    "firstName": "Juan",
-    "lastName": "Vassallo",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "roberto-wehbe-1940",
-    "firstName": "Roberto",
-    "lastName": "Wehbe",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "rodolfo-de-la-mata-1945",
-    "firstName": "Rodolfo",
-    "lastName": "de la Mata",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ruben-pando-1939",
-    "firstName": "Rubén",
-    "lastName": "Pando",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "domingo-ramon-carro-1939",
-    "firstName": "Domingo Ramón",
-    "lastName": "Carro",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "oscar-alfredo-montenegro-1939",
-    "firstName": "Oscar Alfredo",
-    "lastName": "Montenegro",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "raul-alberto-cardoso-1943",
-    "firstName": "Raúl Alberto",
-    "lastName": "Cardoso",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "mario-silva-1949",
-    "firstName": "Mario",
-    "lastName": "Silva",
-    "born": "1949",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "domingo-dopacio-1939",
-    "firstName": "Domingo",
-    "lastName": "Dopacio",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "roberto-cabaleiro-1940",
-    "firstName": "Roberto",
-    "lastName": "Cabaleiro",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "fernando-rosl-1947",
-    "firstName": "Fernando",
-    "lastName": "Rosl",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "pedro-bielli-1947",
-    "firstName": "Pedro",
-    "lastName": "Bielli",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "carlos-iglesias-1941",
-    "firstName": "Carlos",
-    "lastName": "Iglesias",
-    "born": "1941",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jacinto-paz-1936",
-    "firstName": "Jacinto",
-    "lastName": "Paz",
-    "born": "1936",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "hector-marino-1940",
-    "firstName": "Héctor",
-    "lastName": "Marino",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "bernardo-ferrari-1940",
-    "firstName": "Bernardo",
-    "lastName": "Ferrari",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "pedro-pablo-ferrer-1945",
-    "firstName": "Pedro Pablo",
-    "lastName": "Ferrer",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/argint69.html"
-    ],
-    "notes": "Generated man for independiente-jujuy 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "roberto-oscar-biondi-1947",

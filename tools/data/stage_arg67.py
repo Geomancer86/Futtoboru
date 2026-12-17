@@ -34,6 +34,7 @@ CHAMPIONS = {  # the 1967 champions of RP-ARG65REG2 (reads in `leagues_1965_72_R
     "liga-cordobesa-primera": "Racing (3 reads)",
     "liga-del-sur-primera": "Huracan of Ingeniero White (the club notes of the 1966 edition)",
     "liga-saltena-primera": "Juventud Antoniana (the club notes of the 1966 edition)",
+    "liga-jujena-primera": "Gimnasia y Esgrima (es Wikipedia league page, 1 read; ARG68-04r)",
 }
 # FIX-NAC67-E (ARG67-25, RB3-ARG-TUC): a regional league whose 1967 note carries its sourced route (kept on a rebuild)
 NOTES = {

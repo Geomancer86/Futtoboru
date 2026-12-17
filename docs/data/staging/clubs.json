@@ -96028,5 +96028,18 @@
     "fullName": "Club Social y Deportivo Sol de Mayo",
     "founded": 1920,
     "province": "rio-negro"
+  },
+  {
+    "id": "atletico-gorriti-jujuy",
+    "name": "Atlético Gorriti",
+    "fullName": "Club Atlético Gorriti",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG68-04r: club of San Salvador de Jujuy, founded 1937, champion of the Liga Jujeña 1960, 1992 and 1999 (es Wikipedia league page, one read); in the Campeonato de Campeones de la República 1959. The page's ground (Fausto Tejerina) has no dates.",
+    "founded": 1937,
+    "province": "jujuy"
   }
 ]

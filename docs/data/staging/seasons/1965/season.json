@@ -970,6 +970,22 @@
       "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1965: Central Norte, title no. 15 (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Argentinos del Norte (champion 1964), Central Norte (1965, 1966) and Juventud Antoniana (champion 1967, the league's Regional side of 1968)."
     },
     {
+      "id": "liga-jujena-primera-1965",
+      "competition": "liga-jujena-primera",
+      "name": "1965 Liga Jujeña (Jujuy)",
+      "participants": [
+        "gimnasia-y-esgrima-de-jujuy",
+        "talleres-perico",
+        "altos-hornos-zapla",
+        "independiente-jujuy",
+        "atletico-gorriti-jujuy"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Juje%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-07 (ARG68-04r): champion 1965: Gimnasia y Esgrima (1 read). Names only (ARG67-04): the page prints no first-division club list of the 1960s, so the clubs are the champions it prints for 1960-72 (Gorriti 1960; Altos Hornos Zapla 1961, 1972; Gimnasia y Esgrima 1962, 1963, 1965, 1967, 1969; Talleres of Perico 1964, 1966; Independiente 1968), never a full list."
+    },
+    {
       "id": "liga-sanjuanina-primera-1965",
       "competition": "liga-sanjuanina-primera",
       "name": "1965 Liga Sanjuanina (San Juan)",

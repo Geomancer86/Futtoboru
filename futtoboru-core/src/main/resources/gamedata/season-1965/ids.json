@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 214654,
+  "next": 214660,
   "ids": {
     "continent": {},
     "country": {},
@@ -21,7 +21,8 @@
       "liga-sanjuanina-primera": 213413,
       "liga-santafesina-primera": 213414,
       "liga-mendocina-torneo-de-los-4": 214462,
-      "liga-mendocina-segundo-torneo-de-los-4": 214463
+      "liga-mendocina-segundo-torneo-de-los-4": 214463,
+      "liga-jujena-primera": 214656
     },
     "club": {
       "9-de-julio-merlo-1965": 210000,
@@ -201,7 +202,9 @@
       "petroleros-de-huincul-neuquen": 214467,
       "sportivo-urquiza-parana": 214468,
       "tiro-y-gimnasia-centenario": 214469,
-      "sol-de-mayo-viedma": 214630
+      "sol-de-mayo-viedma": 214630,
+      "atletico-gorriti-jujuy": 214654,
+      "talleres-perico": 214655
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -4656,7 +4659,9 @@
       "federacion-tucumana-primera-1966": 213430,
       "liga-del-sur-primera-1966": 213431,
       "liga-saltena-primera-1966": 213432,
-      "liga-sanjuanina-primera-1966": 213433
+      "liga-sanjuanina-primera-1966": 213433,
+      "liga-jujena-primera-1965": 214658,
+      "liga-jujena-primera-1966": 214659
     },
     "rule": {},
     "wage": {},
@@ -4707,7 +4712,8 @@
       "argentina-asociacion-rosarina": 213420,
       "argentina-liga-marplatense": 213421,
       "argentina-liga-saltena": 213422,
-      "argentina-liga-sanjuanina": 213423
+      "argentina-liga-sanjuanina": 213423,
+      "argentina-liga-jujena": 214657
     },
     "currency": {}
   },
