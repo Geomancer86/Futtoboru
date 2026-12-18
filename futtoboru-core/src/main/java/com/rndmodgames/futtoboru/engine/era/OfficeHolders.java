@@ -163,11 +163,16 @@ public final class OfficeHolders {
             LocalDate start = termStart(term, today);
             LocalDate end = start.plusYears(term.years());
             LivingHistoryData.Holder sourced = office.holderOn(start);
-            h = sourced != null ? sourcedHolder(game, sourced, start, end)
+            h = sourced != null ? sourcedHolder(game, sourced, start, rowEnd(sourced, end))
                     : crown(game, data, body, generated(data, body, office, start, 0, rng), start, end);
         }
         for (int i = 0; i < MAX_CATCH_UP && !today.isBefore(h.termEnd()); i++) {
             h = elect(game, data, body, office, h, rng, news);
+        }
+        LivingHistoryData.Holder row = office.holderOn(today);
+        if (row != null && (h.generated() || !row.name().equals(h.name()))) { // POL67-02: a sourced man takes over on his row's day
+            h = sourcedHolder(game, row, row.from() != null && row.from().isAfter(h.since()) ? row.from() : today,
+                    row.until() != null ? row.until() : h.termEnd());
         }
         game.getOfficeHolders().put(key, h.encode());
         return h;
@@ -196,6 +201,11 @@ public final class OfficeHolders {
             start = start.plusYears(term.years());
         }
         return start;
+    }
+
+    /** POL67-02: a sourced man's term ends with his row (an appointed head left mid-term), else at the term's end */
+    static LocalDate rowEnd(LivingHistoryData.Holder row, LocalDate end) {
+        return row.until() != null && row.until().isBefore(end) ? row.until() : end;
     }
 
     /** A sourced row's man: his data person when the row names one the data has, else a Person made from the name. */
@@ -271,9 +281,9 @@ public final class OfficeHolders {
         LivingHistoryData.Holder sourced = office.holderOn(day);
         if (sourced != null) { // a sourced holder's row covers the new term: no vote (D17)
             if (!h.generated() && sourced.name().equals(h.name())) {
-                return new Holder(h.personId(), h.name(), day, end, false);
+                return new Holder(h.personId(), h.name(), day, rowEnd(sourced, end), false);
             }
-            return sourcedHolder(game, sourced, day, end);
+            return sourcedHolder(game, sourced, day, rowEnd(sourced, end));
         }
         Electorate electorate = office.electorateOn(day);
         if (electorate == null || electorate.voters().isEmpty()) {

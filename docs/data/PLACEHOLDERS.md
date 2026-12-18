@@ -456,7 +456,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Mandate.java` | 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Needs.java` | 26, 40, 44, 46, 49, 64, 95 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/OfficeConflict.java` | 30 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/OfficeHolders.java` | 35, 44, 410, 421 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/OfficeHolders.java` | 35, 44, 420, 431 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/PenaltyVote.java` | 39, 73, 93 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Presidency.java` | 37, 52, 55 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/PresidentTraits.java` | 19 |
