@@ -174,7 +174,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | ARG68-04r | (17 Dec: Jujuy, San Luis, La Rioja, Chaco, Paraná and Santiago del Estero (the known champions) and Catamarca (the printed first division of each year) are in the data; all seven are played in the 1967 start, names only in 1965) other missing provincial leagues: Misiones (only two clubs known), Formosa (champions list with gaps), Corrientes, La Pampa, Chubut, Comodoro Rivadavia, Río Negro, Neuquén...; a full club list of 1965-67 for the six built from champions | research B3 |
 | NATARG-17b | World Cup participation/prize money for entrants as dated data (no sourced figure yet) | research B3 then WS |
 | ARG-PAIRS-75 | short/long printed name pairs in staging outside the AFA line-ups: borussia-monchengladbach 1978-79 (10, surname only v full name, R-199), club-atletico-independiente 1975 (José / José Alberto Pérez, R-193), gremio 1983 (César / Paulo César may be two men): read the match page first, then merge | research B3 |
-| POL67-02 | AFA 1967 executive/president electorate, terms and historical presidents are placeholder: source them (pre-1990 names only, never tied to temptations) | research B3 |
 
 ## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
 Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).

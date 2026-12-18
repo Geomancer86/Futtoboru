@@ -1133,8 +1133,40 @@
             "committee"
           ],
           "generatedHolderFrom": "1990-01-01",
+          "holders": [
+            {
+              "name": "Valentín Suárez",
+              "from": "1966-07-10",
+              "until": "1968-07-11"
+            },
+            {
+              "name": "Armando Ramos Ruiz",
+              "from": "1968-07-11",
+              "until": "1969-07-04"
+            },
+            {
+              "name": "Aldo J. Porri",
+              "from": "1969-07-04",
+              "until": "1969-09-10"
+            },
+            {
+              "name": "Oscar L. Ferrari",
+              "from": "1969-09-10",
+              "until": "1969-11-17"
+            },
+            {
+              "name": "Juan Martín Oneto Gaona",
+              "from": "1969-11-17",
+              "until": "1971-06-07"
+            },
+            {
+              "name": "Raúl D'Onofrio",
+              "from": "1971-06-07",
+              "until": "1973-01-15"
+            }
+          ],
           "placeholder": true,
-          "notes": "ASM-01 (D89, D30): sample AFA row, unsourced; ASM-03: the voters are the four computed blocs (engine/era/Blocs), one ballot weight per member club. Electorate, term and majority wait for RES-ARG-GOV (none printed yet); the 1990 generated-holder date is the design default (Q-POL-4). No office-holder is named."
+          "notes": "POL67-02 (D89, producer 17 Dec): from 10 July 1966 to 15 January 1973 the AFA was run by heads the government appointed (Valentín Suárez, called by Onganía to intervene it; then Ramos Ruiz, Porri, Ferrari, Oneto Gaona, D'Onofrio): `holders` names them with the dates of the es Wikipedia AFA presidents table (read twice, RES-ARG-GOV); no election while a row covers the day, each takes over on his row's day. The en list labels 1967-74 'interventor', the es table does not. Club elections start on 15 January 1973; the 1973-90 presidents are not named (producer 17 Dec). ASM-01 (D89, D30): sample AFA row, unsourced; ASM-03: the voters are the four computed blocs (engine/era/Blocs), one ballot weight per member club. Electorate, term and majority wait for RES-ARG-GOV (none printed yet); the 1990 generated-holder date is the design default (Q-POL-4). No office-holder is named."
         }
       ],
       "founding": {

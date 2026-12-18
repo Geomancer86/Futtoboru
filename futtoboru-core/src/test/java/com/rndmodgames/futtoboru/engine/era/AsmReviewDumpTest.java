@@ -253,7 +253,7 @@ class AsmReviewDumpTest extends BaseTest {
         LocalDate pel = Presidency.nextElection(g, data, body, pres, election.plusDays(2), RandomSource.seeded(11L));
         say("== R4 presidency; next election " + pel + " mayStand " + Presidency.mayStand(g, data, body, pres));
         if (pel == null) {
-            find("no presidential election date for AFA after 1969");
+            find("no presidential election date for AFA after 1969 (the first club vote is due 15 Jan 1973, POL67-02)");
             return;
         }
         for (String bloc : new String[] { "big", "small-top", "lower", "regions" }) {

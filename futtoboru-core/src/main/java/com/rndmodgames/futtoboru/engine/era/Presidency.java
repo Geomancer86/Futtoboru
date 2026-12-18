@@ -104,7 +104,7 @@ public final class Presidency {
         return o != null && holds(game, body.id(), o.id());
     }
 
-    /** the next presidential election (the end of the holder's term), or null when none is due or a sourced holder covers it (D17) */
+    /** the next presidential election (the end of the holder's term, or the first vote after the holders history names, POL67-02), or null when none is due (D17) */
     public static LocalDate nextElection(SaveGame game, LivingHistoryData data, Body body, Office office,
             LocalDate today, RandomSource rng) {
         OfficeHolders.Holder h = OfficeHolders.holderOf(game, data, body, office, today, rng);
@@ -112,12 +112,37 @@ public final class Presidency {
             return null;
         }
         LocalDate day = h.termEnd();
+        if (office.holderOn(day) != null) { // POL67-02: named holders follow: the vote after the last of them
+            return firstVoteAfterSourced(office, day);
+        }
         LivingHistoryData.Term t = office.termOn(day);
         LivingHistoryData.Electorate e = office.electorateOn(day);
-        if (t == null || t.years() <= 0 || e == null || e.voters().isEmpty() || office.holderOn(day) != null) {
+        if (t == null || t.years() <= 0 || e == null || e.voters().isEmpty()) {
             return null;
         }
         return day;
+    }
+
+    /**
+     * POL67-02: the first day after the sourced holders that cover {@code today} (one row after another) on which the
+     * members vote, or null when history names no holder that day or no vote follows (no electorate or term then).
+     */
+    public static LocalDate firstVoteAfterSourced(Office office, LocalDate today) {
+        LivingHistoryData.Holder row = office == null || today == null ? null : office.holderOn(today);
+        LocalDate day = today;
+        for (int i = 0; row != null && i < 64; i++) {
+            if (row.until() == null) {
+                return null;
+            }
+            day = row.until();
+            row = office.holderOn(day);
+        }
+        if (day == today) {
+            return null;
+        }
+        LivingHistoryData.Term t = office.termOn(day);
+        LivingHistoryData.Electorate e = office.electorateOn(day);
+        return t == null || t.years() <= 0 || e == null || e.voters().isEmpty() ? null : day;
     }
 
     /** null when he may stand for the chair, else the why: he must sit on the body's executive and hold no barred post */
