@@ -29,8 +29,8 @@ class AfaAppointedHeadsTests {
         Office pres = Presidency.officeOf(body);
         SaveGame g = new SaveGame();
         assertEquals("Valentín Suárez", chairOn(g, data, body, pres, LocalDate.of(1967, 3, 5)));
-        assertNull(Presidency.nextElection(g, data, body, pres, LocalDate.of(1967, 3, 5), RandomSource.seeded(1)),
-                "no club vote while an appointed head sits");
+        assertEquals(LocalDate.of(1973, 1, 15), Presidency.nextElection(g, data, body, pres, LocalDate.of(1967, 3, 5),
+                RandomSource.seeded(1)), "no club vote while appointed heads sit: the next is the first after them");
         assertEquals("Armando Ramos Ruiz", chairOn(g, data, body, pres, LocalDate.of(1968, 8, 1)), "mid-term, on his day");
         assertEquals("Aldo J. Porri", chairOn(g, data, body, pres, LocalDate.of(1969, 8, 1)));
         assertEquals("Oscar L. Ferrari", chairOn(g, data, body, pres, LocalDate.of(1969, 10, 1)));

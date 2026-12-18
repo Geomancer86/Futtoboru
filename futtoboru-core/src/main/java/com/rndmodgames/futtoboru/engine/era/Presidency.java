@@ -104,7 +104,7 @@ public final class Presidency {
         return o != null && holds(game, body.id(), o.id());
     }
 
-    /** the next presidential election (the end of the holder's term), or null when none is due or a sourced holder covers it (D17) */
+    /** the next presidential election (the end of the holder's term, or the first vote after the holders history names, POL67-02), or null when none is due (D17) */
     public static LocalDate nextElection(SaveGame game, LivingHistoryData data, Body body, Office office,
             LocalDate today, RandomSource rng) {
         OfficeHolders.Holder h = OfficeHolders.holderOf(game, data, body, office, today, rng);
@@ -112,9 +112,12 @@ public final class Presidency {
             return null;
         }
         LocalDate day = h.termEnd();
+        if (office.holderOn(day) != null) { // POL67-02: named holders follow: the vote after the last of them
+            return firstVoteAfterSourced(office, day);
+        }
         LivingHistoryData.Term t = office.termOn(day);
         LivingHistoryData.Electorate e = office.electorateOn(day);
-        if (t == null || t.years() <= 0 || e == null || e.voters().isEmpty() || office.holderOn(day) != null) {
+        if (t == null || t.years() <= 0 || e == null || e.voters().isEmpty()) {
             return null;
         }
         return day;
