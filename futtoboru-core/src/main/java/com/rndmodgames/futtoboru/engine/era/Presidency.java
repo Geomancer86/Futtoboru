@@ -120,6 +120,28 @@ public final class Presidency {
         return day;
     }
 
+    /**
+     * POL67-02: the first day after the sourced holders that cover {@code today} (one row after another) on which the
+     * members vote, or null when history names no holder that day or no vote follows (no electorate or term then).
+     */
+    public static LocalDate firstVoteAfterSourced(Office office, LocalDate today) {
+        LivingHistoryData.Holder row = office == null || today == null ? null : office.holderOn(today);
+        LocalDate day = today;
+        for (int i = 0; row != null && i < 64; i++) {
+            if (row.until() == null) {
+                return null;
+            }
+            day = row.until();
+            row = office.holderOn(day);
+        }
+        if (day == today) {
+            return null;
+        }
+        LivingHistoryData.Term t = office.termOn(day);
+        LivingHistoryData.Electorate e = office.electorateOn(day);
+        return t == null || t.years() <= 0 || e == null || e.voters().isEmpty() ? null : day;
+    }
+
     /** null when he may stand for the chair, else the why: he must sit on the body's executive and hold no barred post */
     public static String mayStand(SaveGame game, LivingHistoryData data, Body body, Office office) {
         if (Consequences.barred(game, body.id(), CAST_PLAYER)) { // ASM-23: a court case ended his career in office

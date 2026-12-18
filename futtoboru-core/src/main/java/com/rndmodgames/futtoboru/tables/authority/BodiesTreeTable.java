@@ -39,6 +39,8 @@ public class BodiesTreeTable extends VisTable {
     private final LocalDate date;
     /** ASM-02: name prefix of an office-holder line, + body id + "/" + office id */
     public static final String HOLDER_LINE = "gbh-holder-";
+    /** POL67-02: name prefix of the line under a holder history names (no vote while he sits), + body id + "/" + office id */
+    public static final String SOURCED_LINE = "gbh-sourced-";
     private final Function<Body, List<Club>> clubs;
     private final BiFunction<Club, String, VisLabel> clubLink;
     private final Set<String> expanded = new HashSet<>();
@@ -214,6 +216,13 @@ public class BodiesTreeTable extends VisTable {
                                 h.name(), h.since().getYear()), false);
                         holder.setName(HOLDER_LINE + b.id() + "/" + o.id());
                         box.add(holder).width(w).left().row();
+                        if (!h.generated() && o.holderOn(date) != null) { // POL67-02: why there is no vote, and when one comes
+                            LocalDate vote = com.rndmodgames.futtoboru.engine.era.Presidency.firstVoteAfterSourced(o, date);
+                            VisLabel why = line(vote == null ? LanguageModLoader.getValue("pol6702_no_vote")
+                                    : LanguageModLoader.format("pol6702_first_vote", GameFormat.mediumDate(vote)), false);
+                            why.setName(SOURCED_LINE + b.id() + "/" + o.id());
+                            box.add(why).width(w).left().row();
+                        }
                     }
                 }
             }

@@ -47,6 +47,36 @@ class BodiesTreeTableLayoutTest extends ScreenHarness {
     }
 
     @Test
+    void anAppointedAfaHeadSaysWhyThereIsNoVoteAndWhenTheClubsFirstVote() {
+        LocalDate day = LocalDate.of(1967, 3, 5);
+        com.rndmodgames.futtoboru.system.SaveGame save = new com.rndmodgames.futtoboru.system.SaveGame();
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                BodiesTreeTable tree = new BodiesTreeTable(LivingHistoryData.loadDefault(), day, body -> List.of(),
+                        (club, text) -> new EntityLink(text, () -> { }),
+                        (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save,
+                                LivingHistoryData.loadDefault(), body, office, day,
+                                com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(1)));
+                VisTable screen = new VisTable();
+                screen.top().left();
+                screen.add(UiScroll.vertical(tree)).grow();
+                place(stage, size, screen);
+                String w = where("bodies tree 1967", size);
+                Label holder = stage.getRoot().findActor(BodiesTreeTable.HOLDER_LINE + "aafl/president");
+                assertNotNull(holder, w);
+                assertTrue(holder.getText().toString().contains("Valent\u00edn Su\u00e1rez"), w + holder.getText());
+                Label why = stage.getRoot().findActor(BodiesTreeTable.SOURCED_LINE + "aafl/president");
+                assertNotNull(why, w + ": the why line under a holder history names");
+                assertTrue(why.getText().toString().contains("1973"), w + why.getText());
+                assertFits(stage, screen, w);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
     void theTreeFitsAtEverySizeAndANodeOpensToClubLinks() {
         for (float[] size : SIZES) {
             Stage stage = stage();

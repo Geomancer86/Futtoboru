@@ -46,6 +46,13 @@ class AfaAppointedHeadsTests {
     }
 
     @Test
+    void theFirstVoteFollowsTheLastAppointedHead() {
+        Office pres = Presidency.officeOf(Meetings.data().body("aafl"));
+        assertEquals(LocalDate.of(1973, 1, 15), Presidency.firstVoteAfterSourced(pres, LocalDate.of(1967, 3, 5)));
+        assertNull(Presidency.firstVoteAfterSourced(pres, LocalDate.of(1974, 3, 5)), "no named holder then");
+    }
+
+    @Test
     void aCareerStartedIn1972SeesDOnofrioNotAGeneratedMan() {
         LivingHistoryData data = Meetings.data();
         Body body = data.body("aafl");
