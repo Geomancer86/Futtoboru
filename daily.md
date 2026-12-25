@@ -1,4 +1,4 @@
-# daily #617: ABORTED
+# daily #618: ABORTED
 
 develop @ 127c5ea8c: 2902 tests in 601 classes, 1 failed
 
