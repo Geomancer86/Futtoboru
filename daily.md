@@ -1,5 +1,5 @@
-# daily #623: ABORTED
+# daily #624: ABORTED
 
-develop @ 127c5ea8c: 2902 tests in 601 classes, 1 failed
+develop @ 127c5ea8c: 404 tests in 84 classes, 0 failed
 
-- `QuickLeaguesTests.aQuickScottishSeasonPlaysItsRoundsOnTheInstantResult`: the table counts three rounds ==> expected: <3> but was: <0>
+- no failing test: the build stopped for another reason (time limit, compile error, a later stage)
