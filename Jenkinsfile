@@ -16,6 +16,30 @@
 // job builds develop (and main / a chosen branch by hand); the multibranch job "Futtoboru Branches" builds ws/* and b3/*
 // with this same file only when started by hand (INF-03: branch pushes no longer trigger it, docs/BUILD.md "CI").
 // The triggers below are for the DEV job only.
+// INF-ONCE (producer 1 Jan 2027): the same code is never tested twice by a timer, whatever the first result was (green, red
+// or timed out). 127c5ea8c ran 14 nights in a row, about 6 h each. A build started by hand always runs.
+
+// The newest earlier build of this job that tried this tier on this branch, as [number, sha], or null.
+def lastTried(String tier, String branch) {
+    def b = currentBuild.previousBuild
+    while (b != null) {
+        def v = b.buildVariables
+        if (v?.GIT_COMMIT_FULL && v.BRANCH == branch && (v.TRIED_TIER ?: v.TIER) == tier) {
+            return [b.number, v.GIT_COMMIT_FULL]
+        }
+        b = b.previousBuild
+    }
+    return null
+}
+
+// True when nothing a test can see changed since that commit: only Jenkinsfiles, the root and docs/ notes, or the logs.
+// Everything else counts, docs/data included (pytest reads it). An unknown commit (git exits 128) counts as changed.
+def sameCode(String sha) {
+    def cmd = 'git diff --quiet ' + sha + ' HEAD -- . ":(exclude,glob)Jenkinsfile*" ":(exclude,glob)*.md" ' +
+            '":(exclude,glob)docs/*.md" ":(exclude,glob)docs/log/**"'
+    return (isUnix() ? sh(script: cmd, returnStatus: true) : bat(script: '@' + cmd, returnStatus: true)) == 0
+}
+
 pipeline {
 
     agent {
@@ -153,6 +177,16 @@ pipeline {
                     if (!isUnix() && (tier == 'smoke' || tier == 'daily')) {
                         tier = 'full'
                     }
+                    // INF-ONCE: a skipped build has TIER "skipped", so no later stage, verdict or bisect takes it for a test run;
+                    // TRIED_TIER keeps the real tier, so the next night still finds it
+                    env.TRIED_TIER = tier
+                    def tried = env.NIGHTLY == 'true' ? lastTried(tier, env.BRANCH) : null
+                    if (tried && sameCode(tried[1])) {
+                        tier = 'skipped'
+                        currentBuild.result = 'NOT_BUILT'
+                        currentBuild.description = "Same code as #${tried[0]} (${tried[1].take(9)}): ${env.TRIED_TIER} tier not run again"
+                        echo currentBuild.description
+                    }
                     env.TIER = tier
                     // T-02: coverage (JaCoCo) only in the long Jenkins runs, never in the fast tier
                     env.MVN_PROFILES = [fast: '', slow: '-Pslow,coverage', full: '-Pfull,coverage', smoke: '-Pfull,smoke',
@@ -164,6 +198,7 @@ pipeline {
         }
 
         stage('Maven verify') {
+            when { expression { env.TIER != 'skipped' } }
             steps {
                 // FIX-NIGHTLY: #519 hit 120 min at 1751 tests (single surefire fork, -Pfull,smoke,coverage)
                 // FIX-J520: #520 ran 2109 tests in 240 min (MatchEngineSeasonCalibrationContractTest alone ~150 min, 2,000 ECS matches); performance is not a goal (producer 5 Dec), so the daily stage gets room
@@ -224,7 +259,7 @@ pipeline {
         }
 
         stage('Viewer shots') {
-            when { expression { params.VIEWER_SHOTS && isUnix() } }
+            when { expression { env.TIER != 'skipped' && params.VIEWER_SHOTS && isUnix() } }
             steps {
                 timeout(time: 15, unit: 'MINUTES') {
                     // E-21l: baselines are game art, never committed: they stay on the agent, outside the workspace
@@ -243,7 +278,7 @@ pipeline {
         }
 
         stage('Game data') {
-            when { expression { params.RUN_DATA_CHECKS } }
+            when { expression { env.TIER != 'skipped' && params.RUN_DATA_CHECKS } }
             steps {
                 script {
                     // GATE-ONCE (D111): a develop commit has its own tools/data run (status jenkins/data), so the fast tier
@@ -388,7 +423,7 @@ pipeline {
         // DIV-00: the drift probe, only when asked (RUN_DRIFT). Advisory: a broken probe marks the build UNSTABLE, never red,
         // and the probe itself never fails on a band (it marks rows AMBER or RED in target/drift/drift-report.md)
         stage('Drift') {
-            when { expression { params.RUN_DRIFT } }
+            when { expression { env.TIER != 'skipped' && params.RUN_DRIFT } }
             steps {
                 timeout(time: 120, unit: 'MINUTES') {
                     catchError(buildResult: 'UNSTABLE', stageResult: 'UNSTABLE') {
